@@ -1,0 +1,29 @@
+filename = 'waystones-fabric-26.3-26.3.0.4.jar'
+name = 'Waystones'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '26.3.0.4+fabric-26.3'
+
+[download]
+hash = 'c2cbe8734ecbcb7e9240f0eea559a2e225a65e79f1a9b7af4e8ee9f5557802d06aa839394d109b0fae6b94b075e602b79fc0484e14435e8a55cad9f6b40834e2'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/LOpKHB2A/versions/ErVJRuWP/waystones-fabric-26.3-26.3.0.4.jar'
+
+[update.modrinth]
+mod-id = 'LOpKHB2A'
+version = 'ErVJRuWP'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MBAkmtvl'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'bi4iCmsw'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'

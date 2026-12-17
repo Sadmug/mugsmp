@@ -1,0 +1,33 @@
+filename = 'waystonespetsaddon-fabric-0.1.1-26.3.jar'
+name = 'Waystones pets addon'
+side = 'both'
+x-prismlauncher-loaders = [ 'fabric' ]
+x-prismlauncher-mc-versions = [ '26.3' ]
+x-prismlauncher-release-type = 'release'
+x-prismlauncher-version-number = '0.1.1'
+
+[download]
+hash = '39a6a6acb564cce084f9eebdec04855ea2b8524593656142ec97b5fb0236071a05318a60693999dbb5fbec3bf98b296981d8cf819f56c5e2361b90732c4bd599'
+hash-format = 'sha512'
+mode = 'url'
+url = 'https://cdn.modrinth.com/data/BflseuG2/versions/afLmzhAE/waystonespetsaddon-fabric-0.1.1-26.3.jar'
+
+[update.modrinth]
+mod-id = 'BflseuG2'
+version = 'afLmzhAE'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'ohNO6lps'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'P7dR8mSH'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'LOpKHB2A'
+type = 'REQUIRED'
+
+[[x-prismlauncher-dependencies]]
+addonId = 'MBAkmtvl'
+type = 'REQUIRED'
