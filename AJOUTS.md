@@ -1,0 +1,157 @@
+# MugSMP Saison 3 — suivi des ajouts
+
+Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf ce qui figure dans « Reste à ajouter ». Twilight Forest et Cosmetic Armor Reworked viennent de CurseForge. Le pack n'a pas encore été lancé en jeu.
+
+## Reste à ajouter
+
+- **Auth** : mod personnel du serveur ; le portage NeoForge sera fourni et remplacera la version actuelle.
+
+## Retirés
+
+- Wallet (et son pack de ressources) : remplacé par Create: Numismatics.
+- Open Parties and Claims : remplacé par FTB Chunks (une seule notion d'équipe).
+- LuckPerms : remplacé par FTB Ranks.
+- Veinminer (et sa bibliothèque Kotlin) : remplacé par FTB Ultimine.
+- Metal Bundles : doublon avec Sophisticated Backpacks.
+- Variants&Ventures : doublon avec Rotten Creatures.
+- Villages&Pillages : doublon avec Towns and Towers.
+- Iron's Gems 'n Jewelry : doublon avec Jewelry (RPG Series) et Silent's Gems.
+- Let's Do Brewery : doublon avec Brewin' And Chewin'.
+
+- Immersive Aircraft : le vol est réservé aux derniers paliers.
+- The Lost Cities, Dimensional Dungeons, Knight Quest.
+- Serene Seasons : l'hiver bloquait les cultures plusieurs jours réels.
+- Create: Winery : doublon avec Let's Do Vinery.
+- Let's Do Farm & Charm et Bakery : second système de cuisine, doublon avec Farmer's Delight. Vinery et Meadow restent.
+- Building Wands : doublon avec Effortless Building.
+- Every Compat et Woodworks : trop coûteux en mémoire (chaque meuble décliné dans chaque bois).
+- Create: Power Loader : chargement permanent de zones, remplacé par celui de FTB Chunks, limité par équipe.
+- Meubles les moins aboutis : Let's Do Furniture, Valhelsia Furniture, Cluttered.
+- RPG Series « Plus » (non officiels) : Forcemaster, Berserker, Witcher, Bard, Elemental Wizards, Archers Expansion, Additional Jewelry, More Relics, More RPG Classes Skill Tree.
+
+- Après le premier test (20 décembre 2026) :
+  - IDAS (Integrated Dungeons and Structures) : exige Quark, qu'on a refusé.
+  - Create: Bits 'n' Bobs : incompatible avec la version actuelle de The Factory Must Grow.
+  - SilentGearJEI : exige un afficheur de butin qui révélerait les mods secrets.
+  - WorldEdit : à la création d'un monde, il recalcule tous les états de tous les blocs. Avec Diagonal Walls (1024 états par mur), il bloquait le jeu plusieurs minutes et saturait la mémoire à 5 Go.
+
+## Remplacements ajoutés
+
+- FTB Chunks, FTB Ultimine (dépôt FTB).
+
+## Ajoutés
+
+**Monde**
+- BetterEnd: New Dawn, BetterNether: New Dawn (portages non officiels), Bygone Nether
+- Regions Unexplored
+- Aquamirae, Tidal Towns, Moog's Voyager Structures, Towns and Towers
+- Nature's Compass, Explorer's Compass
+- Tous les YUNG's manquants, dont YUNG's Cave Biomes
+
+**Dimensions**
+- Twilight Forest (CurseForge), The Bumblezone, Eternal Starlight
+- Addons Aether : Deep Aether, Aether Villages, Treasure Reforging, Explore Ruins: The Aether
+
+**Créatures**
+- Variantes : Creeper Overhaul, Enderman Overhaul, Rotten Creatures
+- Faune : Spawn, Ecologics, Species, Ribbits
+- Océan : Hybrid Aquatic
+- Mobs of Mythology
+- Pillards : It Takes a Pillage Continuation, Raided, When Dungeons Arise: Seven Seas
+- Modular Golems
+- Enhanced Celestials
+- Utilitaires : TslatEntityStatus, Goety Cataclysm
+
+**Boss**
+- Bosses of Mass Destruction (portage NeoForge), The Graveyard, Ender Dragon Fight Remastered
+- Déjà comptés ailleurs : Legendary Monsters, Bosses'Rise, Aquamirae, Twilight Forest
+
+**RPG Series (le maximum)**
+- Classes officielles : Wizards, Paladins & Priests, Archers, Rogues & Warriors
+- Équipement : Arsenal, Armory, Jewelry, Relics
+- Monde : Village Taverns, Gazebos
+- Compétences : Skill Tree
+
+**Armes légendaires**
+- Arsenal (RPG Series), Legendary Monsters, Bosses'Rise, YDM's Weapon Master
+
+**Stockage**
+- Toute la famille Sophisticated : Storage in Motion, Inventory Interactions, Item Actions, Sorter, JEI Index, Storage Create Integration
+
+**Artisan**
+- Cuisine : Cooking for Blockheads, Ocean's Delight, End's Delight, My Nether's Delight, Miner's Delight, Corn Delight
+- Pêche : Fish of Thieves (avec Tide, déjà présent)
+- Déco : Effortless Building
+- Art : Joy of Painting, Immersive Paintings, Chalk
+- Ambiance : Immersive Melodies, Simple Hats, Doggy Talents Next, Pet Cemetery
+
+**Magie**
+- Nature's Aura (à la place de Botania, qui n'existe pas en 1.21.1)
+
+**Agriculture et élevage**
+- Cultures : Fruits Delight, Cultural Delights, Rustic Delight
+- Outils de ferme : Farming for Blockheads, Animal Feeding Trough, Just Enough Breeding, Horse Expert, Crate Delight, Storage Delight
+
+**Outils de serveur**
+- Simple Backups, Packet Fixer, Crash Assistant
+- Ping Wheel, FTB Ranks (dépôt FTB), Emojiful, Easy NPC, Starter Kit, No Chat Reports
+- Confort : Leaves Be Gone, TrashSlot, Get It Together, Drops!
+- GriefLogger
+
+**Liant**
+- Sparse Structures, Tips, Better Advancements
+
+**Create, compléments**
+- Bells & Whistles, Interiors, Design n' Decor, Framed, Bits 'n' Bobs, Vibrant Vaults, Copper & Zinc
+- CreateBetterFps, Separate Sable Render Distance
+- Create Nuclear (palier 4), Big Cannons: Advanced Technologies
+
+**Déco, compléments**
+- Macaw's : Fences and Walls, Stairs, Paths and Pavings, Trapdoors, Lights and Lamps, Paintings, Holidays
+- Diagonal Fences, Diagonal Walls, Diagonal Windows
+- Twigs
+- Etched
+
+**Vanité**
+- Cosmetic Armor Reworked (CurseForge) : emplacements d'armure cosmétiques, apparence sans statistiques
+- Tenues : Immersive Armors, Fantasy Armor, More Armor Trims, Trimmable Tools
+- Icarus, Elytra Trims
+- Emotecraft, Armor Statues
+- Titres de chat en récompense de quête (FTB Ranks), chapeaux Simple Hats en butin rare
+
+**Finition et réglage**
+- Almost Unified (un seul objet par matériau), Default Options (touches et réglages par défaut)
+- In Control! (apparitions), Item Obliterator (retirer un objet du jeu), LootJS (butin, avec KubeJS)
+
+**Dernière série**
+- Groupe : Simple Radio, Let's Do Beachparty, Plushie Buddies, Luki's Crazy Chambers
+- Bâtisseurs : TorchMaster (à rendre cher), Forgematica
+- Confort : Crafting Tweaks, Durability Tooltip, Spyglass Improvements, XP Tome
+- Serveur : FastSuite, FastWorkbench, Alternate Current
+- CC: Tweaked (ordinateurs programmables, en bêta)
+
+**Commerce**
+- Create: Numismatics
+
+**Fluidité**
+- Noisium, BadOptimizations, Ksyxis
+
+## Refusé
+
+- Ars Nouveau et ses addons (trop puissant)
+- Guard Villagers, The Hordes, Bountiful
+- Aquaculture 2, Bountiful Fares, Veggies Delight, Create: Winery, Mythic Upgrades, Just Enough Resources
+- Transmog, Wavey Capes, Not Enough Animations, Customizable Player Models, Armourer's Workshop, Figura
+- Easy Magic, Trade Cycling, Quality Food
+- Cold Sweat, Tough As Nails, Hexerei, Theurgy
+- Nether Depths Upgrade, Ad Astra
+- Mods d'embellissement client (AmbientSounds, Sound Physics Remastered, Particle Rain, Battle Music, Enhanced Boss Bars)
+- Advent of Ascension, DivineRPG, Born in Chaos, L2 Hostility, Improved Mobs
+- Storage Drawers, Tom's Simple Storage (remplacés par Sophisticated)
+- Mystical Agriculture, Productive Bees, Botany Pots, Butchery, Chef's Delight
+- Quark, Applied Energistics 2, Refined Storage, Biomes O' Plenty
+
+## Changements de statut
+
+- Occultism et Malum : ouverts, extensions de la voie magie (plus secrets).
+- Iris, Entity Model Features, Entity Texture Features, Connected Glass : conservés.
