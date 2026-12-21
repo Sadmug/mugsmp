@@ -14,7 +14,8 @@ Règles mises de côté pendant qu'on travaille sur le contenu du pack. Rien ici
 - **Événements de monde** (validé) : les lunes de sang d'Enhanced Celestials ne commencent qu'au palier 2.
 - **Chargement permanent de zones** (validé) : uniquement par FTB Chunks, avec une petite limite par équipe (nombre à fixer).
 - **Carry On** (validé) : laissé tel quel, sans restriction.
-- **Minage en veine et générateurs** (proposition) : FTB Ultimine limité en nombre de blocs, déplacement des générateurs de monstres d'Apotheosis restreint.
+- **Minage en veine** (validé) : FTB Ultimine limité à 16 blocs.
+- **Générateurs de monstres** (proposition) : déplacement des générateurs d'Apotheosis restreint.
 - **Waystones** (validé) : seulement les pierres trouvées dans le monde, pas de fabrication, coût en expérience selon la distance. Les trains, avions et bateaux gardent leur intérêt.
 - **Ressources infinies** : Create Ore Excavation et générateurs de pierre repoussés au palier 4.
 - **Apotheosis** : butin puissant calé sur les paliers, pas disponible dès le début.
@@ -47,3 +48,12 @@ Trop de secrets ne sont plus des secrets : en garder trois vraiment cachés et o
 - Chargement à la demande de ModernFix activé dans `config/modernfix-mixins.properties`. À vérifier au premier lancement avec Connected Glass et Chipped.
 - Retirés pour la mémoire : Every Compat, Woodworks. Gardés malgré leur coût : Diagonal Fences/Walls/Windows, tous les Macaw's, Chipped, Rechiseled.
 - Premier test à 5 Go (20 décembre 2026) : le jeu atteint le menu, mais la création d'un monde sature la mémoire. WorldEdit retiré pour cette raison. Si ça ne suffit pas, le suivant sur la liste est Diagonal Walls : il crée une copie à 1024 états de chaque mur de chaque mod.
+
+## Appliqué dans les configs (21 décembre 2026, pas encore vérifié en jeu)
+
+- **Téléportation** (`defaultconfigs/ftbessentials-server.snbt`) : `/home` limité à un point, recharge de 30 minutes, 5 secondes d'attente ; `/tpa` avec 60 secondes de recharge ; `/spawn` gardé avec 10 minutes de recharge ; `/back`, `/rtp` et `/playerspawn` désactivés. Les commandes d'établi, d'enclume, de coffre de l'Ender, de forge et de tailleur de pierre à distance sont désactivées aussi.
+- **Waystones** (`kubejs/server_scripts/mugsmp/waystones.js`) : toutes les recettes du mod sont retirées. Le coût en expérience selon la distance est le réglage par défaut du mod (1 niveau par 100 blocs, 27 au plus).
+- **Dimensional Doors** (`config/dimdoors-config.json5`) : failles et portails naturels interdits dans les neuf dimensions du pack. L'accès caché reste à faire.
+- **Minicarte** (`config/xaero/minimap/default_radar_categories_server.json`) : les joueurs des autres équipes ne s'affichent plus sur le radar. À vérifier en multijoueur, y compris que les alliés FTB Teams restent visibles.
+- **FTB Ultimine** (`config/ftbultimine-server.snbt`) : 16 blocs au plus par action, au lieu de 64.
+- **Carte de FTB Chunks** : rien à faire, elle se désactive seule quand Xaero est présent.

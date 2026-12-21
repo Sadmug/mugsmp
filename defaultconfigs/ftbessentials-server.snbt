@@ -1,0 +1,47 @@
+# MugSMP overrides for FTB Essentials. Anything not listed keeps its default.
+# Rules: /tpa allowed, one /home per player with a 30 minute cooldown,
+# no /back, /rtp or /playerspawn, and no remote crafting stations.
+
+{
+	misc: {
+		anvil: {
+			enabled: false
+		}
+		crafting: {
+			enabled: false
+		}
+		enderchest: {
+			enabled: false
+		}
+		smithing: {
+			enabled: false
+		}
+		stonecutter: {
+			enabled: false
+		}
+	}
+	teleportation: {
+		back: {
+			enabled: false
+		}
+		home: {
+			cooldown: 1800
+			max: 1
+			warmup: 5
+		}
+		playerspawn: {
+			enabled: false
+		}
+		rtp: {
+			enabled: false
+		}
+		spawn: {
+			cooldown: 600
+			warmup: 5
+		}
+		tpa: {
+			cooldown: 60
+			warmup: 5
+		}
+	}
+}
