@@ -37,14 +37,15 @@ La voie artisan n'a pas de palier de puissance. Elle vit du commerce (Wallet) : 
 
 Chaque voie a quatre paliers. Pour passer au suivant, il faut une clé qui vient du monde. Tout le monde avance donc au même rythme, quelle que soit la voie.
 
-| Palier | Période visée | Clé **(proposition)** | Ce qui s'ouvre |
+| Palier | Ouverture | Clé | Ce qui s'ouvre |
 |---|---|---|---|
-| 1 | Semaines 1-3 | Aucune | Fer, Create mécanique, premiers sorts, cuisine de base |
-| 2 | Semaines 4-7 | Un boss de surface au choix : Ferrous Wroughtnaut, Frostmaw (Mowzie's Mobs) ou un boss d'Illager Invasion | Diamant, vapeur et trains, forge de sorts, Silent Gear avancé |
-| 3 | Semaines 8-12 | Un boss du Nether de Cataclysm : Ignis ou Netherite Monstrosity | Netherite, électricité et diesel, sorts rares |
-| 4 | Semaines 13-16 | Ouverture collective de l'End (End Remastered), puis le dragon | Aether, Aeronautics, forage infini, sorts légendaires, Stuff 'N Additions |
+| 1 | Départ | Aucune | Monde de base : fer, Create mécanique, premiers sorts, cuisine |
+| 2 | Au choix des administrateurs | Ferrous Wroughtnaut et Frostmaw | Nether, Twilight Forest, Bumblezone |
+| 3 | Au choix des administrateurs | Ignis et Netherite Monstrosity | Undergarden, Deeper and Darker, et l'End une fois douze yeux réunis |
+| 4 | Au choix des administrateurs | Ender Dragon | Aether, Eternal Starlight, vol, Create Nuclear |
 
-Laisser le choix entre plusieurs boss par palier évite qu'un seul combat bloque tout le monde.
+Les paliers sont communs à tout le serveur et s'ouvrent lors d'une cérémonie, quand les boss sont vaincus et qu'un administrateur lance la commande. Aucune date n'est imposée. Le détail est dans [REGLES.md](REGLES.md).
+
 
 ## Règles spéciales
 
@@ -61,7 +62,7 @@ Les freins au rush, l'accès aux mods secrets et les règles de serveur sont dan
 ## Reste à faire
 
 1. Premier lancement de test : jamais fait. C'est lui qui génère les fichiers de config. Y mesurer la mémoire, et essayer le chargement à la demande de ModernFix (à vérifier avec Connected Glass et Chipped).
-2. Unifier les matériaux en double (Almost Unified).
+2. Matériaux en double : config Almost Unified écrite, à vérifier en jeu (voir REGLES.md).
 3. Configs des règles spéciales : Waystones, `/home` et `/tpa`, Dimensional Doors, Apotheosis, End Remastered, Sparse Structures.
 4. Verrouillage des recettes par palier (KubeJS) et masquage des mods secrets.
 5. Butin des structures par palier (LootJS) et taux d'apparition des créatures (In Control!).

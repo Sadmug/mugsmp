@@ -1,0 +1,10 @@
+{
+  "disconnectTimeout": {
+    "desc:": "MugSMP: JEI freezes the client for 40 s or more when joining; give slow PCs time before the server drops them. Seconds.",
+    "disconnectTimeout": 240
+  },
+  "logintimeout": {
+    "desc:": "Max login timeout in seconds.",
+    "logintimeout": 240
+  }
+}

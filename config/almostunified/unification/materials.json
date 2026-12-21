@@ -1,0 +1,68 @@
+{
+  "mod_priorities": [
+    "minecraft",
+    "kubejs",
+    "create",
+    "createaddition",
+    "tfmg",
+    "farmersdelight",
+    "silentgems",
+    "silentgear",
+    "occultism",
+    "createdeco",
+    "createcasing",
+    "createbigcannons",
+    "createnuclear",
+    "supplementaries",
+    "betterend",
+    "garnished",
+    "eternal_starlight",
+    "betternether",
+    "malum",
+    "twilightforest",
+    "mobs_of_mythology"
+  ],
+  "priority_overrides": {},
+  "stone_variants": [
+    "stone",
+    "andesite",
+    "deepslate",
+    "diorite",
+    "granite",
+    "netherrack",
+    "end_stone"
+  ],
+  "tags": [
+    "c:dusts/{material}",
+    "c:gears/{material}",
+    "c:gems/{material}",
+    "c:ingots/{material}",
+    "c:nuggets/{material}",
+    "c:ores/{material}",
+    "c:plates/{material}",
+    "c:raw_materials/{material}",
+    "c:rods/{material}",
+    "c:storage_blocks/raw_{material}",
+    "c:storage_blocks/{material}",
+    "c:wires/{material}",
+    "c:seeds/flax",
+    "c:foods/dough/wheat"
+  ],
+  "ignored_tags": [
+    "c:rods/wooden",
+    "c:gems/quartz",
+    "c:ores/coal",
+    "c:ores/diamond",
+    "c:ores/gold",
+    "c:ores/iron",
+    "c:ores/redstone"
+  ],
+  "ignored_items": [],
+  "ignored_recipe_types": [
+    "cucumber:shaped_tag"
+  ],
+  "ignored_recipe_ids": [],
+  "recipe_viewer_hiding": true,
+  "loot_unification": true,
+  "ignored_loot_tables": []
+}

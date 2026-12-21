@@ -4,7 +4,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 ## Reste à ajouter
 
-- **Auth** : mod personnel du serveur ; le portage NeoForge sera fourni et remplacera la version actuelle.
+- **Auth** : mod personnel du serveur, retiré du pack le 21 décembre 2026. À rajouter quand le portage NeoForge sera fourni.
 
 ## Retirés
 
@@ -34,6 +34,12 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
   - Create: Bits 'n' Bobs : incompatible avec la version actuelle de The Factory Must Grow.
   - SilentGearJEI : exige un afficheur de butin qui révélerait les mods secrets.
   - WorldEdit : à la création d'un monde, il recalcule tous les états de tous les blocs. Avec Diagonal Walls (1024 états par mur), il bloquait le jeu plusieurs minutes et saturait la mémoire à 5 Go.
+
+- Inventory Profiles Next et libIPN : retirés le 21 décembre 2026. Boutons et marqueurs de trop dans l'inventaire ; le tri reste assuré par Sophisticated Inventory Interactions.
+
+- Après les mesures mémoire du 21 décembre 2026 (4,5 Go de données vivantes en solo pour 5 Go alloués) :
+  - Diagonal Fences, Diagonal Walls, Diagonal Windows : environ 1,1 million d'états de blocs sur 2,48 millions.
+  - Forgematica et MaFgLib : empêchaient ModernFix de charger le correcteur de données à la demande (environ 200 Mo).
 
 ## Remplacements ajoutés
 
@@ -108,7 +114,6 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 **Déco, compléments**
 - Macaw's : Fences and Walls, Stairs, Paths and Pavings, Trapdoors, Lights and Lamps, Paintings, Holidays
-- Diagonal Fences, Diagonal Walls, Diagonal Windows
 - Twigs
 - Etched
 
@@ -125,7 +130,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 **Dernière série**
 - Groupe : Simple Radio, Let's Do Beachparty, Plushie Buddies, Luki's Crazy Chambers
-- Bâtisseurs : TorchMaster (à rendre cher), Forgematica
+- Bâtisseurs : TorchMaster (à rendre cher)
 - Confort : Crafting Tweaks, Durability Tooltip, Spyglass Improvements, XP Tome
 - Serveur : FastSuite, FastWorkbench, Alternate Current
 - CC: Tweaked (ordinateurs programmables, en bêta)
@@ -135,6 +140,8 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 **Fluidité**
 - Noisium, BadOptimizations, Ksyxis
+
+- Connectivity et Cupboard (CurseForge), ajoutés le 21 décembre 2026 : le serveur coupait le client au bout de 30 s alors que JEI fige le jeu 40 s à la connexion.
 
 ## Refusé
 

@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-384 projects: 358 on both sides, 23 client-only, 3 server-only.
+378 projects: 356 on both sides, 19 client-only, 3 server-only.
 
 ### Client and server
 
@@ -72,7 +72,6 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Arsenal (RPG Series) | 1.5.0+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/arsenal-rpg-series) / [Source](https://github.com/ZsoltMolnarrr/Arsenal) |
 | Artifacts | 13.2.5 | MIT | [Modrinth](https://modrinth.com/mod/artifacts) / [Source](https://github.com/ochotonida/artifacts) |
 | Athena | 4.0.6 | MIT | [Modrinth](https://modrinth.com/mod/athena-ctm) / [Source](https://github.com/terrarium-earth/Athena) |
-| Auth | v1.5.1+mod | AGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/auth) / [Source](https://github.com/lullaby6/data-packs/tree/main/Auth) |
 | AzureLib | 3.2.12 | MIT | [Modrinth](https://modrinth.com/mod/azurelib) / [Source](https://github.com/AzureDoom/AzureLib) |
 | Balm | 21.0.68+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/balm) / [Source](https://github.com/TwelveIterations/Balm) |
 | BCLib: New Dawn | 21.0.35 | MIT | [Modrinth](https://modrinth.com/mod/bclib-neoforge) / [Source](https://github.com/Reijin2312/BCLib_Neoforge) |
@@ -101,6 +100,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Comforts | 9.0.5+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/comforts) / [Source](https://github.com/illusivesoulworks/comforts) |
 | Common Network | 1.0.21-1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/common-network) / [Source](https://github.com/mysticdrew/common-networking) |
 | Connected Glass | 1.1.14-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/connected-glass) / [Source](https://github.com/SuperMartijn642/ConnectedGlass) |
+| Connectivity | 1.21.1-7.7 | See project page | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/connectivity) |
 | Cooking for Blockheads | 21.1.26+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/cooking-for-blockheads) / [Source](https://github.com/TwelveIterations/CookingForBlockheads) |
 | CorgiLib | 1.21.1-5.0.0.10-NeoForge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/corgilib) / [Source](https://github.com/CorgiTaco/CorgiLib) |
 | Corn Delight | 1.2.10-1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/corn-delight) / [Source](https://github.com/0999312/Corn-Delight) |
@@ -146,15 +146,13 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Critical Strike | 1.0.4+1.21.1-neoforge | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/critical-strike) / [Source](https://github.com/ZsoltMolnarrr/Critical-Strike) |
 | Critters and Companions | 2.7.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/critters-and-companions) / [Source](https://github.com/bonsaistudi0s/CrittersAndCompanions) |
 | Cultural Delights | 0.19.9-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/cultural-delights) / [Source](https://github.com/Baisylia/Cultural-Delights-1.19.2) |
+| Cupboard | 1.21.1-4.4 | See project page | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cupboard) |
 | Curios API | 9.6.1+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/curios) / [Source](https://github.com/TheIllusiveC4/Curios) |
 | Data Anchor | 2.0.0.18-neoforge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/data-anchor) / [Source](https://github.com/CorgiTaco/Data-Anchor) |
 | Datapatched | 2.2.2-neoforge-21.1 | MIT | [Modrinth](https://modrinth.com/mod/datapatched) / [Source](https://github.com/Apollounknowndev/datapatched) |
 | Deep Aether | 1.21.1-1.1.5.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/deep-aether) / [Source](https://github.com/RazorDevs/Deep-Aether) |
 | Deeper and Darker | 1.4.1-neoforge-1.21.1 | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/deeperdarker) / [Source](https://github.com/KyaniteMods/DeeperAndDarker) |
 | Delight Lib | 26.05.18-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/delight-lib) / [Source](https://github.com/axperty/delightlib) |
-| Diagonal Fences | v21.1.1-1.21.1-NeoForge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/diagonal-fences) / [Source](https://github.com/Fuzss/diagonalfences) |
-| Diagonal Walls | v21.1.2-1.21.1-NeoForge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/diagonal-walls) / [Source](https://github.com/Fuzss/diagonalwalls) |
-| Diagonal Windows | v21.1.1-1.21.1-NeoForge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/diagonal-windows) / [Source](https://github.com/Fuzss/diagonalwindows) |
 | Dimensional Doors | 6.2.2 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/dimensionaldoors) / [Source](https://github.com/DimensionalDevelopment/DimDoors) |
 | Distracting Trims | 21.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/distracting-trims) / [Source](https://github.com/Darkhax-Minecraft/Distracting-Trims) |
 | Doggy Talents Next | 1.19.3 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/doggy-talents-next) / [Source](https://github.com/DashieDev/DoggyTalentsNext) |
@@ -419,13 +417,9 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Default Options | 21.1.8+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/default-options) / [Source](https://github.com/TwelveIterations/DefaultOptions) |
 | Durability Tooltip | 1.2.0-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/durability-tooltip) / [Source](https://github.com/SuperMartijn642/DurabilityTooltip) |
 | Entity Culling | 1.12.3 | LicenseRef-tr7zw-Protective-License | [Modrinth](https://modrinth.com/mod/entityculling) / [Source](https://github.com/tr7zw/EntityCulling) |
-| Forgematica | 0.4.3+mc1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/forgematica) / [Source](https://github.com/ThinkingStudios/Litematica-Forge) |
 | ImmediatelyFast | 1.6.15+1.21.1-neoforge | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immediatelyfast) / [Source](https://github.com/RaphiMC/ImmediatelyFast) |
-| Inventory Profiles Next | neoforge-1.21.1-2.2.5 | AGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/inventory-profiles-next) / [Source](https://codeberg.org/Inventory-Profiles-Next-Mod/IPN) |
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/iris) / [Source](https://github.com/IrisShaders/Iris) |
 | Just Enough Breeding (JEBr) | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/justenoughbreeding) / [Source](https://github.com/Christofmeg/JustEnoughBreeding) |
-| libIPN | neoforge-1.21.1-6.6.3 | AGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/libipn) / [Source](https://github.com/blackd/libIPN) |
-| MaFgLib | 0.4.3+mc1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mafglib) / [Source](https://github.com/CagayakeGirls/malilib-neoforge) |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [Source](https://github.com/YaLTeR/MouseTweaks) |
 | Searchables | 1.0.2 | MIT | [Modrinth](https://modrinth.com/mod/searchables) / [Source](https://github.com/jaredlll08/searchables) |
 | Sodium | mc1.21.1-0.8.15-neoforge | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [Source](https://github.com/CaffeineMC/sodium) |
