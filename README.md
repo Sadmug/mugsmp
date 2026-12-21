@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-378 projects: 356 on both sides, 19 client-only, 3 server-only.
+379 projects: 357 on both sides, 19 client-only, 3 server-only.
 
 ### Client and server
 
@@ -72,6 +72,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Arsenal (RPG Series) | 1.5.0+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/arsenal-rpg-series) / [Source](https://github.com/ZsoltMolnarrr/Arsenal) |
 | Artifacts | 13.2.5 | MIT | [Modrinth](https://modrinth.com/mod/artifacts) / [Source](https://github.com/ochotonida/artifacts) |
 | Athena | 4.0.6 | MIT | [Modrinth](https://modrinth.com/mod/athena-ctm) / [Source](https://github.com/terrarium-earth/Athena) |
+| authmug | 0.1.0+1.21.1 | GPL-3.0-only | Bundled in this repository (`mods/authmug-0.1.0+1.21.1.jar`) |
 | AzureLib | 3.2.12 | MIT | [Modrinth](https://modrinth.com/mod/azurelib) / [Source](https://github.com/AzureDoom/AzureLib) |
 | Balm | 21.0.68+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/balm) / [Source](https://github.com/TwelveIterations/Balm) |
 | BCLib: New Dawn | 21.0.35 | MIT | [Modrinth](https://modrinth.com/mod/bclib-neoforge) / [Source](https://github.com/Reijin2312/BCLib_Neoforge) |

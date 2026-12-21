@@ -30,6 +30,9 @@ def digest(path, kind):
 
 mods, missing = [], []
 for entry in sorted(os.listdir(os.path.join(REPO, "mods"))):
+    if entry.endswith(".jar"):
+        mods.append((entry, os.path.join(REPO, "mods", entry)))
+        continue
     if not entry.endswith(".pw.toml"):
         continue
     with open(os.path.join(REPO, "mods", entry), "rb") as f:

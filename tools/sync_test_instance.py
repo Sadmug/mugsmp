@@ -21,6 +21,7 @@ with zipfile.ZipFile(PACK) as z:
     wanted = {f["path"]: f for f in index["files"] if f["env"]["client"] != "unsupported"}
     mods_dir = os.path.join(game, "mods")
     keep = {os.path.basename(p) for p in wanted if p.startswith("mods/")}
+    keep |= {os.path.basename(n) for n in z.namelist() if n.startswith("overrides/mods/")}
     removed = [j for j in os.listdir(mods_dir) if j.endswith(".jar") and j not in keep]
     for j in removed:
         os.remove(os.path.join(mods_dir, j))

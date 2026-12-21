@@ -4,8 +4,6 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 ## Reste à ajouter
 
-- **Auth** : mod personnel du serveur, retiré du pack le 21 décembre 2026. À rajouter quand le portage NeoForge sera fourni.
-
 ## Retirés
 
 - Wallet (et son pack de ressources) : remplacé par Create: Numismatics.
@@ -142,6 +140,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Noisium, BadOptimizations, Ksyxis
 
 - Connectivity et Cupboard (CurseForge), ajoutés le 21 décembre 2026 : le serveur coupait le client au bout de 30 s alors que JEI fige le jeu 40 s à la connexion.
+- authmug : portage NeoForge du mod d'authentification personnel du serveur, ajouté le 21 décembre 2026. Il n'est pas sur Modrinth : son jar est livré directement dans `mods/`, seule exception à la règle « pas de jar dans le dépôt ».
 
 ## Refusé
 
