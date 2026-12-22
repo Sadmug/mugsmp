@@ -17,6 +17,7 @@ sous-titre:
 # tâche : case à cocher
 titre: Commerce et loisirs
 sous-titre:
+place au commerce, a la musique et a la débauche entre potes
 
 
 [lo_pieces]
@@ -25,6 +26,7 @@ sous-titre:
 # note : Create Numismatics : six pièces (spur, bevel, sprocket, cog, crown, sun) ; aucune recette ni table de butin dans le mod, elles doivent être mises en circulation par le serveur
 titre: Les pièces
 sous-titre:
+six pièces en circulation sur le serv, garde ton oseille bien au chaud
 
 
 [lo_villageois]
@@ -33,6 +35,7 @@ sous-titre:
 # note : Villagers Trading Plus : aucun objet ; effet exact non vérifié dans les fichiers
 titre: Échanges des villageois
 sous-titre:
+les échanges de villageois sont modifiés, va checker leurs offres mtn
 
 
 [lo_deposeur]
@@ -41,6 +44,7 @@ sous-titre:
 # note : carter d'andésite + plaque de fer (sans forme), faisable au palier 1 ; accepte une seule pièce, émet une impulsion de redstone au paiement ; maj+clic sur le dessus pour régler le prix
 titre: Déposeur en andésite
 sous-titre:
+déposeur en andésite pour vendre un truc ou ouvrir une porte contre une pièce
 
 
 [lo_guide]
@@ -49,6 +53,7 @@ sous-titre:
 # note : sans forme : une pièce cog + tôle robuste (sturdy sheet) + papier
 titre: Guide bancaire
 sous-titre:
+le guide bancaire qui transforme un bruleur a blaze en banquier
 
 
 [lo_banquier]
@@ -57,6 +62,7 @@ sous-titre:
 # note : utiliser le guide bancaire sur un brûleur à blaze ; crée un compte au nom du banquier, à partager entre plusieurs joueurs
 titre: Blaze banquier
 sous-titre:
+clique sur un bruleur avec le guide pour créer un compte partagé entre potes
 
 
 [lo_terminal]
@@ -65,6 +71,7 @@ sous-titre:
 # note : sans forme : mécanisme de précision + bloc de fer industriel + tube électronique ; donne accès à son propre compte
 titre: Terminal bancaire
 sous-titre:
+terminal bancaire pour gérer tes sous et tes cartes comme au distributeur
 
 
 [lo_carte]
@@ -73,6 +80,7 @@ sous-titre:
 # note : mécanisme de précision + plaque de fer + teinture ; clic droit pour la lier à son compte ; se place dans un distributeur ou un déposeur pour encaisser
 titre: Carte bancaire
 sous-titre:
+clic droit pour lier ta carte bancaire et encaisser direct sur tes shops
 
 
 [lo_carte_id]
@@ -81,6 +89,7 @@ sous-titre:
 # note : teinture, plaque de fer, papier, pépite de laiton ; clic droit pour la lier à soi ; se place dans le menu « Trusted » d'un bloc pour donner accès à quelqu'un
 titre: Carte d'identité
 sous-titre:
+carte d'identité a mettre dans Trusted pour donner accès a un pote
 
 
 [lo_carte_auth]
@@ -89,6 +98,7 @@ sous-titre:
 # note : mécanisme de précision + plaque d'or + teinture ; se lie à un sous-compte dans le terminal bancaire
 titre: Carte autorisée
 sous-titre:
+carte autorisée liée a un sous-compte pour gérer l'argent d'une équipe
 
 
 [lo_distributeur]
@@ -97,6 +107,7 @@ sous-titre:
 # note : colonne verre encadré, carter de laiton, tube électronique ; vend ou achète un objet contre des pièces ; maj+clic pour le configurer
 titre: Distributeur
 sous-titre:
+le vrai distributeur create pour vendre ou acheter des objets en automatique
 
 
 [lo_deposeur_laiton]
@@ -105,6 +116,7 @@ sous-titre:
 # note : sans forme : carter de laiton + tôle robuste + tube électronique ; accepte un prix composé de plusieurs pièces
 titre: Déposeur en laiton
 sous-titre:
+déposeur en laiton qui accepte les prix complexes avec plusieurs pièces
 
 
 [lo_point_vente]
@@ -113,6 +125,7 @@ sous-titre:
 # note : distributeur + pancarte (placard) + 2 tubes électroniques + mécanisme de précision ; vend en gros objets ou fluides par une interface de stockage portable
 titre: Point de vente
 sous-titre:
+point de vente en gros pour liquider objets ou fluides par palettes
 
 
 [lo_appareil]
@@ -121,6 +134,7 @@ sous-titre:
 # note : Exposure : levier, bouton, vitre, 6 lingots de fer
 titre: Appareil photo
 sous-titre:
+un appareil photo pour immortaliser les pires fails du serveur
 
 
 [lo_trepied]
@@ -129,6 +143,7 @@ sous-titre:
 # note : lingot de fer, 4 bâtons, 2 dalles de pierre lisse
 titre: Trépied
 sous-titre:
+le trépied en fer et pierre pour poser tes plans fixes comme un réalisateur
 
 
 [lo_pellicule]
@@ -137,6 +152,7 @@ sous-titre:
 # note : pépite et 2 lingots de fer, 2 poudres d'os, 2 poudres à canon, 2 algues séchées
 titre: Pellicule noir et blanc
 sous-titre:
+pellicule noir et blanc, va falloir doser les clichés comme a l'ancienne
 
 
 [lo_photo]
@@ -145,6 +161,7 @@ sous-titre:
 # note : la pellicule se charge dans l'appareil (geste non vérifié dans les fichiers)
 titre: Prendre des photos
 sous-titre:
+charge ta pellicule dans l'appareil et mitraille ce que tu veux
 
 
 [lo_developper]
@@ -153,6 +170,7 @@ sous-titre:
 # note : recette exposure:film_developing : pellicule noir et blanc exposée + fiole d'eau
 titre: Développer la pellicule
 sous-titre:
+une fiole d'eau avec ta pellicule exposée et c'est développé trkl
 
 
 [lo_labo]
@@ -161,6 +179,7 @@ sous-titre:
 # note : bloc exposure:lightroom : trappe en fer, torche de redstone, 4 planches ; imprime les photos depuis une pellicule développée
 titre: Agrandisseur
 sous-titre:
+l'agrandisseur pour tirer tes photos développées sur papier comme en chambre noire
 
 
 [lo_tirage]
@@ -169,6 +188,7 @@ sous-titre:
 # note : noir et blanc : papier photo (tag exposure:photo_papers) + teinture noire ; couleur : + cyan, magenta et jaune
 titre: Tirage papier
 sous-titre:
+papier photo et teinture noire pour sortir tes tirages papier
 
 
 [lo_cadre]
@@ -177,6 +197,7 @@ sous-titre:
 # note : cadre entouré de 4 bâtons et 4 planches ; version vitrée avec 4 vitres
 titre: Cadre photo
 sous-titre:
+cadre photo en bois ou vitré pour afficher tes dossiers au mur
 
 
 [lo_album]
@@ -185,6 +206,7 @@ sous-titre:
 # note : sans forme : livre vierge (writable_book) + membrane de phantom
 titre: Album photo
 sous-titre:
+livre vierge et membrane de phantom pour ranger toutes tes photos au propre
 
 
 [lo_couleur]
@@ -194,6 +216,7 @@ sous-titre:
 # note : pellicule couleur : or, lapis, poudre à canon, algues séchées (palier 1) ; le développement demande une potion étrange (awkward), donc de la verrue du Nether, puis d'autres potions de base
 titre: Photo en couleur
 sous-titre:
+pellicule couleur, demande des potions du nether au développement pour le tirage
 
 
 [lo_projecteur]
@@ -203,6 +226,7 @@ sous-titre:
 # note : œil de l'Ender entouré de 4 verres teintés et 4 redstones ; rôle non vérifié
 titre: Projecteur interplanaire
 sous-titre:
+projecteur interplanaire a l'oeil de l'ender, gadget d'exposure bien mystérieux
 
 
 [lo_fil]
@@ -212,6 +236,7 @@ sous-titre:
 # note : Simple Radio : fil = 4 lingots de cuivre en losange ; antenne = 2 barreaux de fer sur un lingot de fer
 titre: Fil de cuivre et antenne
 sous-titre:
+fil de cuivre et antenne, la base pour monter ton propre réseau radio
 
 
 [lo_modules]
@@ -223,6 +248,7 @@ sous-titre:
 # note : haut-parleur : bloc musical, fer, fil ; écoute : laine, fer, fil ; réception : antenne, 2 fils, fer, éclat d'améthyste ; émission : antenne, 2 fils, fer, perle de l'Ender
 titre: Modules radio
 sous-titre:
+les quatre modules radio pour écouter, parler, recevoir et émettre sans lag
 
 
 [lo_talkie]
@@ -231,6 +257,7 @@ sous-titre:
 # note : colonne lingot de fer, bloc de cuivre, fil de cuivre ; variante spuddie talkie avec une pomme de terre
 titre: Talkie-walkie
 sous-titre:
+le talkie-walkie pour joindre les potes de loin, version patate dispo aussi
 
 
 [lo_transceiver]
@@ -239,6 +266,7 @@ sous-titre:
 # note : antenne, fil, éclat d'améthyste, lingot de fer et les quatre modules ; passe par Simple Voice Chat
 titre: Émetteur-récepteur portatif
 sous-titre:
+émetteur-récepteur portatif sur simple voice chat, parle dans ta radio
 
 
 [lo_poste]
@@ -247,6 +275,7 @@ sous-titre:
 # note : module de réception, antenne, redstone, fer, fil, module haut-parleur
 titre: Poste de radio
 sous-titre:
+poste de radio a poser dans ta base pour capter les fréquences du serv
 
 
 [lo_micro]
@@ -256,6 +285,7 @@ sous-titre:
 # note : micro : laine, redstone, module d'écoute, fil, fer ; enceinte : module haut-parleur, 3 fer, fil, redstone
 titre: Micro et enceinte
 sous-titre:
+micro et enceinte pour lancer ta propre émission radio ou hurler en base
 
 
 [lo_forge_radio]
@@ -264,6 +294,7 @@ sous-titre:
 # note : bloc simpleradio:radiosmither : fil, 2 fer, éclat d'améthyste, 3 ardoises polies ; rôle (réglage des fréquences) non vérifié
 titre: Atelier radio
 sous-titre:
+l'atelier radio a l'améthyste pour régler ton matos radio
 
 
 [lo_emetteur]
@@ -273,6 +304,7 @@ sous-titre:
 # note : antenne, quartz du Nether, bloc de fer, fil et module d'émission (émetteur) ou de réception (récepteur)
 titre: Émetteur et récepteur fixes
 sous-titre:
+émetteur et récepteur fixes au quartz du nether pour couvrir tout le secteur
 
 
 [lo_flute]
@@ -281,6 +313,7 @@ sous-titre:
 # note : Immersive Melodies : un os et 2 bâtons en diagonale
 titre: Flûte
 sous-titre:
+un os et deux batons, c'est parti pour casser les oreilles de tout le monde
 
 
 [lo_cordes]
@@ -290,6 +323,7 @@ sous-titre:
 # note : luth : 3 planches, ficelle, bâton ; vielle : 3 bûches, ficelle, bâton
 titre: Luth et vielle
 sous-titre:
+luth et vielle pour jouer les bardes autour du feu de camp
 
 
 [lo_percussions]
@@ -300,6 +334,7 @@ sous-titre:
 # note : tambour : 3 cuirs, 2 ficelles, bûche ; triangle : 6 lingots de cuivre ; handpan : 3 lingots et 3 blocs de cuivre
 titre: Tambour, triangle et handpan
 sous-titre:
+tambour, triangle et handpan, monte le groupe de percus du serveur
 
 
 [lo_vents]
@@ -310,6 +345,7 @@ sous-titre:
 # note : trompette : 2 fer, 3 cuivre ; didgeridoo : 3 planches, lapis ; cornemuse : 3 flûtes, 5 cuirs
 titre: Trompette, didgeridoo et cornemuse
 sous-titre:
+trompette, didgeridoo et cornemuse, combo sonore fatal pour les voisins
 
 
 [lo_claviers]
@@ -319,6 +355,7 @@ sous-titre:
 # note : piano : 3 os sur 3 blocs musicaux ; basse : perle de l'Ender entre 2 blocs musicaux
 titre: Piano et basse de l'Ender
 sous-titre:
+piano et basse de l'ender pour enfin sortir des vrais sons propres
 
 
 [lo_etiquette]
@@ -327,6 +364,7 @@ sous-titre:
 # note : Etched : 4 papiers en losange ; se teint, et deux étiquettes se fusionnent en étiquette complexe
 titre: Étiquette de disque
 sous-titre:
+étiquette de disque teintable, deux ensemble font une étiquette complexe
 
 
 [lo_disque_vierge]
@@ -335,6 +373,7 @@ sous-titre:
 # note : cuire au four n'importe quel disque (tag c:music_discs)
 titre: Disque vierge
 sous-titre:
+fais cuire n'importe quel disque vanilla au four pour l'effacer
 
 
 [lo_gravure]
@@ -343,6 +382,7 @@ sous-titre:
 # note : diamant, lingot de fer, 3 planches ; grave un disque vierge + une étiquette à partir d'une adresse internet (champ « Music URL »)
 titre: Table de gravure
 sous-titre:
+pose un disque vierge, une étiquette et une URL pour graver ton son
 
 
 [lo_disque_grave]
@@ -350,6 +390,7 @@ sous-titre:
 # après : lo_gravure
 titre: Disque gravé
 sous-titre:
+ton propre disque gravé pret a tourner, balance la meilleure playlist
 
 
 [lo_boombox]
@@ -358,6 +399,7 @@ sous-titre:
 # note : jukebox, redstone, 4 lingots de cuivre ; joue un disque en le tenant en main
 titre: Boombox
 sous-titre:
+la boombox en main pour te balader avec le son a fond dans les rues
 
 
 [lo_radio_web]
@@ -367,6 +409,7 @@ sous-titre:
 # note : radio : bloc musical, cuivre, 2 fer, 2 redstone, 3 planches, lit une adresse de radio ; jukebox à albums : jukebox, coffre, répéteur, 5 redstone ; pochette d'album : étiquette entourée de 8 papiers
 titre: Radio et jukebox à albums
 sous-titre:
+radio web en flux direct et jukebox a albums pour enchainer les sons
 
 
 [lo_voix]
@@ -375,6 +418,7 @@ sous-titre:
 # note : Simple Voice Chat : aucun objet ; touches non vérifiées
 titre: Chat vocal
 sous-titre:
+vérifie tes touches de voice chat, pas d'excuse pour rester muet
 
 
 [lo_ping]
@@ -383,6 +427,7 @@ sous-titre:
 # note : Ping Wheel : aucun objet ; touche non vérifiée
 titre: Roue de ping
 sous-titre:
+ping wheel pour montrer un truc précis sans dire la-bas la-bas
 
 
 [lo_emotes]
@@ -391,6 +436,7 @@ sous-titre:
 # note : Emotecraft : aucun objet ; touche non vérifiée
 titre: Emotes
 sous-titre:
+balance des emotes en jeu pour danser ou flex devant les autres
 
 
 [lo_emoji]
@@ -399,6 +445,7 @@ sous-titre:
 # note : Emojiful : aucun objet ; syntaxe non vérifiée
 titre: Emojis dans le chat
 sous-titre:
+mets des emojis direct dans le chat pour réagir aux betises
 
 
 [lo_cosmetique]
@@ -407,6 +454,7 @@ sous-titre:
 # note : Cosmetic Armor Reworked : bouton « CosmeticArmor » dans l'inventaire ; les pièces posées là s'affichent à la place de l'armure réelle
 titre: Armure cosmétique
 sous-titre:
+mets ton armure stylée dans l'onglet cosmétique pour cacher ton stuff moche
 
 
 [lo_chapeau]
@@ -415,6 +463,7 @@ sous-titre:
 # note : Simple Hats : 4 cuirs et 2 ficelles
 titre: Le chapeau simple
 sous-titre:
+cuir et ficelle pour un chapeau simple, histoire de pas sortir tete nue
 
 
 [lo_sac_chapeaux]
@@ -423,6 +472,7 @@ sous-titre:
 # note : 4 chutes de chapeau communes ; 2 chutes communes font une chute peu commune, 2 peu communes une rare ; origine des sacs et des chutes non trouvée dans les tables de butin du mod
 titre: Sac à chapeaux
 sous-titre:
+quatre chutes communes donnent ce sac a chapeaux pour agrandir ta collection
 
 
 [lo_presentoir]
@@ -431,6 +481,7 @@ sous-titre:
 # note : une bûche sur une dalle de bois
 titre: Présentoir à chapeau
 sous-titre:
+présentoir en bois pour exposer ta collection de chapeaux chez toi
 
 
 [lo_tome]
@@ -439,4 +490,5 @@ sous-titre:
 # note : XP Tome : un livre entouré de 4 perles de l'Ender ; stocke les niveaux d'expérience (fonctionnement non vérifié)
 titre: Tome d'expérience
 sous-titre:
+stocke ton xp dans ce tome au cas ou tu passes l'arme a gauche
 

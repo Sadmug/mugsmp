@@ -18,6 +18,7 @@ sous-titre:
 # note : Prérequis hors chapitre : Create jusqu'au laiton (mécanisme de précision, fabricateurs mécaniques, tubes électroniques, feuille robuste) pour les machines du palier 3. L'atlas se fabrique à l'établi : coffre, éclat d'améthyste, carte, livre et plume. Il enregistre les filons trouvés et sert à filtrer le chercheur.
 titre: L'atlas des filons
 sous-titre:
+ton pokédex à filons, ça enregistre tes trouvailles et ça filtre ton chercheur trkl
 
 
 [fo_foret]
@@ -26,6 +27,7 @@ sous-titre:
 # note : Établi : 1 bloc de fer + 4 lingots de fer. C'est l'objet à placer dans la machine de forage ou l'extracteur (pas un outil à main).
 titre: Le foret en fer
 sous-titre:
+le foret de base en fer pour la machine, pas pour creuser à la main papich
 
 
 [fo_foret_diamant]
@@ -34,6 +36,7 @@ sous-titre:
 # note : Établi : foret en fer + 1 bloc de diamant + 4 diamants.
 titre: Le foret en diamant
 sous-titre:
+upgrade en diamant pour la foreuse, on commence à causer
 
 
 [fo_foret_netherite]
@@ -42,6 +45,7 @@ sous-titre:
 # note : Table de forgeron : modèle d'amélioration en netherite + foret en diamant + lingot de netherite. Seul foret accepté par les filons de diamant durci et de netherite.
 titre: Le foret en netherite
 sous-titre:
+le boss final des forets, obligatoire pour le diamant durci et la netherite
 
 
 [fo_chercheur]
@@ -50,6 +54,7 @@ sous-titre:
 # note : Établi : œil de l'Ender, éclat d'améthyste, minerai de redstone (le bloc de minerai, tag c:ores/redstone) et 2 bâtons. L'œil de l'Ender demande de la poudre de blaze, d'où le palier 2. Clic droit : indique « Found in Chunk », « Found nearby » ou des traces, avec une distance approximative. Un délai de recharge existe entre deux usages.
 titre: Le chercheur de filon
 sous-titre:
+clic droit pour scanner le chunk, c'est un détecteur de métaux version crackée
 
 
 [fo_filon]
@@ -58,6 +63,7 @@ sous-titre:
 # note : Les filons sont invisibles : ce sont des propriétés de tronçon (chunk), pas des blocs. Le chercheur affiche le tronçon exact quand on est dessus. Les filons sont finis par défaut, sauf l'eau.
 titre: Repérer un filon
 sous-titre:
+les filons sont invisibles dans les chunks, fie-toi au chercheur et tout s'épuise sauf l'eau
 
 
 [fo_sonde]
@@ -66,6 +72,7 @@ sous-titre:
 # note : Fabrication mécanique (3x3) : 3 plaques de laiton, tube électronique, mécanisme de précision, carter en laiton, 2 feuilles robustes, foreuse mécanique. Verrouillée au palier 3.
 titre: La foreuse d'échantillon
 sous-titre:
+la sonde pour analyser un filon avant de sortir la grosse artillerie, palier 3 requis
 
 
 [fo_reservoir]
@@ -74,6 +81,7 @@ sous-titre:
 # note : La foreuse d'échantillon exige un réservoir dorsal en cuivre posé au-dessus d'elle et rempli d'air (messages « Missing Copper Backtank on top », « low on air »).
 titre: Le réservoir dorsal d'air
 sous-titre:
+pose le backtank rempli d'air juste au-dessus de la sonde sinon elle fait la grève
 
 
 [fo_echantillon]
@@ -82,6 +90,7 @@ sous-titre:
 # note : Poser la foreuse sur le tronçon du filon, cliquer pour lancer, attendre la fin, puis cliquer avec l'atlas : le filon (type, position, taille) est ajouté à l'atlas. On peut aussi cliquer avec l'atlas sur une machine de forage déjà en marche.
 titre: Prélever un échantillon
 sous-titre:
+pose la sonde, attends la fin du scan et clic avec l'atlas pour noter le filon
 
 
 [fo_machine]
@@ -90,6 +99,7 @@ sous-titre:
 # note : Fabrication mécanique (5x5) : 4 blocs de laiton, 12 plaques de laiton, carter en laiton, carter en cuivre, 2 tubes électroniques, 2 mécanismes de précision, bec verseur, foreuse mécanique, tunnel en laiton, 3 feuilles robustes. Multibloc à poser sur sol plein dans le tronçon du filon ; il lui faut un foret, de la force de rotation (256 à 2048 de stress selon le filon) et parfois un fluide de forage.
 titre: La machine de forage
 sous-titre:
+le monstre en 5x5 qui pompe le sous-sol, prévois du stress et un foret dedans
 
 
 [fo_extracteur]
@@ -98,6 +108,7 @@ sous-titre:
 # note : Fabrication mécanique (5x5) : comme la machine de forage, avec une pompe mécanique et une poulie à tuyau à la place du bec verseur et du tunnel. Lui aussi demande un foret.
 titre: L'extracteur de fluides
 sous-titre:
+même délire que la foreuse mais pour pomper les fluides, oublie pas son foret
 
 
 [fo_eau]
@@ -106,6 +117,7 @@ sous-titre:
 # note : Seul filon de fluide du mod : l'eau, dans l'Overworld, jamais épuisé (finite: never). 500 mB par cycle de 20 ticks, 256 de stress.
 titre: Le puits d'eau
 sous-titre:
+puits d'eau infini dans l'overworld, ça tourne à 256 de stress trkl
 
 
 [fo_charbon]
@@ -114,6 +126,7 @@ sous-titre:
 # note : Overworld. Donne du charbon, 200 ticks par cycle, 256 de stress, tout foret.
 titre: Filon de charbon
 sous-titre:
+filon de charbon en automatique, de quoi alimenter tes fours jusqu'à la retraite
 
 
 [fo_fer]
@@ -122,6 +135,7 @@ sous-titre:
 # note : Overworld. Fer brut, 600 ticks par cycle, 256 de stress, tout foret.
 titre: Filon de fer
 sous-titre:
+du fer brut à la chaîne, plus besoin d'aller pleurer dans les grottes
 
 
 [fo_cuivre]
@@ -130,6 +144,7 @@ sous-titre:
 # note : Overworld. Cuivre brut, 600 ticks, 256 de stress.
 titre: Filon de cuivre
 sous-titre:
+du cuivre à la pelle pour tous tes tuyaux et bobines, les électriciens sont refaits
 
 
 [fo_zinc]
@@ -138,6 +153,7 @@ sous-titre:
 # note : Overworld. Zinc brut de Create, 600 ticks, 256 de stress.
 titre: Filon de zinc
 sous-titre:
+le zinc de create direct du sol, parfait pour spam le laiton
 
 
 [fo_or]
@@ -146,6 +162,7 @@ sous-titre:
 # note : Overworld, plus rare que fer et cuivre. Or brut, 600 ticks, 192 de stress.
 titre: Filon d'or
 sous-titre:
+filon d'or plus rare que le fer, mais une fois posé c'est la street qui régale
 
 
 [fo_lapis]
@@ -154,6 +171,7 @@ sous-titre:
 # note : Overworld. Lapis-lazuli, 400 ticks, 256 de stress.
 titre: Filon de lapis
 sous-titre:
+du lapis gratuit pour tes enchants, la table d'enchantement va enfin bosser
 
 
 [fo_redstone]
@@ -162,6 +180,7 @@ sous-titre:
 # note : Overworld. Donne de la redstone brute (objet du mod) : meule = 3 redstone, roues de broyage = 4. 600 ticks, 256 de stress.
 titre: Filon de redstone
 sous-titre:
+de la redstone brute à passer à la meule ou aux roues de broyage pour multiplier
 
 
 [fo_diamant]
@@ -170,6 +189,7 @@ sous-titre:
 # note : Overworld, rare. Donne du diamant brut, à passer à la scie mécanique pour obtenir un diamant. 1200 ticks, 512 de stress.
 titre: Filon de diamant
 sous-titre:
+filon rare, passe le diamant brut à la scie mécanique pour le tailler propre
 
 
 [fo_emeraude]
@@ -178,6 +198,7 @@ sous-titre:
 # note : Overworld, rare. Émeraude brute, à passer à la scie mécanique. 1200 ticks, 512 de stress.
 titre: Filon d'émeraude
 sous-titre:
+émeraude brute à couper à la scie, les villageois vont croire au braquage
 
 
 [fo_quartz]
@@ -186,6 +207,7 @@ sous-titre:
 # note : Nether. Quartz, 1200 ticks, 512 de stress.
 titre: Filon de quartz
 sous-titre:
+filon du nether pour farmer le quartz sans te faire snipe par un ghast
 
 
 [fo_glowstone]
@@ -194,6 +216,7 @@ sous-titre:
 # note : Nether. Poudre de glowstone, 1200 ticks, 256 de stress.
 titre: Filon de glowstone
 sous-titre:
+poudre de glowstone en continu depuis le nether, fini de grimper au plafond
 
 
 [fo_or_nether]
@@ -202,6 +225,7 @@ sous-titre:
 # note : Nether. 3 pépites d'or par cycle (+1 une fois sur deux), 400 ticks, 192 de stress.
 titre: Filon d'or du Nether
 sous-titre:
+des pépites d'or du nether à la chaîne, petit débit mais ça tourne tout seul
 
 
 [fo_diamant_durci]
@@ -210,6 +234,7 @@ sous-titre:
 # note : Overworld, très rare. Foret en netherite obligatoire et 500 mB de lave par cycle comme fluide de forage. Diamant brut + 10 % de diamant taillé, 400 ticks, 1024 de stress.
 titre: Filon de diamant durci
 sous-titre:
+très rare, foret netherite et 500 mb de lave obligatoires sinon ça bouge pas
 
 
 [fo_netherite]
@@ -218,4 +243,5 @@ sous-titre:
 # note : Nether, très rare. Foret en netherite, 1000 mB de lave par cycle, 4000 ticks, 2048 de stress. 20 % de débris antiques par cycle, sinon pépites d'or, netherrack, bloc de magma.
 titre: Filon de netherite
 sous-titre:
+le saint graal du nether, 2048 de stress et de la lave pour 20 pourcent de débris
 

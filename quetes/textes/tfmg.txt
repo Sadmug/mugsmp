@@ -18,6 +18,7 @@ sous-titre:
 # note : Prérequis hors chapitre : Create (presse, bassin, mixeur, bec verseur, tuyaux et pompes, puis brûleur à blaze, roues de broyage, déployeur, fabricateurs mécaniques). Le bloc d'argile réfractaire se trouve dans des veines stratifiées souterraines de l'Overworld (Y -30 à 70), avec lignite, bauxite et galène ; cassé, il donne des boules. AUCUNE étape de l'acier ne demande de laiton, mais la fonte exige un bassin chauffé (brûleur à blaze) : tout ce qui suit la fonte est donc au palier 2. Avant : seulement ressources, briques et minerais.
 titre: L'argile réfractaire
 sous-titre:
+creuse dans les veines stratifiées sous terre pour choper cette argile qui résiste au feu
 
 
 [tf_brique]
@@ -26,6 +27,7 @@ sous-titre:
 # note : Cuisson au four d'une boule d'argile réfractaire.
 titre: La brique réfractaire
 sous-titre:
+passe tes boules d'argile au four pour sortir tes premières briques réfractaires
 
 
 [tf_briques]
@@ -34,6 +36,7 @@ sous-titre:
 # note : Établi : 4 briques en carré = 1 bloc. Matériau du haut fourneau, de sa sortie, de ses trappes et du poêle à vent chaud : en prévoir plusieurs piles.
 titre: Les briques réfractaires
 sous-titre:
+quatre briques en carré pour faire des blocs, prévois-en plusieurs stacks pour le haut fourneau
 
 
 [tf_lignite]
@@ -43,6 +46,7 @@ sous-titre:
 # note : Bloc des mêmes veines stratifiées. Aux roues de broyage (palier 2) : 75 % + 20 % de chance de charbon.
 titre: Le lignite
 sous-titre:
+un charbon brun souterrain à broyer plus tard aux roues pour sortir du vrai charbon
 
 
 [tf_fil_cuivre]
@@ -51,6 +55,7 @@ sous-titre:
 # note : Tailleur de pierre : 1 lingot de cuivre = 2 fils. Sert plus tard aux bobines, câbles et composants.
 titre: Le fil de cuivre
 sous-titre:
+passe du cuivre au tailleur de pierre pour tirer des fils, ça servira partout en élec
 
 
 [tf_plomb]
@@ -59,6 +64,7 @@ sous-titre:
 # note : Minerai de plomb dans tout l'Overworld, Y -15 à 80 ; plomb brut à cuire. La galène (veines stratifiées) broyée donne aussi du plomb concassé.
 titre: Le plomb
 sous-titre:
+du plomb bien lourd à fondre, évite de le lécher même si t'es curieux
 
 
 [tf_tole_plomb]
@@ -67,6 +73,7 @@ sous-titre:
 # note : Presse mécanique sur un lingot de plomb. Entre dans le mécanisme en acier, les porte-électrodes, l'accumulateur.
 titre: La tôle de plomb
 sous-titre:
+aplatis ton plomb sous la presse pour préparer tes futures batteries et mécanismes
 
 
 [tf_nickel]
@@ -75,6 +82,7 @@ sous-titre:
 # note : Minerai de nickel dans l'Overworld, Y -63 à 20 ; nickel brut à cuire.
 titre: Le nickel
 sous-titre:
+creuse profond pour trouver ce nickel, indispensable pour tes alliages et cuves
 
 
 [tf_tole_nickel]
@@ -83,6 +91,7 @@ sous-titre:
 # note : Presse mécanique sur un lingot de nickel. Entre dans le mécanisme en acier, la cuve chimique, le transformateur.
 titre: La tôle de nickel
 sous-titre:
+quelques plaques de nickel sous la presse, les recettes sérieuses approchent
 
 
 [tf_lithium]
@@ -92,6 +101,7 @@ sous-titre:
 # note : Minerai de lithium profond, Y -63 à -5, petits filons ; lithium brut à cuire. Sert aux torches et charges de lithium et à une variante de l'accumulateur.
 titre: Le lithium
 sous-titre:
+rare tout au fond des grottes, garde-le au sec pour les accus et armes plus tard
 
 
 [tf_fonte]
@@ -100,6 +110,7 @@ sous-titre:
 # note : Compactage (presse sur bassin) CHAUFFÉ par un brûleur à blaze : 1 lingot de fer + 1 charbon = 1 lingot de fonte. C'est le brûleur qui impose le palier 2.
 titre: La fonte
 sous-titre:
+fer plus charbon pressés à chaud sur un brûleur à blaze, bienvenue dans la métallurgie
 
 
 [tf_tole_fonte]
@@ -108,6 +119,7 @@ sous-titre:
 # note : Presse mécanique sur un lingot de fonte.
 titre: La tôle de fonte
 sous-titre:
+passe ta fonte sous la presse pour obtenir des tôles bien costaudes
 
 
 [tf_tuyau_fonte]
@@ -116,6 +128,7 @@ sous-titre:
 # note : Établi : tôle, lingot, tôle de fonte = 4 tuyaux. Fonctionnent comme les tuyaux de Create ; pompe = tuyau + roue dentée. Le tournevis verrouille un tuyau pour qu'il ne se raccorde pas au voisin.
 titre: Les tuyaux de fonte
 sous-titre:
+la plomberie en fonte de tfmg, verrouille les raccords au tournevis si ça se touche
 
 
 [tf_reservoir_fonte]
@@ -124,6 +137,7 @@ sous-titre:
 # note : Établi : tôle de fonte, tonneau, tôle de fonte. Ingrédient du poêle à vent chaud et de la trappe de haut fourneau.
 titre: Le réservoir de fonte
 sous-titre:
+des cuves en fonte obligatoires pour monter ton poêle à vent chaud
 
 
 [tf_four_coke]
@@ -132,6 +146,7 @@ sous-titre:
 # note : Établi : 4 lingots de fonte autour d'un bloc de fer industriel (tailleur de pierre : 1 lingot de fer = 2 blocs) = 2 blocs de four. Verrouillé au palier 2. Multibloc : le ponder en montre 27 blocs pour 3 goulottes ; la taille minimale exacte n'a pas été vérifiée. Très lent : on en aligne plusieurs. Le charbon entre par n'importe quel côté.
 titre: Le four à coke
 sous-titre:
+monte ce multibloc bien lent pour cuire ton charbon, hésite pas à en aligner plusieurs
 
 
 [tf_coke]
@@ -140,6 +155,7 @@ sous-titre:
 # note : 1 charbon = 1 coke + 1 mB de créosote + 30 mB de dioxyde de carbone. Le coke tombe du four ; le CO2 sort par le haut. Des bûches donnent du charbon de bois et 2 mB de créosote.
 titre: Le coke
 sous-titre:
+du charbon purifié qui brûle beaucoup plus fort, avec de la créosote en bonus
 
 
 [tf_creosote]
@@ -148,6 +164,7 @@ sous-titre:
 # note : Sous-produit du four à coke, à extraire par tuyau. Combustible du poêle à vent chaud (avec le gaz de haut fourneau).
 titre: La créosote
 sous-titre:
+récupère ce liquide noir par tuyau en bas du four à coke, ça nourrit le poêle
 
 
 [tf_planches]
@@ -156,6 +173,7 @@ sous-titre:
 # note : Bec verseur : planches + 250 mB de créosote. Base du carter en acier et, au tailleur de pierre, des bobines vides.
 titre: Les planches durcies
 sous-titre:
+arrose des planches avec de la créosote au bec verseur pour du bois traité bien solide
 
 
 [tf_poudre_coke]
@@ -164,6 +182,7 @@ sous-titre:
 # note : Roues de broyage sur du coke. C'est le seul combustible du haut fourneau (tag tfmg:blast_furnace_fuel).
 titre: La poudre de coke
 sous-titre:
+passe ton coke entre les roues de broyage, c'est le seul carburant du haut fourneau
 
 
 [tf_fondant]
@@ -172,6 +191,7 @@ sous-titre:
 # note : Roues de broyage sur du calcaire de Create (create:limestone) = sable calcaire. Seul fondant accepté par le haut fourneau (tag tfmg:flux).
 titre: Le fondant
 sous-titre:
+broie du calcaire de create pour obtenir le fondant qui purifie ton fer en acier
 
 
 [tf_ciment]
@@ -180,6 +200,7 @@ sous-titre:
 # note : Mixeur : boule d'argile + sable calcaire = 4 ciments.
 titre: Le ciment
 sous-titre:
+argile et sable calcaire au mixeur, la base pour couler du vrai béton
 
 
 [tf_melange_beton]
@@ -188,6 +209,7 @@ sous-titre:
 # note : Mixeur : sable + ciment + gravier = 16 (32 en remplaçant le sable par du laitier).
 titre: Le mélange à béton
 sous-titre:
+ajoute sable et gravier à ton ciment, ou du laitier pour doubler la tournée
 
 
 [tf_beton]
@@ -196,6 +218,7 @@ sous-titre:
 # note : Mixeur : mélange à béton + 250 mB d'eau = 1000 mB de béton liquide. 144 mB dans un bassin de coulée = 1 parpaing. La façon dont le béton liquide durcit en blocs (et le rôle du tuyau à béton et des armatures) n'a pas été vérifiée dans les fichiers.
 titre: Le béton liquide
 sous-titre:
+touille avec de l'eau et coule dans un bassin de coulée pour mouler tes parpaings
 
 
 [tf_poele]
@@ -204,6 +227,7 @@ sous-titre:
 # note : Établi : 2 tuyaux de fonte, 2 réservoirs de fonte, 2 blocs de briques réfractaires = 2 poêles. Verrouillé au palier 2. Multibloc : 3 blocs empilés au minimum (ou 3x2). On y pompe de l'air et un combustible (créosote ou gaz de haut fourneau) ; il rend de l'air chaud et du CO2.
 titre: Le poêle à vent chaud
 sous-titre:
+empile ces poêles et brûle ta créosote dedans pour souffler de l'air brûlant au fourneau
 
 
 [tf_prise_air]
@@ -212,6 +236,7 @@ sous-titre:
 # note : Établi : arbre, hélice, tuyau de fonte, 2 roues dentées, bloc de fer industriel, barreaux d'andésite = 3. Fournit l'air à pomper vers le poêle (et plus tard vers les moteurs).
 titre: La prise d'air
 sous-titre:
+pompe de l'air frais avec cette entrée pour alimenter ton poêle et tes futurs moteurs
 
 
 [tf_sortie]
@@ -220,6 +245,7 @@ sous-titre:
 # note : Établi : 4 blocs de briques réfractaires, 4 tuyaux de fonte, 1 bloc de fonte au centre. Verrouillée au palier 2. C'est la pièce maîtresse, à la base du fourneau.
 titre: La sortie du haut fourneau
 sous-titre:
+la pièce centrale tout en bas de ton haut fourneau d'où coule l'acier en fusion
 
 
 [tf_trappe]
@@ -228,6 +254,7 @@ sous-titre:
 # note : Établi : 4 blocs de briques réfractaires, 2 tôles de fonte, 2 tuyaux de fonte, 1 réservoir de fonte. Une trappe dans la paroi reçoit l'air chaud ; une autre sur l'ouverture du sommet récupère le gaz de haut fourneau.
 titre: Les trappes du haut fourneau
 sous-titre:
+une trappe sur le côté pour injecter l'air chaud et une autre pour récupérer les gaz
 
 
 [tf_renfort]
@@ -236,6 +263,7 @@ sous-titre:
 # note : Établi : 6 blocs de briques réfractaires = 6 renforts. Le fourneau ne marche pas sans renforts. Les renforts de haut fourneau en acier (plus tard) l'accélèrent.
 titre: Les renforts
 sous-titre:
+sans ces renforts autour de la cheminée, ton haut fourneau refuse carrément de démarrer
 
 
 [tf_haut_fourneau]
@@ -244,6 +272,7 @@ sous-titre:
 # note : Cylindre de briques réfractaires autour de la sortie, une trappe dans la paroi pour l'air chaud, renforts autour, tout se charge par le trou du sommet. Charge : fer brut ou fer concassé + sable calcaire, avec de la poudre de coke comme combustible et de l'air chaud. Les lunettes d'ingénieur affichent hauteur, combustible et temps restant.
 titre: Le haut fourneau
 sous-titre:
+monte la tour, charge fer, fondant et poudre de coke par en haut et mate aux lunettes
 
 
 [tf_bassin_coulee]
@@ -252,6 +281,7 @@ sous-titre:
 # note : Établi : 3 briques réfractaires (l'objet, pas le bloc), 5 lingots de fonte, 1 tuyau de fonte. Reçoit l'acier en fusion par tuyau et moule des lingots ; sa réserve interne est petite, il faut le vider.
 titre: Le bassin de coulée
 sous-titre:
+branche un tuyau depuis la sortie du haut fourneau et laisse refroidir tes lingots ici
 
 
 [tf_acier]
@@ -260,6 +290,7 @@ sous-titre:
 # note : 1 fer concassé + 1 fondant = 144 mB d'acier en fusion + 144 mB de laitier + gaz (le fer brut donne le double) ; 144 mB d'acier dans le bassin de coulée = 1 lingot. ATTENTION : Big Cannons a une recette au mixeur chauffé (2 fers + 1 charbon = 2 aciers) sous le même tag ; avec Almost Unified elle donne probablement l'acier de TFMG et contourne le fourneau. À vérifier en jeu.
 titre: L'acier
 sous-titre:
+enfin du vrai acier sorti du haut fourneau, la seconde révolution industrielle commence
 
 
 [tf_laitier]
@@ -269,6 +300,7 @@ sous-titre:
 # note : 20 mB de laitier en fusion dans un bassin de coulée = 1 bloc. Broyé, il remplace le sable dans le béton et l'asphalte (rendement doublé) ; taillé, il donne des briques de laitier.
 titre: Le laitier
 sous-titre:
+le résidu du fourneau qui se moule en blocs et double ton béton une fois broyé
 
 
 [tf_outils]
@@ -279,6 +311,7 @@ sous-titre:
 # note : Recettes d'outils habituelles avec des lingots d'acier : pioche, hache, pelle, houe, épée. Il existe aussi des outils en plomb et en aluminium.
 titre: Les outils en acier
 sous-titre:
+pioche et épée en acier pour casser plus vite en attendant le diamant
 
 
 [tf_moteur_simple]
@@ -287,6 +320,7 @@ sous-titre:
 # note : Fabrication mécanique : 5 lingots de fonte, 5 plaques lourdes, 1 mécanisme de précision. Premier moteur à combustion : il brûle diesel, kérosène, naphta ou gaz de haut fourneau, avec de l'air en entrée et un échappement pour le CO2 ; l'arbre se fixe comme sur un moteur à vapeur.
 titre: Le gros moteur simple
 sous-titre:
+ton premier gros moteur à combustion, branche-lui carburant, air et échappement
 
 
 [tf_echappement]
@@ -295,6 +329,7 @@ sous-titre:
 # note : Établi : 4 barreaux de fer, 3 tuyaux de fonte, 2 lingots de fonte. Évacue le dioxyde de carbone des moteurs.
 titre: L'échappement
 sous-titre:
+évacue les gaz d'échappement de tes moteurs sinon ça s'étouffe et ça pollue la salle
 
 
 [tf_plaque]
@@ -303,6 +338,7 @@ sous-titre:
 # note : Assemblage séquencé : 1 lingot d'acier, 3 passages à la presse. C'est la « plaque d'acier » de toutes les recettes (tag c:plates/steel).
 titre: La plaque lourde
 sous-titre:
+passe un lingot d'acier trois fois sous la presse pour obtenir une plaque bien épaisse
 
 
 [tf_engrenage]
@@ -312,6 +348,7 @@ sous-titre:
 # note : Établi : lingot d'acier + arbre = 4 roues ; 2 lingots + arbre = 2 grandes roues.
 titre: Les roues dentées en acier
 sous-titre:
+des engrenages en acier solide pour les mécanismes qui rigolent plus
 
 
 [tf_decoupe]
@@ -322,6 +359,7 @@ sous-titre:
 # note : Tailleur de pierre, 1 lingot d'acier = 4 fers à béton, ou 4 vis, ou 8 tuyaux industriels, ou 4 barreaux, ou 2 échafaudages.
 titre: Fers à béton, vis et gros tuyaux
 sous-titre:
+passe tes lingots d'acier au tailleur de pierre pour sortir vis, tiges et gros tuyaux
 
 
 [tf_tournevis]
@@ -330,6 +368,7 @@ sous-titre:
 # note : Établi, en diagonale : fer à béton + lingot de laiton (ou d'aluminium). Verrouille les tuyaux et sert de dernière étape à plusieurs assemblages séquencés.
 titre: Le tournevis
 sous-titre:
+ton meilleur pote pour bloquer les tuyaux et finir les assemblages séquencés d'acier
 
 
 [tf_tuyau_acier]
@@ -339,6 +378,7 @@ sous-titre:
 # note : Tuyaux : plaque lourde, lingot d'acier, plaque lourde = 4. Réservoirs : plaque lourde, tonneau, plaque lourde = 2. Les réservoirs d'acier forment la tour de distillation.
 titre: Tuyaux et réservoirs d'acier
 sous-titre:
+tuyaux et cuves en acier, empile les réservoirs bien haut pour ta tour de distillation
 
 
 [tf_bombe]
@@ -348,6 +388,7 @@ sous-titre:
 # note : Établi : tuyau d'acier + TNT = 2.
 titre: La bombe artisanale
 sous-titre:
+un tuyau d'acier rempli de tnt, utilise pas ça dans ta propre base par pitié
 
 
 [tf_carter]
@@ -356,6 +397,7 @@ sous-titre:
 # note : Clic droit avec un lingot d'acier sur des planches durcies (créosote).
 titre: Le carter en acier
 sous-titre:
+colle un lingot d'acier sur tes planches traitées à la créosote pour faire des carters
 
 
 [tf_carter_lourd]
@@ -364,6 +406,7 @@ sous-titre:
 # note : Clic droit avec une plaque lourde sur un carter en acier. Base de presque toutes les machines qui suivent. Avec une tôle d'aluminium à la place : carter industriel en aluminium.
 titre: Le carter de machinerie lourde
 sous-titre:
+plaque lourde sur carter en acier, c'est la coque de presque toutes les grosses machines
 
 
 [tf_mecanisme]
@@ -372,6 +415,7 @@ sous-titre:
 # note : Assemblage séquencé sur une plaque lourde, 2 tours, au déployeur : roue dentée en acier, tôle de nickel, grande roue dentée en acier, tôle de plomb, vis, tournevis. Peut rater (rend alors une boussole ou un lingot).
 titre: Le mécanisme en acier
 sous-titre:
+l'assemblage séquencé en acier fini au tournevis, espère juste qu'il rate pas
 
 
 [tf_canon_patate]
@@ -381,6 +425,7 @@ sous-titre:
 # note : Fabrication mécanique : 4 tuyaux d'acier, 2 mécanismes en acier, 2 lingots de fonte, 1 lingot d'acier. Tire 4 projectiles à la fois ; se recharge en air avec un réservoir dorsal.
 titre: Le quadruple canon à patates
 sous-titre:
+quatre patates à la fois dans la tronche, se recharge à l'air avec le réservoir dorsal
 
 
 [tf_scanner]
@@ -389,6 +434,7 @@ sous-titre:
 # note : Établi : 6 tubes électroniques, 2 mécanismes en acier, 1 carter de machinerie lourde. Sa grille 5x5 montre les tronçons voisins ; ceux qui contiennent un gisement s'allument. Les gisements sont des blocs posés au niveau de la bedrock (Y -64).
 titre: Le scanner de surface
 sous-titre:
+pose-le dehors et matte sa grille 5x5 pour repérer les poches de pétrole à la bedrock
 
 
 [tf_pompe_base]
@@ -397,6 +443,7 @@ sous-titre:
 # note : Établi : 2 ficelles, réservoir d'acier, 2 mécanismes en acier, carter lourd, 2 tuyaux d'acier, tuyau industriel. D'abord relier le gisement à la surface par une colonne de tuyaux industriels, puis poser la base dessus.
 titre: La base du chevalet
 sous-titre:
+creuse jusqu'au gisement, monte une colonne de tuyaux industriels et pose la base dessus
 
 
 [tf_pompe_marteau]
@@ -408,6 +455,7 @@ sous-titre:
 # note : Support : 2 fers à béton, 3 lingots d'acier, 2 treillis d'acier. Segments : tailleur de pierre, bloc d'acier = 2. Raccord : segment + 2 fers à béton. Tête : plaque lourde + bloc d'acier. Support derrière la base, raccord et tête au-dessus de la manivelle et de la base, segments entre eux, le tout collé à la colle forte. Il existe une version large des mêmes pièces.
 titre: Le balancier
 sous-titre:
+assemble et colle le grand balancier au-dessus de la base et de la manivelle
 
 
 [tf_pompe_manivelle]
@@ -417,6 +465,7 @@ sous-titre:
 # note : Manivelle : 2 ficelles, 2 plaques lourdes, mécanisme en acier, 2 fers à béton, carter lourd. Entrée de machine : arbre, carter lourd, mécanisme en acier ; c'est par elle qu'arrive la rotation, manivelle posée au-dessus.
 titre: La manivelle et l'entrée de force
 sous-titre:
+mets l'entrée de force en dessous et la manivelle dessus pour faire pomper le chevalet
 
 
 [tf_petrole]
@@ -425,6 +474,7 @@ sous-titre:
 # note : Le chevalet assemblé et entraîné remonte le brut dans la base, d'où on le pompe.
 titre: Le pétrole brut
 sous-titre:
+allume la machine et pompe l'or noir qui remonte dans la base, mtn ça devient sérieux
 
 
 [tf_distill_ctrl]
@@ -433,6 +483,7 @@ sous-titre:
 # note : Établi : 2 tôles de plomb, tuyau industriel, 2 tubes électroniques, boussole, 2 mécanismes en acier, carter lourd. La tour est une colonne de réservoirs d'acier ; le contrôleur se pose contre sa base et reçoit le brut.
 titre: Le contrôleur de distillation
 sous-titre:
+le cerveau collé en bas de ta colonne de réservoirs en acier pour avaler le brut
 
 
 [tf_distill_sortie]
@@ -441,6 +492,7 @@ sous-titre:
 # note : Établi : 4 tuyaux d'acier, 4 réservoirs d'acier, 1 carter lourd. Jusqu'à 6 sorties empilées, séparées par des tuyaux industriels : une par produit. Chaque sortie peut arrêter la tour ou jeter l'excédent quand son réservoir est plein.
 titre: Les sorties de distillation
 sous-titre:
+empile jusqu'à six sorties séparées par des tuyaux industriels pour trier les carburants
 
 
 [tf_foyer]
@@ -449,6 +501,7 @@ sous-titre:
 # note : Établi : 4 blocs de briques réfractaires, réservoir d'acier, 4 tuyaux de laiton. Chauffe la machine posée dessus comme un brûleur à blaze, en brûlant GPL, butane, propane, diesel, naphta ou kérosène. La tour se chauffe par-dessous (le ponder utilise des brûleurs à blaze).
 titre: Le foyer
 sous-titre:
+un foyer liquide à poser sous la tour qui carbure au diesel, gaz ou kérosène
 
 
 [tf_distillation]
@@ -460,6 +513,7 @@ sous-titre:
 # note : 340 mB de brut = 120 fioul lourd, 60 diesel, 30 kérosène, 10 naphta, 60 essence, 60 GPL. Avec moins de sorties la recette change (2 sorties : fioul lourd, diesel et un peu d'essence). Le cadran de la tour indique sa puissance de chauffe.
 titre: La distillation
 sous-titre:
+chauffe fort la colonne pour séparer fioul lourd, diesel, kérosène et essence d'un coup
 
 
 [tf_lubrifiant]
@@ -468,6 +522,7 @@ sous-titre:
 # note : Redistiller le fioul lourd : 200 mB = 100 fioul lourd, 25 à 50 d'huile, 50 diesel, selon le nombre de sorties.
 titre: L'huile de lubrification
 sous-titre:
+repasse le fioul lourd en distillation pour en tirer de l'huile de lubrification
 
 
 [tf_burette]
@@ -476,6 +531,7 @@ sous-titre:
 # note : Établi : 2 pépites d'acier + 5 plaques de laiton. Se remplit d'huile de lubrification et graisse les moteurs.
 titre: La burette d'huile
 sous-titre:
+remplis cette burette d'huile pour graisser tes moteurs et pas les laisser gripper
 
 
 [tf_torchere]
@@ -485,6 +541,7 @@ sous-titre:
 # note : Établi : 2 briquets à silex, 2 barreaux de fer, 3 tuyaux de fonte, 2 lingots d'acier. Détruit ce qu'on y pompe : sert à brûler les produits en trop.
 titre: La torchère
 sous-titre:
+brûle tes surplus de gaz ou de liquides qui bouchent ta tour, façon raffinerie de nuit
 
 
 [tf_bitume]
@@ -493,6 +550,7 @@ sous-titre:
 # note : Compactage chauffé de 1000 mB de fioul lourd.
 titre: Le bitume
 sous-titre:
+compresse du fioul lourd à chaud pour sortir du bitume bien collant
 
 
 [tf_asphalte]
@@ -502,6 +560,7 @@ sous-titre:
 # note : Mixeur : sable + bitume + gravier = 16 mélanges (32 avec du laitier). Mélange + 250 mB d'eau = asphalte liquide. Le durcissement en blocs n'a pas été vérifié dans les fichiers.
 titre: L'asphalte
 sous-titre:
+mélange sable, gravier et bitume avec un peu d'eau pour tracer de vraies autoroutes
 
 
 [tf_cuve]
@@ -510,6 +569,7 @@ sous-titre:
 # note : Établi : 6 plaques lourdes, 2 tôles de nickel, 1 réservoir d'acier = 2 cuves. Machine à accessoires : mélangeur, centrifugeuse, électrodes. Certaines recettes demandent de la chauffer par-dessous.
 titre: La cuve chimique
 sous-titre:
+la grosse cuve modulable pour toute ta chimie, à équiper selon la recette
 
 
 [tf_melangeur]
@@ -519,6 +579,7 @@ sous-titre:
 # note : Mélangeur : 4 vis, arbre, 2 mécanismes en acier, carter lourd, grande roue dentée en acier. Pale : 2 arbres, 2 plaques lourdes, hélice. Posé sur la cuve, pale insérée : la cuve devient un mixeur. Avec une centrifugeuse (lingots et barreaux d'aluminium) à la place de la pale : séparation de l'air en néon.
 titre: Le mélangeur industriel
 sous-titre:
+visse ce mixeur industriel et sa pale sur ta cuve pour brasser des réactions chimiques
 
 
 [tf_electrodes]
@@ -528,6 +589,7 @@ sous-titre:
 # note : Porte-électrode : 4 lingots d'acier, 2 tôles de plomb, 2 fils de cuivre, carter lourd. Électrodes au tailleur de pierre : bloc de cuivre, bloc de zinc, ou bloc de coke (graphite). Deux porte-électrodes sur la cuve = électrolyseur. Le ponder les montre reliés à des câbles : ils demandent très probablement du courant (NON vérifié). Le générateur ne contient pas d'aluminium et peut se construire avant ; c'est pourquoi la branche électricité ne dépend que de la cuve.
 titre: Les électrodes
 sous-titre:
+colle deux porte-électrodes et du cuivre sur ta cuve pour balancer du courant dedans
 
 
 [tf_bauxite]
@@ -536,6 +598,7 @@ sous-titre:
 # note : La bauxite est une roche des veines stratifiées de l'Overworld. Roues de broyage : 75 % de chance de 2 poudres + 20 % d'une de plus.
 titre: La bauxite
 sous-titre:
+broie la bauxite des veines stratifiées en poudre pour préparer l'électrolyse
 
 
 [tf_aluminium]
@@ -544,6 +607,7 @@ sous-titre:
 # note : Cuve chauffée avec 2 électrodes : 4 poudres de bauxite = 1 lingot (+ des pépites par chance) et 500 mB de CO2.
 titre: L'aluminium
 sous-titre:
+passe ta poudre de bauxite à la cuve électrolytique chauffée pour sortir de l'alu
 
 
 [tf_thermite]
@@ -553,6 +617,7 @@ sous-titre:
 # note : Mixeur : 2 crimsites + 2 lingots d'aluminium = poudre de thermite. Établi : 4 poudres autour d'un lingot d'aluminium. Variantes en l'entourant de cuivre ou de zinc.
 titre: La grenade à thermite
 sous-titre:
+de la poudre de thermite en grenade, parfait pour faire fondre ce qui te gêne
 
 
 [tf_tole_alu]
@@ -562,6 +627,7 @@ sous-titre:
 # note : Presse mécanique. Tôle sur un carter en acier = carter industriel en aluminium. Au tailleur de pierre, le lingot donne fils, barreaux, sol d'usine, blocs de signalisation.
 titre: La tôle d'aluminium
 sous-titre:
+aplatis ton aluminium en tôles et habille un carter d'acier pour les machines high-tech
 
 
 [tf_soufre]
@@ -570,6 +636,7 @@ sous-titre:
 # note : Le bloc de soufre n'existe que dans les veines stratifiées du Nether (Y 40 à 90). Roues de broyage : 20 % + 10 % de chance de poudre par bloc.
 titre: Le soufre
 sous-titre:
+va chercher des blocs de soufre dans le nether et broie-les en poudre jaune qui pue
 
 
 [tf_acide]
@@ -578,6 +645,7 @@ sous-titre:
 # note : Cuve + mélangeur : 3 poudres de soufre + 1 poudre de nitrate + 1000 mB d'eau = 500 mB. Le nitrate vient du broyage de terre (5 % de chance). Sert à graver les circuits, à l'accumulateur, au sulfate de cuivre. Soufre + nitrate + charbon de bois donnent aussi de la poudre à canon.
 titre: L'acide sulfurique
 sous-titre:
+soufre, nitrate issu de la terre broyée et eau dans la cuve, touche pas avec les doigts
 
 
 [tf_caoutchouc]
@@ -586,6 +654,7 @@ sous-titre:
 # note : Cuve chauffée + mélangeur : 1 poudre de soufre + 250 mB de fioul lourd = 1 feuille. Presse : cuir synthétique ; tailleur de pierre : 4 ficelles synthétiques. Entre dans les gaines de câble.
 titre: Le caoutchouc
 sous-titre:
+soufre et fioul lourd chauffés au mixeur pour gainer tes câbles sans prendre le jus
 
 
 [tf_ethylene]
@@ -594,6 +663,7 @@ sous-titre:
 # note : Cuve chauffée + mélangeur : 500 mB de naphta = 250 éthylène + 250 propylène (gaz, se mettent en seau au bec verseur). Éthylène + eau au mixeur = liquide de refroidissement.
 titre: Le craquage du naphta
 sous-titre:
+craque du naphta à chaud pour sortir ces gaz, la porte d'entrée vers le plastique
 
 
 [tf_plastique]
@@ -602,6 +672,7 @@ sous-titre:
 # note : Cuve chauffée + mélangeur : 500 mB d'éthylène ou de propylène = 500 mB de plastique fondu ; 200 mB dans un bassin de coulée = 1 feuille. 3 feuilles = 4 tuyaux de plastique.
 titre: Le plastique
 sous-titre:
+polymérise tes gaz et coule des feuilles de plastique, bienvenue dans le monde moderne
 
 
 [tf_cylindre]
@@ -611,6 +682,7 @@ sous-titre:
 # note : Cylindre diesel : 4 tôles d'aluminium. Cylindre simple : 4 plaques de fer + briquet à silex. Chaque bloc moteur indique les pièces à y insérer.
 titre: Les cylindres
 sous-titre:
+des cylindres bien propres à insérer dans tes blocs moteurs selon le carburant
 
 
 [tf_bougie]
@@ -621,6 +693,7 @@ sous-titre:
 # note : Bougie (fabrication mécanique) : silex au-dessus d'un lingot d'aluminium. Cylindre à essence : cylindre diesel + bougie. Vilebrequin : 3 fers à béton + 2 tôles d'aluminium.
 titre: Bougies et vilebrequin
 sous-titre:
+bougies d'allumage, cylindres essence et vilebrequin pour monter un vrai moteur à pistons
 
 
 [tf_moteur]
@@ -629,6 +702,7 @@ sous-titre:
 # note : Établi : 2 lingots d'acier, 3 plaques lourdes, 1 carter lourd = 2 blocs. Aligner jusqu'à 5 blocs, insérer cylindres et arbre, raccorder carburant et échappement, démarrer par un signal de redstone. Configurations I, V, W, U, boxer. Des tuyaux industriels en amélioration lui font puiser dans les réservoirs voisins.
 titre: Le moteur à pistons
 sous-titre:
+aligne tes blocs en ligne ou en v, mets cylindres et vilebrequin et fais vrombir
 
 
 [tf_moteur_gros]
@@ -637,6 +711,7 @@ sous-titre:
 # note : Fabrication mécanique : 2 lingots d'acier, 1 lingot et 2 tôles d'aluminium, 4 mécanismes en acier, carter lourd, réservoir d'acier, 3 plaques lourdes. Même fonctionnement que le gros moteur simple, en plus efficace.
 titre: Le gros moteur
 sous-titre:
+la version améliorée en aluminium et acier du gros moteur pour cracher plus de couple
 
 
 [tf_moteurs_speciaux]
@@ -648,6 +723,7 @@ sous-titre:
 # note : Étoile : 4 pépites et 3 lingots d'acier, carter lourd, arbre. Turbine : 6 plaques lourdes, 2 tuyaux d'aluminium, carter lourd = 2 blocs ; elle reçoit des aubes (8 plaques de fer autour d'un arbre) à la place des cylindres.
 titre: Moteurs en étoile et à turbine
 sous-titre:
+moteur en étoile façon vieux coucou ou turbine à aubes pour les usines de tarés
 
 
 [tf_turbo]
@@ -657,6 +733,7 @@ sous-titre:
 # note : Établi : 7 tuyaux d'aluminium, barreaux d'acier, hélice. Amélioration à poser sur un bloc moteur. Un turbo doré existe sans recette.
 titre: Le turbo
 sous-titre:
+colle ce turbo sur un moteur pour entendre siffler et gratter encore plus de vitesse
 
 
 [tf_boite]
@@ -666,6 +743,7 @@ sous-titre:
 # note : Boîte : 4 vis, 3 arbres, mécanisme et carter en acier. Transmission : 3 tôles d'aluminium, 2 roues dentées en aluminium, feuille de plastique, 3 mécanismes en acier ; elle donne 6 rapports, point mort et marche arrière.
 titre: Boîte de vitesses et transmission
 sous-titre:
+une vraie boîte à six vitesses avec point mort et marche arrière pour tes engins
 
 
 [tf_bobine]
@@ -674,6 +752,7 @@ sous-titre:
 # note : Bobine vide : tailleur de pierre sur des planches durcies. Établi : 8 fils de cuivre autour d'une bobine vide. Clic droit avec la bobine sur deux isolateurs pour tirer un câble.
 titre: La bobine de cuivre
 sous-titre:
+enroule du cuivre sur une bobine durcie et tire tes lignes entre deux isolateurs
 
 
 [tf_isolateur]
@@ -683,6 +762,7 @@ sous-titre:
 # note : Isolateur brut : tailleur de pierre sur un bloc d'argile, puis cuisson. Connecteur : 3 pépites d'acier, isolateur, lingot de cuivre. Poteau électrique : 2 pépites d'acier, 2 fils de cuivre, lingot d'acier = 4. Gaine de câble : pépites d'acier, fils, caoutchouc = 8. La clé d'électricien change le groupe d'un composant.
 titre: Câbles et isolateurs
 sous-titre:
+pose tes poteaux et connecteurs pour câbler toute l'usine sans fils au sol
 
 
 [tf_silicium]
@@ -691,6 +771,7 @@ sous-titre:
 # note : Haut fourneau : 1 quartz = 40 mB de silicium liquide ; 144 mB dans un bassin de coulée = 1 lingot.
 titre: Le silicium
 sous-titre:
+passe du quartz au haut fourneau puis au bassin de coulée pour sortir du silicium pur
 
 
 [tf_alliage]
@@ -699,6 +780,7 @@ sous-titre:
 # note : Mixeur chauffé : 2 nickels + 1 silicium + 2 aciers = 2 lingots. Presse : tôle magnétique.
 titre: L'alliage magnétique
 sous-titre:
+nickel, silicium et acier fondus ensemble, prêt à devenir un vrai aimant
 
 
 [tf_enrouleuse]
@@ -708,6 +790,7 @@ sous-titre:
 # note : Établi : 2 lingots d'acier, arbre, plaque lourde, carter lourd, mécanisme en acier. Bobine électromagnétique : ébauche (lingot magnétique entre 2 pépites d'acier = 2) + bobine de cuivre dans la bobineuse entraînée ; on y règle le nombre de spires.
 titre: La bobineuse
 sous-titre:
+enroule des spires de cuivre sur ton ébauche magnétique pour monter des bobines puissantes
 
 
 [tf_aimant]
@@ -716,6 +799,7 @@ sous-titre:
 # note : Le polariseur transforme un lingot magnétique en aimant, mais sa recette demande un voltmètre, qui demande lui-même un aimant. L'infobulle du lingot dit que la foudre lui fait « quelque chose » : c'est sans doute la voie du premier aimant, NON vérifiée dans les fichiers. À tester en jeu.
 titre: L'aimant
 sous-titre:
+fais frapper un lingot magnétique par la foudre pour ton premier aimant, wallah c'est épique
 
 
 [tf_polariseur]
@@ -725,6 +809,7 @@ sous-titre:
 # note : Voltmètre : 5 pépites et 2 lingots d'acier, boussole, aimant ; posé sur un composant, il se lit avec les lunettes d'ingénieur. Polariseur : 2 plaques de laiton, fil de cuivre, 2 condensateurs, voltmètre, 2 résistances, carter en acier.
 titre: Voltmètre et polariseur
 sous-titre:
+mesure la tension aux lunettes avec le voltmètre et fabrique tes aimants à la chaîne
 
 
 [tf_condensateur]
@@ -733,6 +818,7 @@ sous-titre:
 # note : Assemblage séquencé sur une plaque lourde : plaque de cuivre, papier, plaque de cuivre = 4.
 titre: Le condensateur
 sous-titre:
+cuivre et papier empilés sur acier pour stocker ta charge électrique comme en physique
 
 
 [tf_constantan]
@@ -742,6 +828,7 @@ sous-titre:
 # note : Mixeur chauffé : cuivre + nickel = 2 lingots. Tailleur de pierre : 2 fils par lingot ; 8 fils autour d'une bobine vide = bobine de constantan.
 titre: Le constantan
 sous-titre:
+fais fondre cuivre et nickel ensemble puis tire-en une bobine pour les résistances
 
 
 [tf_resistance]
@@ -750,6 +837,7 @@ sous-titre:
 # note : Ébauche à l'établi : fil de cuivre, feuille de plastique (ou boule de slime), fil de cuivre ; puis bobineuse avec une bobine de constantan, où l'on règle les ohms.
 titre: La résistance
 sous-titre:
+enroule du constantan dans la bobineuse et règle tes ohms pour réguler le courant
 
 
 [tf_ampoule]
@@ -759,6 +847,7 @@ sous-titre:
 # note : Établi : 4 pépites de cuivre, fil de constantan, verre encadré, 3 pépites d'acier = 2. Brille selon la puissance reçue ; se teint. Lampes, plafonniers, tubes néon et feux tricolores en dérivent.
 titre: L'éclairage
 sous-titre:
+enfin de la vraie lumière électrique qui éclaire plus fort quand tu pousses les watts
 
 
 [tf_generateur]
@@ -767,6 +856,7 @@ sous-titre:
 # note : Assemblage séquencé sur un arbre, 3 tours : condensateur, plaque lourde, bobinage de cuivre, aimant, mécanisme en acier, tournevis. Entraîné en rotation, il fournit environ 200 V et 8 kW au maximum (chiffres du ponder). Les composants d'un même groupe se partagent la tension.
 titre: Le générateur
 sous-titre:
+fais tourner cet alternateur pour produire tes premiers vrais volts et alimenter le réseau
 
 
 [tf_rotor]
@@ -777,6 +867,7 @@ sous-titre:
 # note : Fabrication mécanique. Rotor : 12 bobines électromagnétiques, 8 lingots d'aluminium, 1 bloc d'acier. Stators (3 par fabrication) : 4 bobines, 3 aimants, 4 tôles d'aluminium, 1 bloc d'acier, 1 fil de cuivre. Leur assemblage en grand générateur n'a pas été vérifié dans les fichiers.
 titre: Rotor et stators
 sous-titre:
+rotor et stators massifs pour passer à la centrale électrique taille industrielle
 
 
 [tf_moteur_elec]
@@ -785,6 +876,7 @@ sous-titre:
 # note : Assemblage séquencé sur un arbre, 3 tours : bobinage de cuivre, aimant, mécanisme en acier, tournevis.
 titre: Le moteur électrique
 sous-titre:
+transforme ton électricité en force de rotation propre sans bruit ni échappement
 
 
 [tf_accu]
@@ -793,6 +885,7 @@ sous-titre:
 # note : Établi : 4 tôles de plomb, fil de cuivre, 2 seaux d'acide sulfurique, bloc de plomb, carter industriel en aluminium. Variante au lithium. Se charge par le bas, se décharge lentement par le haut.
 titre: L'accumulateur
 sous-titre:
+une grosse batterie au plomb et acide : on charge par le bas, on tire par le haut
 
 
 [tf_transfo]
@@ -802,6 +895,7 @@ sous-titre:
 # note : Transformateur : 5 tôles magnétiques, tôle de nickel, 2 fils de cuivre, carter en acier ; il reçoit deux bobines et sort une tension selon le rapport de leurs spires. Convertisseur : 2 tôles de plomb, 3 redstone, 3 fils, transformateur ; il convertit l'énergie de TFMG en FE (et l'inverse après un coup de clé).
 titre: Transformateur et convertisseur
 sous-titre:
+adapte la tension avec tes bobines et convertis l'énergie tfmg en fe pour les autres mods
 
 
 [tf_circuit_vide]
@@ -810,6 +904,7 @@ sous-titre:
 # note : Carte vide : colorant vert au-dessus de 3 feuilles de plastique. Déployeur : plaque d'or = carte cuivrée. Cuve : carte cuivrée + 250 mB d'acide sulfurique = carte gravée.
 titre: La carte gravée
 sous-titre:
+plaque verte, piste en or au déployeur puis bain d'acide sulfurique pour graver ton pcb
 
 
 [tf_transistor]
@@ -818,6 +913,7 @@ sous-titre:
 # note : Semi-conducteur N : mixeur, poudre de soufre + silicium. P : lingot d'aluminium + silicium. Assemblage séquencé sur une feuille de plastique : fil de cuivre, N, P, N = 4 transistors.
 titre: Le transistor
 sous-titre:
+dope ton silicium au soufre et à l'alu pour sortir des transistors miniatures
 
 
 [tf_circuit]
@@ -826,6 +922,7 @@ sous-titre:
 # note : Assemblage séquencé sur une carte gravée, 4 tours : condensateur, résistance, transistor, résistance.
 titre: Le circuit imprimé
 sous-titre:
+soude condensateurs, résistances et transistors sur ta carte gravée, t'es devenu ingénieur
 
 
 [tf_controle]
@@ -834,6 +931,7 @@ sous-titre:
 # note : Fabrication mécanique : 3 caoutchoucs, 2 voltmètres, arbre, 2 fils de cuivre, carter lourd, 2 circuits imprimés, mécanisme en acier. Se lie à un moteur en cliquant le contrôleur puis le moteur avec une transmission ; les commandes se règlent dans les touches du jeu.
 titre: Le contrôleur de moteur
 sous-titre:
+branche ce boîtier sur ton moteur pour piloter régimes et rapports depuis le clavier
 
 
 [tf_pompe_elec]
@@ -843,6 +941,7 @@ sous-titre:
 # note : Établi : 2 aimants, 2 condensateurs, 2 bobines électromagnétiques, circuit imprimé, pompe d'acier, fil de cuivre.
 titre: La pompe électrique
 sous-titre:
+une pompe électrique survoltée qui avale tes liquides sans arbre ni engrenage
 
 
 [tf_four_arc]
@@ -853,6 +952,7 @@ sous-titre:
 # note : Cuve réfractaire : 4 blocs de briques réfractaires, caoutchouc, 2 circuits imprimés, cuve d'acier, carter lourd. Électrode de graphite : tailleur de pierre sur un bloc de coke. Cuve réfractaire d'au moins 9 blocs avec 3 électrodes de graphite : fer concassé + fondant + poudre de coke = 144 mB d'acier, la poudre de coke étant rendue 9 fois sur 10.
 titre: Le four à arc
 sous-titre:
+la cuve réfractaire à trois électrodes de graphite pour fondre l'acier à l'arc électrique
 
 
 [tf_lance_flammes]
@@ -862,6 +962,7 @@ sous-titre:
 # note : Fabrication mécanique : barreaux d'aluminium, fil de cuivre, circuit imprimé, 2 tuyaux d'acier, réservoir d'acier, mécanisme en acier, bougie, lingot d'acier. Brûle gaz et liquides inflammables.
 titre: Le lance-flammes
 sous-titre:
+remplis-le d'essence ou de kérosène et fais rôtir tout ce qui bouge devant toi
 
 
 [tf_canon_avance]
@@ -872,6 +973,7 @@ sous-titre:
 # note : Fabrication mécanique : 3 tuyaux d'acier, réservoir d'acier, mécanisme en acier, circuit imprimé, fer à béton. Tire des patates au napalm : bec verseur, patate + 500 mB de napalm (mixeur : lingot d'aluminium + 1000 mB d'essence = 250 mB).
 titre: Le canon à patates avancé
 sous-titre:
+des patates imbibées de napalm tirées à pleine puissance, la cuisine devient dangereuse
 
 
 [tf_lame]
@@ -882,4 +984,5 @@ sous-titre:
 # note : Établi : plaque lourde, 2 tôles d'aluminium, épée en acier, bougie, circuit imprimé, fil de cuivre. Charge : feuille de plastique, 3 lingots de lithium, tôle d'aluminium. Allumée, elle consomme une charge et enflamme les ennemis.
 titre: La lame au lithium
 sous-titre:
+une épée thermique alimentée au lithium qui met le feu à chaque coup d'épée
 

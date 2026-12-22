@@ -18,6 +18,7 @@ sous-titre:
 # note : Minerai d'uranium : Overworld, entre Y -63 et Y 16, le plus souvent en profondeur. Il lâche de l'uranium brut. Prérequis Create (autres chapitres) : roues de broyage, mélangeur, presse et bassin, ventilateur, déployeur, fabricateurs mécaniques, mécanisme de précision, laiton. Seul le contrôleur du réacteur est verrouillé au palier 4 : tout le reste se prépare avant.
 titre: Uranium brut
 sous-titre:
+mine en profondeur entre y -63 et 16, tout le réacteur se prépare sauf le contrôleur palier 4
 
 
 [nu_poudre]
@@ -26,6 +27,7 @@ sous-titre:
 # note : Roues de broyage (palier 2), deux passages : uranium brut en uranium brut concassé (create:crushed_raw_uranium), puis concassé en 9 poudres. Le granite broyé donne aussi 1 poudre une fois sur deux.
 titre: Poudre d'uranium
 sous-titre:
+deux passages aux roues de broyage sur l'uranium brut pour sortir neuf poudres
 
 
 [nu_yellowcake]
@@ -34,6 +36,7 @@ sous-titre:
 # note : Mélangeur : 1 poudre d'uranium donne 25 mB d'uranium liquide. Compactage (presse sur bassin) : 100 mB donnent 1 yellowcake, soit 4 poudres par yellowcake.
 titre: Yellowcake
 sous-titre:
+quatre poudres d'uranium fondues au mélangeur puis pressées donnent un yellowcake
 
 
 [nu_sol]
@@ -42,6 +45,7 @@ sous-titre:
 # note : Établi : 1 étoile du Nether au centre, 4 obsidiennes sur les côtés, 4 terres des âmes (soul soil) dans les coins. L'étoile vient du Wither. Seul bloc qui porte le feu enrichi (vert). Aucune dépendance de recette avec le yellowcake.
 titre: Sable des âmes enrichi
 sous-titre:
+étoile du nether et obsidienne autour de la terre des âmes, seul bloc pour le feu vert
 
 
 [nu_feu]
@@ -50,6 +54,7 @@ sous-titre:
 # note : Établi : 3 bâtons autour d'un sable des âmes enrichi, 3 bûches en bas. Un feu de camp ordinaire soufflé par un ventilateur à travers du feu enrichi devient aussi enrichissant.
 titre: Feu de camp enrichissant
 sous-titre:
+un feu de camp sur sable des âmes enrichi, ou souffle du feu enrichi sur un normal
 
 
 [nu_enrichi]
@@ -58,6 +63,7 @@ sous-titre:
 # note : Ventilateur de Create soufflant à travers le feu enrichi (ou le feu de camp enrichissant) sur le yellowcake, comme pour le lavage ou le fumage.
 titre: Yellowcake enrichi
 sous-titre:
+passe ton yellowcake au ventilateur à travers le feu vert enrichi
 
 
 [nu_barre_uranium]
@@ -66,6 +72,7 @@ sous-titre:
 # note : Fabrication mécanique 5x5 : 5 yellowcakes enrichis en diagonale. C'est la barre chauffante, le combustible du réacteur.
 titre: Barre d'uranium
 sous-titre:
+cinq yellowcakes enrichis en diagonale au fabricateur 5x5, le vrai combustible
 
 
 [nu_seau]
@@ -74,6 +81,7 @@ sous-titre:
 # note : Un seau = 1000 mB = 40 poudres d'uranium passées au mélangeur. Ingrédient du cœur du réacteur. Aucune dépendance de recette avec la barre d'uranium.
 titre: Seau d'uranium liquide
 sous-titre:
+quarante poudres d'uranium au mélangeur pour un seau destiné au coeur du réacteur
 
 
 [nu_th_brut]
@@ -82,6 +90,7 @@ sous-titre:
 # note : Minerai de thorium de Create Nuclear : Overworld, entre Y -16 et Y 55. Différent du thorium de Create: New Age (chapitre Électricité). Aucune dépendance avec l'uranium.
 titre: Thorium brut
 sous-titre:
+le thorium de create nuclear entre y -16 et 55, à ne pas confondre avec new age
 
 
 [nu_th_poudre]
@@ -90,6 +99,7 @@ sous-titre:
 # note : Roues de broyage (palier 2) : 1 thorium brut donne 1 poudre ; 1 bloc de thorium brut en donne 9.
 titre: Poudre de thorium
 sous-titre:
+un thorium brut aux roues de broyage donne une poudre, neuf si c'est en bloc
 
 
 [nu_th_lingot]
@@ -98,6 +108,7 @@ sous-titre:
 # note : Mélangeur chauffé (brûleur à blaze) : 1 poudre donne 25 mB de thorium liquide. Compactage : 200 mB donnent 1 lingot, soit 8 poudres par lingot.
 titre: Lingot de thorium
 sous-titre:
+huit poudres au mélangeur chauffé puis compactées pour sortir un lingot de thorium
 
 
 [nu_th_barre]
@@ -106,6 +117,7 @@ sous-titre:
 # note : Fabrication mécanique 5x5 : 5 lingots de thorium en diagonale (diagonale inverse de celle de l'uranium).
 titre: Barre de thorium
 sous-titre:
+cinq lingots de thorium sur l'autre diagonale en 5x5, le second type de barre
 
 
 [nu_nitrate]
@@ -114,6 +126,7 @@ sous-titre:
 # note : Minerai de nitrate (Overworld, Y -63 à 64), ou roues de broyage sur du calcaire de Create (limestone, 60 %). Aucune dépendance avec l'uranium.
 titre: Nitrate
 sous-titre:
+en minerai sous terre ou en broyant du calcaire de create à 60 pourcent de chance
 
 
 [nu_concentre]
@@ -123,6 +136,7 @@ sous-titre:
 # note : Concentré : nitrate cuit au four ou au haut fourneau. Concentré refroidi : traitement au ventilateur de Create, recette de type « snow_powder » (ventilateur soufflant à travers de la neige poudreuse).
 titre: Concentré d'azote
 sous-titre:
+cuis le nitrate puis refroidis-le au ventilateur à travers de la neige poudreuse
 
 
 [nu_azote]
@@ -131,6 +145,7 @@ sous-titre:
 # note : Mélangeur : 1 concentré refroidi + 1 glace donnent 100 mB d'azote liquide. Liquide de refroidissement du réacteur, à la place de l'eau.
 titre: Azote liquide
 sous-titre:
+concentré refroidi plus glace au mélangeur, le meilleur liquide refroidissant du réacteur
 
 
 [nu_plomb_brut]
@@ -139,6 +154,7 @@ sous-titre:
 # note : Minerai de plomb : Overworld, entre Y -16 et Y 60. Aucune dépendance avec l'uranium.
 titre: Plomb brut
 sous-titre:
+minerai de plomb entre y -16 et 60, indispensable pour pas finir irradié
 
 
 [nu_plomb]
@@ -147,6 +163,7 @@ sous-titre:
 # note : Plomb brut cuit au four ou au haut fourneau. Des pépites de plomb tombent aussi du broyage du cuivre brut (15 %), du zinc brut (25 %) et du calcaire (40 %).
 titre: Lingots de plomb
 sous-titre:
+cuis le plomb brut ou broie du cuivre, du zinc et du calcaire pour les pépites
 
 
 [nu_verre]
@@ -155,6 +172,7 @@ sous-titre:
 # note : Établi : 5 lingots de plomb (coins et centre) et 4 blocs de verre. Donne 1.
 titre: Verre renforcé
 sous-titre:
+cinq lingots de plomb et quatre verres, la vitre blindée du réacteur
 
 
 [nu_charbon]
@@ -163,6 +181,7 @@ sous-titre:
 # note : Roues de broyage (palier 2) sur du charbon ou du charbon de bois : 1 poussière une fois sur deux.
 titre: Poussière de charbon
 sous-titre:
+passe du charbon aux roues de broyage pour avoir de la poussière une fois sur deux
 
 
 [nu_acier]
@@ -171,6 +190,7 @@ sous-titre:
 # note : Mélangeur, sans chauffage : 1 poussière de charbon + 1 lingot de fer donnent 1 lingot d'acier. Les recettes du mod acceptent tout lingot du tag c:ingots/steel.
 titre: Acier
 sous-titre:
+poussière de charbon et lingot de fer au mélangeur sans chauffage, rapide et propre
 
 
 [nu_graphene]
@@ -179,6 +199,7 @@ sous-titre:
 # note : Presse sur de la poussière de charbon.
 titre: Graphène
 sous-titre:
+passe ta poussière de charbon sous la presse mécanique pour sortir du graphène
 
 
 [nu_graphite]
@@ -187,6 +208,7 @@ sous-titre:
 # note : Fabrication mécanique 3x4 : une colonne de 4 graphènes entre deux colonnes de 4 lingots d'acier. Barre de refroidissement du réacteur, et ingrédient du plastron antiradiation (2).
 titre: Barre de graphite
 sous-titre:
+quatre graphènes entre deux colonnes d'acier, ça calme le réacteur et blinde le plastron
 
 
 [nu_combinaison]
@@ -198,6 +220,7 @@ sous-titre:
 # note : Établi, plomb et laiton. Casque : 3 plombs, 2 laitons, 1 verre renforcé. Plastron : 4 plombs, 2 laitons, 2 barres de graphite. Jambières : 3 plombs, 4 laitons. Bottes : 2 plombs, 2 laitons.
 titre: Combinaison antiradiation
 sous-titre:
+armure plomb et laiton obligatoire si tu tiens à tes poumons autour du réacteur
 
 
 [nu_tissu]
@@ -207,6 +230,7 @@ sous-titre:
 # note : Tissu blanc : 6 ficelles (donne 1) ou 6 laines blanches (donne 6). Les tissus de couleur s'appliquent sur chaque pièce à la table de forgeron.
 titre: Teindre la combinaison
 sous-titre:
+tissu blanc à teindre puis à coller à la table de forgeron pour le style papich
 
 
 [nu_carter]
@@ -215,6 +239,7 @@ sous-titre:
 # note : Clic droit avec un lingot d'acier sur un carter de laiton posé. Il en faut beaucoup : 16 par bloc spécial (cadre, refroidisseur, cœur, contrôleur, alarme), plus les murs du réacteur.
 titre: Carter de réacteur
 sous-titre:
+clic droit avec de l'acier sur un carter en laiton, prévois des stacks entiers
 
 
 [nu_cadre]
@@ -223,6 +248,7 @@ sous-titre:
 # note : Fabrication mécanique 5x5 : 16 carters de réacteur en bordure, 4 lingots d'acier, 4 verres renforcés, 1 seau vide au centre.
 titre: Cadre de réacteur
 sous-titre:
+fabrication mécanique 5x5 avec 16 carters et un seau au centre pour la structure
 
 
 [nu_refroidisseur]
@@ -231,6 +257,7 @@ sous-titre:
 # note : Fabrication mécanique 5x5 : 16 carters en bordure, 4 lingots d'acier, 3 verres renforcés, 2 glaces bleues. Aucune dépendance de recette avec le cadre.
 titre: Refroidisseur de réacteur
 sous-titre:
+seize carters et deux glaces bleues pour tenir la température du réacteur sous contrôle
 
 
 [nu_coeur]
@@ -239,6 +266,7 @@ sous-titre:
 # note : Fabrication mécanique 5x5 : 16 carters en bordure, 4 mécanismes de précision, 4 lingots d'acier, 1 seau d'uranium liquide au centre.
 titre: Cœur du réacteur
 sous-titre:
+le coeur en 5x5 avec le seau d'uranium liquide au milieu, ne le fais pas tomber
 
 
 [nu_entree_barres]
@@ -247,6 +275,7 @@ sous-titre:
 # note : Un déployeur pose un entonnoir (hopper) sur un carter de réacteur. Il en faut au moins deux : une pour la barre chauffante (uranium), une pour la barre de refroidissement (graphite).
 titre: Entrée des barres
 sous-titre:
+un déployeur pose un entonnoir sur un carter, il en faut deux pour uranium et graphite
 
 
 [nu_entree_fluide]
@@ -255,6 +284,7 @@ sous-titre:
 # note : Un déployeur pose un tuyau à fluide de Create sur un carter de réacteur. Reçoit l'eau ou l'azote liquide qui refroidit le réacteur.
 titre: Entrée de fluide
 sous-titre:
+tuyau posé au déployeur sur un carter pour injecter l'eau ou l'azote liquide
 
 
 [nu_sortie]
@@ -263,6 +293,7 @@ sous-titre:
 # note : Un déployeur pose un arbre sur un carter de réacteur. On y branche un arbre pour récupérer la rotation produite ; plusieurs sorties se partagent l'énergie. Entrées, sortie et alarme remplacent n'importe quel carter du réacteur sauf sur une arête.
 titre: Sortie du réacteur
 sous-titre:
+arbre posé au déployeur sur un carter pour sortir la rotation du réacteur, jamais sur une arête
 
 
 [nu_alarme]
@@ -272,6 +303,7 @@ sous-titre:
 # note : Fabrication mécanique 5x5 : 16 carters en bordure, 4 blocs musicaux, 4 répéteurs, 1 horloge au centre. Sonne quand le réacteur devient instable.
 titre: Alarme de réacteur
 sous-titre:
+blocs musicaux, répéteurs et horloge au milieu pour te prévenir avant le feu d'artifice
 
 
 [nu_plan]
@@ -280,6 +312,7 @@ sous-titre:
 # note : Établi : 6 lingots d'acier sur les côtés, et au centre de haut en bas : tableau d'affichage (display board), mécanisme de précision, schéma vide de Create. On y dessine la disposition des barres ; le poser seul dans l'établi l'efface. Aucune dépendance de recette avec le cœur.
 titre: Plan de réacteur
 sous-titre:
+dessine la grille des barres dessus, passe seul dans l'établi pour tout effacer
 
 
 [nu_controleur]
@@ -288,6 +321,7 @@ sous-titre:
 # note : Recette modifiée par le serveur (palier 4). Fabrication mécanique 5x5 : 16 carters en bordure, 4 lingots de netherite, 1 observateur de contenu (content observer), 2 tubes à électrons, 1 étoile du Nether au centre, 1 boîte de shulker (à la place du coffre-fort de Create).
 titre: Contrôleur du réacteur
 sous-titre:
+recette modifiée palier 4 avec netherite, étoile du nether et shulker box au lieu du coffre-fort
 
 
 [nu_reacteur]
@@ -296,4 +330,5 @@ sous-titre:
 # note : Le réacteur de niveau 1 se monte en 7 étages, montrés un par un dans le Ponder du contrôleur (niveaux 2 et 3 : 9 et 11 étages). Pour démarrer : liquide de refroidissement, barres conformes au plan, puis clic droit sur le contrôleur avec le plan en main. Sans refroidissement il explose.
 titre: Démarrer le réacteur
 sous-titre:
+monte tes sept étages façon ponder, refroidis bien et clic droit avec le plan sinon kaboom
 

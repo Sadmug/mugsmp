@@ -18,6 +18,7 @@ sous-titre:
 # note : ne se fabrique pas : coffres des structures magiques et de structures vanilla (donjons, bibliothèques de forteresse, cités antiques, chambres d'épreuves), et butin des mages (pyromancien, cryomancien, archévocateur, prêtre, nécromancien, cultiste, apothicaire)
 titre: L'essence arcanique
 sous-titre:
+ça se craft pas, va piller les tours de mages et les donjons comme un rat
 
 
 [is_guide]
@@ -27,6 +28,7 @@ sous-titre:
 # note : livre + essence arcanique (sans forme) ; guide Patchouli du mod, en anglais. N'importe quel guide Patchouli valide la tâche
 titre: Le livre de guide
 sous-titre:
+le manuel de sorcier en anglais, lis-le au lieu de demander comment ça marche
 
 
 [is_table]
@@ -35,6 +37,7 @@ sous-titre:
 # note : 1 livre + 2 barrières en bois + 3 dalles en bois ; sert à inscrire les parchemins dans un grimoire
 titre: La table d'inscription
 sous-titre:
+pour coller tes parchemins dans ton grimoire sans perdre de page, propre
 
 
 [is_cuivre]
@@ -43,6 +46,7 @@ sous-titre:
 # note : 2 lingots de cuivre + 6 papiers + 1 ficelle (nom anglais : Flimsy Journal) ; le grimoire s'équipe dans un emplacement Curios « spellbook »
 titre: Le premier grimoire
 sous-titre:
+un cahier de brouillon en cuivre a mettre dans ton slot curios, c'est deja ça
 
 
 [is_parchemin]
@@ -51,6 +55,7 @@ sous-titre:
 # note : au palier 1 : coffres et butin des mages seulement. S'utilise une fois tel quel, ou s'inscrit dans un grimoire à la table d'inscription pour être relancé à volonté (le retirer du grimoire le désinscrit)
 titre: Un premier parchemin
 sous-titre:
+soit tu le claques en one-shot soit tu l'inscris dans ton grimoire pour le spam
 
 
 [is_forge]
@@ -59,6 +64,7 @@ sous-titre:
 # note : 3 ardoises des abîmes polies + 4 obsidiennes pleureuses ; fabrique un parchemin avec une encre (rareté, donc niveau), du papier et un focus (école)
 titre: La forge à parchemins
 sous-titre:
+encre, papier, focus, et hop tu imprimes tes propres sorts comme un faussaire
 
 
 [is_enclume]
@@ -67,6 +73,7 @@ sous-titre:
 # note : recette verrouillée jusqu'au palier 2 (paliers.js) : 3 blocs d'améthyste + 1 diamant + 2 ardoises des abîmes polies + 1 enclume. Monte le niveau d'un parchemin (parchemin + encre de la rareté du niveau suivant), pose les orbes d'amélioration sur armures et grimoires, imprègne une arme d'un sort
 titre: L'enclume arcanique
 sous-titre:
+enfin débloquée au palier 2, monte tes parchemins et enchante tes armes avec des sorts
 
 
 [is_orbe]
@@ -75,6 +82,7 @@ sous-titre:
 # note : 4 essences de cendre + 4 lingots arcaniques + 1 lingot de mithril (ou Arcane Salvage) ; aussi dans les coffres-forts funestes des chambres d'épreuves
 titre: L'orbe d'amélioration vide
 sous-titre:
+la coquille vide a remplir de runes pour booster tes armures et grimoires a l'enclume
 
 
 [is_orbe_mana]
@@ -84,6 +92,7 @@ sous-titre:
 # note : rune arcanique = 8 essences arcaniques autour d'une rune vierge ; orbe de mana = orbe vide + 8 runes arcaniques
 titre: L'orbe de mana
 sous-titre:
+pour quand ta jauge de mana est toujours a sec au milieu du fight
 
 
 [is_orbe_recup]
@@ -93,6 +102,7 @@ sous-titre:
 # note : rune de récupération = 8 membranes de phantom autour d'une rune vierge ; orbe = orbe vide + 8 runes
 titre: L'orbe de récupération
 sous-titre:
+des membranes de phantom sur une rune pour spammer tes sorts sans attendre trois ans
 
 
 [is_orbe_prot]
@@ -102,6 +112,7 @@ sous-titre:
 # note : rune de protection = 8 poissons-globes autour d'une rune vierge ; orbe = orbe vide + 8 runes
 titre: L'orbe de protection
 sous-titre:
+huit poissons-globes pour encaisser les sorts en pleine face sans finir one-shot
 
 
 [is_orbe_ecole]
@@ -110,6 +121,7 @@ sous-titre:
 # note : orbe d'une école = orbe vide + 8 runes de cette école (feu, glace, foudre, sacré, ender, sang, évocation, nature). La pierre d'absolution (shriving stone : fer brut + éclat d'améthyste) retire améliorations et imprégnation à l'enclume
 titre: Les orbes d'école
 sous-titre:
+booste l'école que tu joues, et si t'as mal choisi la pierre d'absolution efface tout
 
 
 [is_fer]
@@ -118,6 +130,7 @@ sous-titre:
 # note : 3 chaînes + 4 cuirs + 2 papiers (Ironbound Tome)
 titre: Le grimoire de fer
 sous-titre:
+relié avec des chaines et du cuir, la ça commence a ressembler a un vrai grimoire
 
 
 [is_pourri]
@@ -127,6 +140,7 @@ sous-titre:
 # note : butin seulement : cercueils et murs des catacombes, coffres de donjons et structures de l'Overworld
 titre: Le grimoire pourri
 sous-titre:
+un vieux bouquin tout moisi trouvé dans un cercueil, ça pue mais ça lance des sorts
 
 
 [is_druide]
@@ -136,6 +150,7 @@ sous-titre:
 # note : grimoire pourri + 2 étoffes arcaniques + 1 grappe d'améthyste + 1 poche d'encre luisante + 1 fiole de miel + 1 fleur à spores
 titre: Le tome druidique
 sous-titre:
+tu recycles le grimoire pourri avec du miel et des fleurs, magie ecolo frero
 
 
 [is_peau]
@@ -144,6 +159,7 @@ sous-titre:
 # note : lâchée par les hoglins (Nether). 2 pour le grimoire d'or, 4 pour celui de diamant
 titre: La peau de hoglin
 sous-titre:
+va chasser le cochon géant du nether, il en faut six pour tes prochains grimoires
 
 
 [is_blaze]
@@ -153,6 +169,7 @@ sous-titre:
 # note : butin rare des blazes (Blaze Instruction Manual)
 titre: Le manuel du blaze
 sous-titre:
+drop rare des blazes, apparemment même les boules de feu ont un manuel d'utilisation
 
 
 [is_cs_ignis]
@@ -162,6 +179,7 @@ sous-titre:
 # note : Cataclysm Spellbooks, table de forgeron : manuel du blaze + lingot d'ignitium (butin d'Ignis) + modèle d'amélioration d'ignitium (4 poudres de blaze + 4 briques du Nether + 1 modèle d'amélioration en netherite)
 titre: Le grimoire d'Ignis
 sous-titre:
+le manuel du blaze boosté a l'ignitium, la ça rigole vraiment plus côté feu
 
 
 [is_or]
@@ -170,6 +188,7 @@ sous-titre:
 # note : 3 lingots d'or + 2 peaux de hoglin + 4 essences arcaniques (Apprentice's Spell Book)
 titre: Le grimoire d'or
 sous-titre:
+le grimoire doré de l'apprenti, un peu de hogskin et c'est déja plus sérieux
 
 
 [is_emplacement]
@@ -179,6 +198,7 @@ sous-titre:
 # note : 3 étoffes arcaniques + 6 peaux de hoglin ; augmente la capacité d'un grimoire (limite indiquée sur l'objet)
 titre: Un emplacement de sort en plus
 sous-titre:
+rajoute une page dans ton grimoire quand t'as trop de sorts a flex
 
 
 [is_diamant]
@@ -187,6 +207,7 @@ sous-titre:
 # note : 2 diamants + 1 livre enchanté + 4 peaux de hoglin + 2 étoffes arcaniques (Enchanted Spell Book)
 titre: Le grimoire de diamant
 sous-titre:
+diamant, livre enchanté et hogskin, la classe internationale pour tout vrai sorcier
 
 
 [is_ruine]
@@ -195,6 +216,7 @@ sous-titre:
 # note : butin seulement : coffres des cités antiques (Overworld) et bibliothèques de la Citadelle (Nether)
 titre: Le livre en ruine
 sous-titre:
+fouille les bibliothèques de la citadelle ou les cités antiques, ce bouquin est indispensable
 
 
 [is_givre]
@@ -204,6 +226,7 @@ sous-titre:
 # note : livre en ruine + 3 étoffes arcaniques + 2 éclats de mithril + 3 fioles de venin de glace (croc glacé d'araignée de glace dans 250 mB d'eau au chaudron d'alchimiste)
 titre: Le livre marqué par le givre
 sous-titre:
+un vieux livre trempé dans le venin d'araignée des glaces, frais comme jamais
 
 
 [is_netherite]
@@ -212,6 +235,7 @@ sous-titre:
 # note : livre en ruine + 1 lingot de netherite + 4 étoffes arcaniques + 2 fioles de sang + 1 bouteille de foudre (Ancient Codex)
 titre: Le codex ancien
 sous-titre:
+de la netherite, du sang et de la foudre sur un livre en ruine, royal
 
 
 [is_vampire]
@@ -221,6 +245,7 @@ sous-titre:
 # note : livre en ruine + 2 lingots arcaniques + 4 vélins sanglants (une peau de hoglin trempée dans 1000 mB de sang au chaudron d'alchimiste)
 titre: Le grimoire vampirique
 sous-titre:
+trempe du hogskin dans mille mb de sang au chaudron, ambiance rituel bien louche
 
 
 [is_peau_dragon]
@@ -229,6 +254,7 @@ sous-titre:
 # note : lâchée par l'Ender Dragon
 titre: La peau de dragon
 sous-titre:
+dépèce l'ender dragon pour récupérer sa peau, il en faut six pour le grimoire final
 
 
 [is_dragon]
@@ -237,6 +263,7 @@ sous-titre:
 # note : 6 peaux de dragon + 2 obsidiennes + 1 livre en ruine
 titre: Le grimoire en peau de dragon
 sous-titre:
+le grimoire endgame en cuir de dragon, mtn t'es officiellement le chikor des mages
 
 
 [is_encre1]
@@ -245,6 +272,7 @@ sous-titre:
 # note : aucune recette : coffres (tour du pyromancien, hutte de mangrove, maison du prêtre, fort des évocateurs, donjons). Chaque encre fabrique les parchemins de sa rareté à la forge
 titre: L'encre commune
 sous-titre:
+trouvable que dans les coffres au début, la base pour imprimer des parchemins basiques
 
 
 [is_chaudron]
@@ -253,6 +281,7 @@ sous-titre:
 # note : 1 chaudron + 4 lingots de fer + 2 essences arcaniques + 1 essence de cendre. Raffine les encres, cuit les créatures en sang, prépare les élixirs, recycle les parchemins
 titre: Le chaudron d'alchimiste
 sous-titre:
+ton chaudron de sorcière pour raffiner les encres, cuire les mobs et recycler les parchemins
 
 
 [is_encre2]
@@ -261,6 +290,7 @@ sous-titre:
 # note : chaudron d'alchimiste : 1000 mB d'encre commune (4 fioles) + 1 lingot de cuivre donnent 250 mB (1 fiole). Aussi en butin
 titre: L'encre peu commune
 sous-titre:
+quatre fioles d'encre commune et un lingot de cuivre au chaudron, la dilution inverse
 
 
 [is_encre3]
@@ -269,6 +299,7 @@ sous-titre:
 # note : chaudron : 1000 mB d'encre peu commune + 1 lingot de fer donnent 250 mB. Aussi en butin
 titre: L'encre rare
 sous-titre:
+pareil avec du fer, tes sorts commencent enfin a faire des vrais dégats
 
 
 [is_encre4]
@@ -277,6 +308,7 @@ sous-titre:
 # note : chaudron : 1000 mB d'encre rare + 1 lingot d'or donnent 250 mB. Aussi en butin (trésors magiques)
 titre: L'encre épique
 sous-titre:
+de l'or fondu dans ton encre rare, mtn on entre dans la cour des grands
 
 
 [is_encre5]
@@ -285,6 +317,7 @@ sous-titre:
 # note : chaudron : 1000 mB d'encre épique + 1 éclat d'améthyste donnent 250 mB. Certains sorts ont plusieurs niveaux légendaires, atteints à l'enclume arcanique
 titre: L'encre légendaire
 sous-titre:
+l'encre violette ultime avec de l'améthyste, pour monter les sorts au maximum a l'enclume
 
 
 [is_vagabond]
@@ -296,6 +329,7 @@ sous-titre:
 # note : chaque pièce = la pièce d'armure en cuir correspondante + 1 essence arcanique (sans forme) ; augmente le mana maximal
 titre: La tenue du magicien errant
 sous-titre:
+le drip de mage clochard en cuir mais ça booste ton mana max, on prend
 
 
 [is_baton]
@@ -304,6 +338,7 @@ sous-titre:
 # note : 1 essence arcanique + 1 lingot de fer + 1 pelle en bois ; un bâton lance le sort actif au clic droit
 titre: Le bâton du vieux sage
 sous-titre:
+une pelle en bois recyclée en baton de gandalf, clic droit pour balancer la sauce
 
 
 [is_lingot]
@@ -312,6 +347,7 @@ sous-titre:
 # note : 8 essences arcaniques autour d'un lingot de fer, de cuivre ou d'or
 titre: Le lingot arcanique
 sous-titre:
+huit essences autour d'un lingot, et boum du métal infusé prêt pour les gros crafts
 
 
 [is_etoffe]
@@ -320,6 +356,7 @@ sous-titre:
 # note : 8 essences arcaniques autour d'une laine : 1 étoffe
 titre: L'étoffe arcanique
 sous-titre:
+de la laine trempée dans la magie, c'est doux et ça encaisse les sorts
 
 
 [is_mage]
@@ -330,6 +367,7 @@ sous-titre:
 # note : étoffes arcaniques seules : plastron 8, jambières 7, bottes 4, casque 5 (deux modèles au choix : chapeau ou capuche). Base des armures d'école
 titre: L'armure de sorcier
 sous-titre:
+la robe de base en étoffe arcanique, obligatoire si tu veux évoluer vers une école
 
 
 [is_cendre]
@@ -338,6 +376,7 @@ sous-titre:
 # note : lâchée par les Chevaliers anciens (citadel_keeper), réveillés en cassant les tas d'armures des champs de bataille anciens et de la Citadelle (Nether, biomes des bastions) ; aussi dans les coffres de ces structures
 titre: L'essence de cendre
 sous-titre:
+casse les tas d'armures dans la citadelle du nether et découpe les chevaliers réveillés
 
 
 [is_mithril_brut]
@@ -346,6 +385,7 @@ sous-titre:
 # note : Overworld, entre y = -63 et y = -38, jamais au contact de l'air, par veines de 3 ; demande une pioche en netherite
 titre: Le minerai de mithril
 sous-titre:
+mine au fin fond de la couche deepslate avec une pioche en netherite, bonne pêche
 
 
 [is_mithril_eclat]
@@ -354,6 +394,7 @@ sous-titre:
 # note : mithril brut au haut fourneau : 1 éclat
 titre: L'éclat de mithril
 sous-titre:
+passe ton mithril brut au haut fourneau pour sortir des éclats bien propres
 
 
 [is_mithril_lingot]
@@ -362,6 +403,7 @@ sous-titre:
 # note : 4 éclats de mithril ; sert à l'orbe d'amélioration, au tissage de mithril et aux pièces d'arme
 titre: Le lingot de mithril
 sous-titre:
+quatre éclats pour un lingot, précieux comme pas permis pour les orbes et armes
 
 
 [is_affinite]
@@ -370,6 +412,7 @@ sous-titre:
 # note : 1 seau + 1 éclat de mithril ; se trouve aussi en butin (tour de montagne, tour du pyromancien). Un anneau accordé donne +1 niveau à un sort précis ; sans sort, il affiche « Unattuned »
 titre: L'anneau d'affinité
 sous-titre:
+un anneau qui donne plus un niveau a un sort précis, prie la rng
 
 
 [is_ecoles]
@@ -378,6 +421,7 @@ sous-titre:
 # note : neuf écoles, chacune avec son focus : feu (bâton de blaze), glace (os gelé), foudre (bouteille de foudre), sacré (perle divine), ender (perle de l'Ender), sang (fiole de sang), évocation (émeraude), nature (pomme de terre empoisonnée), eldritch (éclat d'écho, après un manuscrit). Le focus sert à la forge à parchemins et aux runes
 titre: Les écoles de magie
 sous-titre:
+neuf écoles, neuf focus différents, choisis ton camp au lieu de faire n'importe quoi
 
 
 [is_rune]
@@ -386,6 +430,7 @@ sous-titre:
 # note : aucune recette : coffres des structures magiques, des cités antiques, des chambres d'épreuves. Une rune inscrite redevient vierge avec une pierre d'absolution (fer brut + éclat d'améthyste)
 titre: La rune vierge
 sous-titre:
+se craft pas non plus, fouille les cités antiques ou les chambres d'épreuves
 
 
 [is_f_evoc]
@@ -394,6 +439,7 @@ sous-titre:
 # note : émeraude
 titre: Le focus de l'évocation
 sous-titre:
+une simple émeraude, le seul moment ou les villageois servent a ta carrière de mage
 
 
 [is_r_evoc]
@@ -402,6 +448,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge ; l'archévocateur en lâche aussi
 titre: La rune de l'évocation
 sous-titre:
+huit émeraudes autour d'une rune vierge, ou va racketter un archévocateur en personne
 
 
 [is_f_nature]
@@ -410,6 +457,7 @@ sous-titre:
 # note : pomme de terre empoisonnée ; le mod ajoute une recette : 1 pomme de terre empoisonnée + 8 pommes de terre donnent 4 empoisonnées
 titre: Le focus de la nature
 sous-titre:
+la patate empoisonnée sert enfin a autre chose qu'a te ruiner ta barre de faim
 
 
 [is_r_nature]
@@ -418,6 +466,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune de la nature
 sous-titre:
+de la magie verte a base de patates pourries, ça donne envie d'aller toucher l'herbe
 
 
 [is_f_ender]
@@ -426,6 +475,7 @@ sous-titre:
 # note : perle de l'Ender
 titre: Le focus de l'Ender
 sous-titre:
+une ender pearl classique, pas besoin de sortir bac+5 pour deviner son école
 
 
 [is_r_ender]
@@ -434,6 +484,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune de l'Ender
 sous-titre:
+la rune des téléportations et du vide, parfait pour fuir quand tu te fais haggar
 
 
 [is_f_sacre]
@@ -442,6 +493,7 @@ sous-titre:
 # note : perle divine : 1 lingot d'or + 1 éclat d'améthyste (sans forme)
 titre: Le focus du sacré
 sous-titre:
+or et améthyste pour une perle divine, le kit du bon samaritain qui heal ses potes
 
 
 [is_r_sacre]
@@ -450,6 +502,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune du sacré
 sous-titre:
+la rune de lumière pour jouer le prêtre du groupe et spam les soins
 
 
 [is_f_glace]
@@ -458,6 +511,7 @@ sous-titre:
 # note : os gelé : lâché par les vagabonds (strays), coffres de la tanière des araignées de glace et de la tour de montagne
 titre: Le focus de la glace
 sous-titre:
+un os congelé looté sur les strays, attention ça colle aux doigts comme un glaçon
 
 
 [is_r_glace]
@@ -466,6 +520,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune de la glace
 sous-titre:
+huit os gelés sur une rune pour transformer tes ennemis en mister freeze
 
 
 [is_f_sang]
@@ -474,6 +529,7 @@ sous-titre:
 # note : fiole de sang : cuire une créature dans un chaudron vanilla chauffé par un feu de camp (ou dans un chaudron d'alchimiste), puis remplir des fioles vides
 titre: Le focus du sang
 sous-titre:
+fais bouillir un mob dans un chaudron sur feu de camp et remplis ta fiole, normal
 
 
 [is_r_sang]
@@ -482,6 +538,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune du sang
 sous-titre:
+huit fioles de sang autour d'une rune, ambiance vampire edgelord assumée
 
 
 [is_f_foudre]
@@ -490,6 +547,7 @@ sous-titre:
 # note : bouteille de foudre : fiole vide utilisée sur un creeper chargé
 titre: Le focus de la foudre
 sous-titre:
+va coller une fiole vide sur un creeper chargé, tkt ça passe creme
 
 
 [is_r_foudre]
@@ -498,6 +556,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune de la foudre
 sous-titre:
+de l'électricité en bouteille pour griller tes potes comme des merguez, chikor style
 
 
 [is_f_feu]
@@ -506,6 +565,7 @@ sous-titre:
 # note : bâton de blaze (Nether)
 titre: Le focus du feu
 sous-titre:
+un baton de blaze du nether, basique mais efficace pour tout cramer
 
 
 [is_r_feu]
@@ -514,6 +574,7 @@ sous-titre:
 # note : 8 focus de l'école autour d'une rune vierge
 titre: La rune du feu
 sous-titre:
+huit batons de blaze sur une rune pour jouer au pyromancien sur le serv
 
 
 [is_fragment]
@@ -522,6 +583,7 @@ sous-titre:
 # note : butin : cités antiques, bibliothèques de forteresse, trésors, murs des catacombes, Citadelle, cités de l'End
 titre: Les fragments de savoir ancien
 sous-titre:
+des vieux bouts de papier cachés partout sous terre, ramasse-en huit sans faire le flemmard
 
 
 [is_manuscrit]
@@ -530,6 +592,7 @@ sous-titre:
 # note : 8 fragments de savoir ancien autour d'un éclat d'écho ; se consomme pour apprendre un sort eldritch, qui se fabrique ensuite avec un éclat d'écho comme focus
 titre: Le manuscrit eldritch
 sous-titre:
+huit fragments autour d'un éclat d'écho, tu le croques et tu débloques un sort interdit
 
 
 [is_cs_abysse]
@@ -539,6 +602,7 @@ sous-titre:
 # note : Cataclysm Spellbooks : 8 coraux cristallisés (ou fragments, lâchés par les golems de corail de Cataclysm ; 4 fragments = 1 corail) autour d'une rune vierge. Sert aux robes de sorcier abyssal (étoffes arcaniques + 1 rune par pièce) et à l'orbe abyssal
 titre: La rune abyssale
 sous-titre:
+des coraux de cataclysm autour d'une rune, pour le stuff abyssal bien stylé
 
 
 [is_arm_ecole]
@@ -547,6 +611,7 @@ sous-titre:
 # note : une pièce d'armure de sorcier + 1 rune d'école + 1 essence arcanique, à l'établi (sans forme) ou à la table de forgeron (rune en modèle). Feu : pyromancien ; glace : cryomancien ; foudre : électromancien ; sacré : prêtre ; ender : marcheur de l'ombre ; sang : cultiste ; évocation : archévocateur ; nature : pestiféré
 titre: Une armure d'école
 sous-titre:
+spécialise ta robe de sorcier avec une rune d'école pour taper plus fort
 
 
 [is_arm_netherite]
@@ -558,6 +623,7 @@ sous-titre:
 # note : table de forgeron : pièce d'armure de sorcier + modèle d'amélioration en netherite + lingot de netherite
 titre: L'armure de mage de bataille
 sous-titre:
+upgrade ta robe de mage a la netherite pour tank comme un guerrier tout en castant
 
 
 [is_baton_glace]
@@ -568,6 +634,7 @@ sous-titre:
 # note : manche givré = 4 os gelés + 3 lingots arcaniques ; bâton = manche givré + éclat de permafrost (sans forme). L'éclat de permafrost se trouve dans les quartiers du capitaine du brise-glace empalé (océans gelés, pics de glace)
 titre: Le bâton de glace
 sous-titre:
+braque les quartiers du capitaine dans le brise-glace et assemble ce baton bien givré
 
 
 [is_baguette]
@@ -578,6 +645,7 @@ sous-titre:
 # note : cœur énergisé = 8 bouteilles de foudre autour d'un bloc de cuivre ; s'utilise sur un paratonnerre posé pour obtenir la baguette (Rod o' Lightning)
 titre: La baguette de foudre
 sous-titre:
+clique avec ton coeur énergisé sur un paratonnerre et récupère ta baguette de zeus
 
 
 [is_boussole]
@@ -587,6 +655,7 @@ sous-titre:
 # note : 4 essences arcaniques + 4 lingots de fer + 1 lanterne des âmes ; pointe vers les catacombes les plus proches
 titre: La boussole errante
 sous-titre:
+l'objet qui t'indique les catacombes les plus proches, pratique si t'as aucun sens d'orientation
 
 
 [is_catacombes]
@@ -595,6 +664,7 @@ sous-titre:
 # note : structure souterraine de l'Overworld (sous y = 20), dans la plupart des biomes tempérés, de forêt, de taïga, de jungle, de plaine, de savane, de désert et de marais
 titre: Les catacombes
 sous-titre:
+creuse sous y=20 pour tomber sur le donjon souterrain, oublie pas les torches la chieneté
 
 
 [is_roi]
@@ -603,6 +673,7 @@ sous-titre:
 # note : boss des catacombes ; lâche à chaque joueur une clé d'os qui ouvre les coffres-forts des catacombes. Son œil du portail de l'End (endrem:evil_eye) ne tombe qu'à la première victoire du serveur (paliers.js)
 titre: Le Roi mort
 sous-titre:
+le squelette en or qui campe son trone, fume-le pour sa clé d'os et son loot
 
 
 [is_butin_roi]
@@ -612,6 +683,7 @@ sous-titre:
 # note : butin du Roi mort, comme le Necronomicon (grimoire unique aux sorts verrouillés) ; aucune recette
 titre: Le sceptre du Roi mort
 sous-titre:
+le baton de sang ou le necronomicon du roi mort, pur trophée de flex
 
 
 [is_tyros]
@@ -620,6 +692,7 @@ sous-titre:
 # note : boss de la Citadelle (Nether, biomes des bastions) ; lâche essence de cendre, éclat d'âme divin, faux décrépite, chevalière du traître, et à chaque joueur une clé décrépite qui ouvre les coffres-forts de la Citadelle
 titre: L'Écho de Tyros
 sous-titre:
+le boss de la citadelle en feu, couche-le pour sa clé décrépite et les coffres-forts
 
 
 [is_pyrium]
@@ -628,6 +701,7 @@ sous-titre:
 # note : butin des coffres-forts de la Citadelle seulement (avec éclats de mithril, débris antiques, netherite)
 titre: Le lingot de pyrium
 sous-titre:
+uniquement dans les coffres-forts de la citadelle, ouvre l'oeil apres avoir fumé tyros
 
 
 [is_baton_pyrium]
@@ -636,4 +710,5 @@ sous-titre:
 # note : 2 lingots de pyrium + 1 lingot de netherite + 1 étoffe arcanique
 titre: Le bâton de pyrium
 sous-titre:
+le baton du boss final côté feu, de quoi envoyer des météores trkl
 

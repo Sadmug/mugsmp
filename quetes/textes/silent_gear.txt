@@ -18,6 +18,7 @@ sous-titre:
 # note : donné à la première connexion (spawn_with_starter_blueprints = true). Clic droit pour l'ouvrir : plans de manche, pioche, pelle, hache, houe et épée. Principe du mod : un outil s'assemble à partir de pièces, et chaque pièce prend les statistiques et les traits de son matériau
 titre: Le colis de plans
 sous-titre:
+ouvre ton colis de plans, ici tu forges tes outils pièce par pièce comme un chef
 
 
 [sg_enclume]
@@ -26,6 +27,7 @@ sous-titre:
 # note : 3 pierres taillées + 1 terre. On y pose un objet puis on le frappe avec un couteau ou un marteau (recettes « tool action »)
 titre: Enclume de pierre
 sous-titre:
+pose tes ressources dessus et tape avec ton couteau ou marteau, simple et efficace
 
 
 [sg_pieces]
@@ -34,6 +36,7 @@ sous-titre:
 # note : donne 4 : 1 pierre taillée, 1 terre, 1 bâton
 titre: Pièces d'outil grossières
 sous-titre:
+des bouts de caillou et de boue pour crafter tes tout premiers outils de galérien
 
 
 [sg_couteau]
@@ -42,6 +45,7 @@ sous-titre:
 # note : 1 pierre taillée + 1 pièce d'outil grossière
 titre: Couteau grossier
 sous-titre:
+le couteau du pauvre pour découper tes bûches sur l'enclume en pierre
 
 
 [sg_marteau]
@@ -50,6 +54,7 @@ sous-titre:
 # note : 2 pierres taillées + 1 pièce grossière. Sur l'enclume de pierre : 1 pierre taillée donne 9 cailloux, un lingot donne sa poudre, une carapace de shulker donne de la carapace broyée
 titre: Marteau grossier
 sous-titre:
+tape sur tes lingots ou pierres avec ça sur l'enclume pour tout concasser
 
 
 [sg_planche]
@@ -58,6 +63,7 @@ sous-titre:
 # note : une bûche frappée au couteau sur l'enclume de pierre donne 6 planches ; le tailleur de pierre en donne 8 par bûche
 titre: Planches à gabarit
 sous-titre:
+des planches pour tes gabarits jetables, le tailleur de pierre t'en file huit d'un coup
 
 
 [sg_gabarit]
@@ -66,6 +72,7 @@ sous-titre:
 # note : même recette qu'un plan, avec des planches à gabarit à la place du papier (pioche : 3 planches + 2 bâtons). Un gabarit ne sert qu'une fois, un plan sert indéfiniment
 titre: Un gabarit
 sous-titre:
+le patron version jetable, il disparaît au premier craft mais dépanne bien au début
 
 
 [sg_papier]
@@ -74,6 +81,7 @@ sous-titre:
 # note : donne 4 : 4 papiers + 1 colorant bleu. Les fleurs de lin donnent du colorant bleu
 titre: Papier à plans
 sous-titre:
+du papier teinté en bleu pour fabriquer des vrais plans réutilisables à l'infini
 
 
 [sg_plan]
@@ -82,6 +90,7 @@ sous-titre:
 # note : pioche : 3 papiers à plans + 2 bâtons. Un plan par type d'objet. Le classeur de plans (1 livre, 1 laine, 1 lingot d'or, 3 planches à gabarit) les range et s'utilise comme un plan
 titre: Un plan
 sous-titre:
+celui-là est permanent wallah, range-les dans un classeur pour pas encombrer tes coffres
 
 
 [sg_manche]
@@ -90,6 +99,7 @@ sous-titre:
 # note : plan de manche : 2 papiers à plans + 2 bâtons. Manches : le plan + 2 matériaux de manche, donne 4. Tiges vanilla utilisables : tiges de pierre (2 pierres taillées donnent 4) et de fer (2 lingots donnent 4)
 titre: Manches
 sous-titre:
+la base de tout bon outil, choisis bien le matériau pour gratter des bonus
 
 
 [sg_tete]
@@ -98,6 +108,7 @@ sous-titre:
 # note : le plan de pioche + 3 matériaux principaux. Le plan n'est pas consommé. Hors table spéciale, les matériaux doivent tous être les mêmes
 titre: Tête de pioche
 sous-titre:
+trois matériaux du même type sur ton plan et t'as ta tête de pioche
 
 
 [sg_pioche]
@@ -106,6 +117,7 @@ sous-titre:
 # note : tête de pioche + manche. Un outil vanilla posé seul dans la grille se convertit en outil Silent Gear (recettes gear/convert : pierre, fer, or, diamant, netherite, armures en cuir comprises)
 titre: Première pioche Silent Gear
 sous-titre:
+assemble la tête et le manche, ou recycle même une vieille pioche vanilla direct
 
 
 [sg_materiaux]
@@ -114,6 +126,7 @@ sous-titre:
 # note : l'infobulle d'un objet utilisable porte la mention « SGear Material » avec ses statistiques et ses traits par type de pièce. Le mod déclare 92 matériaux (bois, pierre, silex, fer, or, diamant, émeraude, obsidienne, netherite, cuir, laine, os...) et Silent's Gems y ajoute ses gemmes
 titre: Lire un matériau
 sous-titre:
+lis bien l'infobulle sgear material avant de crafter n'importe quoi, chaque bloc a ses traits
 
 
 [sg_outils]
@@ -123,6 +136,7 @@ sous-titre:
 # note : plan de hache : 3 papiers + 2 bâtons. Outils de zone (plans à part) : marteau (mine en 3x3), excavatrice (creuse en 3x3), scie (abat un arbre entier), faucille, mattock, paxel (pioche, hache et pelle en un)
 titre: Hache et pelle
 sous-titre:
+la hache et la pelle qui vont avec, check les plans 3x3 si t'es flemmard
 
 
 [sg_epee]
@@ -131,6 +145,7 @@ sous-titre:
 # note : plan d'épée : 2 papiers + 1 bâton. Autres armes : dague (rapide, faible), katana (plus lourd), machette (épée, hache et faucille), lance (plus longue portée), masse, trident, fronde
 titre: Épée
 sous-titre:
+fais-toi une vraie lame custom, ou test le katana et la lance pour le style
 
 
 [sg_arc]
@@ -140,6 +155,7 @@ sous-titre:
 # note : branches d'arc (plan : 3 papiers + 3 bâtons) + manche + corde. Corde : plan de corde (3 papiers + 3 ficelles) + 3 matériaux de corde. Flèches : pointes + manche + empennage
 titre: Arc
 sous-titre:
+un arc sur mesure avec la corde qui va bien, fini les arcs en carton
 
 
 [sg_armure]
@@ -148,6 +164,7 @@ sous-titre:
 # note : plan de plastron : 8 papiers à plans ; casque 5, bottes 4. Les plaques demandent le plan + des matériaux principaux, puis se fabriquent seules en plastron
 titre: Plastron
 sous-titre:
+la grosse sappe modulaire, choisis les bons matériaux pour tanker comme un mur
 
 
 [sg_doublure]
@@ -157,6 +174,7 @@ sous-titre:
 # note : plan de doublure : 3 papiers à plans, 2 laines, 2 ficelles. Doublure : le plan + 1 matériau. Se fabrique avec les plaques pour une armure doublée
 titre: Doublure
 sous-titre:
+glisse une petite doublure dans ton armure pour avoir chaud et gratter des stats
 
 
 [sg_pointe]
@@ -165,6 +183,7 @@ sous-titre:
 # note : plan de pointe : 2 papiers à plans, 1 papier, 1 pierre. Pointe : le plan + 1 matériau. Se fabrique ensuite avec un outil ou une arme existants pour changer leurs statistiques
 titre: Pointe
 sous-titre:
+rajoute une pointe sur ton outil déjà craft pour booster son niveau de minage
 
 
 [sg_poignee]
@@ -175,6 +194,7 @@ sous-titre:
 # note : plan de poignée : 2 papiers à plans + 1 laine. Plan de lien : 1 papier à plans + 2 ficelles. Chaque pièce : son plan + 1 matériau
 titre: Poignée et lien
 sous-titre:
+le grip et le lien en plus sur ton manche, chaque détail compte pour cook
 
 
 [sg_base_amelioration]
@@ -184,6 +204,7 @@ sous-titre:
 # note : donne 4 : 2 papiers, 1 planche, 1 pierre. Base avancée : 3 pépites de diamant, 2 colorants bleus, 1 base, 3 pépites d'or. Améliorations : cuillère (base avancée + pelle en diamant, la pioche creuse aussi la terre), carton rouge, traceur de chemin. Elles se posent à la table de forgeron avec un bâton à la place du gabarit
 titre: Base d'amélioration
 sous-titre:
+la base des upgrades malines, genre la cuillère pour creuser la terre à la pioche
 
 
 [sg_kit]
@@ -192,6 +213,7 @@ sous-titre:
 # note : 1 bâton, 5 planches à gabarit, 1 pierre. On le remplit en le fabriquant avec des matériaux, puis on le fabrique avec l'objet abîmé. Un objet Silent Gear usé jusqu'au bout devient « cassé » mais reste réparable
 titre: Kit de réparation
 sous-titre:
+un kit de secours en bois, même à zéro dura un outil silent gear casse pas
 
 
 [sg_kit_solide]
@@ -200,6 +222,7 @@ sous-titre:
 # note : 1 tige de fer, 5 lingots de fer, 1 diamant. Entre les deux : kit grossier (1 bâton, 5 planches à gabarit, 1 lingot de fer). Kit de modification (4 planches à gabarit, 1 lingot de fer, 1 bâton) : retire une pièce d'un objet
 titre: Kit de réparation solide
 sous-titre:
+répare tes gros outils sans te ruiner, pense au kit de modif pour changer une pièce
 
 
 [sg_lin]
@@ -208,6 +231,7 @@ sous-titre:
 # note : le lin sauvage pousse dans le monde de base. Autres fibres : plante duveteuse sauvage (boules de duvet), tendon lâché par certains animaux (à sécher au four puis à défaire en 3 fibres), soie fine lâchée rarement par les araignées
 titre: Lin
 sous-titre:
+récolte du lin sauvage dans les plaines, c'est ta nouvelle source de ficelle gratuite
 
 
 [sg_ficelle]
@@ -216,6 +240,7 @@ sous-titre:
 # note : 2 fibres de lin
 titre: Ficelle de lin
 sous-titre:
+deux fibres de lin et hop une ficelle, même plus besoin de chasser les araignées
 
 
 [sg_melangeur]
@@ -224,6 +249,7 @@ sous-titre:
 # note : 5 pierres, 1 ficelle de lin, 1 planche. Première machine à alliages
 titre: Mélangeur grossier
 sous-titre:
+ton premier mixeur à métaux, pas très high-tech mais ça dépanne pour les alliages
 
 
 [sg_alliage_brut]
@@ -232,6 +258,7 @@ sous-titre:
 # note : produit du mélangeur grossier ; quels matériaux il accepte et en quelles proportions : non vérifié (dans le code du mod)
 titre: Alliage brut
 sous-titre:
+un mélange un peu dégueulasse en apparence mais les stats suivent quand même
 
 
 [sg_bort]
@@ -240,6 +267,7 @@ sous-titre:
 # note : minerai du monde de base (versions pierre et ardoise des abîmes)
 titre: Bort
 sous-titre:
+du diamant industriel tout noir, ça sert surtout à sertir tes bijoux comme un pro
 
 
 [sg_bijoutier]
@@ -248,6 +276,7 @@ sous-titre:
 # note : 2 planches, 1 diamant, 1 papier à plans, 2 bâtons, 1 lingot de fer
 titre: Outils de bijoutier
 sous-titre:
+la mallette de joaillier pour crafter des bagues et faire le chikor au spawn
 
 
 [sg_anneau]
@@ -257,6 +286,7 @@ sous-titre:
 # note : plan d'anneau : 4 papiers à plans + 2 lingots d'or. L'anneau se fabrique en métal et peut recevoir une sertissure (bort + matériau). Existe aussi : bracelet et collier. Ils se portent dans les emplacements Curios
 titre: Anneau
 sous-titre:
+une bague sertie dans ton slot curios pour gratter des effets passifs trkl
 
 
 [sg_g_gemme]
@@ -265,6 +295,7 @@ sous-titre:
 # note : 21 gemmes : rubis, cornaline, topaze, citrine, héliodore, moldavite, péridot, turquoise, kyanite, saphir, iolite, alexandrite, ammolite, quartz rose, diamant noir, diamant blanc, grenat, aigue-marine, tanzanite, opale, perle. Chacune a un minerai dans le monde de base, le Nether et l'End. Chaque gemme est un matériau Silent Gear (rubis : durabilité 1024, vitesse 6) et donne des blocs décoratifs par 12 (briques, tuiles, verre), une lampe et une « glowrose »
 titre: Une gemme de Silent's Gems
 sous-titre:
+vingt-et-une nouvelles gemmes à miner partout, fais-toi des outils ou des blocs qui brillent
 
 
 [sg_g_engrais]
@@ -274,6 +305,7 @@ sous-titre:
 # note : donne 8 : 1 gemme + 3 poudres d'os. Fait pousser des glowroses sur l'herbe
 titre: Poudre d'os scintillante
 sous-titre:
+de l'engrais de riche pour faire pousser des fleurs lumineuses dans ton jardin
 
 
 [sg_g_chaos]
@@ -282,6 +314,7 @@ sous-titre:
 # note : minerai de chaos, monde de base seulement
 titre: Essence de chaos
 sous-titre:
+ramasse cette essence de chaos sous terre, tu vas en avoir besoin pour la suite
 
 
 [sg_g_argent]
@@ -290,6 +323,7 @@ sous-titre:
 # note : minerai d'argent du monde de base, à fondre. L'argent fait partie des matériaux unifiés du pack (config/almostunified) : objet final à confirmer en jeu
 titre: Argent
 sous-titre:
+fais fondre du minerai d'argent, ça sert pour les manches renforcés et les bijoux
 
 
 [sg_g_manche]
@@ -298,6 +332,7 @@ sous-titre:
 # note : donne 2 : 1 lingot d'or, 1 lingot de fer, 1 essence de chaos. Version argent : lingot d'argent à la place de l'or. Ce sont des matériaux de manche
 titre: Manche renforcé
 sous-titre:
+un manche en or dopé au chaos pour faire passer tes outils au niveau supérieur
 
 
 [sg_fer_cramoisi]
@@ -306,6 +341,7 @@ sous-titre:
 # note : minerai du Nether (versions netherrack et pierre noire), à fondre
 titre: Fer cramoisi
 sous-titre:
+file dans le nether miner ce fer rouge, premier vrai métal sérieux du mod
 
 
 [sg_or_blaze]
@@ -314,6 +350,7 @@ sous-titre:
 # note : 1 lingot d'or + 4 poudres de blaze ; 2 poudres seulement à la forge à alliages
 titre: Or de blaze
 sous-titre:
+de l'or infusé au blaze, parfait pour tes alliages et machines du palier deux
 
 
 [sg_acier_cramoisi]
@@ -322,6 +359,7 @@ sous-titre:
 # note : 2 bâtons de blaze, 4 lingots de fer cramoisi, 1 crème de magma
 titre: Acier cramoisi
 sous-titre:
+tu mélanges fer cramoisi, blaze et magma pour obtenir un métal qui rigole zéro
 
 
 [sg_forge]
@@ -330,6 +368,7 @@ sous-titre:
 # note : 4 lingots d'acier cramoisi, 3 pierres noires, 1 bloc de fer. Alliages de métaux. Recettes fixes lues : acier à haute teneur en carbone (1 lingot de fer + 3 charbons), or de blaze, acier cramoisi (1 bloc de fer cramoisi, 2 bâtons de blaze, 1 crème de magma), électrum azur, acier tyrien
 titre: Forge à alliages
 sous-titre:
+la vraie forge à métaux, laisse tomber ton vieux mélangeur en pierre mtn
 
 
 [sg_alliage]
@@ -338,6 +377,7 @@ sous-titre:
 # note : lingot produit par la forge à partir d'un mélange de métaux choisi par le joueur ; règles du mélange non vérifiées (dans le code du mod)
 titre: Lingot d'alliage
 sous-titre:
+crée ta propre recette secrète en mixant les métaux que tu veux dans la forge
 
 
 [sg_recycleur]
@@ -347,6 +387,7 @@ sous-titre:
 # note : 1 piston, 4 lingots de fer cramoisi, 1 bloc de fer, 1 obsidienne. Démonte un objet en ses composants
 titre: Recycleur
 sous-titre:
+regrets sur un craft, balance ton outil là-dedans pour récupérer toutes ses pièces propres
 
 
 [sg_revetement]
@@ -356,6 +397,7 @@ sous-titre:
 # note : plan de revêtement : 4 papiers à plans, 1 diamant, 1 émeraude. Revêtement : le plan + 1 fiole vide + 1 matériau. Gabarit de revêtement : 1 gabarit d'amélioration en netherite + 1 papier à plans + 1 bort ; se duplique avec 7 diamants et 1 netherrack. Pose à la table de forgeron : objet + revêtement + gabarit
 titre: Revêtement
 sous-titre:
+rajoute une couche de peinture blindée sur ton stuff à la table de forgeron
 
 
 [sg_classeur_grades]
@@ -365,6 +407,7 @@ sous-titre:
 # note : 2 quartz, 3 lingots de fer, 1 base d'amélioration avancée, 3 lingots d'or de blaze. Donne un grade à un matériau (E, D, C, B, A, S, SS, SSS, MAX) en consommant un catalyseur. Niveau 1 : poudre luisante (1 bâton, 2 poudres de pierre lumineuse, 1 quartz, donne 4). Niveau 2 : poudre ardente (poudre d'or de blaze + 2 poudres de pierre lumineuse). Niveau 3 : poudre scintillante (fruit de chorus éclaté : palier 3)
 titre: Classeur de matériaux
 sous-titre:
+fais monter tes matériaux jusqu'au rang max avec du catalyseur, la loterie légale
 
 
 [sg_chargeur]
@@ -373,6 +416,7 @@ sous-titre:
 # note : 2 blocs de quartz, 2 verres, 4 pierres noires polies, 1 bloc d'or de blaze (9 lingots). Se charge quand il est exposé à la lumière des étoiles ; son interface affiche une charge et un « niveau de structure » (ce qui fait monter ce niveau : non vérifié)
 titre: Chargeur stellaire
 sous-titre:
+pose-le dehors face aux étoiles pour qu'il se charge tranquille pendant la nuit
 
 
 [sg_charge]
@@ -381,6 +425,7 @@ sous-titre:
 # note : le chargeur pose l'enchantement « Star Charged » sur un matériau, ce qui augmente nettement ses statistiques. Catalyseurs : niveau 1 poudre d'or de blaze (lingot frappé au marteau sur l'enclume de pierre), niveau 2 poudre d'argent azur (End), niveau 3 poudre de métal stellaire
 titre: Matériau chargé
 sous-titre:
+balance tes matériaux dedans pour poser star charged et exploser leurs statistiques
 
 
 [sg_argent_azur]
@@ -389,6 +434,7 @@ sous-titre:
 # note : minerai de l'End, à fondre
 titre: Argent azur
 sous-titre:
+va gratter les îles de l'end pour trouver ce métal bleu tout frais
 
 
 [sg_electrum_azur]
@@ -397,6 +443,7 @@ sous-titre:
 # note : 2 lingots d'or, 4 lingots d'argent azur, 1 perle de l'Ender
 titre: Électrum azur
 sous-titre:
+mixe or, argent azur et ender pearl pour débloquer la tier list de l'end
 
 
 [sg_acier_tyrien]
@@ -405,6 +452,7 @@ sous-titre:
 # note : forge à alliages seulement : 1 lingot d'acier cramoisi, 1 lingot d'électrum azur, 1 carapace de shulker broyée, 1 fragment de netherite
 titre: Acier tyrien
 sous-titre:
+le métal des boss, faut du cramoisi, de l'azur, du shulker et de la netherite
 
 
 [sg_super_melangeur]
@@ -413,6 +461,7 @@ sous-titre:
 # note : 5 blocs d'acier tyrien, 1 gemme sur mesure (diamant + émeraude au recristalliseur), 1 balise. Fait des alliages de n'importe quels matériaux. Recristalliseur (alliages de gemmes) : 4 lingots d'électrum azur, 1 émeraude, 1 diamant, 2 blocs de purpur, 1 bloc d'or
 titre: Super mélangeur
 sous-titre:
+la machine ultime qui fusionne absolument tout, oui ça coûte une balise mais c'est carré
 
 
 [sg_metal_stellaire]
@@ -421,6 +470,7 @@ sous-titre:
 # note : donne 3 : 1 poudre d'électrum azur, 2 poudres d'argent azur, 1 poudre d'or de blaze, 1 fragment d'étoile du Nether (1 étoile donne 9 fragments). Catalyseur de niveau 3 du chargeur stellaire
 titre: Poudre de métal stellaire
 sous-titre:
+la poudre niveau trois pour le chargeur stellaire, faite à base d'étoile du nether
 
 
 [sg_presse]
@@ -431,6 +481,7 @@ sous-titre:
 # note : 4 obsidiennes, 2 lingots d'acier tyrien, 2 tiges de fer. Un matériau métallique donne 2 tôles. Les tôles et les tissus sont les matériaux des ailes d'élytre
 titre: Presse à métaux
 sous-titre:
+écrase tes lingots en tôles fines, ça te servira bientôt pour fabriquer tes ailes
 
 
 [sg_elytre_plan]
@@ -439,6 +490,7 @@ sous-titre:
 # note : recette retirée avant le palier 4 (plan et gabarit). 2 lingots d'or, 1 élytre, 4 membranes de phantom, 1 papier à plans
 titre: Plan d'élytre
 sous-titre:
+le plan des ailes custom, bloqué jusqu'au palier quatre histoire de pas tricher
 
 
 [sg_elytre]
@@ -447,4 +499,5 @@ sous-titre:
 # note : ailes (le plan + matériaux de type tissu ou tôle) + un lien. Avant le palier 4, le script la retire du torse comme toute élytre. Le mod la déclare aussi dans l'emplacement Curios « dos »
 titre: Élytre Silent Gear
 sous-titre:
+tes propres élytres modulaires sur le dos, réparables et boostées aux meilleurs alliages
 

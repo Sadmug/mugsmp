@@ -18,6 +18,7 @@ sous-titre:
 # note : 5 lingots de fer + 1 piston ; assemble un CAD à partir de ses composants et charge les balles de sort dans un CAD, un outil ou une armure
 titre: L'assembleur de CAD
 sous-titre:
+l'établi high-tech qui assemble ton flingue a sorts et charge tes balles dedans
 
 
 [ps_chassis_fer]
@@ -26,6 +27,7 @@ sous-titre:
 # note : 4 lingots de fer en L couché ; le châssis est le seul composant obligatoire d'un CAD
 titre: Le châssis en fer
 sous-titre:
+quatre lingots de fer en forme de pistolet, la carcasse de ton premier cad
 
 
 [ps_cad]
@@ -34,6 +36,7 @@ sous-titre:
 # note : poser le châssis dans l'assembleur de CAD : le CAD sort à droite. Un CAD fait d'un seul châssis ne sait que fabriquer la poudre psi ; remis dans une grille de fabrication, il redevient un châssis
 titre: Le premier CAD
 sous-titre:
+pose juste le châssis dans l'assembleur et récupère ton tout premier pistolet psionique
 
 
 [ps_poudre]
@@ -42,6 +45,7 @@ sous-titre:
 # note : jeter de la poudre de redstone au sol, se tenir à côté et lancer avec un CAD sans sort sélectionné (clic droit) : chaque redstone devient une poudre psi
 titre: La poudre psi
 sous-titre:
+balance de la redstone au sol et tire a coté avec ton cad vide
 
 
 [ps_guide]
@@ -51,6 +55,7 @@ sous-titre:
 # note : jeter un livre au sol et lancer avec le CAD, comme pour la poudre : il devient le guide du mod (en anglais, avec des tutoriels de programmation). N'importe quel guide Patchouli valide la tâche
 titre: L'Encyclopaedia Psionica
 sous-titre:
+tire sur un livre posé au sol, va falloir lire un peu d'anglais pour programmer
 
 
 [ps_coeur]
@@ -59,6 +64,7 @@ sous-titre:
 # note : 4 lingots de fer autour d'une poudre psi ; le cœur fixe la complexité des sorts et le nombre de « tricks » par sort (un seul pour le cœur basique)
 titre: Le cœur basique
 sous-titre:
+le processeur entrée de gamme pour ton cad, un seul trick par sort au début
 
 
 [ps_socket]
@@ -67,6 +73,7 @@ sous-titre:
 # note : 1 poudre psi + 2 lingots de fer ; 4 balles, sorts jusqu'à 5x5. Un CAD capable de lancer des sorts demande châssis + cœur + socket, assemblés dans l'assembleur
 titre: Le socket basique
 sous-titre:
+châssis, coeur et socket dans l'assembleur, la t'as enfin un vrai cad qui tire
 
 
 [ps_programmeur]
@@ -75,6 +82,7 @@ sous-titre:
 # note : 1 poudre psi + 5 lingots de fer ; grille 9x9 où l'on écrit les sorts pièce par pièce (clic droit sur une case pour choisir une pièce)
 titre: Le programmeur de sorts
 sous-titre:
+une grille neuf par neuf pour coder tes sorts en mode scratch version gamer
 
 
 [ps_balle]
@@ -83,6 +91,7 @@ sous-titre:
 # note : 1 poudre psi + 1 lingot de fer côte à côte. Clic droit avec la balle sur le programmeur pour y copier le sort, puis la charger dans le CAD à l'assembleur
 titre: La balle de sort
 sous-titre:
+copie ton programme dessus sur le programmeur puis charge la balle dans ton cad
 
 
 [ps_psimetal]
@@ -91,6 +100,7 @@ sous-titre:
 # note : jeter des lingots d'or au sol et lancer à côté un sort contenant « Trick: Infusion » (un CAD en fer suffit) : chaque lingot devient un psimétal
 titre: Le psimétal
 sous-titre:
+jette des lingots d'or au sol et lance un sort d'infusion juste a coté
 
 
 [ps_chassis_psimetal]
@@ -99,6 +109,7 @@ sous-titre:
 # note : 4 psimétaux en L couché, ou un châssis en or jeté au sol et infusé par « Trick: Infusion ». Exigé pour « Trick: Greater Infusion » et « Trick: Ebony & Ivory »
 titre: Le châssis en psimétal
 sous-titre:
+passe au psimétal pour débloquer les infusions supérieures, l'ébène et l'ivoire plus tard
 
 
 [ps_psigemme]
@@ -107,6 +118,7 @@ sous-titre:
 # note : jeter des diamants au sol et lancer à côté un sort contenant « Trick: Greater Infusion » avec un CAD à châssis en psimétal ou mieux
 titre: La gemme psi
 sous-titre:
+même combine sur des diamants avec greater infusion, tkt ça transforme tout seul
 
 
 [ps_chassis_or]
@@ -116,6 +128,7 @@ sous-titre:
 # note : 4 lingots d'or en L couché ; plus de puissance et de rendement que le fer
 titre: Le châssis en or
 sous-titre:
+le bling en or qui tape un peu plus fort que le fer
 
 
 [ps_batterie]
@@ -124,6 +137,7 @@ sous-titre:
 # note : 1 poudre psi entre 1 lingot de fer et 1 lingot d'or ; composant facultatif, petite réserve d'énergie psi utilisée avant que le CAD ne puise dans la vie du lanceur
 titre: La batterie basique
 sous-titre:
+une petite batterie tampon pour éviter de piocher dans ta barre de vie direct
 
 
 [ps_colorant]
@@ -133,6 +147,7 @@ sous-titre:
 # note : 1 lingot de fer, 2 verres, 1 poudre psi au-dessus et un colorant au centre (les seize teintures ; ici une seconde poudre psi). Composant facultatif, purement esthétique : couleur des sorts
 titre: Le colorant de CAD
 sous-titre:
+le skin purement cosmétique pour changer la couleur de tes rayons laser
 
 
 [ps_arcenciel]
@@ -142,6 +157,7 @@ sous-titre:
 # note : même recette avec des cristaux de prismarine au centre
 titre: Le colorant arc-en-ciel
 sous-titre:
+des cristaux de prismarine pour transformer tes sorts en mode rgb gamer
 
 
 [ps_b_projectile]
@@ -150,6 +166,7 @@ sous-titre:
 # note : flèche + poudre psi + lingot de fer, ou balle simple + flèche ; le sort s'exécute là où le projectile arrive
 titre: La balle projectile
 sous-titre:
+tire ton sort a distance comme un sniper au lieu de tout lancer sur toi
 
 
 [ps_b_boucle]
@@ -158,6 +175,7 @@ sous-titre:
 # note : ficelle + poudre psi + lingot de fer, ou balle simple + ficelle ; relance le sort quatre fois par seconde tant que le CAD reste en main
 titre: La balle en boucle
 sous-titre:
+maintiens le cad en main et ton sort se relance quatre fois par seconde non-stop
 
 
 [ps_b_cercle]
@@ -166,6 +184,7 @@ sous-titre:
 # note : boule de slime ou boule de neige + poudre psi + lingot de fer, ou balle simple + boule
 titre: La balle en cercle
 sous-titre:
+ajoute une boule de slime pour répéter la séquence de sort en zone circulaire
 
 
 [ps_b_retard]
@@ -176,6 +195,7 @@ sous-titre:
 # note : poudre psi + lingot de fer + poudre à canon (grenade), poudre de redstone (charge) ou bouton (mine) ; ou balle simple + l'ingrédient
 titre: Les balles à déclenchement
 sous-titre:
+grenade a retardement, mine au sol ou charge a distance, choisis ton piège
 
 
 [ps_detonateur]
@@ -184,6 +204,7 @@ sous-titre:
 # note : 1 bouton + 2 lingots de fer + 1 poudre psi ; déclenche toutes vos charges de sort dans un rayon de 32 blocs
 titre: Le détonateur
 sous-titre:
+le bouton rouge pour faire péter toutes tes charges a trente-deux blocs a la ronde
 
 
 [ps_batterie2]
@@ -192,6 +213,7 @@ sous-titre:
 # note : 1 psimétal entre 1 lingot de fer et 1 lingot d'or
 titre: La batterie étendue
 sous-titre:
+plus de batterie de secours avec du psimétal pour enchainer les sorts trkl
 
 
 [ps_coeur2]
@@ -200,6 +222,7 @@ sous-titre:
 # note : 4 psimétaux autour d'une poudre de redstone ; deux fois la complexité du cœur basique, trois tricks par sort
 titre: Le cœur surcadencé
 sous-titre:
+double la complexité et monte a trois tricks, ton code commence a ressembler a quelque chose
 
 
 [ps_socket2]
@@ -208,6 +231,7 @@ sous-titre:
 # note : 1 poudre de redstone + 2 psimétaux ; 6 balles, sorts jusqu'à 7x7
 titre: Le socket de signalisation
 sous-titre:
+six balles en chargeur et des grilles sept par sept pour tes gros programmes
 
 
 [ps_coeur2b]
@@ -216,6 +240,7 @@ sous-titre:
 # note : 4 psimétaux autour d'une poudre de glowstone ; moins de complexité que le surcadencé, quatre tricks par sort
 titre: Le cœur conducteur
 sous-titre:
+moins complexe mais monte a quatre tricks par sort, histoire d'enchainer les effets
 
 
 [ps_socket2b]
@@ -224,6 +249,7 @@ sous-titre:
 # note : 1 poudre de glowstone + 2 psimétaux ; 8 balles, sorts jusqu'à 6x6
 titre: Le grand socket
 sous-titre:
+huit emplacements de balles et du six par six, le bon compromis pour varier
 
 
 [ps_batterie3]
@@ -232,6 +258,7 @@ sous-titre:
 # note : 1 gemme psi entre 1 lingot de fer et 1 lingot d'or
 titre: La batterie ultradense
 sous-titre:
+la grosse batterie a gemme psi pour lancer des sorts énormes sans suer
 
 
 [ps_coeur3]
@@ -240,6 +267,7 @@ sous-titre:
 # note : 1 poudre de redstone + 2 gemmes psi + 2 psimétaux
 titre: Le cœur hypercadencé
 sous-titre:
+le processeur overclocké aux gemmes psi, la tu fais tourner de vrais algorithmes
 
 
 [ps_socket3]
@@ -248,6 +276,7 @@ sous-titre:
 # note : 1 poudre de redstone + 1 gemme psi + 2 psimétaux ; 10 balles, tout sort qui tient dans le programmeur
 titre: Le socket transmissif
 sous-titre:
+dix balles et toute la grille neuf par neuf débloquée, zéro limite d'espace
 
 
 [ps_coeur3b]
@@ -256,6 +285,7 @@ sous-titre:
 # note : 1 poudre de glowstone + 2 gemmes psi + 2 psimétaux ; sept tricks par sort
 titre: Le cœur radiatif
 sous-titre:
+jusqu'a sept tricks dans un seul sort, si ça plante c'est skill issue
 
 
 [ps_socket3b]
@@ -264,6 +294,7 @@ sous-titre:
 # note : 1 poudre de glowstone + 1 gemme psi + 2 psimétaux ; 12 balles, sorts jusqu'à 8x8
 titre: L'énorme socket
 sous-titre:
+douze balles dans le chargeur, un vrai fusil a pompe de sorcier moderne
 
 
 [ps_lecteur]
@@ -273,6 +304,7 @@ sous-titre:
 # note : 2 psimétaux + 1 poudre de redstone ; garde un sort en mémoire (accroupi, clic droit sur le programmeur pour copier dans un sens ou dans l'autre)
 titre: Le lecteur de sorts
 sous-titre:
+une clé usb magique pour sauvegarder tes sorts et les copier entre programmeurs
 
 
 [ps_outils]
@@ -283,6 +315,7 @@ sous-titre:
 # note : 1 gemme psi + psimétaux à la place du matériau + lingots de fer à la place des bâtons ; qualité proche du diamant. Chaque outil reçoit jusqu'à 3 balles à l'assembleur et lance son sort à chaque bloc cassé ; ils se réparent avec l'énergie psi
 titre: Les outils en psimétal
 sous-titre:
+ils se réparent au psi et balancent un sort a chaque bloc cassé, trop fort
 
 
 [ps_epee]
@@ -291,6 +324,7 @@ sous-titre:
 # note : 1 gemme psi + 1 psimétal + 1 lingot de fer ; lance son sort à chaque coup porté à une créature
 titre: L'épée en psimétal
 sous-titre:
+chaque coup d'épée déclenche ta balle intégrée en pleine tete du mob
 
 
 [ps_controleur]
@@ -299,6 +333,7 @@ sous-titre:
 # note : 1 verre + 1 psimétal + 1 poudre de redstone ; choisit le sort actif de chaque pièce de l'exosuit
 titre: Le contrôleur d'exosuit
 sous-titre:
+la télécommande pour switcher quel sort est actif sur chaque pièce de ton armure
 
 
 [ps_exosuit]
@@ -310,6 +345,7 @@ sous-titre:
 # note : 2 gemmes psi par pièce + psimétaux (casque 3, plastron 6, jambières 5, bottes 2). Un peu mieux que le fer ; 3 balles par pièce. Casque : sort déclenché par son capteur ; plastron : à chaque dégât reçu ; jambières : en continu ; bottes : au saut
 titre: L'exosuit en psimétal
 sous-titre:
+une armure iron man qui lance des sorts quand tu sautes, prends un coup ou autre
 
 
 [ps_capteurs]
@@ -320,6 +356,7 @@ sous-titre:
 # note : 2 psimétaux + 2 lingots de fer + un réactif : tranche de pastèque scintillante (stress : 3 cœurs ou moins), cristaux de prismarine (eau), poudre à canon (détonation). Un capteur se fixe au casque dans une grille de fabrication, un seul à la fois
 titre: Les capteurs d'exosuit
 sous-titre:
+des détecteurs sur ton casque pour auto-cast si t'es low hp, sous l'eau ou en explosion
 
 
 [ps_capteurs2]
@@ -329,6 +366,7 @@ sous-titre:
 # note : même recette avec une poudre de glowstone (lumière : entrée dans une zone sombre) ou une boule de feu (chaleur : le porteur prend feu)
 titre: Les capteurs de lumière et de chaleur
 sous-titre:
+déclenche ton casque des que tu rentres dans le noir ou que tu prends feu
 
 
 [ps_subst_ebene]
@@ -337,6 +375,7 @@ sous-titre:
 # note : dans l'End seulement : jeter du charbon au sol et lancer à côté un sort contenant « Trick: Ebony & Ivory » avec un CAD à châssis en psimétal
 titre: La substance d'ébène
 sous-titre:
+va dans l'end, jette du charbon au sol et lance ebony and ivory dessus
 
 
 [ps_ebene]
@@ -345,6 +384,7 @@ sous-titre:
 # note : recette verrouillée jusqu'au palier 3 (paliers.js) : 8 substances d'ébène autour d'un psimétal
 titre: Le psimétal d'ébène
 sous-titre:
+débloqué au palier 3, huit substances d'ébène autour d'un psimétal pour l'alliage noir
 
 
 [ps_chassis_ebene]
@@ -353,6 +393,7 @@ sous-titre:
 # note : recette verrouillée jusqu'au palier 3 (paliers.js) : 4 psimétaux d'ébène en L couché ; châssis de plus haut rang, plus de puissance que l'ivoire
 titre: Le châssis en ébène
 sous-titre:
+le châssis endgame version dps pur pour envoyer des sorts bien plus violents
 
 
 [ps_subst_ivoire]
@@ -361,6 +402,7 @@ sous-titre:
 # note : dans l'End seulement : jeter du quartz du Nether au sol et lancer à côté un sort contenant « Trick: Ebony & Ivory » avec un CAD à châssis en psimétal
 titre: La substance d'ivoire
 sous-titre:
+même manip dans l'end mais avec du quartz du nether pour la version blanche
 
 
 [ps_ivoire]
@@ -369,6 +411,7 @@ sous-titre:
 # note : recette verrouillée jusqu'au palier 3 (paliers.js) : 8 substances d'ivoire autour d'un psimétal
 titre: Le psimétal d'ivoire
 sous-titre:
+l'alliage blanc du palier 3 avec la substance d'ivoire et du psimétal
 
 
 [ps_chassis_ivoire]
@@ -377,4 +420,5 @@ sous-titre:
 # note : recette verrouillée jusqu'au palier 3 (paliers.js) : 4 psimétaux d'ivoire en L couché ; châssis de plus haut rang, meilleur rendement que l'ébène
 titre: Le châssis en ivoire
 sous-titre:
+le châssis endgame version éco-responsable avec un meilleur rendement énergétique que l'ébène
 

@@ -19,6 +19,7 @@ sous-titre:
 # tâche : obtenir minecraft:stone_sword x1
 titre: Outils en pierre
 sous-titre:
+le starter pack en caillou, fais vite avant la première nuit
 
 
 [eq_fer]
@@ -26,6 +27,7 @@ sous-titre:
 # après : eq_depart
 titre: Lingots de fer
 sous-titre:
+cuit huit lingots de fer, c'est le minimum vital pour quitter l'âge de pierre
 
 
 [eq_outils_fer]
@@ -35,6 +37,7 @@ sous-titre:
 # après : eq_fer
 titre: Outils en fer
 sous-titre:
+pioche, hache et pelle en fer, mtn tu peux enfin miner sérieux
 
 
 [eq_epee_fer]
@@ -42,6 +45,7 @@ sous-titre:
 # après : eq_fer
 titre: Épée en fer
 sous-titre:
+simple et efficace, ça suffit pour calmer les zombies du début
 
 
 [eq_bouclier]
@@ -50,6 +54,7 @@ sous-titre:
 # note : recette vanilla : 6 planches + 1 lingot de fer. Shield API est une bibliothèque technique (aucun objet, aucune recette dans son fichier) : rien à présenter aux joueurs
 titre: Bouclier
 sous-titre:
+clique droit au bon moment au lieu de manger toutes les flèches
 
 
 [eq_arc]
@@ -58,6 +63,7 @@ sous-titre:
 # après : eq_depart
 titre: Arc et flèches
 sous-titre:
+un arc et seize flèches pour poke les creepers sans risquer ta base
 
 
 [eq_arbalete]
@@ -66,6 +72,7 @@ sous-titre:
 # facultative
 titre: Arbalète
 sous-titre:
+charge d'avance et lâche le carreau quand un gars passe la porte
 
 
 [eq_armure_fer_haut]
@@ -74,6 +81,7 @@ sous-titre:
 # après : eq_fer
 titre: Casque et plastron en fer
 sous-titre:
+casque et plastron en fer pour plus te faire two-shot par un squelette
 
 
 [eq_armure_fer_bas]
@@ -82,6 +90,7 @@ sous-titre:
 # après : eq_armure_fer_haut
 titre: Jambières et bottes en fer
 sous-titre:
+oublie pas le bas de l'armure, te balade pas cul nu devant les mobs
 
 
 [eq_diamant]
@@ -90,6 +99,7 @@ sous-titre:
 # note : le minerai de diamant demande une pioche en fer au minimum (vanilla)
 titre: Diamants
 sous-titre:
+descends en couche profonde chercher trois diamants avec ta pioche en fer
 
 
 [eq_pioche_diamant]
@@ -97,6 +107,7 @@ sous-titre:
 # après : eq_diamant
 titre: Pioche en diamant
 sous-titre:
+passage obligé pour casser de l'obsidienne et arrêter de pleurer
 
 
 [eq_epee_diamant]
@@ -104,6 +115,7 @@ sous-titre:
 # après : eq_diamant, eq_epee_fer
 titre: Épée en diamant
 sous-titre:
+la classique lame bleue qui fait respecter ton nom dans la grotte
 
 
 [eq_armure_diamant]
@@ -114,6 +126,7 @@ sous-titre:
 # après : eq_diamant, eq_armure_fer_bas
 titre: Armure en diamant
 sous-titre:
+la vraie sappe papich en diamant complet, là on commence à causer
 
 
 [eq_obsidienne]
@@ -122,6 +135,7 @@ sous-titre:
 # note : se mine seulement à la pioche en diamant ou mieux (vanilla)
 titre: Obsidienne
 sous-titre:
+verse de l'eau sur la lave et prends quatre blocs pour l'enchanteur
 
 
 [eq_table_ench]
@@ -130,6 +144,7 @@ sous-titre:
 # note : recette vanilla : 4 obsidiennes, 2 diamants, 1 livre. Apothic Enchanting change son fonctionnement (Eterna, Quanta, Arcana, niveaux au-delà de 30) : tout le détail est dans le chapitre Apotheosis
 titre: Table d'enchantement
 sous-titre:
+pose ta table d'enchantement, mais lis le chapitre apotheosis avant de tout poser
 
 
 [eq_lapis]
@@ -137,6 +152,7 @@ sous-titre:
 # après : eq_table_ench
 titre: Lapis-lazuli
 sous-titre:
+ramène du lapis sinon ta table d'enchantement va rester en grève
 
 
 [eq_enclume]
@@ -145,6 +161,7 @@ sous-titre:
 # note : recette vanilla : 3 blocs de fer + 4 lingots de fer, soit 31 lingots
 titre: Enclume
 sous-titre:
+trente-et-un lingots de fer pour fusionner tes livres, la taxe est réelle
 
 
 [eq_forgeron]
@@ -153,6 +170,7 @@ sous-titre:
 # note : sert au netherite, aux armes runiques de Simply Swords, aux armures de Fantasy Armor, à sertir les gemmes d'Apotheosis et aux revêtements de Silent Gear (recettes de type smithing lues dans chaque mod)
 titre: Table de forgeron
 sous-titre:
+la table indispensable pour passer en netherite et sertir plein de mods
 
 
 [eq_meule]
@@ -161,6 +179,7 @@ sous-titre:
 # facultative
 titre: Meule
 sous-titre:
+retire les vieux enchantements nuls de ton butin pour gratter de l'xp
 
 
 [eq_bc_combos]
@@ -169,6 +188,7 @@ sous-titre:
 # note : Better Combat : chaque type d'arme a sa suite d'attaques (fichiers weapon_attributes : épée 3 attaques, katana 4, claymore 3, hallebarde 4 chez Simply Swords...). Réglages serveur lus dans config/bettercombat/server.json5 : balayage vanilla désactivé, balayage retravaillé activé, pas d'attaque à travers les murs. Touche « Feint » et bascule « Mine with weapons » dans les contrôles
 titre: Les combos
 sous-titre:
+better combat donne des combos à chaque arme, arrête de spam clic bêtement
 
 
 [eq_bc_deux_mains]
@@ -177,6 +197,7 @@ sous-titre:
 # note : Better Combat marque certaines armes « Two-Handed » dans l'infobulle. À deux mains chez Simply Swords (fichiers weapon_attributes) : claymore, grande hache, grand marteau, glaive, hallebarde, katana, lame jumelle. Non vérifié dans les fichiers : ce qui arrive exactement à l'objet tenu en main secondaire
 titre: Armes à deux mains
 sous-titre:
+les grosses armes bloquent la main secondaire mais cognent comme un camion
 
 
 [eq_bc_double]
@@ -186,6 +207,7 @@ sous-titre:
 # note : config/bettercombat/server.json5 : dual_wielding_attack_speed_multiplier = 1.2, dégâts main principale et main secondaire à 1.0
 titre: Deux armes à la fois
 sous-titre:
+une arme dans chaque main pour taper plus vite et flexer en combat
 
 
 [eq_weaponmaster]
@@ -195,6 +217,7 @@ sous-titre:
 # note : YDM's Weapon Master : purement visuel, affiche armes, bouclier, bannière et carquois sur le corps du joueur. Touche « Open Settings » (catégorie YDM's Weapon Master) pour régler position, rotation, taille et partie du corps. Aucun objet, aucune recette
 titre: Armes portées sur soi
 sous-titre:
+purement cosmétique pour afficher tes épées et boucliers sur le dos, style max
 
 
 [eq_ss_epee_longue]
@@ -203,6 +226,7 @@ sous-titre:
 # note : Simply Swords, famille de base : 2 lingots de fer + 1 bâton en diagonale. 15 familles d'armes, chacune en fer, or, diamant, netherite et runique. Une main, portée +0.1
 titre: Épée longue
 sous-titre:
+une main avec un peu plus d'allonge, la base chez simply swords
 
 
 [eq_ss_rapiere]
@@ -212,6 +236,7 @@ sous-titre:
 # note : 2 lingots de fer + 1 bâton (diagonale inverse de l'épée longue). Une main
 titre: Rapière
 sous-titre:
+rapide et classe à une main, parfait pour les joueurs qui esquivent
 
 
 [eq_ss_coutelas]
@@ -221,6 +246,7 @@ sous-titre:
 # note : 2 lingots de fer, 1 pépite de fer, 1 bâton. Une main, 4 attaques (hérite de la faucille de Better Combat)
 titre: Coutelas
 sous-titre:
+quatre coups en combo pour découper façon pirate
 
 
 [eq_ss_katana]
@@ -230,6 +256,7 @@ sous-titre:
 # note : 1 bâton + 2 lingots de fer sur une ligne. Deux mains, 4 attaques
 titre: Katana
 sous-titre:
+deux mains et quatre attaques, moment anime activé sur le serveur
 
 
 [eq_ss_sai]
@@ -239,6 +266,7 @@ sous-titre:
 # note : 1 lingot de fer + 1 bâton. Une main, portée très courte (-0.7)
 titre: Saï
 sous-titre:
+portée minuscule mais vitesse éclair, faut coller le mob de très près
 
 
 [eq_ss_claymore]
@@ -248,6 +276,7 @@ sous-titre:
 # note : 2 lingots de fer, 4 pépites de fer, 1 bâton. Deux mains, portée +0.25
 titre: Claymore
 sous-titre:
+grande épée à deux mains pour nettoyer un couloir entier
 
 
 [eq_ss_grande_hache]
@@ -257,6 +286,7 @@ sous-titre:
 # note : 3 lingots de fer, 2 pépites de fer, 2 bâtons. Deux mains
 titre: Grande hache
 sous-titre:
+deux mains de pur bourrinage, si tu touches ça laisse une trace
 
 
 [eq_ss_grand_marteau]
@@ -266,6 +296,7 @@ sous-titre:
 # note : 3 lingots de fer, 3 pépites de fer, 1 bâton. Deux mains
 titre: Grand marteau
 sous-titre:
+marteau géant qui aplatit les crânes sans poser de question
 
 
 [eq_ss_lame_jumelle]
@@ -275,6 +306,7 @@ sous-titre:
 # note : 2 lingots de fer + 1 bâton au centre. Deux mains, portée +0.5
 titre: Lame jumelle
 sous-titre:
+une lame de chaque côté du manche pour tournoyer comme un ventilo
 
 
 [eq_ss_glaive_guerre]
@@ -284,6 +316,7 @@ sous-titre:
 # note : 2 lingots de fer, 1 pépite de fer, 1 bâton. Une main
 titre: Glaive de guerre
 sous-titre:
+lame rapide à une main avec un look bien nerveux
 
 
 [eq_ss_lance]
@@ -293,6 +326,7 @@ sous-titre:
 # note : 1 lingot de fer + 2 bâtons en diagonale. Une main, se manie comme un trident de Better Combat
 titre: Lance
 sous-titre:
+se manie comme un trident, idéal pour garder les creepers à distance
 
 
 [eq_ss_glaive]
@@ -302,6 +336,7 @@ sous-titre:
 # note : 2 lingots de fer + 2 bâtons. Deux mains, portée +0.5
 titre: Glaive
 sous-titre:
+long manche à deux mains avec belle allonge pour tenir la ligne
 
 
 [eq_ss_hallebarde]
@@ -311,6 +346,7 @@ sous-titre:
 # note : 3 lingots de fer, 1 pépite de fer, 2 bâtons. Deux mains, portée +1.5, 4 attaques
 titre: Hallebarde
 sous-titre:
+portée énorme et quatre coups, tu tapes avant que le mob arrive
 
 
 [eq_ss_faux]
@@ -320,6 +356,7 @@ sous-titre:
 # note : 3 lingots de fer + 3 bâtons. Deux mains, portée +0.5 (catégorie faux de Better Combat)
 titre: Faux
 sous-titre:
+la faux de la faucheuse à deux mains, style sombre garanti
 
 
 [eq_ss_chakram]
@@ -329,6 +366,7 @@ sous-titre:
 # note : 2 lingots de fer, 4 pépites de fer, 1 bâton. Une main, portée +2.5
 titre: Chakram
 sous-titre:
+anneau tranchant avec une portée énorme à une main, surprenant en duel
 
 
 [eq_ss_diamant]
@@ -338,6 +376,7 @@ sous-titre:
 # note : mêmes formes de recette qu'en fer, avec des diamants. La quête demande l'épée longue ; les 14 autres familles existent aussi en diamant
 titre: Arme Simply Swords en diamant
 sous-titre:
+passe ton arme favorite de simply swords en diamant pour faire mal
 
 
 [eq_ia_guerrier]
@@ -346,6 +385,7 @@ sous-titre:
 # note : Immersive Armors : 10 armures complètes (casque, plastron, jambières, bottes). Plastron de guerrier : plastron en cuir + 4 lingots de fer + 1 cuir. Effets de chaque armure non lus dans les fichiers (dans le code du mod)
 titre: Armure de guerrier
 sous-titre:
+le plastron de guerrier d'immersive armors, solide pour attaquer les donjons
 
 
 [eq_ia_bois]
@@ -355,6 +395,7 @@ sous-titre:
 # note : plastron : 8 bûches
 titre: Armure en bois
 sous-titre:
+huit bûches en armure, wallah t'avais vraiment zéro fer ou quoi
 
 
 [eq_ia_os]
@@ -364,6 +405,7 @@ sous-titre:
 # note : plastron : 8 os
 titre: Armure en os
 sous-titre:
+huit os pour un plastron, recyclage écolo après une nuit de chasse
 
 
 [eq_ia_lourde]
@@ -373,6 +415,7 @@ sous-titre:
 # note : plastron : 4 blocs de fer + 4 lingots de fer
 titre: Armure lourde
 sous-titre:
+quatre blocs de fer sur le torse, lourd comme une porte de coffre
 
 
 [eq_ia_slime]
@@ -382,6 +425,7 @@ sous-titre:
 # note : plastron : 8 boules de slime
 titre: Armure de slime
 sous-titre:
+huit boules de slime, rebondissant et collant mais ça amortit bien
 
 
 [eq_ia_steampunk]
@@ -391,6 +435,7 @@ sous-titre:
 # note : plastron : 5 lingots d'or, 1 boussole, 1 horloge, 1 piston
 titre: Armure steampunk
 sous-titre:
+boussole, horloge et piston sur le torse, le look ingénieur excentrique
 
 
 [eq_ia_prismarine]
@@ -400,6 +445,7 @@ sous-titre:
 # note : plastron : 7 éclats de prismarine + 1 cœur de la mer
 titre: Armure de prismarine
 sous-titre:
+coeur de la mer et prismarine, parfait pour squatter sous l'eau
 
 
 [eq_curios]
@@ -408,6 +454,7 @@ sous-titre:
 # note : Curios ajoute des emplacements d'accessoires à l'inventaire. Emplacements vus dans les fichiers : tête, collier, mains, ceinture, pieds (Artifacts), anneau et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)
 titre: Les emplacements d'accessoires
 sous-titre:
+ouvre les slots d'accessoires à côté de ton perso pour tout équiper
 
 
 [eq_artefact]
@@ -416,6 +463,7 @@ sous-titre:
 # note : Artifacts : aucun artefact ne se fabrique (seule recette du mod : cuire le Everlasting Beef en Eternal Steak). On les trouve dans les coffres de structures (mine abandonnée, donjon, pyramide, temple de jungle, épave, trésor enfoui, avant-poste, manoir, forteresse, cité antique, coffres de village...), par archéologie, et sur les mimics
 titre: Un premier artefact
 sous-titre:
+cherche les artefacts dans les coffres et les fouilles, ça se crafte pas
 
 
 [eq_mimic]
@@ -425,6 +473,7 @@ sous-titre:
 # note : Artifacts génère des campements souterrains (worldgen underground_campsite). Table de butin du mimic : un artefact à chaque fois
 titre: Le mimic
 sous-titre:
+ce coffre au campement souterrain a des dents, tue-le pour un artefact
 
 
 [eq_relique]
@@ -434,6 +483,7 @@ sous-titre:
 # note : Relics (série RPG) : reliques classées en 4 niveaux, placées dans les coffres de structures par config/rpg_series/loot_equipment_v2.json. Six figurines ont une recette (2 gemmes de Jewelry + 1 lingot d'or), mais cette recette porte une condition « fabric » : non vérifié qu'elle fonctionne sur NeoForge. Emplacement exact de la relique non vérifié
 titre: Une relique
 sous-titre:
+des reliques à trouver dans les structures pour gratter des passifs fumés
 
 
 [eq_anneau]
@@ -442,6 +492,7 @@ sous-titre:
 # note : Jewelry : anneau en or = 4 lingots d'or (existe aussi en cuivre et en fer). Anneau à gemme = 1 gemme + 3 lingots d'or. Les gemmes viennent du minerai « gem vein ». Atelier : jewelers kit (cuivre, fer, or, 3 planches)
 titre: Un anneau
 sous-titre:
+quatre lingots d'or pour ton anneau dans le slot curios
 
 
 [eq_collier]
@@ -451,6 +502,7 @@ sous-titre:
 # note : collier d'émeraude : 1 ficelle, 1 lingot d'or, 1 émeraude en colonne. Même forme avec un diamant
 titre: Un collier
 sous-titre:
+émeraude ou diamant autour du cou, faut bien montrer la richesse
 
 
 [eq_debris]
@@ -459,6 +511,7 @@ sous-titre:
 # note : Nether seulement. Avant le palier 2, le script des paliers retire débris, fragments et lingots de netherite des coffres
 titre: Débris antiques
 sous-titre:
+file dans le nether chercher quatre débris antiques, avant le palier 2 c'est mort
 
 
 [eq_fragments]
@@ -466,6 +519,7 @@ sous-titre:
 # après : eq_debris
 titre: Fragments de netherite
 sous-titre:
+fais fondre tes débris pour obtenir les précieux fragments de netherite
 
 
 [eq_netherite]
@@ -474,6 +528,7 @@ sous-titre:
 # note : recette vanilla : 4 fragments + 4 lingots d'or
 titre: Lingot de netherite
 sous-titre:
+quatre fragments et quatre ors, l'alliage des vrais patrons du serv
 
 
 [eq_gabarit]
@@ -482,6 +537,7 @@ sous-titre:
 # note : se trouve dans les bastions du Nether ; se duplique (vanilla : 7 diamants + 1 netherrack + le gabarit)
 titre: Gabarit d'amélioration
 sous-titre:
+pille un bastion pour choper le gabarit et duplique-le avant de le gâcher
 
 
 [eq_pioche_netherite]
@@ -489,6 +545,7 @@ sous-titre:
 # après : eq_netherite, eq_gabarit
 titre: Pioche en netherite
 sous-titre:
+la pioche qui craint ni la lave ni les gros chantiers
 
 
 [eq_epee_netherite]
@@ -496,6 +553,7 @@ sous-titre:
 # après : eq_netherite, eq_gabarit
 titre: Épée en netherite
 sous-titre:
+tu veux du respect en pvp, sors la lame en netherite
 
 
 [eq_armure_netherite]
@@ -506,6 +564,7 @@ sous-titre:
 # après : eq_netherite, eq_gabarit
 titre: Armure en netherite
 sous-titre:
+armure complète en netherite, mtn même la lave te regarde de travers
 
 
 [eq_fa_cristal]
@@ -514,6 +573,7 @@ sous-titre:
 # note : Fantasy Armor : 8 poches d'encre luisante autour d'un éclat d'améthyste. Un cristal par pièce d'armure
 titre: Cristal de lune
 sous-titre:
+poches d'encre luisantes et améthyste, un cristal de lune par pièce d'armure
 
 
 [eq_fa_armure]
@@ -522,6 +582,7 @@ sous-titre:
 # note : table de forgeron : pièce d'armure en netherite + cristal de lune + un objet qui choisit le modèle (à la place du gabarit). 30 modèles : lingot de fer = Hero, lingot d'or = Ornstein, os = Dark Lord, émeraude = Redeemer, plume = Lady Maria, cuir = Thief, papier = Wind Worshipper, larme de ghast = Malenia, etc. Les réglages des effets sont dans config/fantasy_armor-armor_effects.toml (non lus)
 titre: Armure de Fantasy Armor
 sous-titre:
+passe ta netherite avec un cristal et un objet clé pour choisir ton skin
 
 
 [eq_ss_netherite]
@@ -531,6 +592,7 @@ sous-titre:
 # note : table de forgeron : arme en diamant + lingot de netherite + gabarit d'amélioration
 titre: Arme Simply Swords en netherite
 sous-titre:
+upgrade ton arme simply swords en netherite à la table de forgeron
 
 
 [eq_ss_tablette]
@@ -540,6 +602,7 @@ sous-titre:
 # note : aucune recette : butin seulement (config/simplyswords/loot.toml, tabletHardPity = 60). Tables de butin exactes non vérifiées (ajoutées par le code du mod)
 titre: Tablette runique
 sous-titre:
+se droppe rarement dans les coffres et butins, garde-la bien précieusement
 
 
 [eq_ss_runique]
@@ -549,6 +612,7 @@ sous-titre:
 # note : table de forgeron : arme en netherite + 1 diamant + tablette runique. Refaire la recette sur une arme runique (diamant + tablette) retire un nouveau pouvoir. Armes uniques : 40, un seul exemplaire chacune sur le serveur, 10 % de chance à chaque victoire sur un boss suivi (kubejs/server_scripts/mugsmp/uniques.js), jamais en coffre ; commande /uniques
 titre: Arme runique
 sous-titre:
+passe ton arme netherite en runique pour tirer un pouvoir aléatoire
 
 
 [eq_ia_robe]
@@ -558,6 +622,7 @@ sous-titre:
 # note : plastron : 7 laines + 1 poudre de blaze (pas de blaze avant le palier 2)
 titre: Robe
 sous-titre:
+sept laines et une poudre de blaze pour la robe du mage chaud
 
 
 [eq_ia_wither]
@@ -567,6 +632,7 @@ sous-titre:
 # note : plastron : plastron en os + 7 briques du Nether (l'objet, pas le bloc)
 titre: Armure du Wither
 sous-titre:
+plastron en os amélioré aux briques du nether, ambiance très sombre
 
 
 [eq_ia_divine]
@@ -576,6 +642,7 @@ sous-titre:
 # note : plastron : plastron de robe + 1 totem d'immortalité + 6 lingots d'or
 titre: Armure divine
 sous-titre:
+totem d'immortalité et lingots d'or, l'armure qui refuse de te voir mourir
 
 
 [eq_elytre_trouver]
@@ -584,6 +651,7 @@ sous-titre:
 # note : vaisseaux des cités de l'End (vanilla). Tant que le palier 4 est fermé, le script des paliers la retire du torse et la rend dans l'inventaire, et aucune recette qui utilise une élytre n'existe
 titre: Trouver une élytre
 sous-titre:
+trouve les élytres dans les vaisseaux de l'end, mais patience avant de voler
 
 
 [eq_elytre]
@@ -592,4 +660,5 @@ sous-titre:
 # note : MUGSMP_ELYTRE_PALIER = 4 dans paliers.js : vaut pour tout objet de torse dont l'identifiant contient « elytra », élytres des mods comprises
 titre: Voler
 sous-titre:
+palier 4 ouvert, équipe tes élytres et survole la map comme un chikor
 

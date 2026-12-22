@@ -19,6 +19,7 @@ sous-titre:
 # note : End Remastered : le portail demande douze yeux différents sur seize, chacun lâché une seule fois par un boss (paliers.js) ; config endrem.json : les yeux ne se lancent pas (THROW_EYE_OF_ENDER false), ne cassent pas (EYE_BREAK_PROBABILITY 0) et se retirent d'un cadre (CAN_REMOVE_EYE true)
 titre: Douze yeux, un portail
 sous-titre:
+douze yeux différents dans le cadre, ils cassent plus et tu peux les retirer
 
 
 [en_ile]
@@ -27,6 +28,7 @@ sous-titre:
 # note : YUNG's Better End Island refait l'île du dragon
 titre: L'île centrale
 sous-titre:
+l'île du dragon a été refaite à neuf, ramasse un peu de pierre de l'end
 
 
 [en_coffre]
@@ -35,6 +37,7 @@ sous-titre:
 # note : recette vanilla : 8 obsidiennes autour d'un œil de l'Ender
 titre: Le coffre de l'Ender
 sous-titre:
+pose un coffre de l'ender, la banque suisse de la survie
 
 
 [en_cristaux]
@@ -43,6 +46,7 @@ sous-titre:
 # note : les cristaux soignent le dragon tant qu'ils ne sont pas détruits (vanilla)
 titre: Les cristaux des piliers
 sous-titre:
+pète tous les cristaux sur les piliers sinon le dragon regen à l'infini
 
 
 [en_souffle]
@@ -51,6 +55,7 @@ sous-titre:
 # note : fiole vide utilisée dans le nuage de souffle (vanilla) ; sert à End's Delight (dragon_breath_soda, dragon_breath_and_chorus_soup)
 titre: Le souffle du dragon
 sous-titre:
+sors des fioles vides et aspire le souffle violet du dragon
 
 
 [en_oeuf]
@@ -60,6 +65,7 @@ sous-titre:
 # note : un seul œuf, à la première victoire (vanilla) ; End's Delight ajoute ends_delight:non_hatchable_dragon_egg
 titre: L'œuf du dragon
 sous-titre:
+un seul œuf pour tout le serveur, premier arrivé premier servi au spawn
 
 
 [en_passerelle]
@@ -68,6 +74,7 @@ sous-titre:
 # note : la passerelle de l'End apparaît à la mort du dragon ; on y lance une perle de l'Ender (vanilla)
 titre: Les îles extérieures
 sous-titre:
+balance une perle dans la petite passerelle pour rejoindre les vraies îles
 
 
 [en_perle]
@@ -76,6 +83,7 @@ sous-titre:
 # note : Enderman Overhaul : lâchée par end_islands_enderman
 titre: La perle ancienne
 sous-titre:
+les endermen locaux lâchent des perles anciennes, ramasse-en au moins une
 
 
 [en_chorus]
@@ -83,6 +91,7 @@ sous-titre:
 # après : en_passerelle
 titre: Le fruit de chorus
 sous-titre:
+mange du chorus à tes risques et périls, la téléportation aléatoire ça trahit
 
 
 [en_purpur]
@@ -92,6 +101,7 @@ sous-titre:
 # note : fruit de chorus cuit au four, puis 4 fruits éclatés = 4 blocs de purpur (vanilla)
 titre: Le purpur
 sous-titre:
+cuis les fruits de chorus pour fabriquer des blocs violets de purpur
 
 
 [en_cite]
@@ -100,6 +110,7 @@ sous-titre:
 # note : autres structures de l'End : dungeons-and-taverns end_castle, end_lighthouse, end_ship ; explorify end_shipwreck
 titre: Une cité de l'End
 sous-titre:
+trouve une cité ou un château de l'end, y a du loot partout
 
 
 [en_shulker]
@@ -107,6 +118,7 @@ sous-titre:
 # après : en_cite
 titre: Les shulkers
 sous-titre:
+quatre shulkers à calmer avant qu'ils t'envoient en orbite sans billet retour
 
 
 [en_carapace]
@@ -115,6 +127,7 @@ sous-titre:
 # note : kubejs palier4.js : la carapace entre dans les jetpacks de Stuff 'N Additions, le contrôleur de Create Nuclear, le puits de mine dimensionnel et le contrôleur de stockage d'Occultism
 titre: Les carapaces
 sous-titre:
+deux carapaces, ça sert pour les boîtes mais aussi pour les jetpacks et machines
 
 
 [en_boite]
@@ -123,6 +136,7 @@ sous-titre:
 # note : 2 carapaces + 1 coffre (vanilla)
 titre: La boîte de shulker
 sous-titre:
+ta première boîte de shulker, enfin un inventaire qui respire un peu
 
 
 [en_vaisseau]
@@ -130,6 +144,7 @@ sous-titre:
 # après : en_cite
 titre: Le vaisseau de l'End
 sous-titre:
+monte à bord d'un vaisseau de l'end, c'est là que dorment les vraies récompenses
 
 
 [en_tete]
@@ -138,6 +153,7 @@ sous-titre:
 # facultative
 titre: La tête de dragon
 sous-titre:
+la tête de dragon à la proue du vaisseau, déco ultime pour ta porte
 
 
 [en_elytre]
@@ -146,6 +162,7 @@ sous-titre:
 # note : paliers.js MUGSMP_ELYTRE_PALIER = 4 : avant le palier 4 aucune élytre ne se porte (elle est rendue dans l'inventaire) et rien ne se fabrique avec
 titre: L'élytre
 sous-titre:
+garde tes élytres au chaud dans le coffre jusqu'au palier 4, patience chef
 
 
 [en_voler]
@@ -153,6 +170,7 @@ sous-titre:
 # après : en_elytre, p_palier4
 titre: Premier vol
 sous-titre:
+palier 4 débloqué, envole-toi enfin avec tes élytres et fais gaffe aux murs
 
 
 [en_dent]
@@ -161,6 +179,7 @@ sous-titre:
 # note : Enderman Overhaul : lâchée par end_enderman, avec corrupted_pearl
 titre: Les dents d'enderman
 sous-titre:
+arrache deux dents aux endermen de l'end, oui ça fait dentiste de l'espace
 
 
 [en_lame]
@@ -169,6 +188,7 @@ sous-titre:
 # note : 2 dents + 1 bâton, en colonne ; corrupted_shield : 4 dents, 3 lingots de fer, 1 planche
 titre: La lame corrompue
 sous-titre:
+deux dents et un bâton pour forger la lame corrompue, sale mais efficace
 
 
 [en_couteau]
@@ -177,6 +197,7 @@ sous-titre:
 # note : pierre de l'End au-dessus d'un fruit de chorus éclaté
 titre: Le couteau en pierre de l'End
 sous-titre:
+un couteau en pierre de l'end pour découper proprement les créatures du vide
 
 
 [en_fourneau]
@@ -185,6 +206,7 @@ sous-titre:
 # note : 3 fruits de chorus éclatés, 4 briques de pierre de l'End, 1 feu de camp
 titre: Le fourneau de l'End
 sous-titre:
+le fourneau violet pour cuisiner les spécialités de l'end sans honte
 
 
 [en_viande]
@@ -193,6 +215,7 @@ sous-titre:
 # note : loot modifier add_shulker_meat : shulker tué avec un couteau (tag farmersdelight:tools/knives) en main ; le dragon lâche raw_dragon_meat et dragon_tooth
 titre: La viande de shulker
 sous-titre:
+achève un shulker avec un couteau en main pour goûter sa viande bizarre
 
 
 [en_mimic]
@@ -201,6 +224,7 @@ sous-titre:
 # note : structure legendary_monsters:shulker_tower (hautes terres et terres médianes de l'End) ; lâche large_shulker_shell et carapaces de shulker
 titre: Le Shulker Mimic
 sous-titre:
+ce coffre dans la tour est un shulker mimic, tombe dans le panneau trkl
 
 
 [en_endersent]
@@ -209,6 +233,7 @@ sous-titre:
 # note : structure ancient_tower_remains, avec des choruslings (infected_chorus_fruit) ; lâche chorus_crystal
 titre: L'Endersent
 sous-titre:
+un géant aux longs bras garde les ruines, récupère son cristal de chorus
 
 
 [en_lame_chorus]
@@ -217,6 +242,7 @@ sous-titre:
 # note : chorus_crystal au-dessus d'une épée en fer entourée de 2 infected_chorus_fruit
 titre: La lame de chorus
 sous-titre:
+forge la lame de chorus avec le cristal du boss, stylée et violette
 
 
 [en_station]
@@ -225,6 +251,7 @@ sous-titre:
 # note : structure legendary_monsters:space_station (flameborn_guard, flameborn_warrior, flame_drifter, wandering_eye) ; l'Annihilation Pursuer lâche enderitium_gem et eye_crystal
 titre: La station spatiale
 sous-titre:
+nettoie la station spatiale et fais tomber l'annihilation pursuer pour son cristal
 
 
 [en_enderitium]
@@ -233,6 +260,7 @@ sous-titre:
 # note : 9 enderitium_gem = 1 lingot ; gemmes : minerai enderitium_ore, coffres et gardes de la station ; outils par table de forgeron : outil en diamant + lingot + enderitium_upgrade_smithing_template (coffres de la station)
 titre: L'enderitium
 sous-titre:
+neuf gemmes de la station donnent un lingot d'enderitium pour ton stuff
 
 
 [en_be]
@@ -241,6 +269,7 @@ sous-titre:
 # note : avancement all_the_biomes : amber_land, blossoming_spires, chorus_forest, crystal_mountains, dragon_graveyards, dry_shrubland, dust_wastelands, foggy_mushroomland…
 titre: Les biomes de BetterEnd
 sous-titre:
+pars visiter les biomes de betterend, y a autre chose que du vide jaune
 
 
 [en_village]
@@ -249,6 +278,7 @@ sous-titre:
 # note : avancement betterend village ; ses coffres (end_village_template_loot, end_village_loot) contiennent tous les gabarits de forge de BetterEnd
 titre: Un village de l'End
 sous-titre:
+trouve un village de l'end et pille leurs coffres pour tous les gabarits
 
 
 [en_marteau]
@@ -257,6 +287,7 @@ sous-titre:
 # note : 5 lingots de fer + 2 bâtons ; versions golden_hammer et diamond_hammer sur le même motif ; le marteau frappe les objets posés sur une enclume de BetterEnd
 titre: Un marteau
 sous-titre:
+fabrique un marteau de forgeron pour taper tes lingots sur l'enclume
 
 
 [en_thal_brut]
@@ -265,6 +296,7 @@ sous-titre:
 # note : minerai betterend:thallasium_ore
 titre: Le thallasium brut
 sous-titre:
+mine du thallasium brut bleu-vert un peu partout sur les îles
 
 
 [en_thal]
@@ -273,6 +305,7 @@ sous-titre:
 # note : four ou haut fourneau ; à la fonderie, deux bruts ou minerais donnent l'alliage (recette thallasium_ingot_alloy)
 titre: Les lingots de thallasium
 sous-titre:
+cuis ton thallasium au four, ou double le rendement à la fonderie locale
 
 
 [en_enclume]
@@ -281,6 +314,7 @@ sous-titre:
 # note : 3 blocs (ou tuiles) de thallasium en haut, 1 lingot au milieu, 3 lingots en bas
 titre: L'enclume de thallasium
 sous-titre:
+pose l'enclume en thallasium, sans elle tu forges aucune plaque de betterend
 
 
 [en_plaque]
@@ -289,6 +323,7 @@ sous-titre:
 # note : recette bclib:smithing : 1 lingot sur l'enclume, frappé au marteau (anvil_tool/iron, enclume de niveau 2)
 titre: Les plaques forgées
 sous-titre:
+pose un lingot sur l'enclume et tape dessus au marteau pour faire des plaques
 
 
 [en_armure_th]
@@ -300,6 +335,7 @@ sous-titre:
 # note : motifs d'armure habituels, en plaques forgées
 titre: L'armure de thallasium
 sous-titre:
+assemble l'armure complète en plaques de thallasium, look turquoise validé
 
 
 [en_gabarit]
@@ -308,6 +344,7 @@ sous-titre:
 # note : coffres de l'End : tables betterend chests/biome, chorus_forest, end_village_template_loot ; copie : 6 bâtons + 1 diamant + le gabarit
 titre: Le gabarit de manche
 sous-titre:
+trouve le gabarit de manche dans les coffres de l'end pour monter tes outils
 
 
 [en_pioche_th]
@@ -316,6 +353,7 @@ sous-titre:
 # note : tête (3 lingots frappés sur l'enclume) + bâton + gabarit de manche, à la table de forgeron ; le marteau de thallasium se fait de même avec un bloc de thallasium
 titre: La pioche de thallasium
 sous-titre:
+tête forgée au marteau, bâton et gabarit à la table, voici ta pioche
 
 
 [en_fonderie]
@@ -324,6 +362,7 @@ sous-titre:
 # note : 4 lingots de thallasium aux coins, 2 briques de pierre de l'End (haut et bas), 2 fours (tag wover:furnaces) sur les côtés ; fait les alliages (bclib:alloying)
 titre: La fonderie en pierre de l'End
 sous-titre:
+la fonderie en pierre de l'end sert à faire les alliages terminite et aeternium
 
 
 [en_eclat]
@@ -332,6 +371,7 @@ sous-titre:
 # note : minerai betterend:ender_ore ; un éclat ou une perle frappés sur l'enclume donnent betterend:ender_dust
 titre: Les éclats de l'Ender
 sous-titre:
+mine huit éclats d'ender, un coup de marteau dessus et ça fait de la poudre
 
 
 [en_terminite]
@@ -340,6 +380,7 @@ sous-titre:
 # note : fonderie : lingot de fer (ou de thallasium) + poudre de perle de l'Ender (tag c:dusts/ender_pearl : betterend:ender_dust ou garnished:crushed_ender_pearl)
 titre: La terminite
 sous-titre:
+allie fer et poudre d'ender à la fonderie pour sortir de la terminite
 
 
 [en_enclume_t]
@@ -348,6 +389,7 @@ sous-titre:
 # note : 3 blocs de terminite + 4 lingots, ou enclume de thallasium + lingot de terminite + terminite_upgrade_smithing_template à la table de forgeron
 titre: L'enclume de terminite
 sous-titre:
+monte en gamme avec l'enclume en terminite pour forger le métal d'après
 
 
 [en_armure_t]
@@ -359,6 +401,7 @@ sous-titre:
 # note : motifs d'armure habituels, en terminite_forged_plate
 titre: L'armure de terminite
 sous-titre:
+le set complet en terminite vert émeraude, là tu commences à être solide
 
 
 [en_aeternium]
@@ -367,6 +410,7 @@ sous-titre:
 # note : fonderie : lingot de terminite + lingot de netherite
 titre: L'aeternium
 sous-titre:
+termine avec l'alliage ultime de terminite et netherite dans la fonderie
 
 
 [en_enclume_a]
@@ -375,6 +419,7 @@ sous-titre:
 # note : table de forgeron : enclume de terminite + lingot d'aeternium + aeternium_upgrade_smithing_template (coffres des villages de l'End)
 titre: L'enclume d'aeternium
 sous-titre:
+l'enclume d'aeternium améliorée au gabarit des villages, niveau maximum débloqué
 
 
 [en_armure_a]
@@ -386,6 +431,7 @@ sous-titre:
 # note : table de forgeron : pièce de terminite + aeternium_forged_plate + plate_upgrade_smithing_template
 titre: L'armure d'aeternium
 sous-titre:
+le set complet en aeternium, la vraie armure endgame du vide
 
 
 [en_pioche_a]
@@ -394,6 +440,7 @@ sous-titre:
 # note : table de forgeron : aeternium_pickaxe_head + leather_wrapped_stick (bâton + lanière de cuir) + leather_handle_attachment_smithing_template
 titre: La pioche d'aeternium
 sous-titre:
+pioche d'aeternium avec manche en cuir, la rolls royce du minage
 
 
 [en_elytre_a]
@@ -402,6 +449,7 @@ sous-titre:
 # note : table de forgeron : élytre + lingot d'aeternium + aeternium_upgrade_smithing_template ; verrouillée avant le palier 4 (toute recette avec une élytre)
 titre: L'élytre blindée
 sous-titre:
+blinde tes élytres à l'aeternium, mtn tu voles avec une vraie armure sur le dos
 
 
 [en_piedestal]
@@ -410,6 +458,7 @@ sous-titre:
 # note : œil de l'Ender en haut, obsidienne entre 2 perles au milieu, obsidienne en bas
 titre: Le piédestal d'infusion
 sous-titre:
+le piédestal d'infusion central pour lancer les rituels magiques de betterend
 
 
 [en_piedestaux]
@@ -418,6 +467,7 @@ sous-titre:
 # note : piédestal = pilier entre 2 dalles de la même pierre (purpur, quartz, andésite, diorite, granite, flavolite, violecite…) ; les recettes d'infusion placent leurs ingrédients sur huit directions (north, north_east, east…)
 titre: Huit piédestaux autour
 sous-titre:
+place huit piédestaux en cercle autour du central pour compléter l'autel
 
 
 [en_cristaux_aurore]
@@ -426,6 +476,7 @@ sous-titre:
 # note : lâchés par betterend:aurora_crystal
 titre: Les éclats de cristal
 sous-titre:
+casse les grands cristaux d'aurore multicolores pour récolter leurs éclats brillants
 
 
 [en_ambre]
@@ -434,6 +485,7 @@ sous-titre:
 # note : 4 betterend:raw_amber (minerai amber_ore)
 titre: La gemme d'ambre
 sous-titre:
+quatre ambres bruts de la forêt dorée donnent une belle gemme d'ambre
 
 
 [en_cristal_eternel]
@@ -442,6 +494,7 @@ sous-titre:
 # note : infusion : cristal de l'End au centre, 4 crystal_shards (north, east, south, west) et 4 ender_shard (diagonales) ; sert au portail éternel (avancements portal, portal_on) et à respawn_obelisk
 titre: Le cristal éternel
 sous-titre:
+infuse un cristal éternel pour alimenter portails éternels et obélisques de respawn
 
 
 [en_crystalite]
@@ -450,4 +503,5 @@ sous-titre:
 # note : infusion : plastron de terminite au centre, gemme d'ambre (north) et 4 crystal_shards (diagonales)
 titre: Le plastron de crystalite
 sous-titre:
+infuse ton plastron de terminite avec ambre et cristaux pour du crystalite
 

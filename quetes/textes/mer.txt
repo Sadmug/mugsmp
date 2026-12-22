@@ -18,6 +18,7 @@ sous-titre:
 # note : canne vanilla ; Tide remplace la pêche par un mini-jeu et ajoute des poissons selon le lieu, la profondeur, l'heure et la météo
 titre: Première canne à pêche
 sous-titre:
+la canne de base, ici la peche c'est un mini-jeu selon l'heure et le lieu
 
 
 [me_table]
@@ -26,6 +27,7 @@ sous-titre:
 # note : 2 ficelles, 2 lingots de cuivre, 2 planches ; interface « Upgrade Rod » : on y monte ligne, hameçon et bouchon sur une canne
 titre: Table de pêcheur
 sous-titre:
+table de pecheur pour monter ligne, hamecon et bouchon sur ta canne
 
 
 [me_ligne]
@@ -34,6 +36,7 @@ sous-titre:
 # note : 3 ficelles en colonne ; se monte sur la canne à la table de pêcheur
 titre: Ligne de pêche
 sous-titre:
+ligne de peche basique a équiper a la table, faut bien commencer quelque part
 
 
 [me_ligne_fer]
@@ -43,6 +46,7 @@ sous-titre:
 # note : ligne de pêche entre 2 lingots (colonne) ; cuivre : -10 % de vitesse du poisson ; fer : -15 % de difficulté de prise
 titre: Lignes de cuivre et de fer
 sous-titre:
+ligne en cuivre ou en fer pour calmer le poisson et faciliter la prise
 
 
 [me_ligne_or]
@@ -52,6 +56,7 @@ sous-titre:
 # note : ligne de pêche entre 2 lingots d'or ou 2 diamants ; or : -5 % de vitesse du poisson et +1 chance ; diamant : -25 % de difficulté de prise
 titre: Lignes d'or et de diamant
 sous-titre:
+lignes en or et diamant, plus de chance ou beaucoup moins de galère
 
 
 [me_appat]
@@ -60,6 +65,7 @@ sous-titre:
 # note : fabrication sans forme : une plante (tag tide:bait_plants), chair putréfiée, graines, poudre d'os ; +2 vitesse de pêche ; clic droit sur la canne dans l'inventaire pour la garnir
 titre: Appât
 sous-titre:
+clic droit avec l'appat sur ta canne dans l'inventaire pour pecher plus vite
 
 
 [me_appat_special]
@@ -69,6 +75,7 @@ sous-titre:
 # note : chanceux : 8 appâts autour d'une patte de lapin, +2 chance ; magnétique : 2 appâts, lapis, redstone, 2 pépites de fer, cristal de prismarine
 titre: Appâts chanceux et magnétique
 sous-titre:
+appats chanceux et magnétique pour viser les gros poissons et les trésors
 
 
 [me_vers]
@@ -79,6 +86,7 @@ sous-titre:
 # note : Fish of Thieves : tables de butin de blocs earthworms_drops, grubs_drops, leeches_drops (obtenus en creusant) ; Tide les accepte comme appâts (+1 vitesse pour les vers de terre)
 titre: Vers, larves et sangsues
 sous-titre:
+creuse la terre pour trouver vers, larves et sangsues, tide les prend en appat
 
 
 [me_bouchon]
@@ -87,6 +95,7 @@ sous-titre:
 # note : boule de slime + planche + teinture ; une couleur par teinture, purement décoratif (non vérifié : aucun bonus trouvé dans les données)
 titre: Bouchon
 sous-titre:
+bouchon coloré purement esthétique, au moins il a du style sur l'eau
 
 
 [me_bouchon_fantaisie]
@@ -96,6 +105,7 @@ sous-titre:
 # note : boule de slime + planche + poulet cru (canard) ou lingot de fer
 titre: Bouchons canard et fer
 sous-titre:
+bouchon canard ou en fer, le canard flotte et te juge en silence
 
 
 [me_hamecon]
@@ -104,6 +114,7 @@ sous-titre:
 # note : pépite de fer, pierre taillée, pépite de fer en colonne
 titre: Hameçon
 sous-titre:
+hamecon standard en fer et pierre, basique mais ca accroche
 
 
 [me_hamecon_lave]
@@ -112,6 +123,7 @@ sous-titre:
 # note : 1 lingot d'or et 3 obsidiennes ; permet de pêcher dans la lave
 titre: Hameçon ignifuge
 sous-titre:
+hamecon ignifuge pour pecher direct dans la lave sans tout cramer
 
 
 [me_hamecon_temps]
@@ -121,6 +133,7 @@ sous-titre:
 # note : 3 lingots de fer + glace bleue (baisse la température de l'eau) ou + horloge (inverse les préférences horaires des poissons)
 titre: Hameçons du givre et du crépuscule
 sous-titre:
+hamecon du givre pour refroidir l'eau, du crépuscule pour inverser l'heure
 
 
 [me_eau_douce]
@@ -129,6 +142,7 @@ sous-titre:
 # note : rivières et lacs de l'Overworld, au-dessus de y=40, sans autre condition (poids 27)
 titre: Poisson d'eau douce
 sous-titre:
+un petit guppy peché en rivière ou lac au-dessus de y 40
 
 
 [me_eau_salee]
@@ -137,6 +151,7 @@ sous-titre:
 # note : océans de l'Overworld, au-dessus de y=40 ; le plus courant en mer (poids 55)
 titre: Poisson de mer
 sous-titre:
+le maquereau classique des océans, impossible de rentrer bredouille avec lui
 
 
 [me_souterrain]
@@ -145,6 +160,7 @@ sous-titre:
 # note : eau souterraine de l'Overworld sous y=30 (poids 50)
 titre: Poisson des profondeurs
 sous-titre:
+va pecher dans l'eau sous terre sous y 30 pour attraper ce poisson des profondeurs
 
 
 [me_lave]
@@ -153,6 +169,7 @@ sous-titre:
 # note : se pêche dans la lave, toutes dimensions, avec l'hameçon ignifuge (poids 50)
 titre: Poisson de lave
 sous-titre:
+équipe l'hamecon ignifuge et peche un maquereau tout chaud dans la lave
 
 
 [me_caisse]
@@ -161,6 +178,7 @@ sous-titre:
 # note : les caisses se pêchent comme un poisson ; tables surface_freshwater / surface_saltwater / underground ; caisse d'obsidienne dans la lave, de purpur dans l'End
 titre: Caisse repêchée
 sous-titre:
+parfois tu peches une caisse pleine de loot au lieu d'un poisson
 
 
 [me_canne_pierre]
@@ -169,6 +187,7 @@ sous-titre:
 # note : 3 pierres taillées en diagonale, 2 ficelles
 titre: Canne en pierre
 sous-titre:
+canne en pierre taillée, un peu plus solide que le bout de bois de base
 
 
 [me_canne_fer]
@@ -177,6 +196,7 @@ sous-titre:
 # note : table de forgeron : ficelle (modèle) + canne vanilla ou en pierre + lingot de fer
 titre: Canne en fer
 sous-titre:
+passe a la table de forgeron avec du fer pour améliorer ta canne
 
 
 [me_canne_or]
@@ -185,6 +205,7 @@ sous-titre:
 # note : table de forgeron : ficelle + canne (vanilla, pierre ou fer) + lingot d'or
 titre: Canne en or
 sous-titre:
+canne en or forgée au lingot, brillante et prete pour le cristal
 
 
 [me_canne_cristal]
@@ -193,6 +214,7 @@ sous-titre:
 # note : table de forgeron : ficelle + canne (jusqu'à l'or) + éclat d'améthyste
 titre: Canne de cristal
 sous-titre:
+upgrade ta canne avec de l'améthyste pour une vraie canne de prestige
 
 
 [me_canne_diamant]
@@ -201,6 +223,7 @@ sous-titre:
 # note : table de forgeron : ficelle + canne (jusqu'au cristal) + diamant
 titre: Canne en diamant
 sous-titre:
+la canne en diamant a la table de forgeron, la on rigole plus sur le ponton
 
 
 [me_canne_tournesol]
@@ -210,6 +233,7 @@ sous-titre:
 # note : se pêche dans les biomes du tag tide:has_plains_fish (butin rare, poids 1,5)
 titre: Canne tournesol
 sous-titre:
+canne tournesol ultra rare a pecher dans les plaines, bonne chance
 
 
 [me_canne_midas]
@@ -219,6 +243,7 @@ sous-titre:
 # note : table de forgeron : ficelle + canne en or + poisson de Midas ; ce poisson légendaire se pêche sous y=41 avec au moins 5 de chance de pêche
 titre: Canne de Midas
 sous-titre:
+peche le légendaire poisson de midas sous y 41 avec 5 de chance minimum
 
 
 [me_canne_echo]
@@ -228,6 +253,7 @@ sous-titre:
 # note : 10 % de chance dans les coffres des cités antiques
 titre: Canne d'écho
 sous-titre:
+10 pourcent de chance dans les cités antiques, peche risquée mais rentable
 
 
 [me_canne_netherite]
@@ -236,6 +262,7 @@ sous-titre:
 # note : table de forgeron : modèle d'amélioration en netherite + canne en diamant + lingot de netherite
 titre: Canne en netherite
 sous-titre:
+la canne en netherite a la table de forgeron, flex ultime de pecheur
 
 
 [me_canne_braise]
@@ -245,6 +272,7 @@ sous-titre:
 # note : 20 % de chance dans les coffres des forteresses du Nether ; fait partie du tag tide:lava_fishing_rods (pêche dans la lave)
 titre: Canne ardente
 sous-titre:
+20 pourcent de chance dans les forteresses du nether, peche direct dans la lave
 
 
 [me_hamecon_feu]
@@ -253,6 +281,7 @@ sous-titre:
 # note : 3 lingots de fer + bâton de blaze ; augmente la température de l'eau
 titre: Hameçon ardent
 sous-titre:
+hamecon ardent au baton de blaze pour chauffer l'eau et viser d'autres prises
 
 
 [me_nether]
@@ -262,6 +291,7 @@ sous-titre:
 # note : lave du Nether uniquement (rare, poids 17) ; il faut l'hameçon ignifuge ou la canne ardente
 titre: Poisson du Nether
 sous-titre:
+le witherfin se peche uniquement dans la lave du nether, bonne chauffe
 
 
 [me_hamecon_vide]
@@ -270,6 +300,7 @@ sous-titre:
 # note : 4 obsidiennes pleureuses autour d'un souffle de dragon ; permet de pêcher dans le vide
 titre: Hameçon du vide
 sous-titre:
+obsidienne pleureuse et souffle de dragon pour lancer ta ligne dans le vide
 
 
 [me_end]
@@ -278,6 +309,7 @@ sous-titre:
 # note : End, groupe « void » (poids 55) ; donne l'appât des abysses (tide:abyss_bait)
 titre: Poisson de l'End
 sous-titre:
+peche ce poisson dans le vide de l'end pour débloquer l'appat des abysses
 
 
 [me_journal]
@@ -286,6 +318,7 @@ sous-titre:
 # note : un livre + n'importe quel poisson (tag tide:fish) ; chaque fiche indique lieu, profondeur, heure, météo, lune et rareté
 titre: Journal de pêche
 sous-titre:
+livre plus poisson et t'as le pokedex complet de tous les poissons et spots
 
 
 [me_vitrine]
@@ -295,6 +328,7 @@ sous-titre:
 # note : vitrine : une bûche entourée de 8 bâtons ; sacoche : 4 cuirs autour d'un poisson, ramasse les poissons automatiquement quand elle est ouverte
 titre: Vitrine et sacoche
 sous-titre:
+vitrine pour exposer tes prises et sacoche qui aspire les poissons toute seule
 
 
 [me_cuisson]
@@ -303,6 +337,7 @@ sous-titre:
 # note : four, fumoir ou feu de camp, pour les poissons du tag tide:cookable/cooked_fish
 titre: Poisson cuit
 sous-titre:
+fais cuire ta peche au feu ou au four, faut bien manger a un moment
 
 
 [me_instruments]
@@ -312,6 +347,7 @@ sous-titre:
 # note : montre : horloge + chaîne ; calendrier : papier + poche d'encre + longue-vue
 titre: Montre et calendrier lunaire
 sous-titre:
+montre et calendrier lunaire pour savoir exactement quand sortir la canne
 
 
 [me_mesures]
@@ -322,6 +358,7 @@ sous-titre:
 # note : profondimètre : 3 fer, bâton, redstone ; jauge : 4 verres, pépite de fer, redstone ; radio : paratonnerre, 5 cuivre, redstone
 titre: Profondimètre, jauge et radio météo
 sous-titre:
+profondimètre, jauge et radio météo, le kit complet du pecheur nerd
 
 
 [me_sonar]
@@ -330,6 +367,7 @@ sous-titre:
 # note : fabrication sans forme : montre + calendrier lunaire + profondimètre + jauge climatique + radio météo ; affiche les informations de pêche
 titre: Détecteur de poissons
 sous-titre:
+fusionne tous tes instruments en un seul détecteur, infos de peche en direct
 
 
 [me_village]
@@ -338,6 +376,7 @@ sous-titre:
 # note : Tidal Towns : structure joshie:village_ocean, un village bâti sur l'océan
 titre: Village sur l'eau
 sous-titre:
+trouve un village bati direct sur l'océan, les villageois ont le pied marin
 
 
 [me_monument]
@@ -346,6 +385,7 @@ sous-titre:
 # note : YUNG's Better Ocean Monuments refait le monument ; pêcher dans son enceinte donne la table tide:gameplay/fishing/ocean_monument (éclats et cristaux de prismarine, éponge mouillée, modèle d'ornement Tide)
 titre: Monument océanique
 sous-titre:
+trouve un monument refait et peche dans son enceinte pour du loot spécial
 
 
 [me_canne_prismarine]
@@ -355,6 +395,7 @@ sous-titre:
 # note : 40 % de chance sur l'Elder Guardian (modificateur de butin Tide)
 titre: Canne de prismarine
 sous-titre:
+tombe a 40 pourcent sur l'elder guardian, faut d'abord le buter
 
 
 [me_splashtail]
@@ -363,6 +404,7 @@ sous-titre:
 # note : Fish of Thieves : apparaît dans tous les océans (tag is_ocean) ; se pêche ou s'attrape au seau
 titre: Splashtail
 sous-titre:
+un splashtail peché dans l'océan, direct sorti de sea of thieves
 
 
 [me_pondie]
@@ -371,6 +413,7 @@ sous-titre:
 # note : rivières et forêts (tags is_river et is_forest)
 titre: Pondie
 sous-titre:
+celui-la traine en rivière ou en foret, facile a attraper a la ligne ou au seau
 
 
 [me_plaque]
@@ -379,6 +422,7 @@ sous-titre:
 # note : un cadre entouré de 8 planches de chêne ; version à bord de fer avec 8 pépites de fer ; sert à exposer un poisson
 titre: Plaque à poisson
 sous-titre:
+plaque en bois pour accrocher ton plus gros poisson au mur en trophée
 
 
 [me_radeau]
@@ -387,6 +431,7 @@ sous-titre:
 # note : 3 bâtons et 1 planche de chêne (une recette par essence)
 titre: Radeau
 sous-titre:
+trois batons et une planche pour un radeau de fortune qui tient l'eau
 
 
 [me_bouee]
@@ -396,6 +441,7 @@ sous-titre:
 # note : colonne lanterne (ou lingot d'or pour la bouée à cloche), bâton, planche
 titre: Bouées
 sous-titre:
+bouée classique ou a cloche pour baliser ton port comme un vrai marin
 
 
 [me_hamecons_ha]
@@ -405,6 +451,7 @@ sous-titre:
 # note : barbelé : 6 pépites de fer ; magnétique : 3 lingots et 4 pépites de fer ; effets non vérifiés dans les données
 titre: Hameçons barbelé et magnétique
 sous-titre:
+hamecons barbelé et magnétique d'hybrid aquatic, en fer pour booster tes prises
 
 
 [me_coquillage]
@@ -413,6 +460,7 @@ sous-titre:
 # note : coquilles de nautile + bâtons, mêmes formes que les outils vanilla (pioche, hache, pelle, houe, lance)
 titre: Outils en coquillage
 sous-titre:
+pioche en coquilles de nautile, style aquaman directement dans les mines
 
 
 [me_trident]
@@ -421,6 +469,7 @@ sous-titre:
 # note : 3 dents de requin au-dessus de 2 tiges de prismarine (2 éclats de prismarine en colonne) ; dents de requin dans la table beach_archaeology
 titre: Trident fabriqué
 sous-titre:
+enfin un trident craftable avec des dents de requin trouvées sur les plages
 
 
 [me_scaphandre]
@@ -432,6 +481,7 @@ sous-titre:
 # note : casque : 8 cuivre + vitre ; veste : 3 cuivre + 5 cuir ; jambières : 3 cuivre + 4 cuir ; bottes : 4 cuivre
 titre: Scaphandre
 sous-titre:
+le scaphandre complet en cuivre et cuir pour explorer les fonds sans crever
 
 
 [me_modele_plongee]
@@ -440,6 +490,7 @@ sous-titre:
 # note : dans les caisses pêchées d'Hybrid Aquatic et l'archéologie de plage ; se duplique avec 7 éclats et 1 cristal de prismarine
 titre: Modèle d'amélioration de plongée
 sous-titre:
+modèle a trouver dans les caisses pechées ou l'archéologie sur la plage
 
 
 [me_scaphandre_lumi]
@@ -448,6 +499,7 @@ sous-titre:
 # note : table de forgeron : modèle + casque de plongée + glowslime (boule de slime + poche d'encre luisante) ; version renforcée avec une perle noire
 titre: Casque de plongée lumineux
 sous-titre:
+casque de plongée lumineux au glowslime pour y voir clair tout au fond
 
 
 [me_casier]
@@ -457,6 +509,7 @@ sous-titre:
 # note : aucune recette : butin des caisses pêchées (ha_crates) et de crab_pot_treasure
 titre: Casier à crabes
 sous-titre:
+casier a crabes chopé dans les caisses pechées, pose-le et laisse bosser la mer
 
 
 [me_bouteille]
@@ -466,6 +519,7 @@ sous-titre:
 # note : générée dans le monde (placed_feature message_in_a_bottle), table de butin dédiée
 titre: Bouteille à la mer
 sous-titre:
+ramasse une bouteille a la mer sur la cote, des fois y'a du bon dedans
 
 
 [me_chantier]
@@ -474,6 +528,7 @@ sous-titre:
 # note : établi au centre, papier, laine blanche, 2 ficelles, 2 laisses, lingot de fer, tonneau ; les navires s'y construisent en déposant les matériaux
 titre: Chantier naval
 sous-titre:
+le chantier naval pour assembler de vrais navires avec plein de matériaux
 
 
 [me_galere]
@@ -482,6 +537,7 @@ sous-titre:
 # note : recette de chantier naval : 96 planches, 24 laines blanches, 12 ficelles, 18 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Galère
 sous-titre:
+construis ta première galère au chantier naval, 96 planches et c'est parti
 
 
 [me_drakkar]
@@ -490,6 +546,7 @@ sous-titre:
 # note : recette de chantier naval : 96 planches, 24 laines blanches, 12 ficelles, 36 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Drakkar
 sous-titre:
+un drakkar de viking pour piller les cotes avec les potes
 
 
 [me_dhow]
@@ -498,6 +555,7 @@ sous-titre:
 # note : recette de chantier naval : 96 planches, 48 laines blanches, 48 ficelles ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Boutre
 sous-titre:
+le boutre léger et rapide, full bois et laine sans une goutte de fer
 
 
 [me_caravelle]
@@ -506,6 +564,7 @@ sous-titre:
 # note : recette de chantier naval : 120 planches, 48 laines blanches, 24 ficelles, 30 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Caravelle
 sous-titre:
+la caravelle pour traverser les océans en mode grand explorateur
 
 
 [me_cogue]
@@ -514,6 +573,7 @@ sous-titre:
 # note : recette de chantier naval : 192 planches, 24 laines blanches, 12 ficelles, 48 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Cogue
 sous-titre:
+une cogue bien costaude a 192 planches pour transporter du monde
 
 
 [me_brick]
@@ -522,6 +582,7 @@ sous-titre:
 # note : recette de chantier naval : 240 planches, 48 laines blanches, 24 ficelles, 8 lingots de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Brick
 sous-titre:
+le brick commence a piquer en bois et lingots, mais quelle allure sur l'eau
 
 
 [me_galion]
@@ -530,6 +591,7 @@ sous-titre:
 # note : recette de chantier naval : 336 planches, 72 laines blanches, 36 ficelles, 12 lingots de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
 titre: Galion
 sous-titre:
+336 planches et 12 lingots de fer, le galion des seigneurs des mers
 
 
 [me_ameliorations]
@@ -540,6 +602,7 @@ sous-titre:
 # note : voiles de coton : 6 laines blanches, laisse, ficelle ; doublage : bloc de cuivre + 4 lingots ; membrures : bloc de fer + 4 lingots ; améliorations de navire (effets non vérifiés)
 titre: Voiles, cuivre et membrures
 sous-titre:
+voiles en coton, doublage cuivre et membrures fer pour pimper ton rafiot
 
 
 [me_canon]
@@ -548,6 +611,7 @@ sous-titre:
 # note : 3 blocs de fer, 2 bûches, 1 ficelle ; se pose sur un navire
 titre: Canon de marine
 sous-titre:
+un vrai canon de marine a poser sur le pont, tire a vue sur les jaloux
 
 
 [me_munitions]
@@ -557,6 +621,7 @@ sous-titre:
 # note : boulet : poudre à canon + 4 pépites de fer (donne 2) ; poudre fine : poudre d'os + poudre à canon + charbon de bois (donne 3) ; variantes : mitraille (8 pépites + poudre) et boulets ramés (4 boulets + chaîne)
 titre: Boulets et poudre
 sous-titre:
+boulets et poudre fine, sans munitions ton canon fait juste déco
 
 
 [me_mer_gelee]
@@ -565,6 +630,7 @@ sous-titre:
 # note : Aquamirae : le Labyrinthe de glace occupe les biomes deep_frozen_ocean et deep_cold_ocean (config ice_maze_biomes) ; épaves, navires pirates, avant-postes et abris pirates s'y trouvent
 titre: La mer gelée
 sous-titre:
+aventure-toi dans le labyrinthe de glace au fond des océans gelés, couvre-toi bien
 
 
 [me_echo]
@@ -573,6 +639,7 @@ sous-titre:
 # note : butin des créatures du Labyrinthe : scyphoïde abyssal, baudroie, maw, scuttler, spinefish
 titre: Écho du cimetière de navires
 sous-titre:
+récolte quatre échos sur les monstres du labyrinthe gelé
 
 
 [me_boussole_echo]
@@ -581,6 +648,7 @@ sous-titre:
 # note : boussole entourée de 4 échos ; pointe vers l'écho du cimetière de navires le plus proche
 titre: Boussole d'écho
 sous-titre:
+boussole d'écho pour repérer les cimetieres de navires sans tourner en rond
 
 
 [me_recuperateur]
@@ -591,6 +659,7 @@ sous-titre:
 # note : fer, cuir et échos ; le casque ne se fabrique pas, il tombe sur le fantôme du capitaine Cornelia ; tenue complète : air sous l'eau et protection contre le gel du Labyrinthe
 titre: Tenue de récupérateur
 sous-titre:
+tenue de récupérateur contre le froid et pour respirer sous l'eau, le casque est sur le boss
 
 
 [me_modele_terrible]
@@ -599,6 +668,7 @@ sous-titre:
 # note : dans les bourses de pirate et de trésor ; se duplique avec 4 crocs de baudroie et 4 nageoires ; s'applique à une armure de fer avec une nageoire
 titre: Modèle d'amélioration terrible
 sous-titre:
+modèle terrible trouvé chez les pirates, transforme ton armure de fer a la forge
 
 
 [me_armure_terrible]
@@ -610,6 +680,7 @@ sous-titre:
 # note : table de forgeron : modèle terrible + pièce d'armure en fer + nageoire
 titre: Armure terrible
 sous-titre:
+l'armure terrible complete, enfin un stuff qui fait peur aux abysses
 
 
 [me_armes_terribles]
@@ -620,6 +691,7 @@ sous-titre:
 # note : bâtons, 2 lingots de fer, 2 nageoires, plus 2 escas (lame), 2 échos (couperet) ou 2 crocs de baudroie (croc)
 titre: Armes terribles
 sous-titre:
+lame, couperet et croc terribles, de quoi découper la faune marine
 
 
 [me_cor]
@@ -628,6 +700,7 @@ sous-titre:
 # note : butin du capitaine du Labyrinthe (table maze_captain) sur les navires pirates gelés ; invoque le capitaine Cornelia, utilisable seulement près de l'eau dans le Labyrinthe (config ICE_MAZE)
 titre: Cor en coquillage
 sous-titre:
+chope le cor sur le capitaine du labyrinthe et souffle près de l'eau gelée
 
 
 [me_cornelia]
@@ -636,6 +709,7 @@ sous-titre:
 # note : butin : clé gelée, casque de récupérateur, bourse de trésor, disque Forsaken Drownage
 titre: Capitaine Cornelia
 sous-titre:
+le fantome du capitaine cornelia, envoie-la au fond et prends sa clé
 
 
 [me_cle_gelee]
@@ -645,6 +719,7 @@ sous-titre:
 # note : la clé ouvre un coffre gelé caché au fond du Labyrinthe ; il contient la rune de la tempête, qui se pose sur une arme ou armure à la table de forgeron (+40 % de dégâts ou -10 % de dégâts subis en biome froid)
 titre: Clé gelée et rune
 sous-titre:
+ouvre le coffre gelé avec la clé et grave la rune de la tempete sur ton stuff
 
 
 [me_mere]
@@ -653,6 +728,7 @@ sous-titre:
 # note : donne l'améthyste abyssale ; apparition rare (maze_mother_spawn_chance = 0.005)
 titre: Mère du Labyrinthe
 sous-titre:
+rare dans le labyrinthe, la mère donne l'améthyste abyssale quand elle tombe
 
 
 [me_abyssal]
@@ -662,6 +738,7 @@ sous-titre:
 # note : modèle abyssal : modèle terrible + 4 améthystes abyssales + 4 échos ; s'applique à une armure de diamant avec une améthyste abyssale
 titre: Armure abyssale
 sous-titre:
+modèle abyssal sur armure en diamant, le haut du panier d'aquamirae
 
 
 [me_shipbreaker]
@@ -670,4 +747,5 @@ sous-titre:
 # note : invoqué par le disque fêlé (aquamirae:cracked_record), qui se trouve dans les bourses de trésor
 titre: Le Brise-navires
 sous-titre:
+invoque le brise-navires avec un disque felé et survis a ce monstre
 

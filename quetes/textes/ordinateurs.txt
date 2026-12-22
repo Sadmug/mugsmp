@@ -19,6 +19,7 @@ sous-titre:
 # note : Établi : 7 pierres (pierre lisse, pas de la pierre taillée), 1 poudre de redstone au centre, 1 vitre en bas au milieu. Aucun prérequis d'un autre mod. Tout le chapitre est facultatif.
 titre: L'ordinateur
 sous-titre:
+sept pierres lisses, redstone et vitre, tout le chapitre est optionnel pour les geeks du lua
 
 
 [or_premier]
@@ -28,6 +29,7 @@ sous-titre:
 # note : Clic droit sur l'ordinateur posé pour ouvrir son écran et taper des commandes ; les programmes s'écrivent en Lua.
 titre: Premier programme
 sous-titre:
+clic droit sur ton pc et cook ton premier script lua sans faire crash le serv
 
 
 [or_ecran]
@@ -37,6 +39,7 @@ sous-titre:
 # note : Établi : 8 pierres autour d'une vitre, donne 1. Plusieurs écrans accolés forment un grand écran. Aucune dépendance de recette avec les autres périphériques : la chaîne ne sert qu'à les présenter dans l'ordre.
 titre: Écran
 sous-titre:
+colle plusieurs écrans ensemble pour faire un écran géant dans ton salon
 
 
 [or_haut_parleur]
@@ -46,6 +49,7 @@ sous-titre:
 # note : Établi : 7 pierres, 1 bloc musical au centre, 1 poudre de redstone en bas au milieu.
 titre: Haut-parleur
 sous-titre:
+un bloc musical dans du caisson en pierre pour faire cracher du son à ton pc
 
 
 [or_imprimante]
@@ -55,6 +59,7 @@ sous-titre:
 # note : Établi : 7 pierres, 1 poudre de redstone au centre, 1 colorant en bas au milieu. Elle demande du papier et de l'encre (colorant).
 titre: Imprimante
 sous-titre:
+nourris-la avec du papier et du colorant pour sortir tes manifestes en jeu
 
 
 [or_page]
@@ -64,6 +69,7 @@ sous-titre:
 # note : Sort de l'imprimante quand un programme imprime. À l'établi, plusieurs pages + 1 ficelle font une liasse ; avec 1 cuir en plus, un livre imprimé.
 titre: Page imprimée
 sous-titre:
+ficelle pour faire une liasse, ajoute du cuir pour relier un vrai livre imprimé
 
 
 [or_lecteur]
@@ -73,6 +79,7 @@ sous-titre:
 # note : Établi : 7 pierres, 2 poudres de redstone (centre et bas au milieu). Se pose contre l'ordinateur.
 titre: Lecteur de disquettes
 sous-titre:
+pose-le contre l'ordinateur pour lire et écrire des disquettes à l'ancienne
 
 
 [or_disquette]
@@ -82,6 +89,7 @@ sous-titre:
 # note : Recette spéciale de l'établi (type computercraft:disk, ingrédients définis dans le code du mod et non dans un fichier). Sert à transporter des programmes d'un ordinateur à l'autre.
 titre: Disquette
 sous-titre:
+le vieux support pour transporter tes scripts d'un pc à l'autre sans wifi
 
 
 [or_cable]
@@ -91,6 +99,7 @@ sous-titre:
 # note : Établi : 1 poudre de redstone au centre, 4 pierres en croix. Donne 6.
 titre: Câble réseau
 sous-titre:
+du câble réseau en croix de pierre et redstone pour tirer du fil dans la base
 
 
 [or_modem]
@@ -100,6 +109,7 @@ sous-titre:
 # note : Établi : 8 pierres autour d'une poudre de redstone. Seul dans l'établi, il se change en modem bloc complet (wired_modem_full) et inversement. Relie par câble ordinateurs et périphériques éloignés. Sert aussi à fabriquer l'adaptateur numérique (chapitre Électricité).
 titre: Modem filaire
 sous-titre:
+relie tes machines à distance par câble, craft seul pour basculer en bloc complet
 
 
 [or_relais]
@@ -109,6 +119,7 @@ sous-titre:
 # note : Établi : 1 modem filaire au centre, 4 poudres de redstone sur les côtés, 4 pierres dans les coins. Permet à un ordinateur de lire et d'émettre des signaux de redstone à distance.
 titre: Relais à redstone
 sous-titre:
+laisse ton pc lire et envoyer de la redstone à l'autre bout du câble
 
 
 [or_sans_fil]
@@ -118,6 +129,7 @@ sous-titre:
 # note : Établi : 8 pierres autour d'une perle de l'Ender. Aucune dépendance de recette avec le modem filaire.
 titre: Modem sans fil
 sous-titre:
+huit pierres autour d'une ender pearl, enfin du wifi dans minecraft
 
 
 [or_sans_fil_avance]
@@ -127,6 +139,7 @@ sous-titre:
 # note : Établi : 8 lingots d'or autour d'un œil de l'Ender. L'œil demande de la poudre de blaze, donc le palier 2.
 titre: Modem de l'Ender
 sous-titre:
+oeil de l'ender et or, portée quasi infinie même entre dimensions au palier 2
 
 
 [or_tortue]
@@ -136,6 +149,7 @@ sous-titre:
 # note : Établi : 7 lingots de fer, 1 ordinateur au centre, 1 coffre en bois en bas au milieu. Un ordinateur qui se déplace, pose et casse des blocs, avec son propre inventaire ; il lui faut du combustible.
 titre: Tortue
 sous-titre:
+un pc avec un coffre qui bouge et casse des blocs, oublie pas son charbon
 
 
 [or_miniere]
@@ -146,6 +160,7 @@ sous-titre:
 # note : À l'établi : une tortue + une pioche en diamant (l'outil s'installe sur un côté de la tortue). La pioche est consommée : la case à cocher confirme l'assemblage.
 titre: Tortue minière
 sous-titre:
+colle une pioche en diamant sur ta tortue, oui elle consomme la pioche pour de vrai
 
 
 [or_outils]
@@ -155,6 +170,7 @@ sous-titre:
 # note : Une tortue accepte deux améliorations, une par côté : hache, pelle, houe ou épée en diamant, établi, haut-parleur, modem sans fil ou de l'Ender.
 titre: Autres outils de tortue
 sous-titre:
+chaque tortue accepte deux upgrades sur les côtés entre outils, établi ou modems
 
 
 [or_tortue_avancee]
@@ -164,6 +180,7 @@ sous-titre:
 # note : Deux voies : 7 lingots d'or + 1 ordinateur avancé + 1 coffre en bois, ou une tortue normale entourée de 7 lingots d'or avec 1 bloc d'or en bas (elle garde ses réglages).
 titre: Tortue avancée
 sous-titre:
+entoure ta tortue d'or avec un bloc d'or en bas pour garder ses réglages
 
 
 [or_poche]
@@ -173,6 +190,7 @@ sous-titre:
 # note : Établi : 7 pierres, 1 pomme dorée au centre, 1 vitre en bas au milieu. Un ordinateur qui s'utilise en main.
 titre: Ordinateur de poche
 sous-titre:
+un smartphone de pierre avec une pomme dorée au milieu pour coder en marchant
 
 
 [or_poche_avancee]
@@ -182,6 +200,7 @@ sous-titre:
 # note : Deux voies : 7 lingots d'or + 1 pomme dorée + 1 vitre, ou un ordinateur de poche normal entouré de 7 lingots d'or.
 titre: Ordinateur de poche avancé
 sous-titre:
+passe ton ordinateur de poche en version or pour avoir la couleur et les onglets
 
 
 [or_poche_modem]
@@ -191,6 +210,7 @@ sous-titre:
 # note : À l'établi, un ordinateur de poche reçoit une amélioration : modem sans fil, modem de l'Ender ou haut-parleur.
 titre: Poche connectée
 sous-titre:
+ajoute un modem sans fil ou un haut-parleur sur ton pocket pc à l'établi
 
 
 [or_avance]
@@ -200,6 +220,7 @@ sous-titre:
 # note : Deux voies : 7 lingots d'or + 1 poudre de redstone + 1 vitre, ou un ordinateur normal entouré de 7 lingots d'or (il garde son contenu). L'ordinateur de commande (computer_command) demande un bloc de commande : impossible en survie.
 titre: Ordinateur avancé
 sous-titre:
+entoure ton pc normal de sept lingots d'or pour upgrader sans perdre tes fichiers
 
 
 [or_ecran_avance]
@@ -209,4 +230,5 @@ sous-titre:
 # note : Établi : 8 lingots d'or autour d'une vitre. Donne 4. Aucune dépendance de recette avec l'ordinateur avancé.
 titre: Écran avancé
 sous-titre:
+écrans en or pour afficher en couleur, le luxe des développeurs
 
