@@ -312,6 +312,23 @@ sous-titre:
 colle plusieurs accumulateurs ensemble pour bâtir une grosse batterie multibloc
 
 
+[el_m_batterie]
+# tâche : obtenir createaddition:modular_accumulator x4
+# tâche : case à cocher
+# après : el_accumulateur
+# note : note de el_accumulateur
+titre: Une grosse batterie
+sous-titre:
+
+stocke ton jus le jour, cook la nuit
+
+1. colle plusieurs accumulateurs ensemble, ils fusionnent en une seule batterie
+
+2. un connecteur réglé en entrée, un autre en sortie, avec la clé
+
+3. relie l'entrée à tes alternateurs et la sortie à tes machines
+
+
 [el_interface]
 # tâche : obtenir createaddition:portable_energy_interface x2
 # après : el_accumulateur
@@ -440,6 +457,24 @@ pousse la chaleur dans un seul sens, attention si ça surchauffe un bloc ça vir
 titre: Moteur Stirling
 sous-titre:
 chauffe-le par dessous et il produit de la rotation, plus c'est chaud plus ça tourne vite
+
+
+[el_na_m_chaleur]
+# tâche : case à cocher
+# après : el_na_stirling
+# note : ponder « heating » : la plaque chauffe pendant la journée
+titre: Un circuit de chaleur
+sous-titre:
+
+du soleil gratuit qui fait tourner ta base, merci qui
+
+1. pose tes plaques solaires dehors, le ciel bien dégagé au-dessus
+
+2. relie-les avec des tuyaux de chaleur
+
+3. amène les tuyaux sous le moteur stirling : plus il a chaud, plus il tourne vite
+
+la nuit y'a plus rien, prévois autre chose à côté
 
 
 [el_na_bobine]

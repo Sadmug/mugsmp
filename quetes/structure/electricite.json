@@ -662,6 +662,28 @@
    "note": "Établi : tige de cuivre en haut, condensateur / carter de laiton / condensateur au milieu, fil d'électrum en bas. Multibloc : plusieurs accumulateurs accolés forment une seule grande batterie. On règle un connecteur d'entrée et un de sortie ; il pousse aussi l'énergie vers les blocs placés au-dessus et en dessous."
   },
   {
+   "cle": "el_m_batterie",
+   "repere": "Une grosse batterie",
+   "icone": "createaddition:modular_accumulator",
+   "x": 22,
+   "y": 1,
+   "apres": [
+    "el_accumulateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createaddition:modular_accumulator",
+     4
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "note de el_accumulateur"
+  },
+  {
    "cle": "el_interface",
    "repere": "Interface d'énergie portable",
    "icone": "createaddition:portable_energy_interface",
@@ -939,6 +961,23 @@
    "forme": "octagon",
    "taille": 1.5,
    "note": "Établi : pépite de fer / arbre / pépite de fer en haut, tuyau de chaleur / bloc de cuivre / tuyau de chaleur en bas. Chauffé par le dessous, il tourne ; plus il reçoit de chaleur, plus il tourne vite."
+  },
+  {
+   "cle": "el_na_m_chaleur",
+   "repere": "Un circuit de chaleur",
+   "icone": "create_new_age:stirling_engine",
+   "x": 7.5,
+   "y": 23,
+   "apres": [
+    "el_na_stirling"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "ponder « heating » : la plaque chauffe pendant la journée"
   },
   {
    "cle": "el_na_bobine",

@@ -101,13 +101,31 @@
    "note": "1 feuille d'or au-dessus d'1 bûche (toute essence) ; les supports portent les ingrédients du rituel, il n'est pas obligatoire de tous les poser"
   },
   {
+   "cle": "na_m_cercle",
+   "repere": "Dresser le cercle",
+   "icone": "naturesaura:wood_stand",
+   "x": 8.5,
+   "y": -1.5,
+   "apres": [
+    "na_support",
+    "na_poudre"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "disposition comptée dans le code de Nature's Aura (tree_ritual) : 16 poudres d'or, 8 supports"
+  },
+  {
    "cle": "na_rituel",
    "repere": "Le rituel de la forêt",
    "icone": "naturesaura:ancient_sapling",
    "x": 10.5,
    "y": 0,
    "apres": [
-    "na_support"
+    "na_m_cercle"
    ],
    "taches": [
     [
@@ -317,14 +335,49 @@
    "taille": 1.5
   },
   {
+   "cle": "na_m_autel",
+   "repere": "Le chantier de l'autel",
+   "icone": "minecraft:chiseled_stone_bricks",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "na_autel",
+    "na_brique_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:gold_brick",
+     8
+    ],
+    [
+     "item",
+     "minecraft:stone_bricks",
+     16
+    ],
+    [
+     "item",
+     "minecraft:chiseled_stone_bricks",
+     4
+    ],
+    [
+     "choix",
+     "minecraft:{bois}_planks",
+     20,
+     "Planches (bois au choix)"
+    ]
+   ],
+   "xp": 60,
+   "note": "compté dans le code de Nature's Aura (altar)"
+  },
+  {
    "cle": "na_autel_monte",
    "repere": "Monter l'autel",
    "icone": "naturesaura:gold_brick",
    "x": 16.5,
    "y": 0,
    "apres": [
-    "na_autel",
-    "na_brique_or"
+    "na_m_autel"
    ],
    "taches": [
     [
@@ -674,6 +727,23 @@
    "note": "2 pierres + 1 fer infusé en haut ; jeton de peur, pierre, jeton de chagrin au milieu ; 3 bûches en bas. Elle s'entoure de fleurs (disposition dans le livre : Offering to the Gods)",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "na_m_offrande",
+   "repere": "Le cercle d'offrandes",
+   "icone": "naturesaura:offering_table",
+   "x": 29.5,
+   "y": -3,
+   "apres": [
+    "na_table"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "compté dans le code de Nature's Aura (offering_table) : 36 petites fleurs"
   },
   {
    "cle": "na_esprit",
@@ -1181,6 +1251,35 @@
    ],
    "xp": 100,
    "note": "4 lingots du ciel, 2 bottes de foin, 2 barreaux de fer, jeton d'euphorie au centre ; structure autour de l'autel dans le livre (Altar of Birthing). L'esprit de naissance apparaît parfois quand on fait se reproduire deux animaux là où l'aura est en léger excès. On jette l'esprit et les ingrédients de la créature près de l'autel"
+  },
+  {
+   "cle": "na_m_naissance",
+   "repere": "Le chantier des naissances",
+   "icone": "minecraft:hay_block",
+   "x": 33.5,
+   "y": 5.5,
+   "apres": [
+    "na_naissance"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:hay_block",
+     16
+    ],
+    [
+     "item",
+     "naturesaura:infused_brick",
+     16
+    ],
+    [
+     "item",
+     "naturesaura:ancient_planks",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "compté dans le code de Nature's Aura (animal_spawner)"
   },
   {
    "cle": "na_poudre_effet",

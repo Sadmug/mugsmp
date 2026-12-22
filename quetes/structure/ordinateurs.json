@@ -66,6 +66,28 @@
    "note": "Établi : 8 pierres autour d'une vitre, donne 1. Plusieurs écrans accolés forment un grand écran. Aucune dépendance de recette avec les autres périphériques : la chaîne ne sert qu'à les présenter dans l'ordre."
   },
   {
+   "cle": "or_m_mur",
+   "repere": "Un grand écran",
+   "icone": "computercraft:monitor_normal",
+   "x": 6,
+   "y": -1.5,
+   "apres": [
+    "or_ecran"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:monitor_normal",
+     6
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "programme « monitor » fourni avec CC: Tweaked ; premier mot = côté, second = programme"
+  },
+  {
    "cle": "or_haut_parleur",
    "repere": "Haut-parleur",
    "icone": "computercraft:speaker",
@@ -319,6 +341,23 @@
    "facultative": true,
    "forme": "circle",
    "note": "À l'établi : une tortue + une pioche en diamant (l'outil s'installe sur un côté de la tortue). La pioche est consommée : la case à cocher confirme l'assemblage."
+  },
+  {
+   "cle": "or_m_creuser",
+   "repere": "Faire creuser la tortue",
+   "icone": "computercraft:turtle_normal",
+   "x": -7,
+   "y": -2,
+   "apres": [
+    "or_miniere"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "programmes « refuel » et « excavate » fournis avec CC: Tweaked"
   },
   {
    "cle": "or_outils",

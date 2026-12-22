@@ -46,6 +46,25 @@
    "taille": 1.5
   },
   {
+   "cle": "cb_m_ponder",
+   "repere": "Voir une machine en 3D",
+   "icone": "create:goggles",
+   "x": -1,
+   "y": -2.5,
+   "apres": [
+    "cb_alliage"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 15,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Ponder : touche affichée dans l'infobulle de l'objet"
+  },
+  {
    "cle": "cb_arbre",
    "repere": "Les arbres",
    "icone": "create:shaft",
@@ -124,6 +143,25 @@
    "note": "carter en andésite + arbre + bloc de fer",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "cb_m_presse",
+   "repere": "Lancer la presse",
+   "icone": "create:mechanical_press",
+   "x": 11,
+   "y": 2,
+   "apres": [
+    "cb_presse"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:mechanical_press",
+     "Faire une plaque avec la presse"
+    ]
+   ],
+   "xp": 30,
+   "note": "succès « Bonk! »"
   },
   {
    "cle": "cb_plaque_fer",
@@ -379,6 +417,28 @@
    "note": "roulement de moulin : dalles de bois + pierre + arbre ; les voiles se collent dessus"
   },
   {
+   "cle": "cb_m_moulin",
+   "repere": "Monter un moulin à vent",
+   "icone": "create:windmill_bearing",
+   "x": -1,
+   "y": -4.5,
+   "apres": [
+    "cb_moulin",
+    "cb_voile"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:windmill",
+     "Faire tourner un moulin à vent"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « windmill » : au moins 8 blocs de type voile ; succès « A mild Breeze »"
+  },
+  {
    "cle": "cb_roue_eau",
    "repere": "La roue à eau",
    "icone": "create:water_wheel",
@@ -396,6 +456,25 @@
    ],
    "xp": 30,
    "note": "planches + arbre"
+  },
+  {
+   "cle": "cb_m_roue",
+   "repere": "Faire tourner la roue à eau",
+   "icone": "create:water_wheel",
+   "x": 1.5,
+   "y": -7.5,
+   "apres": [
+    "cb_roue_eau"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:water_wheel",
+     "Produire de la force avec une roue à eau"
+    ]
+   ],
+   "xp": 30,
+   "note": "succès de Create « Harnessed Hydraulics »"
   },
   {
    "cle": "cb_grande_roue",
@@ -434,6 +513,25 @@
    ],
    "xp": 10,
    "note": "un arbre ou un rouage + des planches"
+  },
+  {
+   "cle": "cb_m_vitesse",
+   "repere": "Accélérer une ligne",
+   "icone": "create:large_cogwheel",
+   "x": 11,
+   "y": -3,
+   "apres": [
+    "cb_grand_rouage"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:shifting_gears",
+     "Relier un grand rouage à un petit"
+    ]
+   ],
+   "xp": 25,
+   "note": "succès de Create « Shifting Gears »"
   },
   {
    "cle": "cb_plateau",
@@ -820,6 +918,25 @@
    "note": "compteur de vitesse : carter en andésite + boussole ; la jauge de contrainte s'obtient par conversion à l'établi"
   },
   {
+   "cle": "cb_m_stress",
+   "repere": "Lire le stress",
+   "icone": "create:stressometer",
+   "x": 15.5,
+   "y": -8.5,
+   "apres": [
+    "cb_mesures"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:stressometer",
+     "Lire un stressomètre avec les lunettes"
+    ]
+   ],
+   "xp": 25,
+   "note": "succès « Stress for Nerds »"
+  },
+  {
    "cle": "cb_boite_outils",
    "repere": "Boîte à outils",
    "icone": "create:brown_toolbox",
@@ -901,6 +1018,25 @@
    "taille": 1.5
   },
   {
+   "cle": "cb_m_melange",
+   "repere": "Lancer le mélangeur",
+   "icone": "create:mechanical_mixer",
+   "x": 20,
+   "y": -4,
+   "apres": [
+    "cb_melangeur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:mechanical_mixer",
+     "Mélanger une recette"
+    ]
+   ],
+   "xp": 30,
+   "note": "succès « Mixing It Up »"
+  },
+  {
    "cle": "cb_pulpe",
    "repere": "Pulpe",
    "icone": "create:pulp",
@@ -958,6 +1094,25 @@
    "note": "carter en andésite + arbre + hélice (create:propeller : alliage d'andésite + plaques de fer)",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "cb_m_ventilo",
+   "repere": "Traiter en masse",
+   "icone": "create:encased_fan",
+   "x": 15.5,
+   "y": 1.5,
+   "apres": [
+    "cb_ventilateur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:fan_processing",
+     "Traiter un objet avec le ventilateur"
+    ]
+   ],
+   "xp": 35,
+   "note": "succès « Processing by Particle »"
   },
   {
    "cle": "cb_lavage",
@@ -1120,6 +1275,25 @@
    "note": "un tuyau + un rouage"
   },
   {
+   "cle": "cb_m_pompe",
+   "repere": "Pomper un liquide",
+   "icone": "create:mechanical_pump",
+   "x": 19.25,
+   "y": 2.5,
+   "apres": [
+    "cb_pompe"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:mechanical_pump_0",
+     "Faire tourner une pompe mécanique"
+    ]
+   ],
+   "xp": 25,
+   "note": "ponder « mechanical_pump » ; succès « Under Pressure »"
+  },
+  {
    "cle": "cb_reservoir",
    "repere": "Le réservoir",
    "icone": "create:fluid_tank",
@@ -1159,6 +1333,27 @@
    "note": "plaque d'or + alliage d'andésite + bloc de cuivre ; se pose sur un réservoir rempli d'eau et chauffé ; un feu de camp, de la lave ou un bloc de magma chauffent passivement (tag create:passive_boiler_heaters)",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "cb_m_chaudiere",
+   "repere": "Monter la chaudière",
+   "icone": "create:steam_engine",
+   "x": 21.25,
+   "y": 2,
+   "apres": [
+    "cb_vapeur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:steam_engine",
+     "Produire de la force avec une machine à vapeur"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « steam_engine » : 4 réservoirs au minimum ; plus d'eau, de taille et de chaleur = plus de moteurs à plein régime ; succès « The Powerhouse »"
   },
   {
    "cle": "cb_sifflet",
@@ -1372,6 +1567,25 @@
    "note": "algues séchées seulement ; se tend entre deux arbres",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "cb_m_tapis",
+   "repere": "Installer un tapis",
+   "icone": "create:belt_connector",
+   "x": 9.5,
+   "y": -8.75,
+   "apres": [
+    "cb_tapis"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:belt",
+     "Relier deux arbres avec un tapis"
+    ]
+   ],
+   "xp": 25,
+   "note": "succès « Kelp Drive »"
   },
   {
    "cle": "cb_depot",
@@ -1611,6 +1825,28 @@
    "note": "carter en andésite + alliage d'andésite + plaques de fer"
   },
   {
+   "cle": "cb_m_ferme",
+   "repere": "Ta première ferme automatique",
+   "icone": "create:mechanical_harvester",
+   "x": 9.25,
+   "y": 6.75,
+   "apres": [
+    "cb_recolteuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     4
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "case à cocher : aucun succès du mod ne correspond exactement à ce montage"
+  },
+  {
    "cle": "cb_charrue",
    "repere": "La charrue",
    "icone": "create:mechanical_plough",
@@ -1670,6 +1906,26 @@
    "note": "carter en andésite + arbre + dalle de bois ; fait tourner une structure collée",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "cb_m_machine",
+   "repere": "Une machine qui bouge",
+   "icone": "create:mechanical_bearing",
+   "x": 11.5,
+   "y": 11.25,
+   "apres": [
+    "cb_roulement",
+    "cb_foreuse"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:contraption_actors",
+     "Faire marcher une foreuse, une scie ou une récolteuse en mouvement"
+    ]
+   ],
+   "xp": 50,
+   "note": "succès « Moving with Purpose »"
   },
   {
    "cle": "cb_colle",
@@ -1888,6 +2144,25 @@
    "note": "carter en andésite + glissière"
   },
   {
+   "cle": "cb_m_interface",
+   "repere": "Vider une machine qui bouge",
+   "icone": "create:portable_storage_interface",
+   "x": 9.5,
+   "y": 17.25,
+   "apres": [
+    "cb_interface"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:portable_storage_interface",
+     "Échanger des objets avec une machine mobile"
+    ]
+   ],
+   "xp": 35,
+   "note": "succès « Drive-by Exchange »"
+  },
+  {
    "cle": "cb_interface_fluide",
    "repere": "Interface de fluides mobile",
    "icone": "create:portable_fluid_interface",
@@ -1908,6 +2183,5 @@
    "note": "carter en cuivre + glissière",
    "facultative": true
   }
- ],
- "rappels": []
+ ]
 }

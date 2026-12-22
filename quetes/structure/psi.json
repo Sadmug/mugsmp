@@ -182,6 +182,23 @@
    "note": "1 poudre psi + 1 lingot de fer côte à côte. Clic droit avec la balle sur le programmeur pour y copier le sort, puis la charger dans le CAD à l'assembleur"
   },
   {
+   "cle": "ps_m_sort",
+   "repere": "Écrire ton premier sort",
+   "icone": "psi:programmer",
+   "x": 14.5,
+   "y": -1.5,
+   "apres": [
+    "ps_balle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "notes de ps_programmeur et ps_balle"
+  },
+  {
    "cle": "ps_psimetal",
    "repere": "Le psimétal",
    "icone": "psi:psimetal",

@@ -22,6 +22,243 @@
    "taille": 2
   },
   {
+   "cle": "de_yu_cristal",
+   "repere": "Yuushya : le cristal",
+   "icone": "yuushya:bismuth_crystal",
+   "x": 0,
+   "y": 18.5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:bismuth_crystal",
+     8
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "établi : 8 pépites de fer + 1 graine de blé = 8 cristaux ; tailleur de pierre : 1 cristal = 1 plan, au choix parmi 14"
+  },
+  {
+   "cle": "de_yu_formes",
+   "repere": "Yuushya : le pictor",
+   "icone": "yuushya:pictor",
+   "x": 5,
+   "y": 18.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:pictor",
+     8
+    ],
+    [
+     "item",
+     "yuushya:couch",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "établi : 8 pierres (cobblestone) + 1 graine de blé = 8 pictors ; puis deux passages au tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_plantes",
+   "repere": "Yuushya : plantes et bêtes",
+   "icone": "yuushya:living_being_blueprint",
+   "x": -3,
+   "y": 18.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:living_being_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:potted_cactus",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_resto",
+   "repere": "Yuushya : le resto",
+   "icone": "yuushya:catering_blueprint",
+   "x": -2.5,
+   "y": 20.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:catering_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:plate",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_enseigne",
+   "repere": "Yuushya : les enseignes",
+   "icone": "yuushya:sign_blueprint",
+   "x": 0,
+   "y": 21,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:sign_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:sign_10",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_rue",
+   "repere": "Yuushya : la rue",
+   "icone": "yuushya:traffic_blueprint",
+   "x": 2.5,
+   "y": 20.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:traffic_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:traffic_lights_4",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_toit",
+   "repere": "Yuushya : toits et formes",
+   "icone": "yuushya:extra_shapes_blueprint",
+   "x": 3,
+   "y": 18.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:extra_shapes_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:orange_tile_lower",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_fenetre",
+   "repere": "Yuushya : les fenêtres",
+   "icone": "yuushya:window_blueprint",
+   "x": 2.5,
+   "y": 16.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:window_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:white_windows_0",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_lumiere",
+   "repere": "Yuushya : lampes et électroménager",
+   "icone": "yuushya:lighting_blueprint",
+   "x": 0,
+   "y": 16,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:lighting_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:desk_lamp_2",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
+   "cle": "de_yu_meubles",
+   "repere": "Yuushya : les meubles",
+   "icone": "yuushya:furniture_blueprint",
+   "x": -2.5,
+   "y": 16.5,
+   "apres": [
+    "de_yu_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "yuushya:furniture_blueprint",
+     1
+    ],
+    [
+     "item",
+     "yuushya:oak_table",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tailleur de pierre"
+  },
+  {
    "cle": "de_ciseau",
    "repere": "Le ciseau",
    "icone": "rechiseled:chisel",

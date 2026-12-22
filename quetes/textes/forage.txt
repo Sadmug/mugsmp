@@ -102,6 +102,26 @@ sous-titre:
 le monstre en 5x5 qui pompe le sous-sol, prévois du stress et un foret dedans
 
 
+[fo_m_forage]
+# tâche : case à cocher
+# après : fo_machine
+# note : ponder « drilling » de Create Ore Excavation ; note de fo_machine
+titre: Lancer un forage
+sous-titre:
+
+miner sans pioche et sans bouger, l'évolution
+
+1. mets-toi pile dans le chunk du filon, ton atlas te montre où
+
+2. pose la machine sur un sol plein et mets un foret dedans
+
+3. envoie beaucoup de rotation, certains filons bouffent 2048 de stress
+
+4. si le filon demande un liquide, amène-le par tuyau
+
+5. branche une sortie vers un coffre et reviens demain
+
+
 [fo_extracteur]
 # tâche : obtenir createoreexcavation:extractor x1
 # après : fo_echantillon

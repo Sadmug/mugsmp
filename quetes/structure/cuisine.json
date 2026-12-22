@@ -121,6 +121,25 @@
    "note": "2 briques + 1 pelle en bois + 5 lingots de fer + 1 seau d'eau. Doit être posée sur une source de chaleur"
   },
   {
+   "cle": "cu_m_marmite",
+   "repere": "Allumer la marmite",
+   "icone": "farmersdelight:stove",
+   "x": 8.5,
+   "y": -3.5,
+   "apres": [
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "succes",
+     "farmersdelight:main/place_cooking_pot",
+     "Poser une marmite"
+    ]
+   ],
+   "xp": 20,
+   "note": "succès « Dinner's Served! »"
+  },
+  {
    "cle": "cu_varie",
    "repere": "Manger varié",
    "icone": "solonion:food_book",
@@ -2196,6 +2215,23 @@
    "forme": "octagon",
    "taille": 1.5,
    "note": "3 pierres + 5 terres cuites + 1 livre de cuisine"
+  },
+  {
+   "cle": "cu_m_cuisine",
+   "repere": "Monter une cuisine équipée",
+   "icone": "cookingforblockheads:cooking_table",
+   "x": 19,
+   "y": 17.5,
+   "apres": [
+    "cu_cb_table"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "Cooking for Blockheads : les blocs de cuisine reliés forment un multibloc"
   },
   {
    "cle": "cu_cb_four",

@@ -1,0 +1,304 @@
+{
+ "racine": {
+  "title": "Première étincelle",
+  "description": "Mana maximal +10",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:amethyst_shard"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 10
+    }
+   }
+  ],
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  }
+ },
+ "branche_1_1": {
+  "title": "Petite réserve",
+  "description": "Mana maximal +10",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glass_bottle"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 10
+    }
+   }
+  ]
+ },
+ "branche_1_2": {
+  "title": "Fiole pleine",
+  "description": "Mana maximal +10",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lapis_lazuli"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 10
+    }
+   }
+  ]
+ },
+ "branche_1_3": {
+  "title": "Puits de mana",
+  "description": "Mana maximal +10",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cauldron"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 10
+    }
+   }
+  ]
+ },
+ "branche_1_4": {
+  "title": "Océan intérieur",
+  "description": "Mana maximal +10",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:prismarine_crystals"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:max_mana",
+     "operation": "addition",
+     "value": 10
+    }
+   }
+  ]
+ },
+ "branche_2_1": {
+  "title": "Respiration",
+  "description": "Récupération du mana +3 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "branche_2_2": {
+  "title": "Méditation",
+  "description": "Récupération du mana +3 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:candle"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "branche_2_3": {
+  "title": "Flux",
+  "description": "Récupération du mana +3 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:glowstone_dust"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "branche_2_4": {
+  "title": "Marée",
+  "description": "Récupération du mana +3 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nautilus_shell"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:mana_regen",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "branche_3_1": {
+  "title": "Concentration",
+  "description": "Puissance des sorts +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "branche_3_2": {
+  "title": "Langue déliée",
+  "description": "Incantation plus rapide (+4 %)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:writable_book"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cast_time_reduction",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "branche_3_3": {
+  "title": "Focalisation",
+  "description": "Puissance des sorts +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ender_eye"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "branche_3_4": {
+  "title": "Savoir ancien",
+  "description": "Puissance des sorts +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:enchanted_book"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "sommet": {
+  "title": "Archimage",
+  "description": "Puissance des sorts +3 %\nRecharge des sorts plus rapide (+5 %)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:nether_star"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:spell_power",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "irons_spellbooks:cooldown_reduction",
+     "operation": "addition",
+     "value": 0.05
+    }
+   }
+  ],
+  "cost": 2,
+  "required_spent_points": 13,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  }
+ }
+}

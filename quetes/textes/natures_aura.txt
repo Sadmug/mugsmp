@@ -57,9 +57,29 @@ sous-titre:
 des petits tabourets en bois pour poser tes ingrédients du rituel
 
 
+[na_m_cercle]
+# tâche : case à cocher
+# après : na_support, na_poudre
+# note : disposition comptée dans le code de Nature's Aura (tree_ritual) : 16 poudres d'or, 8 supports
+titre: Dresser le cercle
+sous-titre:
+
+le rituel de la forêt, dessine bien sinon y'a rien qui pousse
+
+1. plante ta pousse au milieu
+
+2. un anneau de 16 poudres d'or au sol autour, à 1 et 2 blocs de la pousse
+
+3. 8 supports en bois tout autour, à 4 blocs dans les lignes droites et 3 blocs dans les diagonales
+
+4. un ingrédient sur chaque support, puis fais pousser l'arbre
+
+le livre du mod peut projeter le plan au sol, utilise-le
+
+
 [na_rituel]
 # tâche : obtenir naturesaura:ancient_sapling x1
-# après : na_support
+# après : na_m_cercle
 # note : cercle de poudre d'or + supports autour d'une pousse, disposition montrée dans le livre (Ritual of the Forest) ; la pousse grandit et consomme les ingrédients. Première recette : pousse de chêne au centre + pissenlit, coquelicot, graines de blé, canne à sucre, feuille d'or → 2 pousses anciennes
 titre: Le rituel de la forêt
 sous-titre:
@@ -158,9 +178,28 @@ sous-titre:
 le coeur de ton installation, pose-le pas n'importe où t'as capté
 
 
+[na_m_autel]
+# tâche : obtenir naturesaura:gold_brick x8
+# tâche : obtenir minecraft:stone_bricks x16
+# tâche : obtenir minecraft:chiseled_stone_bricks x4
+# tâche : obtenir minecraft:{bois}_planks x20 (Planches (bois au choix))
+# après : na_autel, na_brique_or
+# note : compté dans le code de Nature's Aura (altar)
+titre: Le chantier de l'autel
+sous-titre:
+
+la liste de courses avant de monter la bête
+
+8 briques dorées, 16 pierres taillées, 4 pierres taillées sculptées et 20 planches
+
+ça fait une croix au sol sous l'autel, 4 briques dorées en diagonale autour, et 4 piliers au bout de la croix avec une brique dorée en haut
+
+ouvre le livre à la page de l'autel et projette le plan, tu poses juste les blocs au bon endroit
+
+
 [na_autel_monte]
 # tâche : case à cocher
-# après : na_autel, na_brique_or
+# après : na_m_autel
 # note : structure montrée dans le livre (The Natural Altar) : briques dorées, pierre taillée, pierre taillée sculptée et planches autour de l'autel ; une fois montée, l'autel aspire lentement l'aura des environs
 titre: Monter l'autel
 sous-titre:
@@ -309,6 +348,20 @@ poudre de blaze et magma, ce jeton a zéro patience comme toi en pvp
 titre: La table d'offrandes
 sous-titre:
 pose ça au milieu des fleurs pour envoyer tes colis aux dieux
+
+
+[na_m_offrande]
+# tâche : case à cocher
+# après : na_table
+# note : compté dans le code de Nature's Aura (offering_table) : 36 petites fleurs
+titre: Le cercle d'offrandes
+sous-titre:
+
+les dieux veulent des fleurs, fais pas le radin
+
+pose la table et entoure-la de 36 petites fleurs, n'importe lesquelles, en suivant le plan du livre
+
+mets ton offrande dessus et jette l'esprit de l'appel à côté : ton cadeau tombe du ciel
 
 
 [na_esprit]
@@ -522,6 +575,22 @@ mets ça à l'enclume pour empêcher ton outil préféré de casser à zéro
 titre: L'autel des naissances
 sous-titre:
 attire un esprit de naissance et fais spawner tes mobs sur mesure
+
+
+[na_m_naissance]
+# tâche : obtenir minecraft:hay_block x16
+# tâche : obtenir naturesaura:infused_brick x16
+# tâche : obtenir naturesaura:ancient_planks x4
+# après : na_naissance
+# note : compté dans le code de Nature's Aura (animal_spawner)
+titre: Le chantier des naissances
+sous-titre:
+
+un berceau pour tes mobs, c'est presque mignon
+
+16 bottes de foin, 16 briques infusées et 4 planches anciennes, posées au sol sous l'autel
+
+le foin fait le tour, les briques et les planches vont à l'intérieur. le plan est dans le livre
 
 
 [na_poudre_effet]

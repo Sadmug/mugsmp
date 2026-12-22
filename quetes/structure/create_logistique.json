@@ -27,6 +27,25 @@
    "taille": 2
   },
   {
+   "cle": "cl_m_colis",
+   "repere": "Faire un colis",
+   "icone": "create:packager",
+   "x": -2,
+   "y": 0,
+   "apres": [
+    "cl_emballeur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:packager",
+     "Emballer des objets"
+    ]
+   ],
+   "xp": 25,
+   "note": "succès « Post Production »"
+  },
+  {
    "cle": "cl_reemballeur",
    "repere": "Le réemballeur",
    "icone": "create:repackager",
@@ -65,6 +84,26 @@
    ],
    "xp": 60,
    "note": "coffre-fort + alliage d'andésite + boule de slime"
+  },
+  {
+   "cle": "cl_m_grenouille",
+   "repere": "Livrer par grenouille",
+   "icone": "create:package_frogport",
+   "x": 4.5,
+   "y": -1.5,
+   "apres": [
+    "cl_grenouille",
+    "cl_convoyeur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:frogport",
+     "Attraper un colis avec un port-grenouille"
+    ]
+   ],
+   "xp": 35,
+   "note": "succès « Hungry hoppers »"
   },
   {
    "cle": "cl_convoyeur",
@@ -194,6 +233,27 @@
    "note": "lien de stock + lingots d'or + verre"
   },
   {
+   "cle": "cl_m_commande",
+   "repere": "Passer une commande",
+   "icone": "create:stock_ticker",
+   "x": 3.5,
+   "y": 6.25,
+   "apres": [
+    "cl_guichet"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:stock_ticker",
+     "Commander à un guichet tenu par une créature"
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "succès « Order Up! » : une créature doit tenir le guichet"
+  },
+  {
    "cle": "cl_demandeur",
    "repere": "Demandeur à redstone",
    "icone": "create:redstone_requester",
@@ -312,6 +372,25 @@
    ],
    "xp": 100,
    "note": "lien de stock + mécanisme de précision : demande le palier 2"
+  },
+  {
+   "cle": "cl_m_jauge",
+   "repere": "Un stock qui se remplit seul",
+   "icone": "create:factory_gauge",
+   "x": 5.5,
+   "y": 5.75,
+   "apres": [
+    "cl_jauge_usine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:factory_gauge",
+     "Déclencher une demande avec une jauge d'usine"
+    ]
+   ],
+   "xp": 60,
+   "note": "succès « High Logistics »"
   },
   {
    "cle": "cl_emballeur_mobile",

@@ -368,6 +368,25 @@
    "note": "hélice de Create, dalle de bois, arbre en colonne ; pousse dès qu'elle tourne, inverser la rotation ou un coup de clé inverse la poussée ; se convertit en hélice en bois et inversement"
   },
   {
+   "cle": "vo_m_helice",
+   "repere": "Faire souffler une hélice",
+   "icone": "aeronautics:wooden_propeller",
+   "x": 7,
+   "y": -2,
+   "apres": [
+    "vo_petite_helice"
+   ],
+   "taches": [
+    [
+     "succes",
+     "aeronautics:for_every_action",
+     "Produire de la poussée avec une hélice"
+    ]
+   ],
+   "xp": 40,
+   "note": "succès « For Every Action... »"
+  },
+  {
    "cle": "vo_palier",
    "repere": "Palier d'hélice",
    "icone": "aeronautics:propeller_bearing",
@@ -388,6 +407,26 @@
    "note": "dalle de bois, plaque de fer, carter en laiton en colonne ; fait tourner la structure fixée devant lui, valable comme hélice dès 2 blocs de type voile",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "vo_m_palier",
+   "repere": "Une grande hélice",
+   "icone": "aeronautics:propeller_bearing",
+   "x": 14,
+   "y": 1.5,
+   "apres": [
+    "vo_palier",
+    "vo_pales"
+   ],
+   "taches": [
+    [
+     "succes",
+     "aeronautics:in_thrust_we_trust",
+     "Assembler un palier d'hélice"
+    ]
+   ],
+   "xp": 60,
+   "note": "succès « In Thrust We Trust »"
   },
   {
    "cle": "vo_pales",
@@ -543,7 +582,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "aeronautics:head_in_the_clouds",
+     "Remplir une enveloppe d'air chaud"
     ]
    ],
    "xp": 150,
@@ -621,7 +662,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "aeronautics:unidentified_floating_object",
+     "Cristalliser de la lévitite"
     ]
    ],
    "xp": 100,
@@ -640,7 +683,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "aeronautics:now_available_in_pink",
+     "Cristalliser de la lévitite nacrée"
     ]
    ],
    "xp": 40,
@@ -859,6 +904,25 @@
    ],
    "xp": 80,
    "note": "fabrication mécanique 3 par 4 : 2 plaques de fer, 2 glissières, 2 pistons, carter en laiton, 2 plaques de laiton, tube électronique : donne 2 ; deux connecteurs alignés se verrouillent, objets et fluides passent alors d'un côté à l'autre"
+  },
+  {
+   "cle": "vo_m_amarrage",
+   "repere": "S'amarrer",
+   "icone": "simulated:docking_connector",
+   "x": 20.5,
+   "y": 3.5,
+   "apres": [
+    "vo_amarrage"
+   ],
+   "taches": [
+    [
+     "succes",
+     "simulated:a_calculated_connection",
+     "Connecter deux connecteurs d'amarrage"
+    ]
+   ],
+   "xp": 50,
+   "note": "succès « A Calculated Connection »"
   },
   {
    "cle": "vo_voile_sym",

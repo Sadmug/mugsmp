@@ -180,6 +180,20 @@ sous-titre:
 pousse dès qu'elle tourne, un coup de clé inverse la poussée en un clic
 
 
+[vo_m_helice]
+# tâche : Produire de la poussée avec une hélice (validée par le succès aeronautics:for_every_action)
+# après : vo_petite_helice
+# note : succès « For Every Action... »
+titre: Faire souffler une hélice
+sous-titre:
+
+ça décolle pas encore mais ça décoiffe
+
+mets l'hélice au bout d'un arbre qui tourne. plus c'est rapide, plus ça pousse
+
+si ça souffle du mauvais côté, inverse la rotation
+
+
 [vo_palier]
 # tâche : obtenir aeronautics:propeller_bearing x1
 # après : vo_petite_helice, p_palier4
@@ -187,6 +201,24 @@ pousse dès qu'elle tourne, un coup de clé inverse la poussée en un clic
 titre: Palier d'hélice
 sous-titre:
 fait tourner tout ce que tu colles devant, valable comme hélice dès deux voiles
+
+
+[vo_m_palier]
+# tâche : Assembler un palier d'hélice (validée par le succès aeronautics:in_thrust_we_trust)
+# après : vo_palier, vo_pales
+# note : succès « In Thrust We Trust »
+titre: Une grande hélice
+sous-titre:
+
+la petite c'était pour jouer
+
+1. pose le palier et un bloc devant
+
+2. accroche tes pales en voile autour, comme sur un moulin
+
+3. clic sur le palier pour assembler et envoie de la rotation
+
+regarde aux lunettes combien ça pousse avant de monter dessus
 
 
 [vo_pales]
@@ -253,7 +285,7 @@ alimenté en redstone il envoie de l'air chaud dans ton ballon, débit réglable
 
 
 [vo_ballon]
-# tâche : case à cocher
+# tâche : Remplir une enveloppe d'air chaud (validée par le succès aeronautics:head_in_the_clouds)
 # après : vo_bruleur
 # note : la portance est limitée par la taille du ballon ; les blocs à l'intérieur réduisent le volume ; plusieurs brûleurs peuvent remplir le même ballon
 titre: Premier ballon
@@ -289,7 +321,7 @@ quatre poudres de l'end, zinc et eau au mélangeur chauffé pour un fluide anti-
 
 
 [vo_levitite]
-# tâche : case à cocher
+# tâche : Cristalliser de la lévitite (validée par le succès aeronautics:unidentified_floating_object)
 # après : vo_melange
 # note : le mélange cristallise avec de la chaleur ou un catalyseur (briquet, boule de feu, torche, feu de camp) et la réaction gagne tout le liquide ; d'après le guide du mod elle ne se récupère plus ensuite, et le bloc n'a pas de table de butin : on la coule à l'endroit voulu. Elle maintient la machine en l'air mais ne la fait pas monter
 titre: Cristalliser la lévitite
@@ -298,7 +330,7 @@ coule-la direct là où tu veux car une fois cristallisée au feu elle est irré
 
 
 [vo_perle]
-# tâche : case à cocher
+# tâche : Cristalliser de la lévitite nacrée (validée par le succès aeronautics:now_available_in_pink)
 # après : vo_levitite
 # facultative
 # note : progrès caché du mod ; catalyseurs d'âme d'après les tags : torche des âmes ou feu de camp des âmes
@@ -406,6 +438,20 @@ un canon à patates monté sur ton vaisseau, parce que la guerre aérienne c'est
 titre: Connecteurs d'amarrage
 sous-titre:
 deux connecteurs face à face se verrouillent pour transférer objets et fluides en vol
+
+
+[vo_m_amarrage]
+# tâche : Connecter deux connecteurs d'amarrage (validée par le succès simulated:a_calculated_connection)
+# après : vo_amarrage
+# note : succès « A Calculated Connection »
+titre: S'amarrer
+sous-titre:
+
+interstellar mais avec du bois
+
+un connecteur sur ton engin, un sur le quai, face à face et bien alignés
+
+approche doucement, ils s'accrochent tout seuls. si t'arrives à fond ça marche aussi mais qu'une fois
 
 
 [vo_voile_sym]

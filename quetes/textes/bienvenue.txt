@@ -80,7 +80,7 @@ EKIP EKIP 667
 [b_terrain]
 # tâche : case à cocher
 # après : b_equipe
-titre: Protéger son terrain
+titre: Revendiquer son terrain
 sous-titre:
 houmti c'est pas houmtek
 
@@ -129,7 +129,65 @@ sous-titre:
 [b_boussole]
 # tâche : obtenir explorerscompass:explorerscompass x1
 # après : b_voies
+# facultative
+# note : recette du serveur : 4 blocs de diamant aux coins, 4 blocs d'émeraude sur les côtés, boussole de récupération au centre (8 éclats d'écho des cités antiques) ; sert à chercher une structure
 titre: Trouver son chemin
 sous-titre:
 bonne chance pour l'avoir celui-la
+
+
+[b_competences]
+# tâche : case à cocher
+# après : b_voies
+titre: Tes compétences
+sous-titre:
+plus tu grind un truc, plus t'es fort dedans, logique
+
+1. appuie sur K pour ouvrir tes arbres
+
+2. mineur, bâtisseur, artisan, aventurier et mage montent tout seuls quand tu fais le truc en question
+
+3. classe et armes montent en tapant des monstres
+
+4. chaque niveau donne un point : clique sur une case pour le dépenser
+
+t'inquiète c'est que des bonus, rien n'est bloqué si t'as la flemme
+
+
+[b_touches]
+# tâche : case à cocher
+# après : b_voies
+titre: Les touches du pack
+sous-titre:
+y'a trop de mods et pas assez de touches sur ton clavier, mskine
+
+1. J : le livre de quêtes
+
+2. K : tes compétences
+
+3. B : ton sac à dos
+
+4. F6 : les emotes, F7 : le vocal, F8 : couper ton micro
+
+5. si une touche te saoule, change-la dans options puis contrôles, y'a une barre de recherche
+
+
+[b_commandes]
+# tâche : case à cocher
+# après : b_voies
+titre: Les commandes utiles
+sous-titre:
+tape ça dans le chat au lieu de spam les admins
+
+1. /palier : où en est le serveur et quel boss il reste à taper
+
+2. /sethome puis /home : ta maison, une seule, et une fois toutes les 30 minutes
+
+3. /tpa et le pseudo : rejoindre un pote, s'il accepte
+
+4. /spawn : retour au départ, une fois par minute
+
+5. /rtp : te lâche au hasard dans un rayon de 5000 blocs, une fois par minute
+
+6. /uniques : les armes uniques déjà sorties
 

@@ -207,6 +207,24 @@ sous-titre:
 la table de craft version secte, tu poses ton item dessus et tu balances les esprits
 
 
+[ma_m_infusion]
+# tâche : obtenir malum:hex_ash x1
+# après : ma_autel
+# note : encyclopédie de Malum, page Spirit Infusion ; la cendre d'hex est le premier produit d'infusion du livre
+titre: Ta première infusion
+sous-titre:
+
+la recette de base de tout le mod, donc écoute bien
+
+1. pose l'objet principal sur l'autel (clic droit)
+
+2. pose les esprits demandés dessus aussi
+
+3. s'il faut d'autres ingrédients, mets-les sur des piédestaux runiques à 4 blocs max de l'autel
+
+4. attends, c'est lent. JEI te montre quels esprits il faut
+
+
 [ma_piedestal]
 # tâche : obtenir malum:runewood_item_pedestal x4
 # après : ma_autel
@@ -371,6 +389,21 @@ sous-titre:
 pose-en jusqu'a quatre autour de ton autel pour accélérer tes infusions de malade
 
 
+[ma_m_autel]
+# tâche : obtenir malum:runewood_obelisk x4
+# tâche : obtenir malum:runewood_item_pedestal x4
+# après : ma_obelisque
+# note : note de ma_obelisque : +25 % chacun, quatre au maximum
+titre: L'autel complet
+sous-titre:
+
+ton autel fait la sieste, on va le réveiller
+
+l'autel au centre, 4 piédestaux autour, 4 obélisques un peu plus loin
+
+chaque obélisque donne un quart de vitesse en plus, et après 4 ça change plus rien donc arrête-toi là
+
+
 [ma_creuset]
 # tâche : obtenir malum:spirit_crucible x1
 # après : ma_roche, ma_cendre, ma_feu, ma_eau
@@ -378,6 +411,24 @@ pose-en jusqu'a quatre autour de ton autel pour accélérer tes infusions de mal
 titre: Creuset des esprits
 sous-titre:
 un four magique pour extraire du métal et concentrer les esprits au calme
+
+
+[ma_m_creuset]
+# tâche : case à cocher
+# après : ma_creuset, ma_impetus
+# note : encyclopédie de Malum, pages Crucible
+titre: Lancer le creuset
+sous-titre:
+
+des ressources sans miner, trkl
+
+1. pose le creuset et mets un impetus dedans
+
+2. donne-lui les esprits de la recette et il se met à sortir des ressources
+
+3. l'impetus s'use, surveille-le et répare-le
+
+des catalyseurs d'esprits autour le font aller plus vite, jusqu'à 8, mais ils abîment l'impetus
 
 
 [ma_impetus]
@@ -464,9 +515,29 @@ sous-titre:
 le socle de tes totems, empile des buches gravées dessus pour lancer des rites
 
 
+[ma_m_totem]
+# tâche : case à cocher
+# après : ma_totem
+# note : encyclopédie de Malum, page Totem Magic
+titre: Dresser un totem
+sous-titre:
+
+un poteau magique qui buff toute ta base
+
+1. pose la base de totem
+
+2. empile des bûches runiques au-dessus, elles se posent juste dessus
+
+3. clic sur chaque bûche avec un esprit pour graver sa rune, dans l'ordre du rite
+
+4. clic sur la base pour lancer le rite
+
+l'encyclopédie donne l'ordre de chaque rite. tu t'es trompé de rune ? un coup de hache et c'est effacé
+
+
 [ma_rite]
 # tâche : case à cocher
-# après : ma_totem, ma_baton
+# après : ma_baton, ma_m_totem
 # note : on grave un esprit sur une bûche runique les bûches gravées s'empilent au-dessus de la base ; chaque rite a sa suite d'esprits, listée dans l'encyclopédie ; une gravure s'enlève à la hache
 titre: Premier rite
 sous-titre:

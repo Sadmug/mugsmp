@@ -1,0 +1,19 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="mugsmp_correctif"
+version="1.0.0"
+displayName="MugSMP Correctif"
+description='''Fait marcher les équipes FTB pour les comptes payants sur un serveur hors ligne.'''
+
+[[mixins]]
+config="mugsmp_correctif.mixins.json"
+
+[[dependencies.mugsmp_correctif]]
+modId="ftbteams"
+type="required"
+versionRange="[2101.1.12,)"
+ordering="NONE"
+side="BOTH"

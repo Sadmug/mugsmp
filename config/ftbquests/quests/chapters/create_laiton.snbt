@@ -40,6 +40,33 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "2583713E01EC1A39"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "56AAAA5EC96EBCF5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "72BC7178AEE30C7A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -70,6 +97,24 @@
 					id: "09987549C880F517"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "0493C0240E422365"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "66CE94DEACC466A2"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -105,6 +150,24 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "021707E1A3D2277C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "10F62CD766D82221"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -134,6 +197,24 @@
 					id: "426ECFFB6E9DC427"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "10DC9FFA50601346"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "13BE6599EFE4B9B4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -166,6 +247,33 @@
 					id: "64EB1E7FBCA42919"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "3CA242D1662C3733"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "61F983FE6031E70D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7A74F95700A8E0E8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -200,6 +308,69 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "40C7143D4FF86104"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3143D0E1C39259E4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "61D2247F1ED5E3CE"
+			x: 13.5d
+			y: 4.0d
+			icon: {
+				id: "create:mechanical_crafter"
+				count: 1
+			}
+			dependencies: [
+				"1927E1D15E3D16AD"
+			]
+			tasks: [
+				{
+					id: "6036ECF71C0AA09D"
+					type: "advancement"
+					advancement: "create:mechanical_crafter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "494DC74A076D5F68"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "27C40FA3A3780E27"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6E1BD0F900DD67CD"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -232,6 +403,89 @@
 					type: "xp"
 					xp: 150
 				}
+				{
+					id: "7003141D79F385C5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "71FBBCD0A16DBCC0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "11F6715B4EDE4E73"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5A1BBF781DDB6FD4"
+			x: 20.5d
+			y: 2.0d
+			icon: {
+				id: "create:crushing_wheel"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"63917BBFDE382D22"
+			]
+			tasks: [
+				{
+					id: "169A72E42DB14915"
+					type: "advancement"
+					advancement: "create:crushing_wheel"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5ED0E73E757E6AB7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3956765242195DC6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "616CAC90505CBBEA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "27C8FC47AE890639"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -261,6 +515,24 @@
 					id: "51F93F8483100A65"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "7D95D935342682A7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "118E8958B2309616"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -292,6 +564,24 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "77F7BED9044AFCEE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "32E85AF0DCF3F1D6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -320,6 +610,15 @@
 					id: "107FDFB5CDE9C6EB"
 					type: "xp"
 					xp: 10
+				}
+				{
+					id: "19B4CCC64D63A459"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -351,6 +650,24 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "57BC30A9E829F284"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "30901BD38A6A3984"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -380,6 +697,24 @@
 					id: "06775E75C7055A30"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "7EE0E701C50F1E83"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "003EBF3AA1FCEDFF"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -412,6 +747,33 @@
 					id: "1EB8AA0388C315F1"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "33240C736B221CFF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3A63C01AB4AAEB44"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7C5D562096C3594F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -457,6 +819,69 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "36D4A342318E678C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5A001E9806B88A17"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4C42C6E25E706EDE"
+			x: 7.25d
+			y: -4.5d
+			icon: {
+				id: "create:deployer"
+				count: 1
+			}
+			dependencies: [
+				"32F5E437F9EC5C3E"
+			]
+			tasks: [
+				{
+					id: "0A943C8205AAC1E4"
+					type: "advancement"
+					advancement: "create:deployer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5C637F74EDDD17B6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3B652E400E66ED5D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "70E2BC1EA8F8A470"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -489,6 +914,81 @@
 					id: "6473071677B05D1A"
 					type: "xp"
 					xp: 150
+				}
+				{
+					id: "2A1E2A9C489F675A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "30942F34258B8A1E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1E13CC0E0548F34B"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1172793A3A3367C4"
+			x: 21.0d
+			y: -8.0d
+			icon: {
+				id: "create:precision_mechanism"
+				count: 1
+			}
+			dependencies: [
+				"3CF5190D939A3345"
+			]
+			tasks: [
+				{
+					id: "45EC8D9C8464B0FE"
+					type: "item"
+					item: {
+						id: "create:precision_mechanism"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "0E09780E6217553B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6A92B9803586CA64"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1DFC558FE3AC6079"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -523,6 +1023,78 @@
 					type: "xp"
 					xp: 100
 				}
+				{
+					id: "6C1D3C0A57AD9A5C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2412C91274F3EC56"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "009EAEAD9E5CEF35"
+			x: 25.0d
+			y: -4.5d
+			icon: {
+				id: "create:mechanical_arm"
+				count: 1
+			}
+			dependencies: [
+				"3D76132E9E6DD569"
+			]
+			tasks: [
+				{
+					id: "0DB50E4DAF9DC232"
+					type: "advancement"
+					advancement: "create:mechanical_arm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E5321AE5C1DFE84"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "415DB756E042B75C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "25144FF70B296020"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "25B636ABF042336B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -556,6 +1128,69 @@
 					type: "xp"
 					xp: 80
 				}
+				{
+					id: "0520FA8EFD6EB1A7"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0D7114E5CDA735E8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31F062FDA2779453"
+			x: 22.5d
+			y: -6.0d
+			icon: {
+				id: "create:rotation_speed_controller"
+				count: 1
+			}
+			dependencies: [
+				"77255F1B1ABF3FE6"
+			]
+			tasks: [
+				{
+					id: "168CB512604BF254"
+					type: "advancement"
+					advancement: "create:speed_controller"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "56D3388B34D36581"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "3C8E4887C4E512B4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "326EEDB1191E40F0"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -587,6 +1222,24 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "236572C30B8FA8D3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2CD05C12BF4980C3"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -617,6 +1270,33 @@
 					id: "47A293387C161789"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "7BEB15C0D41D29DC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "54561669B009F0C7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5CC8CF53F416DD64"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -653,6 +1333,33 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "489654D6770F5845"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "550292A3D95D31DB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "194A426761301154"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -683,6 +1390,33 @@
 					id: "60BA05DBB615F414"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "592FF3697E7E77B4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "13230A1FC69D1AE6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "26058CA72C73AA1A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -715,6 +1449,33 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "5D06BAB73361C961"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "52ADD92088F00B88"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3B1295FA532A5C17"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -746,6 +1507,24 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "5BFA59716A103435"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0BEF991C491AA226"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -776,6 +1555,24 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "720F277A25B0DEA0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2CFFEA7288FB388D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -805,6 +1602,24 @@
 					id: "7C65062E420118C9"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "509B8F03C2ABF182"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6033F9256205060B"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -839,6 +1654,24 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "69BDE8EED4C5C2F8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4762EC62B305C09E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -869,6 +1702,24 @@
 					id: "05B98B3666E69E09"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "097C51C29C4B0E19"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5E3D057588B17594"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -901,6 +1752,15 @@
 					id: "0B1D228BF6B8E516"
 					type: "xp"
 					xp: 15
+				}
+				{
+					id: "20FBF1B4D80C735F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -951,6 +1811,24 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "6496ED35FE9EAF9D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "79BA7CAD57C6C8B0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -984,6 +1862,33 @@
 					type: "xp"
 					xp: 50
 				}
+				{
+					id: "414F94F2AF3075D5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3A39A7BB90143B2D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "46269C65C8856563"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1012,6 +1917,24 @@
 					id: "18989CD9EA9959BF"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "3C892F2EA6267A4F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "282CCC103B7AEAF8"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1044,6 +1967,24 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "7F746C581EDDA781"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "568906FF89874A5C"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1074,6 +2015,33 @@
 					id: "44E69EDCC4B32298"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "3BB56550F50C36AF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0E6FD98BE4C89EB8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "77BF8735656DC39A"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1107,6 +2075,24 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "73074695165C3458"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "373A506A9D867603"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1137,6 +2123,24 @@
 					id: "6979813627689858"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "31AA2C91C05558ED"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1EB539750EE5C534"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1177,6 +2181,24 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "69E499E74459036C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "75EB8EDCFE390E8D"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1207,6 +2229,24 @@
 					id: "1FB1CFDB434D41BC"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "40FEDDAB2A34DE0A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0C72F89123F2F469"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1243,6 +2283,24 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "4EC364B0F327A5D7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "01BEEAFBE16C28BB"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1274,6 +2332,24 @@
 					id: "17206DE1D917B305"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "1D36791989EC0F35"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7DDFE745C0B43847"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1307,6 +2383,24 @@
 					type: "xp"
 					xp: 20
 				}
+				{
+					id: "3E259CA536AA7EC6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1D95C6E85F6942C2"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1337,6 +2431,24 @@
 					id: "6CAF577F3BD1218A"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "24A10F6E697BC296"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1FA6CB6C14C32EC4"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1381,6 +2493,24 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "1849A363E5ACB25F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2317600EBD03217E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1415,6 +2545,85 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "6A1D960BAB404A91"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4E89BEB6A1BC1324"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0610E0790817B3FE"
+			x: 4.5d
+			y: 2.5d
+			icon: {
+				id: "create:brass_funnel"
+				count: 1
+			}
+			dependencies: [
+				"2EDEA06F360B7D76"
+			]
+			tasks: [
+				{
+					id: "00AA4D6A5DEB629F"
+					type: "item"
+					item: {
+						id: "create:brass_funnel"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "098A04267A0ACA53"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3EA7D5E85C6C8030"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0CBB5EDC625F6759"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2B89EF4F18F49E05"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3FCCEF0FE2AE5B10"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1445,6 +2654,24 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "289EB16BDC87E947"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7784AF42CE283D47"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1474,6 +2701,24 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "126C19159BB33C25"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1D53A8E0978C3609"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1502,6 +2747,24 @@
 					id: "1D916F4ACD6E965B"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "5F72CF213D967FC4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "47EB3777F49FCFD3"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1536,6 +2799,24 @@
 					type: "xp"
 					xp: 40
 				}
+				{
+					id: "0AC6B98F512300CF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "015C071C334EF844"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1564,6 +2845,24 @@
 					id: "6BDABE2A16607FB5"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "266C89F61811ED06"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3A7AF128535A6057"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1595,6 +2894,24 @@
 					id: "5139075E5E235FB7"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "6F903E96099FC175"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5BC772E1892B1DCD"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1628,6 +2945,24 @@
 					type: "xp"
 					xp: 30
 				}
+				{
+					id: "2084802A1CEE398D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0E59B7BAC941CF13"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1658,6 +2993,15 @@
 					id: "247A9E7E374A77DE"
 					type: "xp"
 					xp: 15
+				}
+				{
+					id: "46F2735D3AE3369E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1690,6 +3034,24 @@
 					id: "0E1F0604F17135FE"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "43BB9E57C48A9059"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "51A1837E14C4D4D0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1725,6 +3087,33 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "012F73D19ABA36D6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "789275591EDCC673"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0E7C3098CA709804"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1759,6 +3148,15 @@
 					type: "xp"
 					xp: 10
 				}
+				{
+					id: "2198B5F40383C8F5"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1790,6 +3188,33 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "079A29A38BF6BFB4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "025AD36714C91CD3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "337228AE157FABA3"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1819,6 +3244,24 @@
 					id: "477D2159935A5E56"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "2C6C9EC94E4AD666"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "41FB10ACA7BD8252"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1851,6 +3294,33 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "7B10D79F08AA186A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4240FAD7DED87B3B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6EB64EFC5EDC40EA"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1880,6 +3350,24 @@
 					id: "182B14A22E4BB000"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "4A04561A01C57334"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6602FF927EAD46A8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1911,6 +3399,90 @@
 					type: "xp"
 					xp: 60
 				}
+				{
+					id: "4A233FFFF2244B01"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "25FE4D7BC2B21901"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "13A0E7B4061D0B92"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6AA0897D4CEA0FD9"
+			x: 18.5d
+			y: 6.0d
+			icon: {
+				id: "create:blaze_cake"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"427D1D281853F220"
+				"061833AC5EEB397B"
+			]
+			tasks: [
+				{
+					id: "4A53A93C6D4CFA20"
+					type: "advancement"
+					advancement: "create:steam_engine_maxed"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A855D370DB21A11"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1F2639FF10891B66"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "32C47331EC78CB88"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "33DBDC80C06DF33A"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 		{
@@ -1939,6 +3511,24 @@
 					id: "196FEB1D5FD19630"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "6630DA24EFDD3FDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7D3CFEC188AB2010"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1973,6 +3563,24 @@
 					id: "02F5B633305AB0DC"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "70EF58DB46B57E2D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "245084131F3E94D7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2012,6 +3620,24 @@
 					id: "42218370B5FCBF1E"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "01A50DB51F3751A7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "10197FBFAB39F997"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}

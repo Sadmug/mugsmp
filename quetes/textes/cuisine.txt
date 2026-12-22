@@ -65,6 +65,24 @@ sous-titre:
 pose la marmite sur une source de chaleur et lance les gros plats mijotés
 
 
+[cu_m_marmite]
+# tâche : Poser une marmite (validée par le succès farmersdelight:main/place_cooking_pot)
+# après : cu_marmite
+# note : succès « Dinner's Served! »
+titre: Allumer la marmite
+sous-titre:
+
+le vrai cook commence ici
+
+1. pose un fourneau allumé, ou un feu de camp
+
+2. pose la marmite juste au-dessus
+
+3. mets tes ingrédients, et un bol dans la case du bas pour récupérer le plat
+
+si ça chauffe pas, ton feu est éteint : un coup de briquet
+
+
 [cu_varie]
 # tâche : case à cocher
 # après : cu_debut
@@ -928,6 +946,22 @@ améliore le livre avec deux diamants pour crafter directement depuis l'interfac
 titre: Table de cuisine
 sous-titre:
 la table centrale qui connecte tous les meubles et coffres de ta cuisine
+
+
+[cu_m_cuisine]
+# tâche : case à cocher
+# après : cu_cb_table
+# note : Cooking for Blockheads : les blocs de cuisine reliés forment un multibloc
+titre: Monter une cuisine équipée
+sous-titre:
+
+top chef mais dans ta base
+
+1. colle la table de cuisine, le frigo, le four, l'évier et les plans de travail côte à côte
+
+2. tant que ça se touche, tout marche ensemble : la table voit ce qu'il y a dans le frigo
+
+3. ouvre la table et elle te propose juste les plats que tu peux faire
 
 
 [cu_cb_four]

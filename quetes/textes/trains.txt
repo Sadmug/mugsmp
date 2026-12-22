@@ -158,7 +158,7 @@ le tableau de bord du train, mets-en un à chaque bout pour repartir en sens inv
 
 
 [tr_assembler]
-# tâche : case à cocher
+# tâche : Assembler un train (validée par le succès create:train)
 # après : tr_controles, tr_colle
 # note : interface de la gare : confirmer l'assemblage ; un train ne se démonte qu'en gare ; du combustible dans un coffre ou un tonneau du train le fait rouler plus vite ; clic droit sur les contrôles pour conduire, espace pour s'approcher d'une gare
 titre: Assembler le train
@@ -176,7 +176,7 @@ programme les arrêts sur cet horaire et donne-le au conducteur pour une ligne a
 
 
 [tr_conducteur]
-# tâche : case à cocher
+# tâche : Donner un horaire à un conducteur (validée par le succès create:conductor)
 # après : tr_horaire
 # note : toute créature ou brûleur à blaze assis devant les contrôles peut conduire ; une créature en laisse se place plus facilement sur le siège
 titre: Un conducteur
@@ -229,6 +229,22 @@ colle deux tubes nixie contre tes signaux pour avoir de vrais feux de circulatio
 titre: Tableau des départs
 sous-titre:
 affiche les départs sur le quai comme à la sncf, les retards en moins
+
+
+[tr_m_tableau]
+# tâche : Afficher l'arrivée d'un train (validée par le succès create:display_board_0)
+# après : tr_tableau
+# note : succès « Dynamic Timetables »
+titre: Afficher les départs
+sous-titre:
+
+comme à la gare, sauf que là le train arrive
+
+1. clic avec la liaison d'affichage sur le tableau, puis pose-la contre la gare
+
+2. ouvre-la et choisis les prochains départs
+
+3. fais tourner le tableau sinon il affiche rien
 
 
 [tr_interface]
@@ -446,6 +462,20 @@ sous-titre:
 deux clics pour coller les blocs de ta caisse, et ça sent bon le miel en plus
 
 
+[tr_m_colle]
+# tâche : Relier des blocs à la colle au miel (validée par le succès simulated:not_gonna_sugarcoat_it)
+# après : tr_miel
+# note : succès « Not Gonna Sugarcoat It »
+titre: Coller un châssis
+sous-titre:
+
+la base de toutes les machines qui roulent
+
+clic sur un coin de ta machine puis sur le coin opposé : tout ce qui est dans la boîte bouge ensemble
+
+vérifie que rien dépasse, sinon ton volant reste au garage
+
+
 [tr_ressort]
 # tâche : obtenir simulated:spring x2
 # après : tr_assembleur
@@ -501,6 +531,20 @@ huit tours de scie et presse sur plaque de fer, une chance sur deux que ça sort
 titre: Moteur portable
 sous-titre:
 fous-y du charbon et ce petit moteur fait tourner les roues de ton bolide
+
+
+[tr_m_moteur]
+# tâche : Faire tourner un moteur portable (validée par le succès simulated:steamless_engine)
+# après : tr_moteur
+# note : succès « Steamless Engine »
+titre: Démarrer le moteur
+sous-titre:
+
+vroum
+
+pose le moteur, mets du charbon ou n'importe quel combustible dedans et il fait tourner l'arbre devant lui
+
+coupe-le quand tu te gares, le charbon ça pousse pas
 
 
 [tr_volant]
@@ -567,6 +611,20 @@ un ressort qui revient tout seul au neutre, nickel pour redresser le volant
 titre: Palier pivotant
 sous-titre:
 un roulement qui tourne et laisse passer la rotation en même temps, utile pour les essieux
+
+
+[tr_m_pivot]
+# tâche : Assembler une machine sur un palier pivotant (validée par le succès simulated:you_spin_me_right_round)
+# après : tr_pivot
+# note : succès « You Spin Me Right Round »
+titre: Une pièce qui tourne
+sous-titre:
+
+tourelle, grue, porte tournante, fais ce que tu veux
+
+construis ta pièce sur le palier, colle-la au miel, puis assemble
+
+fais tourner le palier et elle pivote pour de vrai, avec le poids et tout
 
 
 [tr_treuil]

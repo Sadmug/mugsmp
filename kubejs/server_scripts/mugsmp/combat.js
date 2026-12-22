@@ -88,7 +88,7 @@ EntityEvents.beforeHurt(event => {
 
   // Coups reçus par un boss : vie de groupe, puis plafond par coup.
   if (MUGSMP_COMBAT_BOSS[id] !== undefined) {
-    let genre = String(event.source.getMsgId())
+    let genre = String(event.source.getType())
     if (genre === 'genericKill' || genre === 'outOfWorld') return
     mugsmpCombatGroupe(cible)
     let plafond = cible.getAttributeBaseValue(MUGSMP_COMBAT_VIE) * MUGSMP_COMBAT_PLAFOND
@@ -98,7 +98,7 @@ EntityEvents.beforeHurt(event => {
 
   // Coups donnés par un boss à un joueur : plus forts s'il est affronté en retard.
   if (!cible.isPlayer()) return
-  let auteur = event.source.getEntity()
+  let auteur = event.source.getActual()
   if (!auteur) return
   let prevu = MUGSMP_COMBAT_BOSS[String(auteur.type)]
   if (prevu === undefined) return

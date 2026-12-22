@@ -1,0 +1,58 @@
+{
+ "level_limit": 15,
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "100 + 60 * level ^ 1.6"
+  }
+ },
+ "sources": [
+  {
+   "type": "puffish_skills:break_block",
+   "data": {
+    "variables": {
+     "minerai": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "test",
+        "data": {
+         "block": "#c:ores"
+        }
+       }
+      ]
+     },
+     "roche": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "test",
+        "data": {
+         "block": "#minecraft:base_stone_overworld"
+        }
+       }
+      ]
+     },
+     "nether": {
+      "operations": [
+       {
+        "type": "get_broken_block_state"
+       },
+       {
+        "type": "test",
+        "data": {
+         "block": "#minecraft:base_stone_nether"
+        }
+       }
+      ]
+     }
+    },
+    "experience": "minerai * 4 + (roche + nether) * 0.1"
+   }
+  }
+ ]
+}

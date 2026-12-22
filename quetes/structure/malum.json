@@ -418,6 +418,25 @@
    "taille": 2
   },
   {
+   "cle": "ma_m_infusion",
+   "repere": "Ta première infusion",
+   "icone": "malum:spirit_altar",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "ma_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "malum:hex_ash",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "encyclopédie de Malum, page Spirit Infusion ; la cendre d'hex est le premier produit d'infusion du livre"
+  },
+  {
    "cle": "ma_piedestal",
    "repere": "Piédestaux runiques",
    "icone": "malum:runewood_item_pedestal",
@@ -811,6 +830,32 @@
    "note": "infusion : 2 planches runiques + 2 lingots d'or sanctifié + 16 aériens + 8 sacrés ; chaque obélisque près de l'autel l'accélère d'un quart, quatre au maximum"
   },
   {
+   "cle": "ma_m_autel",
+   "repere": "L'autel complet",
+   "icone": "malum:runewood_obelisk",
+   "x": 10,
+   "y": -5,
+   "apres": [
+    "ma_obelisque"
+   ],
+   "taches": [
+    [
+     "item",
+     "malum:runewood_obelisk",
+     4
+    ],
+    [
+     "item",
+     "malum:runewood_item_pedestal",
+     4
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "note de ma_obelisque : +25 % chacun, quatre au maximum"
+  },
+  {
    "cle": "ma_creuset",
    "repere": "Creuset des esprits",
    "icone": "malum:spirit_crucible",
@@ -833,6 +878,24 @@
    "note": "infusion : four + 2 cendres d'hex + 8 roches souillées + 8 roches tordues + 8 infernaux + 8 aqueux",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "ma_m_creuset",
+   "repere": "Lancer le creuset",
+   "icone": "malum:spirit_crucible",
+   "x": 14,
+   "y": -5,
+   "apres": [
+    "ma_creuset",
+    "ma_impetus"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "encyclopédie de Malum, pages Crucible"
   },
   {
    "cle": "ma_impetus",
@@ -1027,14 +1090,33 @@
    "taille": 1.5
   },
   {
+   "cle": "ma_m_totem",
+   "repere": "Dresser un totem",
+   "icone": "malum:runewood_totem_base",
+   "x": 27,
+   "y": -7,
+   "apres": [
+    "ma_totem"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "encyclopédie de Malum, page Totem Magic"
+  },
+  {
    "cle": "ma_rite",
    "repere": "Premier rite",
    "icone": "malum:runewood_log",
    "x": 29,
    "y": -5,
    "apres": [
-    "ma_totem",
-    "ma_baton"
+    "ma_baton",
+    "ma_m_totem"
    ],
    "taches": [
     [

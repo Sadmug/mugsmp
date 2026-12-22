@@ -23,7 +23,7 @@ place au commerce, a la musique et a la débauche entre potes
 [lo_pieces]
 # tâche : case à cocher
 # après : lo_debut
-# note : Create Numismatics : six pièces (spur, bevel, sprocket, cog, crown, sun) ; aucune recette ni table de butin dans le mod, elles doivent être mises en circulation par le serveur
+# note : Create Numismatics : six pièces de 1, 8, 16, 64, 512 et 4096 dinars ; elles ne se fabriquent pas, elles se gagnent avec les quêtes, le contrat de la semaine et le commerce
 titre: Les pièces
 sous-titre:
 six pièces en circulation sur le serv, garde ton oseille bien au chaud
@@ -50,7 +50,7 @@ déposeur en andésite pour vendre un truc ou ouvrir une porte contre une pièce
 [lo_guide]
 # tâche : obtenir numismatics:banking_guide x1
 # après : lo_pieces, p_palier2
-# note : sans forme : une pièce cog + tôle robuste (sturdy sheet) + papier
+# note : sans forme : une pièce de 64 dinars + tôle robuste (sturdy sheet) + papier
 titre: Guide bancaire
 sous-titre:
 le guide bancaire qui transforme un bruleur a blaze en banquier

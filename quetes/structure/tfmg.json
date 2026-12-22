@@ -298,13 +298,37 @@
    "taille": 1.5
   },
   {
+   "cle": "tf_m_coke",
+   "repere": "Monter le four à coke",
+   "icone": "tfmg:coke_oven",
+   "x": 11,
+   "y": -2,
+   "apres": [
+    "tf_four_coke"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:coke_oven",
+     9
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "code de TFMG 1.2.0 : carré vertical d'un bloc d'épaisseur, hauteur = profondeur, portes dans le même sens ; le ponder en montre trois côte à côte"
+  },
+  {
    "cle": "tf_coke",
    "repere": "Le coke",
    "icone": "tfmg:coal_coke",
    "x": 13,
    "y": 0,
    "apres": [
-    "tf_four_coke"
+    "tf_m_coke"
    ],
    "taches": [
     [
@@ -323,7 +347,7 @@
    "x": 13,
    "y": -2,
    "apres": [
-    "tf_four_coke"
+    "tf_m_coke"
    ],
    "taches": [
     [
@@ -469,6 +493,29 @@
    "note": "Établi : 2 tuyaux de fonte, 2 réservoirs de fonte, 2 blocs de briques réfractaires = 2 poêles. Verrouillé au palier 2. Multibloc : 3 blocs empilés au minimum (ou 3x2). On y pompe de l'air et un combustible (créosote ou gaz de haut fourneau) ; il rend de l'air chaud et du CO2."
   },
   {
+   "cle": "tf_m_poele",
+   "repere": "Monter le poêle",
+   "icone": "tfmg:blast_stove",
+   "x": 17,
+   "y": -3.5,
+   "apres": [
+    "tf_poele",
+    "tf_prise_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:blast_stove",
+     3
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "ponder et code de TFMG : au plus 2x2 sur 5 de haut ; carburants acceptés : créosote et gaz de haut fourneau"
+  },
+  {
    "cle": "tf_prise_air",
    "repere": "La prise d'air",
    "icone": "tfmg:air_intake",
@@ -545,6 +592,43 @@
    "note": "Établi : 6 blocs de briques réfractaires = 6 renforts. Le fourneau ne marche pas sans renforts. Les renforts de haut fourneau en acier (plus tard) l'accélèrent."
   },
   {
+   "cle": "tf_m_plan",
+   "repere": "Le chantier du haut fourneau",
+   "icone": "tfmg:fireproof_brick_reinforcement",
+   "x": 17,
+   "y": 6,
+   "apres": [
+    "tf_renfort",
+    "tf_m_poele"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireproof_bricks",
+     11
+    ],
+    [
+     "item",
+     "tfmg:fireproof_brick_reinforcement",
+     12
+    ],
+    [
+     "item",
+     "tfmg:blast_furnace_hatch",
+     1
+    ],
+    [
+     "item",
+     "tfmg:blast_furnace_output",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "forme vérifiée dans le code de TFMG 1.2.0 : 3x3, murs = briques réfractaires ou trappe, coins = renforts, centre vide au-dessus du sol, hauteur 3 à 10 ; une seule trappe dans les murs"
+  },
+  {
    "cle": "tf_haut_fourneau",
    "repere": "Le haut fourneau",
    "icone": "tfmg:reinforced_fireproof_bricks",
@@ -553,9 +637,9 @@
    "apres": [
     "tf_sortie",
     "tf_trappe",
-    "tf_renfort",
     "tf_prise_air",
-    "tf_fondant"
+    "tf_fondant",
+    "tf_m_plan"
    ],
    "taches": [
     [
@@ -982,6 +1066,26 @@
    "note": "Support : 2 fers à béton, 3 lingots d'acier, 2 treillis d'acier. Segments : tailleur de pierre, bloc d'acier = 2. Raccord : segment + 2 fers à béton. Tête : plaque lourde + bloc d'acier. Support derrière la base, raccord et tête au-dessus de la manivelle et de la base, segments entre eux, le tout collé à la colle forte. Il existe une version large des mêmes pièces."
   },
   {
+   "cle": "tf_m_chevalet",
+   "repere": "Monter le chevalet",
+   "icone": "tfmg:pumpjack_base",
+   "x": 34.5,
+   "y": -2,
+   "apres": [
+    "tf_pompe_marteau",
+    "tf_pompe_manivelle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « pumpjack » de TFMG : 5 segments de balancier dans l'exemple"
+  },
+  {
    "cle": "tf_pompe_manivelle",
    "repere": "La manivelle et l'entrée de force",
    "icone": "tfmg:pumpjack_crank",
@@ -1013,8 +1117,7 @@
    "y": 0,
    "apres": [
     "tf_pompe_base",
-    "tf_pompe_marteau",
-    "tf_pompe_manivelle"
+    "tf_m_chevalet"
    ],
    "taches": [
     [
@@ -1067,6 +1170,36 @@
    "note": "Établi : 4 tuyaux d'acier, 4 réservoirs d'acier, 1 carter lourd. Jusqu'à 6 sorties empilées, séparées par des tuyaux industriels : une par produit. Chaque sortie peut arrêter la tour ou jeter l'excédent quand son réservoir est plein."
   },
   {
+   "cle": "tf_m_distill",
+   "repere": "Monter la tour de distillation",
+   "icone": "tfmg:steel_distillation_controller",
+   "x": 37,
+   "y": -4,
+   "apres": [
+    "tf_distill_sortie",
+    "tf_foyer"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_fluid_tank",
+     24
+    ],
+    [
+     "item",
+     "tfmg:industrial_pipe",
+     2
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "code de TFMG 1.2.0 : hauteur au moins égale à deux fois le nombre de sorties, tour de 2x2 au-delà de 3 sorties"
+  },
+  {
    "cle": "tf_foyer",
    "repere": "Le foyer",
    "icone": "tfmg:firebox",
@@ -1093,7 +1226,7 @@
    "y": 0,
    "apres": [
     "tf_distill_ctrl",
-    "tf_distill_sortie"
+    "tf_m_distill"
    ],
    "taches": [
     [
@@ -1263,6 +1396,26 @@
    ],
    "xp": 100,
    "note": "Mélangeur : 4 vis, arbre, 2 mécanismes en acier, carter lourd, grande roue dentée en acier. Pale : 2 arbres, 2 plaques lourdes, hélice. Posé sur la cuve, pale insérée : la cuve devient un mixeur. Avec une centrifugeuse (lingots et barreaux d'aluminium) à la place de la pale : séparation de l'air en néon."
+  },
+  {
+   "cle": "tf_m_cuve",
+   "repere": "Monter la cuve chimique",
+   "icone": "tfmg:steel_chemical_vat",
+   "x": 32,
+   "y": 4.25,
+   "apres": [
+    "tf_melangeur",
+    "tf_electrodes"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « chemical_vat » de TFMG ; la taille minimale n'est pas vérifiée"
   },
   {
    "cle": "tf_electrodes",
@@ -1543,6 +1696,23 @@
    "note": "Établi : 2 lingots d'acier, 3 plaques lourdes, 1 carter lourd = 2 blocs. Aligner jusqu'à 5 blocs, insérer cylindres et arbre, raccorder carburant et échappement, démarrer par un signal de redstone. Configurations I, V, W, U, boxer. Des tuyaux industriels en amélioration lui font puiser dans les réservoirs voisins.",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "tf_m_moteur",
+   "repere": "Assembler un moteur",
+   "icone": "tfmg:regular_engine",
+   "x": 37.25,
+   "y": 11,
+   "apres": [
+    "tf_moteur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "ponder « engines » de TFMG"
   },
   {
    "cle": "tf_moteur_gros",
@@ -2100,6 +2270,40 @@
    "forme": "hexagon",
    "taille": 1.5,
    "facultative": true
+  },
+  {
+   "cle": "tf_m_arc",
+   "repere": "Monter le four à arc",
+   "icone": "tfmg:graphite_electrode",
+   "x": 51.75,
+   "y": 2.25,
+   "apres": [
+    "tf_four_arc"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireproof_chemical_vat",
+     9
+    ],
+    [
+     "item",
+     "tfmg:graphite_electrode",
+     3
+    ],
+    [
+     "item",
+     "tfmg:electrode_holder",
+     3
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "note de tf_four_arc : au moins 9 blocs et 3 électrodes de graphite, poudre de coke rendue 9 fois sur 10 ; tension nécessaire non vérifiée"
   },
   {
    "cle": "tf_lance_flammes",

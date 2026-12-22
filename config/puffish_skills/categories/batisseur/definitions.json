@@ -1,0 +1,304 @@
+{
+ "racine": {
+  "title": "Première pierre",
+  "description": "Pose et casse 0,25 bloc plus loin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cobblestone"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ],
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  }
+ },
+ "branche_1_1": {
+  "title": "Bras long",
+  "description": "Pose et casse 0,25 bloc plus loin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:stick"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ]
+ },
+ "branche_1_2": {
+  "title": "Bras plus long",
+  "description": "Pose et casse 0,25 bloc plus loin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:blaze_rod"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ]
+ },
+ "branche_1_3": {
+  "title": "Grue",
+  "description": "Pose et casse 0,25 bloc plus loin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:chain"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ]
+ },
+ "branche_1_4": {
+  "title": "Gros bras",
+  "description": "Pose et casse 0,25 bloc plus loin",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:lever"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ]
+ },
+ "branche_2_1": {
+  "title": "Pied sûr",
+  "description": "Avance plus vite accroupi (+10 % de la vitesse normale)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "operation": "addition",
+     "value": 0.1
+    }
+   }
+  ]
+ },
+ "branche_2_2": {
+  "title": "Échafaudeur",
+  "description": "Tombe 2 bloc(s) plus bas sans se blesser",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:scaffolding"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "operation": "addition",
+     "value": 2
+    }
+   }
+  ]
+ },
+ "branche_2_3": {
+  "title": "Équilibriste",
+  "description": "Avance plus vite accroupi (+10 % de la vitesse normale)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:ladder"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.sneaking_speed",
+     "operation": "addition",
+     "value": 0.1
+    }
+   }
+  ]
+ },
+ "branche_2_4": {
+  "title": "Monte-marche",
+  "description": "Monte un bloc entier sans sauter",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_stairs"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.step_height",
+     "operation": "addition",
+     "value": 0.4
+    }
+   }
+  ]
+ },
+ "branche_3_1": {
+  "title": "Coup de main",
+  "description": "Casse les blocs 3 % plus vite",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_shovel"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "branche_3_2": {
+  "title": "Pressé",
+  "description": "Vitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "branche_3_3": {
+  "title": "Démolition",
+  "description": "Casse les blocs 3 % plus vite",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:tnt"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_break_speed",
+     "operation": "multiply_base",
+     "value": 0.03
+    }
+   }
+  ]
+ },
+ "branche_3_4": {
+  "title": "Chef de chantier",
+  "description": "Vitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_helmet"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "sommet": {
+  "title": "Architecte",
+  "description": "Pose et casse 0,5 bloc plus loin\nTombe 3 bloc(s) plus bas sans se blesser",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:spyglass"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:player.block_interaction_range",
+     "operation": "addition",
+     "value": 0.5
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "operation": "addition",
+     "value": 3
+    }
+   }
+  ],
+  "cost": 2,
+  "required_spent_points": 13,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  }
+ }
+}

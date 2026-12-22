@@ -1,0 +1,304 @@
+{
+ "racine": {
+  "title": "Sac sur le dos",
+  "description": "Vitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:bundle"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ],
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  }
+ },
+ "branche_1_1": {
+  "title": "Bonnes chaussures",
+  "description": "Vitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:leather_boots"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "branche_1_2": {
+  "title": "Détente",
+  "description": "Saute un peu plus haut (+5 %)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_foot"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.jump_strength",
+     "operation": "multiply_base",
+     "value": 0.05
+    }
+   }
+  ]
+ },
+ "branche_1_3": {
+  "title": "Second souffle",
+  "description": "Vitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:sugar"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "branche_1_4": {
+  "title": "Coureur des bois",
+  "description": "Vitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_sapling"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ]
+ },
+ "branche_2_1": {
+  "title": "Dur à cuire",
+  "description": "Vie maximale +1 (2 points = un cœur)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:shield"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_2_2": {
+  "title": "Ancré",
+  "description": "Résiste mieux au recul (+5 %)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_block"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.knockback_resistance",
+     "operation": "addition",
+     "value": 0.05
+    }
+   }
+  ]
+ },
+ "branche_2_3": {
+  "title": "Cicatrices",
+  "description": "Vie maximale +1 (2 points = un cœur)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:iron_sword"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_2_4": {
+  "title": "Vétéran",
+  "description": "Vie maximale +1 (2 points = un cœur)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:diamond_chestplate"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_3_1": {
+  "title": "Roulade",
+  "description": "Tombe 1 bloc(s) plus bas sans se blesser",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:feather"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.safe_fall_distance",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_3_2": {
+  "title": "Nageur",
+  "description": "Avance plus vite dans l'eau (+10 %)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cod"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.water_movement_efficiency",
+     "operation": "addition",
+     "value": 0.1
+    }
+   }
+  ]
+ },
+ "branche_3_3": {
+  "title": "Plongeur",
+  "description": "Tient plus longtemps sous l'eau (+1)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:heart_of_the_sea"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_3_4": {
+  "title": "Chat perché",
+  "description": "Dégâts de chute -10 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.fall_damage_multiplier",
+     "operation": "multiply_base",
+     "value": -0.1
+    }
+   }
+  ]
+ },
+ "sommet": {
+  "title": "Légende du serveur",
+  "description": "Vie maximale +2 (2 points = un cœur)\nVitesse de déplacement +2 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:totem_of_undying"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 2
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.movement_speed",
+     "operation": "multiply_base",
+     "value": 0.02
+    }
+   }
+  ],
+  "cost": 2,
+  "required_spent_points": 13,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  }
+ }
+}

@@ -1,0 +1,230 @@
+{
+  "config_version": "2.0.43",
+  "general": {
+    "disable_all_structures": false,
+    "prevent_structure_overlap": true,
+    "overlap_padding": 1,
+    "enable_global_spacing_and_separation_modifier": false,
+    "global_spacing_and_separation_modifier": 1.0
+  },
+  "structure_namespaces": [
+    {
+      "name": "global",
+      "distance_from_world_center_mode": "CIRCLE",
+      "enable_min_distance_from_world_center": true,
+      "min_distance_from_world_center": 400
+    },
+    {
+      "name": "twilightforest",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "undergarden",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "deeperdarker",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "the_bumblezone",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "aether",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "deep_aether",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "aether_villages",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "explore_ruins_aether",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "bygonenether",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "betternether",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "betterend",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "betterfortresses",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    }
+  ],
+  "structures": [
+    {
+      "name": "goety:crypt",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_boss",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_vault",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_wing_a",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_wing_b",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_wing_c",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_wing_d",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_wing_e",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:crypt_wing_f",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_a",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_b",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_c",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_d",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_e",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_f",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_g",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "goety:wind_shrine_expansion_h",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false,
+      "exclude_from_overlap_prevention": true
+    },
+    {
+      "name": "eternal_starlight:golem_forge",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "eternal_starlight:cursed_garden",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "eternal_starlight:stranghoul_den",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "alshanex_familiars:origin_island",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "nova_structures:end_castle",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "minecraft:bastion_remnant",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "minecraft:nether_fossil",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    },
+    {
+      "name": "minecraft:ruined_portal_nether",
+      "override_global_distance_from_world_center": true,
+      "enable_min_distance_from_world_center": false
+    }
+  ],
+  "structure_sets": [],
+  "structure_template_pools": []
+}

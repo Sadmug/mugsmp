@@ -152,7 +152,6 @@ const MUGSMP_RECETTES = {
     { output: 'aeronautics:wooden_propeller' },
     { output: 'aeronautics:adjustable_burner' },
     { output: 'aeronautics:steam_vent' },
-    { output: 'aeronautics:levitite_blend' },
     { id: 'aeronautics:mixing/levitite_blend' },
     // Tout ce qui se fabrique avec une élytre (Create Jetpack, ailes d'Icarus)
     { input: 'minecraft:elytra' },
@@ -348,8 +347,11 @@ ServerEvents.tick(event => {
   let serveur = event.server
   if (serveur.tickCount % 100 !== 0) return
   if (mugsmpEtat().palier >= MUGSMP_LUNES_PALIER) return
-  let heure = serveur.overworld().dayTime % 24000
-  if (heure < 12000) return
+  // getDayTime() et pas dayTime : sans parenthèses, KubeJS rend la fonction et
+  // non l'heure. En pleine nuit seulement : de jour, setLunarEvent met l'heure
+  // à 13000, et le jour ne se lèverait jamais.
+  let heure = Number(serveur.overworld().getDayTime()) % 24000
+  if (!(heure >= 13000 && heure <= 23000)) return
   serveur.runCommandSilent('execute in minecraft:overworld run enhancedcelestials setLunarEvent enhancedcelestials:default')
 })
 
@@ -400,7 +402,16 @@ PlayerEvents.tick(event => {
   joueur.tell('[MugSMP] Cette dimension s\'ouvrira au palier ' + requis + '.')
 })
 
-// Commandes : /palier pour tout le monde ; /palier ouvrir, /palier forcer et
+// Musique d'interlude jouée à tous les joueurs quand un palier s'ouvre. Les
+// fichiers viennent de tools/build_musiques.py ; sans eux, on
+// n’entend que le son de succès. Le volume suit le réglage « Blocs musicaux ».
+function mugsmpMusique(serveur, palier) {
+  serveur.runCommandSilent('stopsound @a music')
+  serveur.runCommandSilent('execute as @a at @s run playsound minecraft:ui.toast.challenge_complete master @s ~ ~ ~ 1 1')
+  serveur.runCommandSilent('execute as @a at @s run playsound mugsmp:interlude_' + palier + ' record @s ~ ~ ~ 1 1')
+}
+
+// Commandes : /palier pour tout le monde ; /palier musique <n>, /palier ouvrir, /palier forcer et
 // /palier oeil <nom> pour les administrateurs.
 ServerEvents.commandRegistry(event => {
   const Commands = event.commands
@@ -429,7 +440,12 @@ ServerEvents.commandRegistry(event => {
     serveur.tell('[MugSMP] Le palier ' + suivant + ' est ouvert pour tout le serveur !')
     serveur.runCommandSilent('title @a title {"text":"Palier ' + suivant + '","color":"gold"}')
     mugsmpQuetes(serveur, '@a')
-    serveur.runCommandSilent('reload')
+    mugsmpMusique(serveur, suivant)
+    // Pas de /reload ici : avec autant de mods, il fige le serveur et fait
+    // recharger JEI chez tous les joueurs. Les recettes et les coffres du
+    // palier suivent au redémarrage.
+    serveur.tell('[MugSMP] Les nouvelles recettes arrivent au prochain redémarrage du serveur.')
+    contexte.source.sendSystemMessage(Text.of('Redémarre le serveur quand tu veux pour ouvrir les recettes. Ne fais pas /reload, ça fige tout.'))
     return 1
   }
 
@@ -442,6 +458,17 @@ ServerEvents.commandRegistry(event => {
       Commands.literal(objet.replace('endrem:', '')).executes(contexte => {
         contexte.source.server.runCommandSilent('give ' + contexte.source.getTextName() + ' ' + objet)
         contexte.source.sendSystemMessage(Text.of('Œil redonné : ' + objet + ' (' + MUGSMP_SUIVIS[id].nom + ').'))
+        return 1
+      })
+    )
+  })
+
+  // Essai : joue l'interlude d'un palier sans l'ouvrir.
+  let musique = Commands.literal('musique').requires(source => source.hasPermission(2))
+  Object.keys(MUGSMP_BOSS).forEach(cle => {
+    musique.then(
+      Commands.literal(cle).executes(contexte => {
+        mugsmpMusique(contexte.source.server, cle)
         return 1
       })
     )
@@ -461,5 +488,6 @@ ServerEvents.commandRegistry(event => {
           .executes(contexte => ouvrir(contexte, true))
       )
       .then(oeil)
+      .then(musique)
   )
 })

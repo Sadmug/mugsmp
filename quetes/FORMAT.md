@@ -36,6 +36,7 @@ Dix à douze joueurs, dont la majorité n'a **jamais joué à Minecraft moddé**
   - `["choix", "mod:{bois}_chair", quantité, "Chaise (bois au choix)"]` : n'importe quelle variante ; `{bois}` ou `{couleur}` à la place du bois ou de la couleur, puis le libellé affiché ;
   - `["kill", "mod:créature", nombre]` : vaincre ;
   - `["dim", "mod:dimension"]` : entrer dans une dimension ;
+  - `["succes", "mod:nom_du_succes", "Libellé affiché"]` : remplie toute seule quand le joueur obtient ce succès du mod (à préférer à la case à cocher) ; la liste est dans `quetes/outils/ids.json`, clé `succes` ;
   - `["check"]` : case à cocher, pour ce qui ne se mesure pas (une explication, un geste) ;
   - `["palier"]` : réservé aux trois quêtes de palier.
 - `xp` : récompense en points d'expérience (10 à 30 pour une petite étape, 50 à 150 pour une machine importante, 200 à 500 pour un boss ou une fin de chapitre). Pas d'autre récompense.
@@ -72,6 +73,6 @@ python quetes/outils/recettes.py "^create:deployer$"  affiche les recettes qui p
 python tools/build_quests.py --verifier quetes/structure/<chapitre>.json
 ```
 
-`quetes/outils/ids.json` contient tous les objets (`items`) et créatures (`ents`) du pack. Les fichiers des mods sont dans `%APPDATA%\PrismLauncher\instances\MugSMP-S3-test\minecraft\mods` (lecture seule) : on peut y lire recettes, tables de butin, avancements et livres de guide (Patchouli, Modonomicon) pour vérifier un ordre de progression.
+`quetes/outils/ids.json` contient tous les objets (`items`), créatures (`ents`) et succès (`succes`) du pack. Les fichiers des mods sont dans `%APPDATA%\PrismLauncher\instances\MugSMP-S3-test\minecraft\mods` (lecture seule) : on peut y lire recettes, tables de butin, avancements et livres de guide (Patchouli, Modonomicon) pour vérifier un ordre de progression.
 
 Le vérificateur doit afficher `0 erreur(s)` : objets, créatures et icônes existants, dépendances connues, aucune quête trop proche d'une autre.

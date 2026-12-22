@@ -296,6 +296,30 @@ sous-titre:
 arbre posé au déployeur sur un carter pour sortir la rotation du réacteur, jamais sur une arête
 
 
+[nu_m_chantier]
+# tâche : obtenir createnuclear:reactor_casing x106
+# tâche : obtenir createnuclear:reactor_cooler x40
+# tâche : obtenir createnuclear:reactor_frame x19
+# tâche : obtenir createnuclear:reactor_core x5
+# tâche : obtenir createnuclear:reactor_rod_input x2
+# tâche : obtenir createnuclear:reactor_fluid_input x1
+# tâche : obtenir createnuclear:reactor_output x1
+# après : nu_sortie, nu_controleur
+# note : compté dans le plan du ponder « reactor_t1 » : 110 carters, 40 refroidisseurs, 19 cadres, 5 cœurs, 1 contrôleur ; entrées, sortie et alarme remplacent un carter hors des arêtes
+titre: Le chantier du réacteur
+sous-titre:
+
+le plus gros montage du serv, ramène tes potes et compte bien
+
+c'est un bloc plein de 5x5 et 7 de haut : 175 blocs en tout
+
+110 carters, dont 4 que tu remplaces par 2 entrées de barres, 1 entrée de fluide et 1 sortie
+
+40 refroidisseurs, 19 cadres, 5 cœurs, et le contrôleur
+
+l'alarme aussi peut remplacer un carter, et franchement mets-la
+
+
 [nu_alarme]
 # tâche : obtenir createnuclear:reactor_alarm x1
 # après : nu_sortie
@@ -325,10 +349,53 @@ recette modifiée palier 4 avec netherite, étoile du nether et shulker box au l
 
 
 [nu_reacteur]
-# tâche : case à cocher
-# après : nu_controleur
+# tâche : Construire un réacteur de niveau 1 (validée par le succès createnuclear:t1)
+# après : nu_m_chantier
 # note : Le réacteur de niveau 1 se monte en 7 étages, montrés un par un dans le Ponder du contrôleur (niveaux 2 et 3 : 9 et 11 étages). Pour démarrer : liquide de refroidissement, barres conformes au plan, puis clic droit sur le contrôleur avec le plan en main. Sans refroidissement il explose.
 titre: Démarrer le réacteur
 sous-titre:
 monte tes sept étages façon ponder, refroidis bien et clic droit avec le plan sinon kaboom
+
+
+[nu_m_t2]
+# tâche : Construire un réacteur de niveau 2 (validée par le succès createnuclear:t2)
+# après : nu_reacteur
+# facultative
+# note : compté dans le plan du ponder « reactor_t2 »
+titre: Réacteur niveau 2
+sous-titre:
+
+un seul réacteur ça te suffisait pas
+
+7x7 et 9 de haut, 441 blocs : 209 carters, 147 refroidisseurs, 56 cadres, 28 cœurs et le contrôleur
+
+le ponder du contrôleur te montre chaque étage. automatise les carters sinon t'y es encore à la saison 4
+
+
+[nu_m_t3]
+# tâche : Construire un réacteur de niveau 3 (validée par le succès createnuclear:t3)
+# après : nu_m_t2
+# facultative
+# note : compté dans le plan du ponder « reactor_t3 »
+titre: Réacteur niveau 3
+sous-titre:
+
+là t'es plus un joueur, t'es un pays
+
+9x9 et 11 de haut, 891 blocs : 342 carters, 360 refroidisseurs, 107 cadres, 81 cœurs et le contrôleur
+
+s'il explose, le serv s'en souviendra
+
+
+[nu_m_alarme]
+# tâche : Entendre sonner l'alarme (validée par le succès createnuclear:silence_the_core)
+# après : nu_reacteur
+# facultative
+# note : succès « It Makes So Much Noise! »
+titre: Tester l'alarme
+sous-titre:
+
+si t'entends ça pour de vrai, cours
+
+elle sonne quand le réacteur devient instable : remets du liquide et vérifie tes barres de graphite, vite
 

@@ -5,22 +5,22 @@ Règles mises de côté pendant qu'on travaille sur le contenu du pack. Rien ici
 ## Freins au rush
 
 - **End** : End Remastered, yeux répartis sur des structures et des boss différents. Objectif de serveur.
-- **Villageois** : échanges rééquilibrés (datapack officiel « trade rebalance »), Mending rare.
+- **Villageois** (validé) : ils vendent Mending, comme dans le jeu de base. Le datapack officiel « trade rebalance » n'est pas activé : il se choisit à la création du monde.
 - **Vol** (validé) : réservé aux derniers paliers. Create Jetpack et le jetpack de Stuff 'N Additions sont verrouillés au palier 4, comme l'élytre, les ailes d'Icarus et Aeronautics. Immersive Aircraft est retiré. Small Ships et les trains servent de transport avant ça.
-- **Explorer's Compass** (validé) : débloqué par la progression (palier à fixer), et les structures secrètes et arènes de boss en sont exclues.
+- **Explorer's Compass** (validé) : fabricable dès le palier 1 mais très cher : 4 blocs de diamant, 4 blocs d'émeraude et une boussole de récupération (`boussole.js`). Les structures des mods secrets en sont exclues (`config/explorerscompass-common.toml`).
 - **Minicarte** (validé) : le radar de Xaero ne montre pas les autres joueurs, sauf les alliés de la même équipe.
-- **Créatures et boss** (validé) : vie et dégâts recalés par palier, pour que les boss des mods « vanilla » ne fondent pas face à l'équipement avancé. Appliqué aux 17 boss suivis, voir « Équilibrage des boss » plus bas. Les créatures ordinaires ne sont pas encore traitées.
+- **Créatures et boss** (validé) : vie et dégâts recalés par palier, pour que les boss des mods « vanilla » ne fondent pas face à l'équipement avancé. Appliqué aux 17 boss suivis, voir « Équilibrage des boss » plus bas. Les créatures ordinaires suivent aussi les paliers, voir « Créatures ordinaires ».
 - **Occultism** (validé) : les esprits mineurs (minerai infini) et le stockage sans fil sont verrouillés au palier 4. Le reste du mod est ouvert.
 - **Événements de monde** (validé, écrit le 21 décembre 2026, pas encore testé en jeu) : les lunes spéciales d'Enhanced Celestials ne commencent qu'au palier 2. Le mod ne permet pas de savoir depuis un script quelle lune est en cours, donc le report touche toutes les lunes spéciales, pas seulement la lune de sang : tant que le palier 2 est fermé, le script des paliers remet une lune normale toutes les cinq secondes pendant la nuit, avec la commande du mod `/enhancedcelestials setLunarEvent`. À surveiller au premier test : un message de lune dans le chat malgré le report.
-- **Chargement permanent de zones** (validé) : uniquement par FTB Chunks, avec une petite limite par équipe (nombre à fixer).
+- **Chargement permanent de zones** (validé) : uniquement par FTB Chunks, avec une petite limite par équipe (9 chunks par équipe, 200 chunks revendiqués au plus ; `config/ftbchunks-world.snbt`).
 - **Carry On** (validé) : laissé tel quel, sans restriction.
 - **Minage en veine** (validé) : FTB Ultimine limité à 16 blocs.
 - **Générateurs de monstres** (proposition) : déplacement des générateurs d'Apotheosis restreint.
 - **Waystones** (validé) : seulement les pierres trouvées dans le monde, pas de fabrication, coût en expérience selon la distance. Les trains, avions et bateaux gardent leur intérêt.
 - **Téléporteurs de Silent's Gems** (validé) : gardés, mais verrouillés. Leurs recettes s'ouvrent au palier 4, en même temps que le vol.
-- **Ressources infinies** : Create Ore Excavation et générateurs de pierre repoussés au palier 4.
+- **Ressources infinies** : Create Ore Excavation s'ouvre au palier 3 (grille des paliers). Les générateurs de pierre ne sont pas limités.
 - **Apotheosis** : butin puissant calé sur les paliers, pas disponible dès le début. Appliqué par le plafond des niveaux de monde, voir « Apotheosis et élytre » plus bas.
-- **Bordure du monde (proposition)** : elle s'agrandit à chaque palier. Les joueurs restent proches au début, et chaque ouverture est un événement.
+- **Bordure du monde** : abandonnée (22 décembre 2026).
 
 ## Mods secrets (appliqué le 21 décembre 2026, pas encore vérifié en jeu)
 
@@ -36,15 +36,17 @@ Leurs objets d'entrée ne se fabriquent plus et n'apparaissent pas dans JEI. On 
 
 - **Goety** : ses créatures et ses structures restent visibles dans le monde, ce qui sert le mystère. Le mod garde aussi ses propres sources discrètes de matériaux (butin d'un de ses sorciers, fouilles archéologiques), mais sans infuseur elles ne mènent pas loin.
 - Les lieux et les chances sont des propositions, réglables en tête du script.
-- Aucune quête ne mentionne ces mods : le chapitre « Voie magie » dit seulement que d'autres savoirs existent. Les indices restent à écrire.
+- Aucune quête ne mentionne ces mods : le chapitre « Voie magie » dit seulement que d'autres savoirs existent. Des pages d'indices se trouvent dans des coffres ordinaires (`indices.js`, 4 % par coffre). Leurs textes sont un premier jet, à réécrire par les responsables.
 
 ## Règles de serveur
 
-- **Téléportation** (validé) : `/tpa` autorisé. `/home` autorisé avec un seul point par joueur et un temps de recharge. Les autres commandes de téléportation de FTB Essentials (`/back`, `/rtp`, `/spawn` à décider) sont désactivées.
+- **Téléportation** (validé) : `/tpa` autorisé. `/home` autorisé avec un seul point par joueur et un temps de recharge. `/spawn` et `/rtp` autorisés toutes les minutes ; `/rtp` envoie entre 500 et 5 000 blocs du centre du monde (coordonnées 0, 0). `/back` est désactivé.
 - **Mort** (validé) : une tombe GraveStone garde l'inventaire.
 - **Create Nuclear** (validé) : verrouillé au palier 4.
 - **Armes légendaires (proposition)** : jamais fabricables, seulement sur des boss ou en donjon.
-- À décider : PvP, taille des claims (FTB Chunks), durée du temps de recharge de `/home`.
+- **PvP** (validé) : activé partout et entre tous les joueurs, sans choix par équipe.
+- **Terrains et grief** (validé) : on peut revendiquer des chunks (200 par équipe, dont 9 chargés en permanence), mais ils ne sont pas protégés : casser, ouvrir et exploser reste possible chez les autres (`disable_protection: true`). GriefLogger garde la trace de ce qui est cassé.
+- `/home` : 30 minutes de recharge.
 
 ## Mémoire
 
@@ -55,14 +57,15 @@ Leurs objets d'entrée ne se fabriquent plus et n'apparaissent pas dans JEI. On 
   - en solo après retrait des Diagonal et de Forgematica : 4,0 Go, un gel toutes les 5 minutes ;
   - client seul connecté au serveur dédié (28 minutes) : 3,6 Go, un seul gel d'une seconde.
   Conclusion : 5 Go suffisent en multijoueur ; le solo reste trop juste à 5 Go.
+- Yuushya Townscape 2.2.3 ajouté le 22 décembre 2026 à la demande des responsables : environ 5 800 blocs et 19 000 modèles, donc à mesurer sur un PC de 8 Go avant l'ouverture.
 - Retirés pour la mémoire : Every Compat, Woodworks. Gardés malgré leur coût : tous les Macaw's, Chipped, Rechiseled. Diagonal Fences/Walls/Windows et Forgematica retirés le 21 décembre 2026 après mesure (voir AJOUTS.md).
 - Premier test à 5 Go (20 décembre 2026) : le jeu atteint le menu, mais la création d'un monde sature la mémoire. WorldEdit retiré pour cette raison. Si ça ne suffit pas, le suivant sur la liste est Diagonal Walls : il crée une copie à 1024 états de chaque mur de chaque mod.
 
 ## Appliqué dans les configs (21 décembre 2026, pas encore vérifié en jeu)
 
-- **Téléportation** (`defaultconfigs/ftbessentials-server.snbt`) : `/home` limité à un point, recharge de 30 minutes, 5 secondes d'attente ; `/tpa` avec 60 secondes de recharge ; `/spawn` gardé avec 10 minutes de recharge ; `/back`, `/rtp` et `/playerspawn` désactivés. Les commandes d'établi, d'enclume, de coffre de l'Ender, de forge et de tailleur de pierre à distance sont désactivées aussi.
+- **Téléportation** (`config/ftbessentials.snbt`) : `/home` limité à un point, recharge de 30 minutes ; `/tpa`, `/spawn` et `/rtp` avec 60 secondes de recharge ; 5 secondes d'attente partout ; `/back` et `/playerspawn` désactivés. Avant le 22 décembre 2026, ce fichier était dans `defaultconfigs/`, que le mod ne lit qu'à la première installation : les règles ne s'appliquaient pas ailleurs.
 - **Waystones** (`kubejs/server_scripts/mugsmp/waystones.js`) : toutes les recettes du mod sont retirées. Le coût en expérience selon la distance est le réglage par défaut du mod (1 niveau par 100 blocs, 27 au plus).
-- **Dimensional Doors** (`config/dimdoors-config.json5`) : failles et portails naturels interdits dans les neuf dimensions du pack. L'accès caché reste à faire.
+- **Dimensional Doors** (`config/dimdoors-config.json5`) : failles et portails naturels interdits dans les neuf dimensions du pack. L'accès caché passe par les lots de `secrets.js`.
 - **Minicarte** (`config/xaero/minimap/default_radar_categories_server.json`) : les joueurs des autres équipes ne s'affichent plus sur le radar. À vérifier en multijoueur, y compris que les alliés FTB Teams restent visibles.
 - **FTB Ultimine** (`config/ftbultimine-server.snbt`) : 16 blocs au plus par action, au lieu de 64.
 - **Matériaux unifiés** (`config/almostunified/`) : un seul objet par matériau en double, choisi dans cet ordre : vanilla, Create, Crafts & Additions, The Factory Must Grow, Silent's Gems, Silent Gear, Occultism, puis les autres. Concernés : acier, fonte, plomb, bronze, argent, rubis, salpêtre, plaques de zinc et d'alliage, fils de cuivre, tiges de fer, pépites de cuivre, poudres d'obsidienne et de perle de l'Ender, graines de lin, pâte à pain. Les minerais en double ne sont générés qu'une fois, et les minerais lâchent l'objet unifié. Laissés à part exprès : les minerais propres à chaque dimension, les bâtons des autres bois, et les quartz de Malum et d'Eternal Starlight.
@@ -73,6 +76,7 @@ Leurs objets d'entrée ne se fabriquent plus et n'apparaissent pas dans JEI. On 
   - Occultism : le puits de mine dimensionnel (minerai infini) et le contrôleur de stockage sans fil.
   - Create Aeronautics (écrit le 21 décembre 2026, pas encore testé en jeu) : les recettes de ce qui fait décoller n'existent pas avant le palier 4, soit les deux roulements d'hélice, les trois hélices, le brûleur réglable, l'évent à vapeur et le mélange de lévitite. L'assembleur physique et les véhicules terrestres restent libres dès le début.
 - **Espacement des structures** (`config/sparsestructures.json5`) : toutes les structures sont trois fois plus rares (deux fois jugé insuffisant au test du 21 décembre 2026), sauf celles qui abritent un boss porteur d'œil, qui gardent leur espacement d'origine. Twilight Forest (Hydra), l'Undergarden (Forgotten Guardian) et les boss vanilla ne sont pas concernés par ce réglage.
+- **Chevauchement des structures** (`config/structurify.json`, écrit le 22 décembre 2026, pas encore testé en jeu) : deux structures ne se touchent plus, avec un chunk de marge, et aucune n'apparaît à moins de 400 blocs du centre du monde (0, 0), pour laisser la place au spawn. Les autres dimensions gardent leur centre rempli. La crypte et le sanctuaire du vent de Goety, faits de plusieurs structures collées, sont exclus de la règle. Ne vaut que pour les chunks nouveaux.
 - **Carte de FTB Chunks** : rien à faire, elle se désactive seule quand Xaero est présent.
 
 ## Système de paliers (vérifié en jeu le 21 décembre 2026, en solo et sur serveur dédié)
@@ -124,11 +128,11 @@ Verrous naturels du palier 1, vérifiés dans les fichiers des mods : le laiton 
 - `/palier` : tout le monde voit le palier actuel, le nombre d'yeux obtenus, les boss qui en portent encore un et ce qu'il manque pour le palier suivant.
 - `/palier ouvrir` : administrateurs, refuse s'il manque un boss.
 - `/palier forcer` : administrateurs, ouvre sans vérifier.
+- **Après une ouverture, redémarrer le serveur** : dimensions, quêtes et musique s'ouvrent tout de suite, mais les recettes et les coffres du palier attendent le redémarrage. Ne jamais faire `/reload` en jeu : au test du 22 décembre 2026, il a figé le serveur 152 secondes, puis JEI a gelé le jeu jusqu'à ce que Windows le ferme.
 - `/palier oeil <nom>` : administrateurs, redonne un œil perdu (par exemple `/palier oeil cold_eye`).
 
 **Ce que le système ne fait pas encore**
 - Tongbi, the Sculptor et Umvuthi ne sont pas requis. À garder comme défis facultatifs.
-- Explorer's Compass reste fabricable dès le début, pour pouvoir trouver les structures des boss. Les structures secrètes devront en être exclues quand elles seront définies.
 
 L'état du serveur est écrit dans `kubejs/config/mugsmp-etat.json`, qui n'est pas livré avec le pack.
 
@@ -166,12 +170,12 @@ Ajouté le 22 décembre 2026 :
 
 **Modular Golems.** Le verrou du palier 3 portait sur le gabarit commun, ce qui fermait tout le mod. Il porte maintenant sur le corps du grand golem de métal : chiens et humanoïdes sont accessibles dès le palier 1.
 
-## Livre de quêtes (structure écrite le 22 décembre 2026, textes à rédiger, pas encore ouvert en jeu)
+## Livre de quêtes (vérifié en jeu le 22 décembre 2026, sauf les trois quêtes ajoutées ensuite au chapitre Bienvenue)
 
-42 chapitres, 2 424 quêtes, un chapitre par mod ou par famille de mods, rangés en six groupes : Pour commencer, Le serveur, Voie tech, Voie magie, Voie aventure, Voie artisan. Chaque quête a son icône.
+42 chapitres, 2 511 quêtes, un chapitre par mod ou par famille de mods, rangés en six groupes : Pour commencer, Le serveur, Voie tech, Voie magie, Voie aventure, Voie artisan. Chaque quête a son icône.
 
 - **Structure** : `quetes/structure/<chapitre>.json` (quêtes, objets demandés, dépendances, positions, icônes). Format décrit dans `quetes/FORMAT.md`.
-- **Textes** : `quetes/textes/<chapitre>.txt`. Titres, sous-titres et descriptions, à rédiger à la main. Une section par quête ; en commentaire, ce que la quête demande et une note tirée des fichiers du mod. Les titres actuels sont provisoires et les descriptions sont vides.
+- **Textes** : `quetes/textes/<chapitre>.txt`. Titres, sous-titres et descriptions, à rédiger à la main. Une section par quête ; en commentaire, ce que la quête demande et une note tirée des fichiers du mod. Toutes les quêtes ont un texte.
 - Après une modification : `python tools/build_quests.py`, qui écrit `config/ftbquests/quests/`. Ce qui est déjà rédigé est gardé, et la progression des joueurs aussi. `--verifier` liste seulement les erreurs.
 - Les quêtes d'une voie qui demandent un palier dépendent de la quête « Palier 2 », « Palier 3 » ou « Palier 4 ». Ces trois quêtes ne se valident pas à la main : le script des paliers les valide pour tous les joueurs connectés à l'ouverture, et à la connexion pour les autres.
 - Les tâches « au choix » (meubles, voiles, sièges…) acceptent tous les bois ou toutes les couleurs. Elles demandent le mod FTB Filter System.
@@ -192,3 +196,89 @@ Script : `kubejs/server_scripts/mugsmp/uniques.js`. Config : `config/simplysword
 - Une arme au sol ne disparaît pas et ne craint ni le feu, ni la lave, ni les explosions. Elle n'est pas protégée contre le vide.
 - `/uniques` liste les armes déjà sorties. L'état est gardé dans `kubejs/config/mugsmp-uniques.json`.
 - Les armes propres à chaque boss (Cataclysm, Mowzie's Mobs, etc.) ne sont pas concernées.
+
+## Créatures ordinaires (écrit le 22 décembre 2026, logique testée hors jeu, pas encore en jeu)
+
+Script : `kubejs/server_scripts/mugsmp/creatures.js`. Par palier ouvert au-delà du premier, les monstres qui apparaissent ont 15 % de vie en plus et infligent 10 % de dégâts en plus aux joueurs. Au palier 4 : +45 % de vie, +30 % de dégâts. Les créatures de 150 points de vie de base ou plus sont considérées comme des boss et ne changent pas. Apotheosis ajoute déjà de l'armure aux monstres selon le niveau de monde du joueur.
+
+## Arbres de compétences (écrit le 22 décembre 2026, pas encore ouvert en jeu)
+
+Les arbres « classes » et « armes » viennent du mod Skill Tree. Cinq arbres sont ajoutés par `tools/build_skills.py`, à relancer après une modification : mineur, bâtisseur, artisan, aventurier, mage. Chacun compte 14 compétences et 15 niveaux, et ne donne que de petits bonus. Durée visée pour en finir un : environ 35 heures d'activité, estimation à vérifier.
+
+`competences.js` donne l'expérience des blocs posés (plafonnée par minute) et des succès des mods.
+
+## Accueil (écrit le 22 décembre 2026, pas encore vu en jeu)
+
+- Message de bienvenue à la première connexion : `accueil.js`.
+- Kit de départ : épée en bois, bouclier, bottes, livre de quêtes, nourriture (8 pains, 4 steaks, 4 pommes, 8 cookies) et un Tome akashique avec 12 guides. Réglage : `config/serilum/starterkit/kits/Default.txt`. Donné à la première connexion ; pour un joueur déjà venu : `/sk give <joueur>`. Create n'a pas de livre : ses explications sont dans le jeu (Ponder). Pas dans le tome : le guide de Silent Gear (vide) et celui de Yuushya (en chinois, et il ne charge pas). Le guide des golems ne chargeait pas non plus : les pages sur des mods absents sont masquées dans `kubejs/assets/modulargolems/`.
+- Astuces de chargement en français : `kubejs/assets/mugsmp/tips/`.
+- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, K les compétences, F6 les emotes, F7 le vocal, F8 coupe le micro. Les doublons les plus gênants sont retirés. Un joueur qui a déjà lancé le pack garde peut-être ses anciennes touches.
+
+## Vie du serveur (écrit le 22 décembre 2026, logique testée hors jeu, pas encore en jeu)
+
+- **Argent des quêtes** : 1 dinar pour 2 points d'expérience, en plus de l'expérience. Les quêtes à simple case à cocher n'en donnent pas. Finir tout le livre rapporte environ 70 000 dinars par joueur. Réglage : `DINARS_PAR_XP` dans `tools/build_quests.py`.
+- **Monnaie** : le dinar. Les pièces de Create: Numismatics s'appellent « Pièce de 1, 8, 16, 64, 512 ou 4 096 dinars » ; seul l'affichage change, les identifiants restent `numismatics:spur`, etc. Textes écrits par `tools/build_monnaie.py`.
+- **Contrat de la semaine** (`contrats.js`) : un objectif commun, renouvelé le lundi, choisi parmi 20 selon le palier. `/contrat` l'affiche, `/contrat donner` livre les objets portés, `/contrat suivant` (administrateur) en tire un autre. Chaque joueur qui a donné au moins 2 % de l'objectif reçoit 512, 1 024, 1 536 ou 2 048 dinars selon le palier du contrat.
+- **Premières du serveur** (`exploits.js`) : 31 étapes et boss, annoncés une seule fois. `/exploits` donne la liste avec les noms.
+- **Pistes des boss** (`pistes.js`) : des avis de recherche dans les coffres ordinaires (donjons, mines, avant-postes, villages, épaves). 12 % par coffre pour les boss du prochain palier, 5 % pour les autres boss accessibles.
+- **Musiques de palier** : interludes 2, 3 et 4, jouées à l'ouverture. `/palier musique 2` les essaie sans rien ouvrir. Déposer les trois morceaux de DM DOKURO dans `dist/musiques/`, puis lancer `tools/build_musiques.py` : il les met dans `kubejs/assets/mugsmp/`. Dépôt privé obligatoire avant de les pousser (droits réservés).
+- **Échange entre joueurs** : Secure Trade, `/trade pseudo`, objets et expérience, à toute distance.
+- **Marché public** : Numismatics Treasury. L'hôtel des ventes est commun à tout le serveur (vente directe ou enchère, 5 % de commission par défaut). Le « Shop joueur » vend un objet. Le « Shop serveur » n'a pas de recette : les administrateurs le posent au spawn, il achète ou vend sans limite. `/pay pseudo montant` envoie de l'argent. L'hôtel et le shop joueur demandent du laiton, donc le palier 2 : poser un hôtel des ventes au spawn dès l'ouverture.
+
+- **Prix qui bougent** (`ventes.js`) : quand le serveur a vendu pour 20 000 dinars d'un même objet, son prix est divisé par deux. Il ne descend jamais sous 20 %. Chaque nuit, la moitié des ventes est oubliée.
+- **Plat du jour** : un plat parmi 15, racheté trois fois son prix jusqu'à minuit.
+- **Primes** (`primes.js`) : `/prime pseudo montant`, à partir de 100 dinars, sur un joueur connecté. Celui qui le tue touche tout. `/prime` donne la liste.
+- **Grands travaux** (`travaux.js`) : `/travaux` et `/travaux donner montant`. Quatre chantiers de 30 000 à 75 000 dinars ; chacun donne trois jours de bonus au serveur, puis le suivant ouvre. Chaque tour complet coûte 25 % de plus.
+- **Classement** (`commun.js`) : `/riches`, les cinq plus grosses fortunes. Compte les poches et la banque, pas les coffres.
+- **Boss du samedi** (`samedi.js`) : le samedi à 21 h, heure d'Alger, un géant pendant 30 minutes. 1 000 dinars fois le palier pour chaque joueur ayant fait au moins 2 % des dégâts, une fois et demie pour le meilleur. Il ne compte pas pour les paliers. **À faire avant l'ouverture : se placer au centre de l'arène et lancer `/samedi arene`**, sinon il n'apparaît jamais. `/samedi lancer` pour l'essayer.
+- **Journal** (`journal.js`) : publié le lundi, montré une fois à chaque joueur, puis `/journal`.
+- **Messages de mort** (`morts.js`) : phrases à compléter par vous. Le message d'origine du jeu est coupé.
+- **Paiements** : l'argent est pris dans les poches, puis à la banque.
+- **Concours de build** : prévu pour la fin de la saison, pas encore écrit.
+
+## Prix du shop (proposition du 22 décembre 2026, à valider)
+
+Repère : 1 dinar en jeu = 1 dinar algérien. SNMG 2026 : 24 000 DA par mois, soit environ 1 100 DA par jour travaillé. Le cours n'est pas suivi en direct : les prix se règlent à la main dans chaque « Shop serveur ».
+
+| Objet | Le joueur vend | Le joueur achète |
+|---|---|---|
+| Pierre taillée | 2 | — |
+| Verre | 4 | — |
+| Pomme de terre | 8 | 25 |
+| Pain | 10 | 15 |
+| Œuf | 12 | 22 |
+| Charbon | 15 | — |
+| Alliage d'andésite | 40 | — |
+| Lingot de zinc | 60 | — |
+| Lingot de fer | 70 | 140 |
+| Roulé sucré | 80 | — |
+| Lingot de laiton | 110 | — |
+| Salade composée | 120 | — |
+| Lingot d'acier | 140 | — |
+| Soupe de légumes | 150 | — |
+| Hamburger | 200 | — |
+| Ragoût de bœuf | 250 | — |
+| Poulet cru | 250 | 600 |
+| Mouton cru | 300 | 750 |
+| Lingot d'or | 400 | 2400 |
+| Diamant | 800 | — |
+| Mécanisme de précision | 900 | — |
+| 64 poudres de béton | — | 1 300 |
+| Seau de diesel | — | 310 |
+| Seau d'essence | — | 470 |
+
+- **Vendre** (`ventes.js`) : à moins de 200 blocs du spawn, `/vendre` montre les prix et `/vendre main` vend la pile tenue. Aucun plafond (décision du 22 décembre 2026) : ce sont les prix qui bougent qui freinent les fermes automatiques. Les prix ci-dessus sont ceux de départ.
+- **Acheter** : ces prix se règlent à la main dans chaque « Shop serveur » au spawn. Toujours vendre plus cher que le prix de `/vendre`.
+- L'or est compté à un dixième de gramme de 18 carats par lingot (24 200 DA le gramme en bijouterie), sinon un seul lingot vaudrait un mois de salaire.
+
+## Avant l'ouverture du serveur
+
+1. Repartir d'un monde neuf, avec le dossier `config` de la dernière archive.
+2. Générer d'avance la zone du `/rtp`, sinon chaque `/rtp` fait ralentir le serveur : `chunky center 0 0`, `chunky radius 5000`, puis `chunky start`. Compter plusieurs heures et plusieurs Go de disque, à lancer sans joueurs.
+3. Essai à plusieurs : ouverture d'un palier avec `/palier forcer`, combat de boss en groupe, `/rtp`, PvP, casse chez une autre équipe, radar de la minicarte.
+4. Mesurer la mémoire sur un PC de 8 Go connecté au serveur.
+5. Supprimer tous les fichiers `mugsmp-*.json` dans `kubejs/config/` (puis replacer l'arène avec `/samedi arene`) après les essais, pour repartir au palier 1 avec toutes les armes uniques.
+
+## Serveur hors ligne et équipes
+
+Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.0.0.jar` corrige ça ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.

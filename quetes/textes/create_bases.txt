@@ -30,6 +30,22 @@ sous-titre:
 ANDEITE! ANDESITE! mais en alliage?
 
 
+[cb_m_ponder]
+# tâche : case à cocher
+# après : cb_alliage
+# note : Ponder : touche affichée dans l'infobulle de l'objet
+titre: Voir une machine en 3D
+sous-titre:
+
+si tu retiens qu'un truc du livre c'est celui-là
+
+survole un objet de Create dans ton inventaire et maintiens la touche affichée dessous : ça ouvre le Ponder
+
+c'est une petite animation qui te montre comment poser la machine, bloc par bloc
+
+presque tous les mods Create du serv l'ont. bloqué sur un montage ? ponder d'abord, ping après
+
+
 [cb_arbre]
 # tâche : obtenir create:shaft x8
 # après : cb_alliage
@@ -64,6 +80,22 @@ tu colles de l'alliage sur une bûche écorcée, la base de la base
 titre: La presse mécanique
 sous-titre:
 pour écraser tes lingots comme un vrai patron
+
+
+[cb_m_presse]
+# tâche : Faire une plaque avec la presse (validée par le succès create:mechanical_press)
+# après : cb_presse
+# note : succès « Bonk! »
+titre: Lancer la presse
+sous-titre:
+
+maintenant faut la faire bosser
+
+1. pose un dépôt, laisse un bloc de vide au-dessus, et mets la presse encore au-dessus
+
+2. amène un arbre ou un rouage qui tourne sur le côté de la presse
+
+3. pose ton lingot sur le dépôt et bonk
 
 
 [cb_plaque_fer]
@@ -184,6 +216,24 @@ sous-titre:
 colle tes voiles dessus et profite de l'énergie gratuite, wallah c'est propre
 
 
+[cb_m_moulin]
+# tâche : Faire tourner un moulin à vent (validée par le succès create:windmill)
+# après : cb_moulin, cb_voile
+# note : ponder « windmill » : au moins 8 blocs de type voile ; succès « A mild Breeze »
+titre: Monter un moulin à vent
+sous-titre:
+
+ton premier vrai montage, on y va étape par étape papich
+
+1. pose le roulement de moulin en hauteur, avec de la place devant
+
+2. mets un bloc devant et accroche au moins 8 voiles autour, avec de la super colle si ça tient pas
+
+3. clic droit sur le roulement et regarde ça tourner. plus t'as de voiles, plus ça va vite
+
+4. reclique dessus quand tu veux l'arrêter et modifier
+
+
 [cb_roue_eau]
 # tâche : obtenir create:water_wheel x1
 # après : cb_arbre
@@ -191,6 +241,20 @@ colle tes voiles dessus et profite de l'énergie gratuite, wallah c'est propre
 titre: La roue à eau
 sous-titre:
 de l'eau qui coule dessus et ça tourne h24 sans jamais râler
+
+
+[cb_m_roue]
+# tâche : Produire de la force avec une roue à eau (validée par le succès create:water_wheel)
+# après : cb_roue_eau
+# note : succès de Create « Harnessed Hydraulics »
+titre: Faire tourner la roue à eau
+sous-titre:
+
+ta première énergie gratuite, wallah profite
+
+pose la roue, fais couler de l'eau contre elle, puis branche un arbre au milieu
+
+si ça tourne pas c'est que ton eau coule pas, skill issue
 
 
 [cb_grande_roue]
@@ -209,6 +273,20 @@ la même mais en gros, plus de force pour tes machines
 titre: Les grands rouages
 sous-titre:
 combine-les avec les petits pour accélérer ta ligne, t'as capté le ratio
+
+
+[cb_m_vitesse]
+# tâche : Relier un grand rouage à un petit (validée par le succès create:shifting_gears)
+# après : cb_grand_rouage
+# note : succès de Create « Shifting Gears »
+titre: Accélérer une ligne
+sous-titre:
+
+la boîte de vitesses du pauvre, mais ça marche trop bien
+
+un grand rouage qui entraîne un petit : ça tourne deux fois plus vite. dans l'autre sens : deux fois plus lent
+
+pose-les en diagonale pour que les dents se touchent
 
 
 [cb_plateau]
@@ -386,6 +464,20 @@ sous-titre:
 pour savoir si ton usine va exploser de stress ou si ça passe trkl
 
 
+[cb_m_stress]
+# tâche : Lire un stressomètre avec les lunettes (validée par le succès create:stressometer)
+# après : cb_mesures
+# note : succès « Stress for Nerds »
+titre: Lire le stress
+sous-titre:
+
+non c'est pas ton état avant les exams
+
+chaque machine consomme du stress (SU). si t'en demandes plus que ce que tes roues et moulins donnent, tout s'arrête d'un coup
+
+mets tes lunettes d'ingénieur, regarde le stressomètre, et rajoute une roue ou un moulin si t'es dans le rouge
+
+
 [cb_boite_outils]
 # tâche : obtenir create:{couleur}_toolbox x1 (Boîte à outils (couleur au choix))
 # après : cb_cle
@@ -424,6 +516,24 @@ sous-titre:
 le fouet électrique au-dessus du bassin, laisse-le cook tes alliages
 
 
+[cb_m_melange]
+# tâche : Mélanger une recette (validée par le succès create:mechanical_mixer)
+# après : cb_melangeur
+# note : succès « Mixing It Up »
+titre: Lancer le mélangeur
+sous-titre:
+
+le cook commence vraiment ici
+
+1. pose le bassin, laisse un bloc de vide, et mets le mélangeur au-dessus
+
+2. fais-le tourner avec un rouage (il aime la vitesse, tourne pas au ralenti)
+
+3. jette tes ingrédients dans le bassin
+
+certaines recettes veulent de la chaleur : un brûleur à blaze sous le bassin, ça ce sera au palier 2
+
+
 [cb_pulpe]
 # tâche : obtenir create:pulp x4
 # après : cb_melangeur
@@ -449,6 +559,22 @@ de la pulpe sous la presse, parfait pour les colis ou une armure de clochard
 titre: Le ventilateur
 sous-titre:
 ça souffle, ça aspire, et avec de l'eau ou de la lave ça traite des stacks entiers
+
+
+[cb_m_ventilo]
+# tâche : Traiter un objet avec le ventilateur (validée par le succès create:fan_processing)
+# après : cb_ventilateur
+# note : succès « Processing by Particle »
+titre: Traiter en masse
+sous-titre:
+
+un ventilo, trois métiers
+
+mets un bloc devant le ventilateur et balance tes objets dans le souffle :
+
+de l'eau = ça lave. du feu = ça fume ta bouffe. de la lave = ça cuit comme un four
+
+un stack entier d'un coup, ton four vanilla peut prendre sa retraite
 
 
 [cb_lavage]
@@ -525,6 +651,20 @@ sous-titre:
 sans pompe tes liquides bougent pas, mets-la dans le bon sens
 
 
+[cb_m_pompe]
+# tâche : Faire tourner une pompe mécanique (validée par le succès create:mechanical_pump_0)
+# après : cb_pompe
+# note : ponder « mechanical_pump » ; succès « Under Pressure »
+titre: Pomper un liquide
+sous-titre:
+
+la plomberie c'est un vrai métier
+
+la pompe se met entre deux tuyaux, et la flèche dessus montre où ça part. clic avec la clé pour l'inverser
+
+elle porte à 16 blocs de tuyau de chaque côté, après faut en remettre une
+
+
 [cb_reservoir]
 # tâche : obtenir create:fluid_tank x4
 # après : cb_pompe
@@ -541,6 +681,26 @@ empile-les pour faire des citernes géantes de lave, d'eau ou de potion
 titre: La machine à vapeur
 sous-titre:
 pose ça sur une chaudière chaude et t'as de la vraie puissance
+
+
+[cb_m_chaudiere]
+# tâche : Produire de la force avec une machine à vapeur (validée par le succès create:steam_engine)
+# après : cb_vapeur
+# note : ponder « steam_engine » : 4 réservoirs au minimum ; plus d'eau, de taille et de chaleur = plus de moteurs à plein régime ; succès « The Powerhouse »
+titre: Monter la chaudière
+sous-titre:
+
+le premier gros multibloc de Create, avec ça ta base change de dimension
+
+1. pose 4 réservoirs à fluide en carré de 2x2, c'est le minimum
+
+2. mets de la chaleur dessous : des feux de camp pour commencer, des brûleurs à blaze plus tard
+
+3. pompe de l'eau dedans sans jamais t'arrêter
+
+4. colle la machine à vapeur contre le réservoir et clic dessus avec un arbre
+
+regarde avec tes lunettes : si une des barres est trop basse, c'est elle qui bloque ta puissance
 
 
 [cb_sifflet]
@@ -639,6 +799,20 @@ arrose tes champs automatiquement, fini la corvée
 titre: Les tapis roulants
 sous-titre:
 tends ça entre deux arbres et tes items voyagent tout seuls
+
+
+[cb_m_tapis]
+# tâche : Relier deux arbres avec un tapis (validée par le succès create:belt)
+# après : cb_tapis
+# note : succès « Kelp Drive »
+titre: Installer un tapis
+sous-titre:
+
+fini de porter tes trucs à la main comme un larbin
+
+pose deux arbres dans le même sens, clic droit sur le premier avec le tapis, puis sur le deuxième
+
+fais tourner un des deux arbres et le tapis avance
 
 
 [cb_depot]
@@ -752,6 +926,25 @@ sous-titre:
 récolte et replante tes champs toute seule pendant que tu chill
 
 
+[cb_m_ferme]
+# tâche : obtenir create:mechanical_harvester x4
+# tâche : case à cocher
+# après : cb_recolteuse
+# note : case à cocher : aucun succès du mod ne correspond exactement à ce montage
+titre: Ta première ferme automatique
+sous-titre:
+
+du blé h24 pendant que tu dors, trkl
+
+1. mets un roulement mécanique au milieu de ton champ, tourné vers le haut
+
+2. fais une barre de blocs collés dessus avec des récolteuses au bout qui frôlent le blé
+
+3. colle un coffre sur la barre : les récoltes tombent dedans toutes seules
+
+4. fais tourner doucement. les récolteuses replantent, t'as plus rien à faire
+
+
 [cb_charrue]
 # tâche : obtenir create:mechanical_plough x1
 # après : cb_recolteuse
@@ -779,6 +972,24 @@ entre eau et lave ça te génère de la cobble ou de l'andésite à l'infini
 titre: Le roulement mécanique
 sous-titre:
 colle une structure dessus et fais tourner ta ferme en rond
+
+
+[cb_m_machine]
+# tâche : Faire marcher une foreuse, une scie ou une récolteuse en mouvement (validée par le succès create:contraption_actors)
+# après : cb_roulement, cb_foreuse
+# note : succès « Moving with Purpose »
+titre: Une machine qui bouge
+sous-titre:
+
+c'est là que Create devient n'importe quoi, dans le bon sens
+
+1. pose un roulement ou un piston mécanique
+
+2. construis ta machine dessus : foreuses, scies ou récolteuses, le tout à la super colle
+
+3. fais tourner et tout part ensemble
+
+oublie pas la colle sinon la moitié reste au sol, mskine
 
 
 [cb_colle]
@@ -877,6 +1088,20 @@ transforme une machine entière en wagonnet et lance-la dans la mine
 titre: Interface de stockage mobile
 sous-titre:
 vide les coffres de ta machine mobile dès qu'elle passe devant
+
+
+[cb_m_interface]
+# tâche : Échanger des objets avec une machine mobile (validée par le succès create:portable_storage_interface)
+# après : cb_interface
+# note : succès « Drive-by Exchange »
+titre: Vider une machine qui bouge
+sous-titre:
+
+ta ferme est pleine mais t'as la flemme de l'arrêter
+
+mets une interface sur la machine et une autre fixe en face, un ou deux blocs d'écart, face à face
+
+quand elles se croisent elles se connectent et le coffre se vide dans ton entonnoir
 
 
 [cb_interface_fluide]

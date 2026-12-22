@@ -125,9 +125,27 @@ sous-titre:
 le socle du canon au palier 3, redstone pour assembler, rotation pour viser et feu
 
 
+[ca_m_canon]
+# tâche : case à cocher
+# après : ca_affut
+# note : note de ca_affut : face au marteau = assembler, face allumée = tirer
+titre: Monter un canon
+sous-titre:
+
+avant de tirer faut que ça ressemble à un canon
+
+1. pose l'affût et construis le canon au-dessus, couché : la culasse derrière, la chambre, puis les fûts
+
+2. redstone sur la face au marteau : le canon s'assemble. coupe le signal et il se démonte
+
+3. de la rotation sur l'affût pour viser en hauteur et sur les côtés
+
+4. redstone sur la face allumée : boum. mets-toi derrière, pas devant
+
+
 [ca_tir]
 # tâche : case à cocher
-# après : ca_affut, ca_boulet
+# après : ca_boulet, ca_m_canon
 # note : Charger (gargousses puis projectile), assembler, viser, tirer. Couper le signal d'assemblage ramène le canon à sa position de départ pour le recharger.
 titre: Le premier tir
 sous-titre:
@@ -163,6 +181,22 @@ sous-titre:
 pose ce couvercle sur un bassin chauffé et tu transformes ta base en fonderie
 
 
+[ca_m_fonderie]
+# tâche : case à cocher
+# après : ca_couvercle
+# note : note de ca_couvercle : lingot = 90 mB, bloc = 810 mB
+titre: Lancer la fonderie
+sous-titre:
+
+fais fondre ton métal, et mets des gants
+
+1. un brûleur à blaze, un bassin dessus, le couvercle sur le bassin
+
+2. jette tes lingots dedans, un lingot donne 90 mB
+
+3. sors le métal liquide par un tuyau vers ton moule
+
+
 [ca_fonte]
 # tâche : obtenir tfmg:cast_iron_ingot x16
 # après : ca_couvercle
@@ -191,9 +225,27 @@ sous-titre:
 passe une bûche à la scie pour choisir le moule, puis clique sur le sable
 
 
+[ca_m_moule]
+# tâche : case à cocher
+# après : ca_moules
+# note : notes de ca_moules et ca_coulee
+titre: Monter le moule
+sous-titre:
+
+comme les pâtés de sable à la plage, mais avec de la fonte à 1200 degrés
+
+1. fais un carré plein de sable de coulée, un étage par morceau de canon
+
+2. clic avec le moule sur le sable pour creuser la forme de l'étage
+
+3. empile les étages avec le fond de canon tout en bas
+
+4. remplis de métal liquide par tuyau, attends que ça durcisse, puis casse le sable
+
+
 [ca_coulee]
 # tâche : obtenir createbigcannons:unbored_cast_iron_cannon_barrel x1
-# après : ca_moules
+# après : ca_m_moule
 # note : Remplir le moule de fonte en fusion par tuyau, puis attendre la solidification (2400 ticks pour la fonte et le bronze, 3600 pour l'acier, davantage pour les grosses pièces). Un comparateur lit le remplissage (15 = terminé). Casser le sable pour récupérer la pièce brute. Le fond de canon sort de coulée déjà fini.
 titre: La coulée
 sous-titre:

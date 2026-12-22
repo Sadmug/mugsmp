@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-380 projects: 358 on both sides, 19 client-only, 3 server-only.
+386 projects: 364 on both sides, 19 client-only, 3 server-only.
 
 ### Client and server
 
@@ -52,6 +52,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Ace's Spell Utils | 1.2.7.5-1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/aces-spell-utils) / [Source](https://github.com/AceTheEldritchKing/Aces_Spell_Utils) |
 | Aether Addon: Treasure Reforging | 1.21.1-1.0.1-neoforge | LicenseRef-Custom | [Modrinth](https://modrinth.com/mod/aether-treasure-reforging) / [Source](https://github.com/The-Aether-Team/Treasure-Reforging) |
 | Aether Villages | 1.0.8 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/aether-villages) |
+| Akashic Tome | 1.21.1-1.8-30 | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/akashic-tome) / [Source](https://github.com/VazkiiMods/AkashicTome) |
 | Almost Unified | 1.21.1-1.5.0+neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/almostunified) / [Source](https://github.com/AlmostReliable/almostunified) |
 | Alshanex's Familiars | 1.21.1_v5.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/alshanexs-familiars) |
 | Alternate Current | neoforge-mc1.21-1.9.0 | MIT | [Modrinth](https://modrinth.com/mod/alternate-current) / [Source](https://github.com/SpaceWalkerRS/alternate-current) |
@@ -270,6 +271,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Armor Trims | 1.5.4.1-1.21.1 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/more-armor-trims) / [Source](https://github.com/masik16u/More-Armor-Trims-Fabric) |
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
+| MugSMP Correctif | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.0.0.jar`, source in `tools/correctif-equipes/`) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
 | My Nether's Delight | 1.10.4.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/my-nethers-delight) / [Source](https://github.com/SoyTutta/MyNethersDelight) |
@@ -281,6 +283,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | NetherPortalFix | 21.1.1+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/netherportalfix) / [Source](https://github.com/TwelveIterations/NetherPortalFix) |
 | No Chat Reports | NeoForge-1.21.1-v2.9.1 | WTFPL | [Modrinth](https://modrinth.com/mod/no-chat-reports) / [Source](https://github.com/Aizistral-Studios/No-Chat-Reports) |
 | Noisium | 2.3.0+mc1.21-1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/noisium) / [Source](https://github.com/Steveplays28/noisium) |
+| Numismatics Treasury | 1.0.2 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/numismatics-treasury-auction-house) |
 | Occultism | 1.21.1-neoforge-1.228.0 | MIT | [Modrinth](https://modrinth.com/mod/occultism) / [Source](https://github.com/klikli-dev/occultism) |
 | Ocean's Delight | 1.0.4 | MIT | [Modrinth](https://modrinth.com/mod/oceans-delight) / [Source](https://github.com/Scouter456/Oceans_Delight) |
 | oωo (owo-lib) | 0.12.15.6-beta.1+1.21 | MIT | [Modrinth](https://modrinth.com/mod/owo-lib) / [Source](https://github.com/glisco03/owo-lib) |
@@ -315,6 +318,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Runes | 1.3.2+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/runes) / [Source](https://github.com/ZsoltMolnarrr/Runes) |
 | Rustic Delight | 1.7.1 | MIT | [Modrinth](https://modrinth.com/mod/rustic-delight) / [Source](https://github.com/PhantomWing/RusticDelight) |
 | Sable | 2.0.7+mc1.21.1 | LicenseRef-PolyForm-Shield-License-1.0.0 | [Modrinth](https://modrinth.com/mod/sable) / [Source](https://github.com/ryanhcode/sable) |
+| Secure Trade | 1.4.0 | MIT | [Modrinth](https://modrinth.com/mod/secure-trade) / [Source](https://github.com/Navielon/SecureTrade) |
 | Separate Sable Render Distance (Create Aeronautics Addon) | 2.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/ssrd) / [Source](https://github.com/RanoldStranold/SSRD/tree/main/src/main/java/net/ranold) |
 | Shield API | 2.2.0-neoforge | MIT | [Modrinth](https://modrinth.com/mod/shield-api) / [Source](https://github.com/FabricExtras/ShieldAPI) |
 | Shulker Box Tooltip | 5.1.9+1.21.1-neoforge | MIT | [Modrinth](https://modrinth.com/mod/shulkerboxtooltip) / [Source](https://github.com/MisterPeModder/ShulkerBoxTooltip) |
@@ -351,6 +355,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Starter Kit | 1.21.1-9.2-fabric+forge+neo | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/starter-kit) / [Source](https://github.com/Serilum/Starter-Kit) |
 | Storage Delight | 26.09.17-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/storage-delight) / [Source](https://github.com/axperty/storagedelight) |
 | Structure Pool API | 1.2.1+1.21.1-neoforge | MIT | [Modrinth](https://modrinth.com/mod/structure-pool-api) / [Source](https://github.com/FabricExtras/StructurePoolAPI) |
+| Structurify - Structure Control | 2.0.43 | CC-BY-NC-ND-4.0 | [Modrinth](https://modrinth.com/mod/structurify) / [Source](https://github.com/Faboslav/structurify) |
 | SuperMartijn642's Config Lib | 1.1.8-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/supermartijn642s-config-lib) / [Source](https://github.com/SuperMartijn642/SuperMartijn642sConfigLib) |
 | SuperMartijn642's Core Lib | 1.1.29.1-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/supermartijn642s-core-lib) / [Source](https://github.com/SuperMartijn642/SuperMartijn642sCoreLib) |
 | Supplementaries | 1.21.1-4.1.8 | LicenseRef-Supplementaries-Team-License | [Modrinth](https://modrinth.com/mod/supplementaries) / [Source](https://github.com/MehVahdJukaar/Supplementaries) |
@@ -403,6 +408,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | YUNG's Bridges | 1.21.1-NeoForge-5.1.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/yungs-bridges) / [Source](https://github.com/YUNG-GANG/YUNGs-Mods) |
 | YUNG's Cave Biomes | 1.21.1-NeoForge-3.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/yungs-cave-biomes) / [Source](https://github.com/YUNG-GANG/YUNGs-Mods) |
 | YUNG's Extras | 1.21.1-NeoForge-5.1.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/yungs-extras) / [Source](https://github.com/YUNG-GANG/YUNGs-Mods) |
+| Yuushya Townscape | 2.2.3 | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/mod/yuushya-townscape) / [Source](https://github.com/XiLaiTL/Yuushya-Townscape/) |
 
 ### Client-only
 

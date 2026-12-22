@@ -22,6 +22,20 @@ sous-titre:
 met les items de ton coffre en colis bien ficelés prêts pour la livraison
 
 
+[cl_m_colis]
+# tâche : Emballer des objets (validée par le succès create:packager)
+# après : cl_emballeur
+# note : succès « Post Production »
+titre: Faire un colis
+sous-titre:
+
+Amazon mais c'est toi l'employé
+
+colle l'emballeur contre un coffre et envoie-lui un signal de redstone : il sort un colis
+
+écris une adresse sur un panneau collé à l'emballeur pour que le colis sache où aller
+
+
 [cl_reemballeur]
 # tâche : obtenir create:repackager x1
 # après : cl_emballeur
@@ -39,6 +53,22 @@ regroupe plusieurs petits paquets en un seul gros colis avant de les envoyer
 titre: Le port-grenouille
 sous-titre:
 une grenouille mécanique qui attrape et pose tes colis sur les convoyeurs à chaîne
+
+
+[cl_m_grenouille]
+# tâche : Attraper un colis avec un port-grenouille (validée par le succès create:frogport)
+# après : cl_grenouille, cl_convoyeur
+# note : succès « Hungry hoppers »
+titre: Livrer par grenouille
+sous-titre:
+
+oui une grenouille gobe tes colis, pose pas de questions
+
+1. tends un convoyeur à chaîne entre deux points et fais-le tourner
+
+2. relie un port-grenouille à la chaîne à chaque bout
+
+3. donne-lui un nom : il attrape seulement les colis à cette adresse
 
 
 [cl_convoyeur]
@@ -98,6 +128,22 @@ sous-titre:
 le comptoir magique pour voir tous tes coffres d'un coup et commander ce que tu veux
 
 
+[cl_m_commande]
+# tâche : Commander à un guichet tenu par une créature (validée par le succès create:stock_ticker)
+# après : cl_guichet
+# note : succès « Order Up! » : une créature doit tenir le guichet
+titre: Passer une commande
+sous-titre:
+
+tu demandes, ta base livre. la dolce vita
+
+1. un lien de stock sur l'emballeur de chaque coffre, tous reliés au même réseau
+
+2. pose le guichet, colle un siège à côté et assois une créature dessus, c'est ton vendeur
+
+3. clic droit sur ton vendeur, choisis tes objets, mets l'adresse et valide
+
+
 [cl_demandeur]
 # tâche : obtenir create:redstone_requester x1
 # après : cl_guichet
@@ -153,6 +199,20 @@ la manette sans fil pour piloter tes liaisons redstone ou tes machines à distan
 titre: Jauge d'usine
 sous-titre:
 le cerveau de ta logistique : il maintient tes stocks et lance les crafts tout seul
+
+
+[cl_m_jauge]
+# tâche : Déclencher une demande avec une jauge d'usine (validée par le succès create:factory_gauge)
+# après : cl_jauge_usine
+# note : succès « High Logistics »
+titre: Un stock qui se remplit seul
+sous-titre:
+
+ta base voit qu'il manque du fer et elle en recommande, elle est plus responsable que toi
+
+pose la jauge sur un emballeur, choisis l'objet et la quantité que tu veux toujours avoir
+
+relie-la à d'autres jauges pour qu'elle sache avec quoi en refaire
 
 
 [cl_emballeur_mobile]

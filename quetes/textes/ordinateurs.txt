@@ -42,6 +42,23 @@ sous-titre:
 colle plusieurs écrans ensemble pour faire un écran géant dans ton salon
 
 
+[or_m_mur]
+# tâche : obtenir computercraft:monitor_normal x6
+# tâche : case à cocher
+# après : or_ecran
+# note : programme « monitor » fourni avec CC: Tweaked ; premier mot = côté, second = programme
+titre: Un grand écran
+sous-titre:
+
+la télé du salon
+
+1. pose tes écrans collés en rectangle, tous dans le même sens : ils fusionnent
+
+2. colle l'ordinateur contre l'écran, ou relie-les au modem
+
+3. tape « monitor right hello » si l'écran est à droite, et ton programme s'affiche dessus
+
+
 [or_haut_parleur]
 # tâche : obtenir computercraft:speaker x1
 # après : or_ecran
@@ -161,6 +178,24 @@ un pc avec un coffre qui bouge et casse des blocs, oublie pas son charbon
 titre: Tortue minière
 sous-titre:
 colle une pioche en diamant sur ta tortue, oui elle consomme la pioche pour de vrai
+
+
+[or_m_creuser]
+# tâche : case à cocher
+# après : or_miniere
+# note : programmes « refuel » et « excavate » fournis avec CC: Tweaked
+titre: Faire creuser la tortue
+sous-titre:
+
+ton petit larbin de minage, il dit jamais non
+
+1. mets du charbon dans la tortue et tape « refuel all »
+
+2. pose un coffre juste derrière elle
+
+3. tape « excavate 5 » : elle creuse un trou de 5x5 jusqu'à la bedrock et vide tout dans le coffre
+
+lance pas ça sous ta maison
 
 
 [or_outils]

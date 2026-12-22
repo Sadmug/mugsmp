@@ -631,6 +631,58 @@
    "note": "Un déployeur pose un arbre sur un carter de réacteur. On y branche un arbre pour récupérer la rotation produite ; plusieurs sorties se partagent l'énergie. Entrées, sortie et alarme remplacent n'importe quel carter du réacteur sauf sur une arête."
   },
   {
+   "cle": "nu_m_chantier",
+   "repere": "Le chantier du réacteur",
+   "icone": "createnuclear:reactor_frame",
+   "x": 24.5,
+   "y": 5,
+   "apres": [
+    "nu_sortie",
+    "nu_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createnuclear:reactor_casing",
+     106
+    ],
+    [
+     "item",
+     "createnuclear:reactor_cooler",
+     40
+    ],
+    [
+     "item",
+     "createnuclear:reactor_frame",
+     19
+    ],
+    [
+     "item",
+     "createnuclear:reactor_core",
+     5
+    ],
+    [
+     "item",
+     "createnuclear:reactor_rod_input",
+     2
+    ],
+    [
+     "item",
+     "createnuclear:reactor_fluid_input",
+     1
+    ],
+    [
+     "item",
+     "createnuclear:reactor_output",
+     1
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "compté dans le plan du ponder « reactor_t1 » : 110 carters, 40 refroidisseurs, 19 cadres, 5 cœurs, 1 contrôleur ; entrées, sortie et alarme remplacent un carter hors des arêtes"
+  },
+  {
    "cle": "nu_alarme",
    "repere": "Alarme de réacteur",
    "icone": "createnuclear:reactor_alarm",
@@ -698,17 +750,79 @@
    "x": 27.5,
    "y": 2.5,
    "apres": [
-    "nu_controleur"
+    "nu_m_chantier"
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "createnuclear:t1",
+     "Construire un réacteur de niveau 1"
     ]
    ],
    "xp": 500,
    "forme": "hexagon",
    "taille": 2,
    "note": "Le réacteur de niveau 1 se monte en 7 étages, montrés un par un dans le Ponder du contrôleur (niveaux 2 et 3 : 9 et 11 étages). Pour démarrer : liquide de refroidissement, barres conformes au plan, puis clic droit sur le contrôleur avec le plan en main. Sans refroidissement il explose."
+  },
+  {
+   "cle": "nu_m_t2",
+   "repere": "Réacteur niveau 2",
+   "icone": "createnuclear:reactor_cooler",
+   "x": 30,
+   "y": 2.5,
+   "apres": [
+    "nu_reacteur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "createnuclear:t2",
+     "Construire un réacteur de niveau 2"
+    ]
+   ],
+   "xp": 300,
+   "facultative": true,
+   "note": "compté dans le plan du ponder « reactor_t2 »"
+  },
+  {
+   "cle": "nu_m_t3",
+   "repere": "Réacteur niveau 3",
+   "icone": "createnuclear:reactor_core",
+   "x": 32,
+   "y": 2.5,
+   "apres": [
+    "nu_m_t2"
+   ],
+   "taches": [
+    [
+     "succes",
+     "createnuclear:t3",
+     "Construire un réacteur de niveau 3"
+    ]
+   ],
+   "xp": 500,
+   "facultative": true,
+   "note": "compté dans le plan du ponder « reactor_t3 »"
+  },
+  {
+   "cle": "nu_m_alarme",
+   "repere": "Tester l'alarme",
+   "icone": "createnuclear:reactor_alarm",
+   "x": 27.5,
+   "y": 0.5,
+   "apres": [
+    "nu_reacteur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "createnuclear:silence_the_core",
+     "Entendre sonner l'alarme"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "succès « It Makes So Much Noise! »"
   }
  ],
  "rappels": [

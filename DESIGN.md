@@ -24,7 +24,7 @@ Document de travail. Il fixe ce qu'on a décidé et ce qui reste à trancher. Le
 | Tech | Create et une quarantaine d'addons (The Factory Must Grow, Diesel Generators, New Age, Aeronautics, Big Cannons, Nuclear, Stuff 'N Additions) |
 | Magie | Iron's Spells 'n Spellbooks, Occultism, Malum, Nature's Aura, Psi |
 | Forgeron | Silent Gear, Silent's Gems, Modular Golems |
-| Artisan | Farmer's Delight et ses addons, Let's Do Vinery et Meadow, Brewin' And Chewin', Tide, Farming for Blockheads, Supplementaries, Chipped, Macaw's, Create: Numismatics pour le commerce |
+| Artisan | Farmer's Delight et ses addons, Let's Do Vinery et Meadow, Brewin' And Chewin', Tide, Farming for Blockheads, Supplementaries, Chipped, Macaw's, Create: Numismatics et Numismatics Treasury pour le commerce |
 | Exploration | Neuf dimensions : Twilight Forest, Aether, BetterEnd, BetterNether, Undergarden, Deeper and Darker, Eternal Starlight, Bumblezone, poches de Dimensional Doors |
 
 Mods secrets : Mahou Tsukai, Dimensional Doors, Goety. Le détail des ajouts et des refus est dans [AJOUTS.md](AJOUTS.md).
@@ -55,8 +55,6 @@ Les freins au rush, l'accès aux mods secrets et les règles de serveur sont dan
 
 1. Valider ou changer les clés de chaque palier.
 2. Statut de Occultism, Malum, Psi et The Undergarden (secret ou ouvert).
-3. Règles de serveur : mort (GraveStone est installé), PvP, taille des claims.
-4. Bordure du monde progressive : oui ou non.
 6. Remplaçants manquants : style du chat, journal anti-grief, s'asseoir, From The Fog (datapack serveur).
 
 ## Reste à faire
@@ -67,9 +65,9 @@ Les freins au rush, l'accès aux mods secrets et les règles de serveur sont dan
 4. Verrouillage des recettes par palier (KubeJS) et masquage des mods secrets.
 5. Butin des structures par palier (LootJS) et taux d'apparition des créatures (In Control!).
 6. Livre de quêtes (FTB Quests), conçu ici : un chapitre par mod, regroupés par voie, en français. Structure écrite (`quetes/structure/`), textes à rédiger (`quetes/textes/`), à relire en jeu.
-7. Arbres de compétences (Pufferfish's Skills, Skill Tree de la RPG Series).
+7. Arbres de compétences : écrits (`tools/build_skills.py`), à équilibrer en jeu.
 8. Interface : placement des éléments à l'écran, carte de FTB Chunks désactivée au profit de Xaero, touches par défaut (Default Options).
-9. Textes en français : astuces de Tips, kit de départ, messages du serveur.
+9. Textes en français : astuces, kit de départ et message de bienvenue écrits, à relire.
 10. Monde pré-généré avec Chunky, puis un week-end d'essai à quelques joueurs.
 
 Pas de menu principal personnalisé.

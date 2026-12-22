@@ -93,6 +93,9 @@ COULEURS = ("white", "orange", "magenta", "light_blue", "yellow", "lime", "pink"
 
 def variantes(motif, connus):
     """Objets réels couverts par un motif contenant {bois} ou {couleur}."""
+    if motif.startswith("minecraft:{bois}"):  # ids.json ne contient pas les objets du jeu de base
+        return [motif.replace("{bois}", b) for b in ("oak", "spruce", "birch", "jungle", "acacia", "dark_oak",
+                                                     "mangrove", "cherry", "bamboo", "crimson", "warped")]
     if "{couleur}" in motif:
         return [i for i in (motif.replace("{couleur}", c) for c in COULEURS) if i in connus["items"]]
     bois = {i.split(":")[1][:-7] for i in connus["items"] if i.endswith("_planks")}
@@ -127,6 +130,13 @@ def tache(cle, numero, t, connus, erreurs):
         base.update({"type": "kill", "entity": t[1], "value": (int(t[2]) if len(t) > 2 else 1, "L")})
     elif genre == "dim":
         base.update({"type": "dimension", "dimension": t[1]})
+    elif genre == "succes":
+        # Remplie toute seule quand le joueur a obtenu ce succès (progrès) d'un mod.
+        if t[1] not in connus["succes"]:
+            erreurs.append("%s : succès inconnu %s" % (cle, t[1]))
+        if len(t) < 3 or not t[2]:
+            erreurs.append("%s : la tâche « succes » %s n'a pas de libellé" % (cle, t[1]))
+        base.update({"type": "advancement", "advancement": t[1], "criterion": ""})
     elif genre == "check":
         base.update({"type": "checkmark"})
     elif genre == "palier":
@@ -134,6 +144,26 @@ def tache(cle, numero, t, connus, erreurs):
     else:
         erreurs.append("%s : tâche de genre inconnu %s" % (cle, genre))
     return base
+
+
+# Pièces de Create Numismatics, de la plus grosse à la plus petite, en dinars.
+PIECES = (("crown", 512), ("cog", 64), ("sprocket", 16), ("bevel", 8), ("spur", 1))
+# Dinars donnés par point d'expérience de la quête.
+# 1 dinar en jeu = 1 dinar algérien : tout le livre vaut environ trois SNMG.
+DINARS_PAR_XP = 0.5
+
+
+def pieces(cle, quete):
+    """Récompense en argent. Les quêtes à simple case à cocher n'en donnent pas."""
+    if all(t[0] in ("check", "palier") for t in quete["taches"]):
+        return []
+    reste, sortie = round(quete["xp"] * DINARS_PAR_XP), []
+    for nom, valeur in PIECES:
+        nombre, reste = divmod(reste, valeur)
+        if nombre:
+            sortie.append({"id": ident("%s/piece/%s" % (cle, nom)), "type": "item", "count": nombre,
+                           "item": {"id": "numismatics:" + nom, "count": 1}})
+    return sortie
 
 
 def decrire(t):
@@ -145,6 +175,8 @@ def decrire(t):
         return "vaincre %s x%d" % (t[1], t[2] if len(t) > 2 else 1)
     if t[0] == "dim":
         return "entrer dans " + t[1]
+    if t[0] == "succes":
+        return "%s (validée par le succès %s)" % (t[2], t[1])
     if t[0] == "palier":
         return "remplie par le serveur à l'ouverture du palier"
     return "case à cocher"
@@ -335,7 +367,7 @@ def main():
     groupes, chapitres = charger()
     with open(IDS, encoding="utf-8") as f:
         brut = json.load(f)
-    connus = {"items": set(brut["items"]), "ents": set(brut["ents"])}
+    connus = {"items": set(brut["items"]), "ents": set(brut["ents"]), "succes": set(brut["succes"])}
     erreurs = verifier(chapitres, groupes, connus)
     if "--verifier" in sys.argv:
         cible = sys.argv[sys.argv.index("--verifier") + 1:]
@@ -410,9 +442,11 @@ def main():
             for i, t in enumerate(quete["taches"]):
                 if t[0] == "palier":
                     langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = "Ouverture du palier par le serveur"
+                elif t[0] == "succes":
+                    langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = t[2]
                 elif t[0] == "choix":
                     langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = ("%d x " % t[2] if t[2] > 1 else "") + t[3]
-            entree["rewards"] = [{"id": ident(cle + "/xp"), "type": "xp", "xp": int(quete["xp"])}]
+            entree["rewards"] = [{"id": ident(cle + "/xp"), "type": "xp", "xp": int(quete["xp"])}] + pieces(cle, quete)
             liste.append(entree)
             total += 1
         liens = []

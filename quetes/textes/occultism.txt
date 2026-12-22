@@ -253,9 +253,29 @@ sous-titre:
 utilise le dico pour projeter le plan au sol et trace vingt-quatre glyphes blancs
 
 
-[oc_broyeur]
+[oc_m_rituel]
 # tâche : case à cocher
-# après : oc_pentacle, oc_livre_lie, oc_argent
+# après : oc_pentacle
+# note : notes de oc_pentacle et oc_bol_dore
+titre: Comment lancer un rituel
+sous-titre:
+
+lis ça une fois et t'es bon pour tous les rituels du mod
+
+1. trace le pentacle demandé, bol doré au milieu et bougies aux bons endroits
+
+2. mets les ingrédients dans les bols normaux autour, un par bol
+
+3. clic sur le bol doré avec le livre lié
+
+4. si le rituel veut un sacrifice, tue la bête à côté du bol. désolé pour elle
+
+si rien se passe, ton pentacle est faux : reprojette le plan avec le dico et compare
+
+
+[oc_broyeur]
+# tâche : Invoquer un Foliot broyeur (validée par le succès occultism:occultism/summon_foliot_crusher)
+# après : oc_livre_lie, oc_argent, oc_m_rituel
 # note : rituel au Cercle d'Aviar, livre de Foliot lié ; dans les bols : lingot de fer, d'or, de cuivre, d'argent ; l'esprit broie ce qu'on lui jette (minerai = 2 poudres) et finit par disparaître
 titre: Foliot broyeur
 sous-titre:
@@ -303,7 +323,7 @@ parfait si t'as la flemme d'abattre tes arbres toi-même, il coupe tout dans sa 
 
 
 [oc_fondeur]
-# tâche : case à cocher
+# tâche : Invoquer un Foliot fondeur (validée par le succès occultism:occultism/summon_foliot_smelter)
 # après : oc_pentacle, oc_livre_lie
 # facultative
 # note : Cercle d'Aviar ; bols : charbon, four, feu de camp ; l'esprit cuit ce qu'on lui jette
@@ -379,7 +399,7 @@ sacrifie un zombie pour te faire un petit pote qui aspire le loot au sol
 
 
 [oc_perroquet]
-# tâche : case à cocher
+# tâche : Invoquer un perroquet (validée par le succès occultism:occultism/familiar_parrot)
 # après : oc_possession
 # facultative
 # note : rituel au Leurre de Hedyrin ; bols : plume, teintures verte, jaune, rouge, bleue, fil ; sacrifier un poulet
@@ -518,7 +538,7 @@ gros pentacle vert avec quatre cranes de squelette pour faire descendre un djinn
 
 
 [oc_broyeur_djinni]
-# tâche : case à cocher
+# tâche : Invoquer un Djinni broyeur (validée par le succès occultism:occultism/summon_djinni_crusher)
 # après : oc_djinni
 # facultative
 # note : Appel d'Ophyx, livre de Djinni lié ; bols : poudres de fer, d'or, de cuivre, d'argent ; plus rapide et plus rentable que le Foliot, et sait broyer la glace
@@ -610,6 +630,24 @@ sous-titre:
 débloqué au palier 4, pose une lampe de mineur dedans et les minerais pleuvent
 
 
+[oc_m_mine]
+# tâche : case à cocher
+# après : oc_puits
+# note : note de oc_puits : les minerais sortent par le bas
+titre: Lancer la mine
+sous-titre:
+
+un démon mine à ta place dans une autre dimension, normal
+
+1. pose le puits de mine
+
+2. mets un mineur dedans
+
+3. un entonnoir et un coffre dessous, et ça tombe tout seul
+
+le mineur s'use à force, faut en refaire un de temps en temps
+
+
 [oc_mineur_djinni]
 # tâche : obtenir occultism:miner_djinni_ores x1
 # après : oc_puits
@@ -645,6 +683,22 @@ trois blocs de quartz et une ender pearl au rituel pour le coeur du stockage
 titre: Actionneur de stockage dimensionnel
 sous-titre:
 ton coffre quantique infini du palier 4, et si tu le casses il garde tout
+
+
+[oc_m_stockage]
+# tâche : case à cocher
+# après : oc_stockage
+# note : note de oc_stockage : 128 types et 256 000 objets de base
+titre: Un stockage infini ou presque
+sous-titre:
+
+tous tes coffres dans un seul bloc, zak va enfin ranger
+
+1. pose l'actionneur et range tout dedans, avec une barre de recherche en prime
+
+2. pose des stabilisateurs autour, tournés vers lui, pour avoir plus de place
+
+3. un trou de ver lié te donne le même stockage ailleurs dans la base
 
 
 [oc_stabilisateur]

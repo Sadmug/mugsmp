@@ -50,7 +50,8 @@ tape le nom du biome et suis la flèche, fini de tourner en rond
 [ex_explorateur]
 # tâche : obtenir explorerscompass:explorerscompass x1
 # après : ex_boussole
-# note : recette explorerscompass:explorers_compass : boussole au centre, 4 toiles d'araignée aux coins, 4 pierres taillées craquelées sur les côtés ; sert à chercher une structure
+# facultative
+# note : recette du serveur : 4 blocs de diamant aux coins, 4 blocs d'émeraude sur les côtés, boussole de récupération au centre (8 éclats d'écho des cités antiques) ; sert à chercher une structure
 titre: Explorer's Compass
 sous-titre:
 le gps des donjons, trouve n'importe quelle structure en deux clics
@@ -85,7 +86,7 @@ descends sous terre voir les grottes gelées ou sableuses de yung
 
 [ex_village]
 # tâche : case à cocher
-# après : ex_explorateur
+# après : ex_boussole
 # note : Towns and Towers (t_and_t) ajoute des villages et des avant-postes par biome (village_swamp, village_jungle, village_ocean…) ; Tidal Towns ajoute tidal-towns:village_ocean
 titre: Trouver un village
 sous-titre:
@@ -113,7 +114,7 @@ un village de petites grenouilles trop mignonnes, interdiction de les haggar
 
 [ex_avant_poste]
 # tâche : vaincre minecraft:pillager x5
-# après : ex_explorateur
+# après : ex_boussole
 # note : les pillards lâchent aussi illagerinvasion:platinum_chunk (table de butin entities/inject/pillager)
 titre: Un avant-poste de pillards
 sous-titre:
@@ -141,7 +142,7 @@ la forteresse des pillards, le ravageur lâche même sa corne si t'assures
 
 [ex_donjon]
 # tâche : case à cocher
-# après : ex_explorateur
+# après : ex_boussole
 # note : YUNG's Better Dungeons remplace les donjons vanilla
 titre: Un donjon de YUNG
 sous-titre:
@@ -177,7 +178,7 @@ des châteaux et bateaux géants partout, vérifie ton stuff avant d'entrer
 
 [ex_dnt]
 # tâche : case à cocher
-# après : ex_explorateur
+# après : ex_boussole
 # note : structures de surface : firewatch_tower, illager_hideout, illager_manor, undead_crypt, creeping_crypt, lone_citadel, stray_fort, toxic_lair, witch_villa, ruin_town, badlands_miner_outpost, hamlet
 titre: Dungeons and Taverns
 sous-titre:
@@ -223,7 +224,7 @@ la liche de graveyard dans sa prison, à pas confondre avec le night lich
 
 [ex_lm_mousse]
 # tâche : vaincre legendary_monsters:overgrown_colossus x1
-# après : ex_explorateur
+# après : ex_boussole
 # note : structure mossy_temple (jungle, jungle clairsemée) ; lâche legendary_monsters:nature_crystal
 titre: L'Overgrown Colossus
 sous-titre:

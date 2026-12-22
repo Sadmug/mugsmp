@@ -138,7 +138,7 @@
   },
   {
    "cle": "b_terrain",
-   "repere": "Protéger son terrain",
+   "repere": "Revendiquer son terrain",
    "x": 7.5,
    "y": -1,
    "apres": [
@@ -253,7 +253,57 @@
     ]
    ],
    "xp": 30,
-   "icone": "explorerscompass:explorerscompass"
+   "icone": "explorerscompass:explorerscompass",
+   "note": "recette du serveur : 4 blocs de diamant aux coins, 4 blocs d'émeraude sur les côtés, boussole de récupération au centre (8 éclats d'écho des cités antiques) ; sert à chercher une structure",
+   "facultative": true
+  },
+  {
+   "cle": "b_competences",
+   "repere": "Tes compétences",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "b_voies"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:experience_bottle"
+  },
+  {
+   "cle": "b_touches",
+   "repere": "Les touches du pack",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "b_voies"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:lever"
+  },
+  {
+   "cle": "b_commandes",
+   "repere": "Les commandes utiles",
+   "x": -2.5,
+   "y": 2.5,
+   "apres": [
+    "b_voies"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:command_block"
   }
  ],
  "rappels": []

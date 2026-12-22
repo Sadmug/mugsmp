@@ -1,0 +1,40 @@
+{
+ "level_limit": 15,
+ "experience_per_level": {
+  "type": "expression",
+  "data": {
+   "expression": "100 + 60 * level ^ 1.6"
+  }
+ },
+ "sources": [
+  {
+   "type": "puffish_skills:deal_damage",
+   "data": {
+    "variables": {
+     "degats": {
+      "operations": [
+       {
+        "type": "get_dealt_damage"
+       }
+      ]
+     },
+     "magie": {
+      "operations": [
+       {
+        "type": "get_damage_source"
+       },
+       {
+        "type": "is_magic"
+       }
+      ]
+     }
+    },
+    "experience": "min(degats, 60) * magie * 0.25",
+    "anti_farming_per_entity": {
+     "limit_per_entity": 200,
+     "reset_after_seconds": 300
+    }
+   }
+  }
+ ]
+}

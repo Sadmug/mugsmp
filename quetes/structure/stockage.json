@@ -1140,6 +1140,23 @@
    "taille": 1.5
   },
   {
+   "cle": "st_m_reseau",
+   "repere": "Monter ta salle de stockage",
+   "icone": "sophisticatedstorage:controller",
+   "x": 4,
+   "y": 7,
+   "apres": [
+    "st_controleur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "note de st_controleur : relie tous les stockages qui le touchent"
+  },
+  {
    "cle": "st_connecteur",
    "repere": "Connecteur de stockage",
    "icone": "sophisticatedstorage:oak_storage_connector",

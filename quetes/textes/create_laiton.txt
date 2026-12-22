@@ -66,6 +66,24 @@ sous-titre:
 neuf d'un coup pour monter ta grille et crafter des trucs de zinzins
 
 
+[cl_m_fabric]
+# tâche : Faire marcher des fabricateurs mécaniques (validée par le succès create:mechanical_crafter)
+# après : cl_fabricateur
+# note : ponder « mechanical_crafter » ; succès « Automated Assembly »
+titre: Monter les fabricateurs
+sous-titre:
+
+l'établi, mais version usine
+
+1. pose tes fabricateurs collés les uns aux autres, en mur, dans la forme de la recette
+
+2. avec la clé, tourne les flèches pour qu'elles mènent toutes vers une seule sortie
+
+3. fais tourner et mets un objet dans chaque case (clic droit devant)
+
+JEI te montre les recettes. si t'as des cases vides, envoie un signal de redstone pour forcer
+
+
 [cl_roues]
 # tâche : obtenir create:crushing_wheel x2
 # après : cl_fabricateur
@@ -73,6 +91,24 @@ neuf d'un coup pour monter ta grille et crafter des trucs de zinzins
 titre: Les roues de broyage
 sous-titre:
 craft en 5x5, passe tes minerais entre les deux roues mais y mets pas la main
+
+
+[cl_m_broyage]
+# tâche : Faire tourner une paire de roues de broyage (validée par le succès create:crushing_wheel)
+# après : cl_roues
+# note : succès « Wheels of Destruction »
+titre: Monter les roues de broyage
+sous-titre:
+
+double tes minerais et arrête de miner comme un galérien
+
+1. pose les deux roues avec un bloc de vide entre elles
+
+2. fais-les tourner l'une vers l'autre. si ça recrache vers le haut, inverse un des deux côtés
+
+3. balance tes minerais par le dessus, et récupère en dessous avec un tapis ou un coffre
+
+tombe pas dedans, elles font pas la différence entre toi et du fer brut
 
 
 [cl_broyes]
@@ -139,6 +175,20 @@ sous-titre:
 un bras robot qui clique et assemble à ta place, fini la main d'oeuvre
 
 
+[cl_m_deploy]
+# tâche : Faire tourner un déployeur (validée par le succès create:deployer)
+# après : cl_deployeur
+# note : succès « Artificial Intelligence »
+titre: Faire bosser le déployeur
+sous-titre:
+
+c'est toi mais en mieux : il fait clic droit et il se plaint pas
+
+donne-lui un objet en main, fais-le tourner, et il l'utilise sur le bloc ou le dépôt devant lui
+
+c'est lui qui colle les plaques dans les assemblages séquencés
+
+
 [cl_mecanisme]
 # tâche : obtenir create:precision_mechanism x2
 # après : cl_deployeur, cb_plaque_or
@@ -146,6 +196,24 @@ un bras robot qui clique et assemble à ta place, fini la main d'oeuvre
 titre: Le mécanisme de précision
 sous-titre:
 cinq tours de déployeur sur une plaque d'or, prie pour pas que ça foire
+
+
+[cl_m_ligne]
+# tâche : obtenir create:precision_mechanism x8
+# après : cl_mecanisme
+# note : assemblage séquencé de Create : 5 tours, avec une chance d'échec
+titre: Une ligne de mécanismes
+sous-titre:
+
+un à la main ça va, huit t'as intérêt à automatiser
+
+1. plaque d'or sur un tapis ou un dépôt
+
+2. trois déployeurs à la suite : petit rouage, grand rouage, pépite de fer
+
+3. fais repasser la pièce en boucle, cinq tours en tout
+
+des fois ça rate et tu récupères de la ferraille, c'est normal, c'est pas toi
 
 
 [cl_bras]
@@ -157,6 +225,24 @@ sous-titre:
 le bras articulé qui range et déplace tes items avec la précision d'un chirurgien
 
 
+[cl_m_bras]
+# tâche : Voir le bras déplacer un objet (validée par le succès create:mechanical_arm)
+# après : cl_bras
+# note : ponder « mechanical_arm » ; succès « Busy Hands »
+titre: Programmer le bras
+sous-titre:
+
+le bras droit que t'as jamais eu
+
+faut lui dire quoi faire AVANT de le poser :
+
+1. bras en main, clic droit sur un dépôt ou un coffre = là où il prend (bleu)
+
+2. reclic dessus = là où il pose (jaune)
+
+3. pose le bras et fais-le tourner
+
+
 [cl_controleur]
 # tâche : obtenir create:rotation_speed_controller x1
 # après : cl_mecanisme, cl_carter_laiton
@@ -164,6 +250,20 @@ le bras articulé qui range et déplace tes items avec la précision d'un chirur
 titre: Contrôleur de vitesse
 sous-titre:
 règle tes rpm au chiffre près sans empiler douze rouages comme un sauvage
+
+
+[cl_m_regul]
+# tâche : Régler une ligne avec un contrôleur de vitesse (validée par le succès create:speed_controller)
+# après : cl_controleur
+# note : succès « Engineers hate this simple trick! »
+titre: Régler la vitesse
+sous-titre:
+
+fini les calculs de rouages, tu choisis ton chiffre et basta
+
+pose un grand rouage juste au-dessus du contrôleur et règle la vitesse sur le côté
+
+attention, plus vite = plus de stress. cours pas à 256 rpm avec une seule roue à eau
 
 
 [cl_boite_laiton]
@@ -422,6 +522,25 @@ sous-titre:
 l'entonnoir de pro qui filtre et sort des stacks entiers d'un coup
 
 
+[cl_m_tri]
+# tâche : obtenir create:brass_funnel x4
+# tâche : case à cocher
+# après : cl_entonnoir_laiton
+# note : l'entonnoir en andésite n'a pas de filtre, celui en laiton si
+titre: Un tri automatique
+sous-titre:
+
+parce que ton coffre « divers » c'est une honte
+
+1. un long tapis qui passe devant tous tes coffres
+
+2. un entonnoir en laiton entre le tapis et chaque coffre
+
+3. mets l'objet voulu dans le petit carré de filtre de chaque entonnoir
+
+4. un dernier entonnoir sans filtre au bout, pour tout le reste
+
+
 [cl_tunnel_laiton]
 # tâche : obtenir create:brass_tunnel x2
 # après : cl_entonnoir_laiton
@@ -571,6 +690,23 @@ broie de la netherrack en poudre pour préparer la pâtisserie préférée de te
 titre: Gâteau de blaze
 sous-titre:
 donne ce gâteau à ton brûleur pour passer en surchauffe bleue et cook les gros crafts
+
+
+[cl_m_chaudiere]
+# tâche : Pousser une chaudière au niveau maximum (validée par le succès create:steam_engine_maxed)
+# après : cl_gateau_blaze, cb_m_chaudiere
+# facultative
+# note : succès « Full Steam » : chaudière au niveau maximal
+titre: La chaudière à fond
+sous-titre:
+
+là tu passes de bricoleur à patron d'EDF
+
+agrandis ta chaudière, mets des brûleurs à blaze partout dessous et nourris-les au gâteau de blaze
+
+surveille les trois barres aux lunettes (taille, eau, chaleur) et monte les trois ensemble
+
+un bras mécanique peut donner les gâteaux à ta place
 
 
 [cl_meule_xp]

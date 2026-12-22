@@ -200,6 +200,25 @@
    "taille": 1.5
   },
   {
+   "cle": "fo_m_forage",
+   "repere": "Lancer un forage",
+   "icone": "createoreexcavation:drilling_machine",
+   "x": 10.75,
+   "y": -2,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « drilling » de Create Ore Excavation ; note de fo_machine"
+  },
+  {
    "cle": "fo_extracteur",
    "repere": "L'extracteur de fluides",
    "icone": "createoreexcavation:extractor",

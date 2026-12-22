@@ -337,7 +337,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "create:train",
+     "Assembler un train"
     ]
    ],
    "xp": 150,
@@ -375,7 +377,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "create:conductor",
+     "Donner un horaire à un conducteur"
     ]
    ],
    "xp": 40,
@@ -481,6 +485,25 @@
    ],
    "xp": 40,
    "note": "tableau : alliage, tube électronique, alliage en ligne ; liaison d'affichage : émetteur sur carter en laiton"
+  },
+  {
+   "cle": "tr_m_tableau",
+   "repere": "Afficher les départs",
+   "icone": "create:display_board",
+   "x": 26,
+   "y": 2,
+   "apres": [
+    "tr_tableau"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:display_board_0",
+     "Afficher l'arrivée d'un train"
+    ]
+   ],
+   "xp": 35,
+   "note": "succès « Dynamic Timetables »"
   },
   {
    "cle": "tr_interface",
@@ -939,6 +962,25 @@
    "note": "bec verseur : plaque de fer + 500 mB de miel ; deux clics délimitent la zone collée ; ne colle que les machines physiques, la super glu fonctionne aussi"
   },
   {
+   "cle": "tr_m_colle",
+   "repere": "Coller un châssis",
+   "icone": "simulated:honey_glue",
+   "x": -5.5,
+   "y": 4.5,
+   "apres": [
+    "tr_miel"
+   ],
+   "taches": [
+    [
+     "succes",
+     "simulated:not_gonna_sugarcoat_it",
+     "Relier des blocs à la colle au miel"
+    ]
+   ],
+   "xp": 20,
+   "note": "succès « Not Gonna Sugarcoat It »"
+  },
+  {
    "cle": "tr_ressort",
    "repere": "Ressorts",
    "icone": "simulated:spring",
@@ -1065,6 +1107,25 @@
    "note": "plaque de fer, bloc moteur, haut fourneau en colonne ; brûle du combustible pour fournir de la rotation, sens réglable ; la recette donne le moteur rouge",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "tr_m_moteur",
+   "repere": "Démarrer le moteur",
+   "icone": "create:blaze_burner",
+   "x": -4,
+   "y": 8,
+   "apres": [
+    "tr_moteur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "simulated:steamless_engine",
+     "Faire tourner un moteur portable"
+    ]
+   ],
+   "xp": 25,
+   "note": "succès « Steamless Engine »"
   },
   {
    "cle": "tr_volant",
@@ -1209,6 +1270,25 @@
    ],
    "xp": 40,
    "note": "dalle de bois, bloc de fer industriel, roue dentée en colonne ; assemble ce qui est collé devant lui quand sa roue est entraînée ; la rotation d'un arbre le traverse"
+  },
+  {
+   "cle": "tr_m_pivot",
+   "repere": "Une pièce qui tourne",
+   "icone": "simulated:swivel_bearing",
+   "x": 0,
+   "y": 12,
+   "apres": [
+    "tr_pivot"
+   ],
+   "taches": [
+    [
+     "succes",
+     "simulated:you_spin_me_right_round",
+     "Assembler une machine sur un palier pivotant"
+    ]
+   ],
+   "xp": 30,
+   "note": "succès « You Spin Me Right Round »"
   },
   {
    "cle": "tr_treuil",

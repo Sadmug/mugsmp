@@ -49,6 +49,18 @@ sous-titre:
 un cahier de brouillon en cuivre a mettre dans ton slot curios, c'est deja ça
 
 
+[is_m_livre]
+# tâche : Équiper un grimoire (validée par le succès irons_spellbooks:irons_spellbooks/spell_book_equip)
+# après : is_cuivre
+# note : succès « Magery » ; emplacement Curios « spellbook »
+titre: Équiper ton grimoire
+sous-titre:
+
+un mage avec son livre dans le sac c'est juste un mec avec un livre
+
+ouvre ton inventaire, va dans les emplacements d'accessoires et mets ton grimoire dans celui des livres
+
+
 [is_parchemin]
 # tâche : obtenir irons_spellbooks:scroll x1
 # après : is_cuivre
@@ -58,6 +70,24 @@ sous-titre:
 soit tu le claques en one-shot soit tu l'inscris dans ton grimoire pour le spam
 
 
+[is_m_sort]
+# tâche : case à cocher
+# après : is_parchemin, is_table
+# note : note de is_parchemin
+titre: Inscrire et lancer un sort
+sous-titre:
+
+abracadabra
+
+1. ouvre la table d'inscription, mets ton grimoire et ton parchemin
+
+2. choisis un emplacement vide et inscris : le parchemin disparaît, le sort reste
+
+3. équipe le grimoire et lance avec la touche de sort (regarde dans tes contrôles)
+
+chaque sort coûte du mana, si la barre est vide faut attendre
+
+
 [is_forge]
 # tâche : obtenir irons_spellbooks:scroll_forge x1
 # après : is_parchemin
@@ -65,6 +95,24 @@ soit tu le claques en one-shot soit tu l'inscris dans ton grimoire pour le spam
 titre: La forge à parchemins
 sous-titre:
 encre, papier, focus, et hop tu imprimes tes propres sorts comme un faussaire
+
+
+[is_m_forge]
+# tâche : case à cocher
+# après : is_forge
+# note : notes de is_forge et is_ecoles
+titre: Forger ton parchemin
+sous-titre:
+
+fini de prier pour un bon drop
+
+1. de l'encre : plus elle est rare, plus le sort peut être fort
+
+2. du papier
+
+3. un focus, c'est lui qui choisit l'école : bâton de blaze pour le feu, perle de l'ender pour l'ender...
+
+4. choisis ton sort dans la liste et forge
 
 
 [is_enclume]
@@ -659,7 +707,7 @@ l'objet qui t'indique les catacombes les plus proches, pratique si t'as aucun se
 
 
 [is_catacombes]
-# tâche : case à cocher
+# tâche : Entrer dans les catacombes (validée par le succès irons_spellbooks:irons_spellbooks/enter_catacombs)
 # après : is_depart
 # note : structure souterraine de l'Overworld (sous y = 20), dans la plupart des biomes tempérés, de forêt, de taïga, de jungle, de plaine, de savane, de désert et de marais
 titre: Les catacombes

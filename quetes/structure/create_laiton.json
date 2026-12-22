@@ -133,6 +133,25 @@
    "taille": 1.5
   },
   {
+   "cle": "cl_m_fabric",
+   "repere": "Monter les fabricateurs",
+   "icone": "create:mechanical_crafter",
+   "x": 13.5,
+   "y": 4,
+   "apres": [
+    "cl_fabricateur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:mechanical_crafter",
+     "Faire marcher des fabricateurs mécaniques"
+    ]
+   ],
+   "xp": 40,
+   "note": "ponder « mechanical_crafter » ; succès « Automated Assembly »"
+  },
+  {
    "cle": "cl_roues",
    "repere": "Les roues de broyage",
    "icone": "create:crushing_wheel",
@@ -152,6 +171,27 @@
    "note": "fabrication mécanique en grille 5x5 : alliage d'andésite, planches, pierre ; donne 2 roues",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "cl_m_broyage",
+   "repere": "Monter les roues de broyage",
+   "icone": "create:crushing_wheel",
+   "x": 20.5,
+   "y": 2,
+   "apres": [
+    "cl_roues"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:crushing_wheel",
+     "Faire tourner une paire de roues de broyage"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "succès « Wheels of Destruction »"
   },
   {
    "cle": "cl_broyes",
@@ -297,6 +337,25 @@
    "taille": 1.5
   },
   {
+   "cle": "cl_m_deploy",
+   "repere": "Faire bosser le déployeur",
+   "icone": "create:deployer",
+   "x": 7.25,
+   "y": -4.5,
+   "apres": [
+    "cl_deployeur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:deployer",
+     "Faire tourner un déployeur"
+    ]
+   ],
+   "xp": 30,
+   "note": "succès « Artificial Intelligence »"
+  },
+  {
    "cle": "cl_mecanisme",
    "repere": "Le mécanisme de précision",
    "icone": "create:precision_mechanism",
@@ -319,6 +378,25 @@
    "taille": 1.5
   },
   {
+   "cle": "cl_m_ligne",
+   "repere": "Une ligne de mécanismes",
+   "icone": "create:precision_mechanism",
+   "x": 21,
+   "y": -8,
+   "apres": [
+    "cl_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:precision_mechanism",
+     8
+    ]
+   ],
+   "xp": 100,
+   "note": "assemblage séquencé de Create : 5 tours, avec une chance d'échec"
+  },
+  {
    "cle": "cl_bras",
    "repere": "Le bras mécanique",
    "icone": "create:mechanical_arm",
@@ -339,6 +417,25 @@
    "note": "carter en laiton + mécanisme de précision + plaques de laiton + alliage d'andésite"
   },
   {
+   "cle": "cl_m_bras",
+   "repere": "Programmer le bras",
+   "icone": "create:mechanical_arm",
+   "x": 25,
+   "y": -4.5,
+   "apres": [
+    "cl_bras"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:mechanical_arm",
+     "Voir le bras déplacer un objet"
+    ]
+   ],
+   "xp": 50,
+   "note": "ponder « mechanical_arm » ; succès « Busy Hands »"
+  },
+  {
    "cle": "cl_controleur",
    "repere": "Contrôleur de vitesse",
    "icone": "create:rotation_speed_controller",
@@ -357,6 +454,25 @@
    ],
    "xp": 80,
    "note": "carter en laiton + mécanisme de précision"
+  },
+  {
+   "cle": "cl_m_regul",
+   "repere": "Régler la vitesse",
+   "icone": "create:rotation_speed_controller",
+   "x": 22.5,
+   "y": -6,
+   "apres": [
+    "cl_controleur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:speed_controller",
+     "Régler une ligne avec un contrôleur de vitesse"
+    ]
+   ],
+   "xp": 35,
+   "note": "succès « Engineers hate this simple trick! »"
   },
   {
    "cle": "cl_boite_laiton",
@@ -903,6 +1019,28 @@
    "note": "lingots de laiton + tube électronique + algue séchée"
   },
   {
+   "cle": "cl_m_tri",
+   "repere": "Un tri automatique",
+   "icone": "create:brass_funnel",
+   "x": 4.5,
+   "y": 2.5,
+   "apres": [
+    "cl_entonnoir_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_funnel",
+     4
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "l'entonnoir en andésite n'a pas de filtre, celui en laiton si"
+  },
+  {
    "cle": "cl_tunnel_laiton",
    "repere": "Tunnel en laiton",
    "icone": "create:brass_tunnel",
@@ -1217,6 +1355,27 @@
    ],
    "xp": 60,
    "note": "base (create:blaze_cake_base) : œuf + sucre + farine de braise compactés ; remplie de lave au bec verseur"
+  },
+  {
+   "cle": "cl_m_chaudiere",
+   "repere": "La chaudière à fond",
+   "icone": "create:blaze_cake",
+   "x": 18.5,
+   "y": 6,
+   "apres": [
+    "cl_gateau_blaze",
+    "cb_m_chaudiere"
+   ],
+   "taches": [
+    [
+     "succes",
+     "create:steam_engine_maxed",
+     "Pousser une chaudière au niveau maximum"
+    ]
+   ],
+   "xp": 150,
+   "facultative": true,
+   "note": "succès « Full Steam » : chaudière au niveau maximal"
   },
   {
    "cle": "cl_meule_xp",

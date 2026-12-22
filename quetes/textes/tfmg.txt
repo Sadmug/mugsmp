@@ -149,9 +149,30 @@ sous-titre:
 monte ce multibloc bien lent pour cuire ton charbon, hésite pas à en aligner plusieurs
 
 
+[tf_m_coke]
+# tâche : obtenir tfmg:coke_oven x9
+# tâche : case à cocher
+# après : tf_four_coke
+# note : code de TFMG 1.2.0 : carré vertical d'un bloc d'épaisseur, hauteur = profondeur, portes dans le même sens ; le ponder en montre trois côte à côte
+titre: Monter le four à coke
+sous-titre:
+
+ton premier multibloc de sidérurgie, il est tout plat c'est normal
+
+1. fais un mur d'un seul bloc d'épaisseur : 3 de haut et 3 de profond, soit 9 blocs
+
+2. toutes les portes du même côté, sinon ils se reconnaissent pas entre eux
+
+3. envoie le charbon dedans avec une glissière ou un entonnoir
+
+4. un tuyau en haut pour le CO2, un autre ailleurs pour la créosote
+
+c'est lent de fou, mets-en plusieurs côte à côte et va faire autre chose
+
+
 [tf_coke]
 # tâche : obtenir tfmg:coal_coke x8
-# après : tf_four_coke
+# après : tf_m_coke
 # note : 1 charbon = 1 coke + 1 mB de créosote + 30 mB de dioxyde de carbone. Le coke tombe du four ; le CO2 sort par le haut. Des bûches donnent du charbon de bois et 2 mB de créosote.
 titre: Le coke
 sous-titre:
@@ -160,7 +181,7 @@ du charbon purifié qui brûle beaucoup plus fort, avec de la créosote en bonus
 
 [tf_creosote]
 # tâche : obtenir tfmg:creosote_bucket x1
-# après : tf_four_coke
+# après : tf_m_coke
 # note : Sous-produit du four à coke, à extraire par tuyau. Combustible du poêle à vent chaud (avec le gaz de haut fourneau).
 titre: La créosote
 sous-titre:
@@ -230,6 +251,27 @@ sous-titre:
 empile ces poêles et brûle ta créosote dedans pour souffler de l'air brûlant au fourneau
 
 
+[tf_m_poele]
+# tâche : obtenir tfmg:blast_stove x3
+# tâche : case à cocher
+# après : tf_poele, tf_prise_air
+# note : ponder et code de TFMG : au plus 2x2 sur 5 de haut ; carburants acceptés : créosote et gaz de haut fourneau
+titre: Monter le poêle
+sous-titre:
+
+pas d'air chaud, pas d'acier, c'est aussi simple que ça
+
+1. empile 3 poêles, ou plus : ça peut faire 2x2 et 5 de haut, et plus c'est gros plus ça va vite
+
+2. pompe de l'air dedans depuis ta prise d'air
+
+3. pompe la créosote de ton four à coke par un autre côté, c'est ton carburant
+
+4. récupère l'air chaud par un tuyau et garde-le pour le haut fourneau
+
+les lunettes te disent ce qui manque dedans
+
+
 [tf_prise_air]
 # tâche : obtenir tfmg:air_intake x1
 # après : tf_poele
@@ -266,9 +308,30 @@ sous-titre:
 sans ces renforts autour de la cheminée, ton haut fourneau refuse carrément de démarrer
 
 
+[tf_m_plan]
+# tâche : obtenir tfmg:fireproof_bricks x11
+# tâche : obtenir tfmg:fireproof_brick_reinforcement x12
+# tâche : obtenir tfmg:blast_furnace_hatch x1
+# tâche : obtenir tfmg:blast_furnace_output x1
+# après : tf_renfort, tf_m_poele
+# note : forme vérifiée dans le code de TFMG 1.2.0 : 3x3, murs = briques réfractaires ou trappe, coins = renforts, centre vide au-dessus du sol, hauteur 3 à 10 ; une seule trappe dans les murs
+titre: Le chantier du haut fourneau
+sous-titre:
+
+prépare tout ça dans ton inventaire, on monte la tour. c'est la plus petite qui marche, 3 étages
+
+étage 1 : un carré de 3x3. une brique au centre, la sortie au milieu d'un côté, des briques au milieu des 3 autres côtés, un renfort dans chaque coin
+
+étage 2 : pareil mais le centre reste VIDE. mets la trappe à la place d'une brique, c'est par là que rentre l'air chaud
+
+étage 3 : 4 briques, 4 renforts, centre vide
+
+regarde la sortie avec tes lunettes : si elle affiche une hauteur de 3, c'est bon. tu peux monter jusqu'à 10 pour aller plus vite
+
+
 [tf_haut_fourneau]
 # tâche : case à cocher
-# après : tf_sortie, tf_trappe, tf_renfort, tf_prise_air, tf_fondant
+# après : tf_sortie, tf_trappe, tf_prise_air, tf_fondant, tf_m_plan
 # note : Cylindre de briques réfractaires autour de la sortie, une trappe dans la paroi pour l'air chaud, renforts autour, tout se charge par le trou du sommet. Charge : fer brut ou fer concassé + sable calcaire, avec de la poudre de coke comme combustible et de l'air chaud. Les lunettes d'ingénieur affichent hauteur, combustible et temps restant.
 titre: Le haut fourneau
 sous-titre:
@@ -458,6 +521,26 @@ sous-titre:
 assemble et colle le grand balancier au-dessus de la base et de la manivelle
 
 
+[tf_m_chevalet]
+# tâche : case à cocher
+# après : tf_pompe_marteau, tf_pompe_manivelle
+# note : ponder « pumpjack » de TFMG : 5 segments de balancier dans l'exemple
+titre: Monter le chevalet
+sous-titre:
+
+dallas ton univers impitoyable
+
+1. trouve un gisement et monte une colonne de tuyaux industriels jusqu'à la surface
+
+2. pose la base sur le dernier tuyau, et le support du balancier derrière elle
+
+3. plus loin derrière, pose l'entrée de force avec la manivelle au-dessus
+
+4. en haut : la tête au-dessus de la base, le raccord au-dessus de la manivelle, des segments entre les deux
+
+5. super colle sur tout le balancier, et envoie de la rotation dans l'entrée de force
+
+
 [tf_pompe_manivelle]
 # tâche : obtenir tfmg:pumpjack_crank x1
 # tâche : obtenir tfmg:machine_input x1
@@ -470,7 +553,7 @@ mets l'entrée de force en dessous et la manivelle dessus pour faire pomper le c
 
 [tf_petrole]
 # tâche : obtenir tfmg:crude_oil_bucket x1
-# après : tf_pompe_base, tf_pompe_marteau, tf_pompe_manivelle
+# après : tf_pompe_base, tf_m_chevalet
 # note : Le chevalet assemblé et entraîné remonte le brut dans la base, d'où on le pompe.
 titre: Le pétrole brut
 sous-titre:
@@ -495,6 +578,28 @@ sous-titre:
 empile jusqu'à six sorties séparées par des tuyaux industriels pour trier les carburants
 
 
+[tf_m_distill]
+# tâche : obtenir tfmg:steel_fluid_tank x24
+# tâche : obtenir tfmg:industrial_pipe x2
+# tâche : case à cocher
+# après : tf_distill_sortie, tf_foyer
+# note : code de TFMG 1.2.0 : hauteur au moins égale à deux fois le nombre de sorties, tour de 2x2 au-delà de 3 sorties
+titre: Monter la tour de distillation
+sous-titre:
+
+la raffinerie, un seul brut et plein de carburants
+
+1. fais une tour de réservoirs d'acier de 2x2 et 6 de haut, ça fait 24
+
+2. chauffe dessous avec 4 brûleurs à blaze ou des foyers
+
+3. colle le contrôleur contre la tour, c'est lui qui boit le brut
+
+4. au-dessus du contrôleur : une sortie, un tuyau industriel, une sortie, un tuyau, une sortie
+
+faut 2 blocs de haut par sortie, donc 6 sorties = une tour de 12. un liquide différent sort de chacune
+
+
 [tf_foyer]
 # tâche : obtenir tfmg:firebox x1
 # après : tf_distill_ctrl
@@ -509,7 +614,7 @@ un foyer liquide à poser sous la tour qui carbure au diesel, gaz ou kérosène
 # tâche : obtenir tfmg:diesel_bucket x1
 # tâche : obtenir tfmg:gasoline_bucket x1
 # tâche : obtenir tfmg:kerosene_bucket x1
-# après : tf_distill_ctrl, tf_distill_sortie
+# après : tf_distill_ctrl, tf_m_distill
 # note : 340 mB de brut = 120 fioul lourd, 60 diesel, 30 kérosène, 10 naphta, 60 essence, 60 GPL. Avec moins de sorties la recette change (2 sorties : fioul lourd, diesel et un peu d'essence). Le cadran de la tour indique sa puissance de chauffe.
 titre: La distillation
 sous-titre:
@@ -580,6 +685,26 @@ la grosse cuve modulable pour toute ta chimie, à équiper selon la recette
 titre: Le mélangeur industriel
 sous-titre:
 visse ce mixeur industriel et sa pale sur ta cuve pour brasser des réactions chimiques
+
+
+[tf_m_cuve]
+# tâche : case à cocher
+# après : tf_melangeur, tf_electrodes
+# note : ponder « chemical_vat » de TFMG ; la taille minimale n'est pas vérifiée
+titre: Monter la cuve chimique
+sous-titre:
+
+breaking bad mais légal
+
+1. pose tes cuves d'acier collées en bloc, l'exemple du ponder en fait 18 (3x3 sur 2)
+
+2. mets un accessoire dessus : mélangeur avec sa pale, ou deux porte-électrodes avec du cuivre dedans
+
+3. chauffe dessous si la recette le demande
+
+4. mélangeur = plastique. électrodes = aluminium
+
+la même cuve change de métier selon ce que tu poses dessus
 
 
 [tf_electrodes]
@@ -703,6 +828,26 @@ bougies d'allumage, cylindres essence et vilebrequin pour monter un vrai moteur 
 titre: Le moteur à pistons
 sous-titre:
 aligne tes blocs en ligne ou en v, mets cylindres et vilebrequin et fais vrombir
+
+
+[tf_m_moteur]
+# tâche : case à cocher
+# après : tf_moteur
+# note : ponder « engines » de TFMG
+titre: Assembler un moteur
+sous-titre:
+
+t'es mécano maintenant, sors le bleu de travail
+
+1. aligne jusqu'à 5 blocs moteur
+
+2. regarde-les avec tes lunettes : ça te dit quelles pièces mettre et dans quel ordre
+
+3. clic droit pour poser les cylindres puis l'arbre
+
+4. un tuyau de carburant, un tuyau d'échappement, sur n'importe quel bloc
+
+5. un signal de redstone et ça démarre
 
 
 [tf_moteur_gros]
@@ -953,6 +1098,27 @@ une pompe électrique survoltée qui avale tes liquides sans arbre ni engrenage
 titre: Le four à arc
 sous-titre:
 la cuve réfractaire à trois électrodes de graphite pour fondre l'acier à l'arc électrique
+
+
+[tf_m_arc]
+# tâche : obtenir tfmg:fireproof_chemical_vat x9
+# tâche : obtenir tfmg:graphite_electrode x3
+# tâche : obtenir tfmg:electrode_holder x3
+# tâche : case à cocher
+# après : tf_four_arc
+# note : note de tf_four_arc : au moins 9 blocs et 3 électrodes de graphite, poudre de coke rendue 9 fois sur 10 ; tension nécessaire non vérifiée
+titre: Monter le four à arc
+sous-titre:
+
+l'acier version fin de partie, le haut fourneau peut aller au musée
+
+1. une cuve réfractaire d'au moins 9 blocs
+
+2. trois porte-électrodes dessus, avec du graphite dans chacun
+
+3. du courant dans les trois
+
+4. fer concassé, fondant et poudre de coke dedans. la poudre de coke te revient presque à chaque fois
 
 
 [tf_lance_flammes]

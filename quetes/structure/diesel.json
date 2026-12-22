@@ -593,6 +593,28 @@
    "note": "Établi : alliage d'andésite, 2 plaques de laiton, 1 moteur diesel, dalle de pierre noire polie. S'empile en ligne : la puissance augmente avec le nombre de modules."
   },
   {
+   "cle": "di_m_centrale",
+   "repere": "Une centrale diesel",
+   "icone": "createdieselgenerators:large_diesel_engine",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "di_modulaire"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:large_diesel_engine",
+     4
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "ponder « large_diesel_engine » ; un signal de redstone arrête les moteurs"
+  },
+  {
    "cle": "di_enorme",
    "repere": "Le moteur géant",
    "icone": "createdieselgenerators:huge_diesel_engine",
@@ -634,14 +656,33 @@
    "note": "Fabrication mécanique : 5 alliages d'andésite, 3 lingots de zinc, 2 plaques de fer, 2 arbres. Verrouillée au palier 3. Reçoit la rotation et fait battre le balancier."
   },
   {
+   "cle": "di_m_chevalet",
+   "repere": "Monter le chevalet",
+   "icone": "createdieselgenerators:pumpjack_bearing",
+   "x": 9,
+   "y": 4.5,
+   "apres": [
+    "di_manivelle",
+    "di_tete"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « pumpjack » de Create Diesel Generators"
+  },
+  {
    "cle": "di_brut",
    "repere": "Le pétrole brut",
    "icone": "createdieselgenerators:crude_oil_bucket",
    "x": 13.25,
    "y": 2.5,
    "apres": [
-    "di_manivelle",
-    "di_tete"
+    "di_m_chevalet"
    ],
    "taches": [
     [
@@ -675,13 +716,37 @@
    "note": "Établi : 2 tuyaux, horloge, 2 alliages d'andésite, plaque de fer = 4 contrôleurs. Verrouillé au palier 3. Appliquer un contrôleur sur un réservoir de fluide haut d'au moins 3 blocs ; pomper le brut en bas, chauffer dessous."
   },
   {
+   "cle": "di_m_tour",
+   "repere": "Faire tourner la tour",
+   "icone": "createdieselgenerators:distillation_controller",
+   "x": 15.5,
+   "y": 4.5,
+   "apres": [
+    "di_distill"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:fluid_tank",
+     12
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ponder « distillation_tower » de Create Diesel Generators : au moins 3 blocs de haut ; l'exemple est en 2x2"
+  },
+  {
    "cle": "di_carburants",
    "repere": "Diesel et essence",
    "icone": "createdieselgenerators:diesel_bucket",
    "x": 17.5,
    "y": 2.5,
    "apres": [
-    "di_distill"
+    "di_m_tour"
    ],
    "taches": [
     [

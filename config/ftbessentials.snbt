@@ -1,6 +1,8 @@
 # MugSMP overrides for FTB Essentials. Anything not listed keeps its default.
 # Rules: /tpa allowed, one /home per player with a 30 minute cooldown,
-# no /back, /rtp or /playerspawn, and no remote crafting stations.
+# /spawn and /rtp (at most 5000 blocks away) with a 1 minute cooldown,
+# no /back or /playerspawn, and no remote crafting stations.
+# This file must stay in config/: the mod only copies defaultconfigs/ once.
 
 {
 	misc: {
@@ -33,10 +35,14 @@
 			enabled: false
 		}
 		rtp: {
-			enabled: false
+			cooldown: 60
+			enabled: true
+			max_distance: 5000
+			min_distance: 500
+			warmup: 5
 		}
 		spawn: {
-			cooldown: 600
+			cooldown: 60
 			warmup: 5
 		}
 		tpa: {

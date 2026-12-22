@@ -254,14 +254,33 @@
    "taille": 1.5
   },
   {
+   "cle": "ca_m_canon",
+   "repere": "Monter un canon",
+   "icone": "createbigcannons:cannon_mount",
+   "x": 10.5,
+   "y": -2,
+   "apres": [
+    "ca_affut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "note de ca_affut : face au marteau = assembler, face allumée = tirer"
+  },
+  {
    "cle": "ca_tir",
    "repere": "Le premier tir",
    "icone": "minecraft:fire_charge",
    "x": 9,
    "y": 0,
    "apres": [
-    "ca_affut",
-    "ca_boulet"
+    "ca_boulet",
+    "ca_m_canon"
    ],
    "taches": [
     [
@@ -335,6 +354,23 @@
    "note": "Établi : 4 alliages d'andésite. Posé sur un bassin chauffé, il fond les métaux (lingot = 90 mB, bloc = 810 mB, pépite = 10 mB)."
   },
   {
+   "cle": "ca_m_fonderie",
+   "repere": "Lancer la fonderie",
+   "icone": "createbigcannons:basin_foundry_lid",
+   "x": 11,
+   "y": 1.5,
+   "apres": [
+    "ca_couvercle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "note de ca_couvercle : lingot = 90 mB, bloc = 810 mB"
+  },
+  {
    "cle": "ca_fonte",
    "repere": "La fonte",
    "icone": "tfmg:cast_iron_ingot",
@@ -397,13 +433,30 @@
    "note": "Scie mécanique sur une bûche, forme au choix : très petit, petit, moyen, grand, très grand, fond de canon, culasse à coin, culasse à vis, pièces de canon automatique. Clic avec le moule sur le sable de coulée pour former un étage du moule."
   },
   {
+   "cle": "ca_m_moule",
+   "repere": "Monter le moule",
+   "icone": "createbigcannons:casting_sand",
+   "x": 17,
+   "y": -1.5,
+   "apres": [
+    "ca_moules"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "notes de ca_moules et ca_coulee"
+  },
+  {
    "cle": "ca_coulee",
    "repere": "La coulée",
    "icone": "createbigcannons:unbored_cast_iron_cannon_barrel",
    "x": 19,
    "y": 0,
    "apres": [
-    "ca_moules"
+    "ca_m_moule"
    ],
    "taches": [
     [

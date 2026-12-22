@@ -99,7 +99,8 @@
    "xp": 30,
    "forme": "octagon",
    "taille": 1.5,
-   "note": "recette explorerscompass:explorers_compass : boussole au centre, 4 toiles d'araignée aux coins, 4 pierres taillées craquelées sur les côtés ; sert à chercher une structure"
+   "note": "recette du serveur : 4 blocs de diamant aux coins, 4 blocs d'émeraude sur les côtés, boussole de récupération au centre (8 éclats d'écho des cités antiques) ; sert à chercher une structure",
+   "facultative": true
   },
   {
    "cle": "ex_terralith",
@@ -159,7 +160,7 @@
    "x": 8.5,
    "y": 1.5,
    "apres": [
-    "ex_explorateur"
+    "ex_boussole"
    ],
    "taches": [
     [
@@ -211,7 +212,7 @@
    "x": 8.5,
    "y": 3.5,
    "apres": [
-    "ex_explorateur"
+    "ex_boussole"
    ],
    "taches": [
     [
@@ -268,7 +269,7 @@
    "x": 8.5,
    "y": 5.5,
    "apres": [
-    "ex_explorateur"
+    "ex_boussole"
    ],
    "taches": [
     [
@@ -336,7 +337,7 @@
    "x": 8.5,
    "y": 7.5,
    "apres": [
-    "ex_explorateur"
+    "ex_boussole"
    ],
    "taches": [
     [
@@ -428,7 +429,7 @@
    "x": 8.5,
    "y": 9.5,
    "apres": [
-    "ex_explorateur"
+    "ex_boussole"
    ],
    "taches": [
     [

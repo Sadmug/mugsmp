@@ -83,6 +83,25 @@
    "note": "2 lingots de cuivre + 6 papiers + 1 ficelle (nom anglais : Flimsy Journal) ; le grimoire s'équipe dans un emplacement Curios « spellbook »"
   },
   {
+   "cle": "is_m_livre",
+   "repere": "Équiper ton grimoire",
+   "icone": "irons_spellbooks:copper_spell_book",
+   "x": 5,
+   "y": 1.5,
+   "apres": [
+    "is_cuivre"
+   ],
+   "taches": [
+    [
+     "succes",
+     "irons_spellbooks:irons_spellbooks/spell_book_equip",
+     "Équiper un grimoire"
+    ]
+   ],
+   "xp": 20,
+   "note": "succès « Magery » ; emplacement Curios « spellbook »"
+  },
+  {
    "cle": "is_parchemin",
    "repere": "Un premier parchemin",
    "icone": "irons_spellbooks:scroll",
@@ -100,6 +119,24 @@
    ],
    "xp": 30,
    "note": "au palier 1 : coffres et butin des mages seulement. S'utilise une fois tel quel, ou s'inscrit dans un grimoire à la table d'inscription pour être relancé à volonté (le retirer du grimoire le désinscrit)"
+  },
+  {
+   "cle": "is_m_sort",
+   "repere": "Inscrire et lancer un sort",
+   "icone": "irons_spellbooks:inscription_table",
+   "x": 3.5,
+   "y": -1.5,
+   "apres": [
+    "is_parchemin",
+    "is_table"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "note de is_parchemin"
   },
   {
    "cle": "is_forge",
@@ -121,6 +158,23 @@
    "note": "3 ardoises des abîmes polies + 4 obsidiennes pleureuses ; fabrique un parchemin avec une encre (rareté, donc niveau), du papier et un focus (école)",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "is_m_forge",
+   "repere": "Forger ton parchemin",
+   "icone": "irons_spellbooks:scroll_forge",
+   "x": 10.5,
+   "y": -2,
+   "apres": [
+    "is_forge"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "notes de is_forge et is_ecoles"
   },
   {
    "cle": "is_enclume",
@@ -1437,7 +1491,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "irons_spellbooks:irons_spellbooks/enter_catacombs",
+     "Entrer dans les catacombes"
     ]
    ],
    "xp": 60,

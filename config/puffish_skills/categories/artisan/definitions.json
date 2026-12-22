@@ -1,0 +1,304 @@
+{
+ "racine": {
+  "title": "Tablier propre",
+  "description": "Soins reçus +3 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:wheat"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "operation": "addition",
+     "value": 0.03
+    }
+   }
+  ],
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "goal"
+   }
+  }
+ },
+ "branche_1_1": {
+  "title": "Bon coup de fourchette",
+  "description": "Soins reçus +4 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cooked_beef"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "branche_1_2": {
+  "title": "Bien nourri",
+  "description": "Vie maximale +1 (2 points = un cœur)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:pumpkin_pie"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_1_3": {
+  "title": "Recette de famille",
+  "description": "Soins reçus +4 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:rabbit_stew"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:healing_received",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "branche_1_4": {
+  "title": "Santé de fer",
+  "description": "Vie maximale +1 (2 points = un cœur)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:golden_carrot"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 1
+    }
+   }
+  ]
+ },
+ "branche_2_1": {
+  "title": "Appât",
+  "description": "Chance +0,25",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:string"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ]
+ },
+ "branche_2_2": {
+  "title": "Apnée",
+  "description": "Tient plus longtemps sous l'eau (+0,5)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:kelp"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.oxygen_bonus",
+     "operation": "addition",
+     "value": 0.5
+    }
+   }
+  ]
+ },
+ "branche_2_3": {
+  "title": "Bon coin",
+  "description": "Chance +0,25",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:fishing_rod"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ]
+ },
+ "branche_2_4": {
+  "title": "Pied marin",
+  "description": "Avance plus vite dans l'eau (+10 %)",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:oak_boat"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.water_movement_efficiency",
+     "operation": "addition",
+     "value": 0.1
+    }
+   }
+  ]
+ },
+ "branche_3_1": {
+  "title": "Curieux",
+  "description": "Expérience gagnée +4 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:book"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "branche_3_2": {
+  "title": "Appliqué",
+  "description": "Expérience gagnée +4 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:writable_book"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "branche_3_3": {
+  "title": "Expérimenté",
+  "description": "Expérience gagnée +4 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:experience_bottle"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "branche_3_4": {
+  "title": "Maître artisan",
+  "description": "Expérience gagnée +4 %",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:emerald"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "apothic_attributes:experience_gained",
+     "operation": "addition",
+     "value": 0.04
+    }
+   }
+  ]
+ },
+ "sommet": {
+  "title": "Chef étoilé",
+  "description": "Vie maximale +1 (2 points = un cœur)\nChance +0,25",
+  "icon": {
+   "type": "item",
+   "data": {
+    "item": "minecraft:cake"
+   }
+  },
+  "rewards": [
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.max_health",
+     "operation": "addition",
+     "value": 1
+    }
+   },
+   {
+    "type": "puffish_skills:attribute",
+    "data": {
+     "attribute": "minecraft:generic.luck",
+     "operation": "addition",
+     "value": 0.25
+    }
+   }
+  ],
+  "cost": 2,
+  "required_spent_points": 13,
+  "frame": {
+   "type": "advancement",
+   "data": {
+    "frame": "challenge"
+   }
+  }
+ }
+}

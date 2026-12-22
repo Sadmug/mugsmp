@@ -287,6 +287,23 @@ sous-titre:
 aligne ces gros blocs moteurs à la suite pour multiplier la puissance de ton générateur
 
 
+[di_m_centrale]
+# tâche : obtenir createdieselgenerators:large_diesel_engine x4
+# tâche : case à cocher
+# après : di_modulaire
+# note : ponder « large_diesel_engine » ; un signal de redstone arrête les moteurs
+titre: Une centrale diesel
+sous-titre:
+
+greta va pas aimer
+
+aligne 4 moteurs modulaires, ils se collent et leur force s'additionne
+
+amène le carburant par tuyau dans un seul et branche ta ligne au bout
+
+un levier dessus pour couper quand t'en as pas besoin, le diesel c'est pas gratuit
+
+
 [di_enorme]
 # tâche : obtenir createdieselgenerators:huge_diesel_engine x1
 # après : di_modulaire
@@ -305,9 +322,29 @@ sous-titre:
 alimente cette manivelle en rotation pour faire hocher ton chevalet de pompage
 
 
+[di_m_chevalet]
+# tâche : case à cocher
+# après : di_manivelle, di_tete
+# note : ponder « pumpjack » de Create Diesel Generators
+titre: Monter le chevalet
+sous-titre:
+
+ta première pompe à fric
+
+1. creuse un trou d'un bloc jusqu'à la bedrock et remplis-le de tuyaux bien droits
+
+2. pose le puits tout en haut des tuyaux
+
+3. monte un pied avec un roulement en haut, puis un balancier dessus : la tête au-dessus du puits, l'autre roulement au-dessus de la manivelle
+
+4. super colle partout, clic sur le roulement, et envoie de la rotation dans la manivelle
+
+5. sors le brut avec une pompe mécanique
+
+
 [di_brut]
 # tâche : obtenir createdieselgenerators:crude_oil_bucket x1
-# après : di_manivelle, di_tete
+# après : di_m_chevalet
 # note : Chevalet assemblé (roulements, balancier collé, tête, manivelle) au-dessus d'un tronçon pétrolifère ; le brut se soutire à la pompe mécanique.
 titre: Le pétrole brut
 sous-titre:
@@ -323,10 +360,29 @@ sous-titre:
 colle le contrôleur sur un réservoir haut d'au moins trois blocs et chauffe bien dessous
 
 
+[di_m_tour]
+# tâche : obtenir create:fluid_tank x12
+# tâche : case à cocher
+# après : di_distill
+# note : ponder « distillation_tower » de Create Diesel Generators : au moins 3 blocs de haut ; l'exemple est en 2x2
+titre: Faire tourner la tour
+sous-titre:
+
+le brut c'est bien, le diesel c'est mieux
+
+1. empile 12 réservoirs à fluide : 2x2 et 3 de haut, c'est le minimum en hauteur
+
+2. clic dessus avec le contrôleur, la tour change de tête
+
+3. des brûleurs à blaze dessous, bien nourris
+
+4. le brut rentre par l'étage du bas, les carburants sortent par les étages du dessus
+
+
 [di_carburants]
 # tâche : obtenir createdieselgenerators:diesel_bucket x1
 # tâche : obtenir createdieselgenerators:gasoline_bucket x1
-# après : di_distill
+# après : di_m_tour
 # note : 100 mB de brut = 50 mB de diesel + 50 mB d'essence en chauffe normale, 75 + 75 en surchauffe (brûleur à blaze nourri au gâteau de blaze).
 titre: Diesel et essence
 sous-titre:

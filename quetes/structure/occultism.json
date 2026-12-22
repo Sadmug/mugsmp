@@ -524,19 +524,40 @@
    "taille": 2
   },
   {
+   "cle": "oc_m_rituel",
+   "repere": "Comment lancer un rituel",
+   "icone": "occultism:golden_sacrificial_bowl",
+   "x": 15.5,
+   "y": -2.5,
+   "apres": [
+    "oc_pentacle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "notes de oc_pentacle et oc_bol_dore"
+  },
+  {
    "cle": "oc_broyeur",
    "repere": "Foliot broyeur",
    "icone": "occultism:iron_dust",
    "x": 18.5,
    "y": 0,
    "apres": [
-    "oc_pentacle",
     "oc_livre_lie",
-    "oc_argent"
+    "oc_argent",
+    "oc_m_rituel"
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "occultism:occultism/summon_foliot_crusher",
+     "Invoquer un Foliot broyeur"
     ]
    ],
    "xp": 100,
@@ -640,7 +661,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "occultism:occultism/summon_foliot_smelter",
+     "Invoquer un Foliot fondeur"
     ]
    ],
    "xp": 40,
@@ -802,7 +825,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "occultism:occultism/familiar_parrot",
+     "Invoquer un perroquet"
     ]
    ],
    "xp": 30,
@@ -1109,7 +1134,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "occultism:occultism/summon_djinni_crusher",
+     "Invoquer un Djinni broyeur"
     ]
    ],
    "xp": 60,
@@ -1300,6 +1327,23 @@
    "taille": 1.5
   },
   {
+   "cle": "oc_m_mine",
+   "repere": "Lancer la mine",
+   "icone": "occultism:dimensional_mineshaft",
+   "x": 63.5,
+   "y": -2,
+   "apres": [
+    "oc_puits"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "note de oc_puits : les minerais sortent par le bas"
+  },
+  {
    "cle": "oc_mineur_djinni",
    "repere": "Mineur Djinni",
    "icone": "occultism:miner_djinni_ores",
@@ -1379,6 +1423,23 @@
    "note": "verrouillé jusqu'au palier 4 (recette du serveur) : coquille de shulker, matrice dimensionnelle, base, en colonne ; de base 128 types d'objets et 256 000 objets ; cassé, il garde son contenu",
    "forme": "octagon",
    "taille": 2
+  },
+  {
+   "cle": "oc_m_stockage",
+   "repere": "Un stockage infini ou presque",
+   "icone": "occultism:storage_controller",
+   "x": 52.5,
+   "y": -7.5,
+   "apres": [
+    "oc_stockage"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "note de oc_stockage : 128 types et 256 000 objets de base"
   },
   {
    "cle": "oc_stabilisateur",
