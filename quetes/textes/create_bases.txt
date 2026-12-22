@@ -1,0 +1,798 @@
+# Textes du chapitre « create_bases » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:create_bases]
+titre: Create : les bases
+sous-titre:
+
+
+[cb_andesite]
+# tâche : obtenir minecraft:andesite x16
+# note : pierre commune de l'Overworld ; base de presque tout Create
+titre: L'andésite
+sous-titre:
+
+
+[cb_alliage]
+# tâche : obtenir create:andesite_alloy x16
+# après : cb_andesite
+# note : andésite + pépites de fer (ou pépites de zinc) à l'établi ; plus tard au mélangeur
+titre: L'alliage d'andésite
+sous-titre:
+
+
+[cb_arbre]
+# tâche : obtenir create:shaft x8
+# après : cb_alliage
+# note : fabriqués à l'établi avec de l'alliage d'andésite
+titre: Les arbres
+sous-titre:
+
+
+[cb_rouage]
+# tâche : obtenir create:cogwheel x4
+# après : cb_arbre
+# note : un arbre + des planches
+titre: Les rouages
+sous-titre:
+
+
+[cb_carter]
+# tâche : obtenir create:andesite_casing x4
+# après : cb_rouage
+# note : appliquer de l'alliage d'andésite sur une bûche ou du bois écorcé posé au sol (recette item_application)
+titre: Le carter en andésite
+sous-titre:
+
+
+[cb_presse]
+# tâche : obtenir create:mechanical_press x1
+# après : cb_carter
+# note : carter en andésite + arbre + bloc de fer
+titre: La presse mécanique
+sous-titre:
+
+
+[cb_plaque_fer]
+# tâche : obtenir create:iron_sheet x8
+# après : cb_presse
+# note : un lingot de fer sous la presse donne une plaque
+titre: Plaques de fer
+sous-titre:
+
+
+[cb_zinc]
+# tâche : obtenir create:raw_zinc x1
+# tâche : obtenir create:zinc_ingot x4
+# après : cb_andesite
+# note : minerai de zinc (create:zinc_ore, create:deepslate_zinc_ore) à fondre ; les pépites de zinc remplacent les pépites de fer dans l'alliage
+titre: Le zinc
+sous-titre:
+
+
+[cb_copycats]
+# tâche : obtenir create:copycat_panel x4
+# tâche : obtenir create:copycat_step x4
+# après : cb_zinc
+# facultative
+# note : lingot de zinc au tailleur de pierre ; Create Connected ajoute d'autres formes (create_connected:copycat_block, _slab, _stairs…)
+titre: Blocs imitateurs
+sous-titre:
+
+
+[cb_plan_vide]
+# tâche : obtenir create:empty_schematic x1
+# après : cb_andesite
+# facultative
+# note : papier + colorant bleu clair
+titre: Schéma vide
+sous-titre:
+
+
+[cb_plume]
+# tâche : obtenir create:schematic_and_quill x1
+# après : cb_plan_vide
+# facultative
+# note : schéma vide + plume
+titre: Schéma et plume
+sous-titre:
+
+
+[cb_table_schemas]
+# tâche : obtenir create:schematic_table x1
+# après : cb_plume
+# facultative
+# note : dalles de bois + pierre lisse
+titre: Table à schémas
+sous-titre:
+
+
+[cb_canon_schemas]
+# tâche : obtenir create:schematicannon x1
+# après : cb_table_schemas
+# facultative
+# note : bûches + distributeur + bloc de fer + pierre lisse
+titre: Schématicanon
+sous-titre:
+
+
+[cb_bloc_notes]
+# tâche : obtenir create:clipboard x1
+# après : cb_table_schemas
+# facultative
+# note : planches + papier + alliage d'andésite
+titre: Bloc-notes
+sous-titre:
+
+
+[cb_manivelle]
+# tâche : obtenir create:hand_crank x1
+# après : cb_alliage
+# note : planches + alliage d'andésite ; première source de force, à la main
+titre: La manivelle
+sous-titre:
+
+
+[cb_manivelle_roue]
+# tâche : obtenir create_connected:crank_wheel x1
+# tâche : obtenir create_connected:large_crank_wheel x1
+# après : cb_manivelle, cb_rouage
+# facultative
+# note : Create Connected : manivelle + rouage (ou grand rouage)
+titre: Roues à manivelle
+sous-titre:
+
+
+[cb_voile]
+# tâche : obtenir create:{couleur}_sail x8 (Voile (couleur au choix))
+# après : cb_alliage
+# note : bâtons + laine + alliage d'andésite
+titre: Les voiles
+sous-titre:
+
+
+[cb_moulin]
+# tâche : obtenir create:windmill_bearing x1
+# après : cb_voile, cb_arbre
+# note : roulement de moulin : dalles de bois + pierre + arbre ; les voiles se collent dessus
+titre: Le moulin à vent
+sous-titre:
+
+
+[cb_roue_eau]
+# tâche : obtenir create:water_wheel x1
+# après : cb_arbre
+# note : planches + arbre
+titre: La roue à eau
+sous-titre:
+
+
+[cb_grande_roue]
+# tâche : obtenir create:large_water_wheel x1
+# après : cb_roue_eau
+# note : une roue à eau + des planches
+titre: La grande roue à eau
+sous-titre:
+
+
+[cb_grand_rouage]
+# tâche : obtenir create:large_cogwheel x2
+# après : cb_rouage
+# note : un arbre ou un rouage + des planches
+titre: Les grands rouages
+sous-titre:
+
+
+[cb_plateau]
+# tâche : obtenir create:turntable x1
+# après : cb_arbre
+# facultative
+# note : dalles de bois + arbre
+titre: Plateau tournant
+sous-titre:
+
+
+[cb_trancheur]
+# tâche : obtenir sliceanddice:slicer x1
+# après : cb_plateau, cb_carter
+# facultative
+# note : Slice & Dice : carter en andésite + rouage + plateau tournant
+titre: Le trancheur
+sous-titre:
+
+
+[cb_boite]
+# tâche : obtenir create:gearbox x1
+# tâche : obtenir create:vertical_gearbox x1
+# après : cb_carter
+# note : carter en andésite + rouages, pour la boîte normale comme pour la verticale
+titre: Boîte d'engrenages
+sous-titre:
+
+
+[cb_boites_plus]
+# tâche : obtenir create_connected:six_way_gearbox x1
+# tâche : obtenir create_connected:parallel_gearbox x1
+# tâche : obtenir create_connected:cross_connector x1
+# après : cb_boite
+# facultative
+# note : Create Connected : six voies (carter + rouage + grand rouage), parallèle (boîte + grand rouage), connecteur en croix (boîte + arbres) ; Create Encased ajoute createcasing:andesite_configurable_gearbox (boîte + grand rouage)
+titre: Boîtes d'engrenages spéciales
+sous-titre:
+
+
+[cb_chaine]
+# tâche : obtenir create:encased_chain_drive x2
+# après : cb_boite
+# note : carter en andésite + pépites de fer ou de zinc
+titre: Transmission par chaîne
+sous-titre:
+
+
+[cb_embrayage]
+# tâche : obtenir create:clutch x1
+# après : cb_boite
+# note : carter en andésite + arbre + redstone
+titre: L'embrayage
+sous-titre:
+
+
+[cb_inverseur]
+# tâche : obtenir create:gearshift x1
+# après : cb_embrayage
+# note : carter en andésite + rouage + redstone
+titre: L'inverseur
+sous-titre:
+
+
+[cb_embrayages_plus]
+# tâche : obtenir create_connected:freewheel_clutch x1
+# tâche : obtenir create_connected:centrifugal_clutch x1
+# tâche : obtenir create_connected:brake x1
+# après : cb_inverseur
+# facultative
+# note : Create Connected : roue libre (carter, rouage, plaque de fer, arbre), centrifuge (carter, plaque de fer, arbre, compteur de vitesse), frein (carter, arbre, obsidienne, redstone)
+titre: Embrayages spéciaux
+sous-titre:
+
+
+[cb_levier]
+# tâche : obtenir create:analog_lever x1
+# après : cb_embrayage
+# note : carter en andésite + bâton
+titre: Levier analogique
+sous-titre:
+
+
+[cb_contact]
+# tâche : obtenir create:redstone_contact x2
+# après : cb_levier
+# note : plaque de fer + redstone + pierre taillée
+titre: Contact de redstone
+sous-titre:
+
+
+[cb_loquets]
+# tâche : obtenir create:powered_latch x1
+# tâche : obtenir create:powered_toggle_latch x1
+# après : cb_contact
+# facultative
+# note : pierre + torche de redstone + levier (+ redstone pour le loquet alimenté)
+titre: Loquets
+sous-titre:
+
+
+[cb_meule]
+# tâche : obtenir create:millstone x1
+# après : cb_carter
+# note : carter en andésite + rouage + pierre
+titre: La meule
+sous-titre:
+
+
+[cb_farine]
+# tâche : obtenir create:wheat_flour x4
+# après : cb_meule
+# note : blé dans la meule ; la meule broie aussi os, gravier (silex), pavé (gravier), argile
+titre: Farine de blé
+sous-titre:
+
+
+[cb_pate]
+# tâche : obtenir create:dough x1
+# après : cb_farine
+# facultative
+# note : farine + seau d'eau à l'établi, ou farine lavée au ventilateur, ou au mélangeur avec de l'eau
+titre: Pâte
+sous-titre:
+
+
+[cb_plaque_or]
+# tâche : obtenir create:golden_sheet x4
+# après : cb_presse
+# note : lingot d'or sous la presse
+titre: Plaques d'or
+sous-titre:
+
+
+[cb_lunettes]
+# tâche : obtenir create:goggles x1
+# après : cb_plaque_or
+# note : plaques d'or + verre + ficelle
+titre: Lunettes d'ingénieur
+sous-titre:
+
+
+[cb_cle]
+# tâche : obtenir create:wrench x1
+# après : cb_plaque_or
+# note : plaques d'or + rouage + bâton
+titre: La clé
+sous-titre:
+
+
+[cb_mesures]
+# tâche : obtenir create:speedometer x1
+# tâche : obtenir create:stressometer x1
+# après : cb_lunettes
+# note : compteur de vitesse : carter en andésite + boussole ; la jauge de contrainte s'obtient par conversion à l'établi
+titre: Compteur et jauge
+sous-titre:
+
+
+[cb_boite_outils]
+# tâche : obtenir create:{couleur}_toolbox x1 (Boîte à outils (couleur au choix))
+# après : cb_cle
+# facultative
+# note : plaques d'or + rouage + coffre + cuir
+titre: Boîte à outils
+sous-titre:
+
+
+[cb_recarteur]
+# tâche : obtenir createcasing:recaser x1
+# après : cb_boite_outils
+# facultative
+# note : Create Encased : plaque d'alliage d'andésite (createcasing:andesite_sheet, alliage sous la presse) + plaque d'or + rouage + bâton ; change l'habillage des machines
+titre: Le recarteur
+sous-titre:
+
+
+[cb_bassin]
+# tâche : obtenir create:basin x1
+# après : cb_plaque_fer
+# note : alliage d'andésite à l'établi
+titre: Le bassin
+sous-titre:
+
+
+[cb_melangeur]
+# tâche : obtenir create:mechanical_mixer x1
+# après : cb_bassin
+# note : carter en andésite + rouage + fouet (create:whisk : alliage d'andésite + plaques de fer)
+titre: Le mélangeur mécanique
+sous-titre:
+
+
+[cb_pulpe]
+# tâche : obtenir create:pulp x4
+# après : cb_melangeur
+# note : au mélangeur : canne à sucre, bambou ou pousses d'arbre (tag create:pulpifiable) + eau
+titre: Pulpe
+sous-titre:
+
+
+[cb_carton]
+# tâche : obtenir create:cardboard x8
+# après : cb_pulpe
+# note : pulpe sous la presse
+titre: Carton
+sous-titre:
+
+
+[cb_ventilateur]
+# tâche : obtenir create:encased_fan x1
+# après : cb_plaque_fer
+# note : carter en andésite + arbre + hélice (create:propeller : alliage d'andésite + plaques de fer)
+titre: Le ventilateur
+sous-titre:
+
+
+[cb_lavage]
+# tâche : obtenir minecraft:water_bucket x1
+# tâche : obtenir minecraft:iron_nugget x4
+# après : cb_ventilateur
+# note : ventilateur soufflant à travers de l'eau ; gravier lavé : silex (25 %) et pépite de fer (12,5 %) ; sable rouge lavé : pépites d'or (12,5 %)
+titre: Lavage en masse
+sous-titre:
+
+
+[cb_fumage]
+# tâche : obtenir minecraft:campfire x1
+# après : cb_lavage
+# note : ventilateur soufflant à travers un feu ou un feu de camp (tag create:fan_processing_catalysts/smoking)
+titre: Fumage en masse
+sous-titre:
+
+
+[cb_cuisson]
+# tâche : obtenir minecraft:lava_bucket x1
+# après : cb_fumage
+# note : ventilateur soufflant à travers de la lave (tag fluide create:fan_processing_catalysts/blasting)
+titre: Cuisson en masse
+sous-titre:
+
+
+[cb_buse]
+# tâche : obtenir create:nozzle x1
+# après : cb_ventilateur
+# facultative
+# note : laine + alliage d'andésite
+titre: La buse
+sous-titre:
+
+
+[cb_plaque_cuivre]
+# tâche : obtenir create:copper_sheet x8
+# après : cb_presse
+# note : lingot de cuivre sous la presse
+titre: Plaques de cuivre
+sous-titre:
+
+
+[cb_carter_cuivre]
+# tâche : obtenir create:copper_casing x4
+# après : cb_plaque_cuivre
+# note : appliquer un lingot de cuivre sur une bûche ou du bois écorcé
+titre: Le carter en cuivre
+sous-titre:
+
+
+[cb_tuyau]
+# tâche : obtenir create:fluid_pipe x8
+# après : cb_plaque_cuivre
+# note : plaques de cuivre + lingot de cuivre
+titre: Les tuyaux
+sous-titre:
+
+
+[cb_pompe]
+# tâche : obtenir create:mechanical_pump x1
+# après : cb_tuyau
+# note : un tuyau + un rouage
+titre: La pompe mécanique
+sous-titre:
+
+
+[cb_reservoir]
+# tâche : obtenir create:fluid_tank x4
+# après : cb_pompe
+# note : plaques de cuivre + tonneau
+titre: Le réservoir
+sous-titre:
+
+
+[cb_vapeur]
+# tâche : obtenir create:steam_engine x1
+# après : cb_reservoir, cb_plaque_or
+# note : plaque d'or + alliage d'andésite + bloc de cuivre ; se pose sur un réservoir rempli d'eau et chauffé ; un feu de camp, de la lave ou un bloc de magma chauffent passivement (tag create:passive_boiler_heaters)
+titre: La machine à vapeur
+sous-titre:
+
+
+[cb_sifflet]
+# tâche : obtenir create:steam_whistle x1
+# après : cb_vapeur
+# facultative
+# note : plaque d'or + lingots de cuivre
+titre: Sifflet à vapeur
+sous-titre:
+
+
+[cb_drain]
+# tâche : obtenir create:item_drain x1
+# après : cb_carter_cuivre
+# note : carter en cuivre + barreaux de fer
+titre: Le drain
+sous-titre:
+
+
+[cb_bec]
+# tâche : obtenir create:spout x1
+# après : cb_carter_cuivre
+# note : carter en cuivre + algue séchée
+titre: Le bec verseur
+sous-titre:
+
+
+[cb_poulie_tuyau]
+# tâche : obtenir create:hose_pulley x1
+# après : cb_pompe, cb_carter_cuivre
+# note : carter en cuivre + bloc d'algues séchées + plaques de cuivre
+titre: Poulie à tuyau
+sous-titre:
+
+
+[cb_vanne]
+# tâche : obtenir create:fluid_valve x1
+# tâche : obtenir create:copper_valve_handle x1
+# après : cb_reservoir
+# note : vanne : tuyau + plaque de fer ; volant : plaques de cuivre + alliage d'andésite
+titre: Vanne et volant
+sous-titre:
+
+
+[cb_plongee]
+# tâche : obtenir create:copper_backtank x1
+# tâche : obtenir create:copper_diving_helmet x1
+# tâche : obtenir create:copper_diving_boots x1
+# après : cb_reservoir
+# facultative
+# note : réservoir dorsal : bloc de cuivre, lingots de cuivre, arbre, alliage ; casque : cuivre + verre ; bottes : cuivre + alliage
+titre: Équipement de plongée
+sous-titre:
+
+
+[cb_cuve]
+# tâche : obtenir create_connected:fluid_vessel x1
+# après : cb_reservoir
+# facultative
+# note : Create Connected : plaques de cuivre + tonneau (disposition différente du réservoir)
+titre: Cuve à fluides
+sous-titre:
+
+
+[cb_trappe_fluide]
+# tâche : obtenir create_dragons_plus:fluid_hatch x1
+# après : cb_drain
+# facultative
+# note : Create Dragons Plus : un drain + un lingot de cuivre
+titre: Trappe à fluides
+sous-titre:
+
+
+[cb_arroseur]
+# tâche : obtenir sliceanddice:sprinkler x1
+# après : cb_bec
+# facultative
+# note : Slice & Dice : tuyau + plaques de cuivre + barreaux de fer
+titre: L'arroseur
+sous-titre:
+
+
+[cb_tapis]
+# tâche : obtenir create:belt_connector x8
+# après : cb_chaine
+# note : algues séchées seulement ; se tend entre deux arbres
+titre: Les tapis roulants
+sous-titre:
+
+
+[cb_depot]
+# tâche : obtenir create:depot x2
+# après : cb_tapis
+# note : carter en andésite + alliage d'andésite
+titre: Le dépôt
+sous-titre:
+
+
+[cb_entonnoir]
+# tâche : obtenir create:andesite_funnel x2
+# après : cb_depot
+# note : alliage d'andésite + algue séchée
+titre: Entonnoir en andésite
+sous-titre:
+
+
+[cb_tunnel]
+# tâche : obtenir create:andesite_tunnel x2
+# après : cb_entonnoir
+# note : alliage d'andésite + algue séchée
+titre: Tunnel en andésite
+sous-titre:
+
+
+[cb_glissiere]
+# tâche : obtenir create:chute x4
+# après : cb_tunnel
+# note : plaques de fer + lingot de fer
+titre: La glissière
+sous-titre:
+
+
+[cb_filtre]
+# tâche : obtenir create:filter x1
+# après : cb_glissiere
+# note : laine + pépites de fer
+titre: Le filtre
+sous-titre:
+
+
+[cb_ejecteur]
+# tâche : obtenir create:weighted_ejector x1
+# après : cb_depot, cb_plaque_or
+# facultative
+# note : dépôt + rouage + plaque d'or
+titre: Éjecteur à contrepoids
+sous-titre:
+
+
+[cb_trappe]
+# tâche : obtenir create:item_hatch x1
+# après : cb_entonnoir
+# facultative
+# note : trappe en fer + alliage d'andésite
+titre: Trappe à objets
+sous-titre:
+
+
+[cb_coffre_fort]
+# tâche : obtenir create:item_vault x4
+# après : cb_glissiere
+# note : plaques de fer + tonneau ; les blocs voisins fusionnent en un grand stockage
+titre: Le coffre-fort
+sous-titre:
+
+
+[cb_silo]
+# tâche : obtenir create_connected:item_silo x1
+# après : cb_coffre_fort
+# facultative
+# note : Create Connected : plaques de fer + tonneau (version verticale du coffre-fort)
+titre: Le silo
+sous-titre:
+
+
+[cb_foreuse]
+# tâche : obtenir create:mechanical_drill x1
+# après : cb_carter
+# note : carter en andésite + alliage d'andésite + lingots de fer
+titre: La foreuse mécanique
+sous-titre:
+
+
+[cb_scie]
+# tâche : obtenir create:mechanical_saw x1
+# après : cb_foreuse, cb_plaque_fer
+# note : carter en andésite + plaques de fer + lingot de fer
+titre: La scie mécanique
+sous-titre:
+
+
+[cb_recolteuse]
+# tâche : obtenir create:mechanical_harvester x3
+# après : cb_scie
+# note : carter en andésite + alliage d'andésite + plaques de fer
+titre: La récolteuse
+sous-titre:
+
+
+[cb_charrue]
+# tâche : obtenir create:mechanical_plough x1
+# après : cb_recolteuse
+# facultative
+# note : carter en andésite + alliage d'andésite + plaques de fer
+titre: La charrue
+sous-titre:
+
+
+[cb_extrudeur]
+# tâche : obtenir create_mechanical_extruder:mechanical_extruder x1
+# après : cb_charrue
+# facultative
+# note : Mechanical Extruder : carter en andésite + arbre + verre ; placé entre eau et lave il produit du pavé, et de l'andésite entre y=0 et y=60
+titre: L'extrudeur mécanique
+sous-titre:
+
+
+[cb_roulement]
+# tâche : obtenir create:mechanical_bearing x1
+# après : cb_foreuse
+# note : carter en andésite + arbre + dalle de bois ; fait tourner une structure collée
+titre: Le roulement mécanique
+sous-titre:
+
+
+[cb_colle]
+# tâche : obtenir create:super_glue x1
+# après : cb_roulement
+# note : boule de slime + plaque de fer + pépite de fer
+titre: La super colle
+sous-titre:
+
+
+[cb_chassis]
+# tâche : obtenir create:linear_chassis x4
+# tâche : obtenir create:radial_chassis x4
+# après : cb_colle
+# note : bûches + alliage d'andésite ; deux formes : linéaire et radial
+titre: Les châssis
+sous-titre:
+
+
+[cb_colleur]
+# tâche : obtenir create:sticker x1
+# après : cb_chassis
+# facultative
+# note : alliage d'andésite + pavé + redstone + boule de slime
+titre: Le colleur
+sous-titre:
+
+
+[cb_siege]
+# tâche : obtenir create:{couleur}_seat x1 (Siège (couleur au choix))
+# après : cb_colleur
+# facultative
+# note : dalle de bois + laine de la couleur voulue
+titre: Les sièges
+sous-titre:
+
+
+[cb_piston]
+# tâche : obtenir create:mechanical_piston x1
+# tâche : obtenir create:piston_extension_pole x4
+# après : cb_roulement
+# note : piston : carter en andésite + dalle de bois + rallonge ; rallonge (create:piston_extension_pole) : planches + alliage d'andésite
+titre: Le piston mécanique
+sous-titre:
+
+
+[cb_piston_collant]
+# tâche : obtenir create:sticky_mechanical_piston x1
+# après : cb_piston
+# facultative
+# note : piston mécanique + boule de slime
+titre: Piston mécanique collant
+sous-titre:
+
+
+[cb_poulie]
+# tâche : obtenir create:rope_pulley x1
+# après : cb_piston
+# note : carter en andésite + laine + plaque de fer
+titre: La poulie à corde
+sous-titre:
+
+
+[cb_portique]
+# tâche : obtenir create:gantry_carriage x1
+# tâche : obtenir create:gantry_shaft x8
+# après : cb_poulie
+# note : chariot : carter en andésite + rouage + dalle de bois ; arbre de portique : alliage d'andésite + redstone
+titre: Le portique
+sous-titre:
+
+
+[cb_wagonnet]
+# tâche : obtenir create:cart_assembler x1
+# tâche : obtenir create:minecart_coupling x1
+# après : cb_portique
+# facultative
+# note : assembleur : bûches + alliage d'andésite + redstone ; attelage : alliage d'andésite + plaques de fer
+titre: Assembleur de wagonnet
+sous-titre:
+
+
+[cb_interface]
+# tâche : obtenir create:portable_storage_interface x2
+# après : cb_piston, cb_glissiere
+# note : carter en andésite + glissière
+titre: Interface de stockage mobile
+sous-titre:
+
+
+[cb_interface_fluide]
+# tâche : obtenir create:portable_fluid_interface x2
+# après : cb_interface, cb_carter_cuivre
+# facultative
+# note : carter en cuivre + glissière
+titre: Interface de fluides mobile
+sous-titre:
+

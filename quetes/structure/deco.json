@@ -1,0 +1,2350 @@
+{
+ "nom": "deco",
+ "repere": "Construire et décorer",
+ "icone": "rechiseled:chisel",
+ "groupe": "artisan",
+ "ordre": 40,
+ "quetes": [
+  {
+   "cle": "de_debut",
+   "repere": "Construire et décorer",
+   "icone": "minecraft:bricks",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "de_ciseau",
+   "repere": "Le ciseau",
+   "icone": "rechiseled:chisel",
+   "x": 3,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "rechiseled:chisel",
+     1
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Rechiseled : un lingot de fer au-dessus d'un bâton"
+  },
+  {
+   "cle": "de_ciseler",
+   "repere": "Ciseler un bloc",
+   "icone": "minecraft:chiseled_stone_bricks",
+   "x": 5.5,
+   "y": -9,
+   "apres": [
+    "de_ciseau"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "clic droit avec le ciseau ouvre une interface : on y pose un bloc et on choisit une variante (pierre, bois, briques…) ; geste non vérifié dans les fichiers"
+  },
+  {
+   "cle": "de_connecte",
+   "repere": "Textures connectées",
+   "icone": "minecraft:polished_andesite",
+   "x": 7.5,
+   "y": -9,
+   "apres": [
+    "de_ciseler"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "chaque variante existe en version « _connecting » dont les textures se raccordent entre blocs voisins"
+  },
+  {
+   "cle": "de_ciseau_meca",
+   "repere": "Ciseau mécanique",
+   "icone": "rechiseledcreate:mechanical_chisel",
+   "x": 9.5,
+   "y": -9,
+   "apres": [
+    "de_connecte"
+   ],
+   "taches": [
+    [
+     "item",
+     "rechiseledcreate:mechanical_chisel",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Rechiseled Create : sans forme, carter d'andésite + ciseau ; cisèle automatiquement (fonctionnement non vérifié)"
+  },
+  {
+   "cle": "de_macon",
+   "repere": "Table du maçon",
+   "icone": "chipped:mason_table",
+   "x": 3,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:mason_table",
+     1
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Chipped : établi, 3 briques, 2 lingots de fer, 3 bûches ; transforme pierres, briques, grès, terres cuites, ardoise, prismarine, obsidienne…"
+  },
+  {
+   "cle": "de_charpentier",
+   "repere": "Table du charpentier",
+   "icone": "chipped:carpenters_table",
+   "x": 5.5,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:carpenters_table",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "établi, hache en fer, lingot de fer, 5 planches ; transforme planches, bûches, bûches écorcées, portes, tonneaux, bibliothèques, échelles"
+  },
+  {
+   "cle": "de_verrier",
+   "repere": "Souffleur de verre",
+   "icone": "chipped:glassblower",
+   "x": 7.5,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:glassblower",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "établi, haut fourneau, 3 blocs de briques, verre, 2 lingots de fer ; transforme verres et vitres, teints ou non"
+  },
+  {
+   "cle": "de_tisserand",
+   "repere": "Table à tisser",
+   "icone": "chipped:loom_table",
+   "x": 9.5,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:loom_table",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "établi, 3 laines, 2 bâtons, 3 bûches ; transforme laines et tapis"
+  },
+  {
+   "cle": "de_botaniste",
+   "repere": "Établi du botaniste",
+   "icone": "chipped:botanist_workbench",
+   "x": 11.5,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:botanist_workbench",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "établi, 3 pots de fleurs, 2 dalles de bois, 2 bâtons ; transforme feuillages, terre, glace, neige, argile, boue, champignons, citrouilles, foin, mousse, sable, gravier"
+  },
+  {
+   "cle": "de_bricoleur",
+   "repere": "Table du bricoleur",
+   "icone": "chipped:tinkering_table",
+   "x": 13.5,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:tinkering_table",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "établi, 2 torches de redstone, redstone, 2 lingots de fer, 2 bûches ; transforme lanternes, barreaux de fer, lampes et blocs de redstone, lanternes marines"
+  },
+  {
+   "cle": "de_verre_bord",
+   "repere": "Verre sans bordure",
+   "icone": "connectedglass:borderless_glass",
+   "x": 3,
+   "y": -5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "connectedglass:borderless_glass",
+     4
+    ]
+   ],
+   "xp": 10,
+   "note": "Connected Glass : 4 verres en carré ; idem avec les verres teints et le verre teinté (tinted)"
+  },
+  {
+   "cle": "de_verre_clair",
+   "repere": "Verre limpide et verre rayé",
+   "icone": "connectedglass:clear_glass",
+   "x": 5,
+   "y": -5,
+   "apres": [
+    "de_verre_bord"
+   ],
+   "taches": [
+    [
+     "item",
+     "connectedglass:clear_glass",
+     1
+    ],
+    [
+     "item",
+     "connectedglass:scratched_glass",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "4 verres sans bordure donnent le verre limpide, 4 verres limpides le verre rayé"
+  },
+  {
+   "cle": "de_verre_encadre",
+   "repere": "Verres encadré et carrelé teints",
+   "icone": "createframed:white_stained_framed_glass",
+   "x": 7,
+   "y": -5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "createframed:{couleur}_stained_framed_glass",
+     1,
+     "Verre teinté encadré (couleur au choix)"
+    ],
+    [
+     "choix",
+     "createframed:{couleur}_stained_tiled_glass",
+     1,
+     "Verre teinté carrelé (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Framed : au tailleur de pierre à partir de verre teint ; 16 couleurs"
+  },
+  {
+   "cle": "de_fenetre_alliage",
+   "repere": "Fenêtre en alliage",
+   "icone": "createframed:andesite_alloy_window",
+   "x": 9,
+   "y": -5,
+   "apres": [
+    "de_verre_encadre"
+   ],
+   "taches": [
+    [
+     "item",
+     "createframed:andesite_alloy_window",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 alliages d'andésite autour d'un verre ; existe aussi en zinc (pépites)"
+  },
+  {
+   "cle": "de_cadre",
+   "repere": "Cube à cadre",
+   "icone": "framedblocks:framed_cube",
+   "x": 3,
+   "y": -3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "framedblocks:framed_cube",
+     8
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "FramedBlocks : 4 planches et 4 bâtons ; clic droit avec un bloc pour lui donner son apparence"
+  },
+  {
+   "cle": "de_scie_cadre",
+   "repere": "Scie à cadres",
+   "icone": "framedblocks:framing_saw",
+   "x": 5.5,
+   "y": -3,
+   "apres": [
+    "de_cadre"
+   ],
+   "taches": [
+    [
+     "item",
+     "framedblocks:framing_saw",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lingot de fer sur 3 cubes à cadre ; découpe le cube en pentes, dalles, escaliers, panneaux…"
+  },
+  {
+   "cle": "de_marteau_cadre",
+   "repere": "Marteau et clé à cadre",
+   "icone": "framedblocks:framed_hammer",
+   "x": 7.5,
+   "y": -3,
+   "apres": [
+    "de_scie_cadre"
+   ],
+   "taches": [
+    [
+     "item",
+     "framedblocks:framed_hammer",
+     1
+    ],
+    [
+     "item",
+     "framedblocks:framed_wrench",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "marteau : 2 cubes, 2 bâtons ; clé : 2 cubes, 2 bâtons ; rôle exact non vérifié"
+  },
+  {
+   "cle": "de_plan",
+   "repere": "Plan de cadre",
+   "icone": "framedblocks:framed_blueprint",
+   "x": 9.5,
+   "y": -3,
+   "apres": [
+    "de_marteau_cadre"
+   ],
+   "taches": [
+    [
+     "item",
+     "framedblocks:framed_blueprint",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "papier entouré de 4 cubes à cadre ; rôle (copie d'un bloc habillé) non vérifié"
+  },
+  {
+   "cle": "de_scie_auto",
+   "repere": "Scie à cadres motorisée",
+   "icone": "framedblocks:powered_framing_saw",
+   "x": 11.5,
+   "y": -3,
+   "apres": [
+    "de_scie_cadre"
+   ],
+   "taches": [
+    [
+     "item",
+     "framedblocks:powered_framing_saw",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 redstones, lingot de fer, 3 cubes à cadre"
+  },
+  {
+   "cle": "de_zinc",
+   "repere": "Lingot de zinc",
+   "icone": "create:zinc_ingot",
+   "x": 3,
+   "y": -1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:zinc_ingot",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "Copycats+ : toutes les formes se taillent dans un lingot de zinc au tailleur de pierre"
+  },
+  {
+   "cle": "de_copy_poutre",
+   "repere": "Poutre et dalle copieuses",
+   "icone": "copycats:copycat_beam",
+   "x": 5,
+   "y": -1,
+   "apres": [
+    "de_zinc"
+   ],
+   "taches": [
+    [
+     "item",
+     "copycats:copycat_beam",
+     1
+    ],
+    [
+     "item",
+     "copycats:copycat_slab",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "poutre au tailleur de pierre ; 2 poutres font une dalle ; clic droit avec un bloc pour copier son apparence"
+  },
+  {
+   "cle": "de_copy_bloc",
+   "repere": "Bloc, clôture et mur copieurs",
+   "icone": "copycats:copycat_block",
+   "x": 7,
+   "y": -1,
+   "apres": [
+    "de_copy_poutre"
+   ],
+   "taches": [
+    [
+     "item",
+     "copycats:copycat_block",
+     1
+    ],
+    [
+     "item",
+     "copycats:copycat_fence",
+     1
+    ],
+    [
+     "item",
+     "copycats:copycat_wall",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "bloc : 2 dalles ; clôture, mur, porte, échelle au tailleur de pierre"
+  },
+  {
+   "cle": "de_copy_panneau",
+   "repere": "Panneau et marche de Create",
+   "icone": "create:copycat_panel",
+   "x": 9,
+   "y": -1,
+   "apres": [
+    "de_copy_bloc"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copycat_panel",
+     1
+    ],
+    [
+     "item",
+     "create:copycat_step",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "les deux formes d'origine de Create, convertibles depuis les formes de Copycats+"
+  },
+  {
+   "cle": "de_alliage",
+   "repere": "Alliage d'andésite",
+   "icone": "create:andesite_alloy",
+   "x": 3,
+   "y": 1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:andesite_alloy",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Deco et Design n' Decor taillent leurs blocs dans l'alliage d'andésite"
+  },
+  {
+   "cle": "de_barreaux",
+   "repere": "Barreaux et passerelle",
+   "icone": "createdeco:andesite_bars",
+   "x": 5,
+   "y": 1,
+   "apres": [
+    "de_alliage"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdeco:andesite_bars",
+     1
+    ],
+    [
+     "item",
+     "createdeco:andesite_catwalk",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Deco : au tailleur de pierre depuis l'alliage ; mêmes familles en cuivre, fer, zinc, fer industriel, laiton"
+  },
+  {
+   "cle": "de_lampe_cage",
+   "repere": "Lampe à cage",
+   "icone": "createdeco:yellow_andesite_lamp",
+   "x": 7,
+   "y": 1,
+   "apres": [
+    "de_barreaux"
+   ],
+   "taches": [
+    [
+     "choix",
+     "createdeco:{couleur}_andesite_lamp",
+     1,
+     "Lampe en andésite (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "colonne alliage, torche, tôle d'andésite (alliage passé à la presse) ; torche de redstone pour la lampe rouge"
+  },
+  {
+   "cle": "de_briques_deco",
+   "repere": "Briques colorées",
+   "icone": "createdeco:scarlet_bricks",
+   "x": 9,
+   "y": 1,
+   "apres": [
+    "de_lampe_cage"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdeco:scarlet_bricks",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "8 briques autour d'un bloc de crimsite ; scorchia pour les briques « dusk » ; formes longues, courtes, en coin au tailleur de pierre"
+  },
+  {
+   "cle": "de_sol_metal",
+   "repere": "Sol et boulons en métal",
+   "icone": "dndecor:andesite_floor",
+   "x": 3,
+   "y": 3,
+   "apres": [
+    "de_alliage"
+   ],
+   "taches": [
+    [
+     "item",
+     "dndecor:andesite_floor",
+     1
+    ],
+    [
+     "item",
+     "dndecor:andesite_dot_bolt",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Design n' Decor : au tailleur de pierre depuis l'alliage d'andésite"
+  },
+  {
+   "cle": "de_grille",
+   "repere": "Grille ornée",
+   "icone": "dndecor:ornate_grate",
+   "x": 5,
+   "y": 3,
+   "apres": [
+    "de_sol_metal"
+   ],
+   "taches": [
+    [
+     "item",
+     "dndecor:ornate_grate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 lingots de fer et 4 bâtons"
+  },
+  {
+   "cle": "de_phare",
+   "repere": "Phare et lampe",
+   "icone": "dndecor:andesite_frontlight",
+   "x": 7,
+   "y": 3,
+   "apres": [
+    "de_grille"
+   ],
+   "taches": [
+    [
+     "item",
+     "dndecor:andesite_frontlight",
+     1
+    ],
+    [
+     "item",
+     "dndecor:andesite_lamp",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "phare : alliage ×2, pierre, et poudre de glowstone, cristal de prismarine ou bâton de blaze (le cristal de prismarine suffit au palier 1) ; 4 phares font une lampe"
+  },
+  {
+   "cle": "de_applique",
+   "repere": "Applique et bougeoir",
+   "icone": "supplementaries:sconce",
+   "x": 3,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:sconce",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:candle_holder",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Supplementaries : applique = torche + 3 pépites de fer ; bougeoir = bougie sur lingot de fer"
+  },
+  {
+   "cle": "de_lanterne_papier",
+   "repere": "Lanterne en papier et lampe",
+   "icone": "twigs:paper_lantern",
+   "x": 5,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "twigs:paper_lantern",
+     1
+    ],
+    [
+     "item",
+     "twigs:lamp",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Twigs : torche entourée de 8 papiers ; lampe : 7 lingots de fer, torche, charbon"
+  },
+  {
+   "cle": "de_lampadaire",
+   "repere": "Lampadaire",
+   "icone": "mcwlights:classic_street_lamp",
+   "x": 7,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwlights:classic_street_lamp",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Macaw's Lights : colonne lanterne, clôture en bois, muret de pierre taillée"
+  },
+  {
+   "cle": "de_lustre",
+   "repere": "Lustre et torche tiki",
+   "icone": "mcwlights:iron_chandelier",
+   "x": 9,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwlights:iron_chandelier",
+     1
+    ],
+    [
+     "choix",
+     "mcwlights:{bois}_tiki_torch",
+     1,
+     "Torche tiki (bois au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "lustre : 4 lingots de fer, 2 rayons de miel, 2 ficelles ; tiki : torche sur clôture"
+  },
+  {
+   "cle": "de_megatorche",
+   "repere": "Mégatorche",
+   "icone": "torchmaster:megatorch",
+   "x": 11.5,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "torchmaster:megatorch",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Torchmaster : 3 torches, 2 diamants, 2 bûches, 2 blocs d'or ; empêche l'apparition de monstres autour d'elle (rayon non vérifié)"
+  },
+  {
+   "cle": "de_sac_couchage",
+   "repere": "Sac de couchage",
+   "icone": "comforts:sleeping_bag_white",
+   "x": 3,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "comforts:sleeping_bag_{couleur}",
+     1,
+     "Sac de couchage (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Comforts : 3 laines blanches en colonne ; se reteint ; ne change pas le point de réapparition (non vérifié)"
+  },
+  {
+   "cle": "de_hamac",
+   "repere": "Hamac",
+   "icone": "comforts:rope_and_nail",
+   "x": 5,
+   "y": 7,
+   "apres": [
+    "de_sac_couchage"
+   ],
+   "taches": [
+    [
+     "item",
+     "comforts:rope_and_nail",
+     1
+    ],
+    [
+     "choix",
+     "comforts:hammock_{couleur}",
+     1,
+     "Hamac (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "hamac : laine entre 2 bâtons et 2 ficelles ; corde et clou : 3 ficelles + lingot de fer, pour l'accrocher"
+  },
+  {
+   "cle": "de_craie",
+   "repere": "Craie",
+   "icone": "chalk:chalk",
+   "x": 7,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "chalk:chalk",
+     1
+    ],
+    [
+     "item",
+     "chalk:chalk_box",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Chalk : un bloc de calcite donne une craie ; boîte : 5 papiers + boule de slime ; trace des marques au sol et aux murs"
+  },
+  {
+   "cle": "de_amendments",
+   "repere": "Lanternes murales et pots suspendus",
+   "icone": "amendments:wall_lantern",
+   "x": 9,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Amendments : objets sans recette, obtenus en posant l'objet vanilla autrement (lanterne contre un mur, pot de fleurs au plafond, tapis sur escalier) ; gestes non vérifiés dans les fichiers"
+  },
+  {
+   "cle": "de_tableau",
+   "repere": "Tableau sur mesure",
+   "icone": "immersive_paintings:painting",
+   "x": 3,
+   "y": 9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_paintings:painting",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Immersive Paintings : une teinture entourée de 8 papiers ; version luisante avec une poche d'encre luisante"
+  },
+  {
+   "cle": "de_graffiti",
+   "repere": "Graffiti",
+   "icone": "immersive_paintings:graffiti",
+   "x": 5,
+   "y": 9,
+   "apres": [
+    "de_tableau"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_paintings:graffiti",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "7 teintures, poudre à canon, seau"
+  },
+  {
+   "cle": "de_chevalet",
+   "repere": "Chevalet et palette",
+   "icone": "xercapaint:item_easel",
+   "x": 7,
+   "y": 9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "xercapaint:item_easel",
+     1
+    ],
+    [
+     "item",
+     "xercapaint:item_palette",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Joy of Painting : chevalet = 5 bâtons ; palette = pinceau (brush) sur 3 planches"
+  },
+  {
+   "cle": "de_toile",
+   "repere": "Toile",
+   "icone": "xercapaint:item_canvas",
+   "x": 9,
+   "y": 9,
+   "apres": [
+    "de_chevalet"
+   ],
+   "taches": [
+    [
+     "item",
+     "xercapaint:item_canvas",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "papier entouré de 8 bâtons ; 4 toiles font une grande toile"
+  },
+  {
+   "cle": "de_statues",
+   "repere": "Poser un porte-armure",
+   "icone": "minecraft:armor_stand",
+   "x": 11,
+   "y": 9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:armor_stand",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Armor Statues : menu de pose, verrouillage et râtelier à outils pour les porte-armures ; façon d'ouvrir le menu non vérifiée"
+  },
+  {
+   "cle": "de_marteau",
+   "repere": "Marteau de menuisier",
+   "icone": "handcrafted:hammer",
+   "x": -3,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "handcrafted:hammer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Handcrafted : 2 lingots de fer et 2 bâtons ; rôle (changer l'aspect d'un meuble) non vérifié"
+  },
+  {
+   "cle": "de_chaise_table",
+   "repere": "Chaise et table",
+   "icone": "handcrafted:oak_chair",
+   "x": -5.5,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "handcrafted:{bois}_chair",
+     1,
+     "Chaise (bois au choix)"
+    ],
+    [
+     "choix",
+     "handcrafted:{bois}_table",
+     1,
+     "Table (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "chaise : dalle, 2 planches, 2 bâtons ; table : 3 planches, 2 bâtons"
+  },
+  {
+   "cle": "de_canape",
+   "repere": "Coussin et canapé",
+   "icone": "handcrafted:white_cushion",
+   "x": -7.5,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "handcrafted:{couleur}_cushion",
+     1,
+     "Coussin (couleur au choix)"
+    ],
+    [
+     "choix",
+     "handcrafted:{bois}_couch",
+     1,
+     "Canapé (bois au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "coussin : 6 laines et 3 plumes ; canapé : 2 laines, coussin, 3 planches"
+  },
+  {
+   "cle": "de_lit",
+   "repere": "Lit à baldaquin",
+   "icone": "handcrafted:white_sheet",
+   "x": -9.5,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "handcrafted:{couleur}_sheet",
+     1,
+     "Drap (couleur au choix)"
+    ],
+    [
+     "choix",
+     "handcrafted:{bois}_fancy_bed",
+     1,
+     "Lit (bois au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "drap : 3 laines ; lit : coussin, drap, 2 laines, 4 planches"
+  },
+  {
+   "cle": "de_cuisine",
+   "repere": "Cuisine équipée",
+   "icone": "handcrafted:oak_counter",
+   "x": -11.5,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "handcrafted:{bois}_counter",
+     1,
+     "Comptoir (bois au choix)"
+    ],
+    [
+     "choix",
+     "handcrafted:{bois}_cupboard",
+     1,
+     "Placard mural (bois au choix)"
+    ],
+    [
+     "item",
+     "handcrafted:oven",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "comptoir : 3 calcites, 2 planches, coffre ; placard : 8 planches, coffre ; four : 6 briques, barreaux de fer, fumoir ; hotte : tuyau de hotte + 3 barreaux de fer"
+  },
+  {
+   "cle": "de_vaisselle",
+   "repere": "Vaisselle et pots",
+   "icone": "handcrafted:terracotta_plate",
+   "x": -13.5,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "handcrafted:terracotta_plate",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:wood_cup",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:terracotta_medium_pot",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "assiette : 3 terres cuites ; tasse : 3 dalles de bois ; pot moyen : 6 terres cuites"
+  },
+  {
+   "cle": "de_trophee",
+   "repere": "Trophée et moulures",
+   "icone": "handcrafted:bear_trophy",
+   "x": -15.5,
+   "y": -9,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "handcrafted:bear_trophy",
+     1
+    ],
+    [
+     "item",
+     "handcrafted:stone_corner_trim",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "trophée d'ours : une morue crue entourée de 8 planches ; moulure d'angle : 5 pierres ; d'autres trophées demandent une tête de créature"
+  },
+  {
+   "cle": "de_marteau_meuble",
+   "repere": "Marteau à meubles",
+   "icone": "another_furniture:furniture_hammer",
+   "x": -3,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "another_furniture:furniture_hammer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Another Furniture : 2 planches, dalle de bois, 2 bâtons ; rôle non vérifié"
+  },
+  {
+   "cle": "de_af_chaise",
+   "repere": "Chaise, table et étagère",
+   "icone": "another_furniture:oak_chair",
+   "x": -5,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "another_furniture:{bois}_chair",
+     1,
+     "Chaise (bois au choix)"
+    ],
+    [
+     "choix",
+     "another_furniture:{bois}_table",
+     1,
+     "Table (bois au choix)"
+    ],
+    [
+     "choix",
+     "another_furniture:{bois}_shelf",
+     1,
+     "Étagère (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "chaise : 3 planches, 2 bâtons ; table : 3 planches, 2 bâtons ; étagère : 3 planches, 1 bâton"
+  },
+  {
+   "cle": "de_af_sofa",
+   "repere": "Sofa et tabourets",
+   "icone": "another_furniture:white_sofa",
+   "x": -7,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "another_furniture:{couleur}_sofa",
+     1,
+     "Canapé (couleur au choix)"
+    ],
+    [
+     "choix",
+     "another_furniture:{couleur}_stool",
+     1,
+     "Tabouret (couleur au choix)"
+    ],
+    [
+     "choix",
+     "another_furniture:{couleur}_tall_stool",
+     1,
+     "Tabouret haut (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "sofa : 2 planches, 3 laines, 2 bâtons ; tabouret : 2 planches, laine, 2 bâtons"
+  },
+  {
+   "cle": "de_af_rideau",
+   "repere": "Rideaux et volets",
+   "icone": "another_furniture:white_curtain",
+   "x": -9,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "another_furniture:{couleur}_curtain",
+     1,
+     "Rideau (couleur au choix)"
+    ],
+    [
+     "choix",
+     "another_furniture:{bois}_shutter",
+     1,
+     "Volet (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "rideau : 2 bâtons sur 4 laines ; volet : 6 dalles de chêne"
+  },
+  {
+   "cle": "de_af_lampe",
+   "repere": "Lampe et sonnette",
+   "icone": "another_furniture:white_lamp",
+   "x": -11,
+   "y": -7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "another_furniture:{couleur}_lamp",
+     1,
+     "Lampe (couleur au choix)"
+    ],
+    [
+     "item",
+     "another_furniture:service_bell",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "lampe : 3 laines, torche, bâton ; sonnette de comptoir : pépite sur 3 lingots de fer"
+  },
+  {
+   "cle": "de_mf_porte",
+   "repere": "Portes et tiroirs de meuble",
+   "icone": "mcwfurnitures:cabinet_door",
+   "x": -3,
+   "y": -5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwfurnitures:cabinet_door",
+     1
+    ],
+    [
+     "item",
+     "mcwfurnitures:cabinet_drawer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Furniture : pièces de base, bâtons + coffre + pépite de fer"
+  },
+  {
+   "cle": "de_mf_armoire",
+   "repere": "Armoire et commode",
+   "icone": "mcwfurnitures:oak_wardrobe",
+   "x": -5,
+   "y": -5,
+   "apres": [
+    "de_mf_porte"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwfurnitures:{bois}_wardrobe",
+     1,
+     "Armoire (bois au choix)"
+    ],
+    [
+     "choix",
+     "mcwfurnitures:{bois}_drawer",
+     1,
+     "Commode (bois au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "8 bûches de chêne autour d'une porte de meuble (armoire) ou d'un tiroir de meuble (commode)"
+  },
+  {
+   "cle": "de_mf_evier",
+   "repere": "Évier de cuisine",
+   "icone": "mcwfurnitures:oak_kitchen_sink",
+   "x": -7,
+   "y": -5,
+   "apres": [
+    "de_mf_porte"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwfurnitures:{bois}_kitchen_sink",
+     1,
+     "Évier (bois au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "2 dalles, chaudron, 4 bûches, 2 seaux d'eau"
+  },
+  {
+   "cle": "de_mf_canape",
+   "repere": "Méridienne et canapé",
+   "icone": "mcwfurnitures:white_chaise",
+   "x": -9,
+   "y": -5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwfurnitures:{couleur}_chaise",
+     1,
+     "Méridienne (couleur au choix)"
+    ],
+    [
+     "choix",
+     "mcwfurnitures:{couleur}_couch",
+     1,
+     "Canapé (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "méridienne : 3 laines sur 2 planches de chêne ; canapé : une laine sur une méridienne"
+  },
+  {
+   "cle": "de_in_fauteuil",
+   "repere": "Fauteuil et table murale",
+   "icone": "interiors:white_chair",
+   "x": -11,
+   "y": -5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "interiors:{couleur}_chair",
+     1,
+     "Fauteuil (couleur au choix)"
+    ],
+    [
+     "item",
+     "interiors:wall_mounted_table",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Interiors : fauteuil = dalle de bois + planche + laine (sans forme) ; table murale = planche, dalle, planche"
+  },
+  {
+   "cle": "de_toit",
+   "repere": "Toit en bois",
+   "icone": "mcwroofs:oak_roof",
+   "x": -3,
+   "y": -3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwroofs:{bois}_roof",
+     4,
+     "Toit (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Roofs : 2 bûches de chêne et 1 bâton ; variantes pentue, basse, faîtière ; toit de chaume avec des bottes de foin"
+  },
+  {
+   "cle": "de_toit_pierre",
+   "repere": "Toit en pierre",
+   "icone": "mcwroofs:stone_roof",
+   "x": -5,
+   "y": -3,
+   "apres": [
+    "de_toit"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwroofs:stone_roof",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "au tailleur de pierre depuis la pierre ; les toits colorés se taillent dans la terre cuite teinte"
+  },
+  {
+   "cle": "de_gouttiere",
+   "repere": "Gouttière",
+   "icone": "mcwroofs:rain_gutter",
+   "x": -7,
+   "y": -3,
+   "apres": [
+    "de_toit_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwroofs:rain_gutter",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "3 pépites de fer"
+  },
+  {
+   "cle": "de_fenetre",
+   "repere": "Base de vitre et fenêtre",
+   "icone": "mcwwindows:window_base",
+   "x": -9,
+   "y": -3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwwindows:window_base",
+     1
+    ],
+    [
+     "choix",
+     "mcwwindows:{bois}_window",
+     1,
+     "Fenêtre (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Windows : base = verre entouré de 8 bâtons ; fenêtre = 4 bases autour d'une bûche"
+  },
+  {
+   "cle": "de_volets",
+   "repere": "Volets et stores",
+   "icone": "mcwwindows:oak_shutter",
+   "x": -11,
+   "y": -3,
+   "apres": [
+    "de_fenetre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwwindows:{bois}_shutter",
+     1,
+     "Volet (bois au choix)"
+    ],
+    [
+     "choix",
+     "mcwwindows:{bois}_blinds",
+     1,
+     "Store (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "volet : 3 trappes de chêne en colonne ; store : 3 dalles sur 6 bâtons"
+  },
+  {
+   "cle": "de_rideaux",
+   "repere": "Rideaux et tringle",
+   "icone": "mcwwindows:white_curtain",
+   "x": -13,
+   "y": -3,
+   "apres": [
+    "de_volets"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwwindows:{couleur}_curtain",
+     1,
+     "Rideau (couleur au choix)"
+    ],
+    [
+     "choix",
+     "mcwwindows:{bois}_curtain_rod",
+     1,
+     "Tringle à rideau (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "rideau : 2 laines en colonne ; tringle : bûche entre 2 bâtons"
+  },
+  {
+   "cle": "de_porte_grange",
+   "repere": "Porte de grange",
+   "icone": "mcwdoors:oak_barn_door",
+   "x": -3,
+   "y": -1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwdoors:{bois}_barn_door",
+     1,
+     "Porte de grange (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Doors : 2 bâtons sur 4 planches"
+  },
+  {
+   "cle": "de_patron",
+   "repere": "Patron de porte",
+   "icone": "mcwdoors:print_oak",
+   "x": -5,
+   "y": -1,
+   "apres": [
+    "de_porte_grange"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwdoors:print_{bois}",
+     1,
+     "Patron de porte (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "une porte entourée de 4 papiers ; le patron sert d'ingrédient aux portes de style (2 planches + patron)"
+  },
+  {
+   "cle": "de_herse",
+   "repere": "Herse et porte de garage",
+   "icone": "mcwdoors:iron_portcullis",
+   "x": -7,
+   "y": -1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwdoors:iron_portcullis",
+     1
+    ],
+    [
+     "choix",
+     "mcwdoors:garage_{couleur}_door",
+     1,
+     "Porte de garage (couleur au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "herse : 3 barreaux sur 3 lingots de fer ; garage : verre + 5 lingots de fer"
+  },
+  {
+   "cle": "de_trappe",
+   "repere": "Trappe vitrée",
+   "icone": "mcwtrpdoors:oak_glass_trapdoor",
+   "x": -9,
+   "y": -1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwtrpdoors:{bois}_glass_trapdoor",
+     1,
+     "Trappe vitrée (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Trapdoors : 4 planches et 2 vitres ; les trappes de style passent aussi par un patron"
+  },
+  {
+   "cle": "de_balcon",
+   "repere": "Balcon et escalier de loft",
+   "icone": "mcwstairs:oak_balcony",
+   "x": -11,
+   "y": -1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwstairs:{bois}_balcony",
+     1,
+     "Balcon (bois au choix)"
+    ],
+    [
+     "choix",
+     "mcwstairs:{bois}_loft_stairs",
+     1,
+     "Escalier de loft (bois au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "Macaw's Stairs : balcon = 6 bâtons et 2 clôtures ; escalier = 3 bûches écorcées en diagonale"
+  },
+  {
+   "cle": "de_pince",
+   "repere": "Pince",
+   "icone": "mcwbridges:pliers",
+   "x": -3,
+   "y": 1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwbridges:pliers",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Bridges : 2 lingots et 3 pépites de fer ; rôle non vérifié"
+  },
+  {
+   "cle": "de_pont",
+   "repere": "Pont en bois",
+   "icone": "mcwbridges:oak_log_bridge_middle",
+   "x": -5,
+   "y": 1,
+   "apres": [
+    "de_pince"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwbridges:{bois}_log_bridge_middle",
+     4,
+     "Pont en rondins (bois au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "2 clôtures sur 3 dalles de chêne ; pile de pont : clôture entre 2 bûches"
+  },
+  {
+   "cle": "de_pont_fer",
+   "repere": "Ponts de fer et de verre",
+   "icone": "mcwbridges:iron_bridge",
+   "x": -7,
+   "y": 1,
+   "apres": [
+    "de_pont"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwbridges:iron_bridge",
+     1
+    ],
+    [
+     "item",
+     "mcwbridges:glass_bridge",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "fer : 4 pépites sur 3 lingots ; verre : 2 vitres sur 3 verres"
+  },
+  {
+   "cle": "de_cloture",
+   "repere": "Clôtures de jardin",
+   "icone": "mcwfences:oak_picket_fence",
+   "x": -9,
+   "y": 1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "mcwfences:{bois}_picket_fence",
+     1,
+     "Clôture (bois au choix)"
+    ],
+    [
+     "choix",
+     "mcwfences:{bois}_hedge",
+     1,
+     "Haie (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Fences : palissade = 4 bûches, planche, bâton ; haie = 4 feuillages ; clôtures métalliques au tailleur de pierre depuis des barreaux de fer"
+  },
+  {
+   "cle": "de_chemin",
+   "repere": "Dallages",
+   "icone": "mcwpaths:stone_flagstone",
+   "x": -11,
+   "y": 1,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwpaths:stone_flagstone",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Paths : au tailleur de pierre depuis la pierre taillée (dalles, appareillages, moulin) ; chemin de planches : une dalle de bois"
+  },
+  {
+   "cle": "de_lin",
+   "repere": "Lin",
+   "icone": "supplementaries:flax",
+   "x": -3,
+   "y": 3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:flax",
+     3
+    ]
+   ],
+   "xp": 20,
+   "note": "Supplementaries : lin sauvage dans le monde, graines dans les coffres (donjons, puits de mine, avant-postes, épaves) et les urnes"
+  },
+  {
+   "cle": "de_corde",
+   "repere": "Corde",
+   "icone": "supplementaries:rope",
+   "x": -5,
+   "y": 3,
+   "apres": [
+    "de_lin"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:rope",
+     3
+    ]
+   ],
+   "xp": 10,
+   "note": "3 lins ou 3 ficelles"
+  },
+  {
+   "cle": "de_sac",
+   "repere": "Sac",
+   "icone": "supplementaries:sack",
+   "x": -7,
+   "y": 3,
+   "apres": [
+    "de_corde"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:sack",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "7 lins (ou blés) et une ficelle ; petit stockage portable"
+  },
+  {
+   "cle": "de_bocal",
+   "repere": "Bocal et cage",
+   "icone": "supplementaries:jar",
+   "x": -9,
+   "y": 3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:jar",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:cage",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "bocal : 7 verres et une dalle de bois ; cage : 3 lingots de fer, 2 barreaux, 3 dalles de bois"
+  },
+  {
+   "cle": "de_etagere",
+   "repere": "Étagère et piédestal",
+   "icone": "supplementaries:item_shelf",
+   "x": -11,
+   "y": 3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:item_shelf",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:pedestal",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "étagère : 3 dalles de bois ; piédestal : 6 dalles de pierre taillée et une pierre taillée"
+  },
+  {
+   "cle": "de_girouette",
+   "repere": "Girouette",
+   "icone": "supplementaries:wind_vane",
+   "x": -3,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:wind_vane",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 lingots de fer, barreaux de fer, redstone"
+  },
+  {
+   "cle": "de_soufflet",
+   "repere": "Soufflet",
+   "icone": "supplementaries:bellows",
+   "x": -5,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:bellows",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "6 dalles de bois et 2 cuirs"
+  },
+  {
+   "cle": "de_robinet",
+   "repere": "Robinet",
+   "icone": "supplementaries:faucet",
+   "x": -7,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:faucet",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bâton et 4 lingots de fer"
+  },
+  {
+   "cle": "de_poulie",
+   "repere": "Poulie et plateau tournant",
+   "icone": "supplementaries:pulley_block",
+   "x": -9,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:pulley_block",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:turn_table",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "poulie : 4 planches, 2 dalles, 2 lingots de fer ; plateau : 3 planches, 4 pierres taillées, cuivre, redstone"
+  },
+  {
+   "cle": "de_cle",
+   "repere": "Clé à molette",
+   "icone": "supplementaries:wrench",
+   "x": -11,
+   "y": 5,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:wrench",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 lingots de cuivre ; rôle (tourner les blocs) non vérifié"
+  },
+  {
+   "cle": "de_panneau",
+   "repere": "Panneau d'affichage et enseigne",
+   "icone": "supplementaries:notice_board",
+   "x": -3,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:notice_board",
+     1
+    ],
+    [
+     "choix",
+     "supplementaries:way_sign_{bois}",
+     1,
+     "Panneau de direction (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "panneau : papier entouré de 8 planches ; enseigne directionnelle : une pancarte de chêne en donne 2"
+  },
+  {
+   "cle": "de_drapeau",
+   "repere": "Drapeau",
+   "icone": "supplementaries:flag_white",
+   "x": -5,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "supplementaries:flag_{couleur}",
+     1,
+     "Drapeau (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "6 laines blanches et un bâton"
+  },
+  {
+   "cle": "de_jardiniere",
+   "repere": "Jardinière et bac à fleurs",
+   "icone": "supplementaries:planter",
+   "x": -7,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:planter",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:flower_box",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "jardinière : 6 briques, poudre d'os, terre ; bac : 5 dalles de bois, terre"
+  },
+  {
+   "cle": "de_horloge",
+   "repere": "Horloge et sablier",
+   "icone": "supplementaries:clock_block",
+   "x": -9,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:clock_block",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:hourglass",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "horloge : une horloge entourée de 8 planches ; sablier : 2 lingots d'or et 5 verres"
+  },
+  {
+   "cle": "de_globe",
+   "repere": "Globe",
+   "icone": "supplementaries:globe",
+   "x": -11,
+   "y": 7,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:globe",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "aucune recette de base : coffres au trésor des épaves et coffre du galion de Supplementaries"
+  },
+  {
+   "cle": "de_coffre_fort",
+   "repere": "Coffre-fort",
+   "icone": "supplementaries:safe",
+   "x": -16,
+   "y": 7,
+   "apres": [
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:safe",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "recette spéciale supplementaries:safe : une boîte de shulker et un lingot de netherite"
+  },
+  {
+   "cle": "de_effortless",
+   "repere": "Construire plus vite",
+   "icone": "effortlessbuilding:randomizer_tool",
+   "x": 0,
+   "y": -3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Effortless Building : modes de construction (lignes, murs, miroir…) ; touches non vérifiées"
+  },
+  {
+   "cle": "de_aleatoire",
+   "repere": "Sac aléatoire",
+   "icone": "effortlessbuilding:randomizer_tool",
+   "x": 0,
+   "y": -5,
+   "apres": [
+    "de_effortless"
+   ],
+   "taches": [
+    [
+     "item",
+     "effortlessbuilding:randomizer_tool",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 lingots de fer, une fleur, redstone ; pose un bloc au hasard parmi ceux qu'il contient (non vérifié)"
+  },
+  {
+   "cle": "de_fetes_noel",
+   "repere": "Décorations de Noël",
+   "icone": "mcwholidays:christmas_tree_base",
+   "x": 0,
+   "y": 3,
+   "apres": [
+    "de_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwholidays:christmas_tree_base",
+     1
+    ],
+    [
+     "item",
+     "mcwholidays:garland",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Macaw's Holidays : pied de sapin = 4 feuillages de sapin et une bûche de sapin ; guirlande = 3 feuillages de sapin"
+  },
+  {
+   "cle": "de_fetes_halloween",
+   "repere": "Décorations d'Halloween",
+   "icone": "mcwholidays:scarecrow",
+   "x": 0,
+   "y": 5,
+   "apres": [
+    "de_fetes_noel"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwholidays:scarecrow",
+     1
+    ],
+    [
+     "item",
+     "mcwholidays:gravestone",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "épouvantail : citrouille sculptée, botte de foin, 2 blés ; pierre tombale au tailleur de pierre depuis la pierre"
+  },
+  {
+   "cle": "de_gazebo",
+   "repere": "Kiosque de village",
+   "icone": "minecraft:bookshelf",
+   "x": 0,
+   "y": 7.5,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "Gazebos : kiosques ajoutés aux villages (plaine, désert, savane, taïga, neige), avec un coffre (table gazebo:chests/gazebo)"
+  },
+  {
+   "cle": "de_alchimiste",
+   "repere": "Établi d'alchimie",
+   "icone": "chipped:alchemy_bench",
+   "x": -6,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "chipped:alchemy_bench",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Chipped : établi, alambic (bâton de blaze), table d'enchantement, 4 dalles de bois ; transforme blocs de minerai (fer, or, diamant, émeraude, lapis, charbon, netherite), améthyste, glowstone, cuivre ciré, éponge"
+  },
+  {
+   "cle": "de_velours",
+   "repere": "Velours",
+   "icone": "dndecor:white_velvet_block",
+   "x": -4,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "choix",
+     "dndecor:{couleur}_velvet_block",
+     1,
+     "Bloc de velours (couleur au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "Design n' Decor : 2 laines et 2 pépites de laiton"
+  },
+  {
+   "cle": "de_fenetre_laiton",
+   "repere": "Fenêtre et barreaux en laiton",
+   "icone": "createframed:brass_window",
+   "x": -2,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "createframed:brass_window",
+     1
+    ],
+    [
+     "item",
+     "createdeco:brass_bars",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "fenêtre : 3 pépites de laiton autour d'un verre ; barreaux au tailleur de pierre depuis un lingot de laiton"
+  },
+  {
+   "cle": "de_lanterne_fauve",
+   "repere": "Lanterne fauve et lampe d'effroi",
+   "icone": "torchmaster:feral_flare_lantern",
+   "x": 0,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "torchmaster:feral_flare_lantern",
+     1
+    ],
+    [
+     "item",
+     "torchmaster:dreadlamp",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lanterne : 2 lingots d'or, 2 verres, poudre de glowstone ; lampe d'effroi : 5 obsidiennes, 2 vitres, glowstone, teinture noire ; effets non vérifiés"
+  },
+  {
+   "cle": "de_jardin_lumiere",
+   "repere": "Lumières de jardin",
+   "icone": "mcwlights:garden_light",
+   "x": 2,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "mcwlights:garden_light",
+     1
+    ],
+    [
+     "choix",
+     "mcwlights:{bois}_ceiling_fan_light",
+     1,
+     "Ventilateur de plafond (bois au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "Macaw's Lights : lampe de jardin = 3 pépites, lingot de fer, poudre de glowstone ; ventilateur-plafonnier = pépite, 2 lingots, dalle, poudre de glowstone"
+  },
+  {
+   "cle": "de_cube_lumi",
+   "repere": "Cube à cadre lumineux",
+   "icone": "framedblocks:framed_glowing_cube",
+   "x": 4,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "framedblocks:framed_glowing_cube",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "FramedBlocks : cube à cadre entouré de 4 poudres de glowstone"
+  },
+  {
+   "cle": "de_pierres_twigs",
+   "repere": "Rhyolite, schiste et pierre de sang",
+   "icone": "twigs:rhyolite",
+   "x": 6,
+   "y": 13,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "twigs:rhyolite",
+     1
+    ],
+    [
+     "item",
+     "twigs:schist",
+     1
+    ],
+    [
+     "item",
+     "twigs:bloodstone",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Twigs : 2 quartz du Nether + 2 sables rouges (rhyolite), 2 boules d'argile (schiste) ou 2 pépites de fer (pierre de sang)"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier3",
+   "x": -13.5,
+   "y": 7
+  },
+  {
+   "quete": "p_palier2",
+   "x": 0,
+   "y": 11
+  }
+ ]
+}

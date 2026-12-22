@@ -1,0 +1,299 @@
+# Textes du chapitre « nucleaire » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:nucleaire]
+titre: Nucléaire
+sous-titre:
+
+
+[nu_uranium]
+# tâche : obtenir createnuclear:raw_uranium x8
+# note : Minerai d'uranium : Overworld, entre Y -63 et Y 16, le plus souvent en profondeur. Il lâche de l'uranium brut. Prérequis Create (autres chapitres) : roues de broyage, mélangeur, presse et bassin, ventilateur, déployeur, fabricateurs mécaniques, mécanisme de précision, laiton. Seul le contrôleur du réacteur est verrouillé au palier 4 : tout le reste se prépare avant.
+titre: Uranium brut
+sous-titre:
+
+
+[nu_poudre]
+# tâche : obtenir createnuclear:uranium_powder x9
+# après : nu_uranium, p_palier2
+# note : Roues de broyage (palier 2), deux passages : uranium brut en uranium brut concassé (create:crushed_raw_uranium), puis concassé en 9 poudres. Le granite broyé donne aussi 1 poudre une fois sur deux.
+titre: Poudre d'uranium
+sous-titre:
+
+
+[nu_yellowcake]
+# tâche : obtenir createnuclear:yellowcake x5
+# après : nu_poudre
+# note : Mélangeur : 1 poudre d'uranium donne 25 mB d'uranium liquide. Compactage (presse sur bassin) : 100 mB donnent 1 yellowcake, soit 4 poudres par yellowcake.
+titre: Yellowcake
+sous-titre:
+
+
+[nu_sol]
+# tâche : obtenir createnuclear:enriched_soul_soil x1
+# après : nu_yellowcake
+# note : Établi : 1 étoile du Nether au centre, 4 obsidiennes sur les côtés, 4 terres des âmes (soul soil) dans les coins. L'étoile vient du Wither. Seul bloc qui porte le feu enrichi (vert). Aucune dépendance de recette avec le yellowcake.
+titre: Sable des âmes enrichi
+sous-titre:
+
+
+[nu_feu]
+# tâche : obtenir createnuclear:enriching_campfire x1
+# après : nu_sol
+# note : Établi : 3 bâtons autour d'un sable des âmes enrichi, 3 bûches en bas. Un feu de camp ordinaire soufflé par un ventilateur à travers du feu enrichi devient aussi enrichissant.
+titre: Feu de camp enrichissant
+sous-titre:
+
+
+[nu_enrichi]
+# tâche : obtenir createnuclear:enriched_yellowcake x5
+# après : nu_yellowcake, nu_feu
+# note : Ventilateur de Create soufflant à travers le feu enrichi (ou le feu de camp enrichissant) sur le yellowcake, comme pour le lavage ou le fumage.
+titre: Yellowcake enrichi
+sous-titre:
+
+
+[nu_barre_uranium]
+# tâche : obtenir createnuclear:uranium_rod x1
+# après : nu_enrichi
+# note : Fabrication mécanique 5x5 : 5 yellowcakes enrichis en diagonale. C'est la barre chauffante, le combustible du réacteur.
+titre: Barre d'uranium
+sous-titre:
+
+
+[nu_seau]
+# tâche : obtenir createnuclear:uranium_bucket x1
+# après : nu_barre_uranium
+# note : Un seau = 1000 mB = 40 poudres d'uranium passées au mélangeur. Ingrédient du cœur du réacteur. Aucune dépendance de recette avec la barre d'uranium.
+titre: Seau d'uranium liquide
+sous-titre:
+
+
+[nu_th_brut]
+# tâche : obtenir createnuclear:raw_thorium x8
+# après : nu_uranium
+# note : Minerai de thorium de Create Nuclear : Overworld, entre Y -16 et Y 55. Différent du thorium de Create: New Age (chapitre Électricité). Aucune dépendance avec l'uranium.
+titre: Thorium brut
+sous-titre:
+
+
+[nu_th_poudre]
+# tâche : obtenir createnuclear:thorium_dust x8
+# après : nu_th_brut, p_palier2
+# note : Roues de broyage (palier 2) : 1 thorium brut donne 1 poudre ; 1 bloc de thorium brut en donne 9.
+titre: Poudre de thorium
+sous-titre:
+
+
+[nu_th_lingot]
+# tâche : obtenir createnuclear:thorium_ingot x5
+# après : nu_th_poudre
+# note : Mélangeur chauffé (brûleur à blaze) : 1 poudre donne 25 mB de thorium liquide. Compactage : 200 mB donnent 1 lingot, soit 8 poudres par lingot.
+titre: Lingot de thorium
+sous-titre:
+
+
+[nu_th_barre]
+# tâche : obtenir createnuclear:thorium_rod x1
+# après : nu_th_lingot
+# note : Fabrication mécanique 5x5 : 5 lingots de thorium en diagonale (diagonale inverse de celle de l'uranium).
+titre: Barre de thorium
+sous-titre:
+
+
+[nu_nitrate]
+# tâche : obtenir createnuclear:nitrate x4
+# après : nu_uranium
+# note : Minerai de nitrate (Overworld, Y -63 à 64), ou roues de broyage sur du calcaire de Create (limestone, 60 %). Aucune dépendance avec l'uranium.
+titre: Nitrate
+sous-titre:
+
+
+[nu_concentre]
+# tâche : obtenir createnuclear:nitrogen_concentrate x1
+# tâche : obtenir createnuclear:cooled_nitrogen_concentrate x1
+# après : nu_nitrate
+# note : Concentré : nitrate cuit au four ou au haut fourneau. Concentré refroidi : traitement au ventilateur de Create, recette de type « snow_powder » (ventilateur soufflant à travers de la neige poudreuse).
+titre: Concentré d'azote
+sous-titre:
+
+
+[nu_azote]
+# tâche : obtenir createnuclear:nitrogen_bucket x1
+# après : nu_concentre
+# note : Mélangeur : 1 concentré refroidi + 1 glace donnent 100 mB d'azote liquide. Liquide de refroidissement du réacteur, à la place de l'eau.
+titre: Azote liquide
+sous-titre:
+
+
+[nu_plomb_brut]
+# tâche : obtenir createnuclear:raw_lead x8
+# après : nu_uranium
+# note : Minerai de plomb : Overworld, entre Y -16 et Y 60. Aucune dépendance avec l'uranium.
+titre: Plomb brut
+sous-titre:
+
+
+[nu_plomb]
+# tâche : obtenir createnuclear:lead_ingot x16
+# après : nu_plomb_brut
+# note : Plomb brut cuit au four ou au haut fourneau. Des pépites de plomb tombent aussi du broyage du cuivre brut (15 %), du zinc brut (25 %) et du calcaire (40 %).
+titre: Lingots de plomb
+sous-titre:
+
+
+[nu_verre]
+# tâche : obtenir createnuclear:reinforced_glass x4
+# après : nu_plomb
+# note : Établi : 5 lingots de plomb (coins et centre) et 4 blocs de verre. Donne 1.
+titre: Verre renforcé
+sous-titre:
+
+
+[nu_charbon]
+# tâche : obtenir createnuclear:coal_dust x8
+# après : p_palier2
+# note : Roues de broyage (palier 2) sur du charbon ou du charbon de bois : 1 poussière une fois sur deux.
+titre: Poussière de charbon
+sous-titre:
+
+
+[nu_acier]
+# tâche : obtenir createnuclear:steel_ingot x8
+# après : nu_charbon
+# note : Mélangeur, sans chauffage : 1 poussière de charbon + 1 lingot de fer donnent 1 lingot d'acier. Les recettes du mod acceptent tout lingot du tag c:ingots/steel.
+titre: Acier
+sous-titre:
+
+
+[nu_graphene]
+# tâche : obtenir createnuclear:graphene x4
+# après : nu_charbon
+# note : Presse sur de la poussière de charbon.
+titre: Graphène
+sous-titre:
+
+
+[nu_graphite]
+# tâche : obtenir createnuclear:graphite_rod x2
+# après : nu_graphene, nu_acier
+# note : Fabrication mécanique 3x4 : une colonne de 4 graphènes entre deux colonnes de 4 lingots d'acier. Barre de refroidissement du réacteur, et ingrédient du plastron antiradiation (2).
+titre: Barre de graphite
+sous-titre:
+
+
+[nu_combinaison]
+# tâche : obtenir createnuclear:default_anti_radiation_helmet x1
+# tâche : obtenir createnuclear:default_anti_radiation_chestplate x1
+# tâche : obtenir createnuclear:default_anti_radiation_leggings x1
+# tâche : obtenir createnuclear:default_anti_radiation_boots x1
+# après : nu_verre, nu_graphite
+# note : Établi, plomb et laiton. Casque : 3 plombs, 2 laitons, 1 verre renforcé. Plastron : 4 plombs, 2 laitons, 2 barres de graphite. Jambières : 3 plombs, 4 laitons. Bottes : 2 plombs, 2 laitons.
+titre: Combinaison antiradiation
+sous-titre:
+
+
+[nu_tissu]
+# tâche : obtenir createnuclear:{couleur}_cloth x1 (Tissu (couleur au choix))
+# après : nu_combinaison
+# facultative
+# note : Tissu blanc : 6 ficelles (donne 1) ou 6 laines blanches (donne 6). Les tissus de couleur s'appliquent sur chaque pièce à la table de forgeron.
+titre: Teindre la combinaison
+sous-titre:
+
+
+[nu_carter]
+# tâche : obtenir createnuclear:reactor_casing x16
+# après : nu_acier
+# note : Clic droit avec un lingot d'acier sur un carter de laiton posé. Il en faut beaucoup : 16 par bloc spécial (cadre, refroidisseur, cœur, contrôleur, alarme), plus les murs du réacteur.
+titre: Carter de réacteur
+sous-titre:
+
+
+[nu_cadre]
+# tâche : obtenir createnuclear:reactor_frame x1
+# après : nu_carter
+# note : Fabrication mécanique 5x5 : 16 carters de réacteur en bordure, 4 lingots d'acier, 4 verres renforcés, 1 seau vide au centre.
+titre: Cadre de réacteur
+sous-titre:
+
+
+[nu_refroidisseur]
+# tâche : obtenir createnuclear:reactor_cooler x1
+# après : nu_cadre
+# note : Fabrication mécanique 5x5 : 16 carters en bordure, 4 lingots d'acier, 3 verres renforcés, 2 glaces bleues. Aucune dépendance de recette avec le cadre.
+titre: Refroidisseur de réacteur
+sous-titre:
+
+
+[nu_coeur]
+# tâche : obtenir createnuclear:reactor_core x1
+# après : nu_refroidisseur, nu_seau
+# note : Fabrication mécanique 5x5 : 16 carters en bordure, 4 mécanismes de précision, 4 lingots d'acier, 1 seau d'uranium liquide au centre.
+titre: Cœur du réacteur
+sous-titre:
+
+
+[nu_entree_barres]
+# tâche : obtenir createnuclear:reactor_rod_input x2
+# après : nu_carter
+# note : Un déployeur pose un entonnoir (hopper) sur un carter de réacteur. Il en faut au moins deux : une pour la barre chauffante (uranium), une pour la barre de refroidissement (graphite).
+titre: Entrée des barres
+sous-titre:
+
+
+[nu_entree_fluide]
+# tâche : obtenir createnuclear:reactor_fluid_input x1
+# après : nu_entree_barres
+# note : Un déployeur pose un tuyau à fluide de Create sur un carter de réacteur. Reçoit l'eau ou l'azote liquide qui refroidit le réacteur.
+titre: Entrée de fluide
+sous-titre:
+
+
+[nu_sortie]
+# tâche : obtenir createnuclear:reactor_output x1
+# après : nu_entree_fluide
+# note : Un déployeur pose un arbre sur un carter de réacteur. On y branche un arbre pour récupérer la rotation produite ; plusieurs sorties se partagent l'énergie. Entrées, sortie et alarme remplacent n'importe quel carter du réacteur sauf sur une arête.
+titre: Sortie du réacteur
+sous-titre:
+
+
+[nu_alarme]
+# tâche : obtenir createnuclear:reactor_alarm x1
+# après : nu_sortie
+# facultative
+# note : Fabrication mécanique 5x5 : 16 carters en bordure, 4 blocs musicaux, 4 répéteurs, 1 horloge au centre. Sonne quand le réacteur devient instable.
+titre: Alarme de réacteur
+sous-titre:
+
+
+[nu_plan]
+# tâche : obtenir createnuclear:reactor_blueprint_item x1
+# après : nu_coeur
+# note : Établi : 6 lingots d'acier sur les côtés, et au centre de haut en bas : tableau d'affichage (display board), mécanisme de précision, schéma vide de Create. On y dessine la disposition des barres ; le poser seul dans l'établi l'efface. Aucune dépendance de recette avec le cœur.
+titre: Plan de réacteur
+sous-titre:
+
+
+[nu_controleur]
+# tâche : obtenir createnuclear:reactor_controller x1
+# après : nu_plan, p_palier4
+# note : Recette modifiée par le serveur (palier 4). Fabrication mécanique 5x5 : 16 carters en bordure, 4 lingots de netherite, 1 observateur de contenu (content observer), 2 tubes à électrons, 1 étoile du Nether au centre, 1 boîte de shulker (à la place du coffre-fort de Create).
+titre: Contrôleur du réacteur
+sous-titre:
+
+
+[nu_reacteur]
+# tâche : case à cocher
+# après : nu_controleur
+# note : Le réacteur de niveau 1 se monte en 7 étages, montrés un par un dans le Ponder du contrôleur (niveaux 2 et 3 : 9 et 11 étages). Pour démarrer : liquide de refroidissement, barres conformes au plan, puis clic droit sur le contrôleur avec le plan en main. Sans refroidissement il explose.
+titre: Démarrer le réacteur
+sous-titre:
+

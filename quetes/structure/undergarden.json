@@ -1,0 +1,946 @@
+{
+ "nom": "undergarden",
+ "repere": "L'Undergarden",
+ "icone": "undergarden:catalyst",
+ "groupe": "aventure",
+ "ordre": 73,
+ "quetes": [
+  {
+   "cle": "ug_debut",
+   "repere": "Premiers pas dans l'Undergarden",
+   "icone": "undergarden:depthrock",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_undergarden"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:depthrock",
+     16
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "ug_smogstem",
+   "repere": "Le bois de smogstem",
+   "icone": "undergarden:smogstem_log",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "ug_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:smogstem_log",
+     8
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ug_wigglewood",
+   "repere": "Le bois de wigglewood",
+   "icone": "undergarden:wigglewood_log",
+   "x": 2,
+   "y": -2.5,
+   "apres": [
+    "ug_smogstem"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:wigglewood_log",
+     8
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ug_grongle",
+   "repere": "Le bois de grongle",
+   "icone": "undergarden:grongle_log",
+   "x": 4,
+   "y": -2.5,
+   "apres": [
+    "ug_wigglewood"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:grongle_log",
+     8
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ug_brindille",
+   "repere": "Les brindilles tordues",
+   "icone": "undergarden:twistytwig",
+   "x": 2,
+   "y": -4.5,
+   "apres": [
+    "ug_wigglewood"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:twistytwig",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "se fabriquent avec des planches de wigglewood ; tombent aussi des feuilles de wigglewood"
+  },
+  {
+   "cle": "ug_fronde",
+   "repere": "Le lance-pierre",
+   "icone": "undergarden:slingshot",
+   "x": 4,
+   "y": -4.5,
+   "apres": [
+    "ug_brindille"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:slingshot",
+     1
+    ],
+    [
+     "item",
+     "undergarden:depthrock_pebble",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "se fabrique avec des brindilles tordues. Munitions : cailloux de depthrock (blocs depthrock_pebbles, butin des stoneborn, mog, sploogie)"
+  },
+  {
+   "cle": "ug_haricots",
+   "repere": "Les haricots des profondeurs",
+   "icone": "undergarden:underbeans",
+   "x": -2,
+   "y": 2.5,
+   "apres": [
+    "ug_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:underbeans",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "buisson underbean_bush ; se cuisent en roasted_underbeans"
+  },
+  {
+   "cle": "ug_gourde",
+   "repere": "La gloomgourde",
+   "icone": "undergarden:gloomgourd",
+   "x": -2,
+   "y": 4.5,
+   "apres": [
+    "ug_haricots"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:gloomgourd",
+     4
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ug_tarte",
+   "repere": "La tarte à la gloomgourde",
+   "icone": "undergarden:gloomgourd_pie",
+   "x": -4,
+   "y": 4.5,
+   "apres": [
+    "ug_gourde"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:gloomgourd_pie",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "gloomgourde + glitterkelp, entre autres"
+  },
+  {
+   "cle": "ug_dweller",
+   "repere": "Le dweller",
+   "icone": "undergarden:dweller_steak",
+   "x": -4,
+   "y": 2.5,
+   "apres": [
+    "ug_haricots"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:dweller",
+     1
+    ],
+    [
+     "item",
+     "undergarden:dweller_steak",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "lâche raw_dweller_meat, à cuire"
+  },
+  {
+   "cle": "ug_gwibling",
+   "repere": "Le gwibling",
+   "icone": "undergarden:gwibling_bucket",
+   "x": -6,
+   "y": 2.5,
+   "apres": [
+    "ug_dweller"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:gwibling_bucket",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "avancement catch_gwibling : attraper un gwibling avec un seau",
+   "facultative": true
+  },
+  {
+   "cle": "ug_brute",
+   "repere": "La brute",
+   "icone": "undergarden:brute_tusk",
+   "x": -2,
+   "y": -2.5,
+   "apres": [
+    "ug_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:brute",
+     1
+    ],
+    [
+     "item",
+     "undergarden:brute_tusk",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ug_gloomper",
+   "repere": "Le gloomper",
+   "icone": "undergarden:gloomper_leg",
+   "x": -4,
+   "y": -2.5,
+   "apres": [
+    "ug_brute"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:gloomper",
+     1
+    ],
+    [
+     "item",
+     "undergarden:gloomper_leg",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "lâche raw_gloomper_leg, à cuire"
+  },
+  {
+   "cle": "ug_mog",
+   "repere": "Le mog",
+   "icone": "undergarden:mogmoss",
+   "x": -6,
+   "y": -2.5,
+   "apres": [
+    "ug_gloomper"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:mogmoss",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "butin du mog ; sert au lit de depthrock (depthrock + mogmoss)"
+  },
+  {
+   "cle": "ug_denizen",
+   "repere": "Le masque mystérieux",
+   "icone": "undergarden:denizen_mask",
+   "x": -4,
+   "y": -4.5,
+   "apres": [
+    "ug_brute"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:denizen_mask",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "5 % de chance sur un denizen tué par un joueur ; aussi coffre chests/denizen_camp",
+   "facultative": true
+  },
+  {
+   "cle": "ug_clog_brut",
+   "repere": "Le cloggrum brut",
+   "icone": "undergarden:raw_cloggrum",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "ug_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:raw_cloggrum",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerais depthrock_cloggrum_ore et shiverstone_cloggrum_ore"
+  },
+  {
+   "cle": "ug_cloggrum",
+   "repere": "Le cloggrum",
+   "icone": "undergarden:cloggrum_ingot",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "ug_clog_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:cloggrum_ingot",
+     8
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ug_clog_outils",
+   "repere": "Les outils en cloggrum",
+   "icone": "undergarden:cloggrum_pickaxe",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "ug_cloggrum"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:cloggrum_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ug_clog_armure",
+   "repere": "L'armure en cloggrum",
+   "icone": "undergarden:cloggrum_chestplate",
+   "x": 6.5,
+   "y": -2,
+   "apres": [
+    "ug_cloggrum"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:cloggrum_chestplate",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "les bottes en cloggrum annulent le ralentissement de la glu de scintling (infobulle)"
+  },
+  {
+   "cle": "ug_clog_bouclier",
+   "repere": "Le bouclier en cloggrum",
+   "icone": "undergarden:cloggrum_shield",
+   "x": 8.5,
+   "y": -2,
+   "apres": [
+    "ug_cloggrum"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:cloggrum_shield",
+     1
+    ]
+   ],
+   "xp": 40,
+   "facultative": true
+  },
+  {
+   "cle": "ug_frost_brut",
+   "repere": "Le froststeel brut",
+   "icone": "undergarden:raw_froststeel",
+   "x": 4.5,
+   "y": 2,
+   "apres": [
+    "ug_clog_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:raw_froststeel",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "minerai shiverstone_froststeel_ore uniquement"
+  },
+  {
+   "cle": "ug_froststeel",
+   "repere": "Le froststeel",
+   "icone": "undergarden:froststeel_ingot",
+   "x": 6.5,
+   "y": 2,
+   "apres": [
+    "ug_frost_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:froststeel_ingot",
+     4
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "ug_frost_epee",
+   "repere": "L'épée en froststeel",
+   "icone": "undergarden:froststeel_sword",
+   "x": 8.5,
+   "y": 2,
+   "apres": [
+    "ug_froststeel"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:froststeel_sword",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "infobulle : ralentit les cibles"
+  },
+  {
+   "cle": "ug_frost_armure",
+   "repere": "L'armure en froststeel",
+   "icone": "undergarden:froststeel_chestplate",
+   "x": 10.5,
+   "y": 2,
+   "apres": [
+    "ug_froststeel"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:froststeel_chestplate",
+     1
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "ug_uth_amas",
+   "repere": "L'amas uthérique",
+   "icone": "undergarden:utheric_cluster",
+   "x": 4.5,
+   "y": 4,
+   "apres": [
+    "ug_clog_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:utheric_cluster",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "minerais d'utherium (depthrock, shiverstone, tremblecrust, dreadrock)"
+  },
+  {
+   "cle": "ug_utherium",
+   "repere": "Le cristal d'utherium",
+   "icone": "undergarden:utherium_crystal",
+   "x": 6.5,
+   "y": 4,
+   "apres": [
+    "ug_uth_amas"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:utherium_crystal",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "amas cuit (four, haut fourneau) ou converti à l'infuseur"
+  },
+  {
+   "cle": "ug_uth_epee",
+   "repere": "L'épée en utherium",
+   "icone": "undergarden:utherium_sword",
+   "x": 8.5,
+   "y": 4,
+   "apres": [
+    "ug_utherium"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:utherium_sword",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "infobulle : dégâts x1,5 contre les rotspawn"
+  },
+  {
+   "cle": "ug_uth_armure",
+   "repere": "L'armure en utherium",
+   "icone": "undergarden:utherium_chestplate",
+   "x": 10.5,
+   "y": 4,
+   "apres": [
+    "ug_utherium"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:utherium_chestplate",
+     1
+    ]
+   ],
+   "xp": 70
+  },
+  {
+   "cle": "ug_regalium",
+   "repere": "Le cristal de regalium",
+   "icone": "undergarden:regalium_crystal",
+   "x": 4.5,
+   "y": 6,
+   "apres": [
+    "ug_clog_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:regalium_crystal",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "minerais depthrock_regalium_ore et shiverstone_regalium_ore ; aussi coffres des catacombes"
+  },
+  {
+   "cle": "ug_stoneborn",
+   "repere": "Le stoneborn",
+   "icone": "undergarden:stoneborn_spawn_egg",
+   "x": 6.5,
+   "y": 6,
+   "apres": [
+    "ug_regalium"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "avancement stoneborn_trade : échanger avec un stoneborn (icône de l'avancement : regalium_crystal)"
+  },
+  {
+   "cle": "ug_rotling",
+   "repere": "Le rotling",
+   "icone": "undergarden:rotling_spawn_egg",
+   "x": 6.5,
+   "y": -4,
+   "apres": [
+    "ug_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:rotling",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "le plus faible des rotspawn (avancement kill_rotling)"
+  },
+  {
+   "cle": "ug_eclat",
+   "repere": "Les éclats uthériques",
+   "icone": "undergarden:utheric_shard",
+   "x": 8.5,
+   "y": -4,
+   "apres": [
+    "ug_rotling"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:utheric_shard",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "butin des rotling, rotwalker, rotbeast, rotbelcher ; coffres des catacombes"
+  },
+  {
+   "cle": "ug_torche",
+   "repere": "La torche d'éclat",
+   "icone": "undergarden:shard_torch",
+   "x": 10.5,
+   "y": -4,
+   "apres": [
+    "ug_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:shard_torch",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "avancement shard_torch : torche qui blesse les rotspawn proches"
+  },
+  {
+   "cle": "ug_rotspawn",
+   "repere": "Tous les rotspawn",
+   "icone": "undergarden:rotbeast_spawn_egg",
+   "x": 8.5,
+   "y": -6,
+   "apres": [
+    "ug_rotling"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:rotwalker",
+     1
+    ],
+    [
+     "kill",
+     "undergarden:rotbeast",
+     1
+    ],
+    [
+     "kill",
+     "undergarden:rotbelcher",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "avancement kill_all_rotspawn : rotling, rotwalker, rotbeast, rotbelcher"
+  },
+  {
+   "cle": "ug_catacombes",
+   "repere": "Les catacombes",
+   "icone": "undergarden:forgotten_spawn_egg",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "ug_clog_outils"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:forgotten",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "structure catacombs (avancement catacombs)"
+  },
+  {
+   "cle": "ug_hache",
+   "repere": "La hache de bataille en cloggrum",
+   "icone": "undergarden:cloggrum_battleaxe",
+   "x": 12.5,
+   "y": -2,
+   "apres": [
+    "ug_catacombes"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:cloggrum_battleaxe",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "pas de recette : avancement cloggrum_battleaxe, l'obtenir d'un forgotten qui en porte une",
+   "facultative": true
+  },
+  {
+   "cle": "ug_gabarit",
+   "repere": "Le gabarit oublié",
+   "icone": "undergarden:forgotten_upgrade_smithing_template",
+   "x": 12.5,
+   "y": 2,
+   "apres": [
+    "ug_catacombes"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:forgotten_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "coffre chests/catacombs ; se copie avec de la depthrock"
+  },
+  {
+   "cle": "ug_pepites",
+   "repere": "Les pépites oubliées",
+   "icone": "undergarden:forgotten_nugget",
+   "x": 16.5,
+   "y": 0,
+   "apres": [
+    "y_forgotten"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:forgotten_nugget",
+     9
+    ]
+   ],
+   "xp": 60,
+   "note": "le Forgotten Guardian en lâche 4 à 16 ; aussi coffre chests/catacombs"
+  },
+  {
+   "cle": "ug_lingot",
+   "repere": "Le lingot oublié",
+   "icone": "undergarden:forgotten_ingot",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "ug_pepites"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:forgotten_ingot",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "9 pépites oubliées",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ug_epee_o",
+   "repere": "L'épée oubliée",
+   "icone": "undergarden:forgotten_sword",
+   "x": 20.5,
+   "y": 0,
+   "apres": [
+    "ug_lingot",
+    "ug_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:forgotten_sword",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "table de forgeron : gabarit oublié + épée en cloggrum + lingot oublié. Infobulle : dégâts x1,5 contre les créatures de l'Undergarden hors boss"
+  },
+  {
+   "cle": "ug_pioche_o",
+   "repere": "La pioche oubliée",
+   "icone": "undergarden:forgotten_pickaxe",
+   "x": 20.5,
+   "y": 2,
+   "apres": [
+    "ug_lingot",
+    "ug_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:forgotten_pickaxe",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "gabarit oublié + pioche en cloggrum + lingot oublié. Infobulle : mine les blocs de l'Undergarden 1,5 fois plus vite"
+  },
+  {
+   "cle": "ug_hache_o",
+   "repere": "La hache de bataille oubliée",
+   "icone": "undergarden:forgotten_battleaxe",
+   "x": 20.5,
+   "y": -2,
+   "apres": [
+    "ug_lingot",
+    "ug_gabarit",
+    "ug_hache"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:forgotten_battleaxe",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "gabarit oublié + hache de bataille en cloggrum + lingot oublié",
+   "facultative": true
+  },
+  {
+   "cle": "ug_minion",
+   "repere": "Le serviteur oublié",
+   "icone": "undergarden:carved_gloomgourd",
+   "x": 18.5,
+   "y": -2,
+   "apres": [
+    "ug_lingot"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "avancement summon_minion : un bloc oublié (forgotten_block) et une gloomgourde sculptée",
+   "facultative": true
+  },
+  {
+   "cle": "ug_profondeurs",
+   "repere": "Les Profondeurs",
+   "icone": "undergarden:dreadrock",
+   "x": 22.5,
+   "y": 0,
+   "apres": [
+    "ug_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:dreadrock",
+     8
+    ]
+   ],
+   "xp": 100,
+   "note": "avancement enter_depths (parent : forgotten_ingot) : percer la barrière de dreadrock au fond de l'Undergarden"
+  },
+  {
+   "cle": "ug_rogdorium",
+   "repere": "Le rogdorium",
+   "icone": "undergarden:rogdorium",
+   "x": 24.5,
+   "y": 0,
+   "apres": [
+    "ug_profondeurs"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:rogdorium",
+     2
+    ]
+   ],
+   "xp": 80,
+   "note": "minerai dreadrock_rogdorium_ore. Avancement cure_utheric_infection : manger du rogdorium donne l'effet purity"
+  },
+  {
+   "cle": "ug_infuseur",
+   "repere": "L'infuseur",
+   "icone": "undergarden:infuser",
+   "x": 26.5,
+   "y": 0,
+   "apres": [
+    "ug_rogdorium"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:infuser",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "dreadrock, amas uthérique, lingot de rogdorium. Convertit l'amas uthérique en cristal d'utherium et la racine ancienne en denizen_totem",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ug_lance",
+   "repere": "La lance en rogdorium",
+   "icone": "undergarden:spear",
+   "x": 26.5,
+   "y": 2,
+   "apres": [
+    "ug_rogdorium"
+   ],
+   "taches": [
+    [
+     "item",
+     "undergarden:spear",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_undergarden",
+   "x": -2.5,
+   "y": 0
+  },
+  {
+   "quete": "y_forgotten",
+   "x": 14.5,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,515 @@
+# Textes du chapitre « exploration » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:exploration]
+titre: Explorer l'Overworld
+sous-titre:
+
+
+[ex_debut]
+# tâche : case à cocher
+titre: Partir explorer
+sous-titre:
+
+
+[ex_boussole]
+# tâche : obtenir minecraft:compass x1
+# après : ex_debut
+# note : base des deux boussoles de mod : Nature's Compass et Explorer's Compass en demandent une chacune
+titre: Une boussole
+sous-titre:
+
+
+[ex_longuevue]
+# tâche : obtenir minecraft:spyglass x1
+# après : ex_debut
+# note : objet vanilla ; le mod Spyglass Improvements est installé
+titre: La longue-vue
+sous-titre:
+
+
+[ex_nature]
+# tâche : obtenir naturescompass:naturescompass x1
+# après : ex_boussole
+# note : recette naturescompass:natures_compass : boussole au centre, 4 pousses (tag saplings) aux coins, 4 bûches (tag logs) sur les côtés ; sert à chercher un biome
+titre: Nature's Compass
+sous-titre:
+
+
+[ex_explorateur]
+# tâche : obtenir explorerscompass:explorerscompass x1
+# après : ex_boussole
+# note : recette explorerscompass:explorers_compass : boussole au centre, 4 toiles d'araignée aux coins, 4 pierres taillées craquelées sur les côtés ; sert à chercher une structure
+titre: Explorer's Compass
+sous-titre:
+
+
+[ex_terralith]
+# tâche : case à cocher
+# après : ex_nature
+# note : Terralith refait les biomes de l'Overworld ; à chercher par nom dans la Nature's Compass
+titre: Un biome de Terralith
+sous-titre:
+
+
+[ex_ru]
+# tâche : case à cocher
+# après : ex_terralith
+# note : Regions Unexplored ajoute ses propres bois (baobab, blackwood, cypress, cobalt…) : identifiants regions_unexplored:*_log
+titre: Un biome de Regions Unexplored
+sous-titre:
+
+
+[ex_grotte]
+# tâche : case à cocher
+# après : ex_ru
+# note : YUNG's Cave Biomes : blocs icicle, rare_ice, ancient_sand ; créatures yungscavebiomes:ice_cube et sand_snapper
+titre: Les grottes de YUNG
+sous-titre:
+
+
+[ex_village]
+# tâche : case à cocher
+# après : ex_explorateur
+# note : Towns and Towers (t_and_t) ajoute des villages et des avant-postes par biome (village_swamp, village_jungle, village_ocean…) ; Tidal Towns ajoute tidal-towns:village_ocean
+titre: Trouver un village
+sous-titre:
+
+
+[ex_taverne]
+# tâche : case à cocher
+# après : ex_village
+# note : structures : dungeons-and-taverns « taverns », explorify « tavern », When Dungeons Arise « greenwood_pub » ; Village Taverns en ajoute aux villages
+titre: Une taverne
+sous-titre:
+
+
+[ex_ribbit]
+# tâche : case à cocher
+# après : ex_taverne
+# facultative
+# note : structure ribbits:ribbit_village
+titre: Le village des Ribbits
+sous-titre:
+
+
+[ex_avant_poste]
+# tâche : vaincre minecraft:pillager x5
+# après : ex_explorateur
+# note : les pillards lâchent aussi illagerinvasion:platinum_chunk (table de butin entities/inject/pillager)
+titre: Un avant-poste de pillards
+sous-titre:
+
+
+[ex_raid]
+# tâche : obtenir minecraft:totem_of_undying x1
+# après : ex_avant_poste
+# note : Illager Invasion, Raided et It Takes a Pillage ajoutent des illageois (basher, marauder, provoker, archer, legioner, skirmisher, electromancer, incinerator…)
+titre: Survivre à un raid
+sous-titre:
+
+
+[ex_bastille]
+# tâche : case à cocher
+# après : ex_raid
+# facultative
+# note : It Takes a Pillage : structures takesapillage:bastille et pillager_camp ; le ravageur lâche takesapillage:ravager_horn
+titre: La Bastille
+sous-titre:
+
+
+[ex_donjon]
+# tâche : case à cocher
+# après : ex_explorateur
+# note : YUNG's Better Dungeons remplace les donjons vanilla
+titre: Un donjon de YUNG
+sous-titre:
+
+
+[ex_mine]
+# tâche : case à cocher
+# après : ex_donjon
+# note : YUNG's Better Mineshafts
+titre: Une mine abandonnée
+sous-titre:
+
+
+[ex_temple]
+# tâche : case à cocher
+# après : ex_mine
+# note : YUNG's Better Desert Temples, Better Jungle Temples, Better Witch Huts, Better Ocean Monuments
+titre: Un temple
+sous-titre:
+
+
+[ex_wda]
+# tâche : case à cocher
+# après : ex_temple
+# note : structures dungeons_arise : bandit_towers, illager_fort, keep_kayra, monastery, mining_complex, plague_asylum, shiraz_palace, thornborn_towers, foundry, heavenly_challenger… ; douze ont une carte d'explorateur (tag explorer_maps). Seven Seas ajoute cinq navires (pirate_junk, victory_frigate…)
+titre: When Dungeons Arise
+sous-titre:
+
+
+[ex_dnt]
+# tâche : case à cocher
+# après : ex_explorateur
+# note : structures de surface : firewatch_tower, illager_hideout, illager_manor, undead_crypt, creeping_crypt, lone_citadel, stray_fort, toxic_lair, witch_villa, ruin_town, badlands_miner_outpost, hamlet
+titre: Dungeons and Taverns
+sous-titre:
+
+
+[ex_explorify]
+# tâche : case à cocher
+# après : ex_dnt
+# note : Explorify : campsite, farmstead, guide_post, mausoleum, ruins, supply_cache, watchtower, badlands_pyramid, black_spiral ; Moog's Voyager Structures ajoute de petits décors
+titre: Les petites trouvailles
+sous-titre:
+
+
+[ex_cimetiere]
+# tâche : case à cocher
+# après : ex_explorify
+# note : The Graveyard : small/medium/large_graveyard, crypt, haunted_house, ruins, altar, lich_prison, villages envahis (overrun_*_village)
+titre: Un cimetière
+sous-titre:
+
+
+[ex_goule]
+# tâche : vaincre graveyard:ghoul x5
+# après : ex_cimetiere
+# note : les créatures de The Graveyard lâchent graveyard:corruption
+titre: Les goules
+sous-titre:
+
+
+[ex_liche]
+# tâche : vaincre graveyard:lich x1
+# après : ex_goule
+# facultative
+# note : graveyard:lich, à ne pas confondre avec le Night Lich (œil) ; lâche un bâton d'os (white/black/red/cyan/purple_bone_staff) ; structure graveyard:lich_prison
+titre: La Liche du cimetière
+sous-titre:
+
+
+[ex_lm_mousse]
+# tâche : vaincre legendary_monsters:overgrown_colossus x1
+# après : ex_explorateur
+# note : structure mossy_temple (jungle, jungle clairsemée) ; lâche legendary_monsters:nature_crystal
+titre: L'Overgrown Colossus
+sous-titre:
+
+
+[ex_lm_givre]
+# tâche : vaincre legendary_monsters:frostbitten_golem x1
+# après : ex_lm_mousse
+# note : structure frostbitten_temple (plaines enneigées, taïga enneigée, pics de glace) ; lâche legendary_monsters:frozen_rune
+titre: Le Frostbitten Golem
+sous-titre:
+
+
+[ex_lm_pyramide]
+# tâche : vaincre legendary_monsters:dune_sentinel x1
+# après : ex_lm_givre
+# note : structure ruined_pyramid (désert), gardée par des bombers ; lâche legendary_monsters:crystal_of_sandstorm
+titre: La Dune Sentinel
+sous-titre:
+
+
+[ex_lm_nuage]
+# tâche : vaincre legendary_monsters:cloud_golem x1
+# après : ex_lm_pyramide
+# note : structure cloudy_temple (bosquets, prairies d'altitude, pics) ; lâche air_rune et atmospheric_boots
+titre: Le Cloud Golem
+sous-titre:
+
+
+[ex_lm_royaume]
+# tâche : vaincre legendary_monsters:posessed_paladin x1
+# après : ex_lm_nuage
+# note : structure collapsed_kingdom (forêt, forêt de bouleaux, plaines), peuplée de haunted_knight, haunted_guard, fractured ; lâche soul_great_sword et corrupted_soul
+titre: Le Posessed Paladin
+sous-titre:
+
+
+[ex_lm_bastion]
+# tâche : vaincre legendary_monsters:ancient_guardian x1
+# après : ex_lm_royaume
+# note : structure ancient_stronghold (forêt sombre, taïga), avec ambushers et spiky_bugs ; lâche legendary_monsters:anchor_handle
+titre: L'Ancient Guardian
+sous-titre:
+
+
+[ex_waystone]
+# tâche : case à cocher
+# après : ex_debut
+# note : aucune recette : kubejs/server_scripts/mugsmp/waystones.js retire toutes celles du mod ; coût en expérience selon la distance (REGLES.md : 1 niveau par 100 blocs, 27 au plus)
+titre: Activer une waystone
+sous-titre:
+
+
+[ex_tombe]
+# tâche : case à cocher
+# après : ex_debut
+# note : REGLES.md : une tombe GraveStone garde l'inventaire ; la tombe décorative se fabrique (2 pierres + 3 terres) ; objet gravestone:obituary
+titre: Retrouver sa tombe
+sous-titre:
+
+
+[ex_lune_sang]
+# tâche : case à cocher
+# après : p_palier2
+# note : Enhanced Celestials blood_moon : chance 0,1, monstres ×2,25 ; les lunes spéciales sont reportées au palier 2 (MUGSMP_LUNES_PALIER dans paliers.js)
+titre: La lune de sang
+sous-titre:
+
+
+[ex_lune_moisson]
+# tâche : case à cocher
+# après : ex_lune_sang
+# note : Enhanced Celestials harvest_moon : chance 0,1
+titre: La lune des moissons
+sous-titre:
+
+
+[ex_lune_bleue]
+# tâche : case à cocher
+# après : ex_lune_moisson
+# note : Enhanced Celestials blue_moon : chance 0,1, donne l'effet Chance
+titre: La lune bleue
+sous-titre:
+
+
+[ex_foliaath]
+# tâche : vaincre mowziesmobs:foliaath x3
+# après : ex_debut
+# note : lâche mowziesmobs:foliaath_seed
+titre: Les Foliaaths
+sous-titre:
+
+
+[ex_lantern]
+# tâche : vaincre mowziesmobs:lantern x1
+# après : ex_foliaath
+# note : lâche mowziesmobs:glowing_jelly
+titre: Une Lantern
+sous-titre:
+
+
+[ex_grottol]
+# tâche : vaincre mowziesmobs:grottol x1
+# après : ex_lantern
+# note : table de butin grottol : diamants ; avancements kill_grottol_fortune et kill_grottol_silk_touch
+titre: Un Grottol
+sous-titre:
+
+
+[ex_naga]
+# tâche : vaincre mowziesmobs:naga x1
+# après : ex_grottol
+# note : lâche mowziesmobs:naga_fang
+titre: Un Naga
+sous-titre:
+
+
+[ex_dague]
+# tâche : obtenir mowziesmobs:naga_fang_dagger x1
+# après : ex_naga
+# note : croc de naga + lingot de fer + bâton, en colonne ; le croc sert aussi aux fléchettes (dart) de la sarbacane (blowgun : 3 bambous + 2 ficelles)
+titre: La dague de croc
+sous-titre:
+
+
+[ex_umvuthana]
+# tâche : vaincre mowziesmobs:umvuthana x3
+# après : ex_debut
+# note : lâchent un masque (umvuthana_mask_fury, fear, rage, bliss, misery, faith) ; structure mowziesmobs:umvuthana_grove
+titre: Les Umvuthana
+sous-titre:
+
+
+[ex_umvuthi]
+# tâche : vaincre mowziesmobs:umvuthi x1
+# après : ex_umvuthana
+# note : lâche mowziesmobs:sol_visage ; avancements sneak_grove et suns_blessing
+titre: Umvuthi
+sous-titre:
+
+
+[ex_sculpteur]
+# tâche : obtenir mowziesmobs:earthrend_gauntlet x1
+# après : ex_umvuthi
+# facultative
+# note : structure mowziesmobs:monastery (sculptor et bluffs) ; table de butin sculptor_test : earthrend_gauntlet ; avancement sculptor_challenge
+titre: Le défi du Sculpteur
+sous-titre:
+
+
+[ex_creepers]
+# tâche : vaincre creeperoverhaul:cave_creeper x3
+# après : ex_debut
+# note : Creeper Overhaul : seize variantes selon le biome ; le cave_creeper peut lâcher fer brut, or brut, émeraude, diamant
+titre: Les creepers des biomes
+sous-titre:
+
+
+[ex_enderman]
+# tâche : vaincre endermanoverhaul:cave_enderman x1
+# après : ex_creepers
+# note : Enderman Overhaul : une variante par biome ; perles spéciales : icy_pearl (snowy, ice_spikes), summoner_pearl (swamp, windswept_hills), bubble_pearl (coral)
+titre: Les endermen des biomes
+sous-titre:
+
+
+[ex_mutant_zombie]
+# tâche : vaincre mutantmonsters:mutant_zombie x1
+# après : ex_debut
+# note : table de butin : mutantmonsters:hulk_hammer
+titre: Le Mutant Zombie
+sous-titre:
+
+
+[ex_mutant_squelette]
+# tâche : vaincre mutantmonsters:mutant_skeleton x1
+# après : ex_mutant_zombie
+# note : lâche ses morceaux : skull, rib, pelvis, limb, shoulder_pad
+titre: Le Mutant Skeleton
+sous-titre:
+
+
+[ex_armure_os]
+# tâche : obtenir mutantmonsters:mutant_skeleton_skull x1
+# tâche : obtenir mutantmonsters:mutant_skeleton_chestplate x1
+# tâche : obtenir mutantmonsters:mutant_skeleton_leggings x1
+# tâche : obtenir mutantmonsters:mutant_skeleton_boots x1
+# après : ex_mutant_squelette
+# note : rib_cage = 6 ribs ; arms = 2 shoulder_pads + 4 limbs ; plastron = arms + rib_cage ; jambières = pelvis + 2 limbs ; bottes = 2 limbs ; le crâne se porte tel quel
+titre: L'armure du squelette mutant
+sous-titre:
+
+
+[ex_mutant_creeper]
+# tâche : vaincre mutantmonsters:mutant_creeper x1
+# après : ex_armure_os
+# note : mutantmonsters:creeper_shard sert à fabriquer creeper_minion_tracker (éclat + 4 lingots de fer)
+titre: Le Mutant Creeper
+sous-titre:
+
+
+[ex_mutant_enderman]
+# tâche : vaincre mutantmonsters:mutant_enderman x1
+# après : ex_mutant_creeper
+# note : objet lié : mutantmonsters:endersoul_hand
+titre: Le Mutant Enderman
+sous-titre:
+
+
+[ex_iceologer]
+# tâche : vaincre friendsandfoes:iceologer x1
+# après : ex_debut
+# note : structure friendsandfoes:iceologer_cabin ; lâche totem_of_freezing
+titre: L'Iceologer
+sous-titre:
+
+
+[ex_illusionniste]
+# tâche : vaincre friendsandfoes:illusioner x1
+# après : ex_iceologer
+# note : structures friendsandfoes:illusioner_shack et illusioner_training_grounds ; lâche totem_of_illusion
+titre: L'Illusionniste
+sous-titre:
+
+
+[ex_sorcier]
+# tâche : vaincre illagerinvasion:sorcerer x1
+# après : ex_illusionniste
+# note : structure illagerinvasion:sorcerer_hut ; lâche unusual_dust
+titre: Le Sorcier
+sous-titre:
+
+
+[ex_platine]
+# tâche : obtenir illagerinvasion:platinum_sheet x1
+# après : ex_sorcier
+# note : 4 platinum_chunk ; les morceaux tombent des pillards, ravageurs et inquisiteurs
+titre: Une feuille de platine
+sous-titre:
+
+
+[ex_table]
+# tâche : obtenir illagerinvasion:imbuing_table x1
+# après : ex_platine, y_invoker
+# note : 4 blocs de cuivre, papier, 2 bûches de chêne noir, fiole d'expérience, et primal_essence au centre (lâchée par l'Invoker)
+titre: La table d'imprégnation
+sous-titre:
+
+
+[ex_momie]
+# tâche : vaincre rottencreatures:mummy x3
+# après : ex_debut
+# note : Rotten Creatures : mummy, frostbitten, burned, swampy, undead_miner, glacial_hunter, zap, immortal
+titre: Les morts des biomes
+sous-titre:
+
+
+[ex_mineur]
+# tâche : vaincre rottencreatures:undead_miner x3
+# après : ex_momie
+# note : quatre tables de butin (stone, iron, gold, diamond miner) : charbon, fer brut, or brut, diamant
+titre: Le mineur mort-vivant
+sous-titre:
+
+
+[ex_dead_beard]
+# tâche : vaincre rottencreatures:dead_beard x1
+# après : ex_mineur
+# note : table treasure_chest : diamants, émeraudes, lingots d'or et de fer, totem d'immortalité
+titre: Dead Beard
+sous-titre:
+
+
+[ex_labyrinthe]
+# tâche : case à cocher
+# après : ex_debut
+# note : Aquamirae, avancement find_ice_maze ; structures pirate_outpost, pirate_shelter, pirate_ship, shipwreck
+titre: Le labyrinthe de glace
+sous-titre:
+
+
+[ex_baudroie]
+# tâche : vaincre aquamirae:anglerfish x1
+# après : ex_labyrinthe
+# note : lâche angler_fang, esca, fin
+titre: La baudroie
+sous-titre:
+
+
+[ex_mere]
+# tâche : vaincre aquamirae:maze_mother x1
+# après : ex_baudroie
+# note : lâche abyssal_amethyst et sharp_bones
+titre: La Mère du labyrinthe
+sous-titre:
+
+
+[ex_cornelia]
+# tâche : vaincre aquamirae:captain_cornelia x1
+# après : ex_mere
+# note : lâche frozen_key, salvager_helmet, music_disc_forsaken_drownage ; le capitaine pillard (maze_captain) lâche shell_horn
+titre: Captain Cornelia
+sous-titre:
+
+
+[ex_coffre_gele]
+# tâche : case à cocher
+# après : ex_cornelia
+# note : frozen_key lâchée par Captain Cornelia ; table de butin chests/frozen_chest
+titre: Le coffre gelé
+sous-titre:
+

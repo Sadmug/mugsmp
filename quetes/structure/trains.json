@@ -1,0 +1,1423 @@
+{
+ "nom": "trains",
+ "repere": "Trains et véhicules",
+ "icone": "create:track_station",
+ "groupe": "tech",
+ "ordre": 20,
+ "quetes": [
+  {
+   "cle": "tr_depart",
+   "repere": "Se déplacer autrement",
+   "icone": "create:controls",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "trois branches : navires de Small Ships et véhicules de Create Simulated dès le palier 1, trains de Create au palier 2",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "tr_obsidienne",
+   "repere": "Poudre d'obsidienne",
+   "icone": "create:powdered_obsidian",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "tr_depart",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:powdered_obsidian",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "obsidienne passée aux roues de broyage (recette create:crushing, pas la meule)"
+  },
+  {
+   "cle": "tr_plaque",
+   "repere": "Plaque robuste",
+   "icone": "create:sturdy_sheet",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "tr_obsidienne"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:sturdy_sheet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "assemblage séquencé sur la poudre d'obsidienne : bec verseur avec 500 mB de lave, puis presse deux fois",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_casing_laiton",
+   "repere": "Carter en laiton",
+   "icone": "create:brass_casing",
+   "x": 6.5,
+   "y": -2,
+   "apres": [
+    "tr_depart",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_casing",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot de laiton appliqué sur une bûche ou un bois écorcé"
+  },
+  {
+   "cle": "tr_carter",
+   "repere": "Carter de train",
+   "icone": "create:railway_casing",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "tr_plaque",
+    "tr_casing_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:railway_casing",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "plaque robuste appliquée (clic droit) sur un carter en laiton posé",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_traverses",
+   "repere": "Traverses",
+   "icone": "minecraft:stone_slab",
+   "x": 4.5,
+   "y": -4,
+   "apres": [
+    "tr_depart",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:stone_slab",
+     16
+    ]
+   ],
+   "xp": 10,
+   "note": "le rail part d'une dalle : pierre, pierre lisse ou andésite (tag create:sleepers) ; la quête ne compte que la dalle de pierre"
+  },
+  {
+   "cle": "tr_deployeur",
+   "repere": "Le déployeur",
+   "icone": "create:deployer",
+   "x": 6.5,
+   "y": -4,
+   "apres": [
+    "tr_depart",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:deployer",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "tube électronique, carter d'andésite, main en laiton en colonne ; la main : alliage d'andésite et 4 plaques de laiton"
+  },
+  {
+   "cle": "tr_rails",
+   "repere": "Premiers rails",
+   "icone": "create:track",
+   "x": 8.5,
+   "y": -4,
+   "apres": [
+    "tr_traverses",
+    "tr_deployeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:track",
+     16
+    ]
+   ],
+   "xp": 80,
+   "note": "assemblage séquencé sur la dalle : déployeur avec une pépite de fer ou de zinc, deux fois, puis presse ; une dalle donne un rail",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_ligne",
+   "repere": "Une vraie ligne",
+   "icone": "create:track",
+   "x": 10.5,
+   "y": -4,
+   "apres": [
+    "tr_rails"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:track",
+     64
+    ]
+   ],
+   "xp": 60,
+   "note": "pose en série : clic sur un rail posé puis sur le point d'arrivée, virages et pentes compris ; touche de sprint pour la courbe la plus longue ; les blocs en main gauche pavent sous les rails"
+  },
+  {
+   "cle": "tr_poutre",
+   "repere": "Poutres métalliques",
+   "icone": "create:metal_girder",
+   "x": 12.5,
+   "y": -4,
+   "apres": [
+    "tr_ligne"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:metal_girder",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "3 plaques de fer au-dessus de 3 alliages d'andésite",
+   "facultative": true
+  },
+  {
+   "cle": "tr_gare",
+   "repere": "La gare",
+   "icone": "create:track_station",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "tr_carter",
+    "tr_rails"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:track_station",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "carter de train + boussole ; on sélectionne un rail avec la gare en main puis on la pose à côté",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_bogies",
+   "repere": "Les bogies",
+   "icone": "create:railway_casing",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "tr_gare"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:railway_casing",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "gare en mode assemblage, puis carter de train utilisé sur le rail : chaque carter devient un bogie ; un nouveau clic change de modèle. Le bogie n'a pas de recette"
+  },
+  {
+   "cle": "tr_colle",
+   "repere": "Super glu",
+   "icone": "create:super_glue",
+   "x": 12.5,
+   "y": -2,
+   "apres": [
+    "tr_gare"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:super_glue",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "2 boules de slime, 1 plaque de fer, 1 pépite de fer ; sert à attacher les blocs du train aux bogies"
+  },
+  {
+   "cle": "tr_sieges",
+   "repere": "Sièges",
+   "icone": "create:white_seat",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "tr_gare"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_seat",
+     2,
+     "Siège (couleur au choix)"
+    ]
+   ],
+   "xp": 10,
+   "note": "laine + dalle de bois"
+  },
+  {
+   "cle": "tr_mecanisme",
+   "repere": "Mécanisme de précision",
+   "icone": "create:precision_mechanism",
+   "x": 12.5,
+   "y": 2,
+   "apres": [
+    "tr_deployeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:precision_mechanism",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "assemblage séquencé sur une plaque d'or : déployeur avec roue dentée, grande roue dentée, pépite de fer, cinq tours ; le résultat peut échouer (poids 120 sur 150)"
+  },
+  {
+   "cle": "tr_controles",
+   "repere": "Contrôles de train",
+   "icone": "create:controls",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "tr_bogies",
+    "tr_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:controls",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "levier, carter de train, mécanisme de précision, en colonne ; obligatoires sur chaque train, un second permet de repartir dans l'autre sens"
+  },
+  {
+   "cle": "tr_assembler",
+   "repere": "Assembler le train",
+   "icone": "create:small_bogey",
+   "x": 16.5,
+   "y": 0,
+   "apres": [
+    "tr_controles",
+    "tr_colle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "interface de la gare : confirmer l'assemblage ; un train ne se démonte qu'en gare ; du combustible dans un coffre ou un tonneau du train le fait rouler plus vite ; clic droit sur les contrôles pour conduire, espace pour s'approcher d'une gare",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_horaire",
+   "repere": "Horaire",
+   "icone": "create:schedule",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:schedule",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "plaque robuste + papier ; clic droit en main pour le programmer, puis on le donne au conducteur"
+  },
+  {
+   "cle": "tr_conducteur",
+   "repere": "Un conducteur",
+   "icone": "create:empty_blaze_burner",
+   "x": 20.5,
+   "y": 0,
+   "apres": [
+    "tr_horaire"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "toute créature ou brûleur à blaze assis devant les contrôles peut conduire ; une créature en laisse se place plus facilement sur le siège"
+  },
+  {
+   "cle": "tr_gare2",
+   "repere": "Deuxième gare",
+   "icone": "create:track_station",
+   "x": 22.5,
+   "y": 0,
+   "apres": [
+    "tr_conducteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:track_station",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "une gare ne s'aborde que dans le sens indiqué ; un horaire posé dans une gare se copie sur les trains présents"
+  },
+  {
+   "cle": "tr_observateur",
+   "repere": "Observateur de train",
+   "icone": "create:track_observer",
+   "x": 24.5,
+   "y": 0,
+   "apres": [
+    "tr_gare2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:track_observer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "carter de train + plaque de pression ; détecte les trains qui passent, filtrable selon la cargaison"
+  },
+  {
+   "cle": "tr_signal",
+   "repere": "Signaux",
+   "icone": "create:track_signal",
+   "x": 22.5,
+   "y": -2,
+   "apres": [
+    "tr_gare2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:track_signal",
+     2
+    ]
+   ],
+   "xp": 50,
+   "note": "carter de train + tube électronique ; ne concerne que les trains à horaire, qui ne franchissent pas un signal à contresens sauf second signal en face"
+  },
+  {
+   "cle": "tr_nixie",
+   "repere": "Feux visibles",
+   "icone": "create:nixie_tube",
+   "x": 24.5,
+   "y": -2,
+   "apres": [
+    "tr_signal"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:nixie_tube",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "2 tubes électroniques ; un tube Nixie accolé à un signal rend ses feux plus visibles",
+   "facultative": true
+  },
+  {
+   "cle": "tr_tableau",
+   "repere": "Tableau des départs",
+   "icone": "create:display_board",
+   "x": 24.5,
+   "y": 2,
+   "apres": [
+    "tr_gare2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:display_board",
+     4
+    ],
+    [
+     "item",
+     "create:display_link",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "tableau : alliage, tube électronique, alliage en ligne ; liaison d'affichage : émetteur sur carter en laiton"
+  },
+  {
+   "cle": "tr_interface",
+   "repere": "Interface de stockage portable",
+   "icone": "create:portable_storage_interface",
+   "x": 18.5,
+   "y": 2,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:portable_storage_interface",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "carter d'andésite + glissière ; la quête en demande deux, une pour le train et une pour le quai"
+  },
+  {
+   "cle": "tr_interface_fluide",
+   "repere": "Interface de fluides portable",
+   "icone": "create:portable_fluid_interface",
+   "x": 20.5,
+   "y": 2,
+   "apres": [
+    "tr_interface"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:portable_fluid_interface",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "carter de cuivre + glissière"
+  },
+  {
+   "cle": "tr_commandes",
+   "repere": "Commandes de machine",
+   "icone": "create:contraption_controls",
+   "x": 22.5,
+   "y": 2,
+   "apres": [
+    "tr_interface"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:contraption_controls",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bouton, carter d'andésite, tube électronique, en colonne",
+   "facultative": true
+  },
+  {
+   "cle": "tr_portes",
+   "repere": "Portes de train",
+   "icone": "create:train_door",
+   "x": 18.5,
+   "y": -2,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:train_door",
+     1
+    ],
+    [
+     "item",
+     "create:train_trapdoor",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "porte ou trappe en bois + carter de train"
+  },
+  {
+   "cle": "tr_sifflet",
+   "repere": "Sifflet à vapeur",
+   "icone": "create:steam_whistle",
+   "x": 20.5,
+   "y": -2,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:steam_whistle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "plaque d'or sur lingot de cuivre ; sur un train, il s'actionne avec la touche de sprint",
+   "facultative": true
+  },
+  {
+   "cle": "tr_navigateur",
+   "repere": "Navigateur ferroviaire",
+   "icone": "createrailwaysnavigator:navigator",
+   "x": 22.5,
+   "y": 4,
+   "apres": [
+    "tr_gare2"
+   ],
+   "taches": [
+    [
+     "item",
+     "createrailwaysnavigator:navigator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "fabrication mécanique 3 par 4 : 4 alliages d'andésite, 5 plaques de fer, 1 vitre, 1 mécanisme de précision, 1 plaque de cuivre"
+  },
+  {
+   "cle": "tr_horloge",
+   "repere": "Horloge de gare",
+   "icone": "createrailwaysnavigator:train_station_clock",
+   "x": 24.5,
+   "y": 4,
+   "apres": [
+    "tr_navigateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createrailwaysnavigator:train_station_clock",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 plaques de fer autour d'une horloge, mécanisme de précision dessous",
+   "facultative": true
+  },
+  {
+   "cle": "tr_ecran",
+   "repere": "Écrans d'information",
+   "icone": "createrailwaysnavigator:advanced_display",
+   "x": 26.5,
+   "y": 4,
+   "apres": [
+    "tr_navigateur",
+    "tr_tableau"
+   ],
+   "taches": [
+    [
+     "item",
+     "createrailwaysnavigator:advanced_display",
+     6
+    ]
+   ],
+   "xp": 40,
+   "note": "4 alliages d'andésite, 2 plaques robustes, 3 tableaux d'affichage : donne 6 écrans ; se recoupent ensuite en panneau, petit, bloc, dalle, incliné"
+  },
+  {
+   "cle": "tr_quai",
+   "repere": "Quai de gare",
+   "icone": "bellsandwhistles:station_platform",
+   "x": 14.5,
+   "y": -4,
+   "apres": [
+    "tr_gare"
+   ],
+   "taches": [
+    [
+     "item",
+     "bellsandwhistles:station_platform",
+     8
+    ]
+   ],
+   "xp": 10,
+   "note": "pierre lisse au tailleur de pierre (2 par bloc)",
+   "facultative": true
+  },
+  {
+   "cle": "tr_phare",
+   "repere": "Phares",
+   "icone": "bellsandwhistles:headlight",
+   "x": 16.5,
+   "y": -4,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "bellsandwhistles:headlight",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "3 pépites de fer en colonne et une torche : donne 2 phares",
+   "facultative": true
+  },
+  {
+   "cle": "tr_chasse",
+   "repere": "Chasse-pierres",
+   "icone": "bellsandwhistles:metal_pilot",
+   "x": 18.5,
+   "y": -4,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "bellsandwhistles:metal_pilot",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "2 plaques de fer et 4 pépites de fer ; existe aussi en andésite, laiton, cuivre et pierres polies",
+   "facultative": true
+  },
+  {
+   "cle": "tr_marches",
+   "repere": "Marchepieds et rambardes",
+   "icone": "bellsandwhistles:andesite_grab_rails",
+   "x": 20.5,
+   "y": -4,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "bellsandwhistles:andesite_bogie_steps",
+     2
+    ],
+    [
+     "item",
+     "bellsandwhistles:andesite_door_step",
+     2
+    ],
+    [
+     "item",
+     "bellsandwhistles:andesite_grab_rails",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "tous trois au tailleur de pierre à partir d'alliage d'andésite ; versions laiton et cuivre à partir du lingot",
+   "facultative": true
+  },
+  {
+   "cle": "tr_metro",
+   "repere": "Habillage de métro",
+   "icone": "bellsandwhistles:metro_casing",
+   "x": 22.5,
+   "y": -4,
+   "apres": [
+    "tr_assembler"
+   ],
+   "taches": [
+    [
+     "item",
+     "bellsandwhistles:metro_casing",
+     4
+    ],
+    [
+     "item",
+     "bellsandwhistles:metro_window",
+     6
+    ]
+   ],
+   "xp": 10,
+   "note": "plaque de fer + teinture verte : 4 revêtements ; revêtement + verre : 6 fenêtres ; aucune recette trouvée pour les portes de métro",
+   "facultative": true
+  },
+  {
+   "cle": "tr_chantier",
+   "repere": "Chantier naval",
+   "icone": "smallships:dockyard",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "tr_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:dockyard",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "établi au centre, papier, laine blanche, lingot de fer, tonneau, 2 ficelles, 2 laisses",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_navire",
+   "repere": "Premier navire",
+   "icone": "smallships:oak_cog",
+   "x": 0,
+   "y": -4.5,
+   "apres": [
+    "tr_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "le navire se construit dans l'interface du chantier, près d'une eau assez grande et profonde ; il apparaît sur l'eau. Coûts : galère 96 planches, 24 laines blanches, 12 ficelles, 18 pépites de fer ; drakkar idem avec 36 pépites ; boutre 96 planches, 48 laines, 48 ficelles ; caravelle 120 planches ; cogue 192 ; brick 240 ; galion 336",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_bordage",
+   "repere": "Membrures de fer",
+   "icone": "smallships:iron_scantlings",
+   "x": -2,
+   "y": -4.5,
+   "apres": [
+    "tr_navire"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:iron_scantlings",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bloc de fer entouré de 4 lingots en coins ; amélioration de solidité, gérée depuis le chantier naval sur le navire le plus proche (16 blocs)",
+   "facultative": true
+  },
+  {
+   "cle": "tr_cuivrage",
+   "repere": "Doublage de cuivre",
+   "icone": "smallships:copper_plating",
+   "x": -4,
+   "y": -4.5,
+   "apres": [
+    "tr_navire"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:copper_plating",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bloc de cuivre entouré de 4 lingots ; amélioration de maniabilité",
+   "facultative": true
+  },
+  {
+   "cle": "tr_voiles_coton",
+   "repere": "Voiles de coton",
+   "icone": "smallships:cotton_sails",
+   "x": -6,
+   "y": -4.5,
+   "apres": [
+    "tr_navire"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:cotton_sails",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "7 laines blanches, 1 laisse, 1 ficelle ; amélioration de vitesse",
+   "facultative": true
+  },
+  {
+   "cle": "tr_canon",
+   "repere": "Canon de bord",
+   "icone": "smallships:cannon",
+   "x": 2,
+   "y": -4.5,
+   "apres": [
+    "tr_navire"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:cannon",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "3 blocs de fer en ligne, 2 bûches, 1 ficelle",
+   "facultative": true
+  },
+  {
+   "cle": "tr_boulets",
+   "repere": "Munitions",
+   "icone": "smallships:cannon_ball",
+   "x": 2,
+   "y": -6.5,
+   "apres": [
+    "tr_canon"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:cannon_ball",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "4 pépites de fer autour d'une poudre à canon : 2 boulets ; variantes : mitraille (8 pépites), boulets chaînés (4 boulets + chaîne), poudre fine (poudre d'os, poudre à canon, charbon de bois) pour 50 % de portée en plus",
+   "facultative": true
+  },
+  {
+   "cle": "tr_assembleur",
+   "repere": "Assembleur physique",
+   "icone": "simulated:physics_assembler",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "tr_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:physics_assembler",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "levier au-dessus d'un carter d'andésite entre 2 alliages d'andésite ; on délimite les blocs à la colle puis on maintient le clic droit sur le levier ; n'importe quel assembleur sert ensuite à démonter",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_miel",
+   "repere": "Colle au miel",
+   "icone": "simulated:honey_glue",
+   "x": -4,
+   "y": 4.5,
+   "apres": [
+    "tr_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:honey_glue",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bec verseur : plaque de fer + 500 mB de miel ; deux clics délimitent la zone collée ; ne colle que les machines physiques, la super glu fonctionne aussi"
+  },
+  {
+   "cle": "tr_ressort",
+   "repere": "Ressorts",
+   "icone": "simulated:spring",
+   "x": -2,
+   "y": 4.5,
+   "apres": [
+    "tr_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:spring",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "plaque de fer, pépite de fer, plaque de fer en colonne : donne 2 ressorts"
+  },
+  {
+   "cle": "tr_support",
+   "repere": "Supports de roue",
+   "icone": "offroad:wheel_mount",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "tr_ressort"
+   ],
+   "taches": [
+    [
+     "item",
+     "offroad:wheel_mount",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "carter d'andésite, ressort, plaque de fer en colonne ; signal de redstone par le dessus : frein ; par le côté : la roue braque de ce côté"
+  },
+  {
+   "cle": "tr_pneus",
+   "repere": "Pneus",
+   "icone": "offroad:tire",
+   "x": 2,
+   "y": 4.5,
+   "apres": [
+    "tr_support"
+   ],
+   "taches": [
+    [
+     "item",
+     "offroad:tire",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "4 algues séchées autour d'un arbre ; clic droit sur un support de roue pour le monter"
+  },
+  {
+   "cle": "tr_gros_pneus",
+   "repere": "Autres pneus",
+   "icone": "offroad:monstrous_tire",
+   "x": 4,
+   "y": 4.5,
+   "apres": [
+    "tr_pneus"
+   ],
+   "taches": [
+    [
+     "item",
+     "offroad:small_tire",
+     1
+    ],
+    [
+     "item",
+     "offroad:large_tire",
+     1
+    ],
+    [
+     "item",
+     "offroad:monstrous_tire",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "petit : arbre + algue séchée ; grand : arbre + 4 courroies ; monstrueux : arbre + 4 blocs d'algues séchées",
+   "facultative": true
+  },
+  {
+   "cle": "tr_bloc_moteur",
+   "repere": "Bloc moteur",
+   "icone": "simulated:engine_assembly",
+   "x": -4,
+   "y": 6.5,
+   "apres": [
+    "tr_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:engine_assembly",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "assemblage séquencé sur une plaque de fer : scie puis presse, huit tours ; une chance sur deux d'obtenir le bloc moteur (poids 50 sur 100)"
+  },
+  {
+   "cle": "tr_moteur",
+   "repere": "Moteur portable",
+   "icone": "simulated:red_portable_engine",
+   "x": -2,
+   "y": 6.5,
+   "apres": [
+    "tr_bloc_moteur"
+   ],
+   "taches": [
+    [
+     "choix",
+     "simulated:{couleur}_portable_engine",
+     1,
+     "Moteur portable (couleur au choix)"
+    ]
+   ],
+   "xp": 80,
+   "note": "plaque de fer, bloc moteur, haut fourneau en colonne ; brûle du combustible pour fournir de la rotation, sens réglable ; la recette donne le moteur rouge",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_volant",
+   "repere": "Volant",
+   "icone": "simulated:steering_wheel",
+   "x": 0,
+   "y": 6.5,
+   "apres": [
+    "tr_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:steering_wheel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "grande roue dentée, carter d'andésite, arbre en colonne ; se tourne à la main, un comparateur lit son angle"
+  },
+  {
+   "cle": "tr_voiture",
+   "repere": "Premier véhicule",
+   "icone": "offroad:large_tire",
+   "x": 2,
+   "y": 6.5,
+   "apres": [
+    "tr_pneus",
+    "tr_moteur",
+    "tr_volant",
+    "tr_miel"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "une fois assemblée, la machine a une masse et reste utilisable bloc par bloc ; les parties qui ne tiennent plus se détachent ; une boule de slime fusionne deux machines",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tr_diagramme",
+   "repere": "Diagramme de machine",
+   "icone": "simulated:contraption_diagram",
+   "x": 2,
+   "y": 8.5,
+   "apres": [
+    "tr_voiture"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:contraption_diagram",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "papier + assembleur physique ; clic droit sur une machine : masse totale, centre de masse et forces"
+  },
+  {
+   "cle": "tr_nom",
+   "repere": "Plaque et poignées",
+   "icone": "simulated:white_nameplate",
+   "x": 4,
+   "y": 8.5,
+   "apres": [
+    "tr_voiture"
+   ],
+   "taches": [
+    [
+     "choix",
+     "simulated:{couleur}_nameplate",
+     1,
+     "Plaque de nom (couleur au choix)"
+    ],
+    [
+     "item",
+     "simulated:iron_handle",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "plaque : papier, bâton, alliage d'andésite, elle nomme la machine ; poignée : pépite de fer sur alliage d'andésite, clic droit maintenu pour s'y accrocher",
+   "facultative": true
+  },
+  {
+   "cle": "tr_inverseur",
+   "repere": "Inverseur directionnel",
+   "icone": "simulated:directional_gearshift",
+   "x": 0,
+   "y": 8.5,
+   "apres": [
+    "tr_voiture"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:directional_gearshift",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "carter d'andésite, roue dentée, torche de redstone, arbre ; sans signal il ne transmet aucune rotation"
+  },
+  {
+   "cle": "tr_torsion",
+   "repere": "Ressort de torsion",
+   "icone": "simulated:torsion_spring",
+   "x": -2,
+   "y": 8.5,
+   "apres": [
+    "tr_voiture"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:torsion_spring",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "arbre, ressort, carter d'andésite en colonne ; revient seul à sa position d'origine",
+   "facultative": true
+  },
+  {
+   "cle": "tr_pivot",
+   "repere": "Palier pivotant",
+   "icone": "simulated:swivel_bearing",
+   "x": 0,
+   "y": 10.5,
+   "apres": [
+    "tr_inverseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:swivel_bearing",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "dalle de bois, bloc de fer industriel, roue dentée en colonne ; assemble ce qui est collé devant lui quand sa roue est entraînée ; la rotation d'un arbre le traverse"
+  },
+  {
+   "cle": "tr_treuil",
+   "repere": "Treuil et cordes",
+   "icone": "simulated:rope_winch",
+   "x": 2,
+   "y": 10.5,
+   "apres": [
+    "tr_diagramme"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:rope_winch",
+     1
+    ],
+    [
+     "item",
+     "simulated:rope_connector",
+     1
+    ],
+    [
+     "item",
+     "simulated:rope_coupling",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "treuil : plaque de fer, arbre, bloc de fer industriel ; attache : plaque de fer sur bloc de fer industriel ; corde : 3 ficelles et 2 pépites de fer ; les cisailles retirent la corde"
+  },
+  {
+   "cle": "tr_aimant",
+   "repere": "Aimant de redstone",
+   "icone": "simulated:redstone_magnet",
+   "x": 4,
+   "y": 10.5,
+   "apres": [
+    "tr_diagramme"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:redstone_magnet",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "redstone, plaque de cuivre, bloc de fer industriel ; alimentés, deux aimants s'attirent ou se repoussent",
+   "facultative": true
+  },
+  {
+   "cle": "tr_foreuse",
+   "repere": "Palier de foreuse",
+   "icone": "offroad:borehead_bearing",
+   "x": -2,
+   "y": 10.5,
+   "apres": [
+    "tr_inverseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "offroad:borehead_bearing",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "dalle de bois, boîte d'engrenages, bloc de fer industriel en colonne ; plus il a de blocs à casser, plus il ralentit"
+  },
+  {
+   "cle": "tr_roue_coupe",
+   "repere": "Roue de taille",
+   "icone": "offroad:rockcutting_wheel",
+   "x": -4,
+   "y": 10.5,
+   "apres": [
+    "tr_foreuse",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "offroad:rockcutting_wheel",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "roue de broyage, bloc de fer industriel, plaque de fer en colonne ; casse les blocs dans un rayon autour d'elle ; la roue de broyage demande le palier 2"
+  },
+  {
+   "cle": "tr_voiles",
+   "repere": "Voiles",
+   "icone": "simulated:white_symmetric_sail",
+   "x": 6,
+   "y": 10.5,
+   "apres": [
+    "tr_voiture"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_sail",
+     4,
+     "Voile (couleur au choix)"
+    ],
+    [
+     "choix",
+     "simulated:{couleur}_symmetric_sail",
+     2,
+     "Voile symétrique (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "2 voiles de Create donnent 2 voiles symétriques ; sur une machine en mouvement la voile normale porte, la symétrique ne fait que freiner (gouverne, stabilisateur)"
+  },
+  {
+   "cle": "tr_tuyere",
+   "repere": "Aéroglisseur",
+   "icone": "create:nozzle",
+   "x": 8,
+   "y": 10.5,
+   "apres": [
+    "tr_voiles"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:nozzle",
+     1
+    ],
+    [
+     "item",
+     "create:encased_fan",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "une buse sur un ventilateur repousse la machine des surfaces proches, murs et liquides compris"
+  },
+  {
+   "cle": "tr_manette",
+   "repere": "Manette des gaz",
+   "icone": "simulated:throttle_lever",
+   "x": 6.5,
+   "y": 6.5,
+   "apres": [
+    "tr_voiture",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:throttle_lever",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "bâton sur carter en laiton ; signal de redstone réglable avec précision"
+  },
+  {
+   "cle": "tr_transmission",
+   "repere": "Transmission analogique",
+   "icone": "simulated:analog_transmission",
+   "x": 8.5,
+   "y": 6.5,
+   "apres": [
+    "tr_manette"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:analog_transmission",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en laiton, arbre, roue dentée, tube électronique ; sans signal elle se comporte comme une roue dentée sous carter"
+  },
+  {
+   "cle": "tr_ventouse",
+   "repere": "Lance-ventouse",
+   "icone": "simulated:plunger_launcher",
+   "x": 10.5,
+   "y": 6.5,
+   "apres": [
+    "tr_manette"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:plunger_launcher",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "fabrication mécanique 4 par 3 : 2 boules de slime, alliage d'andésite, mécanisme de précision, tuyau, corde, 2 lingots de cuivre ; deux ventouses tirées se relient et rapprochent ce qu'elles tiennent",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 2.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier2",
+   "x": 4.25,
+   "y": 6.5
+  }
+ ]
+}

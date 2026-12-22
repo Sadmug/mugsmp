@@ -1,0 +1,1265 @@
+# Textes du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous : écrivez ici les titres et les textes, puis lancez
+#     python tools/build_quests.py
+# La structure (objets demandés, dépendances, positions) est dans tools/build_quests.py.
+#
+# Format : une section par quête, [clé] puis « titre: », puis le texte.
+# Une ligne vide sépare deux paragraphes. Les lignes qui commencent par # sont ignorées.
+# « sous-titre: » est la phrase courte affichée sous le titre, dans la liste
+# et au survol : laissez-la vide si vous n'en voulez pas.
+# Une quête sans texte s'affiche avec son titre seul.
+# Les lignes « # tâche » et « # après » sont réécrites par l'outil à chaque
+# changement de structure ; tout le reste est gardé tel quel.
+
+#======================================================================
+# Groupes de chapitres (colonne de gauche du livre)
+#======================================================================
+[groupe:demarrer]
+titre: Pour commencer
+
+[groupe:serveur]
+titre: Le serveur
+
+[groupe:voies]
+titre: Les voies
+
+#======================================================================
+# Chapitre : bienvenue
+#======================================================================
+[chapitre:bienvenue]
+titre: Bienvenue
+
+[b_debut]
+# tâche : case à cocher
+titre: Bienvenue sur MugSMP
+sous-titre:
+
+
+[b_recettes]
+# tâche : case à cocher
+# après : b_debut
+titre: Voir une recette
+sous-titre:
+
+
+[b_jade]
+# tâche : case à cocher
+# après : b_recettes
+titre: Savoir ce qu'on regarde
+sous-titre:
+
+
+[b_carte]
+# tâche : case à cocher
+# après : b_debut
+titre: La carte
+sous-titre:
+
+
+[b_minage]
+# tâche : case à cocher
+# après : b_debut
+titre: Miner un filon d'un coup
+sous-titre:
+
+
+[b_porter]
+# tâche : case à cocher
+# après : b_minage
+# facultative
+titre: Porter un coffre
+sous-titre:
+
+
+[b_paliers]
+# tâche : case à cocher
+# après : b_debut
+titre: Les paliers
+sous-titre:
+
+
+[b_equipe]
+# tâche : case à cocher
+# après : b_paliers
+titre: Créer son équipe
+sous-titre:
+
+
+[b_terrain]
+# tâche : case à cocher
+# après : b_equipe
+titre: Protéger son terrain
+sous-titre:
+
+
+[b_maison]
+# tâche : case à cocher
+# après : b_paliers
+titre: Un chez-soi
+sous-titre:
+
+
+[b_mort]
+# tâche : case à cocher
+# après : b_maison
+titre: Mourir sans tout perdre
+sous-titre:
+
+
+[b_voix]
+# tâche : case à cocher
+# après : b_paliers
+titre: Se parler
+sous-titre:
+
+
+[b_voies]
+# tâche : case à cocher
+# après : b_debut
+titre: Choisis ta voie
+sous-titre:
+
+
+[b_nature]
+# tâche : obtenir naturescompass:naturescompass x1
+# après : b_voies
+# facultative
+titre: Trouver un biome
+sous-titre:
+
+
+[b_boussole]
+# tâche : obtenir explorerscompass:explorerscompass x1
+# après : b_voies
+titre: Trouver son chemin
+sous-titre:
+
+
+#======================================================================
+# Chapitre : paliers
+#======================================================================
+[chapitre:paliers]
+titre: Les paliers
+
+[p_fer]
+# tâche : obtenir minecraft:iron_helmet x1
+# tâche : obtenir minecraft:iron_chestplate x1
+# tâche : obtenir minecraft:iron_leggings x1
+# tâche : obtenir minecraft:iron_boots x1
+# tâche : obtenir minecraft:shield x1
+titre: Se préparer
+sous-titre:
+
+
+[p_wroughtnaut]
+# tâche : vaincre mowziesmobs:ferrous_wroughtnaut
+# après : p_fer
+titre: Le Ferrous Wroughtnaut
+sous-titre:
+
+
+[p_frostmaw]
+# tâche : vaincre mowziesmobs:frostmaw
+# après : p_fer
+titre: Le Frostmaw
+sous-titre:
+
+
+[p_palier2]
+# tâche : remplie par le serveur à l'ouverture du palier
+# après : p_wroughtnaut, p_frostmaw
+titre: Palier 2
+sous-titre:
+
+
+[p_nether_portail]
+# tâche : obtenir minecraft:obsidian x10
+# tâche : obtenir minecraft:flint_and_steel x1
+# après : p_palier2
+titre: Portail du Nether
+sous-titre:
+
+
+[p_nether]
+# tâche : entrer dans minecraft:the_nether
+# après : p_nether_portail
+titre: Le Nether
+sous-titre:
+
+
+[p_twilight_portail]
+# tâche : obtenir minecraft:diamond x1
+# après : p_palier2
+# facultative
+titre: Portail de la Twilight Forest
+sous-titre:
+
+
+[p_twilight]
+# tâche : entrer dans twilightforest:twilight_forest
+# après : p_twilight_portail
+# facultative
+titre: La Twilight Forest
+sous-titre:
+
+
+[p_bumble_portail]
+# tâche : obtenir minecraft:ender_pearl x1
+# après : p_palier2
+# facultative
+titre: Entrée de la Bumblezone
+sous-titre:
+
+
+[p_bumblezone]
+# tâche : entrer dans the_bumblezone:the_bumblezone
+# après : p_bumble_portail
+# facultative
+titre: La Bumblezone
+sous-titre:
+
+
+[p_ignis]
+# tâche : vaincre cataclysm:ignis
+# après : p_nether
+titre: Ignis
+sous-titre:
+
+
+[p_monstrosity]
+# tâche : vaincre cataclysm:netherite_monstrosity
+# après : p_nether
+titre: La Netherite Monstrosity
+sous-titre:
+
+
+[p_palier3]
+# tâche : remplie par le serveur à l'ouverture du palier
+# après : p_ignis, p_monstrosity
+titre: Palier 3
+sous-titre:
+
+
+[p_undergarden_portail]
+# tâche : obtenir minecraft:stone_bricks x10
+# tâche : obtenir undergarden:catalyst x1
+# après : p_palier3
+# facultative
+titre: Portail de l'Undergarden
+sous-titre:
+
+
+[p_undergarden]
+# tâche : entrer dans undergarden:undergarden
+# après : p_undergarden_portail
+# facultative
+titre: L'Undergarden
+sous-titre:
+
+
+[p_otherside_portail]
+# tâche : obtenir deeperdarker:heart_of_the_deep x1
+# après : p_palier3
+# facultative
+titre: Portail de l'Otherside
+sous-titre:
+
+
+[p_otherside]
+# tâche : entrer dans deeperdarker:otherside
+# après : p_otherside_portail
+# facultative
+titre: L'Otherside
+sous-titre:
+
+
+[p_yeux]
+# tâche : case à cocher
+# après : p_palier3
+titre: Douze yeux
+sous-titre:
+
+
+[p_end]
+# tâche : entrer dans minecraft:the_end
+# après : p_yeux
+titre: L'End
+sous-titre:
+
+
+[p_dragon]
+# tâche : vaincre minecraft:ender_dragon
+# après : p_end
+titre: L'Ender Dragon
+sous-titre:
+
+
+[p_palier4]
+# tâche : remplie par le serveur à l'ouverture du palier
+# après : p_dragon
+titre: Palier 4
+sous-titre:
+
+
+[p_aether_portail]
+# tâche : obtenir minecraft:glowstone x10
+# tâche : obtenir minecraft:water_bucket x1
+# après : p_palier4
+titre: Portail de l'Aether
+sous-titre:
+
+
+[p_aether]
+# tâche : entrer dans aether:the_aether
+# après : p_aether_portail
+titre: L'Aether
+sous-titre:
+
+
+[p_starlight_portail]
+# tâche : obtenir eternal_starlight:orb_of_prophecy x1
+# après : p_palier4
+titre: Portail de Starlight
+sous-titre:
+
+
+[p_starlight]
+# tâche : entrer dans eternal_starlight:starlight
+# après : p_starlight_portail
+titre: Eternal Starlight
+sous-titre:
+
+
+#======================================================================
+# Chapitre : yeux
+#======================================================================
+[chapitre:yeux]
+titre: La chasse aux yeux
+
+[y_debut]
+# tâche : case à cocher
+titre: Seize yeux, douze suffisent
+sous-titre:
+
+
+[y_guardian]
+# tâche : vaincre minecraft:elder_guardian
+# après : y_debut
+titre: L'Elder Guardian
+sous-titre:
+
+
+[y_invoker]
+# tâche : vaincre illagerinvasion:invoker
+# après : y_debut
+titre: L'Invoker
+sous-titre:
+
+
+[y_lich]
+# tâche : vaincre bosses_of_mass_destruction:lich
+# après : y_debut
+titre: Le Night Lich
+sous-titre:
+
+
+[y_blossom]
+# tâche : vaincre bosses_of_mass_destruction:void_blossom
+# après : y_debut
+titre: Le Void Blossom
+sous-titre:
+
+
+[y_king]
+# tâche : vaincre irons_spellbooks:dead_king
+# après : y_debut
+titre: The Dead King
+sous-titre:
+
+
+[y_leviathan]
+# tâche : vaincre cataclysm:the_leviathan
+# après : y_debut
+titre: Le Léviathan
+sous-titre:
+
+
+[y_remnant]
+# tâche : vaincre cataclysm:ancient_remnant
+# après : y_debut
+titre: L'Ancient Remnant
+sous-titre:
+
+
+[y_harbinger]
+# tâche : vaincre cataclysm:the_harbinger
+# après : y_debut
+titre: Le Harbinger
+sous-titre:
+
+
+[y_wither]
+# tâche : vaincre minecraft:wither
+# après : p_nether
+titre: Le Wither
+sous-titre:
+
+
+[y_gauntlet]
+# tâche : vaincre bosses_of_mass_destruction:gauntlet
+# après : p_nether
+titre: Le Nether Gauntlet
+sous-titre:
+
+
+[y_hydra]
+# tâche : vaincre twilightforest:hydra
+# après : p_twilight
+titre: L'Hydre
+sous-titre:
+
+
+[y_forgotten]
+# tâche : vaincre undergarden:forgotten_guardian
+# après : p_undergarden
+titre: Le Forgotten Guardian
+sous-titre:
+
+
+#======================================================================
+# Chapitre : tech
+#======================================================================
+[chapitre:tech]
+titre: Voie tech
+
+[t_andesite]
+# tâche : obtenir minecraft:andesite x16
+# tâche : obtenir minecraft:iron_nugget x16
+titre: Andésite et pépites de fer
+sous-titre:
+
+
+[t_alliage]
+# tâche : obtenir create:andesite_alloy x16
+# après : t_andesite
+titre: L'alliage d'andésite
+sous-titre:
+
+
+[t_rouages]
+# tâche : obtenir create:shaft x8
+# tâche : obtenir create:cogwheel x8
+# tâche : obtenir create:large_cogwheel x2
+# après : t_alliage
+titre: Arbres et rouages
+sous-titre:
+
+
+[t_carter]
+# tâche : obtenir create:andesite_casing x8
+# après : t_rouages
+titre: Carter en andésite
+sous-titre:
+
+
+[t_meule]
+# tâche : obtenir create:millstone x1
+# tâche : obtenir create:wheat_flour x1
+# après : t_carter
+titre: La meule
+sous-titre:
+
+
+[t_presse]
+# tâche : obtenir create:mechanical_press x1
+# tâche : obtenir create:depot x1
+# après : t_carter
+titre: Presser et mélanger
+sous-titre:
+
+
+[t_plaques]
+# tâche : obtenir create:iron_sheet x8
+# tâche : obtenir create:copper_sheet x4
+# tâche : obtenir create:golden_sheet x2
+# après : t_presse
+titre: Les plaques
+sous-titre:
+
+
+[t_zinc]
+# tâche : obtenir create:raw_zinc x8
+# tâche : obtenir create:zinc_ingot x8
+# après : t_plaques
+titre: Le zinc
+sous-titre:
+
+
+[t_manivelle]
+# tâche : obtenir create:hand_crank x1
+# après : t_rouages
+titre: La manivelle
+sous-titre:
+
+
+[t_roue]
+# tâche : obtenir create:water_wheel x1
+# après : t_manivelle
+titre: La force de l'eau
+sous-titre:
+
+
+[t_moulin]
+# tâche : obtenir create:windmill_bearing x1
+# tâche : obtenir create:white_sail x8
+# après : t_roue
+# facultative
+titre: Le moulin à vent
+sous-titre:
+
+
+[t_melangeur]
+# tâche : obtenir create:whisk x1
+# tâche : obtenir create:mechanical_mixer x1
+# tâche : obtenir create:basin x1
+# après : t_presse
+titre: Le mélangeur
+sous-titre:
+
+
+[t_fluides]
+# tâche : obtenir create:fluid_pipe x8
+# tâche : obtenir create:mechanical_pump x1
+# tâche : obtenir create:fluid_tank x4
+# après : t_melangeur
+titre: Tuyaux et réservoirs
+sous-titre:
+
+
+[t_vapeur]
+# tâche : obtenir create:steam_engine x1
+# après : t_fluides
+# facultative
+titre: La machine à vapeur
+sous-titre:
+
+
+[t_lunettes]
+# tâche : obtenir create:goggles x1
+# tâche : obtenir create:wrench x1
+# après : t_alliage
+titre: Voir ce qui tourne
+sous-titre:
+
+
+[t_mesures]
+# tâche : obtenir create:speedometer x1
+# tâche : obtenir create:stressometer x1
+# après : t_lunettes
+# facultative
+titre: Mesurer la force
+sous-titre:
+
+
+[t_tapis]
+# tâche : obtenir create:belt_connector x4
+# tâche : obtenir create:andesite_funnel x2
+# après : t_carter
+titre: Tapis roulants
+sous-titre:
+
+
+[t_ventilo]
+# tâche : obtenir create:propeller x1
+# tâche : obtenir create:encased_fan x1
+# après : t_presse
+titre: Le ventilateur
+sous-titre:
+
+
+[t_scie]
+# tâche : obtenir create:mechanical_saw x1
+# tâche : obtenir create:mechanical_drill x1
+# après : t_presse
+titre: Scie et foreuse
+sous-titre:
+
+
+[t_recolte]
+# tâche : obtenir create:mechanical_bearing x1
+# tâche : obtenir create:mechanical_harvester x2
+# après : t_scie
+# facultative
+titre: Récolte automatique
+sous-titre:
+
+
+[t_bruleur]
+# tâche : obtenir create:empty_blaze_burner x1
+# tâche : obtenir create:blaze_burner x1
+# après : t_zinc, t_melangeur, p_palier2
+titre: Un blaze en cage
+sous-titre:
+
+
+[t_laiton]
+# tâche : obtenir create:brass_ingot x16
+# après : t_bruleur
+titre: Le laiton
+sous-titre:
+
+
+[t_carter_laiton]
+# tâche : obtenir create:brass_sheet x8
+# tâche : obtenir create:brass_casing x8
+# après : t_laiton
+titre: Carter en laiton
+sous-titre:
+
+
+[t_fabrication]
+# tâche : obtenir create:mechanical_crafter x9
+# après : t_carter_laiton, t_quartz
+titre: Fabricateurs mécaniques
+sous-titre:
+
+
+[t_broyeur]
+# tâche : obtenir create:crushing_wheel x2
+# après : t_fabrication
+titre: Roues de broyage
+sous-titre:
+
+
+[t_quartz]
+# tâche : obtenir create:rose_quartz x2
+# tâche : obtenir create:sand_paper x1
+# tâche : obtenir create:polished_rose_quartz x2
+# tâche : obtenir create:electron_tube x2
+# après : t_bruleur
+titre: Quartz rose et tubes
+sous-titre:
+
+
+[t_deployeur]
+# tâche : obtenir create:brass_hand x1
+# tâche : obtenir create:deployer x1
+# après : t_laiton, t_quartz
+titre: Le déployeur
+sous-titre:
+
+
+[t_mecanisme]
+# tâche : obtenir create:precision_mechanism x4
+# après : t_deployeur
+titre: Mécanismes de précision
+sous-titre:
+
+
+[t_bras]
+# tâche : obtenir create:mechanical_arm x1
+# après : t_mecanisme
+# facultative
+titre: Le bras mécanique
+sous-titre:
+
+
+[t_rails]
+# tâche : obtenir create:track x32
+# après : t_deployeur
+titre: Les rails
+sous-titre:
+
+
+[t_gare]
+# tâche : obtenir create:sturdy_sheet x2
+# tâche : obtenir create:railway_casing x2
+# tâche : obtenir create:track_station x1
+# tâche : obtenir create:controls x1
+# après : t_rails, t_broyeur
+titre: La gare
+sous-titre:
+
+
+[t_roulant]
+# tâche : obtenir simulated:physics_assembler x1
+# après : t_gare
+titre: Engins roulants
+sous-titre:
+
+
+[t_fonte]
+# tâche : obtenir tfmg:cast_iron_ingot x8
+# après : t_laiton
+titre: La fonte
+sous-titre:
+
+
+[t_coke]
+# tâche : obtenir tfmg:coke_oven x1
+# tâche : obtenir tfmg:coal_coke x8
+# après : t_fonte
+titre: Le four à coke
+sous-titre:
+
+
+[t_briques]
+# tâche : obtenir tfmg:fireclay_ball x16
+# tâche : obtenir tfmg:fireproof_bricks x16
+# après : t_coke
+titre: Briques réfractaires
+sous-titre:
+
+
+[t_acier]
+# tâche : obtenir tfmg:blast_furnace_output x1
+# tâche : obtenir tfmg:steel_ingot x8
+# après : t_briques
+titre: L'acier
+sous-titre:
+
+
+[t_laminoir]
+# tâche : obtenir createaddition:rolling_mill x1
+# tâche : obtenir createaddition:copper_wire x8
+# tâche : obtenir createaddition:copper_spool x1
+# après : t_laiton
+titre: Le laminoir
+sous-titre:
+
+
+[t_alternateur]
+# tâche : obtenir createaddition:alternator x1
+# tâche : obtenir createaddition:connector x2
+# après : t_laminoir, t_fabrication
+titre: L'alternateur
+sous-titre:
+
+
+[t_moteur]
+# tâche : obtenir createaddition:capacitor x1
+# tâche : obtenir createaddition:electric_motor x1
+# après : t_alternateur
+titre: Le moteur électrique
+sous-titre:
+
+
+[t_distillation]
+# tâche : obtenir createdieselgenerators:distillation_controller x1
+# après : t_acier, p_palier3
+titre: La distillation
+sous-titre:
+
+
+[t_diesel]
+# tâche : obtenir createdieselgenerators:diesel_engine x1
+# après : t_distillation
+titre: Le diesel
+sous-titre:
+
+
+[t_bobine]
+# tâche : obtenir create_new_age:generator_coil x4
+# après : t_moteur, p_palier3
+titre: Les bobines
+sous-titre:
+
+
+[t_energiseur]
+# tâche : obtenir create_new_age:basic_energiser x1
+# tâche : obtenir create_new_age:basic_motor x1
+# après : t_bobine
+titre: L'énergiseur
+sous-titre:
+
+
+[t_filon]
+# tâche : obtenir createoreexcavation:vein_finder x1
+# après : t_bras, p_palier3
+titre: Chercher un filon
+sous-titre:
+
+
+[t_forage]
+# tâche : obtenir createoreexcavation:drilling_machine x1
+# tâche : obtenir createoreexcavation:drill x1
+# après : t_filon
+titre: Forer le sous-sol
+sous-titre:
+
+
+[t_canon]
+# tâche : obtenir createbigcannons:cannon_mount x1
+# tâche : obtenir createbigcannons:cast_iron_cannon_barrel x2
+# après : t_fonte, p_palier3
+titre: L'artillerie
+sous-titre:
+
+
+[t_munitions]
+# tâche : obtenir createbigcannons:powder_charge x4
+# tâche : obtenir createbigcannons:solid_shot x4
+# après : t_canon
+# facultative
+titre: Poudre et boulets
+sous-titre:
+
+
+[t_helice]
+# tâche : obtenir aeronautics:propeller_bearing x1
+# après : t_roulant, p_palier4
+titre: Décoller
+sous-titre:
+
+
+[t_uranium]
+# tâche : obtenir createnuclear:raw_uranium x8
+# après : t_energiseur, p_palier4
+titre: L'uranium
+sous-titre:
+
+
+[t_nucleaire]
+# tâche : obtenir createnuclear:reactor_controller x1
+# après : t_uranium
+titre: L'atome
+sous-titre:
+
+
+#======================================================================
+# Chapitre : magie
+#======================================================================
+[chapitre:magie]
+titre: Voie magie
+
+[m_debut]
+# tâche : case à cocher
+titre: Plusieurs magies
+sous-titre:
+
+
+[m_essence]
+# tâche : obtenir irons_spellbooks:arcane_essence x8
+# après : m_debut
+titre: Essence arcanique
+sous-titre:
+
+
+[m_encre]
+# tâche : obtenir irons_spellbooks:inscription_table x1
+# tâche : obtenir irons_spellbooks:copper_spell_book x1
+# après : m_essence
+titre: Des sorts sur parchemin
+sous-titre:
+
+
+[m_forge]
+# tâche : obtenir irons_spellbooks:scroll_forge x1
+# tâche : obtenir irons_spellbooks:common_ink x1
+# tâche : obtenir irons_spellbooks:scroll x1
+# après : m_encre
+titre: La forge à parchemins
+sous-titre:
+
+
+[m_enclume]
+# tâche : obtenir irons_spellbooks:arcane_anvil x1
+# après : m_forge, p_palier2
+titre: L'enclume arcanique
+sous-titre:
+
+
+[m_orbe]
+# tâche : obtenir irons_spellbooks:upgrade_orb x1
+# après : m_enclume
+# facultative
+titre: Orbe d'amélioration
+sous-titre:
+
+
+[m_soulstone]
+# tâche : obtenir malum:refined_soulstone x4
+# tâche : obtenir malum:runewood_log x8
+# après : m_debut
+titre: Soulstone et bois runique
+sous-titre:
+
+
+[m_faux]
+# tâche : obtenir malum:encyclopedia_arcana x1
+# tâche : obtenir malum:crude_scythe x1
+# après : m_soulstone
+titre: La faux
+sous-titre:
+
+
+[m_autel]
+# tâche : obtenir malum:spirit_altar x1
+# tâche : obtenir malum:runewood_item_pedestal x4
+# après : m_faux
+titre: L'autel des esprits
+sous-titre:
+
+
+[m_esprits]
+# tâche : obtenir malum:hex_ash x4
+# tâche : obtenir malum:hallowed_gold_ingot x2
+# tâche : obtenir malum:spirit_jar x1
+# après : m_autel
+titre: Travailler les esprits
+sous-titre:
+
+
+[m_acier_ame]
+# tâche : obtenir malum:soul_stained_steel_ingot x4
+# après : m_esprits
+titre: Acier d'âme
+sous-titre:
+
+
+[m_runes]
+# tâche : obtenir malum:runic_workbench x1
+# après : m_acier_ame, p_palier2
+titre: L'établi runique
+sous-titre:
+
+
+[m_vide]
+# tâche : obtenir malum:malignant_pewter_ingot x4
+# après : m_runes, p_palier3
+titre: Les métaux du vide
+sous-titre:
+
+
+[m_datura]
+# tâche : obtenir occultism:datura_seeds x1
+# tâche : obtenir occultism:dictionary_of_spirits x1
+# après : m_debut
+titre: Le datura
+sous-titre:
+
+
+[m_feu]
+# tâche : obtenir occultism:spirit_attuned_gem x1
+# tâche : obtenir occultism:otherstone x8
+# après : m_datura
+titre: Le feu spirituel
+sous-titre:
+
+
+[m_craie]
+# tâche : obtenir occultism:divination_rod x1
+# tâche : obtenir occultism:chalk_white x1
+# après : m_feu
+titre: Un cercle à la craie
+sous-titre:
+
+
+[m_bol]
+# tâche : obtenir occultism:sacrificial_bowl x4
+# tâche : obtenir occultism:golden_sacrificial_bowl x1
+# après : m_craie
+titre: Les bols de sacrifice
+sous-titre:
+
+
+[m_craie_or]
+# tâche : obtenir occultism:chalk_gold x1
+# tâche : obtenir occultism:chalk_purple x1
+# après : m_bol, p_palier2
+titre: La craie dorée
+sous-titre:
+
+
+[m_craie_rouge]
+# tâche : obtenir occultism:chalk_red x1
+# après : m_craie_or, p_palier3
+titre: La craie rouge
+sous-titre:
+
+
+[m_stockage]
+# tâche : obtenir occultism:storage_controller x1
+# après : m_craie_rouge, p_palier4
+titre: Un entrepôt hors du monde
+sous-titre:
+
+
+[m_cad_table]
+# tâche : obtenir psi:cad_assembler x1
+# tâche : obtenir psi:cad_assembly_iron x1
+# après : m_debut
+titre: L'assembleur de CAD
+sous-titre:
+
+
+[m_cad]
+# tâche : obtenir psi:cad x1
+# tâche : obtenir psi:programmer x1
+# après : m_cad_table
+titre: Programmer ses sorts
+sous-titre:
+
+
+[m_psimetal]
+# tâche : obtenir psi:spell_bullet x1
+# tâche : obtenir psi:psimetal x4
+# après : m_cad
+titre: Le psimétal
+sous-titre:
+
+
+[m_ebene]
+# tâche : obtenir psi:ebony_psimetal x1
+# après : m_psimetal, p_palier3
+titre: Ébène et ivoire
+sous-titre:
+
+
+#======================================================================
+# Chapitre : equipement
+#======================================================================
+[chapitre:equipement]
+titre: Voie équipement
+
+[e_arme]
+# tâche : obtenir simplyswords:iron_longsword x1
+titre: Une arme à ta main
+sous-titre:
+
+
+[e_sac]
+# tâche : obtenir sophisticatedbackpacks:backpack x1
+# après : e_arme
+titre: Voyager léger
+sous-titre:
+
+
+[e_sac_fer]
+# tâche : obtenir sophisticatedbackpacks:iron_backpack x1
+# après : e_sac
+titre: Sac en fer
+sous-titre:
+
+
+[e_sac_ameliore]
+# tâche : obtenir sophisticatedbackpacks:upgrade_base x1
+# tâche : obtenir sophisticatedbackpacks:pickup_upgrade x1
+# après : e_sac_fer
+# facultative
+titre: Améliorer son sac
+sous-titre:
+
+
+[e_enchant]
+# tâche : obtenir minecraft:enchanting_table x1
+# tâche : obtenir minecraft:bookshelf x15
+# après : e_arme
+titre: Enchanter
+sous-titre:
+
+
+[e_reforge_simple]
+# tâche : obtenir apotheosis:gem_dust x4
+# tâche : obtenir apotheosis:simple_reforging_table x1
+# tâche : obtenir apotheosis:salvaging_table x1
+# après : e_enchant
+titre: Le butin à affixes
+sous-titre:
+
+
+[e_reforge]
+# tâche : obtenir apotheosis:reforging_table x1
+# après : e_reforge_simple, p_palier2
+titre: La vraie reforge
+sous-titre:
+
+
+[e_gemmes]
+# tâche : obtenir apotheosis:gem_cutting_table x1
+# après : e_reforge_simple, p_palier2
+titre: Tailler les gemmes
+sous-titre:
+
+
+[e_augment]
+# tâche : obtenir apotheosis:augmenting_table x1
+# après : e_reforge, e_gemmes, p_palier3
+titre: L'augmentation
+sous-titre:
+
+
+[e_golem_simple]
+# tâche : obtenir modulargolems:golem_workbench_simple x1
+# après : e_arme
+titre: Premier établi à golems
+sous-titre:
+
+
+[e_golem]
+# tâche : obtenir minecraft:echo_shard x1
+# tâche : obtenir modulargolems:golem_workbench x1
+# après : e_golem_simple
+titre: Un compagnon de métal
+sous-titre:
+
+
+[e_grand_golem]
+# tâche : obtenir modulargolems:metal_golem_template x1
+# après : e_golem, p_palier3
+titre: Le grand golem
+sous-titre:
+
+
+[e_plans]
+# tâche : obtenir silentgear:blueprint_paper x4
+# tâche : obtenir silentgear:sword_blueprint x1
+# après : e_arme
+titre: Les plans de Silent Gear
+sous-titre:
+
+
+[e_elytre]
+# tâche : obtenir minecraft:elytra x1
+# après : p_palier4
+titre: Des ailes
+sous-titre:
+
+
+#======================================================================
+# Chapitre : artisan
+#======================================================================
+[chapitre:artisan]
+titre: Voie artisan
+
+[a_debut]
+# tâche : case à cocher
+titre: Vivre ici
+sous-titre:
+
+
+[a_couteau]
+# tâche : obtenir farmersdelight:flint_knife x1
+# après : a_debut
+titre: Le couteau
+sous-titre:
+
+
+[a_graines]
+# tâche : obtenir farmersdelight:cabbage_seeds x1
+# tâche : obtenir farmersdelight:tomato_seeds x1
+# tâche : obtenir farmersdelight:onion x1
+# tâche : obtenir farmersdelight:rice x1
+# après : a_couteau
+# facultative
+titre: Les cultures sauvages
+sous-titre:
+
+
+[a_planche]
+# tâche : obtenir farmersdelight:cutting_board x1
+# après : a_couteau
+titre: La planche à découper
+sous-titre:
+
+
+[a_fourneau]
+# tâche : obtenir farmersdelight:stove x1
+# tâche : obtenir farmersdelight:skillet x1
+# après : a_planche
+titre: Fourneau et poêle
+sous-titre:
+
+
+[a_marmite]
+# tâche : obtenir farmersdelight:cooking_pot x1
+# après : a_fourneau
+titre: Mijoter
+sous-titre:
+
+
+[a_variete]
+# tâche : case à cocher
+# après : a_marmite
+# facultative
+titre: Manger varié
+sous-titre:
+
+
+[a_tonneau]
+# tâche : obtenir brewinandchewin:keg x1
+# après : a_marmite
+# facultative
+titre: Fermenter
+sous-titre:
+
+
+[a_vigne]
+# tâche : obtenir vinery:red_grape_seeds x4
+# tâche : obtenir vinery:grapevine_stem x4
+# après : a_debut
+titre: La vigne
+sous-titre:
+
+
+[a_pressoir]
+# tâche : obtenir vinery:apple_press x1
+# tâche : obtenir vinery:fermentation_barrel x1
+# tâche : obtenir vinery:wine_bottle x4
+# après : a_vigne
+titre: Le pressoir
+sous-titre:
+
+
+[a_ciseau]
+# tâche : obtenir rechiseled:chisel x1
+# après : a_debut
+titre: Le ciseau
+sous-titre:
+
+
+[a_etabli]
+# tâche : obtenir chipped:mason_table x1
+# tâche : obtenir chipped:carpenters_table x1
+# après : a_ciseau
+titre: Les établis de Chipped
+sous-titre:
+
+
+[a_monnaie]
+# tâche : obtenir numismatics:vendor x1
+# après : a_etabli, p_palier2
+titre: Tenir boutique
+sous-titre:
+
+
+[a_peche]
+# tâche : obtenir minecraft:fishing_rod x1
+# après : a_debut
+titre: La pêche
+sous-titre:
+
+
+[a_journal]
+# tâche : obtenir tide:fishing_journal x1
+# tâche : obtenir tide:bait x8
+# après : a_peche
+titre: Le journal de pêche
+sous-titre:
+
+
+[a_bateau]
+# tâche : obtenir smallships:oak_cog x1
+# après : a_journal
+titre: Prendre la mer
+sous-titre:
+
+
+[a_photo]
+# tâche : obtenir exposure:camera x1
+# après : a_debut
+# facultative
+titre: L'appareil photo
+sous-titre:
+

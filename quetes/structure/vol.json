@@ -1,0 +1,1130 @@
+{
+ "nom": "vol",
+ "repere": "Voler",
+ "icone": "aeronautics:propeller_bearing",
+ "groupe": "tech",
+ "ordre": 60,
+ "quetes": [
+  {
+   "cle": "vo_depart",
+   "repere": "Prendre son envol",
+   "icone": "minecraft:elytra",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "tout ce chapitre attend le palier 4 : élytre non portable avant, recettes d'Aeronautics, des jetpacks et des ailes retirées avant",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "vo_elytre",
+   "repere": "L'élytre",
+   "icone": "minecraft:elytra",
+   "x": 4.5,
+   "y": -5,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:elytra",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "se trouve dès l'End (palier 3) mais ne se porte qu'au palier 4 ; sert d'ingrédient au jetpack de Create Jetpack et à toutes les ailes d'Icarus",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_fusees",
+   "repere": "Fusées",
+   "icone": "minecraft:firework_rocket",
+   "x": 6.5,
+   "y": -5,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:firework_rocket",
+     16
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "vo_dorsal",
+   "repere": "Réservoir dorsal",
+   "icone": "create:copper_backtank",
+   "x": 8.5,
+   "y": -5,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copper_backtank",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bloc de cuivre, 3 lingots de cuivre, 2 alliages d'andésite, 1 arbre"
+  },
+  {
+   "cle": "vo_meca",
+   "repere": "Deux mécanismes de précision",
+   "icone": "create:precision_mechanism",
+   "x": 10.5,
+   "y": -5,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:precision_mechanism",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "assemblage séquencé sur plaque d'or au déployeur : roue dentée, grande roue dentée, pépite de fer, cinq tours"
+  },
+  {
+   "cle": "vo_jetpack",
+   "repere": "Jetpack",
+   "icone": "create_jetpack:jetpack",
+   "x": 12.5,
+   "y": -5,
+   "apres": [
+    "vo_elytre",
+    "vo_dorsal",
+    "vo_meca"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_jetpack:jetpack",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "fabrication mécanique 5 par 4 : 6 plaques de laiton, 1 arbre, 2 mécanismes de précision, 1 réservoir dorsal, 4 glissières, 1 élytre ; vole à l'air comprimé ; saut pour monter, accroupi pour descendre, G moteur, H vol stationnaire",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_jetpack_n",
+   "repere": "Jetpack en netherite",
+   "icone": "create_jetpack:netherite_jetpack",
+   "x": 14.5,
+   "y": -5,
+   "apres": [
+    "vo_jetpack"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_jetpack:netherite_jetpack",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : jetpack + lingot de netherite + modèle d'amélioration en netherite"
+  },
+  {
+   "cle": "vo_ailes_plumes",
+   "repere": "Ailes à plumes",
+   "icone": "icarus:white_feathered_wings",
+   "x": 4.5,
+   "y": -7,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "icarus:{couleur}_feathered_wings",
+     1,
+     "Ailes de plumes (couleur au choix)"
+    ]
+   ],
+   "xp": 80,
+   "note": "3 rayons de miel en haut, élytre au centre, 4 plumes ; chaque paire d'ailes consomme une élytre ; une teinture change la couleur"
+  },
+  {
+   "cle": "vo_ailes_meca",
+   "repere": "Ailes mécaniques à plumes",
+   "icone": "icarus:white_mechanical_feathered_wings",
+   "x": 6.5,
+   "y": -7,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "icarus:{couleur}_mechanical_feathered_wings",
+     1,
+     "Ailes de plumes mécaniques (couleur au choix)"
+    ]
+   ],
+   "xp": 60,
+   "note": "3 rayons de miel en haut, élytre au centre, 2 lingots de fer, 2 plumes",
+   "facultative": true
+  },
+  {
+   "cle": "vo_ailes_cuir",
+   "repere": "Ailes mécaniques en cuir",
+   "icone": "icarus:orange_mechanical_leather_wings",
+   "x": 8.5,
+   "y": -7,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "icarus:{couleur}_mechanical_leather_wings",
+     1,
+     "Ailes de cuir mécaniques (couleur au choix)"
+    ]
+   ],
+   "xp": 60,
+   "note": "3 rayons de miel en haut, élytre au centre, 2 lingots de fer, 2 cuirs",
+   "facultative": true
+  },
+  {
+   "cle": "vo_ailes_lumiere",
+   "repere": "Ailes de lumière",
+   "icone": "icarus:yellow_light_wings",
+   "x": 10.5,
+   "y": -7,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "icarus:{couleur}_light_wings",
+     1,
+     "Ailes de lumière (couleur au choix)"
+    ]
+   ],
+   "xp": 60,
+   "note": "3 rayons de miel en haut, élytre au centre, 4 poudres de glowstone",
+   "facultative": true
+  },
+  {
+   "cle": "vo_ailes_dragon",
+   "repere": "Ailes de dragon",
+   "icone": "icarus:black_dragon_wings",
+   "x": 12.5,
+   "y": -7,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "icarus:{couleur}_dragon_wings",
+     1,
+     "Ailes de dragon (couleur au choix)"
+    ]
+   ],
+   "xp": 80,
+   "note": "3 rayons de miel en haut, élytre au centre, 4 souffles de dragon",
+   "facultative": true
+  },
+  {
+   "cle": "vo_ailes_zanza",
+   "repere": "Ailes de Zanza",
+   "icone": "icarus:zanzas_wings",
+   "x": 6.5,
+   "y": -9,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "item",
+     "icarus:zanzas_wings",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 rayons de miel en haut, élytre au centre, 2 étoiles du Nether, 2 poudres de glowstone",
+   "facultative": true
+  },
+  {
+   "cle": "vo_ailes_flandre",
+   "repere": "Ailes de Flandre",
+   "icone": "icarus:flandres_wings",
+   "x": 8.5,
+   "y": -9,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "item",
+     "icarus:flandres_wings",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 rayons de miel en haut, élytre au centre, 2 étoiles du Nether, 1 diamant, 1 émeraude",
+   "facultative": true
+  },
+  {
+   "cle": "vo_ailes_discord",
+   "repere": "Ailes de Discord",
+   "icone": "icarus:discords_wings",
+   "x": 10.5,
+   "y": -9,
+   "apres": [
+    "vo_elytre"
+   ],
+   "taches": [
+    [
+     "item",
+     "icarus:discords_wings",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 rayons de miel en haut, élytre au centre, 2 étoiles du Nether, 1 cuir, 1 plume",
+   "facultative": true
+  },
+  {
+   "cle": "vo_assembleur",
+   "repere": "Assembleur physique",
+   "icone": "simulated:physics_assembler",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:physics_assembler",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "levier, carter d'andésite, 2 alliages d'andésite ; il n'est pas verrouillé par palier, ce sont les pièces de vol qui le sont"
+  },
+  {
+   "cle": "vo_helice",
+   "repere": "Hélice de Create",
+   "icone": "create:propeller",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "vo_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:propeller",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "alliage d'andésite entouré de 4 plaques de fer"
+  },
+  {
+   "cle": "vo_petite_helice",
+   "repere": "Hélice propulsive",
+   "icone": "aeronautics:andesite_propeller",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "vo_helice",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:andesite_propeller",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "hélice de Create, dalle de bois, arbre en colonne ; pousse dès qu'elle tourne, inverser la rotation ou un coup de clé inverse la poussée ; se convertit en hélice en bois et inversement"
+  },
+  {
+   "cle": "vo_palier",
+   "repere": "Palier d'hélice",
+   "icone": "aeronautics:propeller_bearing",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "vo_petite_helice",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:propeller_bearing",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "dalle de bois, plaque de fer, carter en laiton en colonne ; fait tourner la structure fixée devant lui, valable comme hélice dès 2 blocs de type voile",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_pales",
+   "repere": "Pales en voile",
+   "icone": "create:white_sail",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "vo_palier"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_sail",
+     8,
+     "Voile (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "laine, 2 bâtons, alliage d'andésite ; plus il y a de voiles, plus l'hélice pousse ; la poussée baisse quand la machine avance déjà"
+  },
+  {
+   "cle": "vo_moteur",
+   "repere": "Moteur portable",
+   "icone": "simulated:red_portable_engine",
+   "x": 8.5,
+   "y": -2,
+   "apres": [
+    "vo_assembleur"
+   ],
+   "taches": [
+    [
+     "choix",
+     "simulated:{couleur}_portable_engine",
+     1,
+     "Moteur portable (couleur au choix)"
+    ]
+   ],
+   "xp": 60,
+   "note": "plaque de fer, bloc moteur (plaque de fer, scie puis presse, huit tours, une chance sur deux), haut fourneau ; un gâteau de blaze le surchauffe pour plus de puissance"
+  },
+  {
+   "cle": "vo_gyro",
+   "repere": "Mécanisme gyroscopique",
+   "icone": "simulated:gyroscopic_mechanism",
+   "x": 10.5,
+   "y": -2,
+   "apres": [
+    "vo_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:gyroscopic_mechanism",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "assemblage séquencé sur plaque de fer au déployeur : roue dentée, arbre, pépite de laiton, cinq tours ; le résultat peut échouer (poids 200 sur 222)"
+  },
+  {
+   "cle": "vo_palier_gyro",
+   "repere": "Palier d'hélice gyroscopique",
+   "icone": "aeronautics:gyroscopic_propeller_bearing",
+   "x": 12.5,
+   "y": -2,
+   "apres": [
+    "vo_gyro",
+    "vo_palier",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:gyroscopic_propeller_bearing",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "dalle de bois, mécanisme gyroscopique, carter en laiton en colonne ; sert à stabiliser un hélicoptère, se commande à la redstone"
+  },
+  {
+   "cle": "vo_helice_intel",
+   "repere": "Hélice intelligente",
+   "icone": "aeronautics:smart_propeller",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "vo_gyro",
+    "vo_petite_helice",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:smart_propeller",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "hélice de Create, mécanisme gyroscopique, carter en laiton en colonne : donne 2 ; s'incline sur un axe pour tenter de rester tournée vers le haut ; la clé inverse sa poussée"
+  },
+  {
+   "cle": "vo_enveloppe",
+   "repere": "Enveloppe de ballon",
+   "icone": "aeronautics:white_envelope",
+   "x": 6.5,
+   "y": 2,
+   "apres": [
+    "vo_assembleur"
+   ],
+   "taches": [
+    [
+     "choix",
+     "aeronautics:{couleur}_envelope",
+     16,
+     "Enveloppe de ballon (couleur au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "2 laines et 2 bâtons en damier : 4 enveloppes de la couleur de la laine (au déployeur, bâton sur laine : 3) ; teinture au clic droit ; le volume doit être fermé par des blocs étanches, il se remplit par le haut"
+  },
+  {
+   "cle": "vo_bruleur",
+   "repere": "Brûleur réglable",
+   "icone": "aeronautics:adjustable_burner",
+   "x": 8.5,
+   "y": 2,
+   "apres": [
+    "vo_enveloppe",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:adjustable_burner",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 plaques de fer, 1 bloc de charbon, 2 alliages d'andésite, 1 redstone ; alimenté en redstone il remplit d'air chaud le ballon placé au-dessus, débit maximal réglable sur sa face",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_ballon",
+   "repere": "Premier ballon",
+   "icone": "aeronautics:red_envelope",
+   "x": 10.5,
+   "y": 2,
+   "apres": [
+    "vo_bruleur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "la portance est limitée par la taille du ballon ; les blocs à l'intérieur réduisent le volume ; plusieurs brûleurs peuvent remplir le même ballon",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_event",
+   "repere": "Évent à vapeur",
+   "icone": "aeronautics:steam_vent",
+   "x": 12.5,
+   "y": 2,
+   "apres": [
+    "vo_ballon",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:steam_vent",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "plaque d'or sur bloc de cuivre ; remplit le ballon de vapeur, demande chaleur, eau et chaudière comme une machine à vapeur"
+  },
+  {
+   "cle": "vo_poudre",
+   "repere": "Poudre de pierre de l'End",
+   "icone": "aeronautics:end_stone_powder",
+   "x": 6.5,
+   "y": 4,
+   "apres": [
+    "vo_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:end_stone_powder",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "pierre de l'End aux roues de broyage"
+  },
+  {
+   "cle": "vo_melange",
+   "repere": "Mélange de lévitite",
+   "icone": "aeronautics:levitite_blend_bucket",
+   "x": 8.5,
+   "y": 4,
+   "apres": [
+    "vo_poudre",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:levitite_blend_bucket",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "mélangeur chauffé : 4 poudres de pierre de l'End, 2 pépites de zinc, 500 mB d'eau ; c'est un liquide"
+  },
+  {
+   "cle": "vo_levitite",
+   "repere": "Cristalliser la lévitite",
+   "icone": "aeronautics:levitite",
+   "x": 10.5,
+   "y": 4,
+   "apres": [
+    "vo_melange"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "le mélange cristallise avec de la chaleur ou un catalyseur (briquet, boule de feu, torche, feu de camp) et la réaction gagne tout le liquide ; d'après le guide du mod elle ne se récupère plus ensuite, et le bloc n'a pas de table de butin : on la coule à l'endroit voulu. Elle maintient la machine en l'air mais ne la fait pas monter",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_perle",
+   "repere": "Lévitite nacrée",
+   "icone": "aeronautics:pearlescent_levitite",
+   "x": 12.5,
+   "y": 4,
+   "apres": [
+    "vo_levitite"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "progrès caché du mod ; catalyseurs d'âme d'après les tags : torche des âmes ou feu de camp des âmes",
+   "facultative": true
+  },
+  {
+   "cle": "vo_aeronef",
+   "repere": "Premier aéronef",
+   "icone": "aeronautics:propeller_bearing",
+   "x": 16.5,
+   "y": 0,
+   "apres": [
+    "vo_pales",
+    "vo_moteur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 300,
+   "note": "poussée et flux d'air d'une hélice se lisent avec les lunettes d'ingénieur ; hélices, brûleurs et évents dépendent de la pression de l'air",
+   "forme": "hexagon",
+   "taille": 2
+  },
+  {
+   "cle": "vo_altitude",
+   "repere": "Capteur d'altitude",
+   "icone": "simulated:altitude_sensor",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:altitude_sensor",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "papier, plaque de fer, carter d'andésite en colonne ; signal de redstone selon la hauteur"
+  },
+  {
+   "cle": "vo_vitesse",
+   "repere": "Capteur de vitesse",
+   "icone": "simulated:velocity_sensor",
+   "x": 20.5,
+   "y": 0,
+   "apres": [
+    "vo_altitude"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:velocity_sensor",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "hélice de Create, tonneau, carter d'andésite en colonne"
+  },
+  {
+   "cle": "vo_gimbal",
+   "repere": "Capteur d'inclinaison",
+   "icone": "simulated:gimbal_sensor",
+   "x": 22.5,
+   "y": 0,
+   "apres": [
+    "vo_vitesse",
+    "vo_gyro"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:gimbal_sensor",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "boussole, mécanisme gyroscopique, carter en laiton en colonne ; signal de redstone selon l'orientation"
+  },
+  {
+   "cle": "vo_nav",
+   "repere": "Table de navigation",
+   "icone": "simulated:navigation_table",
+   "x": 24.5,
+   "y": 0,
+   "apres": [
+    "vo_gimbal"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:navigation_table",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "plaque de laiton, mécanisme de précision, carter en laiton en colonne ; renvoie un signal de redstone à partir d'un objet de navigation"
+  },
+  {
+   "cle": "vo_manette",
+   "repere": "Manette des gaz",
+   "icone": "simulated:throttle_lever",
+   "x": 18.5,
+   "y": -2,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:throttle_lever",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "bâton sur carter en laiton ; source de redstone compacte et précise"
+  },
+  {
+   "cle": "vo_volant",
+   "repere": "Volant",
+   "icone": "simulated:steering_wheel",
+   "x": 20.5,
+   "y": -2,
+   "apres": [
+    "vo_manette"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:steering_wheel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "grande roue dentée, carter d'andésite, arbre en colonne"
+  },
+  {
+   "cle": "vo_machine",
+   "repere": "Machine à écrire liée",
+   "icone": "simulated:linked_typewriter",
+   "x": 22.5,
+   "y": -2,
+   "apres": [
+    "vo_volant"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:linked_typewriter",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "fabrication mécanique 5 par 3 : 9 boutons, 1 émetteur, 2 plaques d'or, 1 mécanisme de précision ; associe des touches du clavier à des fréquences de liaison redstone"
+  },
+  {
+   "cle": "vo_lunettes",
+   "repere": "Lunettes d'aviateur",
+   "icone": "aeronautics:aviators_goggles",
+   "x": 16.5,
+   "y": 2,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:aviators_goggles",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "lunettes d'ingénieur + cuir ; même affichage que les lunettes d'ingénieur",
+   "facultative": true
+  },
+  {
+   "cle": "vo_canon",
+   "repere": "Canon à patates monté",
+   "icone": "aeronautics:mounted_potato_cannon",
+   "x": 18.5,
+   "y": 2,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:mounted_potato_cannon",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fabrication mécanique 4 par 3 : 2 plaques de cuivre, 2 redstones, bloc d'algues séchées, roue dentée, 2 tuyaux",
+   "facultative": true
+  },
+  {
+   "cle": "vo_amarrage",
+   "repere": "Connecteurs d'amarrage",
+   "icone": "simulated:docking_connector",
+   "x": 20.5,
+   "y": 2,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "item",
+     "simulated:docking_connector",
+     2
+    ]
+   ],
+   "xp": 80,
+   "note": "fabrication mécanique 3 par 4 : 2 plaques de fer, 2 glissières, 2 pistons, carter en laiton, 2 plaques de laiton, tube électronique : donne 2 ; deux connecteurs alignés se verrouillent, objets et fluides passent alors d'un côté à l'autre"
+  },
+  {
+   "cle": "vo_voile_sym",
+   "repere": "Ailes et gouvernes",
+   "icone": "simulated:white_symmetric_sail",
+   "x": 22.5,
+   "y": 2,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "choix",
+     "simulated:{couleur}_symmetric_sail",
+     4,
+     "Voile symétrique (couleur au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "2 voiles de Create donnent 2 voiles symétriques ; en mouvement la voile normale crée de la portance perpendiculaire à sa surface, la symétrique seulement de la traînée, pour tourner ou stabiliser"
+  },
+  {
+   "cle": "vo_disque",
+   "repere": "Le disque des nuages",
+   "icone": "aeronautics:music_disc_cloud_skipper",
+   "x": 24.5,
+   "y": 2,
+   "apres": [
+    "vo_aeronef"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeronautics:music_disc_cloud_skipper",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "progrès du mod : jeter un disque de musique dans les nuages ; tout disque convient (tag converts_to_cloud_skipper)",
+   "facultative": true
+  },
+  {
+   "cle": "vo_carapace",
+   "repere": "Carapace de shulker",
+   "icone": "minecraft:shulker_shell",
+   "x": 2.5,
+   "y": 9,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:shulker_shell",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "sur ce serveur chaque jetpack de Stuff 'N Additions demande une carapace de shulker (recettes modifiées dans palier4.js)"
+  },
+  {
+   "cle": "vo_sa_hydro",
+   "repere": "Moteur hydraulique",
+   "icone": "create_sa:hydraulic_engine",
+   "x": 4.5,
+   "y": 7,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:hydraulic_engine",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "assemblage séquencé sur plaque de cuivre : bec verseur 250 mB d'eau, presse deux fois, trois tours"
+  },
+  {
+   "cle": "vo_sa_cuivre",
+   "repere": "Jetpack de cuivre",
+   "icone": "create_sa:copper_jetpack_chestplate",
+   "x": 6.5,
+   "y": 7,
+   "apres": [
+    "vo_sa_hydro",
+    "vo_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:copper_jetpack_chestplate",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "établi : 4 lingots de cuivre, roue dentée, moteur hydraulique, 2 réservoirs à fluide, carapace de shulker en bas au centre"
+  },
+  {
+   "cle": "vo_sa_carburant",
+   "repere": "Réservoir de carburant",
+   "icone": "create_sa:small_fueling_tank",
+   "x": 8.5,
+   "y": 7,
+   "apres": [
+    "vo_sa_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:small_fueling_tank",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "réservoir à fluide entouré de 4 plaques robustes ; recharge seul les équipements à carburant ; moyen et grand : le précédent + 4 plaques robustes"
+  },
+  {
+   "cle": "vo_sa_eau",
+   "repere": "Réservoir d'eau",
+   "icone": "create_sa:small_filling_tank",
+   "x": 10.5,
+   "y": 7,
+   "apres": [
+    "vo_sa_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:small_filling_tank",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "un réservoir à fluide seul dans la grille ; moyen et grand : le précédent + 4 lingots de cuivre"
+  },
+  {
+   "cle": "vo_sa_therm",
+   "repere": "Moteur thermique",
+   "icone": "create_sa:heat_engine",
+   "x": 4.5,
+   "y": 9,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:heat_engine",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "assemblage séquencé sur alliage d'andésite au déployeur : roue dentée, grande roue dentée, pépite de zinc, pépite de cuivre, trois tours"
+  },
+  {
+   "cle": "vo_sa_andesite",
+   "repere": "Jetpack d'andésite",
+   "icone": "create_sa:andesite_jetpack_chestplate",
+   "x": 6.5,
+   "y": 9,
+   "apres": [
+    "vo_sa_therm",
+    "vo_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:andesite_jetpack_chestplate",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "fabrication mécanique 5 par 3 : 2 roues dentées, 1 courroie, 4 alliages d'andésite, 4 ventilateurs, moteur thermique, 2 lingots de zinc, carapace de shulker ; fonctionne au carburant (charbon ou réservoir de carburant)"
+  },
+  {
+   "cle": "vo_sa_vapeur",
+   "repere": "Moteur à vapeur de poche",
+   "icone": "create_sa:steam_engine",
+   "x": 4.5,
+   "y": 11,
+   "apres": [
+    "vo_depart",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:steam_engine",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "assemblage séquencé sur plaque de laiton au déployeur : roue dentée, grande roue dentée, hélice, alliage d'andésite, trois tours ; à ne pas confondre avec la machine à vapeur de Create"
+  },
+  {
+   "cle": "vo_sa_laiton",
+   "repere": "Jetpack de laiton",
+   "icone": "create_sa:brass_jetpack_chestplate",
+   "x": 6.5,
+   "y": 11,
+   "apres": [
+    "vo_sa_vapeur",
+    "vo_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:brass_jetpack_chestplate",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "fabrication mécanique 5 par 3 : 3 roues dentées, 6 lingots de laiton, 2 ventilateurs, moteur à vapeur de poche, carapace de shulker ; consomme eau et carburant",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "vo_sa_netherite",
+   "repere": "Jetpack de netherite",
+   "icone": "create_sa:netherite_jetpack_chestplate",
+   "x": 8.5,
+   "y": 11,
+   "apres": [
+    "vo_sa_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:netherite_jetpack_chestplate",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : réservoir à fluide à la place du modèle, jetpack de laiton, lingot de netherite"
+  },
+  {
+   "cle": "vo_sa_dos",
+   "repere": "Jetpack dorsal",
+   "icone": "create_sa:curios_jetpack",
+   "x": 6.5,
+   "y": 13,
+   "apres": [
+    "vo_sa_vapeur",
+    "vo_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_sa:curios_jetpack",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "assemblage séquencé sur le moteur à vapeur de poche au déployeur : ventilateur, carapace de shulker, arbre, roue dentée, deux tours ; résultat non garanti (poids 29 sur 53) ; se porte dans l'emplacement de dos, un seul jetpack à la fois"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier4",
+   "x": 2.5,
+   "y": 0
+  }
+ ]
+}

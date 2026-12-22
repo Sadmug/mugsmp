@@ -1,0 +1,777 @@
+# Textes du chapitre « malum » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:malum]
+titre: Malum
+sous-titre:
+
+
+[ma_debut]
+# tâche : obtenir malum:runewood_log x8
+# note : arbre à feuilles orange-jaune ; Overworld, biomes de plaines, montagnes et collines (tag malum:has_runewood), plus rare en forêt, jamais en biome enneigé (variante azur dans les biomes enneigés)
+titre: Le bois runique
+sous-titre:
+
+
+[ma_planches]
+# tâche : obtenir malum:runewood_planks x16
+# après : ma_debut
+# note : bûches runiques à l'établi, comme n'importe quel bois
+titre: Planches runiques
+sous-titre:
+
+
+[ma_quartz]
+# tâche : obtenir malum:natural_quartz x4
+# après : ma_debut
+# note : minerai de l'Overworld (pierre et ardoise des abîmes, aussi en géodes), à cuire ; compte comme quartz (tag c:gems/quartz) dans les recettes de Malum
+titre: Quartz naturel
+sous-titre:
+
+
+[ma_brillance]
+# tâche : obtenir malum:refined_brilliance x4
+# après : ma_debut
+# facultative
+# note : minerai de l'Overworld ; minerai ou brillance brute cuits = 2 brillances raffinées ; brillance raffinée + fiole vide = fiole d'expérience
+titre: Brillance
+sous-titre:
+
+
+[ma_soulstone]
+# tâche : obtenir malum:refined_soulstone x4
+# après : ma_debut
+# note : minerai de pierre d'âme dans l'Overworld (pierre et ardoise des abîmes) ; la pierre d'âme brute se cuit en pierre d'âme raffinée (2 par minerai, au four ou au haut fourneau)
+titre: Pierre d'âme
+sous-titre:
+
+
+[ma_livre]
+# tâche : obtenir malum:encyclopedia_arcana x1
+# après : ma_soulstone
+# note : livre + pierre d'âme raffinée, sans forme ; c'est le guide du mod
+titre: Encyclopedia Arcana
+sous-titre:
+
+
+[ma_faux]
+# tâche : obtenir malum:crude_scythe x1
+# après : ma_soulstone
+# note : 3 lingots de fer, 2 bâtons, 1 pierre d'âme raffinée ; tuer une créature avec la faux fait tomber ses esprits
+titre: Faux rudimentaire
+sous-titre:
+
+
+[ma_talc]
+# tâche : obtenir malum:grim_talc x4
+# après : ma_faux
+# facultative
+# note : tombe des squelettes, vagabonds (stray) et bogged tués à la faux (20 %), wither squelettes (10 %)
+titre: Talc sinistre
+sous-titre:
+
+
+[ma_essence]
+# tâche : obtenir malum:rotting_essence x4
+# après : ma_faux
+# facultative
+# note : tombe des zombies, zombies villageois, piglins zombifiés (10 %) et husks (15 %) tués à la faux
+titre: Essence putride
+sous-titre:
+
+
+[ma_tissu_astral]
+# tâche : obtenir malum:astral_weave x2
+# après : ma_faux
+# facultative
+# note : tombe des phantoms (25 %) et des ghasts (50 %) tués à la faux
+titre: Tissu astral
+sous-titre:
+
+
+[ma_flux]
+# tâche : obtenir malum:warp_flux x4
+# après : ma_faux
+# facultative
+# note : tombe des endermen tués à la faux (30 %)
+titre: Flux de distorsion
+sous-titre:
+
+
+[ma_noyau]
+# tâche : obtenir malum:wind_nucleus x2
+# après : ma_faux
+# facultative
+# note : tombe des breezes (chambres des épreuves) tués à la faux (50 %)
+titre: Noyau de vent
+sous-titre:
+
+
+[ma_sacre]
+# tâche : obtenir malum:sacred_spirit x8
+# après : ma_faux
+# note : tuer à la faux : animaux paisibles : vache, cochon, mouton, poulet, cheval, lapin, abeille, villageois…
+titre: Esprit sacré
+sous-titre:
+
+
+[ma_mauvais]
+# tâche : obtenir malum:wicked_spirit x8
+# après : ma_faux
+# note : tuer à la faux : monstres : zombie, squelette, araignée, noyé, sorcière, pillard…
+titre: Esprit mauvais
+sous-titre:
+
+
+[ma_arcane]
+# tâche : obtenir malum:arcane_spirit x8
+# après : ma_faux
+# note : tuer à la faux : squelette, sorcière, slime, enderman, phantom, évocateur…
+titre: Esprit arcanique
+sous-titre:
+
+
+[ma_terre]
+# tâche : obtenir malum:earthen_spirit x8
+# après : ma_faux
+# note : tuer à la faux : zombie, vache, mouton, cheval, lama, poisson d'argent, golem de fer…
+titre: Esprit terrestre
+sous-titre:
+
+
+[ma_air]
+# tâche : obtenir malum:aerial_spirit x8
+# après : ma_faux
+# note : tuer à la faux : araignée, chauve-souris, poulet, abeille, phantom, cheval, vagabond (stray)…
+titre: Esprit aérien
+sous-titre:
+
+
+[ma_eau]
+# tâche : obtenir malum:aqueous_spirit x8
+# après : ma_faux
+# note : tuer à la faux : noyé, slime, poissons, poulpe, dauphin, tortue, gardien…
+titre: Esprit aqueux
+sous-titre:
+
+
+[ma_feu]
+# tâche : obtenir malum:infernal_spirit x8
+# après : ma_faux
+# note : tuer à la faux : dans l'Overworld : creeper (3 par creeper) et husk ; dans le Nether : blaze, cube de magma, piglin, ghast…
+titre: Esprit infernal
+sous-titre:
+
+
+[ma_eldritch]
+# tâche : obtenir malum:eldritch_spirit x4
+# après : ma_faux
+# note : tuer à la faux : dans l'Overworld : enderman, endermite, évocateur, ravageur, grand gardien ; aussi shulker et wither
+titre: Esprit eldritch
+sous-titre:
+
+
+[ma_autel]
+# tâche : obtenir malum:spirit_altar x1
+# après : ma_faux, ma_planches
+# note : 4 planches runiques, 2 lingots d'or, 1 pierre d'âme raffinée ; l'objet à infuser se pose sur l'autel avec les esprits demandés
+titre: Autel des esprits
+sous-titre:
+
+
+[ma_piedestal]
+# tâche : obtenir malum:runewood_item_pedestal x4
+# après : ma_autel
+# note : 1 planche runique + 6 dalles runiques ; les ingrédients secondaires d'une infusion se posent dessus, à 4 blocs de l'autel au plus
+titre: Piédestaux runiques
+sous-titre:
+
+
+[ma_cendre]
+# tâche : obtenir malum:hex_ash x4
+# après : ma_autel, ma_arcane
+# note : infusion : poudre à canon + 1 esprit arcanique
+titre: Cendre d'hex
+sous-titre:
+
+
+[ma_or]
+# tâche : obtenir malum:hallowed_gold_ingot x2
+# après : ma_autel, ma_sacre, ma_arcane, ma_quartz
+# note : infusion : lingot d'or + 4 quartz sur piédestal + 2 esprits sacrés + 1 arcanique ; le quartz naturel de Malum convient
+titre: Or sanctifié
+sous-titre:
+
+
+[ma_acier]
+# tâche : obtenir malum:soul_stained_steel_ingot x2
+# après : ma_autel, ma_mauvais, ma_terre, ma_arcane
+# note : infusion : lingot de fer + 4 pierres d'âme raffinées + 3 esprits mauvais + 1 terrestre + 1 arcanique
+titre: Acier d'âme
+sous-titre:
+
+
+[ma_placage]
+# tâche : obtenir malum:soul_stained_steel_plating x6
+# après : ma_acier
+# note : 1 lingot d'acier d'âme entouré de 4 pépites, donne 2 placages
+titre: Placage d'acier d'âme
+sous-titre:
+
+
+[ma_roche]
+# tâche : obtenir malum:tainted_rock x16
+# tâche : obtenir malum:twisted_rock x16
+# après : ma_autel, ma_sacre, ma_mauvais, ma_arcane
+# note : infusion de 16 pierres (pierre taillée, ardoise…) : 1 sacré + 1 arcanique = roche souillée ; 1 mauvais + 1 arcanique = roche tordue
+titre: Roches souillée et tordue
+sous-titre:
+
+
+[ma_calx]
+# tâche : obtenir malum:alchemical_calx x4
+# après : ma_autel, ma_arcane, ma_terre, ma_eau
+# note : infusion : 4 boules d'argile + 2 arcaniques + 2 terrestres + 2 aqueux, donne 4
+titre: Calx alchimique
+sous-titre:
+
+
+[ma_chair]
+# tâche : obtenir malum:living_flesh x2
+# après : ma_autel, ma_sacre, ma_mauvais
+# note : infusion : 4 chairs putréfiées + 2 sacrés + 2 mauvais, donne 2
+titre: Chair vivante
+sous-titre:
+
+
+[ma_charbon]
+# tâche : obtenir malum:arcane_charcoal x4
+# après : ma_autel, ma_feu, ma_arcane
+# facultative
+# note : infusion : 4 charbons + 1 arcanique + 2 infernaux ; ou bûche runique cuite au four
+titre: Charbon arcanique
+sous-titre:
+
+
+[ma_bocal]
+# tâche : obtenir malum:spirit_jar x2
+# après : ma_or
+# note : 1 lingot d'or sanctifié au-dessus d'1 verre ; un bocal stocke un seul type d'esprit, en quantité presque illimitée
+titre: Bocal à esprits
+sous-titre:
+
+
+[ma_soie]
+# tâche : obtenir malum:soulwoven_silk x4
+# après : ma_autel, ma_air, ma_terre
+# note : infusion : 2 laines + 2 fils + 3 aériens + 3 terrestres, donne 4
+titre: Soie tissée d'âme
+sous-titre:
+
+
+[ma_bourse]
+# tâche : obtenir malum:soulwoven_pouch x1
+# après : ma_soie
+# facultative
+# note : 1 fil au-dessus d'1 soie tissée d'âme
+titre: Bourse tissée d'âme
+sous-titre:
+
+
+[ma_chasseur]
+# tâche : obtenir malum:soul_hunter_cloak x1
+# tâche : obtenir malum:soul_hunter_robe x1
+# tâche : obtenir malum:soul_hunter_leggings x1
+# tâche : obtenir malum:soul_hunter_boots x1
+# après : ma_soie
+# note : chaque pièce : infusion d'une pièce d'armure en cuir + 4 soies + 4 pierres d'âme raffinées + 2 cuirs + 8 aériens + 8 terrestres
+titre: Armure du chasseur d'âmes
+sous-titre:
+
+
+[ma_armure]
+# tâche : obtenir malum:soul_stained_steel_helmet x1
+# tâche : obtenir malum:soul_stained_steel_chestplate x1
+# tâche : obtenir malum:soul_stained_steel_leggings x1
+# tâche : obtenir malum:soul_stained_steel_boots x1
+# après : ma_placage, ma_roche
+# note : chaque pièce : infusion d'une pièce d'armure en fer + 6 placages + 4 pierres d'âme raffinées + 8 roches tordues + 16 terrestres + 8 mauvais + 8 arcaniques
+titre: Armure d'acier d'âme
+sous-titre:
+
+
+[ma_outils]
+# tâche : obtenir malum:soul_stained_steel_pickaxe x1
+# tâche : obtenir malum:soul_stained_steel_sword x1
+# après : ma_acier
+# facultative
+# note : mêmes formes que les outils classiques, avec des lingots d'acier d'âme et des bâtons
+titre: Outils d'acier d'âme
+sous-titre:
+
+
+[ma_faux_acier]
+# tâche : obtenir malum:soul_stained_steel_scythe x1
+# après : ma_acier, ma_cendre
+# note : infusion de la faux rudimentaire + 4 lingots d'acier d'âme + 2 cendres d'hex + 4 pierres d'âme raffinées + 16 terrestres + 8 mauvais + 8 arcaniques ; les enchantements sont conservés
+titre: Faux d'acier d'âme
+sous-titre:
+
+
+[ma_obelisque]
+# tâche : obtenir malum:runewood_obelisk x1
+# après : ma_or, ma_air, ma_piedestal
+# note : infusion : 2 planches runiques + 2 lingots d'or sanctifié + 16 aériens + 8 sacrés ; chaque obélisque près de l'autel l'accélère d'un quart, quatre au maximum
+titre: Obélisque runique
+sous-titre:
+
+
+[ma_creuset]
+# tâche : obtenir malum:spirit_crucible x1
+# après : ma_roche, ma_cendre, ma_feu, ma_eau
+# note : infusion : four + 2 cendres d'hex + 8 roches souillées + 8 roches tordues + 8 infernaux + 8 aqueux
+titre: Creuset des esprits
+sous-titre:
+
+
+[ma_impetus]
+# tâche : obtenir malum:alchemical_impetus x1
+# après : ma_creuset, ma_calx, ma_terre
+# note : infusion : 4 calx + 4 pierres d'âme raffinées + 2 cendres d'hex + 4 arcaniques + 4 terrestres ; s'use à chaque focalisation
+titre: Impetus alchimique
+sous-titre:
+
+
+[ma_chtonien]
+# tâche : obtenir malum:cthonic_gold x2
+# après : ma_creuset
+# note : minerai de l'Overworld, dans l'ardoise des abîmes, près des filons d'or
+titre: Or chtonien
+sous-titre:
+
+
+[ma_impetus_fer]
+# tâche : obtenir malum:iron_impetus x1
+# après : ma_impetus, ma_chtonien, ma_feu, ma_eau
+# note : infusion de l'impetus alchimique + 4 poudres à canon + 1 or chtonien + 6 lingots de fer + 8 terrestres + 8 infernaux + 8 aqueux ; il existe un impetus par métal (cuivre, or, zinc…)
+titre: Impetus de fer
+sous-titre:
+
+
+[ma_noeud]
+# tâche : obtenir malum:iron_node x3
+# après : ma_impetus_fer
+# note : focalisation au creuset : impetus de fer + 2 terrestres + 2 infernaux = 3 nœuds de fer ; un nœud cuit donne 6 pépites de fer ; l'impetus perd de la durabilité
+titre: Nœuds de fer
+sous-titre:
+
+
+[ma_augment]
+# tâche : obtenir malum:impurity_stabilizer x1
+# après : ma_creuset, ma_calx
+# facultative
+# note : infusion : 4 calx + 2 cendres d'hex + 2 pierres d'âme raffinées + 8 mauvais + 4 arcaniques ; autres améliorations sur le même modèle : mending_diffuser, intricate_assembly, accelerating_inlay, shielding_apparatus, prismatic_focus_lens
+titre: Améliorations du creuset
+sous-titre:
+
+
+[ma_pylone]
+# tâche : obtenir malum:repair_pylon x1
+# après : ma_creuset, ma_sacre, ma_air
+# facultative
+# note : infusion : piédestal en roche souillée + 8 roches souillées + 8 roches tordues + 16 sacrés + 16 aériens + 16 aqueux + 16 infernaux ; répare l'objet posé sur un piédestal, un présentoir ou le creuset voisin contre des esprits et un matériau
+titre: Pylône de réparation
+sous-titre:
+
+
+[ma_pioche_sorts]
+# tâche : obtenir malum:spellweaving_pickaxe x1
+# après : ma_noeud, ma_chtonien, ma_outils, ma_eldritch
+# facultative
+# note : infusion de la pioche d'acier d'âme + 6 placages + 4 nœuds de fer + 2 ors chtoniens + 32 terrestres + 32 arcaniques + 16 eldritch ; même recette avec la hache (aqueux à la place de terrestres)
+titre: Pioche de tisse-sorts
+sous-titre:
+
+
+[ma_baton]
+# tâche : obtenir malum:totemic_staff x1
+# après : ma_planches
+# note : 1 planche runique et 2 bâtons en diagonale ; tenu en main, montre la zone d'effet des totems
+titre: Bâton totémique
+sous-titre:
+
+
+[ma_totem]
+# tâche : obtenir malum:runewood_totem_base x1
+# après : ma_cendre, ma_air, ma_eau, ma_terre, ma_feu, ma_eldritch
+# note : infusion : 4 bûches runiques + 6 planches runiques + 2 cendres d'hex + 2 aériens, 2 aqueux, 2 terrestres, 2 infernaux, 2 eldritch, donne 4
+titre: Base de totem
+sous-titre:
+
+
+[ma_rite]
+# tâche : case à cocher
+# après : ma_totem, ma_baton
+# note : on grave un esprit sur une bûche runique les bûches gravées s'empilent au-dessus de la base ; chaque rite a sa suite d'esprits, listée dans l'encyclopédie ; une gravure s'enlève à la hache
+titre: Premier rite
+sous-titre:
+
+
+[ma_rite_arcane]
+# tâche : obtenir malum:soulwood_log x4
+# après : ma_rite, ma_arcane
+# note : rite à cinq runes d'esprit arcanique : il transforme le totem lui-même en bois d'âme et le sol autour en terre flétrie
+titre: Rite sans direction
+sous-titre:
+
+
+[ma_totem_ame]
+# tâche : obtenir malum:soulwood_totem_base x1
+# après : ma_rite_arcane
+# note : infusion : 4 bûches de bois d'âme + 6 planches de bois d'âme + 2 cendres d'hex + 2 esprits de chaque élément + 2 eldritch, donne 4 ; un rite lancé sur un totem en bois d'âme a un effet différent
+titre: Base de totem en bois d'âme
+sous-titre:
+
+
+[ma_transmutation]
+# tâche : obtenir malum:soulwood_sapling x1
+# après : ma_totem_ame
+# note : le rite arcanique sur un totem en bois d'âme transmute le bloc posé au-dessus de la terre flétrie : pousse runique en pousse de bois d'âme, blocs runiques en blocs de bois d'âme
+titre: Transmutation déchaînée
+sous-titre:
+
+
+[ma_bois_ame]
+# tâche : obtenir malum:soulwood_planks x16
+# après : ma_transmutation
+# note : l'arbre de bois d'âme change le sol autour de lui en terre flétrie en poussant
+titre: Planches de bois d'âme
+sous-titre:
+
+
+[ma_anneau]
+# tâche : obtenir malum:gilded_ring x1
+# après : ma_or
+# note : 1 lingot d'or sanctifié + 4 cuirs ; base des anneaux dorés, se porte dans un emplacement de bijou
+titre: Anneau doré
+sous-titre:
+
+
+[ma_ceinture]
+# tâche : obtenir malum:gilded_belt x1
+# après : ma_or
+# note : 3 cuirs, 3 lingots d'or sanctifié, 1 pierre d'âme raffinée ; base des ceintures
+titre: Ceinture dorée
+sous-titre:
+
+
+[ma_prouesse]
+# tâche : obtenir malum:ring_of_arcane_prowess x1
+# après : ma_anneau, ma_calx, ma_brillance
+# facultative
+# note : infusion de l'anneau doré + 4 brillances brutes + 4 calx + 32 arcaniques
+titre: Anneau de prouesse arcanique
+sous-titre:
+
+
+[ma_prospecteur]
+# tâche : obtenir malum:belt_of_the_prospector x1
+# après : ma_ceinture, ma_chtonien, ma_feu
+# facultative
+# note : infusion de la ceinture dorée + 1 or chtonien + 4 ors bruts + 4 fers bruts + 4 cuivres bruts + 32 terrestres + 32 infernaux + 16 arcaniques
+titre: Ceinture du prospecteur
+sous-titre:
+
+
+[ma_affame]
+# tâche : obtenir malum:belt_of_the_starved x1
+# après : ma_ceinture, ma_talc, ma_essence
+# facultative
+# note : infusion de la ceinture dorée + 4 os + 8 talcs sinistres + 4 essences putrides + 4 pierres d'âme raffinées + 32 mauvais + 16 aqueux + 16 arcaniques
+titre: Ceinture de l'affamé
+sous-titre:
+
+
+[ma_anneau_orne]
+# tâche : obtenir malum:ornate_ring x1
+# après : ma_acier
+# note : 1 lingot d'acier d'âme + 4 cuirs ; base des anneaux ornés
+titre: Anneau orné
+sous-titre:
+
+
+[ma_collier]
+# tâche : obtenir malum:ornate_necklace x1
+# après : ma_acier
+# note : 1 lingot d'acier d'âme + 3 fils ; base des colliers
+titre: Collier orné
+sous-titre:
+
+
+[ma_butin]
+# tâche : obtenir malum:ring_of_esoteric_spoils x1
+# après : ma_anneau_orne, ma_eldritch
+# facultative
+# note : infusion de l'anneau orné + 8 pierres d'âme raffinées + 8 mauvais + 8 arcaniques + 8 eldritch
+titre: Anneau du butin ésotérique
+sous-titre:
+
+
+[ma_tranchant]
+# tâche : obtenir malum:necklace_of_the_narrow_edge x1
+# après : ma_collier, ma_eldritch
+# facultative
+# note : infusion du collier orné + 1 bloc de fer + 2 lingots de fer + 16 mauvais + 16 terrestres + 8 eldritch
+titre: Collier du fil étroit
+sous-titre:
+
+
+[ma_magebane]
+# tâche : obtenir malum:belt_of_the_magebane x1
+# après : ma_ceinture, ma_placage, ma_bois_ame
+# facultative
+# note : infusion de la ceinture dorée + 16 roches tordues + 8 planches de bois d'âme + 6 placages d'acier d'âme, avec des esprits mauvais et arcaniques
+titre: Ceinture du fléau des mages
+sous-titre:
+
+
+[ma_ardent]
+# tâche : obtenir malum:blazing_quartz x4
+# après : p_palier2, ma_autel
+# note : minerai du Nether, à cuire ; sert aussi de combustible et de charbon pour les torches
+titre: Quartz ardent
+sous-titre:
+
+
+[ma_ether]
+# tâche : obtenir malum:ether x2
+# après : ma_ardent, ma_feu, ma_arcane
+# note : infusion : 4 poudres de glowstone + 1 quartz ardent + 2 infernaux + 1 arcanique, donne 2
+titre: Éther
+sous-titre:
+
+
+[ma_catalyseur]
+# tâche : obtenir malum:spirit_catalyzer x1
+# après : ma_ether, ma_creuset, ma_air
+# note : infusion : piédestal en roche tordue + 4 roches souillées + 1 éther + 4 roches tordues + 8 infernaux + 8 aériens ; alimenté et posé près du creuset, il accélère la focalisation (huit au maximum) mais use davantage l'impetus
+titre: Catalyseur d'esprits
+sous-titre:
+
+
+[ma_tyrving]
+# tâche : obtenir malum:tyrving x1
+# après : ma_ether, ma_outils, ma_bois_ame, ma_flux, ma_eldritch
+# facultative
+# note : d'abord la flamme paracausale : infusion d'1 éther + 8 cendres d'hex + 4 flux de distorsion + 2 obsidiennes pleureuses + 8 arcaniques + 8 eldritch ; puis infusion de l'épée d'acier d'âme + 16 roches tordues + 8 planches de bois d'âme + la flamme + 32 mauvais + 16 arcaniques + 16 eldritch
+titre: Tyrving
+sous-titre:
+
+
+[ma_brasier]
+# tâche : obtenir malum:soulbinding_brazier x1
+# après : ma_ether, ma_or, ma_chtonien, ma_roche
+# note : établi : 2 lingots d'or sanctifié, 1 or chtonien, 4 planches runiques, 2 roches souillées ; s'allume avec de l'éther
+titre: Brasier de liaison d'âme
+sous-titre:
+
+
+[ma_pacte]
+# tâche : case à cocher
+# après : ma_brasier, ma_talc, ma_mauvais, ma_air, ma_feu
+# facultative
+# note : un pacte (geas) se lie au brasier : objet central, ingrédients et esprits, puis on clique sur le brasier allumé pour sceller ; exemple, pacte du faucheur : 12 pierres d'âme raffinées + 4 talcs sinistres + 4 cendres d'hex + 16 mauvais + 16 aériens + 16 infernaux
+titre: Premier pacte
+sous-titre:
+
+
+[ma_etabli]
+# tâche : obtenir malum:runic_workbench x1
+# après : p_palier2, ma_piedestal, ma_soie, ma_or, ma_eau
+# note : verrouillé jusqu'au palier 2 ; infusion du piédestal runique + 4 planches runiques + 4 soies tissées d'âme + 2 lingots d'or sanctifié + 16 sacrés + 16 arcaniques + 16 aqueux
+titre: Établi runique
+sous-titre:
+
+
+[ma_broche]
+# tâche : obtenir malum:runic_brooch x1
+# après : ma_etabli
+# note : 3 cuirs, 1 lingot d'or sanctifié, 1 bloc d'or sanctifié ; bijou qui permet de porter des runes
+titre: Broche runique
+sous-titre:
+
+
+[ma_rune]
+# tâche : obtenir malum:rune_of_dexterity x1
+# après : ma_broche, ma_air
+# note : à l'établi runique : 4 roches souillées + 16 esprits d'un type ; aérien = dextérité, terrestre = protection, sacré = vitalité, infernal = brûlure, mauvais = abattage, arcanique = renfort, aqueux = purification
+titre: Première rune
+sous-titre:
+
+
+[ma_rune_bois]
+# tâche : obtenir malum:rune_of_stone_ward x1
+# après : ma_rune, ma_terre
+# facultative
+# note : à l'établi runique : 4 planches runiques ou de bois d'âme + 32 esprits élémentaires ; planches runiques + 32 terrestres = rune de la garde de pierre
+titre: Runes de bois
+sous-titre:
+
+
+[ma_puits]
+# tâche : case à cocher
+# après : ma_acier, ma_livre
+# note : structure souterraine de l'Overworld, en roche souillée ; un objet jeté dans le puits en ressort transformé
+titre: Le Puits des pleurs
+sous-titre:
+
+
+[ma_esoterica]
+# tâche : obtenir malum:encyclopedia_esoterica x1
+# après : ma_puits
+# note : jeter l'Encyclopedia Arcana dans le puits
+titre: Encyclopedia Esoterica
+sous-titre:
+
+
+[ma_cristal_noir]
+# tâche : obtenir malum:umbral_spirit x1
+# après : ma_puits
+# facultative
+# note : un joueur qui tombe dans le puits en est recraché avec un esprit ombral
+titre: Cristal noir
+sous-titre:
+
+
+[ma_ardoise]
+# tâche : obtenir malum:null_slate x8
+# après : ma_esoterica
+# note : pierre d'âme raffinée jetée dans le puits
+titre: Ardoise nulle
+sous-titre:
+
+
+[ma_sels]
+# tâche : obtenir malum:void_salts x8
+# après : ma_esoterica, ma_cendre
+# note : cendre d'hex jetée dans le puits
+titre: Sels du vide
+sous-titre:
+
+
+[ma_fragment]
+# tâche : obtenir malum:mnemonic_fragment x8
+# après : ma_esoterica, ma_brillance
+# note : brillance raffinée jetée dans le puits (1 fragment) ; brillance brute : 2 fragments
+titre: Fragment mnémonique
+sous-titre:
+
+
+[ma_plan]
+# tâche : obtenir malum:anomalous_design x1
+# après : ma_esoterica
+# note : bloc de fer jeté dans le puits
+titre: Plan anormal
+sous-titre:
+
+
+[ma_plan_complet]
+# tâche : obtenir malum:complete_design x1
+# après : ma_plan, ma_sacre, ma_mauvais, ma_arcane, ma_eldritch, ma_air, ma_eau, ma_terre, ma_feu
+# note : infusion du plan anormal avec 4 esprits de chacun des huit types
+titre: Plan complet
+sous-titre:
+
+
+[ma_conscience]
+# tâche : obtenir malum:fused_consciousness x1
+# après : ma_plan_complet
+# note : plan complet jeté dans le puits ; ingrédient des objets les plus avancés du vide
+titre: Conscience fusionnée
+sous-titre:
+
+
+[ma_baton_hex]
+# tâche : obtenir malum:mnemonic_hex_staff x1
+# après : ma_fragment, ma_baton, ma_acier, ma_bois_ame, ma_eldritch
+# note : infusion du bâton totémique + 8 fragments mnémoniques + 4 lingots d'acier d'âme + 2 planches de bois d'âme + 16 mauvais + 16 aériens + 16 aqueux + 16 eldritch
+titre: Bâton d'hex mnémonique
+sous-titre:
+
+
+[ma_rune_vide]
+# tâche : obtenir malum:rune_of_bolstering x1
+# après : ma_ardoise, ma_etabli
+# facultative
+# note : à l'établi runique : 4 ardoises nulles + 16 esprits d'un type ; sacré = rune de renforcement (bolstering)
+titre: Runes du vide
+sous-titre:
+
+
+[ma_plomb]
+# tâche : obtenir malum:malignant_lead x1
+# après : p_palier3, ma_esoterica, ma_chtonien
+# note : verrouillé jusqu'au palier 3 ; or chtonien jeté dans le puits
+titre: Plomb maléfique
+sous-titre:
+
+
+[ma_etain]
+# tâche : obtenir malum:malignant_pewter_ingot x2
+# après : ma_plomb, ma_ardoise, ma_terre, ma_eldritch
+# note : verrouillé jusqu'au palier 3 ; infusion : 4 lingots de fer + 1 plomb maléfique + 8 ardoises nulles + 2 fragments de netherite + 16 terrestres + 16 eldritch
+titre: Étain maléfique
+sous-titre:
+
+
+[ma_placage_etain]
+# tâche : obtenir malum:malignant_pewter_plating x6
+# après : ma_etain
+# note : 1 lingot d'étain maléfique entouré de 4 pépites, donne 2 placages
+titre: Placage d'étain maléfique
+sous-titre:
+
+
+[ma_bastion]
+# tâche : obtenir malum:malignant_stronghold_helmet x1
+# tâche : obtenir malum:malignant_stronghold_chestplate x1
+# tâche : obtenir malum:malignant_stronghold_leggings x1
+# tâche : obtenir malum:malignant_stronghold_boots x1
+# après : ma_placage_etain, ma_armure, ma_soie
+# note : chaque pièce : infusion de la pièce d'armure d'acier d'âme + 8 soies tissées d'âme + 3 placages d'étain maléfique, avec des esprits terrestres, aqueux, mauvais et eldritch
+titre: Armure du bastion maléfique
+sous-titre:
+
+
+[ma_delivrance]
+# tâche : obtenir malum:edge_of_deliverance x1
+# après : ma_etain, ma_faux_acier
+# note : infusion de la faux d'acier d'âme + 2 lingots d'étain maléfique + 32 terrestres + 32 mauvais + 32 eldritch
+titre: Le Fil de la délivrance
+sous-titre:
+
+
+[ma_poids]
+# tâche : obtenir malum:weight_of_worlds x1
+# après : ma_etain, ma_outils
+# facultative
+# note : infusion de la hache d'acier d'âme + 2 lingots d'étain maléfique + 32 terrestres + 32 mauvais + 32 eldritch
+titre: Le Poids des mondes
+sous-titre:
+
+
+[ma_sceptre]
+# tâche : obtenir malum:erosion_scepter x1
+# après : ma_baton_hex, ma_etain, ma_sels
+# facultative
+# note : infusion du bâton d'hex mnémonique + 2 lingots d'étain maléfique + 8 sels du vide + 32 aqueux + 32 mauvais + 32 eldritch
+titre: Sceptre d'érosion
+sous-titre:
+

@@ -1,0 +1,1359 @@
+{
+ "nom": "natures_aura",
+ "repere": "Nature's Aura",
+ "icone": "naturesaura:gold_leaf",
+ "groupe": "magie",
+ "ordre": 50,
+ "quetes": [
+  {
+   "cle": "na_livre",
+   "repere": "Le livre du mod",
+   "icone": "patchouli:guide_book",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "patchouli:guide_book",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "recette sans forme : 2 papiers + 1 cuir + 1 pousse d'arbre ; le résultat est un livre Patchouli (patchouli:guide_book), la tâche accepte donc n'importe quel livre Patchouli",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "na_fibre",
+   "repere": "La fibre brillante",
+   "icone": "naturesaura:gold_fiber",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "na_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:gold_fiber",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "4 pépites d'or + 1 herbe courte au centre + 4 feuilles d'arbre aux coins → 4 fibres ; se pose dans le feuillage d'un arbre, qui devient doré avec le temps (livre : Brilliant Trees)"
+  },
+  {
+   "cle": "na_feuille",
+   "repere": "Les feuilles d'or",
+   "icone": "naturesaura:gold_leaf",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "na_fibre"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:gold_leaf",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "tombent quand on récolte les feuilles dorées d'un arbre traité à la fibre brillante (livre : Brilliant Trees)"
+  },
+  {
+   "cle": "na_poudre",
+   "repere": "La poudre d'or",
+   "icone": "naturesaura:gold_powder",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "na_feuille"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:gold_powder",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "1 feuille d'or dans la grille → 2 poudres ; se pose au sol pour dessiner le cercle du rituel"
+  },
+  {
+   "cle": "na_support",
+   "repere": "Les supports en bois",
+   "icone": "naturesaura:wood_stand",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "na_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:wood_stand",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "1 feuille d'or au-dessus d'1 bûche (toute essence) ; les supports portent les ingrédients du rituel, il n'est pas obligatoire de tous les poser"
+  },
+  {
+   "cle": "na_rituel",
+   "repere": "Le rituel de la forêt",
+   "icone": "naturesaura:ancient_sapling",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "na_support"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:ancient_sapling",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "cercle de poudre d'or + supports autour d'une pousse, disposition montrée dans le livre (Ritual of the Forest) ; la pousse grandit et consomme les ingrédients. Première recette : pousse de chêne au centre + pissenlit, coquelicot, graines de blé, canne à sucre, feuille d'or → 2 pousses anciennes",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "na_oeil",
+   "repere": "L'œil de l'environnement",
+   "icone": "naturesaura:eye",
+   "x": 10.5,
+   "y": -2,
+   "apres": [
+    "na_rituel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:eye",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel de la forêt : œil d'araignée, lingot d'or, 2 feuilles d'or ; dans la barre d'objets il affiche le niveau d'aura des environs"
+  },
+  {
+   "cle": "na_bois_ancien",
+   "repere": "L'arbre ancien",
+   "icone": "naturesaura:ancient_log",
+   "x": 10.5,
+   "y": 2,
+   "apres": [
+    "na_rituel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:ancient_log",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "la pousse ancienne pousse comme un arbre normal ; ses feuilles remontent l'aura des environs puis fanent ; ne fonctionne que dans l'Overworld (livre : Ancient Trees)"
+  },
+  {
+   "cle": "na_baton_ancien",
+   "repere": "Les bâtons anciens",
+   "icone": "naturesaura:ancient_stick",
+   "x": 10.5,
+   "y": 4,
+   "apres": [
+    "na_bois_ancien"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:ancient_stick",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "bûche ancienne → 2 planches ; planches → dalles ; 2 dalles anciennes l'une au-dessus de l'autre → 2 bâtons ; manche de tous les outils du mod"
+  },
+  {
+   "cle": "na_bloom",
+   "repere": "Les plantes d'aura",
+   "icone": "naturesaura:aura_bloom",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "na_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:aura_bloom",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "poussent naturellement par petites touffes là où il y a de l'herbe ; l'aura y est plus haute (cactus d'aura dans les déserts et mesas, champignon d'aura sur les îles champignon)",
+   "facultative": true
+  },
+  {
+   "cle": "na_bouchon",
+   "repere": "La bouteille à bouchon",
+   "icone": "naturesaura:bottle_two_the_rebottling",
+   "x": 2.5,
+   "y": 2,
+   "apres": [
+    "na_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:bottle_two_the_rebottling",
+     3
+    ]
+   ],
+   "xp": 10,
+   "note": "recette sans forme : 1 fiole en verre + 1 planche"
+  },
+  {
+   "cle": "na_bouteille",
+   "repere": "L'aura en bouteille",
+   "icone": "naturesaura:aura_bottle",
+   "x": 4.5,
+   "y": 2,
+   "apres": [
+    "na_bouchon"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:aura_bottle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "utiliser la bouteille à bouchon dans l'air : elle se remplit de l'aura de la dimension où l'on se trouve (Overworld, Nether ou End) ; automatisable avec un distributeur"
+  },
+  {
+   "cle": "na_vide",
+   "repere": "Le vide en bouteille",
+   "icone": "naturesaura:vacuum_bottle",
+   "x": 4.5,
+   "y": 4,
+   "apres": [
+    "na_bouteille"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:vacuum_bottle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "utiliser la bouteille à bouchon là où l'aura est très basse, plus bas que ce que l'œil peut afficher (livre : Aura Bottling)",
+   "facultative": true
+  },
+  {
+   "cle": "na_brique_or",
+   "repere": "Les briques dorées",
+   "icone": "naturesaura:gold_brick",
+   "x": 2.5,
+   "y": -2,
+   "apres": [
+    "na_fibre"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:gold_brick",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "recette sans forme : 1 pierre taillée (stone bricks) + 1 fibre brillante ; elles entrent dans la structure de l'autel. Le nombre exact par autel est à lire sur la page du livre"
+  },
+  {
+   "cle": "na_joie",
+   "repere": "Le jeton de joie",
+   "icone": "naturesaura:token_joy",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "na_rituel",
+    "na_bouteille"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_joy",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel de la forêt : bouteille d'aura de l'Overworld, feuille d'or, petite fleur, pomme, torche, lingot de fer → 2 jetons"
+  },
+  {
+   "cle": "na_autel",
+   "repere": "L'autel de la nature",
+   "icone": "naturesaura:nature_altar",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "na_joie"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:nature_altar",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "rituel de la forêt : 3 pierres, feuille d'or, lingot d'or, jeton de joie",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "na_autel_monte",
+   "repere": "Monter l'autel",
+   "icone": "naturesaura:gold_brick",
+   "x": 16.5,
+   "y": 0,
+   "apres": [
+    "na_autel",
+    "na_brique_or"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "structure montrée dans le livre (The Natural Altar) : briques dorées, pierre taillée, pierre taillée sculptée et planches autour de l'autel ; une fois montée, l'autel aspire lentement l'aura des environs"
+  },
+  {
+   "cle": "na_fer_infuse",
+   "repere": "Le fer infusé",
+   "icone": "naturesaura:infused_iron",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "na_autel_monte"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:infused_iron",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "poser un lingot de fer sur l'autel monté : 15 000 d'aura par lingot ; fonctionne aussi avec le bloc",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "na_pierre_infusee",
+   "repere": "La pierre infusée",
+   "icone": "naturesaura:infused_stone",
+   "x": 18.5,
+   "y": -2,
+   "apres": [
+    "na_autel_monte"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:infused_stone",
+     8
+    ],
+    [
+     "item",
+     "naturesaura:infused_brick",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "pierre posée sur l'autel : 7 500 d'aura ; 4 pierres infusées en carré → 4 briques infusées"
+  },
+  {
+   "cle": "na_or_corrompu",
+   "repere": "L'or corrompu",
+   "icone": "naturesaura:tainted_gold",
+   "x": 16.5,
+   "y": -2,
+   "apres": [
+    "na_autel_monte"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:tainted_gold",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "lingot d'or posé sur l'autel : 3 000 d'aura mais infusion longue"
+  },
+  {
+   "cle": "na_reserve",
+   "repere": "La réserve d'aura",
+   "icone": "naturesaura:aura_cache",
+   "x": 20.5,
+   "y": -2,
+   "apres": [
+    "na_fer_infuse",
+    "na_pierre_infusee"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:aura_cache",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 pierres infusées aux coins, 4 fers infusés sur les côtés, 1 seau au centre ; se remplit posée sur l'autel ; répare les outils et armures du mod quand on reste accroupi"
+  },
+  {
+   "cle": "na_detecteur",
+   "repere": "Le détecteur d'aura",
+   "icone": "naturesaura:aura_detector",
+   "x": 20.5,
+   "y": -4,
+   "apres": [
+    "na_pierre_infusee",
+    "na_oeil"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:aura_detector",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "œil de l'environnement au centre, 4 pierres infusées, 4 redstones ; émet un signal de redstone selon l'aura des environs"
+  },
+  {
+   "cle": "na_outils_inf",
+   "repere": "Les outils du botaniste",
+   "icone": "naturesaura:infused_iron_pickaxe",
+   "x": 18.5,
+   "y": 2,
+   "apres": [
+    "na_fer_infuse",
+    "na_baton_ancien"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:infused_iron_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_axe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_shovel",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_hoe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_sword",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "recettes des outils en fer, avec du fer infusé et des bâtons anciens ; se réparent accroupi avec une réserve d'aura sur soi"
+  },
+  {
+   "cle": "na_armure_inf",
+   "repere": "L'armure du botaniste",
+   "icone": "naturesaura:infused_iron_chest",
+   "x": 16.5,
+   "y": 2,
+   "apres": [
+    "na_fer_infuse",
+    "na_baton_ancien"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:infused_iron_helmet",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_chest",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_pants",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:infused_iron_shoes",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "formes des armures classiques en fer infusé ; le casque et le plastron prennent 1 bâton ancien au milieu ; ensemble complet : l'attaquant subit un court effet de Wither"
+  },
+  {
+   "cle": "na_loupe",
+   "repere": "La loupe mystique",
+   "icone": "naturesaura:range_visualizer",
+   "x": 12.5,
+   "y": 4,
+   "apres": [
+    "na_baton_ancien",
+    "na_fer_infuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:range_visualizer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 fer infusé, 4 planches anciennes, 1 verre, 1 bâton ancien ; clic sur un appareil du mod pour afficher sa portée"
+  },
+  {
+   "cle": "na_absorbeur",
+   "repere": "L'absorbeur herbivore",
+   "icone": "naturesaura:flower_generator",
+   "x": 20.5,
+   "y": 2,
+   "apres": [
+    "na_fer_infuse",
+    "na_joie"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:flower_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 planches, 3 fers infusés, 1 pivoine, 1 jeton de joie ; consomme les petites fleurs proches et crée de l'aura ; il faut varier les fleurs (environ six sortes)"
+  },
+  {
+   "cle": "na_homi",
+   "repere": "Le homi des marais",
+   "icone": "naturesaura:moss_generator",
+   "x": 20.5,
+   "y": 4,
+   "apres": [
+    "na_absorbeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:moss_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 fers infusés, 4 pierres moussues, 1 jeton de joie ; retire la mousse des blocs moussus proches et crée de l'aura"
+  },
+  {
+   "cle": "na_bouteille_nether",
+   "repere": "L'aura du Nether",
+   "icone": "minecraft:soul_sand",
+   "x": 25.5,
+   "y": 0,
+   "apres": [
+    "p_palier2",
+    "na_bouteille"
+   ],
+   "taches": [
+    [
+     "dim",
+     "minecraft:the_nether"
+    ],
+    [
+     "item",
+     "naturesaura:aura_bottle",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "remplir une bouteille à bouchon dans le Nether. La tâche objet ne distingue pas le type d'aura : n'importe quelle bouteille d'aura la valide"
+  },
+  {
+   "cle": "na_peur",
+   "repere": "Le jeton de peur",
+   "icone": "naturesaura:token_fear",
+   "x": 27.5,
+   "y": -2,
+   "apres": [
+    "na_bouteille_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_fear",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel de la forêt : bouteille d'aura du Nether, feuille d'or, chair putréfiée, plume, os, sable des âmes → 2 jetons"
+  },
+  {
+   "cle": "na_chagrin",
+   "repere": "Le jeton de chagrin",
+   "icone": "naturesaura:token_sorrow",
+   "x": 27.5,
+   "y": 0,
+   "apres": [
+    "na_bouteille_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_sorrow",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel de la forêt : bouteille d'aura de l'Overworld, feuille d'or, larme de ghast, viande crue (bœuf, mouton, poulet ou porc), verre, poisson → 2 jetons"
+  },
+  {
+   "cle": "na_colere",
+   "repere": "Le jeton de colère",
+   "icone": "naturesaura:token_anger",
+   "x": 27.5,
+   "y": 2,
+   "apres": [
+    "na_bouteille_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_anger",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel de la forêt : bouteille d'aura du Nether, feuille d'or, bloc de magma, poudre de blaze, poudre à canon, perle de l'Ender → 2 jetons"
+  },
+  {
+   "cle": "na_table",
+   "repere": "La table d'offrandes",
+   "icone": "naturesaura:offering_table",
+   "x": 29.5,
+   "y": 0,
+   "apres": [
+    "na_peur",
+    "na_chagrin"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:offering_table",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "2 pierres + 1 fer infusé en haut ; jeton de peur, pierre, jeton de chagrin au milieu ; 3 bûches en bas. Elle s'entoure de fleurs (disposition dans le livre : Offering to the Gods)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "na_esprit",
+   "repere": "L'esprit de l'appel",
+   "icone": "naturesaura:calling_spirit",
+   "x": 31.5,
+   "y": 0,
+   "apres": [
+    "na_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:calling_spirit",
+     3
+    ]
+   ],
+   "xp": 50,
+   "note": "diamant au centre, fer infusé à gauche, or corrompu à droite, bouteille d'aura de l'Overworld au-dessus, bouteille d'aura du Nether en dessous → 3 esprits ; on pose l'offrande sur la table puis on jette l'esprit à côté"
+  },
+  {
+   "cle": "na_ciel",
+   "repere": "Le lingot du ciel",
+   "icone": "naturesaura:sky_ingot",
+   "x": 33.5,
+   "y": 0,
+   "apres": [
+    "na_esprit"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:sky_ingot",
+     2
+    ]
+   ],
+   "xp": 120,
+   "note": "offrande : 1 fer infusé → 1 lingot du ciel, ou 1 or corrompu → 2 lingots",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "na_euphorie",
+   "repere": "Le jeton d'euphorie",
+   "icone": "naturesaura:token_euphoria",
+   "x": 31.5,
+   "y": -2,
+   "apres": [
+    "na_esprit",
+    "na_joie"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_euphoria",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "offrande : jeton de joie"
+  },
+  {
+   "cle": "na_terreur",
+   "repere": "Le jeton de terreur",
+   "icone": "naturesaura:token_terror",
+   "x": 33.5,
+   "y": -2,
+   "apres": [
+    "na_esprit",
+    "na_peur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_terror",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "offrande : jeton de peur"
+  },
+  {
+   "cle": "na_rage",
+   "repere": "Le jeton de rage",
+   "icone": "naturesaura:token_rage",
+   "x": 31.5,
+   "y": 2,
+   "apres": [
+    "na_esprit",
+    "na_colere"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_rage",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "offrande : jeton de colère"
+  },
+  {
+   "cle": "na_deuil",
+   "repere": "Le jeton de deuil",
+   "icone": "naturesaura:token_grief",
+   "x": 33.5,
+   "y": 2,
+   "apres": [
+    "na_esprit",
+    "na_chagrin"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:token_grief",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "offrande : jeton de chagrin"
+  },
+  {
+   "cle": "na_createur",
+   "repere": "Le catalyseur de création",
+   "icone": "naturesaura:generator_limit_remover",
+   "x": 33.5,
+   "y": -4,
+   "apres": [
+    "na_terreur",
+    "na_euphorie"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:generator_limit_remover",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "or corrompu au centre, 4 pierres infusées aux coins, jetons d'euphorie, de terreur, de rage et de deuil ; posé sous un générateur d'aura, il lève sa limite de production"
+  },
+  {
+   "cle": "na_garde",
+   "repere": "Le garde-fou d'aura",
+   "icone": "naturesaura:lower_limiter",
+   "x": 31.5,
+   "y": -4,
+   "apres": [
+    "na_createur",
+    "na_vide"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:lower_limiter",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "même recette que le catalyseur de création avec un vide en bouteille au centre ; posé contre un appareil, il l'arrête quand l'aura des environs devient trop basse"
+  },
+  {
+   "cle": "na_cat_broyage",
+   "repere": "Le catalyseur de broyage",
+   "icone": "naturesaura:crushing_catalyst",
+   "x": 29.5,
+   "y": 2,
+   "apres": [
+    "na_colere"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:crushing_catalyst",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rituel de la forêt : brique dorée, pierre infusée, piston, silex, jeton de colère ; posé sur une des quatre briques dorées basses de l'autel, il fait broyer : os → 6 poudres d'os, feuille d'or → 4 poudres d'or, bloc d'améthyste → éclat, bâton de blaze → 4 poudres"
+  },
+  {
+   "cle": "na_cat_transmut",
+   "repere": "Le catalyseur de transmutation",
+   "icone": "naturesaura:conversion_catalyst",
+   "x": 35.5,
+   "y": 2,
+   "apres": [
+    "na_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:conversion_catalyst",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rituel de la forêt : brique dorée, pierre infusée, alambic, lingot du ciel, feuille d'or, glowstone ; sur l'autel il transmute : chair putréfiée → cuir, éclat d'améthyste → perle de l'Ender, sable → sable des âmes, terre des âmes → larme de ghast, charbon de bois → charbon"
+  },
+  {
+   "cle": "na_chauffe",
+   "repere": "L'allume-feu",
+   "icone": "naturesaura:furnace_heater",
+   "x": 27.5,
+   "y": -4,
+   "apres": [
+    "na_peur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:furnace_heater",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rituel de la forêt : 2 pierres infusées, or corrompu, fer infusé, boule de feu, silex, bloc de magma, jeton de peur ; posé contre un four, il le chauffe et l'accélère en consommant l'aura"
+  },
+  {
+   "cle": "na_canopee",
+   "repere": "Le réducteur de canopée",
+   "icone": "naturesaura:oak_generator",
+   "x": 27.5,
+   "y": 4,
+   "apres": [
+    "na_peur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:oak_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "bûche au centre, 2 pousses, 2 fers infusés, 2 poudres d'os, jeton de peur, bouteille d'aura de l'Overworld ; empêche les grands chênes à moins de 10 blocs et crée de l'aura à la place ; Overworld seulement"
+  },
+  {
+   "cle": "na_demeleur",
+   "repere": "Le démêleur des mortels",
+   "icone": "naturesaura:animal_generator",
+   "x": 29.5,
+   "y": 4,
+   "apres": [
+    "na_chagrin"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:animal_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 briques du Nether, 2 barreaux de fer, or corrompu, sable des âmes, jeton de chagrin ; crée beaucoup d'aura quand un animal passif meurt à côté"
+  },
+  {
+   "cle": "na_outils_ciel",
+   "repere": "Les outils du ciel",
+   "icone": "naturesaura:sky_pickaxe",
+   "x": 35.5,
+   "y": -2,
+   "apres": [
+    "na_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:sky_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_axe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_shovel",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_hoe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_sword",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "recettes d'outils classiques en lingots du ciel avec des bâtons anciens ; la pioche envoie directement les objets minés dans l'inventaire"
+  },
+  {
+   "cle": "na_armure_ciel",
+   "repere": "L'armure du ciel",
+   "icone": "naturesaura:sky_chest",
+   "x": 37.5,
+   "y": -2,
+   "apres": [
+    "na_outils_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:sky_helmet",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_chest",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_pants",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:sky_shoes",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "formes d'armure classiques en lingots du ciel, bâton ancien au milieu du casque et du plastron ; ensemble complet : vitesse et hauteur de pas augmentées"
+  },
+  {
+   "cle": "na_trove",
+   "repere": "Le trésor d'aura",
+   "icone": "naturesaura:aura_trove",
+   "x": 35.5,
+   "y": -4,
+   "apres": [
+    "na_ciel",
+    "na_reserve"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:aura_trove",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "réserve d'aura au centre, 4 pierres infusées, 4 lingots du ciel ; trois fois la capacité de la réserve"
+  },
+  {
+   "cle": "na_baton_lumiere",
+   "repere": "Le bâton de Baldur",
+   "icone": "naturesaura:light_staff",
+   "x": 37.5,
+   "y": -4,
+   "apres": [
+    "na_ciel",
+    "na_terreur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:light_staff",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 bâtons anciens, 1 lingot du ciel, 1 glowstone, 1 jeton de terreur"
+  },
+  {
+   "cle": "na_profondeur",
+   "repere": "Le lingot des profondeurs",
+   "icone": "naturesaura:depth_ingot",
+   "x": 35.5,
+   "y": 0,
+   "apres": [
+    "na_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:depth_ingot",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "fragment de netherite au centre, 2 lingots du ciel (haut et bas), 2 ors corrompus (gauche et droite) → 1 lingot",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "na_outils_prof",
+   "repere": "Les outils des profondeurs",
+   "icone": "naturesaura:depth_pickaxe",
+   "x": 37.5,
+   "y": 0,
+   "apres": [
+    "na_profondeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:depth_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_axe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_shovel",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_hoe",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_sword",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "recettes d'outils classiques en lingots des profondeurs avec des bâtons anciens ; la pioche, activée accroupi, mine un filon entier"
+  },
+  {
+   "cle": "na_armure_prof",
+   "repere": "L'armure des profondeurs",
+   "icone": "naturesaura:depth_chest",
+   "x": 39.5,
+   "y": 0,
+   "apres": [
+    "na_outils_prof"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:depth_helmet",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_chest",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_pants",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:depth_shoes",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "formes d'armure classiques en lingots des profondeurs, bâton ancien au milieu du casque et du plastron"
+  },
+  {
+   "cle": "na_eir",
+   "repere": "Le jeton d'Eir",
+   "icone": "naturesaura:break_prevention",
+   "x": 31.5,
+   "y": 4,
+   "apres": [
+    "na_ciel",
+    "na_peur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:break_prevention",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rituel de la forêt : diamant, or corrompu, lingot du ciel, jeton de peur ; appliqué à un outil sur une enclume, l'outil cesse de fonctionner à 0 de durabilité au lieu de casser"
+  },
+  {
+   "cle": "na_naissance",
+   "repere": "L'autel des naissances",
+   "icone": "naturesaura:animal_spawner",
+   "x": 33.5,
+   "y": 4,
+   "apres": [
+    "na_ciel",
+    "na_euphorie"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:animal_spawner",
+     1
+    ],
+    [
+     "item",
+     "naturesaura:birth_spirit",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 lingots du ciel, 2 bottes de foin, 2 barreaux de fer, jeton d'euphorie au centre ; structure autour de l'autel dans le livre (Altar of Birthing). L'esprit de naissance apparaît parfois quand on fait se reproduire deux animaux là où l'aura est en léger excès. On jette l'esprit et les ingrédients de la créature près de l'autel"
+  },
+  {
+   "cle": "na_poudre_effet",
+   "repere": "La poudre d'effet",
+   "icone": "naturesaura:effect_powder",
+   "x": 35.5,
+   "y": 4,
+   "apres": [
+    "na_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:effect_powder",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel de la forêt, par exemple 2 poudres d'or + lingot du ciel + blé → 24 poudres (croissance des plantes) ; posée au sol, elle bloque ou déclenche un effet positif de l'aura sur un rayon égal à la taille de la pile"
+  },
+  {
+   "cle": "na_forge_rf",
+   "repere": "La forge d'aura énergétique",
+   "icone": "naturesaura:rf_converter",
+   "x": 37.5,
+   "y": 2,
+   "apres": [
+    "na_cat_transmut"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:rf_converter",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "catalyseur de transmutation au centre, 4 blocs de redstone, 2 lingots du ciel, jeton de peur, jeton de colère ; convertit l'aura en énergie (FE), activé dans la config du pack (rfConverter = true)"
+  },
+  {
+   "cle": "na_bouteille_end",
+   "repere": "L'aura de l'End",
+   "icone": "minecraft:end_stone",
+   "x": 44,
+   "y": 0,
+   "apres": [
+    "p_palier3",
+    "na_bouteille"
+   ],
+   "taches": [
+    [
+     "dim",
+     "minecraft:the_end"
+    ],
+    [
+     "item",
+     "naturesaura:aura_bottle",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "remplir une bouteille à bouchon dans l'End. La tâche objet ne distingue pas le type d'aura"
+  },
+  {
+   "cle": "na_rose",
+   "repere": "La rose de l'oubli",
+   "icone": "naturesaura:end_flower",
+   "x": 46,
+   "y": 0,
+   "apres": [
+    "na_bouteille_end",
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:end_flower",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "pousse sur l'île de l'End après la mort de l'Ender Dragon ; se replante partout ; un œil de l'Ender jeté à côté lui fait libérer une grande quantité d'aura"
+  },
+  {
+   "cle": "na_oeil_ameliore",
+   "repere": "L'oculaire de l'environnement",
+   "icone": "naturesaura:eye_improved",
+   "x": 48,
+   "y": 0,
+   "apres": [
+    "na_rose",
+    "na_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:eye_improved",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "rituel de la forêt : œil de l'environnement, 2 lingots du ciel, rose de l'oubli, 2 feuilles d'or"
+  },
+  {
+   "cle": "na_faucheur",
+   "repere": "Le faucheur des hauteurs",
+   "icone": "naturesaura:chorus_generator",
+   "x": 44,
+   "y": -2,
+   "apres": [
+    "na_bouteille_end",
+    "na_rage"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:chorus_generator",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 pierres de l'End, 2 chorus éclatés, fleur de chorus au centre, jeton de rage, jeton de joie"
+  },
+  {
+   "cle": "na_caisse",
+   "repere": "La caisse de l'Ender",
+   "icone": "naturesaura:ender_crate",
+   "x": 44,
+   "y": 2,
+   "apres": [
+    "na_bouteille_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:ender_crate",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "coffre de l'Ender au centre, œil de l'Ender au-dessus, 3 bouteilles d'aura de l'End, 4 obsidiennes"
+  },
+  {
+   "cle": "na_lampe",
+   "repere": "La lampe du sanctuaire",
+   "icone": "naturesaura:spawn_lamp",
+   "x": 46,
+   "y": 2,
+   "apres": [
+    "na_bouteille_end",
+    "na_terreur"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturesaura:spawn_lamp",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 lingots de fer, 2 verres, glowstone au centre, jeton de terreur, bouteille d'aura de l'End ; alimentée en redstone, elle empêche l'apparition des monstres jusqu'à environ 48 blocs"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 23.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 42,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,338 @@
+{
+ "nom": "create_logistique",
+ "repere": "Create : la logistique",
+ "icone": "create:packager",
+ "groupe": "tech",
+ "ordre": 12,
+ "quetes": [
+  {
+   "cle": "cl_emballeur",
+   "repere": "L'emballeur",
+   "icone": "create:packager",
+   "x": 0,
+   "y": 0.0,
+   "apres": [
+    "cb_carton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:packager",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "bloc de carton (create:cardboard_block) + lingots de fer + redstone ; fabricable dès le palier 1",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "cl_reemballeur",
+   "repere": "Le réemballeur",
+   "icone": "create:repackager",
+   "x": 2.5,
+   "y": 0.0,
+   "apres": [
+    "cl_emballeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:repackager",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "conversion d'un emballeur à l'établi",
+   "facultative": true
+  },
+  {
+   "cle": "cl_grenouille",
+   "repere": "Le port-grenouille",
+   "icone": "create:package_frogport",
+   "x": 4.5,
+   "y": 0.0,
+   "apres": [
+    "cl_emballeur",
+    "cb_coffre_fort"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:package_frogport",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffre-fort + alliage d'andésite + boule de slime"
+  },
+  {
+   "cle": "cl_convoyeur",
+   "repere": "Convoyeur à chaîne",
+   "icone": "create:chain_conveyor",
+   "x": 6.5,
+   "y": 0.0,
+   "apres": [
+    "cl_grenouille"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:chain_conveyor",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "carter en andésite + grand rouage"
+  },
+  {
+   "cle": "cl_boite_lettres",
+   "repere": "Boîte aux lettres",
+   "icone": "create:white_postbox",
+   "x": 8.5,
+   "y": 0.0,
+   "apres": [
+    "cl_grenouille"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_postbox",
+     1,
+     "Boîte aux lettres (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "tonneau + alliage d'andésite + colorant",
+   "facultative": true
+  },
+  {
+   "cle": "cl_abeilles",
+   "repere": "Ports à abeilles",
+   "icone": "create_mobile_packages:bee_port",
+   "x": 10.5,
+   "y": 0.0,
+   "apres": [
+    "cl_boite_lettres",
+    "cl_transmetteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_mobile_packages:bee_port",
+     1
+    ],
+    [
+     "item",
+     "create_mobile_packages:robo_bee",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Mobile Packages : port (alliage d'andésite, carter en andésite, transmetteur) ; robo-abeille (alliage d'andésite, coffre-fort, hélice, rayon de miel)",
+   "facultative": true
+  },
+  {
+   "cle": "cl_transmetteur",
+   "repere": "Le transmetteur",
+   "icone": "create:transmitter",
+   "x": 0,
+   "y": 2.25,
+   "apres": [
+    "cl_emballeur",
+    "cb_plaque_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:transmitter",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "plaques de cuivre + paratonnerre + redstone"
+  },
+  {
+   "cle": "cl_lien_stock",
+   "repere": "Le lien de stock",
+   "icone": "create:stock_link",
+   "x": 2.5,
+   "y": 2.25,
+   "apres": [
+    "cl_transmetteur",
+    "cb_coffre_fort"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:stock_link",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "coffre-fort + transmetteur",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_guichet",
+   "repere": "Le guichet de stock",
+   "icone": "create:stock_ticker",
+   "x": 5,
+   "y": 2.25,
+   "apres": [
+    "cl_lien_stock"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:stock_ticker",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lien de stock + lingots d'or + verre"
+  },
+  {
+   "cle": "cl_demandeur",
+   "repere": "Demandeur à redstone",
+   "icone": "create:redstone_requester",
+   "x": 7,
+   "y": 2.25,
+   "apres": [
+    "cl_guichet"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:redstone_requester",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lien de stock + lingots de fer + redstone"
+  },
+  {
+   "cle": "cl_nappe",
+   "repere": "Nappes",
+   "icone": "create:white_table_cloth",
+   "x": 9,
+   "y": 2.25,
+   "apres": [
+    "cl_guichet"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_table_cloth",
+     1,
+     "Nappe (couleur au choix)"
+    ]
+   ],
+   "xp": 10,
+   "note": "laine + alliage d'andésite",
+   "facultative": true
+  },
+  {
+   "cle": "cl_filtre_colis",
+   "repere": "Filtre à colis",
+   "icone": "create:package_filter",
+   "x": 11,
+   "y": 2.25,
+   "apres": [
+    "cl_lien_stock",
+    "cb_zinc"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:package_filter",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "laine + pépites de zinc",
+   "facultative": true
+  },
+  {
+   "cle": "cl_liaison",
+   "repere": "Liaison redstone",
+   "icone": "create:redstone_link",
+   "x": 0,
+   "y": 4.25,
+   "apres": [
+    "cl_transmetteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:redstone_link",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en andésite + transmetteur"
+  },
+  {
+   "cle": "cl_telecommande",
+   "repere": "Télécommande",
+   "icone": "create:linked_controller",
+   "x": 2.5,
+   "y": 4.25,
+   "apres": [
+    "cl_liaison"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:linked_controller",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "liaison redstone + boutons en bois",
+   "facultative": true
+  },
+  {
+   "cle": "cl_jauge_usine",
+   "repere": "Jauge d'usine",
+   "icone": "create:factory_gauge",
+   "x": 5,
+   "y": 4.25,
+   "apres": [
+    "cl_lien_stock",
+    "cl_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:factory_gauge",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "lien de stock + mécanisme de précision : demande le palier 2"
+  },
+  {
+   "cle": "cl_emballeur_mobile",
+   "repere": "Emballeur mobile",
+   "icone": "create_mobile_packages:mobile_packager",
+   "x": 7,
+   "y": 4.25,
+   "apres": [
+    "cl_emballeur",
+    "cl_plaque_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_mobile_packages:mobile_packager",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Mobile Packages : emballeur + carton + plaques de laiton + bâton : demande le palier 2",
+   "facultative": true
+  }
+ ]
+}

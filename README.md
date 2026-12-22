@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-379 projects: 357 on both sides, 19 client-only, 3 server-only.
+380 projects: 358 on both sides, 19 client-only, 3 server-only.
 
 ### Client and server
 
@@ -193,6 +193,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Fruits Delight | 1.2.14+2 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/fruits-delight) / [Source](https://github.com/Minecraft-LightLand/FruitsDelight) |
 | FTB Chunks | 2101.1.25 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | FTB Essentials | 2101.1.10 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
+| FTB Filter System | 21.1.5 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | FTB Library | 2101.1.41 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | FTB Quests | 2101.1.42 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | FTB Ranks | 2101.1.5 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |

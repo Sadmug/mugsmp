@@ -1,0 +1,302 @@
+# Textes du chapitre « bumblezone » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:bumblezone]
+titre: La Bumblezone
+sous-titre:
+
+
+[bz_debut]
+# tâche : obtenir the_bumblezone:pollen_puff x4
+# après : p_bumblezone
+# note : les tas de pollen (pile_of_pollen) donnent des pollen_puff
+titre: Premiers pas dans la ruche
+sous-titre:
+
+
+[bz_seau_miel]
+# tâche : obtenir the_bumblezone:honey_bucket x1
+# après : bz_debut
+# note : seau + bloc de miel, ou seau + fioles de miel
+titre: Le seau de miel
+sous-titre:
+
+
+[bz_eau_sucree]
+# tâche : obtenir the_bumblezone:sugar_water_bucket x1
+# après : bz_seau_miel
+# note : seau d'eau + sucre
+titre: L'eau sucrée
+sous-titre:
+
+
+[bz_pain]
+# tâche : obtenir the_bumblezone:bee_bread x4
+# après : bz_eau_sucree
+# note : pollen_puff + fiole de miel
+titre: Le pain d'abeille
+sous-titre:
+
+
+[bz_soupe]
+# tâche : obtenir the_bumblezone:bee_soup x1
+# après : bz_pain, bz_dard
+# note : bol, pain d'abeille, dard, rayon de miel, betterave, pomme de terre
+titre: La soupe d'abeille
+sous-titre:
+
+
+[bz_beehemoth]
+# tâche : case à cocher
+# après : bz_seau_miel
+# note : avancement tamed_beehemoth (apprivoiser un beehemoth), placé après l'obtention du seau de miel
+titre: Le béhémoth
+sous-titre:
+
+
+[bz_dard]
+# tâche : obtenir the_bumblezone:bee_stinger x4
+# après : bz_debut
+# note : table entities/bee_stinger_drops ; aussi fouilles (pile_of_pollen_suspicious)
+titre: Les dards
+sous-titre:
+
+
+[bz_lance]
+# tâche : obtenir the_bumblezone:stinger_spear x1
+# après : bz_dard
+# note : dards + bâton ; aussi coffres de structures
+titre: La lance à dard
+sous-titre:
+
+
+[bz_pierre_sucre]
+# tâche : obtenir the_bumblezone:sugar_infused_stone x4
+# tâche : obtenir the_bumblezone:sugar_infused_cobblestone x2
+# après : bz_debut
+titre: La pierre sucrée
+sous-titre:
+
+
+[bz_canon]
+# tâche : obtenir the_bumblezone:bee_cannon x1
+# après : bz_pierre_sucre
+# note : 4 pierres sucrées, 2 pierres taillées sucrées, 1 poudre à canon
+titre: Le canon à abeilles
+sous-titre:
+
+
+[bz_canon_cristal]
+# tâche : obtenir the_bumblezone:crystal_cannon x1
+# après : bz_canon, bz_cristal
+# note : canon à abeilles + cristal de miel + éclats de cristal de miel
+titre: Le canon à cristaux
+sous-titre:
+
+
+[bz_eclats]
+# tâche : obtenir the_bumblezone:honey_crystal_shards x8
+# après : bz_debut
+# note : butin des blocs honey_crystal et glistering_honey_crystal
+titre: Les éclats de cristal de miel
+sous-titre:
+
+
+[bz_cristal]
+# tâche : obtenir the_bumblezone:glistering_honey_crystal x1
+# après : bz_eclats
+# note : se fabrique avec des éclats
+titre: Le cristal de miel scintillant
+sous-titre:
+
+
+[bz_bouclier]
+# tâche : obtenir the_bumblezone:honey_crystal_shield x1
+# après : bz_eclats
+# note : se fabrique avec des éclats ; aussi coffres de structures
+titre: Le bouclier en cristal de miel
+sous-titre:
+
+
+[bz_residu]
+# tâche : obtenir the_bumblezone:sticky_honey_residue x4
+# après : bz_cristal
+# note : cuisson d'un cristal de miel ou d'un bloc de miel
+titre: Le résidu de miel collant
+sous-titre:
+
+
+[bz_toile]
+# tâche : obtenir the_bumblezone:honey_web x1
+# après : bz_residu
+# facultative
+titre: La toile de miel
+sous-titre:
+
+
+[bz_cire]
+# tâche : obtenir the_bumblezone:carvable_wax x8
+# après : bz_debut
+# note : se fabrique avec des rayons de miel, ou cuisson de beehive_beeswax
+titre: La cire à sculpter
+sous-titre:
+
+
+[bz_cire_ruche]
+# tâche : obtenir the_bumblezone:beehive_beeswax x8
+# après : bz_cire
+titre: La cire de ruche
+sous-titre:
+
+
+[bz_bougie]
+# tâche : obtenir the_bumblezone:super_candle x1
+# après : bz_cire
+# note : ficelle + 2 cires à sculpter
+titre: La super bougie
+sous-titre:
+
+
+[bz_boussole]
+# tâche : obtenir the_bumblezone:honey_compass x1
+# après : bz_debut
+# note : boussole + seau de miel + éclats de cristal de miel + pollen_puff. Avancement honey_compass_use : s'en servir pour trouver une structure
+titre: La boussole à miel
+sous-titre:
+
+
+[bz_labyrinthe]
+# tâche : case à cocher
+# après : bz_boussole
+# note : structure cell_maze (avancement enter_cell_maze). L'avancement suivant, obtain_throne_honey_compass, y fait obtenir une boussole pointant vers le trône
+titre: Le labyrinthe d'alvéoles
+sous-titre:
+
+
+[bz_fleur]
+# tâche : obtenir the_bumblezone:crystalline_flower x1
+# après : bz_labyrinthe
+# note : avancement enter_garden (structure hanging_garden) puis grow_crystalline_flower et enchant_crystalline_flower ; aussi pêche au trésor
+titre: La fleur cristalline
+sous-titre:
+
+
+[bz_reine]
+# tâche : case à cocher
+# après : bz_labyrinthe
+# note : structure throne_pillar. Avancement the_beginning : premier échange avec la reine. Suite d'avancements the_queens_desire
+titre: La reine des abeilles
+sous-titre:
+
+
+[bz_gelee]
+# tâche : obtenir the_bumblezone:royal_jelly_bottle x1
+# après : bz_reine
+# note : table advancements/queens_desire (récompenses de la reine) et coffres des sempiternal_sanctum
+titre: La gelée royale
+sous-titre:
+
+
+[bz_bloc_gelee]
+# tâche : obtenir the_bumblezone:royal_jelly_block x1
+# après : bz_gelee
+# facultative
+# note : se fabrique avec des fioles de gelée royale
+titre: Le bloc de gelée royale
+sous-titre:
+
+
+[bz_casque]
+# tâche : obtenir the_bumblezone:stingless_bee_helmet_1 x1
+# après : bz_reine
+# note : butin : throne_pillar, sempiternal_sanctum, fouilles pollinated_field_suspicious
+titre: Le casque d'abeille sans dard
+sous-titre:
+
+
+[bz_plastron]
+# tâche : obtenir the_bumblezone:bumble_bee_chestplate_1 x1
+# après : bz_reine
+# note : butin : throne_pillar, ancient_hoops, candle_parkour_top, fouilles pollinated_field_suspicious
+titre: Le plastron de bourdon
+sous-titre:
+
+
+[bz_jambieres]
+# tâche : obtenir the_bumblezone:honey_bee_leggings_1 x1
+# après : bz_reine
+# note : butin : throne_pillar, sempiternal_sanctum, fouilles pollinated_field_suspicious
+titre: Les jambières d'abeille à miel
+sous-titre:
+
+
+[bz_bottes]
+# tâche : obtenir the_bumblezone:carpenter_bee_boots_1 x1
+# après : bz_reine
+# note : butin : throne_pillar, sempiternal_sanctum, fouilles pollinated_field_suspicious
+titre: Les bottes d'abeille charpentière
+sous-titre:
+
+
+[bz_essence]
+# tâche : obtenir the_bumblezone:essence_of_the_bees x1
+# après : bz_gelee, p_dragon
+# note : récompense de l'avancement journeys_end, qui demande les 16 avancements the_queens_desire, dont the_great_dragon_slayer (tuer l'Ender Dragon en armure d'abeille). La consommer (bee_essence_infusion) ouvre les sempiternal_sanctum
+titre: L'essence des abeilles
+sous-titre:
+
+
+[bz_ess_rouge]
+# tâche : obtenir the_bumblezone:essence_raging x1
+# après : bz_essence
+# note : récompense red_arena_victory
+titre: L'essence de rage
+sous-titre:
+
+
+[bz_ess_violet]
+# tâche : obtenir the_bumblezone:essence_knowing x1
+# après : bz_essence
+# note : récompense purple_arena_victory
+titre: L'essence de savoir
+sous-titre:
+
+
+[bz_ess_bleu]
+# tâche : obtenir the_bumblezone:essence_calming x1
+# après : bz_essence
+# note : récompense blue_arena_victory
+titre: L'essence de calme
+sous-titre:
+
+
+[bz_ess_vert]
+# tâche : obtenir the_bumblezone:essence_life x1
+# après : bz_essence
+# note : récompense green_arena_victory
+titre: L'essence de vie
+sous-titre:
+
+
+[bz_ess_jaune]
+# tâche : obtenir the_bumblezone:essence_radiance x1
+# après : bz_essence
+# note : récompense yellow_arena_victory
+titre: L'essence de rayonnement
+sous-titre:
+
+
+[bz_ess_blanc]
+# tâche : obtenir the_bumblezone:essence_continuity x1
+# après : bz_essence
+# note : récompense white_arena_victory
+titre: L'essence de continuité
+sous-titre:
+

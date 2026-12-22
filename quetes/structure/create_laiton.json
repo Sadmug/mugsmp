@@ -1,0 +1,1294 @@
+{
+ "nom": "create_laiton",
+ "repere": "Create : le laiton",
+ "icone": "create:brass_ingot",
+ "groupe": "tech",
+ "ordre": 11,
+ "quetes": [
+  {
+   "cle": "cl_bruleur_vide",
+   "repere": "Le brûleur vide",
+   "icone": "create:empty_blaze_burner",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_palier2",
+    "cb_plaque_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:empty_blaze_burner",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "plaques de fer + netherrack : demande le Nether",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "cl_bruleur",
+   "repere": "Le brûleur à blaze",
+   "icone": "create:blaze_burner",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "cl_bruleur_vide"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:blaze_burner",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_laiton",
+   "repere": "Le laiton",
+   "icone": "create:brass_ingot",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "cl_bruleur",
+    "cb_melangeur",
+    "cb_zinc"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_ingot",
+     8
+    ]
+   ],
+   "xp": 100,
+   "note": "au mélangeur, bassin chauffé par un brûleur à blaze (heat_requirement: heated) : lingot de cuivre + lingot de zinc donnent 2 lingots de laiton",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_plaque_laiton",
+   "repere": "Plaques de laiton",
+   "icone": "create:brass_sheet",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "cl_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_sheet",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot de laiton sous la presse"
+  },
+  {
+   "cle": "cl_carter_laiton",
+   "repere": "Le carter en laiton",
+   "icone": "create:brass_casing",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "cl_plaque_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_casing",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "appliquer un lingot de laiton sur une bûche ou du bois écorcé",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_fabricateur",
+   "repere": "Les fabricateurs mécaniques",
+   "icone": "create:mechanical_crafter",
+   "x": 13.5,
+   "y": 0,
+   "apres": [
+    "cl_carter_laiton",
+    "cl_tube"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_crafter",
+     9
+    ]
+   ],
+   "xp": 100,
+   "note": "carter en laiton + tube électronique + établi ; plusieurs fabricateurs côte à côte forment la grille des recettes de fabrication mécanique",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_roues",
+   "repere": "Les roues de broyage",
+   "icone": "create:crushing_wheel",
+   "x": 16.5,
+   "y": 0,
+   "apres": [
+    "cl_fabricateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:crushing_wheel",
+     2
+    ]
+   ],
+   "xp": 150,
+   "note": "fabrication mécanique en grille 5x5 : alliage d'andésite, planches, pierre ; donne 2 roues",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_broyes",
+   "repere": "Minerais broyés",
+   "icone": "create:crushed_raw_iron",
+   "x": 19,
+   "y": 0,
+   "apres": [
+    "cl_roues"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:crushed_raw_iron",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "fer brut entre les roues : minerai broyé + pépite d'expérience (75 %) ; le minerai broyé se fond, ou se lave (fer broyé lavé : pépites de fer, parfois redstone)"
+  },
+  {
+   "cle": "cl_pepite_xp",
+   "repere": "Pépites d'expérience",
+   "icone": "create:experience_nugget",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "cl_broyes"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:experience_nugget",
+     9
+    ]
+   ],
+   "xp": 20,
+   "note": "sous-produit du broyage des minerais ; 9 pépites font un bloc d'expérience (create:experience_block)"
+  },
+  {
+   "cle": "cl_papier_verre",
+   "repere": "Papier de verre",
+   "icone": "create:sand_paper",
+   "x": 3,
+   "y": -2.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:sand_paper",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "sable + papier (fabricable dès le palier 1, utile ici pour le quartz rose)"
+  },
+  {
+   "cle": "cl_quartz_rose",
+   "repere": "Quartz rose",
+   "icone": "create:rose_quartz",
+   "x": 6,
+   "y": -2.5,
+   "apres": [
+    "cl_papier_verre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:rose_quartz",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "quartz du Nether + redstone à l'établi"
+  },
+  {
+   "cle": "cl_quartz_poli",
+   "repere": "Quartz rose poli",
+   "icone": "create:polished_rose_quartz",
+   "x": 8.5,
+   "y": -2.5,
+   "apres": [
+    "cl_quartz_rose"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:polished_rose_quartz",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "quartz rose poncé au papier de verre (recette sandpaper_polishing)"
+  },
+  {
+   "cle": "cl_tube",
+   "repere": "Le tube électronique",
+   "icone": "create:electron_tube",
+   "x": 11,
+   "y": -2.5,
+   "apres": [
+    "cl_quartz_poli"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:electron_tube",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "quartz rose poli + plaque de fer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_deployeur",
+   "repere": "Le déployeur",
+   "icone": "create:deployer",
+   "x": 13.75,
+   "y": -2.5,
+   "apres": [
+    "cl_tube",
+    "cl_plaque_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_hand",
+     1
+    ],
+    [
+     "item",
+     "create:deployer",
+     2
+    ]
+   ],
+   "xp": 100,
+   "note": "main en laiton (create:brass_hand) : plaques de laiton + alliage d'andésite ; déployeur : carter en andésite + main en laiton + tube électronique",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_mecanisme",
+   "repere": "Le mécanisme de précision",
+   "icone": "create:precision_mechanism",
+   "x": 16.5,
+   "y": -2.5,
+   "apres": [
+    "cl_deployeur",
+    "cb_plaque_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:precision_mechanism",
+     2
+    ]
+   ],
+   "xp": 150,
+   "note": "assemblage séquencé sur une plaque d'or : des déployeurs y posent rouage, grand rouage et pépite de fer, 5 tours ; le résultat peut échouer et rendre un autre objet",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cl_bras",
+   "repere": "Le bras mécanique",
+   "icone": "create:mechanical_arm",
+   "x": 19,
+   "y": -2.5,
+   "apres": [
+    "cl_mecanisme",
+    "cl_carter_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_arm",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "carter en laiton + mécanisme de précision + plaques de laiton + alliage d'andésite"
+  },
+  {
+   "cle": "cl_controleur",
+   "repere": "Contrôleur de vitesse",
+   "icone": "create:rotation_speed_controller",
+   "x": 19,
+   "y": -4.5,
+   "apres": [
+    "cl_mecanisme",
+    "cl_carter_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:rotation_speed_controller",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "carter en laiton + mécanisme de précision"
+  },
+  {
+   "cle": "cl_boite_laiton",
+   "repere": "Boîte d'engrenages en laiton",
+   "icone": "create_connected:brass_gearbox",
+   "x": 21,
+   "y": -4.5,
+   "apres": [
+    "cl_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:brass_gearbox",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Create Connected : contrôleur de vitesse + rouages",
+   "facultative": true
+  },
+  {
+   "cle": "cl_batterie",
+   "repere": "Batterie cinétique",
+   "icone": "create_connected:kinetic_battery",
+   "x": 19,
+   "y": -6.5,
+   "apres": [
+    "cl_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:kinetic_battery",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Create Connected : carter en laiton + mécanisme de précision + plaques de fer + redstone",
+   "facultative": true
+  },
+  {
+   "cle": "cl_canon_patates",
+   "repere": "Canon à patates",
+   "icone": "create:potato_cannon",
+   "x": 21,
+   "y": -2.5,
+   "apres": [
+    "cl_bras",
+    "cl_fabricateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:potato_cannon",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fabrication mécanique : mécanisme de précision, tuyaux, lingots de cuivre, alliage d'andésite",
+   "facultative": true
+  },
+  {
+   "cle": "cl_bras_ext",
+   "repere": "Bras extensible",
+   "icone": "create:extendo_grip",
+   "x": 23,
+   "y": -2.5,
+   "apres": [
+    "cl_canon_patates"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:extendo_grip",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fabrication mécanique : main en laiton, mécanisme de précision, lingots de laiton, bâtons",
+   "facultative": true
+  },
+  {
+   "cle": "cl_baguette",
+   "repere": "Baguette de symétrie",
+   "icone": "create:wand_of_symmetry",
+   "x": 23,
+   "y": -4.5,
+   "apres": [
+    "cl_bras_ext"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:wand_of_symmetry",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fabrication mécanique : mécanisme de précision, lingots de laiton, perles de l'Ender, obsidienne, verre",
+   "facultative": true
+  },
+  {
+   "cle": "cl_volant",
+   "repere": "Le volant d'inertie",
+   "icone": "create:flywheel",
+   "x": 21,
+   "y": -6.5,
+   "apres": [
+    "cl_batterie"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:flywheel",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "lingots de laiton + arbre ; décoratif",
+   "facultative": true
+  },
+  {
+   "cle": "cl_nixie",
+   "repere": "Tubes Nixie",
+   "icone": "create:nixie_tube",
+   "x": 11,
+   "y": -5,
+   "apres": [
+    "cl_tube"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:nixie_tube",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "un tube électronique à l'établi"
+  },
+  {
+   "cle": "cl_panneau",
+   "repere": "Panneau d'affichage",
+   "icone": "create:display_board",
+   "x": 13,
+   "y": -5,
+   "apres": [
+    "cl_nixie"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:display_board",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "tube électronique + alliage d'andésite"
+  },
+  {
+   "cle": "cl_lien_affichage",
+   "repere": "Lien d'affichage",
+   "icone": "create:display_link",
+   "x": 15,
+   "y": -5,
+   "apres": [
+    "cl_panneau",
+    "cl_carter_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:display_link",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en laiton + transmetteur (create:transmitter : plaques de cuivre, paratonnerre, redstone)"
+  },
+  {
+   "cle": "cl_commandes",
+   "repere": "Commandes de machine mobile",
+   "icone": "create:contraption_controls",
+   "x": 17,
+   "y": -5,
+   "apres": [
+    "cl_tube"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:contraption_controls",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "carter en andésite + tube électronique + bouton",
+   "facultative": true
+  },
+  {
+   "cle": "cl_lampe",
+   "repere": "Lampe à quartz rose",
+   "icone": "create:rose_quartz_lamp",
+   "x": 9,
+   "y": -5,
+   "apres": [
+    "cl_quartz_poli",
+    "cb_zinc"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:rose_quartz_lamp",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "quartz rose poli + lingot de zinc + redstone",
+   "facultative": true
+  },
+  {
+   "cle": "cl_minuteries",
+   "repere": "Circuits d'impulsion",
+   "icone": "create:pulse_repeater",
+   "x": 11,
+   "y": -7,
+   "apres": [
+    "cl_nixie",
+    "cl_plaque_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:pulse_repeater",
+     1
+    ],
+    [
+     "item",
+     "create:pulse_extender",
+     1
+    ],
+    [
+     "item",
+     "create:pulse_timer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plaque de laiton + pierre + torche de redstone, avec de la redstone (répéteur, prolongateur) ou un éclat d'améthyste (minuteur)"
+  },
+  {
+   "cle": "cl_sequenceur",
+   "repere": "Inverseur séquencé",
+   "icone": "create:sequenced_gearshift",
+   "x": 13,
+   "y": -7,
+   "apres": [
+    "cl_minuteries",
+    "cl_carter_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:sequenced_gearshift",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "carter en laiton + rouage + tube électronique"
+  },
+  {
+   "cle": "cl_chaine_reglable",
+   "repere": "Transmission par chaîne réglable",
+   "icone": "create:adjustable_chain_gearshift",
+   "x": 15,
+   "y": -7,
+   "apres": [
+    "cl_sequenceur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:adjustable_chain_gearshift",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "transmission par chaîne + tube électronique"
+  },
+  {
+   "cle": "cl_horloge",
+   "repere": "Roulement d'horloge",
+   "icone": "create:clockwork_bearing",
+   "x": 17,
+   "y": -7,
+   "apres": [
+    "cl_chaine_reglable"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:clockwork_bearing",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "carter en laiton + tube électronique + dalle de bois",
+   "facultative": true
+  },
+  {
+   "cle": "cl_ascenseur",
+   "repere": "Poulie d'ascenseur",
+   "icone": "create:elevator_pulley",
+   "x": 19,
+   "y": -8.5,
+   "apres": [
+    "cl_horloge"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:elevator_pulley",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "carter en laiton + bloc d'algues séchées + plaques de fer",
+   "facultative": true
+  },
+  {
+   "cle": "cl_puce",
+   "repere": "Puce de contrôle",
+   "icone": "create_connected:control_chip",
+   "x": 9,
+   "y": -7,
+   "apres": [
+    "cl_minuteries",
+    "cb_plaque_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:control_chip",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Connected : assemblage séquencé sur une plaque d'or avec tube électronique et redstone",
+   "facultative": true
+  },
+  {
+   "cle": "cl_generateur_seq",
+   "repere": "Générateur d'impulsions séquencé",
+   "icone": "create_connected:sequenced_pulse_generator",
+   "x": 9,
+   "y": -9,
+   "apres": [
+    "cl_puce"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:sequenced_pulse_generator",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Connected : puce de contrôle + tube électronique + plaque de laiton + pierre + torche de redstone",
+   "facultative": true
+  },
+  {
+   "cle": "cl_embrayage_surcharge",
+   "repere": "Embrayages électroniques",
+   "icone": "create_connected:overstress_clutch",
+   "x": 11,
+   "y": -9,
+   "apres": [
+    "cl_minuteries"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:overstress_clutch",
+     1
+    ],
+    [
+     "item",
+     "createcasing:andesite_automatic_clutch",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "embrayage de surcharge (Create Connected) : carter en andésite, arbre, plaque de fer, tube électronique ; embrayage automatique (Create Encased) : carter en andésite, arbre, tube électronique",
+   "facultative": true
+  },
+  {
+   "cle": "cl_pont_cinetique",
+   "repere": "Pont cinétique",
+   "icone": "create_connected:kinetic_bridge",
+   "x": 13,
+   "y": -9,
+   "apres": [
+    "cl_sequenceur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:kinetic_bridge",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Create Connected : carter en laiton + embrayage + arbres",
+   "facultative": true
+  },
+  {
+   "cle": "cl_tableau_bord",
+   "repere": "Tableau de bord",
+   "icone": "create_connected:dashboard",
+   "x": 15,
+   "y": -9,
+   "apres": [
+    "cl_panneau",
+    "cl_carter_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:dashboard",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Connected : carter en laiton + panneau d'affichage",
+   "facultative": true
+  },
+  {
+   "cle": "cl_chocolat",
+   "repere": "Chocolat",
+   "icone": "create:bar_of_chocolate",
+   "x": 3,
+   "y": 2.5,
+   "apres": [
+    "cl_bruleur",
+    "cb_melangeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:bar_of_chocolate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "mélangeur chauffé : lait + fèves de cacao + sucre donnent du chocolat liquide ; compacté, il devient une tablette",
+   "facultative": true
+  },
+  {
+   "cle": "cl_the",
+   "repere": "Thé du bâtisseur",
+   "icone": "create:builders_tea",
+   "x": 3,
+   "y": 4.5,
+   "apres": [
+    "cl_chocolat",
+    "cb_bec"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:builders_tea",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "mélangeur chauffé : lait + feuilles + eau ; mis en bouteille au bec verseur",
+   "facultative": true
+  },
+  {
+   "cle": "cl_hantise",
+   "repere": "Hantise en masse",
+   "icone": "minecraft:soul_sand",
+   "x": 0,
+   "y": 2.75,
+   "apres": [
+    "p_palier2",
+    "cb_ventilateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:soul_sand",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "ventilateur soufflant à travers un feu des âmes ou un feu de camp des âmes ; le sable hanté devient du sable des âmes"
+  },
+  {
+   "cle": "cl_cloche",
+   "repere": "La cloche hantée",
+   "icone": "create:haunted_bell",
+   "x": 0,
+   "y": 4.75,
+   "apres": [
+    "cl_hantise",
+    "cl_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:peculiar_bell",
+     1
+    ],
+    [
+     "item",
+     "create:haunted_bell",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "cloche étrange : plaques de laiton + bloc de laiton ; passée à la hantise elle devient la cloche hantée",
+   "facultative": true
+  },
+  {
+   "cle": "cl_entonnoir_laiton",
+   "repere": "Entonnoir en laiton",
+   "icone": "create:brass_funnel",
+   "x": 6,
+   "y": 2.5,
+   "apres": [
+    "cl_tube",
+    "cl_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_funnel",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "lingots de laiton + tube électronique + algue séchée"
+  },
+  {
+   "cle": "cl_tunnel_laiton",
+   "repere": "Tunnel en laiton",
+   "icone": "create:brass_tunnel",
+   "x": 8,
+   "y": 2.5,
+   "apres": [
+    "cl_entonnoir_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:brass_tunnel",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "lingots de laiton + tube électronique + algue séchée"
+  },
+  {
+   "cle": "cl_glissiere_int",
+   "repere": "Glissière intelligente",
+   "icone": "create:smart_chute",
+   "x": 10,
+   "y": 2.5,
+   "apres": [
+    "cl_tunnel_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:smart_chute",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "glissière + plaque de laiton + tube électronique"
+  },
+  {
+   "cle": "cl_filtre_attributs",
+   "repere": "Filtre d'attributs",
+   "icone": "create:attribute_filter",
+   "x": 12,
+   "y": 2.5,
+   "apres": [
+    "cl_glissiere_int"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:attribute_filter",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "laine + pépites de laiton"
+  },
+  {
+   "cle": "cl_observateur",
+   "repere": "Observateur intelligent",
+   "icone": "create:content_observer",
+   "x": 6,
+   "y": 4.5,
+   "apres": [
+    "cl_entonnoir_laiton",
+    "cl_carter_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:content_observer",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en laiton + tube électronique + observateur"
+  },
+  {
+   "cle": "cl_seuil",
+   "repere": "Interrupteur à seuil",
+   "icone": "create:stockpile_switch",
+   "x": 8,
+   "y": 4.5,
+   "apres": [
+    "cl_observateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:stockpile_switch",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en laiton + tube électronique + comparateur"
+  },
+  {
+   "cle": "cl_port_inventaire",
+   "repere": "Port d'accès d'inventaire",
+   "icone": "create_connected:inventory_access_port",
+   "x": 10,
+   "y": 4.5,
+   "apres": [
+    "cl_seuil"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:inventory_access_port",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Create Connected : carter en laiton + glissière + tube électronique ; se convertit en pont d'inventaire (create_connected:inventory_bridge)",
+   "facultative": true
+  },
+  {
+   "cle": "cl_tuyau_int",
+   "repere": "Tuyau intelligent",
+   "icone": "create:smart_fluid_pipe",
+   "x": 12,
+   "y": 4.5,
+   "apres": [
+    "cl_filtre_attributs",
+    "cb_tuyau"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:smart_fluid_pipe",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "tuyau + plaque de laiton + tube électronique",
+   "facultative": true
+  },
+  {
+   "cle": "cl_glissiere_laiton",
+   "repere": "Glissière en laiton",
+   "icone": "create_connected:brass_chute",
+   "x": 6,
+   "y": 6.5,
+   "apres": [
+    "cl_observateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:brass_chute",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Create Connected : plaques de laiton + lingot de laiton",
+   "facultative": true
+  },
+  {
+   "cle": "cl_catalyseurs",
+   "repere": "Catalyseurs de ventilateur",
+   "icone": "create_connected:empty_fan_catalyst",
+   "x": 8,
+   "y": 6.5,
+   "apres": [
+    "cl_laiton",
+    "cb_ventilateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:empty_fan_catalyst",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Connected : lingots de laiton + barreaux de fer ; rempli ou combiné ensuite (eau au bec verseur : lavage ; lave : cuisson ; netherrack : fumage ; sable des âmes : hantise)",
+   "facultative": true
+  },
+  {
+   "cle": "cl_extrudeur_laiton",
+   "repere": "Extrudeur en laiton",
+   "icone": "create_mechanical_extruder:mechanical_brass_extruder",
+   "x": 10,
+   "y": 6.5,
+   "apres": [
+    "cl_fabricateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_mechanical_extruder:mechanical_brass_extruder",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Mechanical Extruder, fabrication mécanique : carter en laiton, plaques de laiton, poutrelles métalliques, trappe en verre encadré",
+   "facultative": true
+  },
+  {
+   "cle": "cl_pancarte",
+   "repere": "Pancarte",
+   "icone": "create:placard",
+   "x": 12,
+   "y": 6.5,
+   "apres": [
+    "cl_plaque_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:placard",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "cadre + plaque de laiton",
+   "facultative": true
+  },
+  {
+   "cle": "cl_rouleau",
+   "repere": "Le rouleau mécanique",
+   "icone": "create:mechanical_roller",
+   "x": 14.5,
+   "y": 2.5,
+   "apres": [
+    "cl_roues"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_roller",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "carter en andésite + roue de broyage + tube électronique",
+   "facultative": true
+  },
+  {
+   "cle": "cl_poudre_obsidienne",
+   "repere": "Poudre d'obsidienne",
+   "icone": "create:powdered_obsidian",
+   "x": 16.5,
+   "y": 2.5,
+   "apres": [
+    "cl_roues"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:powdered_obsidian",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "obsidienne entre les roues de broyage"
+  },
+  {
+   "cle": "cl_plaque_robuste",
+   "repere": "Plaque robuste",
+   "icone": "create:sturdy_sheet",
+   "x": 16.5,
+   "y": 4.5,
+   "apres": [
+    "cl_poudre_obsidienne",
+    "cb_bec"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:sturdy_sheet",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "assemblage séquencé sur de la poudre d'obsidienne : remplissage de lave au bec verseur, puis presse"
+  },
+  {
+   "cle": "cl_farine_braise",
+   "repere": "Farine de braise",
+   "icone": "create:cinder_flour",
+   "x": 18.5,
+   "y": 2.5,
+   "apres": [
+    "cl_roues"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:cinder_flour",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "netherrack entre les roues de broyage"
+  },
+  {
+   "cle": "cl_gateau_blaze",
+   "repere": "Gâteau de blaze",
+   "icone": "create:blaze_cake",
+   "x": 18.5,
+   "y": 4.5,
+   "apres": [
+    "cl_farine_braise",
+    "cb_bec"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:blaze_cake",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "base (create:blaze_cake_base) : œuf + sucre + farine de braise compactés ; remplie de lave au bec verseur"
+  },
+  {
+   "cle": "cl_meule_xp",
+   "repere": "La meule à aiguiser mécanique",
+   "icone": "create_enchantment_industry:mechanical_grindstone",
+   "x": 23,
+   "y": 0,
+   "apres": [
+    "cl_pepite_xp"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_enchantment_industry:mechanical_grindstone",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Enchantment Industry : alliage d'andésite + arbre ; broie pépites (3) et blocs d'expérience (27) en expérience liquide"
+  },
+  {
+   "cle": "cl_imprimante",
+   "repere": "L'imprimante",
+   "icone": "create_enchantment_industry:printer",
+   "x": 25,
+   "y": 0,
+   "apres": [
+    "cl_meule_xp",
+    "cl_plaque_laiton",
+    "cb_bec"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_enchantment_industry:printer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Create Enchantment Industry : bec verseur + plaques de laiton + bloc de fer"
+  },
+  {
+   "cle": "cl_modele_ench",
+   "repere": "Modèle d'enchantement",
+   "icone": "create_enchantment_industry:enchanting_template",
+   "x": 23,
+   "y": 2,
+   "apres": [
+    "cl_meule_xp"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:experience_block",
+     1
+    ],
+    [
+     "item",
+     "create_enchantment_industry:enchanting_template",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bloc d'expérience (9 pépites) passé sous la presse",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": -3,
+   "y": 0
+  }
+ ]
+}

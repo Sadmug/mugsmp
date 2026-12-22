@@ -1,0 +1,407 @@
+{
+	id: "0CECEA2272DEF3A2"
+	filename: "bienvenue"
+	group: "7702BE8F47B9F39C"
+	order_index: 0
+	icon: {
+		id: "minecraft:oak_sign"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4EB8C8752DE33156"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "ftbquests:book"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3357C23DF42C340D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "433AD77D27216909"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "068B67C9648B1DC5"
+			x: -2.0d
+			y: -2.5d
+			icon: {
+				id: "minecraft:crafting_table"
+				count: 1
+			}
+			dependencies: [
+				"4EB8C8752DE33156"
+			]
+			tasks: [
+				{
+					id: "7FA01EEA6ABDF82B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7FE097ED42473C6A"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "39094E92009ABF91"
+			x: -4.0d
+			y: -2.5d
+			icon: {
+				id: "minecraft:spyglass"
+				count: 1
+			}
+			dependencies: [
+				"068B67C9648B1DC5"
+			]
+			tasks: [
+				{
+					id: "45F1872FF7BC0B75"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "030BF7D7CAA61DEF"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "6EFC65BB2121AA99"
+			x: 0.0d
+			y: -2.5d
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			dependencies: [
+				"4EB8C8752DE33156"
+			]
+			tasks: [
+				{
+					id: "12919EE4BADBA697"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "335FC91A2CD76DE6"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "73108F291CDF9CC1"
+			x: 2.0d
+			y: -2.5d
+			icon: {
+				id: "minecraft:iron_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"4EB8C8752DE33156"
+			]
+			tasks: [
+				{
+					id: "3B6A7EA4763CD5B1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6663FD86F0D09F8E"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "66261A2DA031581A"
+			x: 4.0d
+			y: -2.5d
+			icon: {
+				id: "minecraft:chest"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"73108F291CDF9CC1"
+			]
+			tasks: [
+				{
+					id: "719B247C3880D602"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "77849C84A66B904F"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "1BDCAE5DECE10D28"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:ender_eye"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"4EB8C8752DE33156"
+			]
+			tasks: [
+				{
+					id: "3600177EBB0B6363"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4D18E9D45BBEE7AB"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "4487C2BD40F08A47"
+			x: 5.5d
+			y: -1.0d
+			icon: {
+				id: "minecraft:white_banner"
+				count: 1
+			}
+			dependencies: [
+				"1BDCAE5DECE10D28"
+			]
+			tasks: [
+				{
+					id: "7DD67BF1BA75CFFA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "246ECC66C331E909"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "65B2FA1A8B752DAB"
+			x: 7.5d
+			y: -1.0d
+			icon: {
+				id: "minecraft:oak_fence"
+				count: 1
+			}
+			dependencies: [
+				"4487C2BD40F08A47"
+			]
+			tasks: [
+				{
+					id: "07F06A42D6EE42B1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6716675063694C61"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "1E1F81E415E3AB2A"
+			x: 5.5d
+			y: 0.5d
+			icon: {
+				id: "waystones:waystone"
+				count: 1
+			}
+			dependencies: [
+				"1BDCAE5DECE10D28"
+			]
+			tasks: [
+				{
+					id: "104A82A14065A41A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1C8399CC0328FBF8"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0524286E97D658E6"
+			x: 7.5d
+			y: 0.5d
+			icon: {
+				id: "gravestone:gravestone"
+				count: 1
+			}
+			dependencies: [
+				"1E1F81E415E3AB2A"
+			]
+			tasks: [
+				{
+					id: "475C201F517D04D6"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "27586F628AF3E919"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "68F61171DE64F2DD"
+			x: 5.5d
+			y: 2.0d
+			icon: {
+				id: "minecraft:note_block"
+				count: 1
+			}
+			dependencies: [
+				"1BDCAE5DECE10D28"
+			]
+			tasks: [
+				{
+					id: "6DD759F2028066BB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "568CAD418A1346CE"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "35C58D91C0EE4FCC"
+			x: 0.0d
+			y: 2.5d
+			icon: {
+				id: "minecraft:oak_sign"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"4EB8C8752DE33156"
+			]
+			tasks: [
+				{
+					id: "1F0FFC778191816B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5CEAB958D6B12CD1"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "5B48471D755732FC"
+			x: -2.0d
+			y: 4.5d
+			icon: {
+				id: "naturescompass:naturescompass"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"35C58D91C0EE4FCC"
+			]
+			tasks: [
+				{
+					id: "6D2124977EA4CE1D"
+					type: "item"
+					item: {
+						id: "naturescompass:naturescompass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6254D19E913D4975"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "00AE69814C3ABF1A"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "explorerscompass:explorerscompass"
+				count: 1
+			}
+			dependencies: [
+				"35C58D91C0EE4FCC"
+			]
+			tasks: [
+				{
+					id: "4027B6B50CB8ADA3"
+					type: "item"
+					item: {
+						id: "explorerscompass:explorerscompass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "166D2D702D790F5E"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+	]
+	quest_links: [ ]
+	images: [ ]
+	autofocus_id: "4EB8C8752DE33156"
+}

@@ -63,10 +63,122 @@ const MUGSMP_DIMENSIONS = {
 // filtre de recette KubeJS, par exemple { output: 'minecraft:diamond_pickaxe' }
 // ou { id: 'create:crafting/kinetics/steam_engine' }.
 const MUGSMP_RECETTES = {
-  2: [],
-  3: [],
-  4: []
+  2: [
+    // The Factory Must Grow : acier
+    { output: 'tfmg:coke_oven' },
+    { output: 'tfmg:blast_furnace_output' },
+    { output: 'tfmg:blast_stove' },
+    // Crafts & Additions : électricité
+    { output: 'createaddition:alternator' },
+    { output: 'createaddition:electric_motor' },
+    { output: 'createaddition:tesla_coil' },
+    { output: 'createaddition:modular_accumulator' },
+    // Iron's Spells : amélioration des sorts
+    { output: 'irons_spellbooks:arcane_anvil' },
+    // Malum : runes
+    { output: 'malum:runic_workbench' },
+    { id: 'malum:spirit_infusion/runic_workbench' },
+    // Occultism : craies dorée et violette
+    { output: 'occultism:chalk_yellow_impure' },
+    { output: 'occultism:chalk_gold' },
+    { output: 'occultism:chalk_purple_impure' },
+    { output: 'occultism:chalk_purple' },
+    { id: 'occultism:spirit_fire/chalk_gold' },
+    { id: 'occultism:spirit_fire/chalk_purple' },
+    // Apotheosis : reforge et taille des gemmes
+    { output: 'apotheosis:reforging_table' },
+    { output: 'apotheosis:gem_cutting_table' }
+  ],
+  3: [
+    // Diesel Generators
+    { output: 'createdieselgenerators:diesel_engine' },
+    { output: 'createdieselgenerators:large_diesel_engine' },
+    { output: 'createdieselgenerators:huge_diesel_engine' },
+    { output: 'createdieselgenerators:distillation_controller' },
+    { output: 'createdieselgenerators:pumpjack_crank' },
+    // Create: New Age
+    { output: 'create_new_age:generator_coil' },
+    { output: 'create_new_age:basic_energiser' },
+    { output: 'create_new_age:advanced_energiser' },
+    { output: 'create_new_age:reinforced_energiser' },
+    { output: 'create_new_age:basic_motor' },
+    { output: 'create_new_age:advanced_motor' },
+    { output: 'create_new_age:reinforced_motor' },
+    { output: 'create_new_age:reactor_casing' },
+    { output: 'create_new_age:stirling_engine' },
+    // Big Cannons
+    { output: 'createbigcannons:cannon_mount' },
+    { output: 'createbigcannons:fixed_cannon_mount' },
+    { output: 'createbigcannons:cannon_carriage' },
+    { output: 'createbigcannons:cannon_builder' },
+    { output: 'createbigcannons:cannon_drill' },
+    { output: 'createbigcannons:casting_sand' },
+    // Ore Excavation
+    { output: 'createoreexcavation:drilling_machine' },
+    { output: 'createoreexcavation:extractor' },
+    { output: 'createoreexcavation:sample_drill' },
+    // Psi : CAD supérieurs
+    { output: 'psi:cad_assembly_ebony_psimetal' },
+    { output: 'psi:cad_assembly_ivory_psimetal' },
+    { output: 'psi:ebony_psimetal' },
+    { output: 'psi:ivory_psimetal' },
+    // Occultism : craies rouge, arc-en-ciel et du vide
+    { output: 'occultism:chalk_red_impure' },
+    { output: 'occultism:chalk_red' },
+    { output: 'occultism:chalk_rainbow' },
+    { output: 'occultism:chalk_void' },
+    { id: 'occultism:ritual/misc_chalk_rainbow' },
+    { id: 'occultism:ritual/misc_chalk_void' },
+    { id: 'occultism:spirit_fire/chalk_red' },
+    // Malum : métaux du vide
+    { output: 'malum:malignant_lead' },
+    { output: 'malum:malignant_pewter_ingot' },
+    { id: 'malum:spirit_infusion/malignant_pewter_ingot' },
+    { id: 'malum:void_favor/malignant_lead' },
+    // Apotheosis : augmentation
+    { output: 'apotheosis:augmenting_table' },
+    { output: 'apotheosis:sigil_of_enhancement' },
+    // Modular Golems : grand golem de métal
+    // (le corps seulement : le gabarit sert à tous les golems et aux établis)
+    { output: 'modulargolems:metal_golem_body' }
+  ],
+  4: [
+    // Create Aeronautics : tout ce qui fait décoller. L'assembleur physique et
+    // les véhicules terrestres restent libres.
+    { output: 'aeronautics:propeller_bearing' },
+    { output: 'aeronautics:gyroscopic_propeller_bearing' },
+    { output: 'aeronautics:smart_propeller' },
+    { output: 'aeronautics:andesite_propeller' },
+    { output: 'aeronautics:wooden_propeller' },
+    { output: 'aeronautics:adjustable_burner' },
+    { output: 'aeronautics:steam_vent' },
+    { output: 'aeronautics:levitite_blend' },
+    { id: 'aeronautics:mixing/levitite_blend' },
+    // Tout ce qui se fabrique avec une élytre (Create Jetpack, ailes d'Icarus)
+    { input: 'minecraft:elytra' },
+    // L'élytre de Silent Gear se fabrique sans élytre : son plan est verrouillé
+    { output: 'silentgear:elytra_blueprint' },
+    { output: 'silentgear:elytra_template' },
+    // Silent's Gems : téléporteurs (gemmes, redstone, ancre et lieur). Avant ce
+    // palier, trains et bateaux restent le moyen de voyager.
+    { output: /^silentgems:(.+_)?teleporter(_anchor|_linker)?$/ }
+  ]
 }
+
+// Les lunes spéciales d'Enhanced Celestials (lune de sang, des moissons, bleue)
+// n'apparaissent qu'à partir de ce palier.
+const MUGSMP_LUNES_PALIER = 2
+
+// Butin retiré des coffres tant que le palier n'est pas ouvert. Le Nether est
+// fermé au palier 1, mais des coffres de surface contiennent du netherite.
+const MUGSMP_BUTIN = {
+  2: ['minecraft:netherite_scrap', 'minecraft:netherite_ingot', 'minecraft:ancient_debris', 'minecraft:blaze_rod']
+}
+
+// Aucune élytre ne se porte avant ce palier, celles des mods comprises (tout
+// objet de torse dont l'identifiant contient « elytra »). On en trouve dès
+// l'End (palier 3) : elles restent des trophées jusque-là.
+const MUGSMP_ELYTRE_PALIER = 4
 
 function mugsmpNom(id) {
   return MUGSMP_SUIVIS[id].nom
@@ -150,6 +262,17 @@ ServerEvents.recipes(event => {
   })
 })
 
+// Butin : les objets d'un palier fermé sont retirés des coffres.
+LootJS.modifiers(event => {
+  let palier = mugsmpEtat().palier
+  Object.keys(MUGSMP_BUTIN).forEach(cle => {
+    if (palier < Number(cle)) {
+      let coffres = event.addTableModifier(/.*:chests\/.*/)
+      MUGSMP_BUTIN[cle].forEach(objet => coffres.removeLoot(objet))
+    }
+  })
+})
+
 // Boss : à la première victoire, on note le boss et son œil tombe sur place.
 // L'œil au sol ne disparaît pas avec le temps et ne craint ni le feu, ni la
 // lave, ni les explosions.
@@ -186,9 +309,82 @@ EntityEvents.spawned(event => {
 
 // Dimensions : un joueur qui entre dans une dimension fermée est renvoyé au
 // point d'apparition du monde. Les joueurs en mode créatif ne sont pas concernés.
+// Livre de quêtes : la quête « Palier N » de chaque palier ouvert est validée
+// par le serveur, à l'ouverture pour les joueurs connectés et à la connexion
+// pour les autres. Identifiants donnés par tools/build_quests.py.
+const MUGSMP_QUETES = {
+  2: '27F0BF55EDA5B218',
+  3: '45C594487A04A220',
+  4: '1EDE0DFD03C10132'
+}
+
+function mugsmpQuetes(serveur, cible) {
+  let palier = mugsmpEtat().palier
+  Object.keys(MUGSMP_QUETES).forEach(cle => {
+    if (palier >= Number(cle)) {
+      serveur.runCommandSilent('ftbquests change_progress ' + cible + ' complete ' + MUGSMP_QUETES[cle])
+    }
+  })
+}
+
+PlayerEvents.loggedIn(event => {
+  mugsmpQuetes(event.server, event.player.username)
+})
+
+// Blazes : sans blaze, pas de brûleur ni de laiton. Des structures de surface
+// en font apparaître (Fonderie de When Dungeons Arise, sanctuaires de combat de
+// Dungeons and Taverns), donc aucun blaze n'apparaît avant ce palier.
+const MUGSMP_BLAZES_PALIER = 2
+
+EntityEvents.spawned(event => {
+  if (String(event.entity.type) !== 'minecraft:blaze') return
+  if (mugsmpEtat().palier >= MUGSMP_BLAZES_PALIER) return
+  event.cancel()
+})
+
+// Lunes : tant que le palier n'est pas ouvert, toute lune spéciale est
+// remplacée par une lune normale, vérifié toutes les cinq secondes la nuit.
+ServerEvents.tick(event => {
+  let serveur = event.server
+  if (serveur.tickCount % 100 !== 0) return
+  if (mugsmpEtat().palier >= MUGSMP_LUNES_PALIER) return
+  let heure = serveur.overworld().dayTime % 24000
+  if (heure < 12000) return
+  serveur.runCommandSilent('execute in minecraft:overworld run enhancedcelestials setLunarEvent enhancedcelestials:default')
+})
+
+// Élytre : retirée du torse et rendue dans l'inventaire tant que le palier
+// n'est pas ouvert.
+function mugsmpElytre(joueur) {
+  if (joueur.isCreative() || joueur.isSpectator()) return
+  let torse = joueur.getChestArmorItem()
+  if (!torse || String(torse.id).indexOf('elytra') < 0) return
+  if (mugsmpEtat().palier >= MUGSMP_ELYTRE_PALIER) return
+  let copie = torse.copy()
+  joueur.setChestArmorItem('minecraft:air')
+  joueur.give(copie)
+  joueur.tell('[MugSMP] L\'élytre ne se porte qu\'à partir du palier ' + MUGSMP_ELYTRE_PALIER + '.')
+}
+
+// Potion de vol (Apothic Attributes) : elle se brasse dès l'End. Son effet est
+// retiré tant que le palier de l'élytre n'est pas ouvert.
+function mugsmpPotionVol(serveur, joueur) {
+  if (joueur.isCreative() || joueur.isSpectator()) return
+  if (mugsmpEtat().palier >= MUGSMP_ELYTRE_PALIER) return
+  serveur.runCommandSilent('effect clear ' + joueur.username + ' apothic_attributes:flying')
+}
+
+// Élytre de Silent Gear : elle ne se porte plus dans l'emplacement d'accessoire
+// « dos », qui échapperait au contrôle du torse.
+ServerEvents.tags('item', event => {
+  event.remove('curios:back', 'silentgear:elytra')
+})
+
 PlayerEvents.tick(event => {
   let joueur = event.player
   if (event.server.tickCount % 40 !== 0) return
+  mugsmpElytre(joueur)
+  mugsmpPotionVol(event.server, joueur)
   let dimension = String(joueur.level.dimension)
   let requis = 0
   Object.keys(MUGSMP_DIMENSIONS).forEach(cle => {
@@ -232,6 +428,7 @@ ServerEvents.commandRegistry(event => {
     let serveur = contexte.source.server
     serveur.tell('[MugSMP] Le palier ' + suivant + ' est ouvert pour tout le serveur !')
     serveur.runCommandSilent('title @a title {"text":"Palier ' + suivant + '","color":"gold"}')
+    mugsmpQuetes(serveur, '@a')
     serveur.runCommandSilent('reload')
     return 1
   }

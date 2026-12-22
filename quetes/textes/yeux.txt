@@ -1,0 +1,104 @@
+# Textes du chapitre « yeux » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:yeux]
+titre: La chasse aux yeux
+sous-titre:
+
+
+[y_debut]
+# tâche : case à cocher
+titre: Seize yeux, douze suffisent
+sous-titre:
+
+
+[y_guardian]
+# tâche : vaincre minecraft:elder_guardian x1
+# après : y_debut
+titre: L'Elder Guardian
+sous-titre:
+
+
+[y_invoker]
+# tâche : vaincre illagerinvasion:invoker x1
+# après : y_debut
+titre: L'Invoker
+sous-titre:
+
+
+[y_lich]
+# tâche : vaincre bosses_of_mass_destruction:lich x1
+# après : y_debut
+titre: Le Night Lich
+sous-titre:
+
+
+[y_blossom]
+# tâche : vaincre bosses_of_mass_destruction:void_blossom x1
+# après : y_debut
+titre: Le Void Blossom
+sous-titre:
+
+
+[y_king]
+# tâche : vaincre irons_spellbooks:dead_king x1
+# après : y_debut
+titre: The Dead King
+sous-titre:
+
+
+[y_leviathan]
+# tâche : vaincre cataclysm:the_leviathan x1
+# après : y_debut
+titre: Le Léviathan
+sous-titre:
+
+
+[y_remnant]
+# tâche : vaincre cataclysm:ancient_remnant x1
+# après : y_debut
+titre: L'Ancient Remnant
+sous-titre:
+
+
+[y_harbinger]
+# tâche : vaincre cataclysm:the_harbinger x1
+# après : y_debut
+titre: Le Harbinger
+sous-titre:
+
+
+[y_wither]
+# tâche : vaincre minecraft:wither x1
+# après : p_nether
+titre: Le Wither
+sous-titre:
+
+
+[y_gauntlet]
+# tâche : vaincre bosses_of_mass_destruction:gauntlet x1
+# après : p_nether
+titre: Le Nether Gauntlet
+sous-titre:
+
+
+[y_hydra]
+# tâche : vaincre twilightforest:hydra x1
+# après : p_twilight
+titre: L'Hydre
+sous-titre:
+
+
+[y_forgotten]
+# tâche : vaincre undergarden:forgotten_guardian x1
+# après : p_undergarden
+titre: Le Forgotten Guardian
+sous-titre:
+

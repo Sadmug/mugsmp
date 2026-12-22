@@ -1,0 +1,467 @@
+# Textes du chapitre « canons » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:canons]
+titre: Artillerie
+sous-titre:
+
+
+[ca_rondins]
+# tâche : obtenir createbigcannons:log_cannon_end x1
+# tâche : obtenir createbigcannons:log_cannon_chamber x2
+# note : Prérequis hors chapitre : Create de base (carter d'andésite, perche d'extension de piston, presse, bassin, mixeur, scie) puis, pour la coulée, un bassin chauffé par un brûleur à blaze (palier 2). Établi : fond = 3 bûches, bouton en bois, poudre à canon ; chambre = 4 bûches autour d'une poudre à canon. Un canon est une ligne de blocs : un fond, puis des chambres et des fûts. Il ne tire que monté sur un affût (palier 3).
+titre: Le canon en rondins
+sous-titre:
+
+
+[ca_fer_forge]
+# tâche : obtenir createbigcannons:wrought_iron_cannon_end x1
+# tâche : obtenir createbigcannons:wrought_iron_cannon_chamber x2
+# après : ca_rondins
+# note : Établi : fond = lingot de fer, 3 plaques de fer, poudre à canon ; chambre = 4 plaques de fer autour d'une poudre à canon. Plus solide que le bois, sans coulée.
+titre: Le canon en fer forgé
+sous-titre:
+
+
+[ca_at_rail]
+# tâche : obtenir cbc_at:wrought_iron_medium_rocket_rail x2
+# tâche : obtenir cbc_at:wrought_iron_medium_rocket_rail_breech x1
+# après : ca_rondins
+# facultative
+# note : Advanced Technologies. Établi : rail = barreaux de fer + 4 lingots de fer ; fond de rail = barreaux de fer + 4 lingots + 4 pépites de fer.
+titre: Le rail à fusées
+sous-titre:
+
+
+[ca_poudre]
+# tâche : obtenir createbigcannons:packed_gunpowder x2
+# après : ca_rondins
+# note : Compactage (presse sur bassin) de 3 poudres à canon.
+titre: La poudre tassée
+sous-titre:
+
+
+[ca_gargousse]
+# tâche : obtenir createbigcannons:powder_charge x2
+# après : ca_poudre
+# note : Établi : poudre tassée + gargousse vide (ficelle, laine, ficelle). C'est la charge propulsive : au moins une par fût traversé, et pas plus que ce que le matériau supporte (la fonte encaisse 2 charges), sinon le canon peut éclater.
+titre: La gargousse
+sous-titre:
+
+
+[ca_boulet]
+# tâche : obtenir createbigcannons:solid_shot x2
+# après : ca_gargousse
+# note : Établi : 4 lingots de fer, 2 pépites de fer, 1 dalle en bois. Ordre de chargement par la bouche : gargousses d'abord, projectile ensuite.
+titre: Le boulet plein
+sous-titre:
+
+
+[ca_mitraille]
+# tâche : obtenir createbigcannons:bag_of_grapeshot x1
+# après : ca_boulet
+# note : Billes de tir (1 lingot + 8 pépites de fer = 2) puis établi : 3 ficelles, laine, billes, laine, dalle en bois.
+titre: Le sac de mitraille
+sous-titre:
+
+
+[ca_pierre]
+# tâche : obtenir createbigcannons:mortar_stone x1
+# après : ca_gargousse
+# facultative
+# note : Établi : 4 pierres + 1 dalle en bois. Projectile le moins cher.
+titre: Le boulet de pierre
+sous-titre:
+
+
+[ca_refouloir]
+# tâche : obtenir createbigcannons:ram_rod x1
+# après : ca_rondins
+# note : Tête de refouloir (planche + perche d'extension de piston) puis établi : tête + 2 bâtons. Outil à main qui pousse les munitions dans le canon.
+titre: Le refouloir
+sous-titre:
+
+
+[ca_tirebourre]
+# tâche : obtenir createbigcannons:worm x1
+# après : ca_refouloir
+# note : Tête (3 barreaux de fer + perche d'extension) puis établi : tête + 2 bâtons. Outil à main qui retire les munitions du canon.
+titre: Le tire-bourre
+sous-titre:
+
+
+[ca_chargeur]
+# tâche : obtenir createbigcannons:cannon_loader x1
+# après : ca_tirebourre
+# note : Établi : poudre à canon, carter d'andésite, perche d'extension de piston. Machine qui charge un canon à la place des outils à main, avec une tête de refouloir ou de tire-bourre au bout de ses perches.
+titre: Le chargeur de canon
+sous-titre:
+
+
+[ca_affut]
+# tâche : obtenir createbigcannons:cannon_mount x1
+# après : ca_fer_forge, p_palier3
+# note : Établi : 2 plaques de fer, 4 arbres, carter d'andésite, 2 poudres à canon. Verrouillé au palier 3. Le canon se pose dessus ; un signal de redstone sur la face au marteau l'assemble, la rotation l'oriente en hauteur et en azimut, un signal sur la face allumée tire.
+titre: L'affût de canon
+sous-titre:
+
+
+[ca_tir]
+# tâche : case à cocher
+# après : ca_affut, ca_boulet
+# note : Charger (gargousses puis projectile), assembler, viser, tirer. Couper le signal d'assemblage ramène le canon à sa position de départ pour le recharger.
+titre: Le premier tir
+sous-titre:
+
+
+[ca_chariot]
+# tâche : obtenir createbigcannons:cannon_carriage x1
+# après : ca_affut
+# note : Paire de roues (4 plaques de fer autour d'une bûche = 2 paires) puis établi : arbre, 4 planches, 2 paires de roues. Affût mobile. Verrouillé au palier 3.
+titre: L'affût roulant
+sous-titre:
+
+
+[ca_affut_fixe]
+# tâche : obtenir createbigcannons:fixed_cannon_mount x1
+# tâche : obtenir createbigcannons:cannon_mount_extension x1
+# après : ca_affut
+# facultative
+# note : Affût fixe (palier 3) : plaque de fer, poudre, carter d'andésite, poudre. Extension d'affût : 2 arbres, 2 poudres, carter d'andésite.
+titre: Affût fixe et extension
+sous-titre:
+
+
+[ca_couvercle]
+# tâche : obtenir createbigcannons:basin_foundry_lid x1
+# après : ca_tir
+# note : Établi : 4 alliages d'andésite. Posé sur un bassin chauffé, il fond les métaux (lingot = 90 mB, bloc = 810 mB, pépite = 10 mB).
+titre: Le couvercle de fonderie
+sous-titre:
+
+
+[ca_fonte]
+# tâche : obtenir tfmg:cast_iron_ingot x16
+# après : ca_couvercle
+# note : Compactage chauffé : lingot de fer + charbon (ou bloc de fer + bloc de charbon = bloc de fonte). Big Cannons et TFMG ont chacun leur lingot de fonte sous le même tag ; la configuration Almost Unified du pack donne la priorité à celui de TFMG, d'où l'objet demandé. À confirmer en jeu.
+titre: La fonte
+sous-titre:
+
+
+[ca_sable]
+# tâche : obtenir createbigcannons:casting_sand x8
+# après : ca_fonte
+# note : Établi : 2 sables, terre, boule d'argile = 1 bloc. Verrouillé au palier 3. On y imprime la forme du canon avec un moule.
+titre: Le sable de coulée
+sous-titre:
+
+
+[ca_moules]
+# tâche : obtenir createbigcannons:medium_cast_mould x1
+# tâche : obtenir createbigcannons:cannon_end_cast_mould x1
+# après : ca_sable
+# note : Scie mécanique sur une bûche, forme au choix : très petit, petit, moyen, grand, très grand, fond de canon, culasse à coin, culasse à vis, pièces de canon automatique. Clic avec le moule sur le sable de coulée pour former un étage du moule.
+titre: Les moules
+sous-titre:
+
+
+[ca_coulee]
+# tâche : obtenir createbigcannons:unbored_cast_iron_cannon_barrel x1
+# après : ca_moules
+# note : Remplir le moule de fonte en fusion par tuyau, puis attendre la solidification (2400 ticks pour la fonte et le bronze, 3600 pour l'acier, davantage pour les grosses pièces). Un comparateur lit le remplissage (15 = terminé). Casser le sable pour récupérer la pièce brute. Le fond de canon sort de coulée déjà fini.
+titre: La coulée
+sous-titre:
+
+
+[ca_foret]
+# tâche : obtenir createbigcannons:cannon_drill x1
+# après : ca_coulee
+# note : Établi : lingot de fer, 2 tuyaux, carter d'andésite, perche d'extension. Verrouillé au palier 3. Il lui faut de la rotation et de l'eau ; la pièce à aléser tourne sur un roulement mécanique (tour) à la même vitesse que le foret.
+titre: Le foret à canon
+sous-titre:
+
+
+[ca_alesage]
+# tâche : obtenir createbigcannons:cast_iron_cannon_barrel x2
+# tâche : obtenir createbigcannons:cast_iron_cannon_chamber x1
+# tâche : obtenir createbigcannons:cast_iron_cannon_end x1
+# après : ca_foret
+# note : Le foret creuse l'âme des pièces brutes : fût et chambre bruts deviennent fût et chambre. L'alésage rend des chutes de métal à refondre.
+titre: L'alésage
+sous-titre:
+
+
+[ca_at_raye]
+# tâche : obtenir cbc_at:cast_iron_rifled_barrel x1
+# tâche : obtenir cbc_at:cast_iron_muzzle_brake x1
+# après : ca_alesage
+# facultative
+# note : Advanced Technologies. Moules à la scie sur une bûche (fût rayé, frein de bouche, silencieux, extracteur de fumée), puis coulée et alésage comme un fût. Existent en fonte, bronze, acier et acier du Nether. Leur effet exact n'a pas été vérifié dans les fichiers.
+titre: Fût rayé et frein de bouche
+sous-titre:
+
+
+[ca_culasse]
+# tâche : obtenir createbigcannons:cast_iron_sliding_breech x1
+# après : ca_alesage
+# note : Moule « culasse à coin », coulée, alésage : on obtient une culasse incomplète, à finir en cliquant dessus avec les objets qu'elle indique. Le coin se fabrique à l'établi : 3 lingots de fonte + 2 roues dentées. Permet de charger par l'arrière. Résistance de culasse : fonte 2, bronze et acier 4, culasse à vis en acier 8.
+titre: La culasse à coin
+sous-titre:
+
+
+[ca_tir_rapide]
+# tâche : obtenir createbigcannons:quickfiring_mechanism x1
+# tâche : obtenir createbigcannons:cast_iron_quickfiring_breech x1
+# après : ca_culasse
+# note : Mécanisme (établi : levier, roue dentée, grande roue dentée) appliqué sur une culasse à coin. La clé la reconvertit en culasse à coin.
+titre: La culasse à tir rapide
+sous-titre:
+
+
+[ca_douille]
+# tâche : obtenir createbigcannons:big_cartridge x1
+# après : ca_tir_rapide
+# note : Feuille de douille (4 plaques de laiton = 4 ; ou 4 plaques d'or ou de cuivre = 1) puis 5 passages à la presse. La culasse à tir rapide tire des douilles au lieu de gargousses ; le remplissage en poudre est une recette spéciale non lisible dans les fichiers.
+titre: La grande douille
+sous-titre:
+
+
+[ca_bronze]
+# tâche : obtenir createbigcannons:bronze_ingot x8
+# après : ca_alesage
+# note : Mixeur chauffé : cuivre + zinc + farine de cendres = 2 lingots, ou 2 laitons + farine de cendres = 2. Se coule comme la fonte ; pièces plus résistantes.
+titre: Le bronze
+sous-titre:
+
+
+[ca_acier]
+# tâche : obtenir tfmg:steel_ingot x8
+# après : ca_bronze
+# note : Recette de Big Cannons : mixeur chauffé, 2 lingots de fer + 1 charbon = 2 lingots. L'acier de TFMG (haut fourneau) porte le même tag ; Almost Unified donne la priorité à l'objet de TFMG. À confirmer en jeu.
+titre: L'acier
+sous-titre:
+
+
+[ca_constructeur]
+# tâche : obtenir createbigcannons:cannon_builder x1
+# après : ca_acier
+# note : Établi : 2 pépites de fer, plaque de fer, carter d'andésite, perche d'extension. Verrouillé au palier 3. Emboîte les couches des canons frettés ; une impulsion de redstone fait saisir ou lâcher la couche.
+titre: Le constructeur de canons
+sous-titre:
+
+
+[ca_couches]
+# tâche : obtenir createbigcannons:built_up_steel_cannon_barrel x1
+# après : ca_constructeur
+# note : Les canons d'acier se font en couches : couler et aléser une couche très petite et une petite, les emboîter au constructeur, puis les chauffer (ventilateur soufflant à travers de la lave, comme le soufflage en masse) pour obtenir le fût fretté. Une couche très petite seule donne le fût d'acier simple.
+titre: Le canon fretté en acier
+sous-titre:
+
+
+[ca_vis]
+# tâche : obtenir createbigcannons:steel_screw_breech x1
+# après : ca_couches
+# note : Moule « culasse à vis », coulée en acier, alésage, puis verrou à vis (établi : arbre + 3 lingots d'acier) sur la culasse incomplète. Culasse la plus résistante (8).
+titre: La culasse à vis
+sous-titre:
+
+
+[ca_nethersteel]
+# tâche : obtenir createbigcannons:nethersteel_ingot x8
+# après : ca_acier
+# facultative
+# note : Mixeur surchauffé : 1 fragment de netherite + 4 lingots d'acier (ou 8 de fonte) = 8 lingots. Meilleur matériau de canon ; mêmes étapes que l'acier, solidification de 6000 ticks.
+titre: L'acier du Nether
+sous-titre:
+
+
+[ca_soudeur]
+# tâche : obtenir createbigcannons:cannon_welder x1
+# après : ca_acier
+# facultative
+# note : Établi : poignée de vanne, plaque de fer, 3 plaques de laiton, brûleur à blaze. Son usage exact (ponder « Using the Cannon Welder ») n'a pas été lu.
+titre: Le soudeur de canon
+sous-titre:
+
+
+[ca_fulmicoton]
+# tâche : obtenir createbigcannons:packed_guncotton x2
+# après : ca_alesage
+# note : Mixeur : papier + poudre à canon + redstone + 200 mB d'eau = fulmicoton ; compactage de 3 = fulmicoton tassé. C'est l'explosif des obus.
+titre: Le fulmicoton
+sous-titre:
+
+
+[ca_obus]
+# tâche : obtenir createbigcannons:he_shell x1
+# après : ca_fulmicoton
+# note : Fabrication mécanique : 5 lingots de fer, 2 fulmicotons tassés, 1 dalle en bois.
+titre: L'obus explosif
+sous-titre:
+
+
+[ca_fusees_obus]
+# tâche : obtenir createbigcannons:timed_fuze x1
+# tâche : obtenir createbigcannons:impact_fuze x1
+# après : ca_obus
+# note : Fusée à temps : lingot de fer, horloge, redstone = 4. Fusée à impact : bouton de pierre + redstone = 4. Fusée de proximité : barreaux de fer, 2 redstone, quartz, lingot de fer = 4. Clic sur l'obus pour la poser, main vide pour la retirer.
+titre: Les fusées d'obus
+sous-titre:
+
+
+[ca_perforant]
+# tâche : obtenir createbigcannons:ap_shot x1
+# tâche : obtenir createbigcannons:ap_shell x1
+# après : ca_fusees_obus
+# note : Boulet perforant (établi) : lingot de fonte, 3 lingots de fer, dalle. Obus perforant (fabrication mécanique) : fonte, 4 fers, fulmicoton tassé, dalle.
+titre: Les projectiles perforants
+sous-titre:
+
+
+[ca_speciaux]
+# tâche : obtenir createbigcannons:shrapnel_shell x1
+# tâche : obtenir createbigcannons:smoke_shell x1
+# après : ca_perforant
+# facultative
+# note : Shrapnel (fabrication mécanique) : 5 fers, billes de tir, poudre, dalle. Fumigène (établi) : 6 plaques de fer, 2 bottes de foin, lingot de fer. Obus à fluide (fabrication mécanique) : 5 fers, 2 tuyaux, dalle. Masque à gaz : 3 cuirs, verre, laine.
+titre: Shrapnel, fumée et fluide
+sous-titre:
+
+
+[ca_traceur]
+# tâche : obtenir createbigcannons:tracer_tip x4
+# après : ca_fusees_obus
+# facultative
+# note : Établi : poudre de glowstone + poudre de blaze = 4. S'applique sur un projectile pour le voir en vol.
+titre: Les traceurs
+sous-titre:
+
+
+[ca_nitro]
+# tâche : obtenir createbigcannons:nitropowder x2
+# après : ca_traceur
+# facultative
+# note : Mixeur : poudre de blaze + crème de magma + 2 poudres à canon = 2 nitro figées (ou fulmicoton + boule de slime + redstone + 150 mB d'eau = 1). Cuire au four puis moudre : 2 nitropoudres. Propulseur des munitions sans douille d'Advanced Technologies.
+titre: La nitropoudre
+sous-titre:
+
+
+[ca_mortier]
+# tâche : obtenir createbigcannons:wrought_iron_drop_mortar_end x1
+# tâche : obtenir createbigcannons:drop_mortar_shell x1
+# après : ca_speciaux
+# facultative
+# note : Fond de mortier : barreaux de fer + fond de canon en fer forgé. Obus de mortier : fulmicoton tassé, 2 plaques de fer, arbre, gargousse.
+titre: Le mortier
+sous-titre:
+
+
+[ca_ac_moules]
+# tâche : obtenir createbigcannons:autocannon_barrel_cast_mould x1
+# tâche : obtenir createbigcannons:autocannon_breech_cast_mould x1
+# tâche : obtenir createbigcannons:autocannon_recoil_spring_cast_mould x1
+# après : ca_foret
+# note : Scie mécanique sur une bûche. Trois pièces à couler : fût, ressort de recul, culasse. Les petites pièces se démoulent seules.
+titre: Les moules de canon automatique
+sous-titre:
+
+
+[ca_ressort]
+# tâche : obtenir createbigcannons:recoil_spring x1
+# après : ca_ac_moules
+# note : Fil à ressort (scie sur une plaque de fer) puis 3 passages à la presse. Sert aussi à la fusée à inertie et à l'outil d'inspection de blindage.
+titre: Le ressort de recul
+sous-titre:
+
+
+[ca_ac]
+# tâche : obtenir createbigcannons:cast_iron_autocannon_breech x1
+# tâche : obtenir createbigcannons:cast_iron_autocannon_recoil_spring x1
+# tâche : obtenir createbigcannons:cast_iron_autocannon_barrel x2
+# après : ca_ressort
+# note : Couler puis aléser culasse, ressort et fûts. La culasse et le ressort sortent incomplets : les finir avec les objets indiqués (l'extracteur de culasse se fait en 3 passages de scie sur un lingot de fonte). Tire en rafale ; plus le signal de tir est fort, plus la cadence est élevée.
+titre: Le canon automatique
+sous-titre:
+
+
+[ca_ac_douille]
+# tâche : obtenir createbigcannons:filled_autocannon_cartridge x4
+# tâche : obtenir createbigcannons:ap_autocannon_round x4
+# après : ca_ac
+# note : Feuille de cartouche (scie : plaque de laiton = 6, fer, cuivre ou or = 3), 6 passages à la presse = cartouche vide, déployeur avec poudre à canon = cartouche remplie. Balle perforante : fonte + fer = 4. Balle antiaérienne : billes, poudre, plaque de fer = 2. Balle et cartouche s'assemblent à l'établi (recette spéciale).
+titre: Les cartouches
+sous-titre:
+
+
+[ca_ac_caisse]
+# tâche : obtenir createbigcannons:autocannon_ammo_container x1
+# après : ca_ac_douille
+# note : Établi : lingot de laiton + 5 plaques de fer. Se remplit dans son menu (emplacement séparé pour les traceurs).
+titre: La caisse de munitions
+sous-titre:
+
+
+[ca_mitrailleuse]
+# tâche : obtenir createbigcannons:machine_gun_round x8
+# après : ca_ac_douille
+# facultative
+# note : Scie sur une feuille de cartouche = 4 étuis vides ; établi : pépite de cuivre, poudre à canon, étui = 1 balle.
+titre: Les balles de mitrailleuse
+sous-titre:
+
+
+[ca_at_lourd]
+# tâche : obtenir cbc_at:cast_iron_heavy_autocannon_breech x1
+# tâche : obtenir cbc_at:cast_iron_heavy_autocannon_recoil_spring x1
+# tâche : obtenir cbc_at:cast_iron_heavy_autocannon_barrel x1
+# après : ca_ac_caisse
+# note : Advanced Technologies. Moules dédiés (fût, culasse, culasse à tir rapide, ressort), coulée et alésage comme le canon automatique.
+titre: Le canon automatique lourd
+sous-titre:
+
+
+[ca_at_munition]
+# tâche : obtenir cbc_at:heavy_autocannon_ammo_box x1
+# tâche : obtenir cbc_at:ha_he_item x2
+# tâche : obtenir cbc_at:heavy_autocannon_empty_cartridge x2
+# après : ca_at_lourd
+# note : Caisse : 3 lingots de laiton + 5 plaques de fer. Douille vide : 2 plaques d'or ou de cuivre = 2. Projectile explosif : fulmicoton tassé + plaque de fer = 2. Existent aussi : perforant, sous-calibré, à charge creuse, à fragmentation, fumigène.
+titre: Les munitions lourdes
+sous-titre:
+
+
+[ca_at_jumele]
+# tâche : obtenir cbc_at:cast_iron_twin_autocannon_breech x1
+# tâche : obtenir cbc_at:cast_iron_twin_autocannon_barrel x1
+# après : ca_at_lourd
+# facultative
+# note : Advanced Technologies. Moules « twin » (côte à côte) ou « vert twin » (superposés) pour fût, culasse et ressort.
+titre: Le canon automatique jumelé
+sous-titre:
+
+
+[ca_at_pod]
+# tâche : obtenir cbc_at:cast_iron_rocket_pod_rail x1
+# tâche : obtenir cbc_at:cast_iron_rocket_pod_breech x1
+# après : ca_ac_caisse
+# facultative
+# note : Advanced Technologies. Moules « rocket pod » et « rocket pod breech » à la scie, coulée en fonte, bronze ou acier, puis alésage.
+titre: Le panier à roquettes
+sous-titre:
+
+
+[ca_at_fusee]
+# tâche : obtenir cbc_at:he_rocket_item x1
+# après : ca_at_pod
+# facultative
+# note : Advanced Technologies. Roquettes explosives, perforantes, antiaériennes, incendiaires, et roquettes moyennes pour le rail en fer forgé. Leur assemblage est une recette spéciale (rocket_assembly) : les ingrédients n'ont PAS pu être lus dans les fichiers, à relever en jeu avant de rédiger.
+titre: Les roquettes
+sous-titre:
+

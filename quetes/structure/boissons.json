@@ -1,0 +1,1664 @@
+{
+ "nom": "boissons",
+ "repere": "Vins et brasserie",
+ "icone": "vinery:red_wine",
+ "groupe": "artisan",
+ "ordre": 20,
+ "quetes": [
+  {
+   "cle": "bo_debut",
+   "repere": "Vins et brasserie",
+   "icone": "brewinandchewin:keg",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_tonneau",
+   "repere": "Tonneau de brassage",
+   "icone": "brewinandchewin:keg",
+   "x": 2,
+   "y": 0,
+   "apres": [
+    "bo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:keg",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "note": "4 lingots de fer + 4 planches + 1 rayon de miel. Un liquide de base + jusqu'à 4 ingrédients, puis on sert avec le bon récipient"
+  },
+  {
+   "cle": "bo_chope",
+   "repere": "Chope",
+   "icone": "brewinandchewin:tankard",
+   "x": 4,
+   "y": 0,
+   "apres": [
+    "bo_tonneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:tankard",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "5 planches + 2 pépites de fer. Récipient des bières et alcools"
+  },
+  {
+   "cle": "bo_biere",
+   "repere": "Bière",
+   "icone": "brewinandchewin:beer",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "bo_chope"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:beer",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "eau + blé + graines de blé + champignon brun"
+  },
+  {
+   "cle": "bo_hydromel",
+   "repere": "Hydromel",
+   "icone": "brewinandchewin:mead",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "bo_biere"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:mead",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "miel + blé + graines de blé + baies sucrées"
+  },
+  {
+   "cle": "bo_vodka",
+   "repere": "Vodka",
+   "icone": "brewinandchewin:vodka",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "bo_hydromel"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:vodka",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "eau + pomme de terre + blé + graines de blé"
+  },
+  {
+   "cle": "bo_sake",
+   "repere": "Vin de riz et lait de poule",
+   "icone": "brewinandchewin:rice_wine",
+   "x": 6,
+   "y": -2,
+   "apres": [
+    "bo_chope"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:rice_wine",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:egg_grog",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "eau + riz + champignon brun ; lait + œuf + chou + sucre"
+  },
+  {
+   "cle": "bo_froid",
+   "repere": "Caisse de glace",
+   "icone": "brewinandchewin:ice_crate",
+   "x": 8,
+   "y": -2,
+   "apres": [
+    "bo_tonneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:ice_crate",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 planches + 1 ficelle + 3 dalles en bois + 1 glace compactée. Certaines recettes exigent un tonneau au froid ou au chaud"
+  },
+  {
+   "cle": "bo_fortes",
+   "repere": "Deuxième fermentation",
+   "icone": "brewinandchewin:strongroot_ale",
+   "x": 12,
+   "y": 0,
+   "apres": [
+    "bo_vodka"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:strongroot_ale",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:bloody_mary",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:saccharine_rum",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "une boisson sert de base à la suivante : bière, vodka, hydromel. La bière brune demande aussi de la viande séchée"
+  },
+  {
+   "cle": "bo_rares",
+   "repere": "Alcools rares",
+   "icone": "brewinandchewin:salty_folly",
+   "x": 12,
+   "y": -2,
+   "apres": [
+    "bo_fortes",
+    "bo_froid"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:salty_folly",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:pale_jane",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:dread_nog",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "bases : vodka, vin de riz, lait de poule. Le dernier demande une fiole de mauvais présage, un œuf de tortue et un œil fermenté, au grand froid"
+  },
+  {
+   "cle": "bo_conserves",
+   "repere": "Fermenter des aliments",
+   "icone": "brewinandchewin:kimchi",
+   "x": 6,
+   "y": 2,
+   "apres": [
+    "bo_tonneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:kimchi",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:jerky",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:kippers",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "sans liquide, tonneau au chaud. Kimchi : chou + légume + algue ; viande séchée : 3 viandes ; harengs : 2 poissons + algue séchée"
+  },
+  {
+   "cle": "bo_fromage_frais",
+   "repere": "Fromage blond frais",
+   "icone": "brewinandchewin:unripe_flaxen_cheese_wheel",
+   "x": 8,
+   "y": 2,
+   "apres": [
+    "bo_conserves"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:unripe_flaxen_cheese_wheel",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lait + champignon brun + graines de citrouille + sucre, tonneau au chaud, servi sur un rayon de miel"
+  },
+  {
+   "cle": "bo_fromage",
+   "repere": "Meule affinée",
+   "icone": "brewinandchewin:flaxen_cheese_wheel",
+   "x": 10,
+   "y": 2,
+   "apres": [
+    "bo_fromage_frais"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:flaxen_cheese_wheel",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:flaxen_cheese_wedge",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "la meule coupée au couteau sur la planche donne les parts"
+  },
+  {
+   "cle": "bo_pizza",
+   "repere": "Pizza et quiche",
+   "icone": "brewinandchewin:pizza",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "bo_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:pizza",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:quiche",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "pizza : part de fromage + 2 garnitures + sauce tomate + 3 blés ; quiche : fond de tarte, lait, œufs, fromage, bacon ou champignons"
+  },
+  {
+   "cle": "bo_confitures",
+   "repere": "Confitures",
+   "icone": "brewinandchewin:sweet_berry_jam",
+   "x": 6,
+   "y": 4,
+   "apres": [
+    "bo_conserves"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:sweet_berry_jam",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:apple_jelly",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:glow_berry_marmalade",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "à la marmite de Farmer's Delight : 3 fruits + sucre, en fiole"
+  },
+  {
+   "cle": "bo_douceurs",
+   "repere": "Fudge et cornichons de mer",
+   "icone": "brewinandchewin:cocoa_fudge",
+   "x": 8,
+   "y": 4,
+   "apres": [
+    "bo_confitures",
+    "bo_froid"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:cocoa_fudge",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:pickled_pickles",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "tonneau au froid. Lait + sucre + 2 cacaos ; miel + 2 cornichons de mer + baies lumineuses"
+  },
+  {
+   "cle": "bo_chauffe",
+   "repere": "Fût chauffant",
+   "icone": "brewinandchewin:heating_cask",
+   "x": 19,
+   "y": 0,
+   "apres": [
+    "p_palier2",
+    "bo_tonneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:heating_cask",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "3 dalles en bois + 2 blocs de charbon + 1 poudre de blaze + 2 planches + 1 bloc de magma"
+  },
+  {
+   "cle": "bo_fromage_rouge",
+   "repere": "Fromage écarlate",
+   "icone": "brewinandchewin:unripe_scarlet_cheese_wheel",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "bo_chauffe",
+    "bo_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:unripe_scarlet_cheese_wheel",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:scarlet_cheese_wheel",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lait + champignon carmin + verrue du Nether + sucre, tonneau très chaud"
+  },
+  {
+   "cle": "bo_fondue",
+   "repere": "Fondue ardente",
+   "icone": "brewinandchewin:fiery_fondue_pot",
+   "x": 23,
+   "y": 0,
+   "apres": [
+    "bo_fromage_rouge"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:fiery_fondue_pot",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "marmite, servie dans un chaudron : sauce tomate, pomme de terre, lait, meule écarlate, jambon, pain"
+  },
+  {
+   "cle": "bo_nether",
+   "repere": "Alcools du Nether",
+   "icone": "brewinandchewin:red_rum",
+   "x": 19,
+   "y": -2,
+   "apres": [
+    "bo_chauffe",
+    "bo_fortes"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:red_rum",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:steel_toe_stout",
+     1
+    ],
+    [
+     "item",
+     "brewinandchewin:withering_dross",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "bases : bloody mary, bière brune, folie salée. Champignon carmin et verrue du Nether"
+  },
+  {
+   "cle": "bo_grenadine",
+   "repere": "Grenadine scintillante",
+   "icone": "brewinandchewin:glittering_grenadine",
+   "x": 21,
+   "y": -2,
+   "apres": [
+    "bo_chauffe",
+    "bo_froid"
+   ],
+   "taches": [
+    [
+     "item",
+     "brewinandchewin:glittering_grenadine",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "eau + baies lumineuses + poudre de pierre lumineuse + poche d'encre luisante, au froid"
+  },
+  {
+   "cle": "bo_vi_raisin",
+   "repere": "Raisins sauvages",
+   "icone": "vinery:red_grape",
+   "x": 0,
+   "y": 3,
+   "apres": [
+    "bo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:red_grape",
+     1
+    ],
+    [
+     "item",
+     "vinery:white_grape",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "bo_vi_pepins",
+   "repere": "Pépins",
+   "icone": "vinery:red_grape_seeds",
+   "x": -2,
+   "y": 5,
+   "apres": [
+    "bo_vi_raisin"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:red_grape_seeds",
+     1
+    ],
+    [
+     "item",
+     "vinery:white_grape_seeds",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "1 raisin donne des pépins"
+  },
+  {
+   "cle": "bo_vi_pied",
+   "repere": "Pied de vigne",
+   "icone": "vinery:grapevine_stem",
+   "x": 0,
+   "y": 5,
+   "apres": [
+    "bo_vi_raisin"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:grapevine_stem",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "2 bûches"
+  },
+  {
+   "cle": "bo_vi_treillis",
+   "repere": "Treillis",
+   "icone": "vinery:oak_lattice",
+   "x": 2,
+   "y": 5,
+   "apres": [
+    "bo_vi_pied"
+   ],
+   "taches": [
+    [
+     "choix",
+     "vinery:{bois}_lattice",
+     4,
+     "Treillis (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "5 bâtons + 1 planche"
+  },
+  {
+   "cle": "bo_vi_climats",
+   "repere": "Cépages par climat",
+   "icone": "vinery:jungle_grape_seeds_red",
+   "x": 4,
+   "y": 5,
+   "apres": [
+    "bo_vi_pied"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:jungle_grape_seeds_red",
+     1
+    ],
+    [
+     "item",
+     "vinery:savanna_grape_seeds_red",
+     1
+    ],
+    [
+     "item",
+     "vinery:taiga_grape_seeds_red",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "chaque raisin (jungle, savane, taïga, rouge ou blanc) donne ses pépins et son propre jus"
+  },
+  {
+   "cle": "bo_vi_cuve",
+   "repere": "Cuve à raisin",
+   "icone": "vinery:grapevine_pot",
+   "x": 0,
+   "y": 7,
+   "apres": [
+    "bo_vi_pied"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:grapevine_pot",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 dalles en bois + 3 planches. On y met 6 raisins d'une même sorte, puis on remplit une bouteille de vin"
+  },
+  {
+   "cle": "bo_vi_bouteille",
+   "repere": "Bouteilles de vin",
+   "icone": "vinery:wine_bottle",
+   "x": 2,
+   "y": 7,
+   "apres": [
+    "bo_vi_cuve"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:wine_bottle",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "2 fioles"
+  },
+  {
+   "cle": "bo_vi_jus",
+   "repere": "Jus de raisin",
+   "icone": "vinery:red_grapejuice",
+   "x": 4,
+   "y": 7,
+   "apres": [
+    "bo_vi_bouteille"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:red_grapejuice",
+     1
+    ],
+    [
+     "item",
+     "vinery:white_grapejuice",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "bo_vi_fut",
+   "repere": "Fût de fermentation",
+   "icone": "vinery:fermentation_barrel",
+   "x": 0,
+   "y": 9,
+   "apres": [
+    "bo_vi_jus"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:fermentation_barrel",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "1 tonneau + 2 bâtons. Du jus, un ingrédient et souvent une bouteille vide"
+  },
+  {
+   "cle": "bo_vi_rouge",
+   "repere": "Premier vin rouge",
+   "icone": "vinery:red_wine",
+   "x": 2,
+   "y": 9,
+   "apres": [
+    "bo_vi_fut"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:red_wine",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "jus de raisin rouge + sucre + bouteille"
+  },
+  {
+   "cle": "bo_vi_rouges",
+   "repere": "Vins rouges",
+   "icone": "vinery:noir_wine",
+   "x": 4,
+   "y": 9,
+   "apres": [
+    "bo_vi_rouge"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:noir_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:cherry_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:strad_wine",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "jus rouge + baies sucrées ; + cerise ; + cacao et sucre"
+  },
+  {
+   "cle": "bo_vi_noir",
+   "repere": "Bouteille Mojang Noir",
+   "icone": "vinery:bottle_mojang_noir",
+   "x": 6,
+   "y": 9,
+   "apres": [
+    "bo_vi_rouges"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:bottle_mojang_noir",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "jus rouge + bouteille de miel + cerise + vin rouge"
+  },
+  {
+   "cle": "bo_vi_blancs",
+   "repere": "Vins blancs",
+   "icone": "vinery:glowing_wine",
+   "x": 2,
+   "y": 11,
+   "apres": [
+    "bo_vi_fut"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:glowing_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:solaris_wine",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "jus blanc + baies lumineuses ; jus blanc + bouteille de miel + baies sucrées"
+  },
+  {
+   "cle": "bo_vi_jungle",
+   "repere": "Vins de jungle",
+   "icone": "vinery:chenet_wine",
+   "x": 4,
+   "y": 11,
+   "apres": [
+    "bo_vi_blancs",
+    "bo_vi_climats"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:chenet_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:magnetic_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:stal_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:clark_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:villagers_fright",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rouge de jungle : œil d'araignée + miel ; lingot de fer ; cacao + sucre. Blanc de jungle : sucre ; flèche"
+  },
+  {
+   "cle": "bo_vi_savane",
+   "repere": "Vins de savane",
+   "icone": "vinery:lilitu_wine",
+   "x": 6,
+   "y": 11,
+   "apres": [
+    "bo_vi_jungle"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:lilitu_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:jo_special_mixture",
+     1
+    ],
+    [
+     "item",
+     "vinery:creepers_crush",
+     1
+    ],
+    [
+     "item",
+     "vinery:kelp_cider",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rouge de savane : miel + cerise ; œil fermenté. Blanc de savane : poudre à canon ; algue"
+  },
+  {
+   "cle": "bo_vi_taiga",
+   "repere": "Vins de taïga",
+   "icone": "vinery:bolvar_wine",
+   "x": 8,
+   "y": 11,
+   "apres": [
+    "bo_vi_savane"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:bolvar_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:eiswein",
+     1
+    ],
+    [
+     "item",
+     "vinery:aegis_wine",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rouge de taïga : miel + cerise. Blanc de taïga : boule de neige ; sucre + algue + lingot de fer"
+  },
+  {
+   "cle": "bo_vi_pressoir",
+   "repere": "Pressoir à pommes",
+   "icone": "vinery:apple_press",
+   "x": -2,
+   "y": 9,
+   "apres": [
+    "bo_vi_bouteille"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:apple_press",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 trappe en fer + 4 bâtons + 1 tonneau. Pomme en purée, puis purée en jus avec une bouteille"
+  },
+  {
+   "cle": "bo_vi_cidre",
+   "repere": "Jus, cidre et vin de pomme",
+   "icone": "vinery:apple_juice",
+   "x": -2,
+   "y": 11,
+   "apres": [
+    "bo_vi_pressoir",
+    "bo_vi_fut"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:apple_juice",
+     1
+    ],
+    [
+     "item",
+     "vinery:apple_cider",
+     1
+    ],
+    [
+     "item",
+     "vinery:apple_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:mead",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "fût : jus de pomme + sucre ; + jus de pomme ; + bouteille de miel et sucre"
+  },
+  {
+   "cle": "bo_vi_jellie",
+   "repere": "Vin Jellie",
+   "icone": "vinery:jellie_wine",
+   "x": 2,
+   "y": 13,
+   "apres": [
+    "bo_vi_cidre",
+    "bo_vi_jungle",
+    "bo_vi_taiga"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:jellie_wine",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "jus blanc + vin de pomme + vin Chenet + vin Bolvar"
+  },
+  {
+   "cle": "bo_vi_cave",
+   "repere": "La cave",
+   "icone": "vinery:oak_wine_rack_big",
+   "x": 4,
+   "y": 13,
+   "apres": [
+    "bo_vi_rouge"
+   ],
+   "taches": [
+    [
+     "choix",
+     "vinery:{bois}_wine_rack_big",
+     1,
+     "Grand casier à vin (bois au choix)"
+    ],
+    [
+     "item",
+     "vinery:wine_box",
+     1
+    ],
+    [
+     "item",
+     "vinery:storage_pot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "grand casier : 4 planches + 5 dalles de chêne ; coffret : 5 dalles en bois + 1 vitre ; pot : 3 dalles de sapin"
+  },
+  {
+   "cle": "bo_vi_tenue",
+   "repere": "Tenue de vigneron",
+   "icone": "vinery:straw_hat",
+   "x": 6,
+   "y": 13,
+   "apres": [
+    "bo_vi_cave"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:straw_hat",
+     1
+    ],
+    [
+     "item",
+     "vinery:winemaker_apron",
+     1
+    ],
+    [
+     "item",
+     "vinery:winemaker_leggings",
+     1
+    ],
+    [
+     "item",
+     "vinery:winemaker_boots",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "chapeau : 4 blés + laine rouge ; tablier : 8 laines rouges. Tenue complète : la poudre d'os n'est plus consommée"
+  },
+  {
+   "cle": "bo_vi_cristel",
+   "repere": "Vins du Nether",
+   "icone": "vinery:cristel_wine",
+   "x": 23,
+   "y": -2,
+   "apres": [
+    "p_palier2",
+    "bo_vi_fut"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:cristel_wine",
+     1
+    ],
+    [
+     "item",
+     "vinery:mellohi_wine",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "jus rouge + sucre + plume + bâton de blaze ; jus blanc + sucre + poudre de pierre lumineuse"
+  },
+  {
+   "cle": "bo_vi_chorus",
+   "repere": "Vin de chorus",
+   "icone": "vinery:chorus_wine",
+   "x": 28,
+   "y": 0,
+   "apres": [
+    "p_palier3",
+    "bo_vi_taiga"
+   ],
+   "taches": [
+    [
+     "item",
+     "vinery:chorus_wine",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "jus rouge de taïga + fruit de chorus"
+  },
+  {
+   "cle": "bo_me_sel",
+   "repere": "Sel alpin",
+   "icone": "meadow:alpine_salt",
+   "x": -2,
+   "y": 0,
+   "apres": [
+    "bo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:alpine_salt",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "minerai de sel alpin passé au four"
+  },
+  {
+   "cle": "bo_me_seau",
+   "repere": "Seau en bois",
+   "icone": "meadow:wooden_bucket",
+   "x": -4,
+   "y": 0,
+   "apres": [
+    "bo_me_sel"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:wooden_bucket",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "2 planches + 1 dalle en bois"
+  },
+  {
+   "cle": "bo_me_lait",
+   "repere": "Lait au seau en bois",
+   "icone": "meadow:wooden_milk_bucket",
+   "x": -6,
+   "y": 0,
+   "apres": [
+    "bo_me_seau"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:wooden_milk_bucket",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "bo_me_marmite",
+   "repere": "Chaudron de cuisine",
+   "icone": "meadow:cookpot",
+   "x": -8,
+   "y": 0,
+   "apres": [
+    "bo_me_lait"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:cookpot",
+     1
+    ],
+    [
+     "item",
+     "meadow:cooking_frame",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "3 lingots de cuivre + 5 lingots de fer ; support : 6 bâtons + 2 lingots de fer + 1 feu de camp"
+  },
+  {
+   "cle": "bo_me_presure",
+   "repere": "Présure",
+   "icone": "meadow:rennet",
+   "x": -10,
+   "y": 0,
+   "apres": [
+    "bo_me_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:rennet",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "cuisson : œuf + sel, avec de l'eau, servie en fiole"
+  },
+  {
+   "cle": "bo_me_moule",
+   "repere": "Moule à fromage",
+   "icone": "meadow:cheese_form",
+   "x": -12,
+   "y": 0,
+   "apres": [
+    "bo_me_presure"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:cheese_form",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "5 dalles en bois + 2 bâtons"
+  },
+  {
+   "cle": "bo_me_fromage",
+   "repere": "Meule de fromage",
+   "icone": "meadow:cheese_wheel",
+   "x": -14,
+   "y": 0,
+   "apres": [
+    "bo_me_moule"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:cheese_wheel",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "moule : un seau de lait + de la présure"
+  },
+  {
+   "cle": "bo_me_laits",
+   "repere": "Chèvre, brebis, bufflonne",
+   "icone": "meadow:goat_cheese_wheel",
+   "x": -14,
+   "y": -2,
+   "apres": [
+    "bo_me_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:goat_cheese_wheel",
+     1
+    ],
+    [
+     "item",
+     "meadow:sheep_cheese_wheel",
+     1
+    ],
+    [
+     "item",
+     "meadow:buffalo_cheese_wheel",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "moule : seau en bois de lait de chèvre, de brebis ou de bufflonne + présure"
+  },
+  {
+   "cle": "bo_me_speciaux",
+   "repere": "Fromages de céréales et d'améthyste",
+   "icone": "meadow:grain_cheese_wheel",
+   "x": -14,
+   "y": 2,
+   "apres": [
+    "bo_me_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:grain_cheese_wheel",
+     1
+    ],
+    [
+     "item",
+     "meadow:amethyst_cheese_wheel",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lait de céréales : 3 blés cuits à l'eau dans un seau en bois ; lait d'améthyste : amas d'améthyste + sel + lait"
+  },
+  {
+   "cle": "bo_me_affinage",
+   "repere": "Étagère à fromages",
+   "icone": "meadow:pine_cheese_rack",
+   "x": -12,
+   "y": 2,
+   "apres": [
+    "bo_me_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:pine_cheese_rack",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 planches de pin + 3 dalles de pin"
+  },
+  {
+   "cle": "bo_me_fondue",
+   "repere": "Caquelon à fondue",
+   "icone": "meadow:fondue_pot",
+   "x": -10,
+   "y": 2,
+   "apres": [
+    "bo_me_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:fondue_pot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "2 bâtons + 5 lingots de fer"
+  },
+  {
+   "cle": "bo_me_plats",
+   "repere": "Cuisine d'alpage",
+   "icone": "meadow:cheese_sandwich",
+   "x": -8,
+   "y": 2,
+   "apres": [
+    "bo_me_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:cheese_sandwich",
+     1
+    ],
+    [
+     "item",
+     "meadow:cheese_roll",
+     1
+    ],
+    [
+     "item",
+     "meadow:cheesecake",
+     1
+    ],
+    [
+     "item",
+     "meadow:cheese_tart",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fabrication, avec du pain, du blé, des œufs et du fromage"
+  },
+  {
+   "cle": "bo_me_buffle",
+   "repere": "Viande de buffle",
+   "icone": "meadow:raw_buffalo_meat",
+   "x": -6,
+   "y": 2,
+   "apres": [
+    "bo_me_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:raw_buffalo_meat",
+     1
+    ],
+    [
+     "item",
+     "meadow:cooked_buffalo_meat",
+     1
+    ],
+    [
+     "item",
+     "meadow:sausage_with_cheese",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "cuisson à l'eau : viande + sel ; saucisse : viande + sel + fromage"
+  },
+  {
+   "cle": "bo_me_vaches",
+   "repere": "Vaches laineuses",
+   "icone": "minecraft:cow_spawn_egg",
+   "x": -4,
+   "y": 2,
+   "apres": [
+    "bo_me_seau"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "bo_me_bidon",
+   "repere": "Bidon de lait et arrosoir",
+   "icone": "meadow:milk_can",
+   "x": -6,
+   "y": -2,
+   "apres": [
+    "bo_me_lait"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:milk_can",
+     1
+    ],
+    [
+     "item",
+     "meadow:watering_can",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "bidon : 5 lingots de fer ; arrosoir : 4 planches + 1 seau en bois rempli d'eau"
+  },
+  {
+   "cle": "bo_me_carmin",
+   "repere": "Fromage biscornu",
+   "icone": "meadow:warped_cheese_wheel",
+   "x": 23,
+   "y": 2,
+   "apres": [
+    "p_palier2",
+    "bo_me_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "meadow:warped_cheese_wheel",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "bo_pl_palmier",
+   "repere": "Palmiers",
+   "icone": "beachparty:palm_planks",
+   "x": 0,
+   "y": -3,
+   "apres": [
+    "bo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:palm_planks",
+     8
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "bo_pl_coco",
+   "repere": "Noix de coco",
+   "icone": "beachparty:coconut",
+   "x": 0,
+   "y": -5,
+   "apres": [
+    "bo_pl_palmier"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:coconut",
+     1
+    ],
+    [
+     "item",
+     "beachparty:coconut_open",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "bo_pl_bar",
+   "repere": "Bar de plage",
+   "icone": "beachparty:palm_bar",
+   "x": 2,
+   "y": -5,
+   "apres": [
+    "bo_pl_palmier"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:palm_bar",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "7 planches de palmier. Mélange les cocktails"
+  },
+  {
+   "cle": "bo_pl_frigo",
+   "repere": "Mini-frigo",
+   "icone": "beachparty:mini_fridge",
+   "x": 4,
+   "y": -5,
+   "apres": [
+    "bo_pl_bar"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:mini_fridge",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "5 lingots de fer + 1 redstone"
+  },
+  {
+   "cle": "bo_pl_cocktails",
+   "repere": "Cocktails fruités",
+   "icone": "beachparty:melon_cocktail",
+   "x": 6,
+   "y": -5,
+   "apres": [
+    "bo_pl_frigo"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:melon_cocktail",
+     1
+    ],
+    [
+     "item",
+     "beachparty:sweetberries_cocktail",
+     1
+    ],
+    [
+     "item",
+     "beachparty:cocoa_cocktail",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "glace + sucre + tranche de pastèque, baies sucrées ou cacao"
+  },
+  {
+   "cle": "bo_pl_cocktails2",
+   "repere": "Cocktails gourmands",
+   "icone": "beachparty:coconut_cocktail",
+   "x": 8,
+   "y": -5,
+   "apres": [
+    "bo_pl_cocktails",
+    "bo_pl_coco"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:coconut_cocktail",
+     1
+    ],
+    [
+     "item",
+     "beachparty:honey_cocktail",
+     1
+    ],
+    [
+     "item",
+     "beachparty:pumpkin_cocktail",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "noix de coco ouverte + glace + miel ; rayon de miel + glace + lait ; citrouille + glace + sucre + lait"
+  },
+  {
+   "cle": "bo_pl_transat",
+   "repere": "Mobilier de plage",
+   "icone": "beachparty:beach_chair",
+   "x": -2,
+   "y": -5,
+   "apres": [
+    "bo_pl_palmier"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:beach_chair",
+     1
+    ],
+    [
+     "item",
+     "beachparty:beach_sun_lounger",
+     1
+    ],
+    [
+     "item",
+     "beachparty:beach_parasol",
+     1
+    ],
+    [
+     "item",
+     "beachparty:beach_towel",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "laine + planches de palmier ; serviette : 6 laines"
+  },
+  {
+   "cle": "bo_pl_moules",
+   "repere": "Moules",
+   "icone": "beachparty:raw_mussel_meat",
+   "x": -2,
+   "y": -7,
+   "apres": [
+    "bo_pl_transat"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:raw_mussel_meat",
+     1
+    ],
+    [
+     "item",
+     "beachparty:cooked_mussel_meat",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "chair de moule cuite au four"
+  },
+  {
+   "cle": "bo_pl_seau",
+   "repere": "Seau de plage",
+   "icone": "beachparty:sand_bucket_empty",
+   "x": 0,
+   "y": -7,
+   "apres": [
+    "bo_pl_palmier"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:sand_bucket_empty",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "5 algues séchées + 1 pelle en bois"
+  },
+  {
+   "cle": "bo_pl_radio",
+   "repere": "Radio",
+   "icone": "beachparty:radio",
+   "x": 2,
+   "y": -7,
+   "apres": [
+    "bo_pl_bar"
+   ],
+   "taches": [
+    [
+     "item",
+     "beachparty:radio",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "2 blocs musicaux + 1 disque envahi"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 16.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 25.5,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,853 @@
+{
+ "nom": "starlight",
+ "repere": "Eternal Starlight",
+ "icone": "eternal_starlight:orb_of_prophecy",
+ "groupe": "aventure",
+ "ordre": 82,
+ "quetes": [
+  {
+   "cle": "es_debut",
+   "repere": "Le bois lunaire",
+   "icone": "eternal_starlight:lunar_log",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_starlight"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:lunar_log",
+     16
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "autres bois de la dimension : northland, scarlet, torreya, jinglestem, banyin, cradlewood (objets eternal_starlight:*_log)"
+  },
+  {
+   "cle": "es_ruines",
+   "repere": "Les ruines du portail",
+   "icone": "eternal_starlight:chiseled_voidstone",
+   "x": -8,
+   "y": 0,
+   "apres": [
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "structures de l'Overworld portal_ruins_common, _forest, _desert, _jungle, _cold : cadre en chiseled_voidstone et bloc the_gatekeeper_spawner"
+  },
+  {
+   "cle": "es_gardien",
+   "repere": "The Gatekeeper",
+   "icone": "eternal_starlight:the_gatekeeper_spawn_egg",
+   "x": -5.5,
+   "y": 0,
+   "apres": [
+    "es_ruines"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:the_gatekeeper",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "table bosses/the_gatekeeper : orb_of_prophecy, seeking_eye, armes glistering, livre du mod ; avancements challenge_gatekeeper puis obtain_orb_of_prophecy ; l'orbe a aussi une recette (blue_starlight_crystal_shard + verre)"
+  },
+  {
+   "cle": "es_pierre",
+   "repere": "La grimstone",
+   "icone": "eternal_starlight:cobbled_grimstone",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:cobbled_grimstone",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "pierre de la dimension ; minerais dans la grimstone, la voidstone, l'eternal_ice et la haze_ice"
+  },
+  {
+   "cle": "es_deepsilver",
+   "repere": "Le deepsilver",
+   "icone": "eternal_starlight:deepsilver_ingot",
+   "x": 5.5,
+   "y": 0,
+   "apres": [
+    "es_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:deepsilver_ingot",
+     8
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "minerai *_deepsilver_ore ou raw_deepsilver au four ; avancement obtain_deepsilver_ingot (puis obtain_numbness_effect)"
+  },
+  {
+   "cle": "es_pioche_ds",
+   "repere": "La pioche en deepsilver",
+   "icone": "eternal_starlight:deepsilver_pickaxe",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "es_deepsilver"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:deepsilver_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lingots de deepsilver + bâtons"
+  },
+  {
+   "cle": "es_armure_ds",
+   "repere": "L'armure de deepsilver",
+   "icone": "eternal_starlight:deepsilver_chestplate",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "es_pioche_ds"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:deepsilver_helmet",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:deepsilver_chestplate",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:deepsilver_leggings",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:deepsilver_boots",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "es_ambre",
+   "repere": "L'amaramber brut",
+   "icone": "eternal_starlight:raw_amaramber",
+   "x": 3,
+   "y": -2,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:raw_amaramber",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "avancement obtain_raw_amaramber"
+  },
+  {
+   "cle": "es_lingot_ambre",
+   "repere": "Le lingot d'amaramber",
+   "icone": "eternal_starlight:amaramber_ingot",
+   "x": 5,
+   "y": -2,
+   "apres": [
+    "es_ambre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:amaramber_ingot",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "recette sans forme : amaramber brut (tag c:raw_materials/amaramber) + ardoise des abîmes (deepslate)"
+  },
+  {
+   "cle": "es_pioche_ambre",
+   "repere": "La pioche en amaramber",
+   "icone": "eternal_starlight:amaramber_pickaxe",
+   "x": 7,
+   "y": -2,
+   "apres": [
+    "es_lingot_ambre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:amaramber_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "autres objets en amaramber : épée, hache, faucille, candlash, plastron, masque, flèches"
+  },
+  {
+   "cle": "es_springstone",
+   "repere": "La thermal springstone",
+   "icone": "eternal_starlight:thermal_springstone",
+   "x": 3,
+   "y": -4,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:thermal_springstone",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "avancement obtain_thermal_springstone ; le bloc se lâche lui-même"
+  },
+  {
+   "cle": "es_lingot_thermal",
+   "repere": "Le lingot de springstone",
+   "icone": "eternal_starlight:thermal_springstone_ingot",
+   "x": 5,
+   "y": -4,
+   "apres": [
+    "es_springstone"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_ingot",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "thermal springstone au four ou au haut fourneau"
+  },
+  {
+   "cle": "es_marteau",
+   "repere": "Le marteau de springstone",
+   "icone": "eternal_starlight:thermal_springstone_hammer",
+   "x": 7,
+   "y": -4,
+   "apres": [
+    "es_lingot_thermal"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_hammer",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lingots + bâtons ; avancement hammer_critical_hit"
+  },
+  {
+   "cle": "es_armure_thermal",
+   "repere": "L'armure de springstone",
+   "icone": "eternal_starlight:thermal_springstone_chestplate",
+   "x": 9,
+   "y": -4,
+   "apres": [
+    "es_marteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_helmet",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_chestplate",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_leggings",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_boots",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "es_thioquartz",
+   "repere": "Le thioquartz",
+   "icone": "eternal_starlight:thioquartz_shard",
+   "x": 3,
+   "y": -6,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:thioquartz_shard",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "lâché par thioquartz_cluster ; avancement obtain_thioquartz_shard, enfant de in_ether_fluid"
+  },
+  {
+   "cle": "es_alchimiste",
+   "repere": "La tenue d'alchimiste",
+   "icone": "eternal_starlight:alchemist_mask",
+   "x": 5,
+   "y": -6,
+   "apres": [
+    "es_thioquartz"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:alchemist_mask",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:alchemist_robe",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "thioquartz (tag c:gems/thioquartz) + cuir ; avancement obtain_alchemist_mask"
+  },
+  {
+   "cle": "es_diamant",
+   "repere": "Le diamant étoilé",
+   "icone": "eternal_starlight:starlit_diamond",
+   "x": 7,
+   "y": -6,
+   "apres": [
+    "es_alchimiste"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starlit_diamond",
+     3
+    ]
+   ],
+   "xp": 60,
+   "note": "minerai *_starlit_diamond_ore au four ; outils et armure sur les motifs du diamant"
+  },
+  {
+   "cle": "es_glacite",
+   "repere": "La glacite",
+   "icone": "eternal_starlight:glacite_shard",
+   "x": 3,
+   "y": 2,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:glacite_shard",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "lâchée par le bloc glacite ; avancement obtain_glacite_shard, enfant de under_permafrost_forest"
+  },
+  {
+   "cle": "es_pioche_glacite",
+   "repere": "La pioche en glacite",
+   "icone": "eternal_starlight:glacite_pickaxe",
+   "x": 5,
+   "y": 2,
+   "apres": [
+    "es_glacite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:glacite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "éclats de glacite (tag c:gems/glacite) + bâtons ; aussi glacite_scythe, glacite_arrow"
+  },
+  {
+   "cle": "es_armure_glacite",
+   "repere": "L'armure de glacite",
+   "icone": "eternal_starlight:glacite_chestplate",
+   "x": 7,
+   "y": 2,
+   "apres": [
+    "es_pioche_glacite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:glacite_helmet",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:glacite_chestplate",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:glacite_leggings",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:glacite_boots",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "es_starfire",
+   "repere": "Le starfire",
+   "icone": "eternal_starlight:starfire",
+   "x": 9,
+   "y": 2,
+   "apres": [
+    "es_armure_glacite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starfire",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "chaîne d'avancements put_seeds_into_starfire_bird_nest, obtain_starfire, obtain_flowglaze"
+  },
+  {
+   "cle": "es_flowglaze",
+   "repere": "Le flowglaze",
+   "icone": "eternal_starlight:flowglaze",
+   "x": 11,
+   "y": 2,
+   "apres": [
+    "es_starfire"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:flowglaze",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "raw_flowglaze au four ; table de forgeron : outil en glacite + flowglaze + flowglaze_upgrade_smithing_template"
+  },
+  {
+   "cle": "es_cristal",
+   "repere": "Les cristaux du désert",
+   "icone": "eternal_starlight:blue_starlight_crystal_shard",
+   "x": 3,
+   "y": 4,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:blue_starlight_crystal_shard",
+     4
+    ],
+    [
+     "item",
+     "eternal_starlight:red_starlight_crystal_shard",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "lâchés par les amas de cristal (blue/red_starlight_crystal_cluster) et par crystallized_moth ; avancement enter_crystallized_desert"
+  },
+  {
+   "cle": "es_dent",
+   "repere": "La dent de la faim",
+   "icone": "eternal_starlight:tooth_of_hunger",
+   "x": 5,
+   "y": 4,
+   "apres": [
+    "es_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:tooth_of_hunger",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lâchée par eternal_starlight:thirst_walker ; avancement obtain_tooth_of_hunger"
+  },
+  {
+   "cle": "es_dague",
+   "repere": "La dague de la faim",
+   "icone": "eternal_starlight:dagger_of_hunger",
+   "x": 7,
+   "y": 4,
+   "apres": [
+    "es_dent"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:dagger_of_hunger",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "dent de la faim + bâton ; avancement saturate_dagger_of_hunger ; la dent sert aussi au crystalborn_catalyst (avec cinder_brick et redstone)"
+  },
+  {
+   "cle": "es_meteores",
+   "repere": "Une pluie de météores",
+   "icone": "eternal_starlight:raw_aethersent",
+   "x": 3,
+   "y": 6,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "avancement witness_meteor_shower (météo meteor_shower), parent de kill_creteor et obtain_aethersent_ingot"
+  },
+  {
+   "cle": "es_creteor",
+   "repere": "Un Creteor",
+   "icone": "eternal_starlight:creteor_spawn_egg",
+   "x": 5,
+   "y": 6,
+   "apres": [
+    "es_meteores"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:creteor",
+     1
+    ]
+   ],
+   "xp": 80,
+   "taille": 1.5,
+   "note": "lâche creteor_hide, raw_aethersent, poudre à canon"
+  },
+  {
+   "cle": "es_aethersent",
+   "repere": "L'aethersent",
+   "icone": "eternal_starlight:aethersent_ingot",
+   "x": 7,
+   "y": 6,
+   "apres": [
+    "es_creteor"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:aethersent_ingot",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "raw_aethersent au four ; avancement summon_aethersent_golem"
+  },
+  {
+   "cle": "es_arc",
+   "repere": "L'arc des étoiles filantes",
+   "icone": "eternal_starlight:starfall_longbow",
+   "x": 9,
+   "y": 6,
+   "apres": [
+    "es_aethersent"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starfall_longbow",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lingots d'aethersent, creteor_hide, ficelle ; rage_of_stars : lingots + bâtons"
+  },
+  {
+   "cle": "es_capuche",
+   "repere": "La tenue d'aethersent",
+   "icone": "eternal_starlight:aethersent_hood",
+   "x": 11,
+   "y": 6,
+   "apres": [
+    "es_arc"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:aethersent_hood",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:aethersent_cape",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "lingots d'aethersent + creteor_hide"
+  },
+  {
+   "cle": "es_oeil",
+   "repere": "L'œil chercheur",
+   "icone": "eternal_starlight:seeking_eye",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "es_armure_ds"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:seeking_eye",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "perle de l'Ender + starlight_flower ; aussi lâché par seeker, twilight_gaze, thirst_walker et les boss ; avancement obtain_seeking_eye, parent de enter_golem_forge"
+  },
+  {
+   "cle": "es_forge",
+   "repere": "La forge du golem",
+   "icone": "eternal_starlight:golem_steel_crate",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "es_oeil"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "structure souterraine eternal_starlight:golem_forge (blocs starlight_golem_spawner et permafrost_spawner, créatures freeze) ; avancement enter_golem_forge"
+  },
+  {
+   "cle": "es_permafrost",
+   "repere": "Permafrost",
+   "icone": "eternal_starlight:permafrost_spawn_egg",
+   "x": 14.5,
+   "y": -2.5,
+   "apres": [
+    "es_forge"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:permafrost",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 1.5,
+   "note": "table bosses/permafrost : coldsnap, frozen_tube, oxidized_golem_steel_nugget ; avancement kill_permafrost"
+  },
+  {
+   "cle": "es_golem",
+   "repere": "Le Starlight Golem",
+   "icone": "eternal_starlight:starlight_golem_spawn_egg",
+   "x": 17,
+   "y": 0,
+   "apres": [
+    "es_forge"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:starlight_golem",
+     1
+    ]
+   ],
+   "xp": 500,
+   "taille": 2,
+   "note": "avancements freeze_starlight_golem, deactivate_energy_block, kill_golem ; table bosses/starlight_golem : oxidized_golem_steel_ingot, oxidized_alloy_furnace, energy_sword, forge_armor_trim_smithing_template"
+  },
+  {
+   "cle": "es_acier",
+   "repere": "L'acier de golem",
+   "icone": "eternal_starlight:golem_steel_ingot",
+   "x": 19.5,
+   "y": 0,
+   "apres": [
+    "es_golem"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:golem_steel_ingot",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "oxidized_golem_steel_ingot au four ; ou alliage deepsilver + pépites d'acier de golem ; sert à golem_steel_greatsword, energy_boomerang, mechanical_crossbow"
+  },
+  {
+   "cle": "es_four",
+   "repere": "Le four à alliage",
+   "icone": "eternal_starlight:oxidized_alloy_furnace",
+   "x": 17,
+   "y": -2.5,
+   "apres": [
+    "es_golem"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:oxidized_alloy_furnace",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "lâché oxydé par le Starlight Golem ; recettes eternal_starlight:alloy : deepsilver depuis le fer + magic_stone, diamant étoilé depuis le diamant + magic_stone, unrealium ; magic_stone est lâchée par ectostone"
+  },
+  {
+   "cle": "es_jardin",
+   "repere": "Le jardin maudit",
+   "icone": "eternal_starlight:tangled_skull",
+   "x": 19.5,
+   "y": 2.5,
+   "apres": [
+    "es_golem"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "structure eternal_starlight:cursed_garden ; créatures tangled (soul_dew), tangled_skull ; avancement ignite_lunar_monstrosity, enfant de kill_golem"
+  },
+  {
+   "cle": "es_monstre",
+   "repere": "La Lunar Monstrosity",
+   "icone": "eternal_starlight:lunar_monstrosity_spawn_egg",
+   "x": 22,
+   "y": 2.5,
+   "apres": [
+    "es_jardin"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:lunar_monstrosity",
+     1
+    ]
+   ],
+   "xp": 500,
+   "taille": 2,
+   "note": "table bosses/lunar_monstrosity : soul_dew, crescent_spear, moonring_bow, crescent_pendant ; avancement kill_lunar_monstrosity"
+  },
+  {
+   "cle": "es_unrealium",
+   "repere": "L'unrealium",
+   "icone": "eternal_starlight:unrealium_ingot",
+   "x": 22,
+   "y": 0,
+   "apres": [
+    "es_monstre",
+    "es_acier",
+    "es_four"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:unrealium_ingot",
+     4
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "four à alliage : lingot de deepsilver, lingot d'acier de golem, magic_stone, soul_dew"
+  },
+  {
+   "cle": "es_armure_unrealium",
+   "repere": "L'armure d'unrealium",
+   "icone": "eternal_starlight:unrealium_chestplate",
+   "x": 24.5,
+   "y": 0,
+   "apres": [
+    "es_unrealium"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:unrealium_helmet",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:unrealium_chestplate",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:unrealium_leggings",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:unrealium_boots",
+     1
+    ]
+   ],
+   "xp": 400,
+   "note": "avancement full_unrealium_armor"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_starlight",
+   "x": -3,
+   "y": 0
+  }
+ ]
+}

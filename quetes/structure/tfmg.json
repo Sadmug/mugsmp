@@ -1,0 +1,2182 @@
+{
+ "nom": "tfmg",
+ "repere": "Acier et pétrole",
+ "icone": "tfmg:steel_ingot",
+ "groupe": "tech",
+ "ordre": 30,
+ "quetes": [
+  {
+   "cle": "tf_argile",
+   "repere": "L'argile réfractaire",
+   "icone": "tfmg:fireclay_ball",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireclay_ball",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "Prérequis hors chapitre : Create (presse, bassin, mixeur, bec verseur, tuyaux et pompes, puis brûleur à blaze, roues de broyage, déployeur, fabricateurs mécaniques). Le bloc d'argile réfractaire se trouve dans des veines stratifiées souterraines de l'Overworld (Y -30 à 70), avec lignite, bauxite et galène ; cassé, il donne des boules. AUCUNE étape de l'acier ne demande de laiton, mais la fonte exige un bassin chauffé (brûleur à blaze) : tout ce qui suit la fonte est donc au palier 2. Avant : seulement ressources, briques et minerais.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "tf_brique",
+   "repere": "La brique réfractaire",
+   "icone": "tfmg:fireproof_brick",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "tf_argile"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireproof_brick",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "Cuisson au four d'une boule d'argile réfractaire."
+  },
+  {
+   "cle": "tf_briques",
+   "repere": "Les briques réfractaires",
+   "icone": "tfmg:fireproof_bricks",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "tf_brique"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireproof_bricks",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 4 briques en carré = 1 bloc. Matériau du haut fourneau, de sa sortie, de ses trappes et du poêle à vent chaud : en prévoir plusieurs piles."
+  },
+  {
+   "cle": "tf_lignite",
+   "repere": "Le lignite",
+   "icone": "tfmg:lignite",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "tf_argile"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:lignite",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "Bloc des mêmes veines stratifiées. Aux roues de broyage (palier 2) : 75 % + 20 % de chance de charbon.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_fil_cuivre",
+   "repere": "Le fil de cuivre",
+   "icone": "tfmg:copper_wire",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "tf_argile"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:copper_wire",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "Tailleur de pierre : 1 lingot de cuivre = 2 fils. Sert plus tard aux bobines, câbles et composants."
+  },
+  {
+   "cle": "tf_plomb",
+   "repere": "Le plomb",
+   "icone": "tfmg:lead_ingot",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "tf_argile"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:lead_ingot",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Minerai de plomb dans tout l'Overworld, Y -15 à 80 ; plomb brut à cuire. La galène (veines stratifiées) broyée donne aussi du plomb concassé."
+  },
+  {
+   "cle": "tf_tole_plomb",
+   "repere": "La tôle de plomb",
+   "icone": "tfmg:lead_sheet",
+   "x": 4.5,
+   "y": 2.5,
+   "apres": [
+    "tf_plomb"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:lead_sheet",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "Presse mécanique sur un lingot de plomb. Entre dans le mécanisme en acier, les porte-électrodes, l'accumulateur."
+  },
+  {
+   "cle": "tf_nickel",
+   "repere": "Le nickel",
+   "icone": "tfmg:nickel_ingot",
+   "x": 2.5,
+   "y": -2.5,
+   "apres": [
+    "tf_argile"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:nickel_ingot",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Minerai de nickel dans l'Overworld, Y -63 à 20 ; nickel brut à cuire."
+  },
+  {
+   "cle": "tf_tole_nickel",
+   "repere": "La tôle de nickel",
+   "icone": "tfmg:nickel_sheet",
+   "x": 4.5,
+   "y": -2.5,
+   "apres": [
+    "tf_nickel"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:nickel_sheet",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "Presse mécanique sur un lingot de nickel. Entre dans le mécanisme en acier, la cuve chimique, le transformateur."
+  },
+  {
+   "cle": "tf_lithium",
+   "repere": "Le lithium",
+   "icone": "tfmg:lithium_ingot",
+   "x": 2.5,
+   "y": -4.5,
+   "apres": [
+    "tf_nickel"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:lithium_ingot",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "Minerai de lithium profond, Y -63 à -5, petits filons ; lithium brut à cuire. Sert aux torches et charges de lithium et à une variante de l'accumulateur.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_fonte",
+   "repere": "La fonte",
+   "icone": "tfmg:cast_iron_ingot",
+   "x": 8.75,
+   "y": 0,
+   "apres": [
+    "tf_briques",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:cast_iron_ingot",
+     16
+    ]
+   ],
+   "xp": 80,
+   "note": "Compactage (presse sur bassin) CHAUFFÉ par un brûleur à blaze : 1 lingot de fer + 1 charbon = 1 lingot de fonte. C'est le brûleur qui impose le palier 2.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_tole_fonte",
+   "repere": "La tôle de fonte",
+   "icone": "tfmg:cast_iron_sheet",
+   "x": 8.75,
+   "y": -2,
+   "apres": [
+    "tf_fonte"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:cast_iron_sheet",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "Presse mécanique sur un lingot de fonte."
+  },
+  {
+   "cle": "tf_tuyau_fonte",
+   "repere": "Les tuyaux de fonte",
+   "icone": "tfmg:cast_iron_pipe",
+   "x": 8.75,
+   "y": -4,
+   "apres": [
+    "tf_tole_fonte"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:cast_iron_pipe",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : tôle, lingot, tôle de fonte = 4 tuyaux. Fonctionnent comme les tuyaux de Create ; pompe = tuyau + roue dentée. Le tournevis verrouille un tuyau pour qu'il ne se raccorde pas au voisin."
+  },
+  {
+   "cle": "tf_reservoir_fonte",
+   "repere": "Le réservoir de fonte",
+   "icone": "tfmg:cast_iron_fluid_tank",
+   "x": 10.75,
+   "y": -4,
+   "apres": [
+    "tf_tuyau_fonte"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:cast_iron_fluid_tank",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : tôle de fonte, tonneau, tôle de fonte. Ingrédient du poêle à vent chaud et de la trappe de haut fourneau."
+  },
+  {
+   "cle": "tf_four_coke",
+   "repere": "Le four à coke",
+   "icone": "tfmg:coke_oven",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "tf_fonte"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:coke_oven",
+     9
+    ]
+   ],
+   "xp": 120,
+   "note": "Établi : 4 lingots de fonte autour d'un bloc de fer industriel (tailleur de pierre : 1 lingot de fer = 2 blocs) = 2 blocs de four. Verrouillé au palier 2. Multibloc : le ponder en montre 27 blocs pour 3 goulottes ; la taille minimale exacte n'a pas été vérifiée. Très lent : on en aligne plusieurs. Le charbon entre par n'importe quel côté.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_coke",
+   "repere": "Le coke",
+   "icone": "tfmg:coal_coke",
+   "x": 13,
+   "y": 0,
+   "apres": [
+    "tf_four_coke"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:coal_coke",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "1 charbon = 1 coke + 1 mB de créosote + 30 mB de dioxyde de carbone. Le coke tombe du four ; le CO2 sort par le haut. Des bûches donnent du charbon de bois et 2 mB de créosote."
+  },
+  {
+   "cle": "tf_creosote",
+   "repere": "La créosote",
+   "icone": "tfmg:creosote_bucket",
+   "x": 13,
+   "y": -2,
+   "apres": [
+    "tf_four_coke"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:creosote_bucket",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Sous-produit du four à coke, à extraire par tuyau. Combustible du poêle à vent chaud (avec le gaz de haut fourneau)."
+  },
+  {
+   "cle": "tf_planches",
+   "repere": "Les planches durcies",
+   "icone": "tfmg:hardened_planks",
+   "x": 15,
+   "y": -2,
+   "apres": [
+    "tf_creosote"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:hardened_planks",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Bec verseur : planches + 250 mB de créosote. Base du carter en acier et, au tailleur de pierre, des bobines vides."
+  },
+  {
+   "cle": "tf_poudre_coke",
+   "repere": "La poudre de coke",
+   "icone": "tfmg:coal_coke_dust",
+   "x": 13,
+   "y": 2,
+   "apres": [
+    "tf_coke"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:coal_coke_dust",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Roues de broyage sur du coke. C'est le seul combustible du haut fourneau (tag tfmg:blast_furnace_fuel)."
+  },
+  {
+   "cle": "tf_fondant",
+   "repere": "Le fondant",
+   "icone": "tfmg:limesand",
+   "x": 15,
+   "y": 2,
+   "apres": [
+    "tf_poudre_coke"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:limesand",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Roues de broyage sur du calcaire de Create (create:limestone) = sable calcaire. Seul fondant accepté par le haut fourneau (tag tfmg:flux)."
+  },
+  {
+   "cle": "tf_ciment",
+   "repere": "Le ciment",
+   "icone": "tfmg:cement",
+   "x": 15,
+   "y": 4,
+   "apres": [
+    "tf_fondant"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:cement",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "Mixeur : boule d'argile + sable calcaire = 4 ciments."
+  },
+  {
+   "cle": "tf_melange_beton",
+   "repere": "Le mélange à béton",
+   "icone": "tfmg:concrete_mixture",
+   "x": 13,
+   "y": 4,
+   "apres": [
+    "tf_ciment"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:concrete_mixture",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "Mixeur : sable + ciment + gravier = 16 (32 en remplaçant le sable par du laitier)."
+  },
+  {
+   "cle": "tf_beton",
+   "repere": "Le béton liquide",
+   "icone": "tfmg:liquid_concrete_bucket",
+   "x": 11,
+   "y": 4,
+   "apres": [
+    "tf_melange_beton"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:liquid_concrete_bucket",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Mixeur : mélange à béton + 250 mB d'eau = 1000 mB de béton liquide. 144 mB dans un bassin de coulée = 1 parpaing. La façon dont le béton liquide durcit en blocs (et le rôle du tuyau à béton et des armatures) n'a pas été vérifiée dans les fichiers."
+  },
+  {
+   "cle": "tf_poele",
+   "repere": "Le poêle à vent chaud",
+   "icone": "tfmg:blast_stove",
+   "x": 17,
+   "y": -2,
+   "apres": [
+    "tf_creosote"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:blast_stove",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "Établi : 2 tuyaux de fonte, 2 réservoirs de fonte, 2 blocs de briques réfractaires = 2 poêles. Verrouillé au palier 2. Multibloc : 3 blocs empilés au minimum (ou 3x2). On y pompe de l'air et un combustible (créosote ou gaz de haut fourneau) ; il rend de l'air chaud et du CO2."
+  },
+  {
+   "cle": "tf_prise_air",
+   "repere": "La prise d'air",
+   "icone": "tfmg:air_intake",
+   "x": 19,
+   "y": -2,
+   "apres": [
+    "tf_poele"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:air_intake",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : arbre, hélice, tuyau de fonte, 2 roues dentées, bloc de fer industriel, barreaux d'andésite = 3. Fournit l'air à pomper vers le poêle (et plus tard vers les moteurs)."
+  },
+  {
+   "cle": "tf_sortie",
+   "repere": "La sortie du haut fourneau",
+   "icone": "tfmg:blast_furnace_output",
+   "x": 17,
+   "y": 0,
+   "apres": [
+    "tf_coke"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:blast_furnace_output",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Établi : 4 blocs de briques réfractaires, 4 tuyaux de fonte, 1 bloc de fonte au centre. Verrouillée au palier 2. C'est la pièce maîtresse, à la base du fourneau."
+  },
+  {
+   "cle": "tf_trappe",
+   "repere": "Les trappes du haut fourneau",
+   "icone": "tfmg:blast_furnace_hatch",
+   "x": 17,
+   "y": 2,
+   "apres": [
+    "tf_sortie"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:blast_furnace_hatch",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "Établi : 4 blocs de briques réfractaires, 2 tôles de fonte, 2 tuyaux de fonte, 1 réservoir de fonte. Une trappe dans la paroi reçoit l'air chaud ; une autre sur l'ouverture du sommet récupère le gaz de haut fourneau."
+  },
+  {
+   "cle": "tf_renfort",
+   "repere": "Les renforts",
+   "icone": "tfmg:fireproof_brick_reinforcement",
+   "x": 17,
+   "y": 4,
+   "apres": [
+    "tf_trappe"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireproof_brick_reinforcement",
+     6
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 6 blocs de briques réfractaires = 6 renforts. Le fourneau ne marche pas sans renforts. Les renforts de haut fourneau en acier (plus tard) l'accélèrent."
+  },
+  {
+   "cle": "tf_haut_fourneau",
+   "repere": "Le haut fourneau",
+   "icone": "tfmg:reinforced_fireproof_bricks",
+   "x": 19.5,
+   "y": 0,
+   "apres": [
+    "tf_sortie",
+    "tf_trappe",
+    "tf_renfort",
+    "tf_prise_air",
+    "tf_fondant"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "Cylindre de briques réfractaires autour de la sortie, une trappe dans la paroi pour l'air chaud, renforts autour, tout se charge par le trou du sommet. Charge : fer brut ou fer concassé + sable calcaire, avec de la poudre de coke comme combustible et de l'air chaud. Les lunettes d'ingénieur affichent hauteur, combustible et temps restant.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_bassin_coulee",
+   "repere": "Le bassin de coulée",
+   "icone": "tfmg:casting_basin",
+   "x": 21.75,
+   "y": -2,
+   "apres": [
+    "tf_haut_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:casting_basin",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Établi : 3 briques réfractaires (l'objet, pas le bloc), 5 lingots de fonte, 1 tuyau de fonte. Reçoit l'acier en fusion par tuyau et moule des lingots ; sa réserve interne est petite, il faut le vider."
+  },
+  {
+   "cle": "tf_acier",
+   "repere": "L'acier",
+   "icone": "tfmg:steel_ingot",
+   "x": 22,
+   "y": 0,
+   "apres": [
+    "tf_haut_fourneau",
+    "tf_bassin_coulee"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_ingot",
+     8
+    ]
+   ],
+   "xp": 250,
+   "note": "1 fer concassé + 1 fondant = 144 mB d'acier en fusion + 144 mB de laitier + gaz (le fer brut donne le double) ; 144 mB d'acier dans le bassin de coulée = 1 lingot. ATTENTION : Big Cannons a une recette au mixeur chauffé (2 fers + 1 charbon = 2 aciers) sous le même tag ; avec Almost Unified elle donne probablement l'acier de TFMG et contourne le fourneau. À vérifier en jeu.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "tf_laitier",
+   "repere": "Le laitier",
+   "icone": "tfmg:slag_block",
+   "x": 19.5,
+   "y": 2.5,
+   "apres": [
+    "tf_haut_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:slag_block",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "20 mB de laitier en fusion dans un bassin de coulée = 1 bloc. Broyé, il remplace le sable dans le béton et l'asphalte (rendement doublé) ; taillé, il donne des briques de laitier.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_outils",
+   "repere": "Les outils en acier",
+   "icone": "tfmg:steel_pickaxe",
+   "x": 24,
+   "y": -4,
+   "apres": [
+    "tf_engrenage"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "tfmg:steel_sword",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Recettes d'outils habituelles avec des lingots d'acier : pioche, hache, pelle, houe, épée. Il existe aussi des outils en plomb et en aluminium.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_moteur_simple",
+   "repere": "Le gros moteur simple",
+   "icone": "tfmg:simple_large_engine",
+   "x": 22,
+   "y": 2.75,
+   "apres": [
+    "tf_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:simple_large_engine",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "Fabrication mécanique : 5 lingots de fonte, 5 plaques lourdes, 1 mécanisme de précision. Premier moteur à combustion : il brûle diesel, kérosène, naphta ou gaz de haut fourneau, avec de l'air en entrée et un échappement pour le CO2 ; l'arbre se fixe comme sur un moteur à vapeur."
+  },
+  {
+   "cle": "tf_echappement",
+   "repere": "L'échappement",
+   "icone": "tfmg:exhaust",
+   "x": 22,
+   "y": 4.75,
+   "apres": [
+    "tf_moteur_simple"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:exhaust",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 4 barreaux de fer, 3 tuyaux de fonte, 2 lingots de fonte. Évacue le dioxyde de carbone des moteurs."
+  },
+  {
+   "cle": "tf_plaque",
+   "repere": "La plaque lourde",
+   "icone": "tfmg:heavy_plate",
+   "x": 24,
+   "y": 0,
+   "apres": [
+    "tf_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:heavy_plate",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "Assemblage séquencé : 1 lingot d'acier, 3 passages à la presse. C'est la « plaque d'acier » de toutes les recettes (tag c:plates/steel)."
+  },
+  {
+   "cle": "tf_engrenage",
+   "repere": "Les roues dentées en acier",
+   "icone": "tfmg:steel_cogwheel",
+   "x": 24,
+   "y": -2,
+   "apres": [
+    "tf_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_cogwheel",
+     4
+    ],
+    [
+     "item",
+     "tfmg:large_steel_cogwheel",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : lingot d'acier + arbre = 4 roues ; 2 lingots + arbre = 2 grandes roues."
+  },
+  {
+   "cle": "tf_decoupe",
+   "repere": "Fers à béton, vis et gros tuyaux",
+   "icone": "tfmg:rebar",
+   "x": 24,
+   "y": 2,
+   "apres": [
+    "tf_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:rebar",
+     4
+    ],
+    [
+     "item",
+     "tfmg:screw",
+     4
+    ],
+    [
+     "item",
+     "tfmg:industrial_pipe",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Tailleur de pierre, 1 lingot d'acier = 4 fers à béton, ou 4 vis, ou 8 tuyaux industriels, ou 4 barreaux, ou 2 échafaudages."
+  },
+  {
+   "cle": "tf_tournevis",
+   "repere": "Le tournevis",
+   "icone": "tfmg:screwdriver",
+   "x": 26,
+   "y": 2,
+   "apres": [
+    "tf_decoupe"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:screwdriver",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi, en diagonale : fer à béton + lingot de laiton (ou d'aluminium). Verrouille les tuyaux et sert de dernière étape à plusieurs assemblages séquencés."
+  },
+  {
+   "cle": "tf_tuyau_acier",
+   "repere": "Tuyaux et réservoirs d'acier",
+   "icone": "tfmg:steel_pipe",
+   "x": 26,
+   "y": -2,
+   "apres": [
+    "tf_plaque"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_pipe",
+     8
+    ],
+    [
+     "item",
+     "tfmg:steel_fluid_tank",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "Tuyaux : plaque lourde, lingot d'acier, plaque lourde = 4. Réservoirs : plaque lourde, tonneau, plaque lourde = 2. Les réservoirs d'acier forment la tour de distillation."
+  },
+  {
+   "cle": "tf_bombe",
+   "repere": "La bombe artisanale",
+   "icone": "tfmg:pipe_bomb",
+   "x": 26,
+   "y": -4,
+   "apres": [
+    "tf_tuyau_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:pipe_bomb",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : tuyau d'acier + TNT = 2.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_carter",
+   "repere": "Le carter en acier",
+   "icone": "tfmg:steel_casing",
+   "x": 26,
+   "y": 0,
+   "apres": [
+    "tf_plaque"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_casing",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Clic droit avec un lingot d'acier sur des planches durcies (créosote)."
+  },
+  {
+   "cle": "tf_carter_lourd",
+   "repere": "Le carter de machinerie lourde",
+   "icone": "tfmg:heavy_machinery_casing",
+   "x": 28,
+   "y": 0,
+   "apres": [
+    "tf_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:heavy_machinery_casing",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "Clic droit avec une plaque lourde sur un carter en acier. Base de presque toutes les machines qui suivent. Avec une tôle d'aluminium à la place : carter industriel en aluminium.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_mecanisme",
+   "repere": "Le mécanisme en acier",
+   "icone": "tfmg:steel_mechanism",
+   "x": 28,
+   "y": 2.25,
+   "apres": [
+    "tf_tournevis",
+    "tf_carter_lourd"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_mechanism",
+     2
+    ]
+   ],
+   "xp": 120,
+   "note": "Assemblage séquencé sur une plaque lourde, 2 tours, au déployeur : roue dentée en acier, tôle de nickel, grande roue dentée en acier, tôle de plomb, vis, tournevis. Peut rater (rend alors une boussole ou un lingot).",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_canon_patate",
+   "repere": "Le quadruple canon à patates",
+   "icone": "tfmg:quad_potato_cannon",
+   "x": 30,
+   "y": 4.25,
+   "apres": [
+    "tf_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:quad_potato_cannon",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Fabrication mécanique : 4 tuyaux d'acier, 2 mécanismes en acier, 2 lingots de fonte, 1 lingot d'acier. Tire 4 projectiles à la fois ; se recharge en air avec un réservoir dorsal.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_scanner",
+   "repere": "Le scanner de surface",
+   "icone": "tfmg:surface_scanner",
+   "x": 30.5,
+   "y": 0,
+   "apres": [
+    "tf_carter_lourd",
+    "tf_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:surface_scanner",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Établi : 6 tubes électroniques, 2 mécanismes en acier, 1 carter de machinerie lourde. Sa grille 5x5 montre les tronçons voisins ; ceux qui contiennent un gisement s'allument. Les gisements sont des blocs posés au niveau de la bedrock (Y -64)."
+  },
+  {
+   "cle": "tf_pompe_base",
+   "repere": "La base du chevalet",
+   "icone": "tfmg:pumpjack_base",
+   "x": 32.5,
+   "y": 0,
+   "apres": [
+    "tf_scanner"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:pumpjack_base",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Établi : 2 ficelles, réservoir d'acier, 2 mécanismes en acier, carter lourd, 2 tuyaux d'acier, tuyau industriel. D'abord relier le gisement à la surface par une colonne de tuyaux industriels, puis poser la base dessus."
+  },
+  {
+   "cle": "tf_pompe_marteau",
+   "repere": "Le balancier",
+   "icone": "tfmg:pumpjack_hammer",
+   "x": 32.5,
+   "y": -2,
+   "apres": [
+    "tf_pompe_base"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:pumpjack_hammer",
+     1
+    ],
+    [
+     "item",
+     "tfmg:pumpjack_hammer_part",
+     5
+    ],
+    [
+     "item",
+     "tfmg:pumpjack_hammer_connector",
+     1
+    ],
+    [
+     "item",
+     "tfmg:pumpjack_hammer_head",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Support : 2 fers à béton, 3 lingots d'acier, 2 treillis d'acier. Segments : tailleur de pierre, bloc d'acier = 2. Raccord : segment + 2 fers à béton. Tête : plaque lourde + bloc d'acier. Support derrière la base, raccord et tête au-dessus de la manivelle et de la base, segments entre eux, le tout collé à la colle forte. Il existe une version large des mêmes pièces."
+  },
+  {
+   "cle": "tf_pompe_manivelle",
+   "repere": "La manivelle et l'entrée de force",
+   "icone": "tfmg:pumpjack_crank",
+   "x": 32.5,
+   "y": 2,
+   "apres": [
+    "tf_pompe_base"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:pumpjack_crank",
+     1
+    ],
+    [
+     "item",
+     "tfmg:machine_input",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Manivelle : 2 ficelles, 2 plaques lourdes, mécanisme en acier, 2 fers à béton, carter lourd. Entrée de machine : arbre, carter lourd, mécanisme en acier ; c'est par elle qu'arrive la rotation, manivelle posée au-dessus."
+  },
+  {
+   "cle": "tf_petrole",
+   "repere": "Le pétrole brut",
+   "icone": "tfmg:crude_oil_bucket",
+   "x": 34.75,
+   "y": 0,
+   "apres": [
+    "tf_pompe_base",
+    "tf_pompe_marteau",
+    "tf_pompe_manivelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:crude_oil_bucket",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "Le chevalet assemblé et entraîné remonte le brut dans la base, d'où on le pompe.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_distill_ctrl",
+   "repere": "Le contrôleur de distillation",
+   "icone": "tfmg:steel_distillation_controller",
+   "x": 37,
+   "y": 0,
+   "apres": [
+    "tf_petrole"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_distillation_controller",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Établi : 2 tôles de plomb, tuyau industriel, 2 tubes électroniques, boussole, 2 mécanismes en acier, carter lourd. La tour est une colonne de réservoirs d'acier ; le contrôleur se pose contre sa base et reçoit le brut."
+  },
+  {
+   "cle": "tf_distill_sortie",
+   "repere": "Les sorties de distillation",
+   "icone": "tfmg:steel_distillation_output",
+   "x": 37,
+   "y": -2,
+   "apres": [
+    "tf_distill_ctrl"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_distillation_output",
+     3
+    ]
+   ],
+   "xp": 80,
+   "note": "Établi : 4 tuyaux d'acier, 4 réservoirs d'acier, 1 carter lourd. Jusqu'à 6 sorties empilées, séparées par des tuyaux industriels : une par produit. Chaque sortie peut arrêter la tour ou jeter l'excédent quand son réservoir est plein."
+  },
+  {
+   "cle": "tf_foyer",
+   "repere": "Le foyer",
+   "icone": "tfmg:firebox",
+   "x": 37,
+   "y": 2,
+   "apres": [
+    "tf_distill_ctrl"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:firebox",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Établi : 4 blocs de briques réfractaires, réservoir d'acier, 4 tuyaux de laiton. Chauffe la machine posée dessus comme un brûleur à blaze, en brûlant GPL, butane, propane, diesel, naphta ou kérosène. La tour se chauffe par-dessous (le ponder utilise des brûleurs à blaze)."
+  },
+  {
+   "cle": "tf_distillation",
+   "repere": "La distillation",
+   "icone": "tfmg:diesel_bucket",
+   "x": 39.25,
+   "y": 0,
+   "apres": [
+    "tf_distill_ctrl",
+    "tf_distill_sortie"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:heavy_oil_bucket",
+     1
+    ],
+    [
+     "item",
+     "tfmg:diesel_bucket",
+     1
+    ],
+    [
+     "item",
+     "tfmg:gasoline_bucket",
+     1
+    ],
+    [
+     "item",
+     "tfmg:kerosene_bucket",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "340 mB de brut = 120 fioul lourd, 60 diesel, 30 kérosène, 10 naphta, 60 essence, 60 GPL. Avec moins de sorties la recette change (2 sorties : fioul lourd, diesel et un peu d'essence). Le cadran de la tour indique sa puissance de chauffe.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_lubrifiant",
+   "repere": "L'huile de lubrification",
+   "icone": "tfmg:lubrication_oil_bucket",
+   "x": 39.25,
+   "y": -2,
+   "apres": [
+    "tf_distillation"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:lubrication_oil_bucket",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Redistiller le fioul lourd : 200 mB = 100 fioul lourd, 25 à 50 d'huile, 50 diesel, selon le nombre de sorties."
+  },
+  {
+   "cle": "tf_burette",
+   "repere": "La burette d'huile",
+   "icone": "tfmg:oil_can",
+   "x": 41.25,
+   "y": -2,
+   "apres": [
+    "tf_lubrifiant"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:oil_can",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 2 pépites d'acier + 5 plaques de laiton. Se remplit d'huile de lubrification et graisse les moteurs."
+  },
+  {
+   "cle": "tf_torchere",
+   "repere": "La torchère",
+   "icone": "tfmg:flarestack",
+   "x": 41.25,
+   "y": 0,
+   "apres": [
+    "tf_distillation"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:flarestack",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 2 briquets à silex, 2 barreaux de fer, 3 tuyaux de fonte, 2 lingots d'acier. Détruit ce qu'on y pompe : sert à brûler les produits en trop.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_bitume",
+   "repere": "Le bitume",
+   "icone": "tfmg:bitumen",
+   "x": 39.25,
+   "y": 2,
+   "apres": [
+    "tf_distillation"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:bitumen",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "Compactage chauffé de 1000 mB de fioul lourd."
+  },
+  {
+   "cle": "tf_asphalte",
+   "repere": "L'asphalte",
+   "icone": "tfmg:asphalt_mixture",
+   "x": 41.25,
+   "y": 2,
+   "apres": [
+    "tf_bitume"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:asphalt_mixture",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "Mixeur : sable + bitume + gravier = 16 mélanges (32 avec du laitier). Mélange + 250 mB d'eau = asphalte liquide. Le durcissement en blocs n'a pas été vérifié dans les fichiers.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_cuve",
+   "repere": "La cuve chimique",
+   "icone": "tfmg:steel_chemical_vat",
+   "x": 28,
+   "y": 8,
+   "apres": [
+    "tf_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:steel_chemical_vat",
+     2
+    ]
+   ],
+   "xp": 120,
+   "note": "Établi : 6 plaques lourdes, 2 tôles de nickel, 1 réservoir d'acier = 2 cuves. Machine à accessoires : mélangeur, centrifugeuse, électrodes. Certaines recettes demandent de la chauffer par-dessous.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_melangeur",
+   "repere": "Le mélangeur industriel",
+   "icone": "tfmg:industrial_mixer",
+   "x": 30,
+   "y": 6.25,
+   "apres": [
+    "tf_cuve"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:industrial_mixer",
+     1
+    ],
+    [
+     "item",
+     "tfmg:mixer_blade",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Mélangeur : 4 vis, arbre, 2 mécanismes en acier, carter lourd, grande roue dentée en acier. Pale : 2 arbres, 2 plaques lourdes, hélice. Posé sur la cuve, pale insérée : la cuve devient un mixeur. Avec une centrifugeuse (lingots et barreaux d'aluminium) à la place de la pale : séparation de l'air en néon."
+  },
+  {
+   "cle": "tf_electrodes",
+   "repere": "Les électrodes",
+   "icone": "tfmg:electrode_holder",
+   "x": 30,
+   "y": 8.25,
+   "apres": [
+    "tf_cuve"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:electrode_holder",
+     2
+    ],
+    [
+     "item",
+     "tfmg:copper_electrode",
+     2
+    ]
+   ],
+   "xp": 80,
+   "note": "Porte-électrode : 4 lingots d'acier, 2 tôles de plomb, 2 fils de cuivre, carter lourd. Électrodes au tailleur de pierre : bloc de cuivre, bloc de zinc, ou bloc de coke (graphite). Deux porte-électrodes sur la cuve = électrolyseur. Le ponder les montre reliés à des câbles : ils demandent très probablement du courant (NON vérifié). Le générateur ne contient pas d'aluminium et peut se construire avant ; c'est pourquoi la branche électricité ne dépend que de la cuve."
+  },
+  {
+   "cle": "tf_bauxite",
+   "repere": "La bauxite",
+   "icone": "tfmg:bauxite_powder",
+   "x": 32,
+   "y": 8.25,
+   "apres": [
+    "tf_electrodes"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:bauxite_powder",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "La bauxite est une roche des veines stratifiées de l'Overworld. Roues de broyage : 75 % de chance de 2 poudres + 20 % d'une de plus."
+  },
+  {
+   "cle": "tf_aluminium",
+   "repere": "L'aluminium",
+   "icone": "tfmg:aluminum_ingot",
+   "x": 34.25,
+   "y": 8.25,
+   "apres": [
+    "tf_bauxite"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:aluminum_ingot",
+     8
+    ]
+   ],
+   "xp": 200,
+   "note": "Cuve chauffée avec 2 électrodes : 4 poudres de bauxite = 1 lingot (+ des pépites par chance) et 500 mB de CO2.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_thermite",
+   "repere": "La grenade à thermite",
+   "icone": "tfmg:thermite_grenade",
+   "x": 34.25,
+   "y": 10.5,
+   "apres": [
+    "tf_aluminium"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:thermite_grenade",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Mixeur : 2 crimsites + 2 lingots d'aluminium = poudre de thermite. Établi : 4 poudres autour d'un lingot d'aluminium. Variantes en l'entourant de cuivre ou de zinc.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_tole_alu",
+   "repere": "La tôle d'aluminium",
+   "icone": "tfmg:aluminum_sheet",
+   "x": 36.5,
+   "y": 8.25,
+   "apres": [
+    "tf_aluminium"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:aluminum_sheet",
+     8
+    ],
+    [
+     "item",
+     "tfmg:industrial_aluminum_casing",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Presse mécanique. Tôle sur un carter en acier = carter industriel en aluminium. Au tailleur de pierre, le lingot donne fils, barreaux, sol d'usine, blocs de signalisation."
+  },
+  {
+   "cle": "tf_soufre",
+   "repere": "Le soufre",
+   "icone": "tfmg:sulfur_dust",
+   "x": 32,
+   "y": 6.25,
+   "apres": [
+    "tf_melangeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:sulfur_dust",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "Le bloc de soufre n'existe que dans les veines stratifiées du Nether (Y 40 à 90). Roues de broyage : 20 % + 10 % de chance de poudre par bloc."
+  },
+  {
+   "cle": "tf_acide",
+   "repere": "L'acide sulfurique",
+   "icone": "tfmg:sulfuric_acid_bucket",
+   "x": 34.25,
+   "y": 6.25,
+   "apres": [
+    "tf_soufre"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:sulfuric_acid_bucket",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Cuve + mélangeur : 3 poudres de soufre + 1 poudre de nitrate + 1000 mB d'eau = 500 mB. Le nitrate vient du broyage de terre (5 % de chance). Sert à graver les circuits, à l'accumulateur, au sulfate de cuivre. Soufre + nitrate + charbon de bois donnent aussi de la poudre à canon."
+  },
+  {
+   "cle": "tf_caoutchouc",
+   "repere": "Le caoutchouc",
+   "icone": "tfmg:rubber_sheet",
+   "x": 36.5,
+   "y": 6.25,
+   "apres": [
+    "tf_acide",
+    "tf_distillation"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:rubber_sheet",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "Cuve chauffée + mélangeur : 1 poudre de soufre + 250 mB de fioul lourd = 1 feuille. Presse : cuir synthétique ; tailleur de pierre : 4 ficelles synthétiques. Entre dans les gaines de câble."
+  },
+  {
+   "cle": "tf_ethylene",
+   "repere": "Le craquage du naphta",
+   "icone": "tfmg:ethylene_bucket",
+   "x": 38.5,
+   "y": 6.25,
+   "apres": [
+    "tf_caoutchouc"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:ethylene_bucket",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Cuve chauffée + mélangeur : 500 mB de naphta = 250 éthylène + 250 propylène (gaz, se mettent en seau au bec verseur). Éthylène + eau au mixeur = liquide de refroidissement."
+  },
+  {
+   "cle": "tf_plastique",
+   "repere": "Le plastique",
+   "icone": "tfmg:plastic_sheet",
+   "x": 40.75,
+   "y": 6.25,
+   "apres": [
+    "tf_ethylene"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:plastic_sheet",
+     8
+    ]
+   ],
+   "xp": 150,
+   "note": "Cuve chauffée + mélangeur : 500 mB d'éthylène ou de propylène = 500 mB de plastique fondu ; 200 mB dans un bassin de coulée = 1 feuille. 3 feuilles = 4 tuyaux de plastique.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_cylindre",
+   "repere": "Les cylindres",
+   "icone": "tfmg:diesel_engine_cylinder",
+   "x": 36.5,
+   "y": 13,
+   "apres": [
+    "tf_tole_alu"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:diesel_engine_cylinder",
+     4
+    ],
+    [
+     "item",
+     "tfmg:simple_engine_cylinder",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Cylindre diesel : 4 tôles d'aluminium. Cylindre simple : 4 plaques de fer + briquet à silex. Chaque bloc moteur indique les pièces à y insérer."
+  },
+  {
+   "cle": "tf_bougie",
+   "repere": "Bougies et vilebrequin",
+   "icone": "tfmg:spark_plug",
+   "x": 36.5,
+   "y": 15,
+   "apres": [
+    "tf_cylindre"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:spark_plug",
+     4
+    ],
+    [
+     "item",
+     "tfmg:engine_cylinder",
+     4
+    ],
+    [
+     "item",
+     "tfmg:crankshaft",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Bougie (fabrication mécanique) : silex au-dessus d'un lingot d'aluminium. Cylindre à essence : cylindre diesel + bougie. Vilebrequin : 3 fers à béton + 2 tôles d'aluminium."
+  },
+  {
+   "cle": "tf_moteur",
+   "repere": "Le moteur à pistons",
+   "icone": "tfmg:regular_engine",
+   "x": 38.75,
+   "y": 13,
+   "apres": [
+    "tf_cylindre"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:regular_engine",
+     4
+    ]
+   ],
+   "xp": 200,
+   "note": "Établi : 2 lingots d'acier, 3 plaques lourdes, 1 carter lourd = 2 blocs. Aligner jusqu'à 5 blocs, insérer cylindres et arbre, raccorder carburant et échappement, démarrer par un signal de redstone. Configurations I, V, W, U, boxer. Des tuyaux industriels en amélioration lui font puiser dans les réservoirs voisins.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_moteur_gros",
+   "repere": "Le gros moteur",
+   "icone": "tfmg:large_engine",
+   "x": 41,
+   "y": 13,
+   "apres": [
+    "tf_moteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:large_engine",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "Fabrication mécanique : 2 lingots d'acier, 1 lingot et 2 tôles d'aluminium, 4 mécanismes en acier, carter lourd, réservoir d'acier, 3 plaques lourdes. Même fonctionnement que le gros moteur simple, en plus efficace."
+  },
+  {
+   "cle": "tf_moteurs_speciaux",
+   "repere": "Moteurs en étoile et à turbine",
+   "icone": "tfmg:turbine_engine",
+   "x": 38.75,
+   "y": 15.25,
+   "apres": [
+    "tf_moteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:radial_engine",
+     1
+    ],
+    [
+     "item",
+     "tfmg:turbine_engine",
+     2
+    ],
+    [
+     "item",
+     "tfmg:turbine_blade",
+     2
+    ]
+   ],
+   "xp": 150,
+   "note": "Étoile : 4 pépites et 3 lingots d'acier, carter lourd, arbre. Turbine : 6 plaques lourdes, 2 tuyaux d'aluminium, carter lourd = 2 blocs ; elle reçoit des aubes (8 plaques de fer autour d'un arbre) à la place des cylindres.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_turbo",
+   "repere": "Le turbo",
+   "icone": "tfmg:turbo",
+   "x": 41,
+   "y": 15.25,
+   "apres": [
+    "tf_moteurs_speciaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:turbo",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Établi : 7 tuyaux d'aluminium, barreaux d'acier, hélice. Amélioration à poser sur un bloc moteur. Un turbo doré existe sans recette.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_boite",
+   "repere": "Boîte de vitesses et transmission",
+   "icone": "tfmg:transmission",
+   "x": 43,
+   "y": 13,
+   "apres": [
+    "tf_moteur_gros"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:engine_gearbox",
+     1
+    ],
+    [
+     "item",
+     "tfmg:transmission",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "Boîte : 4 vis, 3 arbres, mécanisme et carter en acier. Transmission : 3 tôles d'aluminium, 2 roues dentées en aluminium, feuille de plastique, 3 mécanismes en acier ; elle donne 6 rapports, point mort et marche arrière."
+  },
+  {
+   "cle": "tf_bobine",
+   "repere": "La bobine de cuivre",
+   "icone": "tfmg:copper_spool",
+   "x": 38.75,
+   "y": 8.25,
+   "apres": [
+    "tf_cuve"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:copper_spool",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Bobine vide : tailleur de pierre sur des planches durcies. Établi : 8 fils de cuivre autour d'une bobine vide. Clic droit avec la bobine sur deux isolateurs pour tirer un câble."
+  },
+  {
+   "cle": "tf_isolateur",
+   "repere": "Câbles et isolateurs",
+   "icone": "tfmg:cable_connector",
+   "x": 38.75,
+   "y": 10.5,
+   "apres": [
+    "tf_bobine"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:cable_connector",
+     4
+    ],
+    [
+     "item",
+     "tfmg:electric_post",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Isolateur brut : tailleur de pierre sur un bloc d'argile, puis cuisson. Connecteur : 3 pépites d'acier, isolateur, lingot de cuivre. Poteau électrique : 2 pépites d'acier, 2 fils de cuivre, lingot d'acier = 4. Gaine de câble : pépites d'acier, fils, caoutchouc = 8. La clé d'électricien change le groupe d'un composant."
+  },
+  {
+   "cle": "tf_silicium",
+   "repere": "Le silicium",
+   "icone": "tfmg:silicon_ingot",
+   "x": 41,
+   "y": 8.25,
+   "apres": [
+    "tf_bobine"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:silicon_ingot",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "Haut fourneau : 1 quartz = 40 mB de silicium liquide ; 144 mB dans un bassin de coulée = 1 lingot."
+  },
+  {
+   "cle": "tf_alliage",
+   "repere": "L'alliage magnétique",
+   "icone": "tfmg:magnetic_alloy_ingot",
+   "x": 43,
+   "y": 8.25,
+   "apres": [
+    "tf_silicium"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:magnetic_alloy_ingot",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "Mixeur chauffé : 2 nickels + 1 silicium + 2 aciers = 2 lingots. Presse : tôle magnétique."
+  },
+  {
+   "cle": "tf_enrouleuse",
+   "repere": "La bobineuse",
+   "icone": "tfmg:winding_machine",
+   "x": 45,
+   "y": 8.25,
+   "apres": [
+    "tf_alliage"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:winding_machine",
+     1
+    ],
+    [
+     "item",
+     "tfmg:electromagnetic_coil",
+     4
+    ]
+   ],
+   "xp": 120,
+   "note": "Établi : 2 lingots d'acier, arbre, plaque lourde, carter lourd, mécanisme en acier. Bobine électromagnétique : ébauche (lingot magnétique entre 2 pépites d'acier = 2) + bobine de cuivre dans la bobineuse entraînée ; on y règle le nombre de spires."
+  },
+  {
+   "cle": "tf_aimant",
+   "repere": "L'aimant",
+   "icone": "tfmg:magnet",
+   "x": 47,
+   "y": 8.25,
+   "apres": [
+    "tf_enrouleuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:magnet",
+     2
+    ]
+   ],
+   "xp": 100,
+   "note": "Le polariseur transforme un lingot magnétique en aimant, mais sa recette demande un voltmètre, qui demande lui-même un aimant. L'infobulle du lingot dit que la foudre lui fait « quelque chose » : c'est sans doute la voie du premier aimant, NON vérifiée dans les fichiers. À tester en jeu."
+  },
+  {
+   "cle": "tf_polariseur",
+   "repere": "Voltmètre et polariseur",
+   "icone": "tfmg:polarizer",
+   "x": 47,
+   "y": 6.25,
+   "apres": [
+    "tf_aimant",
+    "tf_condensateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:voltmeter",
+     1
+    ],
+    [
+     "item",
+     "tfmg:polarizer",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Voltmètre : 5 pépites et 2 lingots d'acier, boussole, aimant ; posé sur un composant, il se lit avec les lunettes d'ingénieur. Polariseur : 2 plaques de laiton, fil de cuivre, 2 condensateurs, voltmètre, 2 résistances, carter en acier."
+  },
+  {
+   "cle": "tf_condensateur",
+   "repere": "Le condensateur",
+   "icone": "tfmg:capacitor_item",
+   "x": 45,
+   "y": 6.25,
+   "apres": [
+    "tf_enrouleuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:capacitor_item",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Assemblage séquencé sur une plaque lourde : plaque de cuivre, papier, plaque de cuivre = 4."
+  },
+  {
+   "cle": "tf_constantan",
+   "repere": "Le constantan",
+   "icone": "tfmg:constantan_ingot",
+   "x": 45,
+   "y": 10.5,
+   "apres": [
+    "tf_enrouleuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:constantan_ingot",
+     4
+    ],
+    [
+     "item",
+     "tfmg:constantan_spool",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Mixeur chauffé : cuivre + nickel = 2 lingots. Tailleur de pierre : 2 fils par lingot ; 8 fils autour d'une bobine vide = bobine de constantan."
+  },
+  {
+   "cle": "tf_resistance",
+   "repere": "La résistance",
+   "icone": "tfmg:resistor",
+   "x": 47,
+   "y": 10.5,
+   "apres": [
+    "tf_constantan"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:resistor",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Ébauche à l'établi : fil de cuivre, feuille de plastique (ou boule de slime), fil de cuivre ; puis bobineuse avec une bobine de constantan, où l'on règle les ohms."
+  },
+  {
+   "cle": "tf_ampoule",
+   "repere": "L'éclairage",
+   "icone": "tfmg:light_bulb",
+   "x": 45,
+   "y": 12.75,
+   "apres": [
+    "tf_constantan"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:light_bulb",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 4 pépites de cuivre, fil de constantan, verre encadré, 3 pépites d'acier = 2. Brille selon la puissance reçue ; se teint. Lampes, plafonniers, tubes néon et feux tricolores en dérivent.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_generateur",
+   "repere": "Le générateur",
+   "icone": "tfmg:generator",
+   "x": 49.25,
+   "y": 8.25,
+   "apres": [
+    "tf_aimant"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:generator",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "Assemblage séquencé sur un arbre, 3 tours : condensateur, plaque lourde, bobinage de cuivre, aimant, mécanisme en acier, tournevis. Entraîné en rotation, il fournit environ 200 V et 8 kW au maximum (chiffres du ponder). Les composants d'un même groupe se partagent la tension.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "tf_rotor",
+   "repere": "Rotor et stators",
+   "icone": "tfmg:rotor",
+   "x": 51.5,
+   "y": 8.25,
+   "apres": [
+    "tf_generateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:rotor",
+     1
+    ],
+    [
+     "item",
+     "tfmg:stator",
+     3
+    ]
+   ],
+   "xp": 200,
+   "note": "Fabrication mécanique. Rotor : 12 bobines électromagnétiques, 8 lingots d'aluminium, 1 bloc d'acier. Stators (3 par fabrication) : 4 bobines, 3 aimants, 4 tôles d'aluminium, 1 bloc d'acier, 1 fil de cuivre. Leur assemblage en grand générateur n'a pas été vérifié dans les fichiers.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_moteur_elec",
+   "repere": "Le moteur électrique",
+   "icone": "tfmg:electric_motor",
+   "x": 49.25,
+   "y": 10.5,
+   "apres": [
+    "tf_generateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:electric_motor",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Assemblage séquencé sur un arbre, 3 tours : bobinage de cuivre, aimant, mécanisme en acier, tournevis."
+  },
+  {
+   "cle": "tf_accu",
+   "repere": "L'accumulateur",
+   "icone": "tfmg:accumulator",
+   "x": 51.5,
+   "y": 10.5,
+   "apres": [
+    "tf_moteur_elec"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:accumulator",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Établi : 4 tôles de plomb, fil de cuivre, 2 seaux d'acide sulfurique, bloc de plomb, carter industriel en aluminium. Variante au lithium. Se charge par le bas, se décharge lentement par le haut."
+  },
+  {
+   "cle": "tf_transfo",
+   "repere": "Transformateur et convertisseur",
+   "icone": "tfmg:transformer",
+   "x": 51.5,
+   "y": 6.25,
+   "apres": [
+    "tf_generateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:transformer",
+     1
+    ],
+    [
+     "item",
+     "tfmg:converter",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Transformateur : 5 tôles magnétiques, tôle de nickel, 2 fils de cuivre, carter en acier ; il reçoit deux bobines et sort une tension selon le rapport de leurs spires. Convertisseur : 2 tôles de plomb, 3 redstone, 3 fils, transformateur ; il convertit l'énergie de TFMG en FE (et l'inverse après un coup de clé)."
+  },
+  {
+   "cle": "tf_circuit_vide",
+   "repere": "La carte gravée",
+   "icone": "tfmg:etched_circuit_board",
+   "x": 49.25,
+   "y": 6.25,
+   "apres": [
+    "tf_condensateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:etched_circuit_board",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Carte vide : colorant vert au-dessus de 3 feuilles de plastique. Déployeur : plaque d'or = carte cuivrée. Cuve : carte cuivrée + 250 mB d'acide sulfurique = carte gravée."
+  },
+  {
+   "cle": "tf_transistor",
+   "repere": "Le transistor",
+   "icone": "tfmg:transistor_item",
+   "x": 49.25,
+   "y": 4.25,
+   "apres": [
+    "tf_circuit_vide"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:transistor_item",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "Semi-conducteur N : mixeur, poudre de soufre + silicium. P : lingot d'aluminium + silicium. Assemblage séquencé sur une feuille de plastique : fil de cuivre, N, P, N = 4 transistors."
+  },
+  {
+   "cle": "tf_circuit",
+   "repere": "Le circuit imprimé",
+   "icone": "tfmg:circuit_board",
+   "x": 51.5,
+   "y": 4.25,
+   "apres": [
+    "tf_transistor"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:circuit_board",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "Assemblage séquencé sur une carte gravée, 4 tours : condensateur, résistance, transistor, résistance.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tf_controle",
+   "repere": "Le contrôleur de moteur",
+   "icone": "tfmg:engine_controller",
+   "x": 53.75,
+   "y": 4.25,
+   "apres": [
+    "tf_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:engine_controller",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "Fabrication mécanique : 3 caoutchoucs, 2 voltmètres, arbre, 2 fils de cuivre, carter lourd, 2 circuits imprimés, mécanisme en acier. Se lie à un moteur en cliquant le contrôleur puis le moteur avec une transmission ; les commandes se règlent dans les touches du jeu."
+  },
+  {
+   "cle": "tf_pompe_elec",
+   "repere": "La pompe électrique",
+   "icone": "tfmg:electric_pump",
+   "x": 53.75,
+   "y": 6.25,
+   "apres": [
+    "tf_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:electric_pump",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Établi : 2 aimants, 2 condensateurs, 2 bobines électromagnétiques, circuit imprimé, pompe d'acier, fil de cuivre.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_four_arc",
+   "repere": "Le four à arc",
+   "icone": "tfmg:graphite_electrode",
+   "x": 53.75,
+   "y": 2.25,
+   "apres": [
+    "tf_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:fireproof_chemical_vat",
+     9
+    ],
+    [
+     "item",
+     "tfmg:graphite_electrode",
+     3
+    ]
+   ],
+   "xp": 300,
+   "note": "Cuve réfractaire : 4 blocs de briques réfractaires, caoutchouc, 2 circuits imprimés, cuve d'acier, carter lourd. Électrode de graphite : tailleur de pierre sur un bloc de coke. Cuve réfractaire d'au moins 9 blocs avec 3 électrodes de graphite : fer concassé + fondant + poudre de coke = 144 mB d'acier, la poudre de coke étant rendue 9 fois sur 10.",
+   "forme": "hexagon",
+   "taille": 1.5,
+   "facultative": true
+  },
+  {
+   "cle": "tf_lance_flammes",
+   "repere": "Le lance-flammes",
+   "icone": "tfmg:flamethrower",
+   "x": 55.75,
+   "y": 4.25,
+   "apres": [
+    "tf_controle"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:flamethrower",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Fabrication mécanique : barreaux d'aluminium, fil de cuivre, circuit imprimé, 2 tuyaux d'acier, réservoir d'acier, mécanisme en acier, bougie, lingot d'acier. Brûle gaz et liquides inflammables.",
+   "facultative": true
+  },
+  {
+   "cle": "tf_canon_avance",
+   "repere": "Le canon à patates avancé",
+   "icone": "tfmg:advanced_potato_cannon",
+   "x": 55.75,
+   "y": 6.25,
+   "apres": [
+    "tf_controle"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:advanced_potato_cannon",
+     1
+    ],
+    [
+     "item",
+     "tfmg:napalm_potato",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Fabrication mécanique : 3 tuyaux d'acier, réservoir d'acier, mécanisme en acier, circuit imprimé, fer à béton. Tire des patates au napalm : bec verseur, patate + 500 mB de napalm (mixeur : lingot d'aluminium + 1000 mB d'essence = 250 mB).",
+   "facultative": true
+  },
+  {
+   "cle": "tf_lame",
+   "repere": "La lame au lithium",
+   "icone": "tfmg:lithium_blade",
+   "x": 55.75,
+   "y": 2.25,
+   "apres": [
+    "tf_controle"
+   ],
+   "taches": [
+    [
+     "item",
+     "tfmg:lithium_blade",
+     1
+    ],
+    [
+     "item",
+     "tfmg:lithium_charge",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "Établi : plaque lourde, 2 tôles d'aluminium, épée en acier, bougie, circuit imprimé, fil de cuivre. Charge : feuille de plastique, 3 lingots de lithium, tôle d'aluminium. Allumée, elle consomme une charge et enflamme les ennemis.",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 6.5,
+   "y": 0
+  }
+ ]
+}

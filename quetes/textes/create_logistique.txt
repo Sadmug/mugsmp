@@ -1,0 +1,150 @@
+# Textes du chapitre « create_logistique » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:create_logistique]
+titre: Create : la logistique
+sous-titre:
+
+
+[cl_emballeur]
+# tâche : obtenir create:packager x1
+# après : cb_carton
+# note : bloc de carton (create:cardboard_block) + lingots de fer + redstone ; fabricable dès le palier 1
+titre: L'emballeur
+sous-titre:
+
+
+[cl_reemballeur]
+# tâche : obtenir create:repackager x1
+# après : cl_emballeur
+# facultative
+# note : conversion d'un emballeur à l'établi
+titre: Le réemballeur
+sous-titre:
+
+
+[cl_grenouille]
+# tâche : obtenir create:package_frogport x1
+# après : cl_emballeur, cb_coffre_fort
+# note : coffre-fort + alliage d'andésite + boule de slime
+titre: Le port-grenouille
+sous-titre:
+
+
+[cl_convoyeur]
+# tâche : obtenir create:chain_conveyor x2
+# après : cl_grenouille
+# note : carter en andésite + grand rouage
+titre: Convoyeur à chaîne
+sous-titre:
+
+
+[cl_boite_lettres]
+# tâche : obtenir create:{couleur}_postbox x1 (Boîte aux lettres (couleur au choix))
+# après : cl_grenouille
+# facultative
+# note : tonneau + alliage d'andésite + colorant
+titre: Boîte aux lettres
+sous-titre:
+
+
+[cl_abeilles]
+# tâche : obtenir create_mobile_packages:bee_port x1
+# tâche : obtenir create_mobile_packages:robo_bee x1
+# après : cl_boite_lettres, cl_transmetteur
+# facultative
+# note : Create Mobile Packages : port (alliage d'andésite, carter en andésite, transmetteur) ; robo-abeille (alliage d'andésite, coffre-fort, hélice, rayon de miel)
+titre: Ports à abeilles
+sous-titre:
+
+
+[cl_transmetteur]
+# tâche : obtenir create:transmitter x2
+# après : cl_emballeur, cb_plaque_cuivre
+# note : plaques de cuivre + paratonnerre + redstone
+titre: Le transmetteur
+sous-titre:
+
+
+[cl_lien_stock]
+# tâche : obtenir create:stock_link x2
+# après : cl_transmetteur, cb_coffre_fort
+# note : coffre-fort + transmetteur
+titre: Le lien de stock
+sous-titre:
+
+
+[cl_guichet]
+# tâche : obtenir create:stock_ticker x1
+# après : cl_lien_stock
+# note : lien de stock + lingots d'or + verre
+titre: Le guichet de stock
+sous-titre:
+
+
+[cl_demandeur]
+# tâche : obtenir create:redstone_requester x1
+# après : cl_guichet
+# note : lien de stock + lingots de fer + redstone
+titre: Demandeur à redstone
+sous-titre:
+
+
+[cl_nappe]
+# tâche : obtenir create:{couleur}_table_cloth x1 (Nappe (couleur au choix))
+# après : cl_guichet
+# facultative
+# note : laine + alliage d'andésite
+titre: Nappes
+sous-titre:
+
+
+[cl_filtre_colis]
+# tâche : obtenir create:package_filter x1
+# après : cl_lien_stock, cb_zinc
+# facultative
+# note : laine + pépites de zinc
+titre: Filtre à colis
+sous-titre:
+
+
+[cl_liaison]
+# tâche : obtenir create:redstone_link x2
+# après : cl_transmetteur
+# note : carter en andésite + transmetteur
+titre: Liaison redstone
+sous-titre:
+
+
+[cl_telecommande]
+# tâche : obtenir create:linked_controller x1
+# après : cl_liaison
+# facultative
+# note : liaison redstone + boutons en bois
+titre: Télécommande
+sous-titre:
+
+
+[cl_jauge_usine]
+# tâche : obtenir create:factory_gauge x1
+# après : cl_lien_stock, cl_mecanisme
+# note : lien de stock + mécanisme de précision : demande le palier 2
+titre: Jauge d'usine
+sous-titre:
+
+
+[cl_emballeur_mobile]
+# tâche : obtenir create_mobile_packages:mobile_packager x1
+# après : cl_emballeur, cl_plaque_laiton
+# facultative
+# note : Create Mobile Packages : emballeur + carton + plaques de laiton + bâton : demande le palier 2
+titre: Emballeur mobile
+sous-titre:
+

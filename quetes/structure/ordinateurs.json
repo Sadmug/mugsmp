@@ -1,0 +1,473 @@
+{
+ "nom": "ordinateurs",
+ "repere": "Ordinateurs",
+ "icone": "computercraft:computer_normal",
+ "groupe": "tech",
+ "ordre": 50,
+ "quetes": [
+  {
+   "cle": "or_ordinateur",
+   "repere": "L'ordinateur",
+   "icone": "computercraft:computer_normal",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "computercraft:computer_normal",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Établi : 7 pierres (pierre lisse, pas de la pierre taillée), 1 poudre de redstone au centre, 1 vitre en bas au milieu. Aucun prérequis d'un autre mod. Tout le chapitre est facultatif."
+  },
+  {
+   "cle": "or_premier",
+   "repere": "Premier programme",
+   "icone": "computercraft:computer_normal",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "or_ordinateur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Clic droit sur l'ordinateur posé pour ouvrir son écran et taper des commandes ; les programmes s'écrivent en Lua."
+  },
+  {
+   "cle": "or_ecran",
+   "repere": "Écran",
+   "icone": "computercraft:monitor_normal",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "or_premier"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:monitor_normal",
+     4
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 8 pierres autour d'une vitre, donne 1. Plusieurs écrans accolés forment un grand écran. Aucune dépendance de recette avec les autres périphériques : la chaîne ne sert qu'à les présenter dans l'ordre."
+  },
+  {
+   "cle": "or_haut_parleur",
+   "repere": "Haut-parleur",
+   "icone": "computercraft:speaker",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "or_ecran"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:speaker",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 7 pierres, 1 bloc musical au centre, 1 poudre de redstone en bas au milieu."
+  },
+  {
+   "cle": "or_imprimante",
+   "repere": "Imprimante",
+   "icone": "computercraft:printer",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "or_haut_parleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:printer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 7 pierres, 1 poudre de redstone au centre, 1 colorant en bas au milieu. Elle demande du papier et de l'encre (colorant)."
+  },
+  {
+   "cle": "or_page",
+   "repere": "Page imprimée",
+   "icone": "computercraft:printed_page",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "or_imprimante"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:printed_page",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "Sort de l'imprimante quand un programme imprime. À l'établi, plusieurs pages + 1 ficelle font une liasse ; avec 1 cuir en plus, un livre imprimé."
+  },
+  {
+   "cle": "or_lecteur",
+   "repere": "Lecteur de disquettes",
+   "icone": "computercraft:disk_drive",
+   "x": 2.5,
+   "y": -2,
+   "apres": [
+    "or_ordinateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:disk_drive",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 7 pierres, 2 poudres de redstone (centre et bas au milieu). Se pose contre l'ordinateur."
+  },
+  {
+   "cle": "or_disquette",
+   "repere": "Disquette",
+   "icone": "computercraft:disk",
+   "x": 4.5,
+   "y": -2,
+   "apres": [
+    "or_lecteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:disk",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Recette spéciale de l'établi (type computercraft:disk, ingrédients définis dans le code du mod et non dans un fichier). Sert à transporter des programmes d'un ordinateur à l'autre."
+  },
+  {
+   "cle": "or_cable",
+   "repere": "Câble réseau",
+   "icone": "computercraft:cable",
+   "x": 2.5,
+   "y": 2,
+   "apres": [
+    "or_ordinateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:cable",
+     6
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 1 poudre de redstone au centre, 4 pierres en croix. Donne 6."
+  },
+  {
+   "cle": "or_modem",
+   "repere": "Modem filaire",
+   "icone": "computercraft:wired_modem",
+   "x": 4.5,
+   "y": 2,
+   "apres": [
+    "or_cable"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:wired_modem",
+     2
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 8 pierres autour d'une poudre de redstone. Seul dans l'établi, il se change en modem bloc complet (wired_modem_full) et inversement. Relie par câble ordinateurs et périphériques éloignés. Sert aussi à fabriquer l'adaptateur numérique (chapitre Électricité)."
+  },
+  {
+   "cle": "or_relais",
+   "repere": "Relais à redstone",
+   "icone": "computercraft:redstone_relay",
+   "x": 6.5,
+   "y": 2,
+   "apres": [
+    "or_modem"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:redstone_relay",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "Établi : 1 modem filaire au centre, 4 poudres de redstone sur les côtés, 4 pierres dans les coins. Permet à un ordinateur de lire et d'émettre des signaux de redstone à distance."
+  },
+  {
+   "cle": "or_sans_fil",
+   "repere": "Modem sans fil",
+   "icone": "computercraft:wireless_modem_normal",
+   "x": 4.5,
+   "y": 4,
+   "apres": [
+    "or_modem"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:wireless_modem_normal",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 8 pierres autour d'une perle de l'Ender. Aucune dépendance de recette avec le modem filaire."
+  },
+  {
+   "cle": "or_sans_fil_avance",
+   "repere": "Modem de l'Ender",
+   "icone": "computercraft:wireless_modem_advanced",
+   "x": 9,
+   "y": 4,
+   "apres": [
+    "or_sans_fil",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:wireless_modem_advanced",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 8 lingots d'or autour d'un œil de l'Ender. L'œil demande de la poudre de blaze, donc le palier 2."
+  },
+  {
+   "cle": "or_tortue",
+   "repere": "Tortue",
+   "icone": "computercraft:turtle_normal",
+   "x": -3,
+   "y": 0,
+   "apres": [
+    "or_ordinateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:turtle_normal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Établi : 7 lingots de fer, 1 ordinateur au centre, 1 coffre en bois en bas au milieu. Un ordinateur qui se déplace, pose et casse des blocs, avec son propre inventaire ; il lui faut du combustible."
+  },
+  {
+   "cle": "or_miniere",
+   "repere": "Tortue minière",
+   "icone": "minecraft:diamond_pickaxe",
+   "x": -5.5,
+   "y": -2,
+   "apres": [
+    "or_tortue"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond_pickaxe",
+     1
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "forme": "circle",
+   "note": "À l'établi : une tortue + une pioche en diamant (l'outil s'installe sur un côté de la tortue). La pioche est consommée : la case à cocher confirme l'assemblage."
+  },
+  {
+   "cle": "or_outils",
+   "repere": "Autres outils de tortue",
+   "icone": "minecraft:crafting_table",
+   "x": -5.5,
+   "y": 0,
+   "apres": [
+    "or_tortue"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "Une tortue accepte deux améliorations, une par côté : hache, pelle, houe ou épée en diamant, établi, haut-parleur, modem sans fil ou de l'Ender."
+  },
+  {
+   "cle": "or_tortue_avancee",
+   "repere": "Tortue avancée",
+   "icone": "computercraft:turtle_advanced",
+   "x": -5.5,
+   "y": 2,
+   "apres": [
+    "or_tortue"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:turtle_advanced",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Deux voies : 7 lingots d'or + 1 ordinateur avancé + 1 coffre en bois, ou une tortue normale entourée de 7 lingots d'or avec 1 bloc d'or en bas (elle garde ses réglages)."
+  },
+  {
+   "cle": "or_poche",
+   "repere": "Ordinateur de poche",
+   "icone": "computercraft:pocket_computer_normal",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "or_ordinateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:pocket_computer_normal",
+     1
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 7 pierres, 1 pomme dorée au centre, 1 vitre en bas au milieu. Un ordinateur qui s'utilise en main."
+  },
+  {
+   "cle": "or_poche_avancee",
+   "repere": "Ordinateur de poche avancé",
+   "icone": "computercraft:pocket_computer_advanced",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "or_poche"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:pocket_computer_advanced",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Deux voies : 7 lingots d'or + 1 pomme dorée + 1 vitre, ou un ordinateur de poche normal entouré de 7 lingots d'or."
+  },
+  {
+   "cle": "or_poche_modem",
+   "repere": "Poche connectée",
+   "icone": "computercraft:wireless_modem_normal",
+   "x": -2,
+   "y": 4.5,
+   "apres": [
+    "or_poche"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "À l'établi, un ordinateur de poche reçoit une amélioration : modem sans fil, modem de l'Ender ou haut-parleur."
+  },
+  {
+   "cle": "or_avance",
+   "repere": "Ordinateur avancé",
+   "icone": "computercraft:computer_advanced",
+   "x": 0,
+   "y": -3,
+   "apres": [
+    "or_ordinateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:computer_advanced",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Deux voies : 7 lingots d'or + 1 poudre de redstone + 1 vitre, ou un ordinateur normal entouré de 7 lingots d'or (il garde son contenu). L'ordinateur de commande (computer_command) demande un bloc de commande : impossible en survie."
+  },
+  {
+   "cle": "or_ecran_avance",
+   "repere": "Écran avancé",
+   "icone": "computercraft:monitor_advanced",
+   "x": 2.5,
+   "y": -4,
+   "apres": [
+    "or_avance"
+   ],
+   "taches": [
+    [
+     "item",
+     "computercraft:monitor_advanced",
+     4
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "forme": "circle",
+   "note": "Établi : 8 lingots d'or autour d'une vitre. Donne 4. Aucune dépendance de recette avec l'ordinateur avancé."
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 6.75,
+   "y": 4
+  }
+ ]
+}

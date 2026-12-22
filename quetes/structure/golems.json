@@ -1,0 +1,1072 @@
+{
+ "nom": "golems",
+ "repere": "Golems modulaires",
+ "icone": "modulargolems:metal_golem_holder",
+ "groupe": "aventure",
+ "ordre": 50,
+ "quetes": [
+  {
+   "cle": "go_depart",
+   "repere": "Argile, cuivre et bâtons",
+   "icone": "minecraft:clay_ball",
+   "x": 3,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "minecraft:clay_ball",
+     4
+    ],
+    [
+     "item",
+     "minecraft:copper_ingot",
+     1
+    ],
+    [
+     "item",
+     "minecraft:stick",
+     4
+    ]
+   ],
+   "xp": 10,
+   "note": "Ingrédients du gabarit de golem : 1 lingot de cuivre, 4 bâtons, 4 boules d'argile.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "go_gabarit",
+   "repere": "Gabarit de golem",
+   "icone": "modulargolems:metal_golem_template",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "go_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:metal_golem_template",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "1 lingot de cuivre, 4 bâtons, 4 boules d'argile. Un gabarit par pièce de golem ; il en faut aussi pour les établis, les baguettes et les armes. Succès du mod : « Craft a Golem Template and use Stone Cutter to cut it into a golem part ».",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "go_etabli_simple",
+   "repere": "Établi à golems simple",
+   "icone": "modulargolems:golem_workbench_simple",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "go_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:golem_workbench_simple",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 gabarit, 1 établi, 1 meule, 1 tailleur de pierre, 1 table de forgeron. Interface : emplacements pour le gabarit, la pièce ou le matériau, le golem et l'amélioration. Un message du mod indique qu'une des deux tables ne permet pas de retirer les améliorations ; laquelle n'a pas été vérifié."
+  },
+  {
+   "cle": "go_hache_diamant",
+   "repere": "Hache de golem en diamant",
+   "icone": "modulargolems:diamond_golem_axe",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "go_etabli_simple"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:diamond_golem_axe",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 gabarits, 4 diamants, 2 bâtons. Arme pour grand golem de métal, et base de la hache de découpe."
+  },
+  {
+   "cle": "go_hache_decoupe",
+   "repere": "Hache de découpe",
+   "icone": "modulargolems:golem_slicing_axe",
+   "x": 12,
+   "y": 0,
+   "apres": [
+    "go_hache_diamant",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:golem_slicing_axe",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Table de forgeron : hache de golem en diamant + 1 tailleur de pierre + modèle d'amélioration en netherite. Infobulle : quand un golem de métal tue certains ennemis avec cette hache, une pièce de golem du matériau correspondant tombe (golem de fer, Warden, Ferrous Wroughtnaut, boss de Cataclysm)."
+  },
+  {
+   "cle": "go_echo",
+   "repere": "Éclats d'écho",
+   "icone": "minecraft:echo_shard",
+   "x": 12,
+   "y": 2.5,
+   "apres": [
+    "go_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:echo_shard",
+     2
+    ]
+   ],
+   "xp": 50,
+   "note": "Coffres des cités anciennes (Overworld, sous terre). Il en faut 2 pour l'établi complet. L'éclat d'écho est aussi le matériau « sculk » des pièces de golem."
+  },
+  {
+   "cle": "go_etabli",
+   "repere": "Établi à golems complet",
+   "icone": "modulargolems:golem_workbench",
+   "x": 14,
+   "y": 0,
+   "apres": [
+    "go_hache_decoupe",
+    "go_echo"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:golem_workbench",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Établi simple au centre, hache de découpe, 2 éclats d'écho, 2 éclats d'améthyste, 1 enclume, 2 redstones.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "go_auto",
+   "repere": "Montage par Create",
+   "icone": "create:deployer",
+   "x": 16,
+   "y": 0,
+   "apres": [
+    "go_etabli_simple"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:deployer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Guide du mod : avec Create, un déployeur applique les améliorations sans coût d'expérience. Les pièces se montent aussi en assemblage séquencé (déployeur + presse) avec le lingot du matériau.",
+   "facultative": true
+  },
+  {
+   "cle": "go_outils",
+   "repere": "Tailleur de pierre et enclume",
+   "icone": "minecraft:stonecutter",
+   "x": 6,
+   "y": -2.5,
+   "apres": [
+    "go_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:stonecutter",
+     1
+    ],
+    [
+     "item",
+     "minecraft:anvil",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Guide du mod : le tailleur de pierre découpe un gabarit en pièce (corps, bras, jambes), l'enclume applique les lingots du matériau sur la pièce, puis l'établi normal assemble les pièces en porte-golem."
+  },
+  {
+   "cle": "go_chien_corps",
+   "repere": "Chien : le corps",
+   "icone": "modulargolems:dog_golem_body",
+   "x": 4,
+   "y": -4.5,
+   "apres": [
+    "go_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:dog_golem_body",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 gabarit au tailleur de pierre, puis lingots à l'enclume. Le chien est le golem le moins cher : deux pièces seulement. Le corps porte l'attaque et 70 % de la vie."
+  },
+  {
+   "cle": "go_chien_pattes",
+   "repere": "Chien : les pattes",
+   "icone": "modulargolems:dog_golem_legs",
+   "x": 4,
+   "y": -6.5,
+   "apres": [
+    "go_chien_corps"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:dog_golem_legs",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 gabarit au tailleur de pierre, puis lingots à l'enclume. Les pattes portent la vitesse et 30 % de la vie."
+  },
+  {
+   "cle": "go_chien",
+   "repere": "Golem chien",
+   "icone": "modulargolems:dog_golem_holder",
+   "x": 4,
+   "y": -8.5,
+   "apres": [
+    "go_chien_pattes"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:dog_golem_holder",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Établi : corps + pattes de chien (les deux déjà garnis d'un matériau). Guide : rapide, forte attaque, peu de vie. Clic droit avec un objet, ou accroupi + clic, pour le faire asseoir.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "go_invoquer",
+   "repere": "Poser et reprendre un golem",
+   "icone": "modulargolems:dog_golem_holder",
+   "x": 2,
+   "y": -8.5,
+   "apres": [
+    "go_chien"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Guide : clic droit avec le porte-golem sur un bloc pour faire apparaître le golem ; clic droit à main vide sur le golem pour le reprendre."
+  },
+  {
+   "cle": "go_reparer",
+   "repere": "Réparer un golem",
+   "icone": "minecraft:anvil",
+   "x": 2,
+   "y": -10.5,
+   "apres": [
+    "go_invoquer"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Guide : à l'enclume, porte-golem + lingots du matériau du corps ; chaque lingot rend 1/4 de la vie maximale. Un golem de métal se soigne aussi en lui donnant directement le lingot. À sa mort, un golem ne laisse qu'un lingot par pièce (sauf amélioration de recyclage)."
+  },
+  {
+   "cle": "go_hum_corps",
+   "repere": "Humanoïde : le corps",
+   "icone": "modulargolems:humanoid_golem_body",
+   "x": 6,
+   "y": -4.5,
+   "apres": [
+    "go_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:humanoid_golem_body",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 gabarit au tailleur de pierre, puis lingots à l'enclume."
+  },
+  {
+   "cle": "go_hum_bras",
+   "repere": "Humanoïde : les bras",
+   "icone": "modulargolems:humanoid_golem_arms",
+   "x": 6,
+   "y": -6.5,
+   "apres": [
+    "go_hum_corps"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:humanoid_golem_arms",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 gabarit au tailleur de pierre, puis lingots à l'enclume. Les bras portent l'attaque."
+  },
+  {
+   "cle": "go_hum_jambes",
+   "repere": "Humanoïde : les jambes",
+   "icone": "modulargolems:humanoid_golem_legs",
+   "x": 6,
+   "y": -8.5,
+   "apres": [
+    "go_hum_bras"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:humanoid_golem_legs",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 gabarit au tailleur de pierre, puis lingots à l'enclume."
+  },
+  {
+   "cle": "go_humanoide",
+   "repere": "Golem humanoïde",
+   "icone": "modulargolems:humanoid_golem_holder",
+   "x": 6,
+   "y": -10.5,
+   "apres": [
+    "go_hum_jambes"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:humanoid_golem_holder",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "Établi : corps + bras + jambes d'humanoïde. Guide : utilise armure, armes de mêlée, arc, arbalète, trident et bouclier.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "go_hum_equipe",
+   "repere": "Équiper l'humanoïde",
+   "icone": "minecraft:iron_chestplate",
+   "x": 6,
+   "y": -12.5,
+   "apres": [
+    "go_humanoide"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "Guide : clic droit sur le golem avec une pièce d'équipement pour la lui donner ; accroupi + clic droit pour tout lui retirer. Il ne frappe en zone que s'il tient une épée. Succès « Fully Equipped » : armure complète, épée et bouclier.",
+   "facultative": true
+  },
+  {
+   "cle": "go_metal_corps",
+   "repere": "Grand golem : le corps",
+   "icone": "modulargolems:metal_golem_body",
+   "x": 8,
+   "y": -4.5,
+   "apres": [
+    "go_outils",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:metal_golem_body",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Recette verrouillée jusqu'au palier 3. 1 gabarit au tailleur de pierre, puis lingots à l'enclume. Le matériau du corps est celui qui sert aux réparations."
+  },
+  {
+   "cle": "go_metal_bras",
+   "repere": "Grand golem : les deux bras",
+   "icone": "modulargolems:metal_golem_arm",
+   "x": 8,
+   "y": -6.5,
+   "apres": [
+    "go_metal_corps"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:metal_golem_arm",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "Un gabarit par bras au tailleur de pierre, puis lingots à l'enclume. Il en faut deux."
+  },
+  {
+   "cle": "go_metal_jambes",
+   "repere": "Grand golem : les jambes",
+   "icone": "modulargolems:metal_golem_legs",
+   "x": 8,
+   "y": -8.5,
+   "apres": [
+    "go_metal_bras"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:metal_golem_legs",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gabarit au tailleur de pierre, puis lingots à l'enclume."
+  },
+  {
+   "cle": "go_metal",
+   "repere": "Grand golem de métal",
+   "icone": "modulargolems:metal_golem_holder",
+   "x": 8,
+   "y": -10.5,
+   "apres": [
+    "go_metal_jambes"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:metal_golem_holder",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "Établi : corps + 2 bras + jambes. Guide : proche du golem de fer ; reçoit des armures et armes spéciales par la baguette de commandement.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "go_metal_arme",
+   "repere": "Arme de grand golem",
+   "icone": "modulargolems:iron_golem_sword",
+   "x": 8,
+   "y": -12.5,
+   "apres": [
+    "go_metal"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:iron_golem_sword",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Épée : 2 gabarits, 5 lingots de fer, 2 bâtons. Hache : 4 fers. Lance : 3 fers. Mêmes recettes en diamant ; netherite par table de forgeron. Arc mécanique : 2 gabarits, 3 chaînes, 4 fers.",
+   "facultative": true
+  },
+  {
+   "cle": "go_metal_armure",
+   "repere": "Armure de grand golem",
+   "icone": "modulargolems:roman_guard_helmet",
+   "x": 10,
+   "y": -12.5,
+   "apres": [
+    "go_metal"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:roman_guard_helmet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Casque de garde romain : 1 gabarit, 1 redstone, 5 casques en fer. Plastron : 6 plastrons en fer. Jambières : 3 jambières en fer. Bottes : 2 bottes en fer. Séries suivantes en diamant (wind spirit) et en netherite (barbaric vanguard).",
+   "facultative": true
+  },
+  {
+   "cle": "go_mat_fer",
+   "repere": "Matériau : le fer",
+   "icone": "minecraft:iron_ingot",
+   "x": 6,
+   "y": 2.5,
+   "apres": [
+    "go_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "Matériaux de base du mod : cuivre, fer, or, netherite, sculk (éclat d'écho). Chaque matériau donne des statistiques et des capacités différentes ; JEI (touche R sur une pièce) affiche le détail."
+  },
+  {
+   "cle": "go_mat_cuivre_or",
+   "repere": "Matériaux : cuivre et or",
+   "icone": "minecraft:gold_ingot",
+   "x": 4,
+   "y": 2.5,
+   "apres": [
+    "go_mat_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:copper_ingot",
+     8
+    ],
+    [
+     "item",
+     "minecraft:gold_ingot",
+     8
+    ]
+   ],
+   "xp": 20,
+   "facultative": true
+  },
+  {
+   "cle": "go_mat_andesite",
+   "repere": "Matériaux de Create",
+   "icone": "create:andesite_alloy",
+   "x": 4,
+   "y": 4.5,
+   "apres": [
+    "go_mat_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:andesite_alloy",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "Create fournit : alliage d'andésite (guide : peu cher à réparer, résistance à la magie), zinc, laiton, carton (guide : le moins cher, peu de vie), barre de chocolat, revêtement de train.",
+   "facultative": true
+  },
+  {
+   "cle": "go_mat_twilight",
+   "repere": "Métaux de la Twilight Forest",
+   "icone": "twilightforest:knightmetal_ingot",
+   "x": 8,
+   "y": 2.5,
+   "apres": [
+    "go_mat_fer",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:ironwood_ingot",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "Matériaux reconnus : ironwood, steeleaf, knightmetal, fiery (lingots de la Twilight Forest).",
+   "facultative": true
+  },
+  {
+   "cle": "go_mat_netherite",
+   "repere": "Matériau : la netherite",
+   "icone": "minecraft:netherite_ingot",
+   "x": 10,
+   "y": 2.5,
+   "apres": [
+    "go_mat_fer",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     4
+    ]
+   ],
+   "xp": 100,
+   "facultative": true
+  },
+  {
+   "cle": "go_mat_wroughtnaut",
+   "repere": "Lingot du Wroughtnaut",
+   "icone": "modulargolems:wroughtnaut_ingot",
+   "x": 8,
+   "y": 4.5,
+   "apres": [
+    "go_mat_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:wroughtnaut_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "4 gabarits, 4 lingots de fer, et au centre la hache ou le casque du Ferrous Wroughtnaut (Mowzie's Mobs).",
+   "facultative": true
+  },
+  {
+   "cle": "go_mat_cataclysm",
+   "repere": "Métaux de Cataclysm",
+   "icone": "cataclysm:ignitium_ingot",
+   "x": 10,
+   "y": 4.5,
+   "apres": [
+    "go_mat_netherite"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:ignitium_ingot",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Matériaux reconnus : ignitium (guide : boules de feu d'Ignis), witherite (rayon laser, missiles), cursium, métal ancien. Lingots lâchés par les boss de Cataclysm.",
+   "facultative": true
+  },
+  {
+   "cle": "go_vierge",
+   "repere": "Amélioration vierge",
+   "icone": "modulargolems:empty_upgrade",
+   "x": 11,
+   "y": -2.5,
+   "apres": [
+    "go_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:empty_upgrade",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 éclat d'améthyste, 4 lingots de fer, 4 boules d'argile (fabricable dès le palier 1, mais inutile sans golem). Guide : les améliorations s'appliquent à l'enclume sur le porte-golem ; nombre limité par golem ; la meule les retire toutes.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "go_am_diamant",
+   "repere": "Amélioration : armure",
+   "icone": "modulargolems:diamond",
+   "x": 10,
+   "y": -4.5,
+   "apres": [
+    "go_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:diamond",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Amélioration vierge entourée de 8 diamants. Guide : ajoute de l'armure, 2 niveaux au plus. Version netherite (4 lingots de netherite + 4 diamants) : armure et robustesse.",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_quartz",
+   "repere": "Amélioration : attaque",
+   "icone": "modulargolems:quartz",
+   "x": 12,
+   "y": -4.5,
+   "apres": [
+    "go_vierge",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:quartz",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Amélioration vierge, 4 blocs de quartz, 4 quartz. Guide : augmente un peu les dégâts, 5 niveaux au plus.",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_or",
+   "repere": "Amélioration : régénération",
+   "icone": "modulargolems:gold",
+   "x": 12,
+   "y": -6.5,
+   "apres": [
+    "go_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:gold",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Amélioration vierge, 4 pommes dorées, 4 carottes dorées. Guide : un niveau de régénération par amélioration, 5 au plus.",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_feu",
+   "repere": "Amélioration : immunité au feu",
+   "icone": "modulargolems:fire_immune",
+   "x": 14,
+   "y": -4.5,
+   "apres": [
+    "go_vierge",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:fire_immune",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Amélioration vierge + 4 crèmes de magma. Guide : immunité au feu, flotte sur la lave. Immunité à la foudre : 4 paratonnerres.",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_vitesse",
+   "repere": "Amélioration : vitesse",
+   "icone": "modulargolems:speed",
+   "x": 16,
+   "y": -4.5,
+   "apres": [
+    "go_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:speed",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Amélioration vierge + 1 patte de lapin. Guide : augmente un peu la vitesse, 5 niveaux au plus.",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_eau",
+   "repere": "Améliorations : eau",
+   "icone": "modulargolems:float",
+   "x": 16,
+   "y": -6.5,
+   "apres": [
+    "go_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:float",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Flotteur : amélioration vierge + 1 bateau (le golem flotte). Nage : amélioration vierge + 1 cœur de la mer. Éponge : 4 éponges mouillées (moins de dégâts d'explosion, les explosions ne cassent pas de blocs).",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_ramassage",
+   "repere": "Amélioration : ramassage",
+   "icone": "modulargolems:pickup",
+   "x": 18,
+   "y": -4.5,
+   "apres": [
+    "go_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:pickup",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Amélioration vierge, 3 entonnoirs, 1 seau de lave, 2 perles de l'Ender. Guide : le golem ramasse objets et expérience et les donne au joueur, 3 niveaux. Il peut détruire les objets qu'il ne peut pas ranger, sauf avec l'ajout « No Destroy » (amélioration vierge + tête de zombie).",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_recyclage",
+   "repere": "Amélioration : recyclage",
+   "icone": "modulargolems:recycle",
+   "x": 18,
+   "y": -6.5,
+   "apres": [
+    "go_vierge",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:recycle",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Amélioration vierge, 1 totem d'immortalité, 1 ancre de réapparition, 2 perles de l'Ender. Guide : à sa mort le golem laisse un porte-golem réparable à 0 de vie, rendu directement au propriétaire s'il est présent."
+  },
+  {
+   "cle": "go_am_taille",
+   "repere": "Amélioration : taille",
+   "icone": "modulargolems:size_upgrade",
+   "x": 20,
+   "y": -4.5,
+   "apres": [
+    "go_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:size_upgrade",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Amélioration vierge, 4 blocs de fer, 4 blocs de cuivre. Guide : augmente taille, vitesse, vie et portée, 2 niveaux ; un chien y gagne une place de passager.",
+   "facultative": true
+  },
+  {
+   "cle": "go_am_monture",
+   "repere": "Amélioration : monture",
+   "icone": "modulargolems:mount_upgrade",
+   "x": 20,
+   "y": -6.5,
+   "apres": [
+    "go_am_taille"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:mount_upgrade",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Amélioration vierge + 1 selle. Guide : pour le chien seulement ; il n'attaque plus et n'est plus pris pour cible.",
+   "facultative": true
+  },
+  {
+   "cle": "go_extension",
+   "repere": "Emplacement supplémentaire",
+   "icone": "modulargolems:diamond_expansion_template",
+   "x": 14,
+   "y": -2.5,
+   "apres": [
+    "go_vierge",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:diamond_expansion_template",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 améliorations vierges, 4 diamants, 1 modèle d'amélioration en netherite. Table de forgeron : porte-golem + ce modèle + 1 lingot de fer. Ajoute 1 emplacement d'amélioration, une seule fois par golem. La version netherite (3 lingots de netherite, 1 étoile du Nether) en ajoute un autre.",
+   "facultative": true
+  },
+  {
+   "cle": "go_bag_commande",
+   "repere": "Baguette de commandement",
+   "icone": "modulargolems:command_wand",
+   "x": 2,
+   "y": 2.5,
+   "apres": [
+    "go_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:command_wand",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 gabarit, 2 lingots d'or, 2 bâtons. Guide : clic droit pour changer le mode des golems (suivre, garder, rester sur place, escouade, patrouille…) ; accroupi + clic droit sur un golem pour voir ses statistiques et régler son équipement ; frapper une cible avec la baguette lance tous les golems proches dessus."
+  },
+  {
+   "cle": "go_bag_rappel",
+   "repere": "Baguette de rappel",
+   "icone": "modulargolems:retrieval_wand",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "go_bag_commande"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:retrieval_wand",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gabarit, 2 perles de l'Ender, 2 bâtons. Guide : reprend un golem visé jusqu'à 64 blocs ; accroupi + clic droit en l'air reprend tous les golems dans un rayon de 20 blocs.",
+   "facultative": true
+  },
+  {
+   "cle": "go_bag_invocation",
+   "repere": "Baguette d'invocation",
+   "icone": "modulargolems:summon_wand",
+   "x": -2,
+   "y": 2.5,
+   "apres": [
+    "go_bag_rappel"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:summon_wand",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gabarit, 2 distributeurs, 2 bâtons. Guide : pose un golem de l'inventaire sur le bloc visé ; accroupi + clic droit pose tous les golems de l'inventaire autour de soi.",
+   "facultative": true
+  },
+  {
+   "cle": "go_carte",
+   "repere": "Carte de configuration",
+   "icone": "modulargolems:white_config_card",
+   "x": 2,
+   "y": 4.5,
+   "apres": [
+    "go_bag_commande"
+   ],
+   "taches": [
+    [
+     "choix",
+     "modulargolems:{couleur}_config_card",
+     1,
+     "Carte de configuration (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gabarit entouré de 4 papiers ; se teint ensuite. Guide : clic droit sur un golem pour lui donner la configuration (mode par défaut, cibles à attaquer ou à épargner, filtre de ramassage, verrou anti-ramassage). En main secondaire, les baguettes ne visent que les golems de cette carte.",
+   "facultative": true
+  },
+  {
+   "cle": "go_bag_cavalier",
+   "repere": "Baguette de cavalier",
+   "icone": "modulargolems:rider_wand",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "go_bag_commande",
+    "go_chien"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:rider_wand",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gabarit, 2 bannières blanches, 2 bâtons. Guide : clic droit sur un golem chien pour le monter ; pour descendre, clic droit avec la baguette (la touche accroupi fait couler le chien dans l'eau).",
+   "facultative": true
+  },
+  {
+   "cle": "go_bag_escouade",
+   "repere": "Baguette d'escouade",
+   "icone": "modulargolems:squad_wand",
+   "x": -2,
+   "y": 4.5,
+   "apres": [
+    "go_carte"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:squad_wand",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gabarit, 1 bannière blanche, 1 bâton. Guide : désigne un capitaine (il lui faut une carte de configuration) ; les golems de la même carte en mode escouade le suivent.",
+   "facultative": true
+  },
+  {
+   "cle": "go_patrouille",
+   "repere": "Enregistreur de patrouille",
+   "icone": "modulargolems:patrol_path_recorder",
+   "x": 2,
+   "y": 6.5,
+   "apres": [
+    "go_carte"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:patrol_path_recorder",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Sans forme : 1 gabarit, 1 carte, 1 poche d'encre. Guide : on enregistre un circuit en cliquant des blocs espacés de moins de 16 blocs, puis on le met dans la carte de configuration.",
+   "facultative": true
+  },
+  {
+   "cle": "go_bag_omni",
+   "repere": "Baguette universelle",
+   "icone": "modulargolems:omnipotent_wand_command",
+   "x": -2,
+   "y": 6.5,
+   "apres": [
+    "go_bag_invocation",
+    "go_bag_cavalier"
+   ],
+   "taches": [
+    [
+     "item",
+     "modulargolems:omnipotent_wand_command",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Baguettes de commandement, d'invocation, de rappel et de cavalier + 2 lingots d'or + 1 bloc de redstone. Réunit les baguettes en une seule.",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier3",
+   "x": 8,
+   "y": -2.5
+  },
+  {
+   "quete": "p_palier2",
+   "x": 10,
+   "y": 6.75
+  }
+ ]
+}

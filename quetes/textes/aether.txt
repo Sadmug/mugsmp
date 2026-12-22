@@ -1,0 +1,453 @@
+# Textes du chapitre « aether » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:aether]
+titre: L'Aether
+sous-titre:
+
+
+[ae_debut]
+# tâche : obtenir aether:skyroot_log x16
+# après : p_aether
+# note : les outils de l'Aether prennent des bâtons de skyroot (aether:skyroot_stick, fait en planches de skyroot)
+titre: Le bois de skyroot
+sous-titre:
+
+
+[ae_pioche_bois]
+# tâche : obtenir aether:skyroot_pickaxe x1
+# après : ae_debut
+# note : planches de skyroot (tag skyroot_tool_crafting) + bâtons de skyroot
+titre: La pioche en skyroot
+sous-titre:
+
+
+[ae_holystone]
+# tâche : obtenir aether:holystone x32
+# après : ae_pioche_bois
+# note : pierre de l'Aether ; sert à l'autel, au congélateur, à l'incubateur et au combineur
+titre: La holystone
+sous-titre:
+
+
+[ae_pioche_pierre]
+# tâche : obtenir aether:holystone_pickaxe x1
+# après : ae_holystone
+titre: La pioche en holystone
+sous-titre:
+
+
+[ae_ambrosium]
+# tâche : obtenir aether:ambrosium_shard x16
+# après : ae_pioche_pierre
+# note : minerai aether:ambrosium_ore ; torche d'ambrosium = éclat + bâton de skyroot
+titre: L'ambrosium
+sous-titre:
+
+
+[ae_zanite]
+# tâche : obtenir aether:zanite_gemstone x8
+# après : ae_ambrosium
+# note : minerai aether:zanite_ore ; avancement zanite, parent de craft_altar
+titre: La zanite
+sous-titre:
+
+
+[ae_pioche_zanite]
+# tâche : obtenir aether:zanite_pickaxe x1
+# après : ae_zanite
+titre: La pioche en zanite
+sous-titre:
+
+
+[ae_autel]
+# tâche : obtenir aether:altar x1
+# après : ae_pioche_zanite
+# note : holystone + gemme de zanite ; recettes de type aether:enchanting : gravitite enchantée, baie enchantée, pierre de soin, verre de quicksoil, sarbacane enchantée
+titre: L'autel
+sous-titre:
+
+
+[ae_gravitite]
+# tâche : obtenir aether:enchanted_gravitite x4
+# après : ae_autel
+# note : minerai aether:gravitite_ore passé à l'autel (recette enchanted_gravitite_enchanting)
+titre: La gravitite enchantée
+sous-titre:
+
+
+[ae_pioche_grav]
+# tâche : obtenir aether:gravitite_pickaxe x1
+# après : ae_gravitite
+titre: La pioche en gravitite
+sous-titre:
+
+
+[ae_armure_grav]
+# tâche : obtenir aether:gravitite_helmet x1
+# tâche : obtenir aether:gravitite_chestplate x1
+# tâche : obtenir aether:gravitite_leggings x1
+# tâche : obtenir aether:gravitite_boots x1
+# tâche : obtenir aether:gravitite_gloves x1
+# après : ae_pioche_grav
+# note : avancement gravitite_armor : les quatre pièces et les gants
+titre: L'armure de gravitite
+sous-titre:
+
+
+[ae_seau]
+# tâche : obtenir aether:skyroot_bucket x1
+# après : ae_debut
+# note : motif du seau, en planches de skyroot
+titre: Le seau en skyroot
+sous-titre:
+
+
+[ae_livre]
+# tâche : obtenir aether:book_of_lore x1
+# après : ae_debut
+# facultative
+# note : livre + un objet du tag aether:book_of_lore_materials ; avancements read_lore et loreception
+titre: Le livre du savoir
+sous-titre:
+
+
+[ae_torche]
+# tâche : obtenir aether:ambrosium_torch x16
+# après : ae_ambrosium
+titre: Les torches d'ambrosium
+sous-titre:
+
+
+[ae_armure_zanite]
+# tâche : obtenir aether:zanite_helmet x1
+# tâche : obtenir aether:zanite_chestplate x1
+# tâche : obtenir aether:zanite_leggings x1
+# tâche : obtenir aether:zanite_boots x1
+# après : ae_zanite
+titre: L'armure de zanite
+sous-titre:
+
+
+[ae_gants]
+# tâche : obtenir aether:zanite_gloves x1
+# après : ae_armure_zanite
+# note : emplacement d'accessoire ; existent en cuir, fer, or, diamant, zanite, gravitite
+titre: Les gants
+sous-titre:
+
+
+[ae_anneau]
+# tâche : obtenir aether:zanite_ring x1
+# après : ae_gants
+# note : anneaux à fabriquer : iron_ring, zanite_ring
+titre: Un anneau
+sous-titre:
+
+
+[ae_pendentif]
+# tâche : obtenir aether:zanite_pendant x1
+# après : ae_anneau
+# note : gemmes de zanite + ficelle ; golden_pendant : lingots d'or + ficelle
+titre: Un pendentif
+sous-titre:
+
+
+[ae_cape]
+# tâche : obtenir aether:{couleur}_cape x1 (Cape (couleur au choix))
+# après : ae_pendentif
+# note : laine blanche ; blue_cape en laine bleue, bleu clair ou cyan
+titre: Une cape
+sous-titre:
+
+
+[ae_baie]
+# tâche : obtenir aether:blue_berry x8
+# après : ae_debut
+titre: Les baies bleues
+sous-titre:
+
+
+[ae_baie_ench]
+# tâche : obtenir aether:enchanted_berry x4
+# après : ae_autel
+# note : baie bleue à l'autel
+titre: La baie enchantée
+sous-titre:
+
+
+[ae_pierre_soin]
+# tâche : obtenir aether:healing_stone x1
+# après : ae_baie_ench
+# note : holystone à l'autel
+titre: La pierre de soin
+sous-titre:
+
+
+[ae_icestone]
+# tâche : obtenir aether:icestone x8
+# après : ae_autel
+# note : avancement icestone, enfant de craft_altar
+titre: L'icestone
+sous-titre:
+
+
+[ae_congelateur]
+# tâche : obtenir aether:freezer x1
+# après : ae_icestone
+# note : holystone, icestone et planches de skyroot ; recettes de type aether:freezing
+titre: Le congélateur
+sous-titre:
+
+
+[ae_anneau_glace]
+# tâche : obtenir aether:ice_ring x1
+# après : ae_congelateur
+# note : un anneau (tag freezable_rings) au congélateur ; ice_pendant de même avec un pendentif
+titre: L'anneau de glace
+sous-titre:
+
+
+[ae_petale]
+# tâche : obtenir aether:aechor_petal x2
+# après : ae_baie
+# note : lâché par aether:aechor_plant ; sarbacane dorée + pétale = poison_dart_shooter
+titre: Le pétale d'aechor
+sous-titre:
+
+
+[ae_incubateur]
+# tâche : obtenir aether:incubator x1
+# après : ae_petale
+# note : holystone + torche d'ambrosium ; chaîne d'avancements obtain_egg, incubate_moa, black_moa
+titre: L'incubateur
+sous-titre:
+
+
+[ae_moa]
+# tâche : case à cocher
+# après : ae_incubateur
+# note : œufs aether:blue_moa_egg, white_moa_egg, black_moa_egg ; les coffres du donjon d'argent en contiennent (bleu, blanc)
+titre: Faire éclore un moa
+sous-titre:
+
+
+[ae_monter]
+# tâche : case à cocher
+# après : ae_moa
+# note : avancement black_moa : chevaucher un moa ; selle dans les coffres de récompense des donjons de bronze et d'argent
+titre: Monter un moa
+sous-titre:
+
+
+[ae_nuage]
+# tâche : obtenir aether:cold_aercloud x4
+# tâche : obtenir aether:blue_aercloud x4
+# après : ae_baie
+# note : le zephyr lâche cold_aercloud, le swet bleu lâche blue_aercloud et swet_ball ; avancement blue_aercloud
+titre: Les aerclouds
+sous-titre:
+
+
+[ae_parachute]
+# tâche : obtenir aether:cold_parachute x1
+# après : ae_nuage
+# note : en cold_aercloud ; golden_parachute en golden_aercloud
+titre: Le parachute
+sous-titre:
+
+
+[ae_ambre]
+# tâche : obtenir aether:golden_amber x4
+# après : ae_parachute
+# note : bûche de chêne doré (golden_oak_log) récoltée avec un outil du tag aether:golden_amber_harvesters, ou écorcée
+titre: L'ambre dorée
+sous-titre:
+
+
+[ae_sarbacane]
+# tâche : obtenir aether:golden_dart_shooter x1
+# tâche : obtenir aether:golden_dart x8
+# après : ae_ambre
+# note : sarbacane : planches de skyroot + ambre dorée ; fléchettes : ambre dorée, bâton de skyroot, plume
+titre: La sarbacane dorée
+sous-titre:
+
+
+[ae_bronze]
+# tâche : vaincre aether:sentry x5
+# après : ae_debut
+# note : les sentries lâchent carved_stone et sentry_stone ; attention aux coffres mimics (aether:mimic)
+titre: Le donjon de bronze
+sous-titre:
+
+
+[ae_slider]
+# tâche : vaincre aether:slider x1
+# après : ae_bronze
+# note : lâche bronze_dungeon_key ; avancement bronze_dungeon
+titre: Le Slider
+sous-titre:
+
+
+[ae_tresor_bronze]
+# tâche : case à cocher
+# après : ae_slider
+# note : table bronze_dungeon_treasure : hammer_of_kingbdogz, valkyrie_lance, sentry_boots ; récompenses : phoenix_bow, flaming_sword, lightning_knife, cloud_staff, agility_cape, shield_of_repulsion, armure de Neptune
+titre: Le trésor de bronze
+sous-titre:
+
+
+[ae_valkyrie]
+# tâche : vaincre aether:valkyrie x10
+# tâche : obtenir aether:victory_medal x10
+# après : ae_tresor_bronze
+# note : donjon d'argent ; chaque valkyrie lâche aether:victory_medal
+titre: Les valkyries
+sous-titre:
+
+
+[ae_reine]
+# tâche : vaincre aether:valkyrie_queen x1
+# après : ae_valkyrie
+# note : lâche silver_dungeon_key ; avancement silver_dungeon
+titre: La Valkyrie Queen
+sous-titre:
+
+
+[ae_tresor_argent]
+# tâche : case à cocher
+# après : ae_reine
+# note : table silver_dungeon_treasure : holy_sword, lightning_sword, invisibility_cloak, regeneration_stone, équipement de valkyrie ; avancements valkyrie_loot, regen_stone
+titre: Le trésor d'argent
+sous-titre:
+
+
+[ae_soleil]
+# tâche : vaincre aether:sun_spirit x1
+# après : ae_tresor_argent
+# note : donjon d'or ; lâche gold_dungeon_key et sun_altar ; avancement gold_dungeon
+titre: Le Sun Spirit
+sous-titre:
+
+
+[ae_tresor_or]
+# tâche : case à cocher
+# après : ae_soleil
+# note : table gold_dungeon_treasure : armure du phénix (5 pièces), life_shard ; récompenses : vampire_blade, pig_slayer, iron_bubble, armure de gravitite
+titre: Le trésor d'or
+sous-titre:
+
+
+[ae_neptune]
+# tâche : obtenir aether_treasure_reforging:neptune_mesh x1
+# après : ae_tresor_bronze
+# note : Aether: Treasure Reforging : une pièce de Neptune fondue au four ; neptune_upgrade_smithing_template ajouté au coffre de récompense de bronze ; pièce de zanite + maille + gabarit = pièce de Neptune
+titre: La maille de Neptune
+sous-titre:
+
+
+[ae_valkyrum]
+# tâche : obtenir aether_treasure_reforging:valkyrum_ingot x1
+# après : ae_tresor_argent
+# note : un objet de valkyrie fondu au four ; valkyrie_upgrade_smithing_template ajouté au coffre de récompense d'argent ; pièce ou outil de gravitite + lingot + gabarit
+titre: Le valkyrum
+sous-titre:
+
+
+[ae_pyral]
+# tâche : obtenir aether_treasure_reforging:pyral_ingot x1
+# après : ae_tresor_or
+# note : une pièce du phénix fondue au four, ou pyral_shard (sun_altar fondu) + obsidienne ; phoenix_upgrade_smithing_template ajouté au coffre de récompense d'or
+titre: Le pyral
+sous-titre:
+
+
+[ae_skyjade]
+# tâche : obtenir deep_aether:skyjade x8
+# après : ae_debut
+# note : Deep Aether : minerai deep_aether:skyjade_ore
+titre: Le skyjade
+sous-titre:
+
+
+[ae_pioche_sj]
+# tâche : obtenir deep_aether:skyjade_pickaxe x1
+# après : ae_skyjade
+# note : skyjade + bâtons de skyroot
+titre: La pioche en skyjade
+sous-titre:
+
+
+[ae_armure_sj]
+# tâche : obtenir deep_aether:skyjade_helmet x1
+# tâche : obtenir deep_aether:skyjade_chestplate x1
+# tâche : obtenir deep_aether:skyjade_leggings x1
+# tâche : obtenir deep_aether:skyjade_boots x1
+# après : ae_pioche_sj
+titre: L'armure de skyjade
+sous-titre:
+
+
+[ae_combineur]
+# tâche : obtenir deep_aether:combiner x1
+# après : ae_skyjade
+# note : skyjade, holystone, planches de skyroot, éclat d'ambrosium ; recettes de type deep_aether:combining (antidote, fourrage à moa)
+titre: Le combineur
+sous-titre:
+
+
+[ae_fourrage]
+# tâche : obtenir deep_aether:moa_fodder x1
+# après : ae_combineur
+# note : combineur : ambre dorée + frozen_goldenleaf_berries + baie bleue (saut), icestone (résistance au feu) ou quail_egg (sauts en plus)
+titre: Le fourrage à moa
+sous-titre:
+
+
+[ae_laiton]
+# tâche : vaincre deep_aether:eots_controller x1
+# après : ae_armure_sj
+# note : donjon de laiton (structure deep_aether:brass_dungeon) ; lâche brass_dungeon_key ; coffres : cloud_cape, aercloud_necklace, blade_of_luck, armure stormforged ; avancement brass_dungeon
+titre: L'œil de la tempête
+sous-titre:
+
+
+[ae_chromatique]
+# tâche : obtenir deep_aether:chromatic_aercloud x1
+# après : ae_combineur
+titre: L'aercloud chromatique
+sous-titre:
+
+
+[ae_stratus]
+# tâche : obtenir deep_aether:stratus_ingot x1
+# après : ae_chromatique, ae_gravitite
+# note : sans forme : gravitite enchantée, gemme de zanite, éclat d'ambrosium, skyjade, aercloud chromatique
+titre: Le stratus
+sous-titre:
+
+
+[ae_armure_stratus]
+# tâche : obtenir deep_aether:stratus_chestplate x1
+# après : ae_stratus, ae_soleil
+# note : table de forgeron : pièce de gravitite + lingot de stratus + stratus_smithing_template (loot modifier gold_loot_stratus_upgrade : donjon d'or) ; avancement stratus_armor
+titre: L'armure de stratus
+sous-titre:
+
+
+[ae_citadelle]
+# tâche : case à cocher
+# après : ae_debut
+# facultative
+# note : structures ajoutées par Aether Villages, Deep Aether et Explore Ruins : olympic_citadel, altar_camp, holy_shrine, moa_nest, sky_lake, valkyrie_library, valkyrie_ship, small_hellfire_dungeon
+titre: La citadelle olympienne
+sous-titre:
+

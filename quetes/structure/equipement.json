@@ -1,0 +1,1429 @@
+{
+ "nom": "equipement",
+ "repere": "S'équiper",
+ "icone": "minecraft:iron_chestplate",
+ "groupe": "aventure",
+ "ordre": 10,
+ "quetes": [
+  {
+   "cle": "eq_depart",
+   "repere": "Outils en pierre",
+   "icone": "minecraft:stone_pickaxe",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "minecraft:stone_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "minecraft:stone_axe",
+     1
+    ],
+    [
+     "item",
+     "minecraft:stone_sword",
+     1
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "eq_fer",
+   "repere": "Lingots de fer",
+   "icone": "minecraft:iron_ingot",
+   "x": 2,
+   "y": 0,
+   "apres": [
+    "eq_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_ingot",
+     8
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "eq_outils_fer",
+   "repere": "Outils en fer",
+   "icone": "minecraft:iron_pickaxe",
+   "x": 4,
+   "y": 0,
+   "apres": [
+    "eq_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_axe",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_shovel",
+     1
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "eq_epee_fer",
+   "repere": "Épée en fer",
+   "icone": "minecraft:iron_sword",
+   "x": 4,
+   "y": -2,
+   "apres": [
+    "eq_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_sword",
+     1
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "eq_bouclier",
+   "repere": "Bouclier",
+   "icone": "minecraft:shield",
+   "x": 6,
+   "y": -2,
+   "apres": [
+    "eq_epee_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:shield",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "recette vanilla : 6 planches + 1 lingot de fer. Shield API est une bibliothèque technique (aucun objet, aucune recette dans son fichier) : rien à présenter aux joueurs"
+  },
+  {
+   "cle": "eq_arc",
+   "repere": "Arc et flèches",
+   "icone": "minecraft:bow",
+   "x": 0,
+   "y": -2,
+   "apres": [
+    "eq_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:bow",
+     1
+    ],
+    [
+     "item",
+     "minecraft:arrow",
+     16
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "eq_arbalete",
+   "repere": "Arbalète",
+   "icone": "minecraft:crossbow",
+   "x": -2,
+   "y": -2,
+   "apres": [
+    "eq_arc"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:crossbow",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true
+  },
+  {
+   "cle": "eq_armure_fer_haut",
+   "repere": "Casque et plastron en fer",
+   "icone": "minecraft:iron_chestplate",
+   "x": 4,
+   "y": 2,
+   "apres": [
+    "eq_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_helmet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_chestplate",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "eq_armure_fer_bas",
+   "repere": "Jambières et bottes en fer",
+   "icone": "minecraft:iron_leggings",
+   "x": 6,
+   "y": 2,
+   "apres": [
+    "eq_armure_fer_haut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_leggings",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_boots",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "eq_diamant",
+   "repere": "Diamants",
+   "icone": "minecraft:diamond",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "eq_outils_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond",
+     3
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "le minerai de diamant demande une pioche en fer au minimum (vanilla)"
+  },
+  {
+   "cle": "eq_pioche_diamant",
+   "repere": "Pioche en diamant",
+   "icone": "minecraft:diamond_pickaxe",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "eq_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond_pickaxe",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "eq_epee_diamant",
+   "repere": "Épée en diamant",
+   "icone": "minecraft:diamond_sword",
+   "x": 8,
+   "y": -2,
+   "apres": [
+    "eq_diamant",
+    "eq_epee_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond_sword",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "eq_armure_diamant",
+   "repere": "Armure en diamant",
+   "icone": "minecraft:diamond_chestplate",
+   "x": 8,
+   "y": 2,
+   "apres": [
+    "eq_diamant",
+    "eq_armure_fer_bas"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond_helmet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:diamond_chestplate",
+     1
+    ],
+    [
+     "item",
+     "minecraft:diamond_leggings",
+     1
+    ],
+    [
+     "item",
+     "minecraft:diamond_boots",
+     1
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "eq_obsidienne",
+   "repere": "Obsidienne",
+   "icone": "minecraft:obsidian",
+   "x": 10,
+   "y": -2,
+   "apres": [
+    "eq_pioche_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:obsidian",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "se mine seulement à la pioche en diamant ou mieux (vanilla)"
+  },
+  {
+   "cle": "eq_table_ench",
+   "repere": "Table d'enchantement",
+   "icone": "minecraft:enchanting_table",
+   "x": 12,
+   "y": -2,
+   "apres": [
+    "eq_obsidienne"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:enchanting_table",
+     1
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "recette vanilla : 4 obsidiennes, 2 diamants, 1 livre. Apothic Enchanting change son fonctionnement (Eterna, Quanta, Arcana, niveaux au-delà de 30) : tout le détail est dans le chapitre Apotheosis"
+  },
+  {
+   "cle": "eq_lapis",
+   "repere": "Lapis-lazuli",
+   "icone": "minecraft:lapis_lazuli",
+   "x": 14,
+   "y": -2,
+   "apres": [
+    "eq_table_ench"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:lapis_lazuli",
+     16
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "eq_enclume",
+   "repere": "Enclume",
+   "icone": "minecraft:anvil",
+   "x": 10,
+   "y": 2,
+   "apres": [
+    "eq_pioche_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:anvil",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "recette vanilla : 3 blocs de fer + 4 lingots de fer, soit 31 lingots"
+  },
+  {
+   "cle": "eq_forgeron",
+   "repere": "Table de forgeron",
+   "icone": "minecraft:smithing_table",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "eq_enclume"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:smithing_table",
+     1
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "sert au netherite, aux armes runiques de Simply Swords, aux armures de Fantasy Armor, à sertir les gemmes d'Apotheosis et aux revêtements de Silent Gear (recettes de type smithing lues dans chaque mod)"
+  },
+  {
+   "cle": "eq_meule",
+   "repere": "Meule",
+   "icone": "minecraft:grindstone",
+   "x": 14,
+   "y": 2,
+   "apres": [
+    "eq_forgeron"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:grindstone",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true
+  },
+  {
+   "cle": "eq_bc_combos",
+   "repere": "Les combos",
+   "icone": "minecraft:iron_sword",
+   "x": 4,
+   "y": -4,
+   "apres": [
+    "eq_epee_fer"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Better Combat : chaque type d'arme a sa suite d'attaques (fichiers weapon_attributes : épée 3 attaques, katana 4, claymore 3, hallebarde 4 chez Simply Swords...). Réglages serveur lus dans config/bettercombat/server.json5 : balayage vanilla désactivé, balayage retravaillé activé, pas d'attaque à travers les murs. Touche « Feint » et bascule « Mine with weapons » dans les contrôles"
+  },
+  {
+   "cle": "eq_bc_deux_mains",
+   "repere": "Armes à deux mains",
+   "icone": "simplyswords:iron_claymore",
+   "x": 6,
+   "y": -4,
+   "apres": [
+    "eq_bc_combos"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Better Combat marque certaines armes « Two-Handed » dans l'infobulle. À deux mains chez Simply Swords (fichiers weapon_attributes) : claymore, grande hache, grand marteau, glaive, hallebarde, katana, lame jumelle. Non vérifié dans les fichiers : ce qui arrive exactement à l'objet tenu en main secondaire"
+  },
+  {
+   "cle": "eq_bc_double",
+   "repere": "Deux armes à la fois",
+   "icone": "simplyswords:iron_sai",
+   "x": 8,
+   "y": -4,
+   "apres": [
+    "eq_bc_deux_mains"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "config/bettercombat/server.json5 : dual_wielding_attack_speed_multiplier = 1.2, dégâts main principale et main secondaire à 1.0"
+  },
+  {
+   "cle": "eq_weaponmaster",
+   "repere": "Armes portées sur soi",
+   "icone": "minecraft:diamond_sword",
+   "x": 2,
+   "y": -4,
+   "apres": [
+    "eq_bc_combos"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "YDM's Weapon Master : purement visuel, affiche armes, bouclier, bannière et carquois sur le corps du joueur. Touche « Open Settings » (catégorie YDM's Weapon Master) pour régler position, rotation, taille et partie du corps. Aucun objet, aucune recette"
+  },
+  {
+   "cle": "eq_ss_epee_longue",
+   "repere": "Épée longue",
+   "icone": "simplyswords:iron_longsword",
+   "x": 2,
+   "y": -8,
+   "apres": [
+    "eq_bc_combos"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_longsword",
+     1
+    ]
+   ],
+   "xp": 15,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Simply Swords, famille de base : 2 lingots de fer + 1 bâton en diagonale. 15 familles d'armes, chacune en fer, or, diamant, netherite et runique. Une main, portée +0.1"
+  },
+  {
+   "cle": "eq_ss_rapiere",
+   "repere": "Rapière",
+   "icone": "simplyswords:iron_rapier",
+   "x": 4,
+   "y": -6,
+   "apres": [
+    "eq_ss_epee_longue"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_rapier",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer + 1 bâton (diagonale inverse de l'épée longue). Une main"
+  },
+  {
+   "cle": "eq_ss_coutelas",
+   "repere": "Coutelas",
+   "icone": "simplyswords:iron_cutlass",
+   "x": 6,
+   "y": -6,
+   "apres": [
+    "eq_ss_rapiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_cutlass",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer, 1 pépite de fer, 1 bâton. Une main, 4 attaques (hérite de la faucille de Better Combat)"
+  },
+  {
+   "cle": "eq_ss_katana",
+   "repere": "Katana",
+   "icone": "simplyswords:iron_katana",
+   "x": 8,
+   "y": -6,
+   "apres": [
+    "eq_ss_rapiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_katana",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "1 bâton + 2 lingots de fer sur une ligne. Deux mains, 4 attaques"
+  },
+  {
+   "cle": "eq_ss_sai",
+   "repere": "Saï",
+   "icone": "simplyswords:iron_sai",
+   "x": 10,
+   "y": -6,
+   "apres": [
+    "eq_ss_rapiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_sai",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "1 lingot de fer + 1 bâton. Une main, portée très courte (-0.7)"
+  },
+  {
+   "cle": "eq_ss_claymore",
+   "repere": "Claymore",
+   "icone": "simplyswords:iron_claymore",
+   "x": 4,
+   "y": -8,
+   "apres": [
+    "eq_ss_epee_longue"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_claymore",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer, 4 pépites de fer, 1 bâton. Deux mains, portée +0.25"
+  },
+  {
+   "cle": "eq_ss_grande_hache",
+   "repere": "Grande hache",
+   "icone": "simplyswords:iron_greataxe",
+   "x": 6,
+   "y": -8,
+   "apres": [
+    "eq_ss_claymore"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_greataxe",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "3 lingots de fer, 2 pépites de fer, 2 bâtons. Deux mains"
+  },
+  {
+   "cle": "eq_ss_grand_marteau",
+   "repere": "Grand marteau",
+   "icone": "simplyswords:iron_greathammer",
+   "x": 8,
+   "y": -8,
+   "apres": [
+    "eq_ss_claymore"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_greathammer",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "3 lingots de fer, 3 pépites de fer, 1 bâton. Deux mains"
+  },
+  {
+   "cle": "eq_ss_lame_jumelle",
+   "repere": "Lame jumelle",
+   "icone": "simplyswords:iron_twinblade",
+   "x": 10,
+   "y": -8,
+   "apres": [
+    "eq_ss_claymore"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_twinblade",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer + 1 bâton au centre. Deux mains, portée +0.5"
+  },
+  {
+   "cle": "eq_ss_glaive_guerre",
+   "repere": "Glaive de guerre",
+   "icone": "simplyswords:iron_warglaive",
+   "x": 12,
+   "y": -8,
+   "apres": [
+    "eq_ss_claymore"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_warglaive",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer, 1 pépite de fer, 1 bâton. Une main"
+  },
+  {
+   "cle": "eq_ss_lance",
+   "repere": "Lance",
+   "icone": "simplyswords:iron_spear",
+   "x": 4,
+   "y": -10,
+   "apres": [
+    "eq_ss_epee_longue"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_spear",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "1 lingot de fer + 2 bâtons en diagonale. Une main, se manie comme un trident de Better Combat"
+  },
+  {
+   "cle": "eq_ss_glaive",
+   "repere": "Glaive",
+   "icone": "simplyswords:iron_glaive",
+   "x": 6,
+   "y": -10,
+   "apres": [
+    "eq_ss_lance"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_glaive",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer + 2 bâtons. Deux mains, portée +0.5"
+  },
+  {
+   "cle": "eq_ss_hallebarde",
+   "repere": "Hallebarde",
+   "icone": "simplyswords:iron_halberd",
+   "x": 8,
+   "y": -10,
+   "apres": [
+    "eq_ss_lance"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_halberd",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "3 lingots de fer, 1 pépite de fer, 2 bâtons. Deux mains, portée +1.5, 4 attaques"
+  },
+  {
+   "cle": "eq_ss_faux",
+   "repere": "Faux",
+   "icone": "simplyswords:iron_scythe",
+   "x": 10,
+   "y": -10,
+   "apres": [
+    "eq_ss_lance"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_scythe",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "3 lingots de fer + 3 bâtons. Deux mains, portée +0.5 (catégorie faux de Better Combat)"
+  },
+  {
+   "cle": "eq_ss_chakram",
+   "repere": "Chakram",
+   "icone": "simplyswords:iron_chakram",
+   "x": 12,
+   "y": -10,
+   "apres": [
+    "eq_ss_lance"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:iron_chakram",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "2 lingots de fer, 4 pépites de fer, 1 bâton. Une main, portée +2.5"
+  },
+  {
+   "cle": "eq_ss_diamant",
+   "repere": "Arme Simply Swords en diamant",
+   "icone": "simplyswords:diamond_longsword",
+   "x": 14,
+   "y": -6,
+   "apres": [
+    "eq_ss_epee_longue",
+    "eq_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:diamond_longsword",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "mêmes formes de recette qu'en fer, avec des diamants. La quête demande l'épée longue ; les 14 autres familles existent aussi en diamant"
+  },
+  {
+   "cle": "eq_ia_guerrier",
+   "repere": "Armure de guerrier",
+   "icone": "immersive_armors:warrior_chestplate",
+   "x": 6,
+   "y": 4,
+   "apres": [
+    "eq_armure_fer_bas"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:warrior_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Immersive Armors : 10 armures complètes (casque, plastron, jambières, bottes). Plastron de guerrier : plastron en cuir + 4 lingots de fer + 1 cuir. Effets de chaque armure non lus dans les fichiers (dans le code du mod)"
+  },
+  {
+   "cle": "eq_ia_bois",
+   "repere": "Armure en bois",
+   "icone": "immersive_armors:wooden_chestplate",
+   "x": 2,
+   "y": 4,
+   "apres": [
+    "eq_ia_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:wooden_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "plastron : 8 bûches"
+  },
+  {
+   "cle": "eq_ia_os",
+   "repere": "Armure en os",
+   "icone": "immersive_armors:bone_chestplate",
+   "x": 4,
+   "y": 4,
+   "apres": [
+    "eq_ia_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:bone_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "plastron : 8 os"
+  },
+  {
+   "cle": "eq_ia_lourde",
+   "repere": "Armure lourde",
+   "icone": "immersive_armors:heavy_chestplate",
+   "x": 8,
+   "y": 4,
+   "apres": [
+    "eq_ia_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:heavy_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "plastron : 4 blocs de fer + 4 lingots de fer"
+  },
+  {
+   "cle": "eq_ia_slime",
+   "repere": "Armure de slime",
+   "icone": "immersive_armors:slime_chestplate",
+   "x": 4,
+   "y": 6,
+   "apres": [
+    "eq_ia_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:slime_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "plastron : 8 boules de slime"
+  },
+  {
+   "cle": "eq_ia_steampunk",
+   "repere": "Armure steampunk",
+   "icone": "immersive_armors:steampunk_chestplate",
+   "x": 6,
+   "y": 6,
+   "apres": [
+    "eq_ia_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:steampunk_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "plastron : 5 lingots d'or, 1 boussole, 1 horloge, 1 piston"
+  },
+  {
+   "cle": "eq_ia_prismarine",
+   "repere": "Armure de prismarine",
+   "icone": "immersive_armors:prismarine_chestplate",
+   "x": 8,
+   "y": 6,
+   "apres": [
+    "eq_ia_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:prismarine_chestplate",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "plastron : 7 éclats de prismarine + 1 cœur de la mer"
+  },
+  {
+   "cle": "eq_curios",
+   "repere": "Les emplacements d'accessoires",
+   "icone": "artifacts:lucky_scarf",
+   "x": -2,
+   "y": 0,
+   "apres": [
+    "eq_depart"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Curios ajoute des emplacements d'accessoires à l'inventaire. Emplacements vus dans les fichiers : tête, collier, mains, ceinture, pieds (Artifacts), anneau et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)"
+  },
+  {
+   "cle": "eq_artefact",
+   "repere": "Un premier artefact",
+   "icone": "artifacts:running_shoes",
+   "x": -4,
+   "y": 0,
+   "apres": [
+    "eq_curios"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Artifacts : aucun artefact ne se fabrique (seule recette du mod : cuire le Everlasting Beef en Eternal Steak). On les trouve dans les coffres de structures (mine abandonnée, donjon, pyramide, temple de jungle, épave, trésor enfoui, avant-poste, manoir, forteresse, cité antique, coffres de village...), par archéologie, et sur les mimics"
+  },
+  {
+   "cle": "eq_mimic",
+   "repere": "Le mimic",
+   "icone": "artifacts:mimic_spawn_egg",
+   "x": -6,
+   "y": 0,
+   "apres": [
+    "eq_artefact"
+   ],
+   "taches": [
+    [
+     "kill",
+     "artifacts:mimic",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "Artifacts génère des campements souterrains (worldgen underground_campsite). Table de butin du mimic : un artefact à chaque fois"
+  },
+  {
+   "cle": "eq_relique",
+   "repere": "Une relique",
+   "icone": "relics_rpgs:lesser_evasion",
+   "x": -4,
+   "y": 2,
+   "apres": [
+    "eq_curios"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "Relics (série RPG) : reliques classées en 4 niveaux, placées dans les coffres de structures par config/rpg_series/loot_equipment_v2.json. Six figurines ont une recette (2 gemmes de Jewelry + 1 lingot d'or), mais cette recette porte une condition « fabric » : non vérifié qu'elle fonctionne sur NeoForge. Emplacement exact de la relique non vérifié"
+  },
+  {
+   "cle": "eq_anneau",
+   "repere": "Un anneau",
+   "icone": "jewelry:gold_ring",
+   "x": -2,
+   "y": 2,
+   "apres": [
+    "eq_curios"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:gold_ring",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Jewelry : anneau en or = 4 lingots d'or (existe aussi en cuivre et en fer). Anneau à gemme = 1 gemme + 3 lingots d'or. Les gemmes viennent du minerai « gem vein ». Atelier : jewelers kit (cuivre, fer, or, 3 planches)"
+  },
+  {
+   "cle": "eq_collier",
+   "repere": "Un collier",
+   "icone": "jewelry:emerald_necklace",
+   "x": -2,
+   "y": 4,
+   "apres": [
+    "eq_anneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:emerald_necklace",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "collier d'émeraude : 1 ficelle, 1 lingot d'or, 1 émeraude en colonne. Même forme avec un diamant"
+  },
+  {
+   "cle": "eq_debris",
+   "repere": "Débris antiques",
+   "icone": "minecraft:ancient_debris",
+   "x": 19,
+   "y": 0,
+   "apres": [
+    "eq_forgeron",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ancient_debris",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Nether seulement. Avant le palier 2, le script des paliers retire débris, fragments et lingots de netherite des coffres"
+  },
+  {
+   "cle": "eq_fragments",
+   "repere": "Fragments de netherite",
+   "icone": "minecraft:netherite_scrap",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "eq_debris"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_scrap",
+     4
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "eq_netherite",
+   "repere": "Lingot de netherite",
+   "icone": "minecraft:netherite_ingot",
+   "x": 23,
+   "y": 0,
+   "apres": [
+    "eq_fragments"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "recette vanilla : 4 fragments + 4 lingots d'or"
+  },
+  {
+   "cle": "eq_gabarit",
+   "repere": "Gabarit d'amélioration",
+   "icone": "minecraft:netherite_upgrade_smithing_template",
+   "x": 23,
+   "y": -2,
+   "apres": [
+    "eq_debris"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "se trouve dans les bastions du Nether ; se duplique (vanilla : 7 diamants + 1 netherrack + le gabarit)"
+  },
+  {
+   "cle": "eq_pioche_netherite",
+   "repere": "Pioche en netherite",
+   "icone": "minecraft:netherite_pickaxe",
+   "x": 25,
+   "y": 0,
+   "apres": [
+    "eq_netherite",
+    "eq_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "eq_epee_netherite",
+   "repere": "Épée en netherite",
+   "icone": "minecraft:netherite_sword",
+   "x": 25,
+   "y": -2,
+   "apres": [
+    "eq_netherite",
+    "eq_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_sword",
+     1
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "eq_armure_netherite",
+   "repere": "Armure en netherite",
+   "icone": "minecraft:netherite_chestplate",
+   "x": 25,
+   "y": 2,
+   "apres": [
+    "eq_netherite",
+    "eq_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_helmet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_chestplate",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_leggings",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_boots",
+     1
+    ]
+   ],
+   "xp": 150
+  },
+  {
+   "cle": "eq_fa_cristal",
+   "repere": "Cristal de lune",
+   "icone": "fantasy_armor:moon_crystal",
+   "x": 27,
+   "y": 2,
+   "apres": [
+    "eq_armure_netherite"
+   ],
+   "taches": [
+    [
+     "item",
+     "fantasy_armor:moon_crystal",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Fantasy Armor : 8 poches d'encre luisante autour d'un éclat d'améthyste. Un cristal par pièce d'armure"
+  },
+  {
+   "cle": "eq_fa_armure",
+   "repere": "Armure de Fantasy Armor",
+   "icone": "fantasy_armor:hero_chestplate",
+   "x": 29,
+   "y": 2,
+   "apres": [
+    "eq_fa_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "fantasy_armor:hero_chestplate",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : pièce d'armure en netherite + cristal de lune + un objet qui choisit le modèle (à la place du gabarit). 30 modèles : lingot de fer = Hero, lingot d'or = Ornstein, os = Dark Lord, émeraude = Redeemer, plume = Lady Maria, cuir = Thief, papier = Wind Worshipper, larme de ghast = Malenia, etc. Les réglages des effets sont dans config/fantasy_armor-armor_effects.toml (non lus)"
+  },
+  {
+   "cle": "eq_ss_netherite",
+   "repere": "Arme Simply Swords en netherite",
+   "icone": "simplyswords:netherite_longsword",
+   "x": 25,
+   "y": -4,
+   "apres": [
+    "eq_ss_diamant",
+    "eq_epee_netherite"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:netherite_longsword",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "table de forgeron : arme en diamant + lingot de netherite + gabarit d'amélioration"
+  },
+  {
+   "cle": "eq_ss_tablette",
+   "repere": "Tablette runique",
+   "icone": "simplyswords:runic_tablet",
+   "x": 27,
+   "y": -4,
+   "apres": [
+    "eq_ss_netherite"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:runic_tablet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "aucune recette : butin seulement (config/simplyswords/loot.toml, tabletHardPity = 60). Tables de butin exactes non vérifiées (ajoutées par le code du mod)"
+  },
+  {
+   "cle": "eq_ss_runique",
+   "repere": "Arme runique",
+   "icone": "simplyswords:runic_longsword",
+   "x": 29,
+   "y": -4,
+   "apres": [
+    "eq_ss_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplyswords:runic_longsword",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "table de forgeron : arme en netherite + 1 diamant + tablette runique. Refaire la recette sur une arme runique (diamant + tablette) retire un nouveau pouvoir. Armes uniques : 40, un seul exemplaire chacune sur le serveur, 10 % de chance à chaque victoire sur un boss suivi (kubejs/server_scripts/mugsmp/uniques.js), jamais en coffre ; commande /uniques"
+  },
+  {
+   "cle": "eq_ia_robe",
+   "repere": "Robe",
+   "icone": "immersive_armors:robe_chestplate",
+   "x": 19,
+   "y": 4,
+   "apres": [
+    "eq_ia_guerrier",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:robe_chestplate",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "plastron : 7 laines + 1 poudre de blaze (pas de blaze avant le palier 2)"
+  },
+  {
+   "cle": "eq_ia_wither",
+   "repere": "Armure du Wither",
+   "icone": "immersive_armors:wither_chestplate",
+   "x": 21,
+   "y": 4,
+   "apres": [
+    "eq_ia_os",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:wither_chestplate",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "plastron : plastron en os + 7 briques du Nether (l'objet, pas le bloc)"
+  },
+  {
+   "cle": "eq_ia_divine",
+   "repere": "Armure divine",
+   "icone": "immersive_armors:divine_chestplate",
+   "x": 19,
+   "y": 6,
+   "apres": [
+    "eq_ia_robe"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_armors:divine_chestplate",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "plastron : plastron de robe + 1 totem d'immortalité + 6 lingots d'or"
+  },
+  {
+   "cle": "eq_elytre_trouver",
+   "repere": "Trouver une élytre",
+   "icone": "minecraft:elytra",
+   "x": 30.5,
+   "y": 0,
+   "apres": [
+    "eq_netherite",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:elytra",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "vaisseaux des cités de l'End (vanilla). Tant que le palier 4 est fermé, le script des paliers la retire du torse et la rend dans l'inventaire, et aucune recette qui utilise une élytre n'existe"
+  },
+  {
+   "cle": "eq_elytre",
+   "repere": "Voler",
+   "icone": "minecraft:firework_rocket",
+   "x": 35.5,
+   "y": 0,
+   "apres": [
+    "eq_elytre_trouver",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "MUGSMP_ELYTRE_PALIER = 4 dans paliers.js : vaut pour tout objet de torse dont l'identifiant contient « elytra », élytres des mods comprises"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 16.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 28,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 33,
+   "y": 0
+  }
+ ]
+}

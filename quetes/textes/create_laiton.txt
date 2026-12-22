@@ -1,0 +1,541 @@
+# Textes du chapitre « create_laiton » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:create_laiton]
+titre: Create : le laiton
+sous-titre:
+
+
+[cl_bruleur_vide]
+# tâche : obtenir create:empty_blaze_burner x1
+# après : p_palier2, cb_plaque_fer
+# note : plaques de fer + netherrack : demande le Nether
+titre: Le brûleur vide
+sous-titre:
+
+
+[cl_bruleur]
+# tâche : obtenir create:blaze_burner x1
+# après : cl_bruleur_vide
+titre: Le brûleur à blaze
+sous-titre:
+
+
+[cl_laiton]
+# tâche : obtenir create:brass_ingot x8
+# après : cl_bruleur, cb_melangeur, cb_zinc
+# note : au mélangeur, bassin chauffé par un brûleur à blaze (heat_requirement: heated) : lingot de cuivre + lingot de zinc donnent 2 lingots de laiton
+titre: Le laiton
+sous-titre:
+
+
+[cl_plaque_laiton]
+# tâche : obtenir create:brass_sheet x8
+# après : cl_laiton
+# note : lingot de laiton sous la presse
+titre: Plaques de laiton
+sous-titre:
+
+
+[cl_carter_laiton]
+# tâche : obtenir create:brass_casing x4
+# après : cl_plaque_laiton
+# note : appliquer un lingot de laiton sur une bûche ou du bois écorcé
+titre: Le carter en laiton
+sous-titre:
+
+
+[cl_fabricateur]
+# tâche : obtenir create:mechanical_crafter x9
+# après : cl_carter_laiton, cl_tube
+# note : carter en laiton + tube électronique + établi ; plusieurs fabricateurs côte à côte forment la grille des recettes de fabrication mécanique
+titre: Les fabricateurs mécaniques
+sous-titre:
+
+
+[cl_roues]
+# tâche : obtenir create:crushing_wheel x2
+# après : cl_fabricateur
+# note : fabrication mécanique en grille 5x5 : alliage d'andésite, planches, pierre ; donne 2 roues
+titre: Les roues de broyage
+sous-titre:
+
+
+[cl_broyes]
+# tâche : obtenir create:crushed_raw_iron x4
+# après : cl_roues
+# note : fer brut entre les roues : minerai broyé + pépite d'expérience (75 %) ; le minerai broyé se fond, ou se lave (fer broyé lavé : pépites de fer, parfois redstone)
+titre: Minerais broyés
+sous-titre:
+
+
+[cl_pepite_xp]
+# tâche : obtenir create:experience_nugget x9
+# après : cl_broyes
+# note : sous-produit du broyage des minerais ; 9 pépites font un bloc d'expérience (create:experience_block)
+titre: Pépites d'expérience
+sous-titre:
+
+
+[cl_papier_verre]
+# tâche : obtenir create:sand_paper x1
+# après : p_palier2
+# note : sable + papier (fabricable dès le palier 1, utile ici pour le quartz rose)
+titre: Papier de verre
+sous-titre:
+
+
+[cl_quartz_rose]
+# tâche : obtenir create:rose_quartz x4
+# après : cl_papier_verre
+# note : quartz du Nether + redstone à l'établi
+titre: Quartz rose
+sous-titre:
+
+
+[cl_quartz_poli]
+# tâche : obtenir create:polished_rose_quartz x4
+# après : cl_quartz_rose
+# note : quartz rose poncé au papier de verre (recette sandpaper_polishing)
+titre: Quartz rose poli
+sous-titre:
+
+
+[cl_tube]
+# tâche : obtenir create:electron_tube x4
+# après : cl_quartz_poli
+# note : quartz rose poli + plaque de fer
+titre: Le tube électronique
+sous-titre:
+
+
+[cl_deployeur]
+# tâche : obtenir create:brass_hand x1
+# tâche : obtenir create:deployer x2
+# après : cl_tube, cl_plaque_laiton
+# note : main en laiton (create:brass_hand) : plaques de laiton + alliage d'andésite ; déployeur : carter en andésite + main en laiton + tube électronique
+titre: Le déployeur
+sous-titre:
+
+
+[cl_mecanisme]
+# tâche : obtenir create:precision_mechanism x2
+# après : cl_deployeur, cb_plaque_or
+# note : assemblage séquencé sur une plaque d'or : des déployeurs y posent rouage, grand rouage et pépite de fer, 5 tours ; le résultat peut échouer et rendre un autre objet
+titre: Le mécanisme de précision
+sous-titre:
+
+
+[cl_bras]
+# tâche : obtenir create:mechanical_arm x1
+# après : cl_mecanisme, cl_carter_laiton
+# note : carter en laiton + mécanisme de précision + plaques de laiton + alliage d'andésite
+titre: Le bras mécanique
+sous-titre:
+
+
+[cl_controleur]
+# tâche : obtenir create:rotation_speed_controller x1
+# après : cl_mecanisme, cl_carter_laiton
+# note : carter en laiton + mécanisme de précision
+titre: Contrôleur de vitesse
+sous-titre:
+
+
+[cl_boite_laiton]
+# tâche : obtenir create_connected:brass_gearbox x1
+# après : cl_controleur
+# facultative
+# note : Create Connected : contrôleur de vitesse + rouages
+titre: Boîte d'engrenages en laiton
+sous-titre:
+
+
+[cl_batterie]
+# tâche : obtenir create_connected:kinetic_battery x1
+# après : cl_controleur
+# facultative
+# note : Create Connected : carter en laiton + mécanisme de précision + plaques de fer + redstone
+titre: Batterie cinétique
+sous-titre:
+
+
+[cl_canon_patates]
+# tâche : obtenir create:potato_cannon x1
+# après : cl_bras, cl_fabricateur
+# facultative
+# note : fabrication mécanique : mécanisme de précision, tuyaux, lingots de cuivre, alliage d'andésite
+titre: Canon à patates
+sous-titre:
+
+
+[cl_bras_ext]
+# tâche : obtenir create:extendo_grip x1
+# après : cl_canon_patates
+# facultative
+# note : fabrication mécanique : main en laiton, mécanisme de précision, lingots de laiton, bâtons
+titre: Bras extensible
+sous-titre:
+
+
+[cl_baguette]
+# tâche : obtenir create:wand_of_symmetry x1
+# après : cl_bras_ext
+# facultative
+# note : fabrication mécanique : mécanisme de précision, lingots de laiton, perles de l'Ender, obsidienne, verre
+titre: Baguette de symétrie
+sous-titre:
+
+
+[cl_volant]
+# tâche : obtenir create:flywheel x1
+# après : cl_batterie
+# facultative
+# note : lingots de laiton + arbre ; décoratif
+titre: Le volant d'inertie
+sous-titre:
+
+
+[cl_nixie]
+# tâche : obtenir create:nixie_tube x4
+# après : cl_tube
+# note : un tube électronique à l'établi
+titre: Tubes Nixie
+sous-titre:
+
+
+[cl_panneau]
+# tâche : obtenir create:display_board x4
+# après : cl_nixie
+# note : tube électronique + alliage d'andésite
+titre: Panneau d'affichage
+sous-titre:
+
+
+[cl_lien_affichage]
+# tâche : obtenir create:display_link x1
+# après : cl_panneau, cl_carter_laiton
+# note : carter en laiton + transmetteur (create:transmitter : plaques de cuivre, paratonnerre, redstone)
+titre: Lien d'affichage
+sous-titre:
+
+
+[cl_commandes]
+# tâche : obtenir create:contraption_controls x1
+# après : cl_tube
+# facultative
+# note : carter en andésite + tube électronique + bouton
+titre: Commandes de machine mobile
+sous-titre:
+
+
+[cl_lampe]
+# tâche : obtenir create:rose_quartz_lamp x1
+# après : cl_quartz_poli, cb_zinc
+# facultative
+# note : quartz rose poli + lingot de zinc + redstone
+titre: Lampe à quartz rose
+sous-titre:
+
+
+[cl_minuteries]
+# tâche : obtenir create:pulse_repeater x1
+# tâche : obtenir create:pulse_extender x1
+# tâche : obtenir create:pulse_timer x1
+# après : cl_nixie, cl_plaque_laiton
+# note : plaque de laiton + pierre + torche de redstone, avec de la redstone (répéteur, prolongateur) ou un éclat d'améthyste (minuteur)
+titre: Circuits d'impulsion
+sous-titre:
+
+
+[cl_sequenceur]
+# tâche : obtenir create:sequenced_gearshift x1
+# après : cl_minuteries, cl_carter_laiton
+# note : carter en laiton + rouage + tube électronique
+titre: Inverseur séquencé
+sous-titre:
+
+
+[cl_chaine_reglable]
+# tâche : obtenir create:adjustable_chain_gearshift x1
+# après : cl_sequenceur
+# note : transmission par chaîne + tube électronique
+titre: Transmission par chaîne réglable
+sous-titre:
+
+
+[cl_horloge]
+# tâche : obtenir create:clockwork_bearing x1
+# après : cl_chaine_reglable
+# facultative
+# note : carter en laiton + tube électronique + dalle de bois
+titre: Roulement d'horloge
+sous-titre:
+
+
+[cl_ascenseur]
+# tâche : obtenir create:elevator_pulley x1
+# après : cl_horloge
+# facultative
+# note : carter en laiton + bloc d'algues séchées + plaques de fer
+titre: Poulie d'ascenseur
+sous-titre:
+
+
+[cl_puce]
+# tâche : obtenir create_connected:control_chip x1
+# après : cl_minuteries, cb_plaque_or
+# facultative
+# note : Create Connected : assemblage séquencé sur une plaque d'or avec tube électronique et redstone
+titre: Puce de contrôle
+sous-titre:
+
+
+[cl_generateur_seq]
+# tâche : obtenir create_connected:sequenced_pulse_generator x1
+# après : cl_puce
+# facultative
+# note : Create Connected : puce de contrôle + tube électronique + plaque de laiton + pierre + torche de redstone
+titre: Générateur d'impulsions séquencé
+sous-titre:
+
+
+[cl_embrayage_surcharge]
+# tâche : obtenir create_connected:overstress_clutch x1
+# tâche : obtenir createcasing:andesite_automatic_clutch x1
+# après : cl_minuteries
+# facultative
+# note : embrayage de surcharge (Create Connected) : carter en andésite, arbre, plaque de fer, tube électronique ; embrayage automatique (Create Encased) : carter en andésite, arbre, tube électronique
+titre: Embrayages électroniques
+sous-titre:
+
+
+[cl_pont_cinetique]
+# tâche : obtenir create_connected:kinetic_bridge x1
+# après : cl_sequenceur
+# facultative
+# note : Create Connected : carter en laiton + embrayage + arbres
+titre: Pont cinétique
+sous-titre:
+
+
+[cl_tableau_bord]
+# tâche : obtenir create_connected:dashboard x1
+# après : cl_panneau, cl_carter_laiton
+# facultative
+# note : Create Connected : carter en laiton + panneau d'affichage
+titre: Tableau de bord
+sous-titre:
+
+
+[cl_chocolat]
+# tâche : obtenir create:bar_of_chocolate x1
+# après : cl_bruleur, cb_melangeur
+# facultative
+# note : mélangeur chauffé : lait + fèves de cacao + sucre donnent du chocolat liquide ; compacté, il devient une tablette
+titre: Chocolat
+sous-titre:
+
+
+[cl_the]
+# tâche : obtenir create:builders_tea x1
+# après : cl_chocolat, cb_bec
+# facultative
+# note : mélangeur chauffé : lait + feuilles + eau ; mis en bouteille au bec verseur
+titre: Thé du bâtisseur
+sous-titre:
+
+
+[cl_hantise]
+# tâche : obtenir minecraft:soul_sand x4
+# après : p_palier2, cb_ventilateur
+# note : ventilateur soufflant à travers un feu des âmes ou un feu de camp des âmes ; le sable hanté devient du sable des âmes
+titre: Hantise en masse
+sous-titre:
+
+
+[cl_cloche]
+# tâche : obtenir create:peculiar_bell x1
+# tâche : obtenir create:haunted_bell x1
+# après : cl_hantise, cl_laiton
+# facultative
+# note : cloche étrange : plaques de laiton + bloc de laiton ; passée à la hantise elle devient la cloche hantée
+titre: La cloche hantée
+sous-titre:
+
+
+[cl_entonnoir_laiton]
+# tâche : obtenir create:brass_funnel x2
+# après : cl_tube, cl_laiton
+# note : lingots de laiton + tube électronique + algue séchée
+titre: Entonnoir en laiton
+sous-titre:
+
+
+[cl_tunnel_laiton]
+# tâche : obtenir create:brass_tunnel x2
+# après : cl_entonnoir_laiton
+# note : lingots de laiton + tube électronique + algue séchée
+titre: Tunnel en laiton
+sous-titre:
+
+
+[cl_glissiere_int]
+# tâche : obtenir create:smart_chute x1
+# après : cl_tunnel_laiton
+# note : glissière + plaque de laiton + tube électronique
+titre: Glissière intelligente
+sous-titre:
+
+
+[cl_filtre_attributs]
+# tâche : obtenir create:attribute_filter x1
+# après : cl_glissiere_int
+# note : laine + pépites de laiton
+titre: Filtre d'attributs
+sous-titre:
+
+
+[cl_observateur]
+# tâche : obtenir create:content_observer x1
+# après : cl_entonnoir_laiton, cl_carter_laiton
+# note : carter en laiton + tube électronique + observateur
+titre: Observateur intelligent
+sous-titre:
+
+
+[cl_seuil]
+# tâche : obtenir create:stockpile_switch x1
+# après : cl_observateur
+# note : carter en laiton + tube électronique + comparateur
+titre: Interrupteur à seuil
+sous-titre:
+
+
+[cl_port_inventaire]
+# tâche : obtenir create_connected:inventory_access_port x1
+# après : cl_seuil
+# facultative
+# note : Create Connected : carter en laiton + glissière + tube électronique ; se convertit en pont d'inventaire (create_connected:inventory_bridge)
+titre: Port d'accès d'inventaire
+sous-titre:
+
+
+[cl_tuyau_int]
+# tâche : obtenir create:smart_fluid_pipe x1
+# après : cl_filtre_attributs, cb_tuyau
+# facultative
+# note : tuyau + plaque de laiton + tube électronique
+titre: Tuyau intelligent
+sous-titre:
+
+
+[cl_glissiere_laiton]
+# tâche : obtenir create_connected:brass_chute x1
+# après : cl_observateur
+# facultative
+# note : Create Connected : plaques de laiton + lingot de laiton
+titre: Glissière en laiton
+sous-titre:
+
+
+[cl_catalyseurs]
+# tâche : obtenir create_connected:empty_fan_catalyst x1
+# après : cl_laiton, cb_ventilateur
+# facultative
+# note : Create Connected : lingots de laiton + barreaux de fer ; rempli ou combiné ensuite (eau au bec verseur : lavage ; lave : cuisson ; netherrack : fumage ; sable des âmes : hantise)
+titre: Catalyseurs de ventilateur
+sous-titre:
+
+
+[cl_extrudeur_laiton]
+# tâche : obtenir create_mechanical_extruder:mechanical_brass_extruder x1
+# après : cl_fabricateur
+# facultative
+# note : Mechanical Extruder, fabrication mécanique : carter en laiton, plaques de laiton, poutrelles métalliques, trappe en verre encadré
+titre: Extrudeur en laiton
+sous-titre:
+
+
+[cl_pancarte]
+# tâche : obtenir create:placard x1
+# après : cl_plaque_laiton
+# facultative
+# note : cadre + plaque de laiton
+titre: Pancarte
+sous-titre:
+
+
+[cl_rouleau]
+# tâche : obtenir create:mechanical_roller x1
+# après : cl_roues
+# facultative
+# note : carter en andésite + roue de broyage + tube électronique
+titre: Le rouleau mécanique
+sous-titre:
+
+
+[cl_poudre_obsidienne]
+# tâche : obtenir create:powdered_obsidian x2
+# après : cl_roues
+# note : obsidienne entre les roues de broyage
+titre: Poudre d'obsidienne
+sous-titre:
+
+
+[cl_plaque_robuste]
+# tâche : obtenir create:sturdy_sheet x2
+# après : cl_poudre_obsidienne, cb_bec
+# note : assemblage séquencé sur de la poudre d'obsidienne : remplissage de lave au bec verseur, puis presse
+titre: Plaque robuste
+sous-titre:
+
+
+[cl_farine_braise]
+# tâche : obtenir create:cinder_flour x4
+# après : cl_roues
+# note : netherrack entre les roues de broyage
+titre: Farine de braise
+sous-titre:
+
+
+[cl_gateau_blaze]
+# tâche : obtenir create:blaze_cake x1
+# après : cl_farine_braise, cb_bec
+# note : base (create:blaze_cake_base) : œuf + sucre + farine de braise compactés ; remplie de lave au bec verseur
+titre: Gâteau de blaze
+sous-titre:
+
+
+[cl_meule_xp]
+# tâche : obtenir create_enchantment_industry:mechanical_grindstone x1
+# après : cl_pepite_xp
+# note : Create Enchantment Industry : alliage d'andésite + arbre ; broie pépites (3) et blocs d'expérience (27) en expérience liquide
+titre: La meule à aiguiser mécanique
+sous-titre:
+
+
+[cl_imprimante]
+# tâche : obtenir create_enchantment_industry:printer x1
+# après : cl_meule_xp, cl_plaque_laiton, cb_bec
+# note : Create Enchantment Industry : bec verseur + plaques de laiton + bloc de fer
+titre: L'imprimante
+sous-titre:
+
+
+[cl_modele_ench]
+# tâche : obtenir create:experience_block x1
+# tâche : obtenir create_enchantment_industry:enchanting_template x1
+# après : cl_meule_xp
+# facultative
+# note : bloc d'expérience (9 pépites) passé sous la presse
+titre: Modèle d'enchantement
+sous-titre:
+

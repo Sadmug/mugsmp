@@ -1,0 +1,346 @@
+# Textes du chapitre « starlight » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:starlight]
+titre: Eternal Starlight
+sous-titre:
+
+
+[es_debut]
+# tâche : obtenir eternal_starlight:lunar_log x16
+# après : p_starlight
+# note : autres bois de la dimension : northland, scarlet, torreya, jinglestem, banyin, cradlewood (objets eternal_starlight:*_log)
+titre: Le bois lunaire
+sous-titre:
+
+
+[es_ruines]
+# tâche : case à cocher
+# après : p_palier4
+# note : structures de l'Overworld portal_ruins_common, _forest, _desert, _jungle, _cold : cadre en chiseled_voidstone et bloc the_gatekeeper_spawner
+titre: Les ruines du portail
+sous-titre:
+
+
+[es_gardien]
+# tâche : vaincre eternal_starlight:the_gatekeeper x1
+# après : es_ruines
+# note : table bosses/the_gatekeeper : orb_of_prophecy, seeking_eye, armes glistering, livre du mod ; avancements challenge_gatekeeper puis obtain_orb_of_prophecy ; l'orbe a aussi une recette (blue_starlight_crystal_shard + verre)
+titre: The Gatekeeper
+sous-titre:
+
+
+[es_pierre]
+# tâche : obtenir eternal_starlight:cobbled_grimstone x16
+# après : es_debut
+# note : pierre de la dimension ; minerais dans la grimstone, la voidstone, l'eternal_ice et la haze_ice
+titre: La grimstone
+sous-titre:
+
+
+[es_deepsilver]
+# tâche : obtenir eternal_starlight:deepsilver_ingot x8
+# après : es_pierre
+# note : minerai *_deepsilver_ore ou raw_deepsilver au four ; avancement obtain_deepsilver_ingot (puis obtain_numbness_effect)
+titre: Le deepsilver
+sous-titre:
+
+
+[es_pioche_ds]
+# tâche : obtenir eternal_starlight:deepsilver_pickaxe x1
+# après : es_deepsilver
+# note : lingots de deepsilver + bâtons
+titre: La pioche en deepsilver
+sous-titre:
+
+
+[es_armure_ds]
+# tâche : obtenir eternal_starlight:deepsilver_helmet x1
+# tâche : obtenir eternal_starlight:deepsilver_chestplate x1
+# tâche : obtenir eternal_starlight:deepsilver_leggings x1
+# tâche : obtenir eternal_starlight:deepsilver_boots x1
+# après : es_pioche_ds
+titre: L'armure de deepsilver
+sous-titre:
+
+
+[es_ambre]
+# tâche : obtenir eternal_starlight:raw_amaramber x4
+# après : es_debut
+# note : avancement obtain_raw_amaramber
+titre: L'amaramber brut
+sous-titre:
+
+
+[es_lingot_ambre]
+# tâche : obtenir eternal_starlight:amaramber_ingot x4
+# après : es_ambre
+# note : recette sans forme : amaramber brut (tag c:raw_materials/amaramber) + ardoise des abîmes (deepslate)
+titre: Le lingot d'amaramber
+sous-titre:
+
+
+[es_pioche_ambre]
+# tâche : obtenir eternal_starlight:amaramber_pickaxe x1
+# après : es_lingot_ambre
+# note : autres objets en amaramber : épée, hache, faucille, candlash, plastron, masque, flèches
+titre: La pioche en amaramber
+sous-titre:
+
+
+[es_springstone]
+# tâche : obtenir eternal_starlight:thermal_springstone x8
+# après : es_debut
+# note : avancement obtain_thermal_springstone ; le bloc se lâche lui-même
+titre: La thermal springstone
+sous-titre:
+
+
+[es_lingot_thermal]
+# tâche : obtenir eternal_starlight:thermal_springstone_ingot x8
+# après : es_springstone
+# note : thermal springstone au four ou au haut fourneau
+titre: Le lingot de springstone
+sous-titre:
+
+
+[es_marteau]
+# tâche : obtenir eternal_starlight:thermal_springstone_hammer x1
+# après : es_lingot_thermal
+# note : lingots + bâtons ; avancement hammer_critical_hit
+titre: Le marteau de springstone
+sous-titre:
+
+
+[es_armure_thermal]
+# tâche : obtenir eternal_starlight:thermal_springstone_helmet x1
+# tâche : obtenir eternal_starlight:thermal_springstone_chestplate x1
+# tâche : obtenir eternal_starlight:thermal_springstone_leggings x1
+# tâche : obtenir eternal_starlight:thermal_springstone_boots x1
+# après : es_marteau
+titre: L'armure de springstone
+sous-titre:
+
+
+[es_thioquartz]
+# tâche : obtenir eternal_starlight:thioquartz_shard x4
+# après : es_debut
+# note : lâché par thioquartz_cluster ; avancement obtain_thioquartz_shard, enfant de in_ether_fluid
+titre: Le thioquartz
+sous-titre:
+
+
+[es_alchimiste]
+# tâche : obtenir eternal_starlight:alchemist_mask x1
+# tâche : obtenir eternal_starlight:alchemist_robe x1
+# après : es_thioquartz
+# note : thioquartz (tag c:gems/thioquartz) + cuir ; avancement obtain_alchemist_mask
+titre: La tenue d'alchimiste
+sous-titre:
+
+
+[es_diamant]
+# tâche : obtenir eternal_starlight:starlit_diamond x3
+# après : es_alchimiste
+# note : minerai *_starlit_diamond_ore au four ; outils et armure sur les motifs du diamant
+titre: Le diamant étoilé
+sous-titre:
+
+
+[es_glacite]
+# tâche : obtenir eternal_starlight:glacite_shard x8
+# après : es_debut
+# note : lâchée par le bloc glacite ; avancement obtain_glacite_shard, enfant de under_permafrost_forest
+titre: La glacite
+sous-titre:
+
+
+[es_pioche_glacite]
+# tâche : obtenir eternal_starlight:glacite_pickaxe x1
+# après : es_glacite
+# note : éclats de glacite (tag c:gems/glacite) + bâtons ; aussi glacite_scythe, glacite_arrow
+titre: La pioche en glacite
+sous-titre:
+
+
+[es_armure_glacite]
+# tâche : obtenir eternal_starlight:glacite_helmet x1
+# tâche : obtenir eternal_starlight:glacite_chestplate x1
+# tâche : obtenir eternal_starlight:glacite_leggings x1
+# tâche : obtenir eternal_starlight:glacite_boots x1
+# après : es_pioche_glacite
+titre: L'armure de glacite
+sous-titre:
+
+
+[es_starfire]
+# tâche : obtenir eternal_starlight:starfire x1
+# après : es_armure_glacite
+# note : chaîne d'avancements put_seeds_into_starfire_bird_nest, obtain_starfire, obtain_flowglaze
+titre: Le starfire
+sous-titre:
+
+
+[es_flowglaze]
+# tâche : obtenir eternal_starlight:flowglaze x1
+# après : es_starfire
+# note : raw_flowglaze au four ; table de forgeron : outil en glacite + flowglaze + flowglaze_upgrade_smithing_template
+titre: Le flowglaze
+sous-titre:
+
+
+[es_cristal]
+# tâche : obtenir eternal_starlight:blue_starlight_crystal_shard x4
+# tâche : obtenir eternal_starlight:red_starlight_crystal_shard x4
+# après : es_debut
+# note : lâchés par les amas de cristal (blue/red_starlight_crystal_cluster) et par crystallized_moth ; avancement enter_crystallized_desert
+titre: Les cristaux du désert
+sous-titre:
+
+
+[es_dent]
+# tâche : obtenir eternal_starlight:tooth_of_hunger x1
+# après : es_cristal
+# note : lâchée par eternal_starlight:thirst_walker ; avancement obtain_tooth_of_hunger
+titre: La dent de la faim
+sous-titre:
+
+
+[es_dague]
+# tâche : obtenir eternal_starlight:dagger_of_hunger x1
+# après : es_dent
+# note : dent de la faim + bâton ; avancement saturate_dagger_of_hunger ; la dent sert aussi au crystalborn_catalyst (avec cinder_brick et redstone)
+titre: La dague de la faim
+sous-titre:
+
+
+[es_meteores]
+# tâche : case à cocher
+# après : es_debut
+# note : avancement witness_meteor_shower (météo meteor_shower), parent de kill_creteor et obtain_aethersent_ingot
+titre: Une pluie de météores
+sous-titre:
+
+
+[es_creteor]
+# tâche : vaincre eternal_starlight:creteor x1
+# après : es_meteores
+# note : lâche creteor_hide, raw_aethersent, poudre à canon
+titre: Un Creteor
+sous-titre:
+
+
+[es_aethersent]
+# tâche : obtenir eternal_starlight:aethersent_ingot x4
+# après : es_creteor
+# note : raw_aethersent au four ; avancement summon_aethersent_golem
+titre: L'aethersent
+sous-titre:
+
+
+[es_arc]
+# tâche : obtenir eternal_starlight:starfall_longbow x1
+# après : es_aethersent
+# note : lingots d'aethersent, creteor_hide, ficelle ; rage_of_stars : lingots + bâtons
+titre: L'arc des étoiles filantes
+sous-titre:
+
+
+[es_capuche]
+# tâche : obtenir eternal_starlight:aethersent_hood x1
+# tâche : obtenir eternal_starlight:aethersent_cape x1
+# après : es_arc
+# note : lingots d'aethersent + creteor_hide
+titre: La tenue d'aethersent
+sous-titre:
+
+
+[es_oeil]
+# tâche : obtenir eternal_starlight:seeking_eye x4
+# après : es_armure_ds
+# note : perle de l'Ender + starlight_flower ; aussi lâché par seeker, twilight_gaze, thirst_walker et les boss ; avancement obtain_seeking_eye, parent de enter_golem_forge
+titre: L'œil chercheur
+sous-titre:
+
+
+[es_forge]
+# tâche : case à cocher
+# après : es_oeil
+# note : structure souterraine eternal_starlight:golem_forge (blocs starlight_golem_spawner et permafrost_spawner, créatures freeze) ; avancement enter_golem_forge
+titre: La forge du golem
+sous-titre:
+
+
+[es_permafrost]
+# tâche : vaincre eternal_starlight:permafrost x1
+# après : es_forge
+# note : table bosses/permafrost : coldsnap, frozen_tube, oxidized_golem_steel_nugget ; avancement kill_permafrost
+titre: Permafrost
+sous-titre:
+
+
+[es_golem]
+# tâche : vaincre eternal_starlight:starlight_golem x1
+# après : es_forge
+# note : avancements freeze_starlight_golem, deactivate_energy_block, kill_golem ; table bosses/starlight_golem : oxidized_golem_steel_ingot, oxidized_alloy_furnace, energy_sword, forge_armor_trim_smithing_template
+titre: Le Starlight Golem
+sous-titre:
+
+
+[es_acier]
+# tâche : obtenir eternal_starlight:golem_steel_ingot x4
+# après : es_golem
+# note : oxidized_golem_steel_ingot au four ; ou alliage deepsilver + pépites d'acier de golem ; sert à golem_steel_greatsword, energy_boomerang, mechanical_crossbow
+titre: L'acier de golem
+sous-titre:
+
+
+[es_four]
+# tâche : obtenir eternal_starlight:oxidized_alloy_furnace x1
+# après : es_golem
+# note : lâché oxydé par le Starlight Golem ; recettes eternal_starlight:alloy : deepsilver depuis le fer + magic_stone, diamant étoilé depuis le diamant + magic_stone, unrealium ; magic_stone est lâchée par ectostone
+titre: Le four à alliage
+sous-titre:
+
+
+[es_jardin]
+# tâche : case à cocher
+# après : es_golem
+# note : structure eternal_starlight:cursed_garden ; créatures tangled (soul_dew), tangled_skull ; avancement ignite_lunar_monstrosity, enfant de kill_golem
+titre: Le jardin maudit
+sous-titre:
+
+
+[es_monstre]
+# tâche : vaincre eternal_starlight:lunar_monstrosity x1
+# après : es_jardin
+# note : table bosses/lunar_monstrosity : soul_dew, crescent_spear, moonring_bow, crescent_pendant ; avancement kill_lunar_monstrosity
+titre: La Lunar Monstrosity
+sous-titre:
+
+
+[es_unrealium]
+# tâche : obtenir eternal_starlight:unrealium_ingot x4
+# après : es_monstre, es_acier, es_four
+# note : four à alliage : lingot de deepsilver, lingot d'acier de golem, magic_stone, soul_dew
+titre: L'unrealium
+sous-titre:
+
+
+[es_armure_unrealium]
+# tâche : obtenir eternal_starlight:unrealium_helmet x1
+# tâche : obtenir eternal_starlight:unrealium_chestplate x1
+# tâche : obtenir eternal_starlight:unrealium_leggings x1
+# tâche : obtenir eternal_starlight:unrealium_boots x1
+# après : es_unrealium
+# note : avancement full_unrealium_armor
+titre: L'armure d'unrealium
+sous-titre:
+

@@ -1,0 +1,1558 @@
+{
+ "nom": "irons_spells",
+ "repere": "Iron's Spells 'n Spellbooks",
+ "icone": "irons_spellbooks:copper_spell_book",
+ "groupe": "magie",
+ "ordre": 10,
+ "quetes": [
+  {
+   "cle": "is_depart",
+   "repere": "L'essence arcanique",
+   "icone": "irons_spellbooks:arcane_essence",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:arcane_essence",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ne se fabrique pas : coffres des structures magiques et de structures vanilla (donjons, bibliothèques de forteresse, cités antiques, chambres d'épreuves), et butin des mages (pyromancien, cryomancien, archévocateur, prêtre, nécromancien, cultiste, apothicaire)",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "is_guide",
+   "repere": "Le livre de guide",
+   "icone": "patchouli:guide_book",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "patchouli:guide_book",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "livre + essence arcanique (sans forme) ; guide Patchouli du mod, en anglais. N'importe quel guide Patchouli valide la tâche",
+   "facultative": true
+  },
+  {
+   "cle": "is_table",
+   "repere": "La table d'inscription",
+   "icone": "irons_spellbooks:inscription_table",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:inscription_table",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 livre + 2 barrières en bois + 3 dalles en bois ; sert à inscrire les parchemins dans un grimoire"
+  },
+  {
+   "cle": "is_cuivre",
+   "repere": "Le premier grimoire",
+   "icone": "irons_spellbooks:copper_spell_book",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "is_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:copper_spell_book",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 lingots de cuivre + 6 papiers + 1 ficelle (nom anglais : Flimsy Journal) ; le grimoire s'équipe dans un emplacement Curios « spellbook »"
+  },
+  {
+   "cle": "is_parchemin",
+   "repere": "Un premier parchemin",
+   "icone": "irons_spellbooks:scroll",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "is_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:scroll",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "au palier 1 : coffres et butin des mages seulement. S'utilise une fois tel quel, ou s'inscrit dans un grimoire à la table d'inscription pour être relancé à volonté (le retirer du grimoire le désinscrit)"
+  },
+  {
+   "cle": "is_forge",
+   "repere": "La forge à parchemins",
+   "icone": "irons_spellbooks:scroll_forge",
+   "x": 9.5,
+   "y": 0,
+   "apres": [
+    "is_parchemin"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:scroll_forge",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 ardoises des abîmes polies + 4 obsidiennes pleureuses ; fabrique un parchemin avec une encre (rareté, donc niveau), du papier et un focus (école)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "is_enclume",
+   "repere": "L'enclume arcanique",
+   "icone": "irons_spellbooks:arcane_anvil",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "is_forge",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:arcane_anvil",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "recette verrouillée jusqu'au palier 2 (paliers.js) : 3 blocs d'améthyste + 1 diamant + 2 ardoises des abîmes polies + 1 enclume. Monte le niveau d'un parchemin (parchemin + encre de la rareté du niveau suivant), pose les orbes d'amélioration sur armures et grimoires, imprègne une arme d'un sort",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "is_orbe",
+   "repere": "L'orbe d'amélioration vide",
+   "icone": "irons_spellbooks:upgrade_orb",
+   "x": 17,
+   "y": 0,
+   "apres": [
+    "is_enclume",
+    "is_cendre",
+    "is_mithril_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:upgrade_orb",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 essences de cendre + 4 lingots arcaniques + 1 lingot de mithril (ou Arcane Salvage) ; aussi dans les coffres-forts funestes des chambres d'épreuves",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "is_orbe_mana",
+   "repere": "L'orbe de mana",
+   "icone": "irons_spellbooks:mana_upgrade_orb",
+   "x": 19.5,
+   "y": 0,
+   "apres": [
+    "is_orbe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:arcane_rune",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:mana_upgrade_orb",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rune arcanique = 8 essences arcaniques autour d'une rune vierge ; orbe de mana = orbe vide + 8 runes arcaniques"
+  },
+  {
+   "cle": "is_orbe_recup",
+   "repere": "L'orbe de récupération",
+   "icone": "irons_spellbooks:cooldown_upgrade_orb",
+   "x": 21.5,
+   "y": 0,
+   "apres": [
+    "is_orbe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:cooldown_rune",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:cooldown_upgrade_orb",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rune de récupération = 8 membranes de phantom autour d'une rune vierge ; orbe = orbe vide + 8 runes"
+  },
+  {
+   "cle": "is_orbe_prot",
+   "repere": "L'orbe de protection",
+   "icone": "irons_spellbooks:protection_upgrade_orb",
+   "x": 23.5,
+   "y": 0,
+   "apres": [
+    "is_orbe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:protection_rune",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:protection_upgrade_orb",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rune de protection = 8 poissons-globes autour d'une rune vierge ; orbe = orbe vide + 8 runes"
+  },
+  {
+   "cle": "is_orbe_ecole",
+   "repere": "Les orbes d'école",
+   "icone": "irons_spellbooks:fire_upgrade_orb",
+   "x": 25.5,
+   "y": 0,
+   "apres": [
+    "is_orbe"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "orbe d'une école = orbe vide + 8 runes de cette école (feu, glace, foudre, sacré, ender, sang, évocation, nature). La pierre d'absolution (shriving stone : fer brut + éclat d'améthyste) retire améliorations et imprégnation à l'enclume"
+  },
+  {
+   "cle": "is_fer",
+   "repere": "Le grimoire de fer",
+   "icone": "irons_spellbooks:iron_spell_book",
+   "x": 5,
+   "y": -2.5,
+   "apres": [
+    "is_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:iron_spell_book",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 chaînes + 4 cuirs + 2 papiers (Ironbound Tome)"
+  },
+  {
+   "cle": "is_pourri",
+   "repere": "Le grimoire pourri",
+   "icone": "irons_spellbooks:rotten_spell_book",
+   "x": 7,
+   "y": -2.5,
+   "apres": [
+    "is_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:rotten_spell_book",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "butin seulement : cercueils et murs des catacombes, coffres de donjons et structures de l'Overworld",
+   "facultative": true
+  },
+  {
+   "cle": "is_druide",
+   "repere": "Le tome druidique",
+   "icone": "irons_spellbooks:druidic_spell_book",
+   "x": 9,
+   "y": -2.5,
+   "apres": [
+    "is_pourri",
+    "is_etoffe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:druidic_spell_book",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "grimoire pourri + 2 étoffes arcaniques + 1 grappe d'améthyste + 1 poche d'encre luisante + 1 fiole de miel + 1 fleur à spores",
+   "facultative": true
+  },
+  {
+   "cle": "is_peau",
+   "repere": "La peau de hoglin",
+   "icone": "irons_spellbooks:hogskin",
+   "x": 13,
+   "y": -2.5,
+   "apres": [
+    "is_fer",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:hogskin",
+     6
+    ]
+   ],
+   "xp": 40,
+   "note": "lâchée par les hoglins (Nether). 2 pour le grimoire d'or, 4 pour celui de diamant"
+  },
+  {
+   "cle": "is_blaze",
+   "repere": "Le manuel du blaze",
+   "icone": "irons_spellbooks:blaze_spell_book",
+   "x": 13,
+   "y": -4.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:blaze_spell_book",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin rare des blazes (Blaze Instruction Manual)",
+   "facultative": true
+  },
+  {
+   "cle": "is_cs_ignis",
+   "repere": "Le grimoire d'Ignis",
+   "icone": "cataclysm_spellbooks:ignis_spell_book",
+   "x": 13,
+   "y": -6.5,
+   "apres": [
+    "is_blaze"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm_spellbooks:ignis_spell_book",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Cataclysm Spellbooks, table de forgeron : manuel du blaze + lingot d'ignitium (butin d'Ignis) + modèle d'amélioration d'ignitium (4 poudres de blaze + 4 briques du Nether + 1 modèle d'amélioration en netherite)",
+   "facultative": true
+  },
+  {
+   "cle": "is_or",
+   "repere": "Le grimoire d'or",
+   "icone": "irons_spellbooks:gold_spell_book",
+   "x": 15,
+   "y": -2.5,
+   "apres": [
+    "is_peau"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:gold_spell_book",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "3 lingots d'or + 2 peaux de hoglin + 4 essences arcaniques (Apprentice's Spell Book)"
+  },
+  {
+   "cle": "is_emplacement",
+   "repere": "Un emplacement de sort en plus",
+   "icone": "irons_spellbooks:lesser_spell_slot_upgrade",
+   "x": 15,
+   "y": -4.5,
+   "apres": [
+    "is_peau",
+    "is_etoffe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:lesser_spell_slot_upgrade",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "3 étoffes arcaniques + 6 peaux de hoglin ; augmente la capacité d'un grimoire (limite indiquée sur l'objet)",
+   "facultative": true
+  },
+  {
+   "cle": "is_diamant",
+   "repere": "Le grimoire de diamant",
+   "icone": "irons_spellbooks:diamond_spell_book",
+   "x": 17,
+   "y": -2.5,
+   "apres": [
+    "is_or",
+    "is_etoffe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:diamond_spell_book",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "2 diamants + 1 livre enchanté + 4 peaux de hoglin + 2 étoffes arcaniques (Enchanted Spell Book)"
+  },
+  {
+   "cle": "is_ruine",
+   "repere": "Le livre en ruine",
+   "icone": "irons_spellbooks:ruined_book",
+   "x": 19,
+   "y": -2.5,
+   "apres": [
+    "is_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:ruined_book",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "butin seulement : coffres des cités antiques (Overworld) et bibliothèques de la Citadelle (Nether)"
+  },
+  {
+   "cle": "is_givre",
+   "repere": "Le livre marqué par le givre",
+   "icone": "irons_spellbooks:ice_spell_book",
+   "x": 19,
+   "y": -4.5,
+   "apres": [
+    "is_ruine",
+    "is_chaudron",
+    "is_mithril_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:ice_spell_book",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "livre en ruine + 3 étoffes arcaniques + 2 éclats de mithril + 3 fioles de venin de glace (croc glacé d'araignée de glace dans 250 mB d'eau au chaudron d'alchimiste)",
+   "facultative": true
+  },
+  {
+   "cle": "is_netherite",
+   "repere": "Le codex ancien",
+   "icone": "irons_spellbooks:netherite_spell_book",
+   "x": 21,
+   "y": -2.5,
+   "apres": [
+    "is_ruine",
+    "is_f_sang",
+    "is_f_foudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:netherite_spell_book",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "livre en ruine + 1 lingot de netherite + 4 étoffes arcaniques + 2 fioles de sang + 1 bouteille de foudre (Ancient Codex)"
+  },
+  {
+   "cle": "is_vampire",
+   "repere": "Le grimoire vampirique",
+   "icone": "irons_spellbooks:cursed_doll_spell_book",
+   "x": 21,
+   "y": -4.5,
+   "apres": [
+    "is_ruine",
+    "is_chaudron",
+    "is_f_sang"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:cursed_doll_spell_book",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "livre en ruine + 2 lingots arcaniques + 4 vélins sanglants (une peau de hoglin trempée dans 1000 mB de sang au chaudron d'alchimiste)",
+   "facultative": true
+  },
+  {
+   "cle": "is_peau_dragon",
+   "repere": "La peau de dragon",
+   "icone": "irons_spellbooks:dragonskin",
+   "x": 25,
+   "y": -2.5,
+   "apres": [
+    "is_ruine",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:dragonskin",
+     6
+    ]
+   ],
+   "xp": 100,
+   "note": "lâchée par l'Ender Dragon"
+  },
+  {
+   "cle": "is_dragon",
+   "repere": "Le grimoire en peau de dragon",
+   "icone": "irons_spellbooks:dragonskin_spell_book",
+   "x": 27,
+   "y": -2.5,
+   "apres": [
+    "is_peau_dragon"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:dragonskin_spell_book",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "6 peaux de dragon + 2 obsidiennes + 1 livre en ruine",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "is_encre1",
+   "repere": "L'encre commune",
+   "icone": "irons_spellbooks:common_ink",
+   "x": 7.5,
+   "y": 2.5,
+   "apres": [
+    "is_parchemin"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:common_ink",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "aucune recette : coffres (tour du pyromancien, hutte de mangrove, maison du prêtre, fort des évocateurs, donjons). Chaque encre fabrique les parchemins de sa rareté à la forge"
+  },
+  {
+   "cle": "is_chaudron",
+   "repere": "Le chaudron d'alchimiste",
+   "icone": "irons_spellbooks:alchemist_cauldron",
+   "x": 14.5,
+   "y": 2.5,
+   "apres": [
+    "is_encre1",
+    "is_cendre"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:alchemist_cauldron",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 chaudron + 4 lingots de fer + 2 essences arcaniques + 1 essence de cendre. Raffine les encres, cuit les créatures en sang, prépare les élixirs, recycle les parchemins",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "is_encre2",
+   "repere": "L'encre peu commune",
+   "icone": "irons_spellbooks:uncommon_ink",
+   "x": 16.5,
+   "y": 2.5,
+   "apres": [
+    "is_chaudron"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:uncommon_ink",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "chaudron d'alchimiste : 1000 mB d'encre commune (4 fioles) + 1 lingot de cuivre donnent 250 mB (1 fiole). Aussi en butin"
+  },
+  {
+   "cle": "is_encre3",
+   "repere": "L'encre rare",
+   "icone": "irons_spellbooks:rare_ink",
+   "x": 18.5,
+   "y": 2.5,
+   "apres": [
+    "is_encre2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:rare_ink",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "chaudron : 1000 mB d'encre peu commune + 1 lingot de fer donnent 250 mB. Aussi en butin"
+  },
+  {
+   "cle": "is_encre4",
+   "repere": "L'encre épique",
+   "icone": "irons_spellbooks:epic_ink",
+   "x": 20.5,
+   "y": 2.5,
+   "apres": [
+    "is_encre3"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:epic_ink",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "chaudron : 1000 mB d'encre rare + 1 lingot d'or donnent 250 mB. Aussi en butin (trésors magiques)"
+  },
+  {
+   "cle": "is_encre5",
+   "repere": "L'encre légendaire",
+   "icone": "irons_spellbooks:legendary_ink",
+   "x": 22.5,
+   "y": 2.5,
+   "apres": [
+    "is_encre4"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:legendary_ink",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "chaudron : 1000 mB d'encre épique + 1 éclat d'améthyste donnent 250 mB. Certains sorts ont plusieurs niveaux légendaires, atteints à l'enclume arcanique"
+  },
+  {
+   "cle": "is_vagabond",
+   "repere": "La tenue du magicien errant",
+   "icone": "irons_spellbooks:wandering_magician_chestplate",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:wandering_magician_helmet",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:wandering_magician_chestplate",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:wandering_magician_leggings",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:wandering_magician_boots",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "chaque pièce = la pièce d'armure en cuir correspondante + 1 essence arcanique (sans forme) ; augmente le mana maximal"
+  },
+  {
+   "cle": "is_baton",
+   "repere": "Le bâton du vieux sage",
+   "icone": "irons_spellbooks:graybeard_staff",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:graybeard_staff",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 essence arcanique + 1 lingot de fer + 1 pelle en bois ; un bâton lance le sort actif au clic droit"
+  },
+  {
+   "cle": "is_lingot",
+   "repere": "Le lingot arcanique",
+   "icone": "irons_spellbooks:arcane_ingot",
+   "x": 3,
+   "y": 2.5,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:arcane_ingot",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "8 essences arcaniques autour d'un lingot de fer, de cuivre ou d'or"
+  },
+  {
+   "cle": "is_etoffe",
+   "repere": "L'étoffe arcanique",
+   "icone": "irons_spellbooks:magic_cloth",
+   "x": 3,
+   "y": 4.5,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:magic_cloth",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "8 essences arcaniques autour d'une laine : 1 étoffe"
+  },
+  {
+   "cle": "is_mage",
+   "repere": "L'armure de sorcier",
+   "icone": "irons_spellbooks:wizard_chestplate",
+   "x": 5,
+   "y": 4.5,
+   "apres": [
+    "is_etoffe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:wizard_chestplate",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:wizard_leggings",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:wizard_boots",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "étoffes arcaniques seules : plastron 8, jambières 7, bottes 4, casque 5 (deux modèles au choix : chapeau ou capuche). Base des armures d'école"
+  },
+  {
+   "cle": "is_cendre",
+   "repere": "L'essence de cendre",
+   "icone": "irons_spellbooks:cinder_essence",
+   "x": 14.5,
+   "y": 5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:cinder_essence",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "lâchée par les Chevaliers anciens (citadel_keeper), réveillés en cassant les tas d'armures des champs de bataille anciens et de la Citadelle (Nether, biomes des bastions) ; aussi dans les coffres de ces structures"
+  },
+  {
+   "cle": "is_mithril_brut",
+   "repere": "Le minerai de mithril",
+   "icone": "irons_spellbooks:raw_mithril",
+   "x": 17,
+   "y": 5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:raw_mithril",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Overworld, entre y = -63 et y = -38, jamais au contact de l'air, par veines de 3 ; demande une pioche en netherite"
+  },
+  {
+   "cle": "is_mithril_eclat",
+   "repere": "L'éclat de mithril",
+   "icone": "irons_spellbooks:mithril_scrap",
+   "x": 19,
+   "y": 5,
+   "apres": [
+    "is_mithril_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:mithril_scrap",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "mithril brut au haut fourneau : 1 éclat"
+  },
+  {
+   "cle": "is_mithril_lingot",
+   "repere": "Le lingot de mithril",
+   "icone": "irons_spellbooks:mithril_ingot",
+   "x": 21,
+   "y": 5,
+   "apres": [
+    "is_mithril_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:mithril_ingot",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 éclats de mithril ; sert à l'orbe d'amélioration, au tissage de mithril et aux pièces d'arme"
+  },
+  {
+   "cle": "is_affinite",
+   "repere": "L'anneau d'affinité",
+   "icone": "irons_spellbooks:affinity_ring",
+   "x": 21,
+   "y": 7,
+   "apres": [
+    "is_mithril_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:affinity_ring",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 seau + 1 éclat de mithril ; se trouve aussi en butin (tour de montagne, tour du pyromancien). Un anneau accordé donne +1 niveau à un sort précis ; sans sort, il affiche « Unattuned »"
+  },
+  {
+   "cle": "is_ecoles",
+   "repere": "Les écoles de magie",
+   "icone": "irons_spellbooks:scroll",
+   "x": 9.5,
+   "y": 5,
+   "apres": [
+    "is_forge"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "neuf écoles, chacune avec son focus : feu (bâton de blaze), glace (os gelé), foudre (bouteille de foudre), sacré (perle divine), ender (perle de l'Ender), sang (fiole de sang), évocation (émeraude), nature (pomme de terre empoisonnée), eldritch (éclat d'écho, après un manuscrit). Le focus sert à la forge à parchemins et aux runes",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "is_rune",
+   "repere": "La rune vierge",
+   "icone": "irons_spellbooks:blank_rune",
+   "x": 1,
+   "y": 10,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:blank_rune",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "aucune recette : coffres des structures magiques, des cités antiques, des chambres d'épreuves. Une rune inscrite redevient vierge avec une pierre d'absolution (fer brut + éclat d'améthyste)"
+  },
+  {
+   "cle": "is_f_evoc",
+   "repere": "Le focus de l'évocation",
+   "icone": "minecraft:emerald",
+   "x": 3,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:emerald",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "émeraude"
+  },
+  {
+   "cle": "is_r_evoc",
+   "repere": "La rune de l'évocation",
+   "icone": "irons_spellbooks:evocation_rune",
+   "x": 3,
+   "y": 10,
+   "apres": [
+    "is_f_evoc",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:evocation_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge ; l'archévocateur en lâche aussi"
+  },
+  {
+   "cle": "is_f_nature",
+   "repere": "Le focus de la nature",
+   "icone": "minecraft:poisonous_potato",
+   "x": 5,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:poisonous_potato",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pomme de terre empoisonnée ; le mod ajoute une recette : 1 pomme de terre empoisonnée + 8 pommes de terre donnent 4 empoisonnées"
+  },
+  {
+   "cle": "is_r_nature",
+   "repere": "La rune de la nature",
+   "icone": "irons_spellbooks:nature_rune",
+   "x": 5,
+   "y": 10,
+   "apres": [
+    "is_f_nature",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:nature_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_f_ender",
+   "repere": "Le focus de l'Ender",
+   "icone": "minecraft:ender_pearl",
+   "x": 7,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "perle de l'Ender"
+  },
+  {
+   "cle": "is_r_ender",
+   "repere": "La rune de l'Ender",
+   "icone": "irons_spellbooks:ender_rune",
+   "x": 7,
+   "y": 10,
+   "apres": [
+    "is_f_ender",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:ender_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_f_sacre",
+   "repere": "Le focus du sacré",
+   "icone": "irons_spellbooks:divine_pearl",
+   "x": 9,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:divine_pearl",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "perle divine : 1 lingot d'or + 1 éclat d'améthyste (sans forme)"
+  },
+  {
+   "cle": "is_r_sacre",
+   "repere": "La rune du sacré",
+   "icone": "irons_spellbooks:holy_rune",
+   "x": 9,
+   "y": 10,
+   "apres": [
+    "is_f_sacre",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:holy_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_f_glace",
+   "repere": "Le focus de la glace",
+   "icone": "irons_spellbooks:frozen_bone",
+   "x": 11,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:frozen_bone",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "os gelé : lâché par les vagabonds (strays), coffres de la tanière des araignées de glace et de la tour de montagne"
+  },
+  {
+   "cle": "is_r_glace",
+   "repere": "La rune de la glace",
+   "icone": "irons_spellbooks:ice_rune",
+   "x": 11,
+   "y": 10,
+   "apres": [
+    "is_f_glace",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:ice_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_f_sang",
+   "repere": "Le focus du sang",
+   "icone": "irons_spellbooks:blood_vial",
+   "x": 13,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:blood_vial",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "fiole de sang : cuire une créature dans un chaudron vanilla chauffé par un feu de camp (ou dans un chaudron d'alchimiste), puis remplir des fioles vides"
+  },
+  {
+   "cle": "is_r_sang",
+   "repere": "La rune du sang",
+   "icone": "irons_spellbooks:blood_rune",
+   "x": 13,
+   "y": 10,
+   "apres": [
+    "is_f_sang",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:blood_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_f_foudre",
+   "repere": "Le focus de la foudre",
+   "icone": "irons_spellbooks:lightning_bottle",
+   "x": 15,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:lightning_bottle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bouteille de foudre : fiole vide utilisée sur un creeper chargé"
+  },
+  {
+   "cle": "is_r_foudre",
+   "repere": "La rune de la foudre",
+   "icone": "irons_spellbooks:lightning_rune",
+   "x": 15,
+   "y": 10,
+   "apres": [
+    "is_f_foudre",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:lightning_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_f_feu",
+   "repere": "Le focus du feu",
+   "icone": "minecraft:blaze_rod",
+   "x": 17,
+   "y": 8,
+   "apres": [
+    "is_ecoles",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:blaze_rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bâton de blaze (Nether)"
+  },
+  {
+   "cle": "is_r_feu",
+   "repere": "La rune du feu",
+   "icone": "irons_spellbooks:fire_rune",
+   "x": 17,
+   "y": 10,
+   "apres": [
+    "is_f_feu",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:fire_rune",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 focus de l'école autour d'une rune vierge"
+  },
+  {
+   "cle": "is_fragment",
+   "repere": "Les fragments de savoir ancien",
+   "icone": "irons_spellbooks:ancient_knowledge_fragment",
+   "x": 19,
+   "y": 8,
+   "apres": [
+    "is_ecoles"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:ancient_knowledge_fragment",
+     8
+    ]
+   ],
+   "xp": 60,
+   "note": "butin : cités antiques, bibliothèques de forteresse, trésors, murs des catacombes, Citadelle, cités de l'End"
+  },
+  {
+   "cle": "is_manuscrit",
+   "repere": "Le manuscrit eldritch",
+   "icone": "irons_spellbooks:eldritch_manuscript",
+   "x": 19,
+   "y": 10,
+   "apres": [
+    "is_fragment"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:eldritch_manuscript",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "8 fragments de savoir ancien autour d'un éclat d'écho ; se consomme pour apprendre un sort eldritch, qui se fabrique ensuite avec un éclat d'écho comme focus"
+  },
+  {
+   "cle": "is_cs_abysse",
+   "repere": "La rune abyssale",
+   "icone": "cataclysm_spellbooks:abyssal_rune",
+   "x": 21,
+   "y": 10,
+   "apres": [
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm_spellbooks:abyssal_rune",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Cataclysm Spellbooks : 8 coraux cristallisés (ou fragments, lâchés par les golems de corail de Cataclysm ; 4 fragments = 1 corail) autour d'une rune vierge. Sert aux robes de sorcier abyssal (étoffes arcaniques + 1 rune par pièce) et à l'orbe abyssal",
+   "facultative": true
+  },
+  {
+   "cle": "is_arm_ecole",
+   "repere": "Une armure d'école",
+   "icone": "irons_spellbooks:pyromancer_chestplate",
+   "x": 9,
+   "y": 12,
+   "apres": [
+    "is_mage",
+    "is_rune"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "une pièce d'armure de sorcier + 1 rune d'école + 1 essence arcanique, à l'établi (sans forme) ou à la table de forgeron (rune en modèle). Feu : pyromancien ; glace : cryomancien ; foudre : électromancien ; sacré : prêtre ; ender : marcheur de l'ombre ; sang : cultiste ; évocation : archévocateur ; nature : pestiféré"
+  },
+  {
+   "cle": "is_arm_netherite",
+   "repere": "L'armure de mage de bataille",
+   "icone": "irons_spellbooks:netherite_mage_chestplate",
+   "x": 13,
+   "y": 12,
+   "apres": [
+    "is_mage",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:netherite_mage_helmet",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:netherite_mage_chestplate",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:netherite_mage_leggings",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:netherite_mage_boots",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : pièce d'armure de sorcier + modèle d'amélioration en netherite + lingot de netherite"
+  },
+  {
+   "cle": "is_baton_glace",
+   "repere": "Le bâton de glace",
+   "icone": "irons_spellbooks:ice_staff",
+   "x": 11,
+   "y": 12,
+   "apres": [
+    "is_r_glace",
+    "is_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:frosted_helve",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:ice_staff",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "manche givré = 4 os gelés + 3 lingots arcaniques ; bâton = manche givré + éclat de permafrost (sans forme). L'éclat de permafrost se trouve dans les quartiers du capitaine du brise-glace empalé (océans gelés, pics de glace)",
+   "facultative": true
+  },
+  {
+   "cle": "is_baguette",
+   "repere": "La baguette de foudre",
+   "icone": "irons_spellbooks:lightning_rod",
+   "x": 15,
+   "y": 12,
+   "apres": [
+    "is_r_foudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:energized_core",
+     1
+    ],
+    [
+     "item",
+     "irons_spellbooks:lightning_rod",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "cœur énergisé = 8 bouteilles de foudre autour d'un bloc de cuivre ; s'utilise sur un paratonnerre posé pour obtenir la baguette (Rod o' Lightning)",
+   "facultative": true
+  },
+  {
+   "cle": "is_boussole",
+   "repere": "La boussole errante",
+   "icone": "irons_spellbooks:wayward_compass",
+   "x": -3,
+   "y": -2.5,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:wayward_compass",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 essences arcaniques + 4 lingots de fer + 1 lanterne des âmes ; pointe vers les catacombes les plus proches",
+   "facultative": true
+  },
+  {
+   "cle": "is_catacombes",
+   "repere": "Les catacombes",
+   "icone": "irons_spellbooks:crypt_skull",
+   "x": -3,
+   "y": 0,
+   "apres": [
+    "is_depart"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "structure souterraine de l'Overworld (sous y = 20), dans la plupart des biomes tempérés, de forêt, de taïga, de jungle, de plaine, de savane, de désert et de marais"
+  },
+  {
+   "cle": "is_roi",
+   "repere": "Le Roi mort",
+   "icone": "irons_spellbooks:dead_king_corpse_spawn_egg",
+   "x": -6,
+   "y": 0,
+   "apres": [
+    "is_catacombes"
+   ],
+   "taches": [
+    [
+     "kill",
+     "irons_spellbooks:dead_king"
+    ]
+   ],
+   "xp": 400,
+   "note": "boss des catacombes ; lâche à chaque joueur une clé d'os qui ouvre les coffres-forts des catacombes. Son œil du portail de l'End (endrem:evil_eye) ne tombe qu'à la première victoire du serveur (paliers.js)",
+   "forme": "hexagon",
+   "taille": 2
+  },
+  {
+   "cle": "is_butin_roi",
+   "repere": "Le sceptre du Roi mort",
+   "icone": "irons_spellbooks:blood_staff",
+   "x": -9,
+   "y": 0,
+   "apres": [
+    "is_roi"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:blood_staff",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "butin du Roi mort, comme le Necronomicon (grimoire unique aux sorts verrouillés) ; aucune recette",
+   "facultative": true
+  },
+  {
+   "cle": "is_tyros",
+   "repere": "L'Écho de Tyros",
+   "icone": "irons_spellbooks:tyros_statue",
+   "x": 28.5,
+   "y": 5,
+   "apres": [
+    "is_cendre"
+   ],
+   "taches": [
+    [
+     "kill",
+     "irons_spellbooks:fire_boss"
+    ]
+   ],
+   "xp": 400,
+   "note": "boss de la Citadelle (Nether, biomes des bastions) ; lâche essence de cendre, éclat d'âme divin, faux décrépite, chevalière du traître, et à chaque joueur une clé décrépite qui ouvre les coffres-forts de la Citadelle",
+   "forme": "hexagon",
+   "taille": 2
+  },
+  {
+   "cle": "is_pyrium",
+   "repere": "Le lingot de pyrium",
+   "icone": "irons_spellbooks:pyrium_ingot",
+   "x": 31.5,
+   "y": 5,
+   "apres": [
+    "is_tyros"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:pyrium_ingot",
+     2
+    ]
+   ],
+   "xp": 100,
+   "note": "butin des coffres-forts de la Citadelle seulement (avec éclats de mithril, débris antiques, netherite)"
+  },
+  {
+   "cle": "is_baton_pyrium",
+   "repere": "Le bâton de pyrium",
+   "icone": "irons_spellbooks:pyrium_staff",
+   "x": 33.5,
+   "y": 5,
+   "apres": [
+    "is_pyrium",
+    "is_etoffe"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:pyrium_staff",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "2 lingots de pyrium + 1 lingot de netherite + 1 étoffe arcanique"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 12,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 23,
+   "y": -2.5
+  }
+ ]
+}

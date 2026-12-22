@@ -1,0 +1,2607 @@
+{
+	id: "13BC0424ED6D4F39"
+	filename: "boissons"
+	group: "0C4811D1171271F0"
+	order_index: 1
+	icon: {
+		id: "vinery:red_wine"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "619E8470B803A89D"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:keg"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "3BB02DFEAD6722A7"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "008E9CA09E17A5DB"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "762034FE926F00DA"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:keg"
+				count: 1
+			}
+			shape: "octagon"
+			dependencies: [
+				"619E8470B803A89D"
+			]
+			tasks: [
+				{
+					id: "76BD5AE91618DCC1"
+					type: "item"
+					item: {
+						id: "brewinandchewin:keg"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7AF77B2B5E56AF2A"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "64D57D853BEA0940"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:tankard"
+				count: 1
+			}
+			dependencies: [
+				"762034FE926F00DA"
+			]
+			tasks: [
+				{
+					id: "79BA057DEF21C2A9"
+					type: "item"
+					item: {
+						id: "brewinandchewin:tankard"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "497528FFB35295B3"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "06967EB9AD74A877"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:beer"
+				count: 1
+			}
+			dependencies: [
+				"64D57D853BEA0940"
+			]
+			tasks: [
+				{
+					id: "72038784129EC7C1"
+					type: "item"
+					item: {
+						id: "brewinandchewin:beer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "132478F26FD71067"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "276FBF141C7C17B5"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:mead"
+				count: 1
+			}
+			dependencies: [
+				"06967EB9AD74A877"
+			]
+			tasks: [
+				{
+					id: "146EF51E7FA2B5E2"
+					type: "item"
+					item: {
+						id: "brewinandchewin:mead"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E212EF4740C8CAE"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "13F9AA13C4E0B2A7"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:vodka"
+				count: 1
+			}
+			dependencies: [
+				"276FBF141C7C17B5"
+			]
+			tasks: [
+				{
+					id: "66C6FBD7B84BF992"
+					type: "item"
+					item: {
+						id: "brewinandchewin:vodka"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "679D6A53397970C9"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "6EFD2E38E36998FD"
+			x: 6.0d
+			y: -2.0d
+			icon: {
+				id: "brewinandchewin:rice_wine"
+				count: 1
+			}
+			dependencies: [
+				"64D57D853BEA0940"
+			]
+			tasks: [
+				{
+					id: "06A82EC4C2133C24"
+					type: "item"
+					item: {
+						id: "brewinandchewin:rice_wine"
+						count: 1
+					}
+				}
+				{
+					id: "0C33CF77036ECE64"
+					type: "item"
+					item: {
+						id: "brewinandchewin:egg_grog"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3FC4C2941BBE9B10"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "08E6B23890B25F36"
+			x: 8.0d
+			y: -2.0d
+			icon: {
+				id: "brewinandchewin:ice_crate"
+				count: 1
+			}
+			dependencies: [
+				"762034FE926F00DA"
+			]
+			tasks: [
+				{
+					id: "479E91617AB05CD8"
+					type: "item"
+					item: {
+						id: "brewinandchewin:ice_crate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E705DEC088641D7"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "3483A9B2C5626872"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:strongroot_ale"
+				count: 1
+			}
+			dependencies: [
+				"13F9AA13C4E0B2A7"
+			]
+			tasks: [
+				{
+					id: "3CA9518F64FBA53A"
+					type: "item"
+					item: {
+						id: "brewinandchewin:strongroot_ale"
+						count: 1
+					}
+				}
+				{
+					id: "3AF83E01D5D500B2"
+					type: "item"
+					item: {
+						id: "brewinandchewin:bloody_mary"
+						count: 1
+					}
+				}
+				{
+					id: "29896CF0ECC49E4C"
+					type: "item"
+					item: {
+						id: "brewinandchewin:saccharine_rum"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A00C15AB5094D2A"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "1F70B16AF8E464F6"
+			x: 12.0d
+			y: -2.0d
+			icon: {
+				id: "brewinandchewin:salty_folly"
+				count: 1
+			}
+			dependencies: [
+				"3483A9B2C5626872"
+				"08E6B23890B25F36"
+			]
+			tasks: [
+				{
+					id: "135899FCAE83E19E"
+					type: "item"
+					item: {
+						id: "brewinandchewin:salty_folly"
+						count: 1
+					}
+				}
+				{
+					id: "01D72AAF98B5ECDB"
+					type: "item"
+					item: {
+						id: "brewinandchewin:pale_jane"
+						count: 1
+					}
+				}
+				{
+					id: "1C335A98F9F6CE31"
+					type: "item"
+					item: {
+						id: "brewinandchewin:dread_nog"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36B66181E159984E"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "09E0C4E18CD8C553"
+			x: 6.0d
+			y: 2.0d
+			icon: {
+				id: "brewinandchewin:kimchi"
+				count: 1
+			}
+			dependencies: [
+				"762034FE926F00DA"
+			]
+			tasks: [
+				{
+					id: "5392B43A0BBD0562"
+					type: "item"
+					item: {
+						id: "brewinandchewin:kimchi"
+						count: 1
+					}
+				}
+				{
+					id: "23968571F65379EA"
+					type: "item"
+					item: {
+						id: "brewinandchewin:jerky"
+						count: 1
+					}
+				}
+				{
+					id: "2520AE44C79CB053"
+					type: "item"
+					item: {
+						id: "brewinandchewin:kippers"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "34D0BD55E92BC6A9"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "3B28D45FA49E1367"
+			x: 8.0d
+			y: 2.0d
+			icon: {
+				id: "brewinandchewin:unripe_flaxen_cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"09E0C4E18CD8C553"
+			]
+			tasks: [
+				{
+					id: "7FF5F489835C4847"
+					type: "item"
+					item: {
+						id: "brewinandchewin:unripe_flaxen_cheese_wheel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "442ACB9D69DD2831"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "261CD32C6AB4AC44"
+			x: 10.0d
+			y: 2.0d
+			icon: {
+				id: "brewinandchewin:flaxen_cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"3B28D45FA49E1367"
+			]
+			tasks: [
+				{
+					id: "7C93EE71A16650BA"
+					type: "item"
+					item: {
+						id: "brewinandchewin:flaxen_cheese_wheel"
+						count: 1
+					}
+				}
+				{
+					id: "59AA68637FA8AD0C"
+					type: "item"
+					item: {
+						id: "brewinandchewin:flaxen_cheese_wedge"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "45CCAF2CF4891216"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "02EE602B89A938ED"
+			x: 12.0d
+			y: 2.0d
+			icon: {
+				id: "brewinandchewin:pizza"
+				count: 1
+			}
+			dependencies: [
+				"261CD32C6AB4AC44"
+			]
+			tasks: [
+				{
+					id: "68A1CA6ECA2F596E"
+					type: "item"
+					item: {
+						id: "brewinandchewin:pizza"
+						count: 1
+					}
+				}
+				{
+					id: "5D11F7A137B3EA3B"
+					type: "item"
+					item: {
+						id: "brewinandchewin:quiche"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "523DB34B7B7B174F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "610AD57D2898AABB"
+			x: 6.0d
+			y: 4.0d
+			icon: {
+				id: "brewinandchewin:sweet_berry_jam"
+				count: 1
+			}
+			dependencies: [
+				"09E0C4E18CD8C553"
+			]
+			tasks: [
+				{
+					id: "173B658D814BF28F"
+					type: "item"
+					item: {
+						id: "brewinandchewin:sweet_berry_jam"
+						count: 1
+					}
+				}
+				{
+					id: "26A924FAEEB3798C"
+					type: "item"
+					item: {
+						id: "brewinandchewin:apple_jelly"
+						count: 1
+					}
+				}
+				{
+					id: "29B6B67E97D9AC4B"
+					type: "item"
+					item: {
+						id: "brewinandchewin:glow_berry_marmalade"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6864617E259C29B4"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "5F42F14920870B87"
+			x: 8.0d
+			y: 4.0d
+			icon: {
+				id: "brewinandchewin:cocoa_fudge"
+				count: 1
+			}
+			dependencies: [
+				"610AD57D2898AABB"
+				"08E6B23890B25F36"
+			]
+			dep_line_visibility: {
+				08E6B23890B25F36: false
+			}
+			tasks: [
+				{
+					id: "1E00841151AE0B8F"
+					type: "item"
+					item: {
+						id: "brewinandchewin:cocoa_fudge"
+						count: 1
+					}
+				}
+				{
+					id: "65DDFE5ACEB8FB3E"
+					type: "item"
+					item: {
+						id: "brewinandchewin:pickled_pickles"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5C4535C9939E8593"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "21097FB3B1CC4055"
+			x: 19.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:heating_cask"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"762034FE926F00DA"
+			]
+			dep_line_visibility: {
+				762034FE926F00DA: false
+			}
+			tasks: [
+				{
+					id: "33A829008D4A4932"
+					type: "item"
+					item: {
+						id: "brewinandchewin:heating_cask"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35AC8256931CF16E"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "1CE14A9A9A6A4B6F"
+			x: 21.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:unripe_scarlet_cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"21097FB3B1CC4055"
+				"261CD32C6AB4AC44"
+			]
+			dep_line_visibility: {
+				261CD32C6AB4AC44: false
+			}
+			tasks: [
+				{
+					id: "524F59F99C8EDEFE"
+					type: "item"
+					item: {
+						id: "brewinandchewin:unripe_scarlet_cheese_wheel"
+						count: 1
+					}
+				}
+				{
+					id: "4484FE689752C2F7"
+					type: "item"
+					item: {
+						id: "brewinandchewin:scarlet_cheese_wheel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "547E14BA5A465597"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "6096E7918345B906"
+			x: 23.0d
+			y: 0.0d
+			icon: {
+				id: "brewinandchewin:fiery_fondue_pot"
+				count: 1
+			}
+			dependencies: [
+				"1CE14A9A9A6A4B6F"
+			]
+			tasks: [
+				{
+					id: "54AD0CE846E5C43D"
+					type: "item"
+					item: {
+						id: "brewinandchewin:fiery_fondue_pot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "06B3140D48383568"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "5CF32B932CA497DB"
+			x: 19.0d
+			y: -2.0d
+			icon: {
+				id: "brewinandchewin:red_rum"
+				count: 1
+			}
+			dependencies: [
+				"21097FB3B1CC4055"
+				"3483A9B2C5626872"
+			]
+			dep_line_visibility: {
+				3483A9B2C5626872: false
+			}
+			tasks: [
+				{
+					id: "346D477275B265D2"
+					type: "item"
+					item: {
+						id: "brewinandchewin:red_rum"
+						count: 1
+					}
+				}
+				{
+					id: "25E3E44C3D1163F5"
+					type: "item"
+					item: {
+						id: "brewinandchewin:steel_toe_stout"
+						count: 1
+					}
+				}
+				{
+					id: "2E6D8778E4D2D175"
+					type: "item"
+					item: {
+						id: "brewinandchewin:withering_dross"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "49FB84535CECC121"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1F283D5C49EA9B0B"
+			x: 21.0d
+			y: -2.0d
+			icon: {
+				id: "brewinandchewin:glittering_grenadine"
+				count: 1
+			}
+			dependencies: [
+				"21097FB3B1CC4055"
+				"08E6B23890B25F36"
+			]
+			dep_line_visibility: {
+				08E6B23890B25F36: false
+			}
+			tasks: [
+				{
+					id: "4FC415CC6EA0ACC3"
+					type: "item"
+					item: {
+						id: "brewinandchewin:glittering_grenadine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41CAE3F53784B4CC"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6F098F8F5F6A121D"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "vinery:red_grape"
+				count: 1
+			}
+			dependencies: [
+				"619E8470B803A89D"
+			]
+			tasks: [
+				{
+					id: "46822D273C9AB0B3"
+					type: "item"
+					item: {
+						id: "vinery:red_grape"
+						count: 1
+					}
+				}
+				{
+					id: "483669BCAEDFA721"
+					type: "item"
+					item: {
+						id: "vinery:white_grape"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7AB986EBAE57EC97"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "05947A4787C0ECDA"
+			x: -2.0d
+			y: 5.0d
+			icon: {
+				id: "vinery:red_grape_seeds"
+				count: 1
+			}
+			dependencies: [
+				"6F098F8F5F6A121D"
+			]
+			tasks: [
+				{
+					id: "5038F4D0A9AF007B"
+					type: "item"
+					item: {
+						id: "vinery:red_grape_seeds"
+						count: 1
+					}
+				}
+				{
+					id: "5BD83D36E31C8DBC"
+					type: "item"
+					item: {
+						id: "vinery:white_grape_seeds"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "40A5647D6CB99C13"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "0290A8A63EDEE623"
+			x: 0.0d
+			y: 5.0d
+			icon: {
+				id: "vinery:grapevine_stem"
+				count: 1
+			}
+			dependencies: [
+				"6F098F8F5F6A121D"
+			]
+			tasks: [
+				{
+					id: "08758BCF7E66EBD9"
+					type: "item"
+					item: {
+						id: "vinery:grapevine_stem"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0B9321AB852BD74B"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "3330B8447D88F6DC"
+			x: 2.0d
+			y: 5.0d
+			icon: {
+				id: "vinery:oak_lattice"
+				count: 1
+			}
+			dependencies: [
+				"0290A8A63EDEE623"
+			]
+			tasks: [
+				{
+					id: "67B664BC8D33664C"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(vinery:acacia_lattice|vinery:bamboo_lattice|vinery:birch_lattice|vinery:cherry_lattice|vinery:crimson_lattice|vinery:dark_cherry_lattice|vinery:dark_oak_lattice|vinery:jungle_lattice|vinery:mangrove_lattice|vinery:oak_lattice|vinery:spruce_lattice|vinery:warped_lattice)$/)"
+						}
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "51770517F5B47776"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "68142B02F1BB2DA9"
+			x: 4.0d
+			y: 5.0d
+			icon: {
+				id: "vinery:jungle_grape_seeds_red"
+				count: 1
+			}
+			dependencies: [
+				"0290A8A63EDEE623"
+			]
+			tasks: [
+				{
+					id: "7A8C969DA404C0D1"
+					type: "item"
+					item: {
+						id: "vinery:jungle_grape_seeds_red"
+						count: 1
+					}
+				}
+				{
+					id: "22CF207110F97B44"
+					type: "item"
+					item: {
+						id: "vinery:savanna_grape_seeds_red"
+						count: 1
+					}
+				}
+				{
+					id: "568C8221488C1B2A"
+					type: "item"
+					item: {
+						id: "vinery:taiga_grape_seeds_red"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "641E700772D75FF9"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2FE03CC9D52FEF21"
+			x: 0.0d
+			y: 7.0d
+			icon: {
+				id: "vinery:grapevine_pot"
+				count: 1
+			}
+			dependencies: [
+				"0290A8A63EDEE623"
+			]
+			tasks: [
+				{
+					id: "52760B6AC495CCE3"
+					type: "item"
+					item: {
+						id: "vinery:grapevine_pot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "265634EEF21712E6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "61EFDC216E70738C"
+			x: 2.0d
+			y: 7.0d
+			icon: {
+				id: "vinery:wine_bottle"
+				count: 1
+			}
+			dependencies: [
+				"2FE03CC9D52FEF21"
+			]
+			tasks: [
+				{
+					id: "508FBF65E8F28D05"
+					type: "item"
+					item: {
+						id: "vinery:wine_bottle"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "51D2F9A4FF42CD0E"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "32DF4510F9DDF42B"
+			x: 4.0d
+			y: 7.0d
+			icon: {
+				id: "vinery:red_grapejuice"
+				count: 1
+			}
+			dependencies: [
+				"61EFDC216E70738C"
+			]
+			tasks: [
+				{
+					id: "6E8954451803CEC8"
+					type: "item"
+					item: {
+						id: "vinery:red_grapejuice"
+						count: 1
+					}
+				}
+				{
+					id: "60E0AE8E1C9F3F85"
+					type: "item"
+					item: {
+						id: "vinery:white_grapejuice"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "674D06A022608E6A"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "195144534324E65C"
+			x: 0.0d
+			y: 9.0d
+			icon: {
+				id: "vinery:fermentation_barrel"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"32DF4510F9DDF42B"
+			]
+			tasks: [
+				{
+					id: "25A818F147D04BE5"
+					type: "item"
+					item: {
+						id: "vinery:fermentation_barrel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "64FA5A17A8DF87A0"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "00ECD400658A57F6"
+			x: 2.0d
+			y: 9.0d
+			icon: {
+				id: "vinery:red_wine"
+				count: 1
+			}
+			dependencies: [
+				"195144534324E65C"
+			]
+			tasks: [
+				{
+					id: "63A577F7A65571DF"
+					type: "item"
+					item: {
+						id: "vinery:red_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2323A9161B194FCE"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2BEC8E4F38FA52B6"
+			x: 4.0d
+			y: 9.0d
+			icon: {
+				id: "vinery:noir_wine"
+				count: 1
+			}
+			dependencies: [
+				"00ECD400658A57F6"
+			]
+			tasks: [
+				{
+					id: "1EBA30243E381E03"
+					type: "item"
+					item: {
+						id: "vinery:noir_wine"
+						count: 1
+					}
+				}
+				{
+					id: "2069895D311A68C6"
+					type: "item"
+					item: {
+						id: "vinery:cherry_wine"
+						count: 1
+					}
+				}
+				{
+					id: "61ABFBAB5BE346F1"
+					type: "item"
+					item: {
+						id: "vinery:strad_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "46C2A3061EAC701F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "0162790B61118972"
+			x: 6.0d
+			y: 9.0d
+			icon: {
+				id: "vinery:bottle_mojang_noir"
+				count: 1
+			}
+			dependencies: [
+				"2BEC8E4F38FA52B6"
+			]
+			tasks: [
+				{
+					id: "0BBF4709FC116EAC"
+					type: "item"
+					item: {
+						id: "vinery:bottle_mojang_noir"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31CEE9BBC430603B"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "6FD2DDB167B5DD67"
+			x: 2.0d
+			y: 11.0d
+			icon: {
+				id: "vinery:glowing_wine"
+				count: 1
+			}
+			dependencies: [
+				"195144534324E65C"
+			]
+			tasks: [
+				{
+					id: "35D47A1F503F1F63"
+					type: "item"
+					item: {
+						id: "vinery:glowing_wine"
+						count: 1
+					}
+				}
+				{
+					id: "3D1F99E897CDED84"
+					type: "item"
+					item: {
+						id: "vinery:solaris_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4A4551C026ABBA9F"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3AEE7CD0CD293781"
+			x: 4.0d
+			y: 11.0d
+			icon: {
+				id: "vinery:chenet_wine"
+				count: 1
+			}
+			dependencies: [
+				"6FD2DDB167B5DD67"
+				"68142B02F1BB2DA9"
+			]
+			dep_line_visibility: {
+				68142B02F1BB2DA9: false
+			}
+			tasks: [
+				{
+					id: "55BE89E4387A6F7F"
+					type: "item"
+					item: {
+						id: "vinery:chenet_wine"
+						count: 1
+					}
+				}
+				{
+					id: "2279D6FDAAC207D3"
+					type: "item"
+					item: {
+						id: "vinery:magnetic_wine"
+						count: 1
+					}
+				}
+				{
+					id: "777C57F6ED0F81B6"
+					type: "item"
+					item: {
+						id: "vinery:stal_wine"
+						count: 1
+					}
+				}
+				{
+					id: "00A7F2703FABE412"
+					type: "item"
+					item: {
+						id: "vinery:clark_wine"
+						count: 1
+					}
+				}
+				{
+					id: "206D7EE1E7FE33B2"
+					type: "item"
+					item: {
+						id: "vinery:villagers_fright"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D3F910C91319A9C"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "02EA31B6C27DA447"
+			x: 6.0d
+			y: 11.0d
+			icon: {
+				id: "vinery:lilitu_wine"
+				count: 1
+			}
+			dependencies: [
+				"3AEE7CD0CD293781"
+			]
+			tasks: [
+				{
+					id: "2AAEBF3AF6DA17A8"
+					type: "item"
+					item: {
+						id: "vinery:lilitu_wine"
+						count: 1
+					}
+				}
+				{
+					id: "7B912B5E62C8E132"
+					type: "item"
+					item: {
+						id: "vinery:jo_special_mixture"
+						count: 1
+					}
+				}
+				{
+					id: "5C9084F4C0C08072"
+					type: "item"
+					item: {
+						id: "vinery:creepers_crush"
+						count: 1
+					}
+				}
+				{
+					id: "5028958CB9DBACE9"
+					type: "item"
+					item: {
+						id: "vinery:kelp_cider"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7920BC604691B116"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "0DBCF22A50F1EBF6"
+			x: 8.0d
+			y: 11.0d
+			icon: {
+				id: "vinery:bolvar_wine"
+				count: 1
+			}
+			dependencies: [
+				"02EA31B6C27DA447"
+			]
+			tasks: [
+				{
+					id: "529F8238257AE9D6"
+					type: "item"
+					item: {
+						id: "vinery:bolvar_wine"
+						count: 1
+					}
+				}
+				{
+					id: "3DFDBA293679D17A"
+					type: "item"
+					item: {
+						id: "vinery:eiswein"
+						count: 1
+					}
+				}
+				{
+					id: "629B536FF8E0CD43"
+					type: "item"
+					item: {
+						id: "vinery:aegis_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "216E77199000309C"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "3D4E26F6187FAC38"
+			x: -2.0d
+			y: 9.0d
+			icon: {
+				id: "vinery:apple_press"
+				count: 1
+			}
+			dependencies: [
+				"61EFDC216E70738C"
+			]
+			tasks: [
+				{
+					id: "4DAEAA3F81DC4B68"
+					type: "item"
+					item: {
+						id: "vinery:apple_press"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "238F171C4859C982"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "674114EA8FDBA7F1"
+			x: -2.0d
+			y: 11.0d
+			icon: {
+				id: "vinery:apple_juice"
+				count: 1
+			}
+			dependencies: [
+				"3D4E26F6187FAC38"
+				"195144534324E65C"
+			]
+			tasks: [
+				{
+					id: "413D9AEBDA94F050"
+					type: "item"
+					item: {
+						id: "vinery:apple_juice"
+						count: 1
+					}
+				}
+				{
+					id: "319A475BFE1C5AE5"
+					type: "item"
+					item: {
+						id: "vinery:apple_cider"
+						count: 1
+					}
+				}
+				{
+					id: "14A12D891B7F74B5"
+					type: "item"
+					item: {
+						id: "vinery:apple_wine"
+						count: 1
+					}
+				}
+				{
+					id: "2582F6E20189A7D1"
+					type: "item"
+					item: {
+						id: "vinery:mead"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "397009AD29C3BD70"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "718BB538E99157FE"
+			x: 2.0d
+			y: 13.0d
+			icon: {
+				id: "vinery:jellie_wine"
+				count: 1
+			}
+			dependencies: [
+				"674114EA8FDBA7F1"
+				"3AEE7CD0CD293781"
+				"0DBCF22A50F1EBF6"
+			]
+			dep_line_visibility: {
+				0DBCF22A50F1EBF6: false
+			}
+			tasks: [
+				{
+					id: "322693E2F5263C47"
+					type: "item"
+					item: {
+						id: "vinery:jellie_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "48C94A38BD5FBAC3"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "59C068EFB4D262C1"
+			x: 4.0d
+			y: 13.0d
+			icon: {
+				id: "vinery:oak_wine_rack_big"
+				count: 1
+			}
+			dependencies: [
+				"00ECD400658A57F6"
+			]
+			tasks: [
+				{
+					id: "644B2E76354C6FA7"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(vinery:acacia_wine_rack_big|vinery:bamboo_wine_rack_big|vinery:birch_wine_rack_big|vinery:cherry_wine_rack_big|vinery:dark_cherry_wine_rack_big|vinery:dark_oak_wine_rack_big|vinery:jungle_wine_rack_big|vinery:mangrove_wine_rack_big|vinery:oak_wine_rack_big|vinery:spruce_wine_rack_big)$/)"
+						}
+					}
+				}
+				{
+					id: "62C5ECF9D5BBAECB"
+					type: "item"
+					item: {
+						id: "vinery:wine_box"
+						count: 1
+					}
+				}
+				{
+					id: "2BC3A8A8E1FB9036"
+					type: "item"
+					item: {
+						id: "vinery:storage_pot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "65FA7F6A8BFABAD6"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "679BAED6875BC2B7"
+			x: 6.0d
+			y: 13.0d
+			icon: {
+				id: "vinery:straw_hat"
+				count: 1
+			}
+			dependencies: [
+				"59C068EFB4D262C1"
+			]
+			tasks: [
+				{
+					id: "1018FDF4197687CA"
+					type: "item"
+					item: {
+						id: "vinery:straw_hat"
+						count: 1
+					}
+				}
+				{
+					id: "4279462C9E16E69C"
+					type: "item"
+					item: {
+						id: "vinery:winemaker_apron"
+						count: 1
+					}
+				}
+				{
+					id: "7904001C005285DB"
+					type: "item"
+					item: {
+						id: "vinery:winemaker_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "71E298AFD5812A51"
+					type: "item"
+					item: {
+						id: "vinery:winemaker_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "29D9AA71D1C7D545"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "515926656F38A35F"
+			x: 23.0d
+			y: -2.0d
+			icon: {
+				id: "vinery:cristel_wine"
+				count: 1
+			}
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"195144534324E65C"
+			]
+			dep_line_visibility: {
+				195144534324E65C: false
+			}
+			tasks: [
+				{
+					id: "12DB633371F291AF"
+					type: "item"
+					item: {
+						id: "vinery:cristel_wine"
+						count: 1
+					}
+				}
+				{
+					id: "3D8E43662548AF3D"
+					type: "item"
+					item: {
+						id: "vinery:mellohi_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "757676D0F4C30A3F"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "4A3E844EBE6E49EE"
+			x: 28.0d
+			y: 0.0d
+			icon: {
+				id: "vinery:chorus_wine"
+				count: 1
+			}
+			dependencies: [
+				"45C594487A04A220"
+				"0DBCF22A50F1EBF6"
+			]
+			dep_line_visibility: {
+				0DBCF22A50F1EBF6: false
+			}
+			tasks: [
+				{
+					id: "5BC6D3B7EA1FA71F"
+					type: "item"
+					item: {
+						id: "vinery:chorus_wine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "76061938B3613909"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "09BE42F9CA2B6080"
+			x: -2.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:alpine_salt"
+				count: 1
+			}
+			dependencies: [
+				"619E8470B803A89D"
+			]
+			tasks: [
+				{
+					id: "69CB593E34570DF9"
+					type: "item"
+					item: {
+						id: "meadow:alpine_salt"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2E66F7B19FB68476"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0EFBEF3B0A695C2C"
+			x: -4.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:wooden_bucket"
+				count: 1
+			}
+			dependencies: [
+				"09BE42F9CA2B6080"
+			]
+			tasks: [
+				{
+					id: "2C7C982AE7F84903"
+					type: "item"
+					item: {
+						id: "meadow:wooden_bucket"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6931E7DF5A43DBCD"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "3989E14AF73630F8"
+			x: -6.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:wooden_milk_bucket"
+				count: 1
+			}
+			dependencies: [
+				"0EFBEF3B0A695C2C"
+			]
+			tasks: [
+				{
+					id: "57D7C15D68723BC1"
+					type: "item"
+					item: {
+						id: "meadow:wooden_milk_bucket"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C6091176CDC7C34"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "4E7B914EFD48CD2C"
+			x: -8.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:cookpot"
+				count: 1
+			}
+			dependencies: [
+				"3989E14AF73630F8"
+			]
+			tasks: [
+				{
+					id: "1B59F4F81513A951"
+					type: "item"
+					item: {
+						id: "meadow:cookpot"
+						count: 1
+					}
+				}
+				{
+					id: "5D8A29D23C167E9D"
+					type: "item"
+					item: {
+						id: "meadow:cooking_frame"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6936BBE641878DC0"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "207F1DE48DC30C9A"
+			x: -10.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:rennet"
+				count: 1
+			}
+			dependencies: [
+				"4E7B914EFD48CD2C"
+			]
+			tasks: [
+				{
+					id: "0415417DB06AF055"
+					type: "item"
+					item: {
+						id: "meadow:rennet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2BFB750CCF777322"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "068AABDD7A295B5D"
+			x: -12.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:cheese_form"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"207F1DE48DC30C9A"
+			]
+			tasks: [
+				{
+					id: "1186005FB71AE27C"
+					type: "item"
+					item: {
+						id: "meadow:cheese_form"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "20DD3BD1EBCA3BB4"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "15F47D089B1474E7"
+			x: -14.0d
+			y: 0.0d
+			icon: {
+				id: "meadow:cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"068AABDD7A295B5D"
+			]
+			tasks: [
+				{
+					id: "5FB29650E6EBC58C"
+					type: "item"
+					item: {
+						id: "meadow:cheese_wheel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4C8B77D539BE9A74"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "227092C25AB4DEB1"
+			x: -14.0d
+			y: -2.0d
+			icon: {
+				id: "meadow:goat_cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"15F47D089B1474E7"
+			]
+			tasks: [
+				{
+					id: "5172A8EE67458E11"
+					type: "item"
+					item: {
+						id: "meadow:goat_cheese_wheel"
+						count: 1
+					}
+				}
+				{
+					id: "158F02FB2B588BB4"
+					type: "item"
+					item: {
+						id: "meadow:sheep_cheese_wheel"
+						count: 1
+					}
+				}
+				{
+					id: "1EE3D422C5960EE6"
+					type: "item"
+					item: {
+						id: "meadow:buffalo_cheese_wheel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "324932A823920F7D"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "5B6CD7F6E6F0195D"
+			x: -14.0d
+			y: 2.0d
+			icon: {
+				id: "meadow:grain_cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"15F47D089B1474E7"
+			]
+			tasks: [
+				{
+					id: "319ACA82E59515A9"
+					type: "item"
+					item: {
+						id: "meadow:grain_cheese_wheel"
+						count: 1
+					}
+				}
+				{
+					id: "3ECD641F95A4F19B"
+					type: "item"
+					item: {
+						id: "meadow:amethyst_cheese_wheel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "26E4DBDA0DACDB1C"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "0945E1A0C042DC2F"
+			x: -12.0d
+			y: 2.0d
+			icon: {
+				id: "meadow:pine_cheese_rack"
+				count: 1
+			}
+			dependencies: [
+				"15F47D089B1474E7"
+			]
+			tasks: [
+				{
+					id: "268E2A93DEFCD936"
+					type: "item"
+					item: {
+						id: "meadow:pine_cheese_rack"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "66775B9742C589A9"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "41F0F3530EC79862"
+			x: -10.0d
+			y: 2.0d
+			icon: {
+				id: "meadow:fondue_pot"
+				count: 1
+			}
+			dependencies: [
+				"15F47D089B1474E7"
+			]
+			tasks: [
+				{
+					id: "123EE51F86405653"
+					type: "item"
+					item: {
+						id: "meadow:fondue_pot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0BADBAB52F424084"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "06733286A1F4E3E8"
+			x: -8.0d
+			y: 2.0d
+			icon: {
+				id: "meadow:cheese_sandwich"
+				count: 1
+			}
+			dependencies: [
+				"15F47D089B1474E7"
+			]
+			dep_line_visibility: {
+				15F47D089B1474E7: false
+			}
+			tasks: [
+				{
+					id: "05646A237BDE1DD0"
+					type: "item"
+					item: {
+						id: "meadow:cheese_sandwich"
+						count: 1
+					}
+				}
+				{
+					id: "41CEB945F43CF97F"
+					type: "item"
+					item: {
+						id: "meadow:cheese_roll"
+						count: 1
+					}
+				}
+				{
+					id: "6E73C3A7025F627F"
+					type: "item"
+					item: {
+						id: "meadow:cheesecake"
+						count: 1
+					}
+				}
+				{
+					id: "5B1A132D5524B87C"
+					type: "item"
+					item: {
+						id: "meadow:cheese_tart"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38697B14461B0FF5"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "72AB9F8A47951793"
+			x: -6.0d
+			y: 2.0d
+			icon: {
+				id: "meadow:raw_buffalo_meat"
+				count: 1
+			}
+			dependencies: [
+				"4E7B914EFD48CD2C"
+			]
+			tasks: [
+				{
+					id: "6EA432EEA7EB2345"
+					type: "item"
+					item: {
+						id: "meadow:raw_buffalo_meat"
+						count: 1
+					}
+				}
+				{
+					id: "34E451EDCCF2ECAB"
+					type: "item"
+					item: {
+						id: "meadow:cooked_buffalo_meat"
+						count: 1
+					}
+				}
+				{
+					id: "22BCCE0D99C5A4D5"
+					type: "item"
+					item: {
+						id: "meadow:sausage_with_cheese"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "742A05146F76D561"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "27EA10F7631B2FFE"
+			x: -4.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:cow_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"0EFBEF3B0A695C2C"
+			]
+			tasks: [
+				{
+					id: "68735AC41C4F1DD5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4727792DAC4B8739"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "56AB2551BFDB9185"
+			x: -6.0d
+			y: -2.0d
+			icon: {
+				id: "meadow:milk_can"
+				count: 1
+			}
+			dependencies: [
+				"3989E14AF73630F8"
+			]
+			tasks: [
+				{
+					id: "769C1D63EE9F91E0"
+					type: "item"
+					item: {
+						id: "meadow:milk_can"
+						count: 1
+					}
+				}
+				{
+					id: "3800515EF2A68A4A"
+					type: "item"
+					item: {
+						id: "meadow:watering_can"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D1F15B49ED7868F"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "2FBA18BC26A6209F"
+			x: 23.0d
+			y: 2.0d
+			icon: {
+				id: "meadow:warped_cheese_wheel"
+				count: 1
+			}
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"15F47D089B1474E7"
+			]
+			dep_line_visibility: {
+				15F47D089B1474E7: false
+			}
+			tasks: [
+				{
+					id: "53EEB4B3A4E6B1AF"
+					type: "item"
+					item: {
+						id: "meadow:warped_cheese_wheel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5FD934EAF5E6FCF9"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "13F83D1CA876BF55"
+			x: 0.0d
+			y: -3.0d
+			icon: {
+				id: "beachparty:palm_planks"
+				count: 1
+			}
+			dependencies: [
+				"619E8470B803A89D"
+			]
+			tasks: [
+				{
+					id: "37C60CD28C03C278"
+					type: "item"
+					item: {
+						id: "beachparty:palm_planks"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "583FA0CA8F106DD9"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "07C808CF05467BB7"
+			x: 0.0d
+			y: -5.0d
+			icon: {
+				id: "beachparty:coconut"
+				count: 1
+			}
+			dependencies: [
+				"13F83D1CA876BF55"
+			]
+			tasks: [
+				{
+					id: "60BDAB36A138AF32"
+					type: "item"
+					item: {
+						id: "beachparty:coconut"
+						count: 1
+					}
+				}
+				{
+					id: "2668F2F8E5BBCF2A"
+					type: "item"
+					item: {
+						id: "beachparty:coconut_open"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19DA67A454227816"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "68FF5B3DDE10EE6E"
+			x: 2.0d
+			y: -5.0d
+			icon: {
+				id: "beachparty:palm_bar"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"13F83D1CA876BF55"
+			]
+			tasks: [
+				{
+					id: "3D3B4E34CDE3444B"
+					type: "item"
+					item: {
+						id: "beachparty:palm_bar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "259B971AE5CA878E"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "2BA605AAE14C4973"
+			x: 4.0d
+			y: -5.0d
+			icon: {
+				id: "beachparty:mini_fridge"
+				count: 1
+			}
+			dependencies: [
+				"68FF5B3DDE10EE6E"
+			]
+			tasks: [
+				{
+					id: "4D6D23132DEE542C"
+					type: "item"
+					item: {
+						id: "beachparty:mini_fridge"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2165CF1DB86C5AD3"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "6D664EDED564CB36"
+			x: 6.0d
+			y: -5.0d
+			icon: {
+				id: "beachparty:melon_cocktail"
+				count: 1
+			}
+			dependencies: [
+				"2BA605AAE14C4973"
+			]
+			tasks: [
+				{
+					id: "1A506917B3B6AFB5"
+					type: "item"
+					item: {
+						id: "beachparty:melon_cocktail"
+						count: 1
+					}
+				}
+				{
+					id: "14031BEBFC8F3A67"
+					type: "item"
+					item: {
+						id: "beachparty:sweetberries_cocktail"
+						count: 1
+					}
+				}
+				{
+					id: "730B410103C7D619"
+					type: "item"
+					item: {
+						id: "beachparty:cocoa_cocktail"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5C1E05030468C557"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "262CB46BC50FFD30"
+			x: 8.0d
+			y: -5.0d
+			icon: {
+				id: "beachparty:coconut_cocktail"
+				count: 1
+			}
+			dependencies: [
+				"6D664EDED564CB36"
+				"07C808CF05467BB7"
+			]
+			dep_line_visibility: {
+				07C808CF05467BB7: false
+			}
+			tasks: [
+				{
+					id: "6CB0D7BEC82690F5"
+					type: "item"
+					item: {
+						id: "beachparty:coconut_cocktail"
+						count: 1
+					}
+				}
+				{
+					id: "49B22CE7C5C8E0AB"
+					type: "item"
+					item: {
+						id: "beachparty:honey_cocktail"
+						count: 1
+					}
+				}
+				{
+					id: "5588C704A3B594F9"
+					type: "item"
+					item: {
+						id: "beachparty:pumpkin_cocktail"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "094B9C2E8235AE0D"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3605C15C5C5C1840"
+			x: -2.0d
+			y: -5.0d
+			icon: {
+				id: "beachparty:beach_chair"
+				count: 1
+			}
+			dependencies: [
+				"13F83D1CA876BF55"
+			]
+			tasks: [
+				{
+					id: "22D68F2AF51E4037"
+					type: "item"
+					item: {
+						id: "beachparty:beach_chair"
+						count: 1
+					}
+				}
+				{
+					id: "46F3A3344F9C4B7C"
+					type: "item"
+					item: {
+						id: "beachparty:beach_sun_lounger"
+						count: 1
+					}
+				}
+				{
+					id: "38EAFAE39B11141F"
+					type: "item"
+					item: {
+						id: "beachparty:beach_parasol"
+						count: 1
+					}
+				}
+				{
+					id: "1C7B60A1B363EE3E"
+					type: "item"
+					item: {
+						id: "beachparty:beach_towel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5F7E83322F893102"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "7ED42134EC31C9E7"
+			x: -2.0d
+			y: -7.0d
+			icon: {
+				id: "beachparty:raw_mussel_meat"
+				count: 1
+			}
+			dependencies: [
+				"3605C15C5C5C1840"
+			]
+			tasks: [
+				{
+					id: "0350D14EFC9DAAA0"
+					type: "item"
+					item: {
+						id: "beachparty:raw_mussel_meat"
+						count: 1
+					}
+				}
+				{
+					id: "6B98B78547890FD0"
+					type: "item"
+					item: {
+						id: "beachparty:cooked_mussel_meat"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "78795E629D721923"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7750AE486BEF3380"
+			x: 0.0d
+			y: -7.0d
+			icon: {
+				id: "beachparty:sand_bucket_empty"
+				count: 1
+			}
+			dependencies: [
+				"13F83D1CA876BF55"
+			]
+			tasks: [
+				{
+					id: "6C8E0BCB4E243FAF"
+					type: "item"
+					item: {
+						id: "beachparty:sand_bucket_empty"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F8AF738109FC330"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "7E0200DE5F42FABC"
+			x: 2.0d
+			y: -7.0d
+			icon: {
+				id: "beachparty:radio"
+				count: 1
+			}
+			dependencies: [
+				"68FF5B3DDE10EE6E"
+			]
+			tasks: [
+				{
+					id: "7D6C8CD255C32956"
+					type: "item"
+					item: {
+						id: "beachparty:radio"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "24AEAFFDAEF83FF7"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "53B0905368EB45B1"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			id: "4347754F55363A31"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 25.5d
+			y: 0.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "619E8470B803A89D"
+}

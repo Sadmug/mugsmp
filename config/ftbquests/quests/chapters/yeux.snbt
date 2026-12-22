@@ -1,0 +1,414 @@
+{
+	id: "07B002CB4EA79E7F"
+	filename: "yeux"
+	group: "6D18A8DCC29F1A4F"
+	order_index: 1
+	icon: {
+		id: "minecraft:ender_pearl"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "70558E4A75E64C75"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:end_portal_frame"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "384CCCAF7C1647DA"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "694CF20305F47DAE"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "73D41B081DDC2945"
+			x: 0.0d
+			y: -3.5d
+			icon: {
+				id: "endrem:guardian_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "521EC786B6331C06"
+					type: "kill"
+					entity: "minecraft:elder_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3BD2534B6A094ECF"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "46E0EAF31E774420"
+			x: 2.5d
+			y: -2.5d
+			icon: {
+				id: "endrem:magical_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "090C709EC1D0DE6F"
+					type: "kill"
+					entity: "illagerinvasion:invoker"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "39ABF9953EF8A83E"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "2C8AE3C7DABC0DAF"
+			x: 3.5d
+			y: 0.0d
+			icon: {
+				id: "endrem:undead_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "78C55D62CD8B35B2"
+					type: "kill"
+					entity: "bosses_of_mass_destruction:lich"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "12C851E9D51E658B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "23CB4D3F4D5B437A"
+			x: 2.5d
+			y: 2.5d
+			icon: {
+				id: "endrem:exotic_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "0977469F85298601"
+					type: "kill"
+					entity: "bosses_of_mass_destruction:void_blossom"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "51731C1E939650FB"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "520BE5BDD0B70012"
+			x: 0.0d
+			y: 3.5d
+			icon: {
+				id: "endrem:evil_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "16C18B5F65EBE1DB"
+					type: "kill"
+					entity: "irons_spellbooks:dead_king"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0F48E8BD14557014"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "714CE3B7F5618BD2"
+			x: -2.5d
+			y: 2.5d
+			icon: {
+				id: "endrem:black_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "54CBA7BF1D989B6F"
+					type: "kill"
+					entity: "cataclysm:the_leviathan"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "50C9993B08432E9B"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "7D3B7B3BCE85DB5D"
+			x: -3.5d
+			y: 0.0d
+			icon: {
+				id: "endrem:old_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "7060968BF65E7425"
+					type: "kill"
+					entity: "cataclysm:ancient_remnant"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0BE66F4ACCD59749"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "130B743F151C174F"
+			x: -2.5d
+			y: -2.5d
+			icon: {
+				id: "endrem:witch_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"70558E4A75E64C75"
+			]
+			tasks: [
+				{
+					id: "3955169A0948D3D5"
+					type: "kill"
+					entity: "cataclysm:the_harbinger"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "495EE45221A1BABC"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "47E936D74FC05386"
+			x: 9.5d
+			y: -3.5d
+			icon: {
+				id: "endrem:wither_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5C38384CD1ADA52D"
+			]
+			tasks: [
+				{
+					id: "7B9658646CBA00A3"
+					type: "kill"
+					entity: "minecraft:wither"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "41C1A66883658719"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "324224FF537F6EEB"
+			x: 9.5d
+			y: -1.5d
+			icon: {
+				id: "endrem:corrupted_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5C38384CD1ADA52D"
+			]
+			tasks: [
+				{
+					id: "17AEAF720DADD8C7"
+					type: "kill"
+					entity: "bosses_of_mass_destruction:gauntlet"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6C03668CEA5742A7"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "7E9889214F427045"
+			x: 9.5d
+			y: 1.0d
+			icon: {
+				id: "endrem:rogue_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"1346CBBD97A9157E"
+			]
+			tasks: [
+				{
+					id: "087E17875E3D9177"
+					type: "kill"
+					entity: "twilightforest:hydra"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "20A1F6E25D84D9B1"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "02A8C59076405B5B"
+			x: 9.5d
+			y: 3.5d
+			icon: {
+				id: "endrem:cryptic_eye"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"63E6C8BCA5884F94"
+			]
+			tasks: [
+				{
+					id: "76B7077877BFD20C"
+					type: "kill"
+					entity: "undergarden:forgotten_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2B3DC29B59ACA87C"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1DBD120FF8693A84"
+			linked_quest: "5C38384CD1ADA52D"
+			shape: "diamond"
+			size: 1.5d
+			x: 7.0d
+			y: -2.5d
+		}
+		{
+			id: "2B625D974CCF61E1"
+			linked_quest: "1346CBBD97A9157E"
+			shape: "diamond"
+			size: 1.5d
+			x: 7.0d
+			y: 1.0d
+		}
+		{
+			id: "4A2EC6F0AF3303AC"
+			linked_quest: "63E6C8BCA5884F94"
+			shape: "diamond"
+			size: 1.5d
+			x: 7.0d
+			y: 3.5d
+		}
+	]
+	images: [ ]
+	autofocus_id: "70558E4A75E64C75"
+}

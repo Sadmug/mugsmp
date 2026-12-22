@@ -1,0 +1,1208 @@
+{
+ "nom": "exploration",
+ "repere": "Explorer l'Overworld",
+ "icone": "naturescompass:naturescompass",
+ "groupe": "aventure",
+ "ordre": 5,
+ "quetes": [
+  {
+   "cle": "ex_debut",
+   "repere": "Partir explorer",
+   "icone": "minecraft:leather_boots",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "ex_boussole",
+   "repere": "Une boussole",
+   "icone": "minecraft:compass",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:compass",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "base des deux boussoles de mod : Nature's Compass et Explorer's Compass en demandent une chacune"
+  },
+  {
+   "cle": "ex_longuevue",
+   "repere": "La longue-vue",
+   "icone": "minecraft:spyglass",
+   "x": 3,
+   "y": -2.5,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:spyglass",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "objet vanilla ; le mod Spyglass Improvements est installé"
+  },
+  {
+   "cle": "ex_nature",
+   "repere": "Nature's Compass",
+   "icone": "naturescompass:naturescompass",
+   "x": 5.5,
+   "y": -1.5,
+   "apres": [
+    "ex_boussole"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturescompass:naturescompass",
+     1
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "recette naturescompass:natures_compass : boussole au centre, 4 pousses (tag saplings) aux coins, 4 bûches (tag logs) sur les côtés ; sert à chercher un biome"
+  },
+  {
+   "cle": "ex_explorateur",
+   "repere": "Explorer's Compass",
+   "icone": "explorerscompass:explorerscompass",
+   "x": 5.5,
+   "y": 1.5,
+   "apres": [
+    "ex_boussole"
+   ],
+   "taches": [
+    [
+     "item",
+     "explorerscompass:explorerscompass",
+     1
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "recette explorerscompass:explorers_compass : boussole au centre, 4 toiles d'araignée aux coins, 4 pierres taillées craquelées sur les côtés ; sert à chercher une structure"
+  },
+  {
+   "cle": "ex_terralith",
+   "repere": "Un biome de Terralith",
+   "icone": "minecraft:spruce_sapling",
+   "x": 8,
+   "y": -1.5,
+   "apres": [
+    "ex_nature"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "Terralith refait les biomes de l'Overworld ; à chercher par nom dans la Nature's Compass"
+  },
+  {
+   "cle": "ex_ru",
+   "repere": "Un biome de Regions Unexplored",
+   "icone": "regions_unexplored:baobab_sapling",
+   "x": 10,
+   "y": -1.5,
+   "apres": [
+    "ex_terralith"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "Regions Unexplored ajoute ses propres bois (baobab, blackwood, cypress, cobalt…) : identifiants regions_unexplored:*_log"
+  },
+  {
+   "cle": "ex_grotte",
+   "repere": "Les grottes de YUNG",
+   "icone": "yungscavebiomes:icicle",
+   "x": 12,
+   "y": -1.5,
+   "apres": [
+    "ex_ru"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "YUNG's Cave Biomes : blocs icicle, rare_ice, ancient_sand ; créatures yungscavebiomes:ice_cube et sand_snapper"
+  },
+  {
+   "cle": "ex_village",
+   "repere": "Trouver un village",
+   "icone": "minecraft:bell",
+   "x": 8.5,
+   "y": 1.5,
+   "apres": [
+    "ex_explorateur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "Towns and Towers (t_and_t) ajoute des villages et des avant-postes par biome (village_swamp, village_jungle, village_ocean…) ; Tidal Towns ajoute tidal-towns:village_ocean"
+  },
+  {
+   "cle": "ex_taverne",
+   "repere": "Une taverne",
+   "icone": "minecraft:barrel",
+   "x": 10.5,
+   "y": 1.5,
+   "apres": [
+    "ex_village"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "structures : dungeons-and-taverns « taverns », explorify « tavern », When Dungeons Arise « greenwood_pub » ; Village Taverns en ajoute aux villages"
+  },
+  {
+   "cle": "ex_ribbit",
+   "repere": "Le village des Ribbits",
+   "icone": "minecraft:lily_pad",
+   "x": 12.5,
+   "y": 1.5,
+   "apres": [
+    "ex_taverne"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "structure ribbits:ribbit_village"
+  },
+  {
+   "cle": "ex_avant_poste",
+   "repere": "Un avant-poste de pillards",
+   "icone": "minecraft:crossbow",
+   "x": 8.5,
+   "y": 3.5,
+   "apres": [
+    "ex_explorateur"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:pillager",
+     5
+    ]
+   ],
+   "xp": 30,
+   "taille": 1.5,
+   "note": "les pillards lâchent aussi illagerinvasion:platinum_chunk (table de butin entities/inject/pillager)"
+  },
+  {
+   "cle": "ex_raid",
+   "repere": "Survivre à un raid",
+   "icone": "minecraft:totem_of_undying",
+   "x": 10.5,
+   "y": 3.5,
+   "apres": [
+    "ex_avant_poste"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:totem_of_undying",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Illager Invasion, Raided et It Takes a Pillage ajoutent des illageois (basher, marauder, provoker, archer, legioner, skirmisher, electromancer, incinerator…)"
+  },
+  {
+   "cle": "ex_bastille",
+   "repere": "La Bastille",
+   "icone": "takesapillage:ravager_horn",
+   "x": 12.5,
+   "y": 3.5,
+   "apres": [
+    "ex_raid"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "It Takes a Pillage : structures takesapillage:bastille et pillager_camp ; le ravageur lâche takesapillage:ravager_horn"
+  },
+  {
+   "cle": "ex_donjon",
+   "repere": "Un donjon de YUNG",
+   "icone": "minecraft:mossy_cobblestone",
+   "x": 8.5,
+   "y": 5.5,
+   "apres": [
+    "ex_explorateur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "YUNG's Better Dungeons remplace les donjons vanilla"
+  },
+  {
+   "cle": "ex_mine",
+   "repere": "Une mine abandonnée",
+   "icone": "minecraft:rail",
+   "x": 10.5,
+   "y": 5.5,
+   "apres": [
+    "ex_donjon"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "YUNG's Better Mineshafts"
+  },
+  {
+   "cle": "ex_temple",
+   "repere": "Un temple",
+   "icone": "minecraft:chiseled_sandstone",
+   "x": 12.5,
+   "y": 5.5,
+   "apres": [
+    "ex_mine"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "YUNG's Better Desert Temples, Better Jungle Temples, Better Witch Huts, Better Ocean Monuments"
+  },
+  {
+   "cle": "ex_wda",
+   "repere": "When Dungeons Arise",
+   "icone": "minecraft:lodestone",
+   "x": 14.5,
+   "y": 5.5,
+   "apres": [
+    "ex_temple"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "structures dungeons_arise : bandit_towers, illager_fort, keep_kayra, monastery, mining_complex, plague_asylum, shiraz_palace, thornborn_towers, foundry, heavenly_challenger… ; douze ont une carte d'explorateur (tag explorer_maps). Seven Seas ajoute cinq navires (pirate_junk, victory_frigate…)"
+  },
+  {
+   "cle": "ex_dnt",
+   "repere": "Dungeons and Taverns",
+   "icone": "minecraft:trial_key",
+   "x": 8.5,
+   "y": 7.5,
+   "apres": [
+    "ex_explorateur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "structures de surface : firewatch_tower, illager_hideout, illager_manor, undead_crypt, creeping_crypt, lone_citadel, stray_fort, toxic_lair, witch_villa, ruin_town, badlands_miner_outpost, hamlet"
+  },
+  {
+   "cle": "ex_explorify",
+   "repere": "Les petites trouvailles",
+   "icone": "minecraft:campfire",
+   "x": 10.5,
+   "y": 7.5,
+   "apres": [
+    "ex_dnt"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "Explorify : campsite, farmstead, guide_post, mausoleum, ruins, supply_cache, watchtower, badlands_pyramid, black_spiral ; Moog's Voyager Structures ajoute de petits décors"
+  },
+  {
+   "cle": "ex_cimetiere",
+   "repere": "Un cimetière",
+   "icone": "graveyard:dark_iron_ingot",
+   "x": 12.5,
+   "y": 7.5,
+   "apres": [
+    "ex_explorify"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "The Graveyard : small/medium/large_graveyard, crypt, haunted_house, ruins, altar, lich_prison, villages envahis (overrun_*_village)"
+  },
+  {
+   "cle": "ex_goule",
+   "repere": "Les goules",
+   "icone": "graveyard:ghoul_spawn_egg",
+   "x": 14.5,
+   "y": 7.5,
+   "apres": [
+    "ex_cimetiere"
+   ],
+   "taches": [
+    [
+     "kill",
+     "graveyard:ghoul",
+     5
+    ]
+   ],
+   "xp": 40,
+   "taille": 1.5,
+   "note": "les créatures de The Graveyard lâchent graveyard:corruption"
+  },
+  {
+   "cle": "ex_liche",
+   "repere": "La Liche du cimetière",
+   "icone": "graveyard:lich_spawn_egg",
+   "x": 16.5,
+   "y": 7.5,
+   "apres": [
+    "ex_goule"
+   ],
+   "taches": [
+    [
+     "kill",
+     "graveyard:lich",
+     1
+    ]
+   ],
+   "xp": 300,
+   "facultative": true,
+   "taille": 1.5,
+   "note": "graveyard:lich, à ne pas confondre avec le Night Lich (œil) ; lâche un bâton d'os (white/black/red/cyan/purple_bone_staff) ; structure graveyard:lich_prison"
+  },
+  {
+   "cle": "ex_lm_mousse",
+   "repere": "L'Overgrown Colossus",
+   "icone": "legendary_monsters:overgrown_colossus_spawn_egg",
+   "x": 8.5,
+   "y": 9.5,
+   "apres": [
+    "ex_explorateur"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:overgrown_colossus",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure mossy_temple (jungle, jungle clairsemée) ; lâche legendary_monsters:nature_crystal"
+  },
+  {
+   "cle": "ex_lm_givre",
+   "repere": "Le Frostbitten Golem",
+   "icone": "legendary_monsters:frostbitten_golem_spawn_egg",
+   "x": 10.5,
+   "y": 9.5,
+   "apres": [
+    "ex_lm_mousse"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:frostbitten_golem",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure frostbitten_temple (plaines enneigées, taïga enneigée, pics de glace) ; lâche legendary_monsters:frozen_rune"
+  },
+  {
+   "cle": "ex_lm_pyramide",
+   "repere": "La Dune Sentinel",
+   "icone": "legendary_monsters:dune_sentinel_spawn_egg",
+   "x": 12.5,
+   "y": 9.5,
+   "apres": [
+    "ex_lm_givre"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:dune_sentinel",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure ruined_pyramid (désert), gardée par des bombers ; lâche legendary_monsters:crystal_of_sandstorm"
+  },
+  {
+   "cle": "ex_lm_nuage",
+   "repere": "Le Cloud Golem",
+   "icone": "legendary_monsters:cloud_golem_spawn_egg",
+   "x": 14.5,
+   "y": 9.5,
+   "apres": [
+    "ex_lm_pyramide"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:cloud_golem",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure cloudy_temple (bosquets, prairies d'altitude, pics) ; lâche air_rune et atmospheric_boots"
+  },
+  {
+   "cle": "ex_lm_royaume",
+   "repere": "Le Posessed Paladin",
+   "icone": "legendary_monsters:posessed_paladin_spawn_egg",
+   "x": 16.5,
+   "y": 9.5,
+   "apres": [
+    "ex_lm_nuage"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:posessed_paladin",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure collapsed_kingdom (forêt, forêt de bouleaux, plaines), peuplée de haunted_knight, haunted_guard, fractured ; lâche soul_great_sword et corrupted_soul"
+  },
+  {
+   "cle": "ex_lm_bastion",
+   "repere": "L'Ancient Guardian",
+   "icone": "legendary_monsters:ancient_guardian_spawn_egg",
+   "x": 18.5,
+   "y": 9.5,
+   "apres": [
+    "ex_lm_royaume"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:ancient_guardian",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure ancient_stronghold (forêt sombre, taïga), avec ambushers et spiky_bugs ; lâche legendary_monsters:anchor_handle"
+  },
+  {
+   "cle": "ex_waystone",
+   "repere": "Activer une waystone",
+   "icone": "waystones:waystone",
+   "x": 0,
+   "y": -3,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "aucune recette : kubejs/server_scripts/mugsmp/waystones.js retire toutes celles du mod ; coût en expérience selon la distance (REGLES.md : 1 niveau par 100 blocs, 27 au plus)"
+  },
+  {
+   "cle": "ex_tombe",
+   "repere": "Retrouver sa tombe",
+   "icone": "gravestone:gravestone",
+   "x": 0,
+   "y": 3,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "REGLES.md : une tombe GraveStone garde l'inventaire ; la tombe décorative se fabrique (2 pierres + 3 terres) ; objet gravestone:obituary"
+  },
+  {
+   "cle": "ex_lune_sang",
+   "repere": "La lune de sang",
+   "icone": "minecraft:redstone",
+   "x": 5.5,
+   "y": -5.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Enhanced Celestials blood_moon : chance 0,1, monstres ×2,25 ; les lunes spéciales sont reportées au palier 2 (MUGSMP_LUNES_PALIER dans paliers.js)"
+  },
+  {
+   "cle": "ex_lune_moisson",
+   "repere": "La lune des moissons",
+   "icone": "minecraft:wheat",
+   "x": 7.5,
+   "y": -5.5,
+   "apres": [
+    "ex_lune_sang"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Enhanced Celestials harvest_moon : chance 0,1"
+  },
+  {
+   "cle": "ex_lune_bleue",
+   "repere": "La lune bleue",
+   "icone": "minecraft:lapis_lazuli",
+   "x": 9.5,
+   "y": -5.5,
+   "apres": [
+    "ex_lune_moisson"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Enhanced Celestials blue_moon : chance 0,1, donne l'effet Chance"
+  },
+  {
+   "cle": "ex_foliaath",
+   "repere": "Les Foliaaths",
+   "icone": "mowziesmobs:foliaath_spawn_egg",
+   "x": -3,
+   "y": -6,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:foliaath",
+     3
+    ]
+   ],
+   "xp": 30,
+   "taille": 1.5,
+   "note": "lâche mowziesmobs:foliaath_seed"
+  },
+  {
+   "cle": "ex_lantern",
+   "repere": "Une Lantern",
+   "icone": "mowziesmobs:lantern_spawn_egg",
+   "x": -5,
+   "y": -6,
+   "apres": [
+    "ex_foliaath"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:lantern",
+     1
+    ]
+   ],
+   "xp": 30,
+   "taille": 1.5,
+   "note": "lâche mowziesmobs:glowing_jelly"
+  },
+  {
+   "cle": "ex_grottol",
+   "repere": "Un Grottol",
+   "icone": "mowziesmobs:grottol_spawn_egg",
+   "x": -7,
+   "y": -6,
+   "apres": [
+    "ex_lantern"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:grottol",
+     1
+    ]
+   ],
+   "xp": 50,
+   "taille": 1.5,
+   "note": "table de butin grottol : diamants ; avancements kill_grottol_fortune et kill_grottol_silk_touch"
+  },
+  {
+   "cle": "ex_naga",
+   "repere": "Un Naga",
+   "icone": "mowziesmobs:naga_spawn_egg",
+   "x": -9,
+   "y": -6,
+   "apres": [
+    "ex_grottol"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:naga",
+     1
+    ]
+   ],
+   "xp": 80,
+   "taille": 1.5,
+   "note": "lâche mowziesmobs:naga_fang"
+  },
+  {
+   "cle": "ex_dague",
+   "repere": "La dague de croc",
+   "icone": "mowziesmobs:naga_fang_dagger",
+   "x": -11,
+   "y": -6,
+   "apres": [
+    "ex_naga"
+   ],
+   "taches": [
+    [
+     "item",
+     "mowziesmobs:naga_fang_dagger",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "croc de naga + lingot de fer + bâton, en colonne ; le croc sert aussi aux fléchettes (dart) de la sarbacane (blowgun : 3 bambous + 2 ficelles)"
+  },
+  {
+   "cle": "ex_umvuthana",
+   "repere": "Les Umvuthana",
+   "icone": "mowziesmobs:umvuthana_spawn_egg",
+   "x": -3,
+   "y": -4,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:umvuthana",
+     3
+    ]
+   ],
+   "xp": 50,
+   "taille": 1.5,
+   "note": "lâchent un masque (umvuthana_mask_fury, fear, rage, bliss, misery, faith) ; structure mowziesmobs:umvuthana_grove"
+  },
+  {
+   "cle": "ex_umvuthi",
+   "repere": "Umvuthi",
+   "icone": "mowziesmobs:umvuthi_spawn_egg",
+   "x": -5,
+   "y": -4,
+   "apres": [
+    "ex_umvuthana"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:umvuthi",
+     1
+    ]
+   ],
+   "xp": 250,
+   "taille": 1.5,
+   "note": "lâche mowziesmobs:sol_visage ; avancements sneak_grove et suns_blessing"
+  },
+  {
+   "cle": "ex_sculpteur",
+   "repere": "Le défi du Sculpteur",
+   "icone": "mowziesmobs:sculptor_spawn_egg",
+   "x": -7,
+   "y": -4,
+   "apres": [
+    "ex_umvuthi"
+   ],
+   "taches": [
+    [
+     "item",
+     "mowziesmobs:earthrend_gauntlet",
+     1
+    ]
+   ],
+   "xp": 250,
+   "facultative": true,
+   "note": "structure mowziesmobs:monastery (sculptor et bluffs) ; table de butin sculptor_test : earthrend_gauntlet ; avancement sculptor_challenge"
+  },
+  {
+   "cle": "ex_creepers",
+   "repere": "Les creepers des biomes",
+   "icone": "creeperoverhaul:cave_creeper_spawn_egg",
+   "x": -3,
+   "y": -2,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:cave_creeper",
+     3
+    ]
+   ],
+   "xp": 30,
+   "taille": 1.5,
+   "note": "Creeper Overhaul : seize variantes selon le biome ; le cave_creeper peut lâcher fer brut, or brut, émeraude, diamant"
+  },
+  {
+   "cle": "ex_enderman",
+   "repere": "Les endermen des biomes",
+   "icone": "endermanoverhaul:cave_enderman_spawn_egg",
+   "x": -5,
+   "y": -2,
+   "apres": [
+    "ex_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:cave_enderman",
+     1
+    ]
+   ],
+   "xp": 40,
+   "taille": 1.5,
+   "note": "Enderman Overhaul : une variante par biome ; perles spéciales : icy_pearl (snowy, ice_spikes), summoner_pearl (swamp, windswept_hills), bubble_pearl (coral)"
+  },
+  {
+   "cle": "ex_mutant_zombie",
+   "repere": "Le Mutant Zombie",
+   "icone": "mutantmonsters:mutant_zombie_spawn_egg",
+   "x": -3,
+   "y": 0,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mutantmonsters:mutant_zombie",
+     1
+    ]
+   ],
+   "xp": 150,
+   "taille": 1.5,
+   "note": "table de butin : mutantmonsters:hulk_hammer"
+  },
+  {
+   "cle": "ex_mutant_squelette",
+   "repere": "Le Mutant Skeleton",
+   "icone": "mutantmonsters:mutant_skeleton_spawn_egg",
+   "x": -5,
+   "y": 0,
+   "apres": [
+    "ex_mutant_zombie"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mutantmonsters:mutant_skeleton",
+     1
+    ]
+   ],
+   "xp": 150,
+   "taille": 1.5,
+   "note": "lâche ses morceaux : skull, rib, pelvis, limb, shoulder_pad"
+  },
+  {
+   "cle": "ex_armure_os",
+   "repere": "L'armure du squelette mutant",
+   "icone": "mutantmonsters:mutant_skeleton_chestplate",
+   "x": -7,
+   "y": 0,
+   "apres": [
+    "ex_mutant_squelette"
+   ],
+   "taches": [
+    [
+     "item",
+     "mutantmonsters:mutant_skeleton_skull",
+     1
+    ],
+    [
+     "item",
+     "mutantmonsters:mutant_skeleton_chestplate",
+     1
+    ],
+    [
+     "item",
+     "mutantmonsters:mutant_skeleton_leggings",
+     1
+    ],
+    [
+     "item",
+     "mutantmonsters:mutant_skeleton_boots",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "rib_cage = 6 ribs ; arms = 2 shoulder_pads + 4 limbs ; plastron = arms + rib_cage ; jambières = pelvis + 2 limbs ; bottes = 2 limbs ; le crâne se porte tel quel"
+  },
+  {
+   "cle": "ex_mutant_creeper",
+   "repere": "Le Mutant Creeper",
+   "icone": "mutantmonsters:mutant_creeper_spawn_egg",
+   "x": -9,
+   "y": 0,
+   "apres": [
+    "ex_armure_os"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mutantmonsters:mutant_creeper",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "mutantmonsters:creeper_shard sert à fabriquer creeper_minion_tracker (éclat + 4 lingots de fer)"
+  },
+  {
+   "cle": "ex_mutant_enderman",
+   "repere": "Le Mutant Enderman",
+   "icone": "mutantmonsters:mutant_enderman_spawn_egg",
+   "x": -11,
+   "y": 0,
+   "apres": [
+    "ex_mutant_creeper"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mutantmonsters:mutant_enderman",
+     1
+    ]
+   ],
+   "xp": 250,
+   "taille": 1.5,
+   "note": "objet lié : mutantmonsters:endersoul_hand"
+  },
+  {
+   "cle": "ex_iceologer",
+   "repere": "L'Iceologer",
+   "icone": "friendsandfoes:iceologer_spawn_egg",
+   "x": -3,
+   "y": 2,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "friendsandfoes:iceologer",
+     1
+    ]
+   ],
+   "xp": 100,
+   "taille": 1.5,
+   "note": "structure friendsandfoes:iceologer_cabin ; lâche totem_of_freezing"
+  },
+  {
+   "cle": "ex_illusionniste",
+   "repere": "L'Illusionniste",
+   "icone": "friendsandfoes:illusioner_spawn_egg",
+   "x": -5,
+   "y": 2,
+   "apres": [
+    "ex_iceologer"
+   ],
+   "taches": [
+    [
+     "kill",
+     "friendsandfoes:illusioner",
+     1
+    ]
+   ],
+   "xp": 100,
+   "taille": 1.5,
+   "note": "structures friendsandfoes:illusioner_shack et illusioner_training_grounds ; lâche totem_of_illusion"
+  },
+  {
+   "cle": "ex_sorcier",
+   "repere": "Le Sorcier",
+   "icone": "illagerinvasion:sorcerer_spawn_egg",
+   "x": -7,
+   "y": 2,
+   "apres": [
+    "ex_illusionniste"
+   ],
+   "taches": [
+    [
+     "kill",
+     "illagerinvasion:sorcerer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "taille": 1.5,
+   "note": "structure illagerinvasion:sorcerer_hut ; lâche unusual_dust"
+  },
+  {
+   "cle": "ex_platine",
+   "repere": "Une feuille de platine",
+   "icone": "illagerinvasion:platinum_sheet",
+   "x": -9,
+   "y": 2,
+   "apres": [
+    "ex_sorcier"
+   ],
+   "taches": [
+    [
+     "item",
+     "illagerinvasion:platinum_sheet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 platinum_chunk ; les morceaux tombent des pillards, ravageurs et inquisiteurs"
+  },
+  {
+   "cle": "ex_table",
+   "repere": "La table d'imprégnation",
+   "icone": "illagerinvasion:imbuing_table",
+   "x": -13,
+   "y": 2,
+   "apres": [
+    "ex_platine",
+    "y_invoker"
+   ],
+   "taches": [
+    [
+     "item",
+     "illagerinvasion:imbuing_table",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 blocs de cuivre, papier, 2 bûches de chêne noir, fiole d'expérience, et primal_essence au centre (lâchée par l'Invoker)"
+  },
+  {
+   "cle": "ex_momie",
+   "repere": "Les morts des biomes",
+   "icone": "rottencreatures:mummy_spawn_egg",
+   "x": -3,
+   "y": 4,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "rottencreatures:mummy",
+     3
+    ]
+   ],
+   "xp": 40,
+   "taille": 1.5,
+   "note": "Rotten Creatures : mummy, frostbitten, burned, swampy, undead_miner, glacial_hunter, zap, immortal"
+  },
+  {
+   "cle": "ex_mineur",
+   "repere": "Le mineur mort-vivant",
+   "icone": "rottencreatures:undead_miner_spawn_egg",
+   "x": -5,
+   "y": 4,
+   "apres": [
+    "ex_momie"
+   ],
+   "taches": [
+    [
+     "kill",
+     "rottencreatures:undead_miner",
+     3
+    ]
+   ],
+   "xp": 40,
+   "taille": 1.5,
+   "note": "quatre tables de butin (stone, iron, gold, diamond miner) : charbon, fer brut, or brut, diamant"
+  },
+  {
+   "cle": "ex_dead_beard",
+   "repere": "Dead Beard",
+   "icone": "rottencreatures:dead_beard_spawn_egg",
+   "x": -7,
+   "y": 4,
+   "apres": [
+    "ex_mineur"
+   ],
+   "taches": [
+    [
+     "kill",
+     "rottencreatures:dead_beard",
+     1
+    ]
+   ],
+   "xp": 150,
+   "taille": 1.5,
+   "note": "table treasure_chest : diamants, émeraudes, lingots d'or et de fer, totem d'immortalité"
+  },
+  {
+   "cle": "ex_labyrinthe",
+   "repere": "Le labyrinthe de glace",
+   "icone": "aquamirae:wisteria_niveis",
+   "x": -3,
+   "y": 6,
+   "apres": [
+    "ex_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "Aquamirae, avancement find_ice_maze ; structures pirate_outpost, pirate_shelter, pirate_ship, shipwreck"
+  },
+  {
+   "cle": "ex_baudroie",
+   "repere": "La baudroie",
+   "icone": "aquamirae:anglerfish_spawn_egg",
+   "x": -5,
+   "y": 6,
+   "apres": [
+    "ex_labyrinthe"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aquamirae:anglerfish",
+     1
+    ]
+   ],
+   "xp": 100,
+   "taille": 1.5,
+   "note": "lâche angler_fang, esca, fin"
+  },
+  {
+   "cle": "ex_mere",
+   "repere": "La Mère du labyrinthe",
+   "icone": "aquamirae:maze_mother_spawn_egg",
+   "x": -7,
+   "y": 6,
+   "apres": [
+    "ex_baudroie"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aquamirae:maze_mother",
+     1
+    ]
+   ],
+   "xp": 150,
+   "taille": 1.5,
+   "note": "lâche abyssal_amethyst et sharp_bones"
+  },
+  {
+   "cle": "ex_cornelia",
+   "repere": "Captain Cornelia",
+   "icone": "aquamirae:captain_cornelia_spawn_egg",
+   "x": -9,
+   "y": 6,
+   "apres": [
+    "ex_mere"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aquamirae:captain_cornelia",
+     1
+    ]
+   ],
+   "xp": 300,
+   "taille": 1.5,
+   "note": "lâche frozen_key, salvager_helmet, music_disc_forsaken_drownage ; le capitaine pillard (maze_captain) lâche shell_horn"
+  },
+  {
+   "cle": "ex_coffre_gele",
+   "repere": "Le coffre gelé",
+   "icone": "aquamirae:frozen_chest",
+   "x": -11,
+   "y": 6,
+   "apres": [
+    "ex_cornelia"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "frozen_key lâchée par Captain Cornelia ; table de butin chests/frozen_chest"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 3,
+   "y": -5.5
+  },
+  {
+   "quete": "y_invoker",
+   "x": -11,
+   "y": 2
+  }
+ ]
+}

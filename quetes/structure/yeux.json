@@ -1,0 +1,246 @@
+{
+ "nom": "yeux",
+ "repere": "La chasse aux yeux",
+ "icone": "minecraft:ender_pearl",
+ "groupe": "serveur",
+ "ordre": 20,
+ "quetes": [
+  {
+   "cle": "y_debut",
+   "repere": "Seize yeux, douze suffisent",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2,
+   "icone": "minecraft:end_portal_frame"
+  },
+  {
+   "cle": "y_guardian",
+   "repere": "L'Elder Guardian",
+   "x": 0,
+   "y": -3.5,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:elder_guardian"
+    ]
+   ],
+   "xp": 100,
+   "icone": "endrem:guardian_eye"
+  },
+  {
+   "cle": "y_invoker",
+   "repere": "L'Invoker",
+   "x": 2.5,
+   "y": -2.5,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "illagerinvasion:invoker"
+    ]
+   ],
+   "xp": 100,
+   "icone": "endrem:magical_eye"
+  },
+  {
+   "cle": "y_lich",
+   "repere": "Le Night Lich",
+   "x": 3.5,
+   "y": 0,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bosses_of_mass_destruction:lich"
+    ]
+   ],
+   "xp": 150,
+   "icone": "endrem:undead_eye"
+  },
+  {
+   "cle": "y_blossom",
+   "repere": "Le Void Blossom",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bosses_of_mass_destruction:void_blossom"
+    ]
+   ],
+   "xp": 150,
+   "icone": "endrem:exotic_eye"
+  },
+  {
+   "cle": "y_king",
+   "repere": "The Dead King",
+   "x": 0,
+   "y": 3.5,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "irons_spellbooks:dead_king"
+    ]
+   ],
+   "xp": 150,
+   "icone": "endrem:evil_eye"
+  },
+  {
+   "cle": "y_leviathan",
+   "repere": "Le Léviathan",
+   "x": -2.5,
+   "y": 2.5,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:the_leviathan"
+    ]
+   ],
+   "xp": 200,
+   "icone": "endrem:black_eye"
+  },
+  {
+   "cle": "y_remnant",
+   "repere": "L'Ancient Remnant",
+   "x": -3.5,
+   "y": 0,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:ancient_remnant"
+    ]
+   ],
+   "xp": 200,
+   "icone": "endrem:old_eye"
+  },
+  {
+   "cle": "y_harbinger",
+   "repere": "Le Harbinger",
+   "x": -2.5,
+   "y": -2.5,
+   "apres": [
+    "y_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:the_harbinger"
+    ]
+   ],
+   "xp": 200,
+   "icone": "endrem:witch_eye"
+  },
+  {
+   "cle": "y_wither",
+   "repere": "Le Wither",
+   "x": 9.5,
+   "y": -3.5,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:wither"
+    ]
+   ],
+   "xp": 200,
+   "icone": "endrem:wither_eye"
+  },
+  {
+   "cle": "y_gauntlet",
+   "repere": "Le Nether Gauntlet",
+   "x": 9.5,
+   "y": -1.5,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bosses_of_mass_destruction:gauntlet"
+    ]
+   ],
+   "xp": 200,
+   "icone": "endrem:corrupted_eye"
+  },
+  {
+   "cle": "y_hydra",
+   "repere": "L'Hydre",
+   "x": 9.5,
+   "y": 1,
+   "apres": [
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:hydra"
+    ]
+   ],
+   "xp": 200,
+   "icone": "endrem:rogue_eye"
+  },
+  {
+   "cle": "y_forgotten",
+   "repere": "Le Forgotten Guardian",
+   "x": 9.5,
+   "y": 3.5,
+   "apres": [
+    "p_undergarden"
+   ],
+   "taches": [
+    [
+     "kill",
+     "undergarden:forgotten_guardian"
+    ]
+   ],
+   "xp": 250,
+   "icone": "endrem:cryptic_eye"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_nether",
+   "x": 7,
+   "y": -2.5
+  },
+  {
+   "quete": "p_twilight",
+   "x": 7,
+   "y": 1
+  },
+  {
+   "quete": "p_undergarden",
+   "x": 7,
+   "y": 3.5
+  }
+ ]
+}

@@ -1,0 +1,221 @@
+# Textes du chapitre « forage » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:forage]
+titre: Forage de filons
+sous-titre:
+
+
+[fo_atlas]
+# tâche : obtenir createoreexcavation:vein_atlas x1
+# note : Prérequis hors chapitre : Create jusqu'au laiton (mécanisme de précision, fabricateurs mécaniques, tubes électroniques, feuille robuste) pour les machines du palier 3. L'atlas se fabrique à l'établi : coffre, éclat d'améthyste, carte, livre et plume. Il enregistre les filons trouvés et sert à filtrer le chercheur.
+titre: L'atlas des filons
+sous-titre:
+
+
+[fo_foret]
+# tâche : obtenir createoreexcavation:drill x1
+# après : fo_atlas
+# note : Établi : 1 bloc de fer + 4 lingots de fer. C'est l'objet à placer dans la machine de forage ou l'extracteur (pas un outil à main).
+titre: Le foret en fer
+sous-titre:
+
+
+[fo_foret_diamant]
+# tâche : obtenir createoreexcavation:diamond_drill x1
+# après : fo_foret
+# note : Établi : foret en fer + 1 bloc de diamant + 4 diamants.
+titre: Le foret en diamant
+sous-titre:
+
+
+[fo_foret_netherite]
+# tâche : obtenir createoreexcavation:netherite_drill x1
+# après : fo_foret_diamant, p_palier2
+# note : Table de forgeron : modèle d'amélioration en netherite + foret en diamant + lingot de netherite. Seul foret accepté par les filons de diamant durci et de netherite.
+titre: Le foret en netherite
+sous-titre:
+
+
+[fo_chercheur]
+# tâche : obtenir createoreexcavation:vein_finder x1
+# après : fo_atlas, p_palier2
+# note : Établi : œil de l'Ender, éclat d'améthyste, minerai de redstone (le bloc de minerai, tag c:ores/redstone) et 2 bâtons. L'œil de l'Ender demande de la poudre de blaze, d'où le palier 2. Clic droit : indique « Found in Chunk », « Found nearby » ou des traces, avec une distance approximative. Un délai de recharge existe entre deux usages.
+titre: Le chercheur de filon
+sous-titre:
+
+
+[fo_filon]
+# tâche : case à cocher
+# après : fo_chercheur
+# note : Les filons sont invisibles : ce sont des propriétés de tronçon (chunk), pas des blocs. Le chercheur affiche le tronçon exact quand on est dessus. Les filons sont finis par défaut, sauf l'eau.
+titre: Repérer un filon
+sous-titre:
+
+
+[fo_sonde]
+# tâche : obtenir createoreexcavation:sample_drill x1
+# après : fo_filon, p_palier3
+# note : Fabrication mécanique (3x3) : 3 plaques de laiton, tube électronique, mécanisme de précision, carter en laiton, 2 feuilles robustes, foreuse mécanique. Verrouillée au palier 3.
+titre: La foreuse d'échantillon
+sous-titre:
+
+
+[fo_reservoir]
+# tâche : obtenir create:copper_backtank x1
+# après : fo_sonde
+# note : La foreuse d'échantillon exige un réservoir dorsal en cuivre posé au-dessus d'elle et rempli d'air (messages « Missing Copper Backtank on top », « low on air »).
+titre: Le réservoir dorsal d'air
+sous-titre:
+
+
+[fo_echantillon]
+# tâche : case à cocher
+# après : fo_sonde, fo_reservoir
+# note : Poser la foreuse sur le tronçon du filon, cliquer pour lancer, attendre la fin, puis cliquer avec l'atlas : le filon (type, position, taille) est ajouté à l'atlas. On peut aussi cliquer avec l'atlas sur une machine de forage déjà en marche.
+titre: Prélever un échantillon
+sous-titre:
+
+
+[fo_machine]
+# tâche : obtenir createoreexcavation:drilling_machine x1
+# après : fo_echantillon
+# note : Fabrication mécanique (5x5) : 4 blocs de laiton, 12 plaques de laiton, carter en laiton, carter en cuivre, 2 tubes électroniques, 2 mécanismes de précision, bec verseur, foreuse mécanique, tunnel en laiton, 3 feuilles robustes. Multibloc à poser sur sol plein dans le tronçon du filon ; il lui faut un foret, de la force de rotation (256 à 2048 de stress selon le filon) et parfois un fluide de forage.
+titre: La machine de forage
+sous-titre:
+
+
+[fo_extracteur]
+# tâche : obtenir createoreexcavation:extractor x1
+# après : fo_echantillon
+# note : Fabrication mécanique (5x5) : comme la machine de forage, avec une pompe mécanique et une poulie à tuyau à la place du bec verseur et du tunnel. Lui aussi demande un foret.
+titre: L'extracteur de fluides
+sous-titre:
+
+
+[fo_eau]
+# tâche : case à cocher
+# après : fo_extracteur
+# note : Seul filon de fluide du mod : l'eau, dans l'Overworld, jamais épuisé (finite: never). 500 mB par cycle de 20 ticks, 256 de stress.
+titre: Le puits d'eau
+sous-titre:
+
+
+[fo_charbon]
+# tâche : obtenir minecraft:coal x64
+# après : fo_machine
+# note : Overworld. Donne du charbon, 200 ticks par cycle, 256 de stress, tout foret.
+titre: Filon de charbon
+sous-titre:
+
+
+[fo_fer]
+# tâche : obtenir minecraft:raw_iron x64
+# après : fo_machine
+# note : Overworld. Fer brut, 600 ticks par cycle, 256 de stress, tout foret.
+titre: Filon de fer
+sous-titre:
+
+
+[fo_cuivre]
+# tâche : obtenir minecraft:raw_copper x64
+# après : fo_machine
+# note : Overworld. Cuivre brut, 600 ticks, 256 de stress.
+titre: Filon de cuivre
+sous-titre:
+
+
+[fo_zinc]
+# tâche : obtenir create:raw_zinc x64
+# après : fo_machine
+# note : Overworld. Zinc brut de Create, 600 ticks, 256 de stress.
+titre: Filon de zinc
+sous-titre:
+
+
+[fo_or]
+# tâche : obtenir minecraft:raw_gold x32
+# après : fo_machine
+# note : Overworld, plus rare que fer et cuivre. Or brut, 600 ticks, 192 de stress.
+titre: Filon d'or
+sous-titre:
+
+
+[fo_lapis]
+# tâche : obtenir minecraft:lapis_lazuli x64
+# après : fo_machine
+# note : Overworld. Lapis-lazuli, 400 ticks, 256 de stress.
+titre: Filon de lapis
+sous-titre:
+
+
+[fo_redstone]
+# tâche : obtenir createoreexcavation:raw_redstone x16
+# après : fo_machine
+# note : Overworld. Donne de la redstone brute (objet du mod) : meule = 3 redstone, roues de broyage = 4. 600 ticks, 256 de stress.
+titre: Filon de redstone
+sous-titre:
+
+
+[fo_diamant]
+# tâche : obtenir createoreexcavation:raw_diamond x4
+# après : fo_machine
+# note : Overworld, rare. Donne du diamant brut, à passer à la scie mécanique pour obtenir un diamant. 1200 ticks, 512 de stress.
+titre: Filon de diamant
+sous-titre:
+
+
+[fo_emeraude]
+# tâche : obtenir createoreexcavation:raw_emerald x4
+# après : fo_machine
+# note : Overworld, rare. Émeraude brute, à passer à la scie mécanique. 1200 ticks, 512 de stress.
+titre: Filon d'émeraude
+sous-titre:
+
+
+[fo_quartz]
+# tâche : obtenir minecraft:quartz x64
+# après : fo_machine
+# note : Nether. Quartz, 1200 ticks, 512 de stress.
+titre: Filon de quartz
+sous-titre:
+
+
+[fo_glowstone]
+# tâche : obtenir minecraft:glowstone_dust x64
+# après : fo_quartz
+# note : Nether. Poudre de glowstone, 1200 ticks, 256 de stress.
+titre: Filon de glowstone
+sous-titre:
+
+
+[fo_or_nether]
+# tâche : obtenir minecraft:gold_nugget x64
+# après : fo_glowstone
+# note : Nether. 3 pépites d'or par cycle (+1 une fois sur deux), 400 ticks, 192 de stress.
+titre: Filon d'or du Nether
+sous-titre:
+
+
+[fo_diamant_durci]
+# tâche : obtenir minecraft:diamond x16
+# après : fo_machine, fo_foret_netherite
+# note : Overworld, très rare. Foret en netherite obligatoire et 500 mB de lave par cycle comme fluide de forage. Diamant brut + 10 % de diamant taillé, 400 ticks, 1024 de stress.
+titre: Filon de diamant durci
+sous-titre:
+
+
+[fo_netherite]
+# tâche : obtenir minecraft:ancient_debris x1
+# après : fo_diamant_durci
+# note : Nether, très rare. Foret en netherite, 1000 mB de lave par cycle, 4000 ticks, 2048 de stress. 20 % de débris antiques par cycle, sinon pépites d'or, netherrack, bloc de magma.
+titre: Filon de netherite
+sous-titre:
+

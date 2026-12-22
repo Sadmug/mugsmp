@@ -1,0 +1,673 @@
+# Textes du chapitre « mer » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:mer]
+titre: Pêche et navigation
+sous-titre:
+
+
+[me_debut]
+# tâche : obtenir minecraft:fishing_rod x1
+# note : canne vanilla ; Tide remplace la pêche par un mini-jeu et ajoute des poissons selon le lieu, la profondeur, l'heure et la météo
+titre: Première canne à pêche
+sous-titre:
+
+
+[me_table]
+# tâche : obtenir tide:angling_table x1
+# après : me_debut
+# note : 2 ficelles, 2 lingots de cuivre, 2 planches ; interface « Upgrade Rod » : on y monte ligne, hameçon et bouchon sur une canne
+titre: Table de pêcheur
+sous-titre:
+
+
+[me_ligne]
+# tâche : obtenir tide:fishing_line x1
+# après : me_table
+# note : 3 ficelles en colonne ; se monte sur la canne à la table de pêcheur
+titre: Ligne de pêche
+sous-titre:
+
+
+[me_ligne_fer]
+# tâche : obtenir tide:copper_line x1
+# tâche : obtenir tide:iron_line x1
+# après : me_ligne
+# note : ligne de pêche entre 2 lingots (colonne) ; cuivre : -10 % de vitesse du poisson ; fer : -15 % de difficulté de prise
+titre: Lignes de cuivre et de fer
+sous-titre:
+
+
+[me_ligne_or]
+# tâche : obtenir tide:golden_line x1
+# tâche : obtenir tide:diamond_line x1
+# après : me_ligne_fer
+# note : ligne de pêche entre 2 lingots d'or ou 2 diamants ; or : -5 % de vitesse du poisson et +1 chance ; diamant : -25 % de difficulté de prise
+titre: Lignes d'or et de diamant
+sous-titre:
+
+
+[me_appat]
+# tâche : obtenir tide:bait x4
+# après : me_table
+# note : fabrication sans forme : une plante (tag tide:bait_plants), chair putréfiée, graines, poudre d'os ; +2 vitesse de pêche ; clic droit sur la canne dans l'inventaire pour la garnir
+titre: Appât
+sous-titre:
+
+
+[me_appat_special]
+# tâche : obtenir tide:lucky_bait x1
+# tâche : obtenir tide:magnetic_bait x1
+# après : me_appat
+# note : chanceux : 8 appâts autour d'une patte de lapin, +2 chance ; magnétique : 2 appâts, lapis, redstone, 2 pépites de fer, cristal de prismarine
+titre: Appâts chanceux et magnétique
+sous-titre:
+
+
+[me_vers]
+# tâche : obtenir fishofthieves:earthworms x1
+# tâche : obtenir fishofthieves:grubs x1
+# tâche : obtenir fishofthieves:leeches x1
+# après : me_appat_special
+# note : Fish of Thieves : tables de butin de blocs earthworms_drops, grubs_drops, leeches_drops (obtenus en creusant) ; Tide les accepte comme appâts (+1 vitesse pour les vers de terre)
+titre: Vers, larves et sangsues
+sous-titre:
+
+
+[me_bouchon]
+# tâche : obtenir tide:{couleur}_bobber x1 (Bouchon (couleur au choix))
+# après : me_table
+# note : boule de slime + planche + teinture ; une couleur par teinture, purement décoratif (non vérifié : aucun bonus trouvé dans les données)
+titre: Bouchon
+sous-titre:
+
+
+[me_bouchon_fantaisie]
+# tâche : obtenir tide:duck_bobber x1
+# tâche : obtenir tide:iron_bobber x1
+# après : me_bouchon
+# note : boule de slime + planche + poulet cru (canard) ou lingot de fer
+titre: Bouchons canard et fer
+sous-titre:
+
+
+[me_hamecon]
+# tâche : obtenir tide:fishing_hook x1
+# après : me_table
+# note : pépite de fer, pierre taillée, pépite de fer en colonne
+titre: Hameçon
+sous-titre:
+
+
+[me_hamecon_lave]
+# tâche : obtenir tide:lavaproof_hook x1
+# après : me_hamecon
+# note : 1 lingot d'or et 3 obsidiennes ; permet de pêcher dans la lave
+titre: Hameçon ignifuge
+sous-titre:
+
+
+[me_hamecon_temps]
+# tâche : obtenir tide:permafrost_hook x1
+# tâche : obtenir tide:twilight_hook x1
+# après : me_hamecon_lave
+# note : 3 lingots de fer + glace bleue (baisse la température de l'eau) ou + horloge (inverse les préférences horaires des poissons)
+titre: Hameçons du givre et du crépuscule
+sous-titre:
+
+
+[me_eau_douce]
+# tâche : obtenir tide:guppy x1
+# après : me_debut
+# note : rivières et lacs de l'Overworld, au-dessus de y=40, sans autre condition (poids 27)
+titre: Poisson d'eau douce
+sous-titre:
+
+
+[me_eau_salee]
+# tâche : obtenir tide:mackerel x1
+# après : me_debut
+# note : océans de l'Overworld, au-dessus de y=40 ; le plus courant en mer (poids 55)
+titre: Poisson de mer
+sous-titre:
+
+
+[me_souterrain]
+# tâche : obtenir tide:deep_grouper x1
+# après : me_debut
+# note : eau souterraine de l'Overworld sous y=30 (poids 50)
+titre: Poisson des profondeurs
+sous-titre:
+
+
+[me_lave]
+# tâche : obtenir tide:magma_mackerel x1
+# après : me_hamecon_lave
+# note : se pêche dans la lave, toutes dimensions, avec l'hameçon ignifuge (poids 50)
+titre: Poisson de lave
+sous-titre:
+
+
+[me_caisse]
+# tâche : obtenir tide:wooden_crate x1
+# après : me_debut
+# note : les caisses se pêchent comme un poisson ; tables surface_freshwater / surface_saltwater / underground ; caisse d'obsidienne dans la lave, de purpur dans l'End
+titre: Caisse repêchée
+sous-titre:
+
+
+[me_canne_pierre]
+# tâche : obtenir tide:stone_fishing_rod x1
+# après : me_debut
+# note : 3 pierres taillées en diagonale, 2 ficelles
+titre: Canne en pierre
+sous-titre:
+
+
+[me_canne_fer]
+# tâche : obtenir tide:iron_fishing_rod x1
+# après : me_canne_pierre
+# note : table de forgeron : ficelle (modèle) + canne vanilla ou en pierre + lingot de fer
+titre: Canne en fer
+sous-titre:
+
+
+[me_canne_or]
+# tâche : obtenir tide:golden_fishing_rod x1
+# après : me_canne_fer
+# note : table de forgeron : ficelle + canne (vanilla, pierre ou fer) + lingot d'or
+titre: Canne en or
+sous-titre:
+
+
+[me_canne_cristal]
+# tâche : obtenir tide:crystal_fishing_rod x1
+# après : me_canne_or
+# note : table de forgeron : ficelle + canne (jusqu'à l'or) + éclat d'améthyste
+titre: Canne de cristal
+sous-titre:
+
+
+[me_canne_diamant]
+# tâche : obtenir tide:diamond_fishing_rod x1
+# après : me_canne_cristal
+# note : table de forgeron : ficelle + canne (jusqu'au cristal) + diamant
+titre: Canne en diamant
+sous-titre:
+
+
+[me_canne_tournesol]
+# tâche : obtenir tide:sunflower_fishing_rod x1
+# après : me_canne_pierre
+# facultative
+# note : se pêche dans les biomes du tag tide:has_plains_fish (butin rare, poids 1,5)
+titre: Canne tournesol
+sous-titre:
+
+
+[me_canne_midas]
+# tâche : obtenir tide:midas_fishing_rod x1
+# après : me_canne_or
+# facultative
+# note : table de forgeron : ficelle + canne en or + poisson de Midas ; ce poisson légendaire se pêche sous y=41 avec au moins 5 de chance de pêche
+titre: Canne de Midas
+sous-titre:
+
+
+[me_canne_echo]
+# tâche : obtenir tide:echo_fishing_rod x1
+# après : me_canne_pierre
+# facultative
+# note : 10 % de chance dans les coffres des cités antiques
+titre: Canne d'écho
+sous-titre:
+
+
+[me_canne_netherite]
+# tâche : obtenir tide:netherite_fishing_rod x1
+# après : me_canne_diamant, p_palier2
+# note : table de forgeron : modèle d'amélioration en netherite + canne en diamant + lingot de netherite
+titre: Canne en netherite
+sous-titre:
+
+
+[me_canne_braise]
+# tâche : obtenir tide:blazing_fishing_rod x1
+# après : p_palier2
+# facultative
+# note : 20 % de chance dans les coffres des forteresses du Nether ; fait partie du tag tide:lava_fishing_rods (pêche dans la lave)
+titre: Canne ardente
+sous-titre:
+
+
+[me_hamecon_feu]
+# tâche : obtenir tide:fiery_hook x1
+# après : me_hamecon, p_palier2
+# note : 3 lingots de fer + bâton de blaze ; augmente la température de l'eau
+titre: Hameçon ardent
+sous-titre:
+
+
+[me_nether]
+# tâche : obtenir tide:witherfin x1
+# après : p_palier2
+# facultative
+# note : lave du Nether uniquement (rare, poids 17) ; il faut l'hameçon ignifuge ou la canne ardente
+titre: Poisson du Nether
+sous-titre:
+
+
+[me_hamecon_vide]
+# tâche : obtenir tide:void_hook x1
+# après : me_hamecon, p_palier3
+# note : 4 obsidiennes pleureuses autour d'un souffle de dragon ; permet de pêcher dans le vide
+titre: Hameçon du vide
+sous-titre:
+
+
+[me_end]
+# tâche : obtenir tide:pale_clubfish x1
+# après : me_hamecon_vide
+# note : End, groupe « void » (poids 55) ; donne l'appât des abysses (tide:abyss_bait)
+titre: Poisson de l'End
+sous-titre:
+
+
+[me_journal]
+# tâche : obtenir tide:fishing_journal x1
+# après : me_debut
+# note : un livre + n'importe quel poisson (tag tide:fish) ; chaque fiche indique lieu, profondeur, heure, météo, lune et rareté
+titre: Journal de pêche
+sous-titre:
+
+
+[me_vitrine]
+# tâche : obtenir tide:fish_display x1
+# tâche : obtenir tide:fish_satchel x1
+# après : me_journal
+# note : vitrine : une bûche entourée de 8 bâtons ; sacoche : 4 cuirs autour d'un poisson, ramasse les poissons automatiquement quand elle est ouverte
+titre: Vitrine et sacoche
+sous-titre:
+
+
+[me_cuisson]
+# tâche : obtenir tide:cooked_fish x1
+# après : me_journal
+# note : four, fumoir ou feu de camp, pour les poissons du tag tide:cookable/cooked_fish
+titre: Poisson cuit
+sous-titre:
+
+
+[me_instruments]
+# tâche : obtenir tide:pocket_watch x1
+# tâche : obtenir tide:lunar_calendar x1
+# après : me_journal
+# note : montre : horloge + chaîne ; calendrier : papier + poche d'encre + longue-vue
+titre: Montre et calendrier lunaire
+sous-titre:
+
+
+[me_mesures]
+# tâche : obtenir tide:depth_meter x1
+# tâche : obtenir tide:climate_gauge x1
+# tâche : obtenir tide:weather_radio x1
+# après : me_instruments
+# note : profondimètre : 3 fer, bâton, redstone ; jauge : 4 verres, pépite de fer, redstone ; radio : paratonnerre, 5 cuivre, redstone
+titre: Profondimètre, jauge et radio météo
+sous-titre:
+
+
+[me_sonar]
+# tâche : obtenir tide:fish_finder x1
+# après : me_mesures
+# note : fabrication sans forme : montre + calendrier lunaire + profondimètre + jauge climatique + radio météo ; affiche les informations de pêche
+titre: Détecteur de poissons
+sous-titre:
+
+
+[me_village]
+# tâche : case à cocher
+# après : me_debut
+# note : Tidal Towns : structure joshie:village_ocean, un village bâti sur l'océan
+titre: Village sur l'eau
+sous-titre:
+
+
+[me_monument]
+# tâche : case à cocher
+# après : me_debut
+# note : YUNG's Better Ocean Monuments refait le monument ; pêcher dans son enceinte donne la table tide:gameplay/fishing/ocean_monument (éclats et cristaux de prismarine, éponge mouillée, modèle d'ornement Tide)
+titre: Monument océanique
+sous-titre:
+
+
+[me_canne_prismarine]
+# tâche : obtenir tide:prismarine_fishing_rod x1
+# après : y_guardian
+# facultative
+# note : 40 % de chance sur l'Elder Guardian (modificateur de butin Tide)
+titre: Canne de prismarine
+sous-titre:
+
+
+[me_splashtail]
+# tâche : obtenir fishofthieves:splashtail x1
+# après : me_debut
+# note : Fish of Thieves : apparaît dans tous les océans (tag is_ocean) ; se pêche ou s'attrape au seau
+titre: Splashtail
+sous-titre:
+
+
+[me_pondie]
+# tâche : obtenir fishofthieves:pondie x1
+# après : me_splashtail
+# note : rivières et forêts (tags is_river et is_forest)
+titre: Pondie
+sous-titre:
+
+
+[me_plaque]
+# tâche : obtenir fishofthieves:{bois}_fish_plaque x1 (Plaque à poisson (bois au choix))
+# après : me_pondie
+# note : un cadre entouré de 8 planches de chêne ; version à bord de fer avec 8 pépites de fer ; sert à exposer un poisson
+titre: Plaque à poisson
+sous-titre:
+
+
+[me_radeau]
+# tâche : obtenir hybrid_aquatic:{bois}_raft x1 (Radeau (bois au choix))
+# après : me_debut
+# note : 3 bâtons et 1 planche de chêne (une recette par essence)
+titre: Radeau
+sous-titre:
+
+
+[me_bouee]
+# tâche : obtenir hybrid_aquatic:buoy x1
+# tâche : obtenir hybrid_aquatic:bell_buoy x1
+# après : me_debut
+# note : colonne lanterne (ou lingot d'or pour la bouée à cloche), bâton, planche
+titre: Bouées
+sous-titre:
+
+
+[me_hamecons_ha]
+# tâche : obtenir hybrid_aquatic:barbed_hook x1
+# tâche : obtenir hybrid_aquatic:magnetic_hook x1
+# après : me_debut
+# note : barbelé : 6 pépites de fer ; magnétique : 3 lingots et 4 pépites de fer ; effets non vérifiés dans les données
+titre: Hameçons barbelé et magnétique
+sous-titre:
+
+
+[me_coquillage]
+# tâche : obtenir hybrid_aquatic:seashell_pickaxe x1
+# après : me_debut
+# note : coquilles de nautile + bâtons, mêmes formes que les outils vanilla (pioche, hache, pelle, houe, lance)
+titre: Outils en coquillage
+sous-titre:
+
+
+[me_trident]
+# tâche : obtenir minecraft:trident x1
+# après : me_debut
+# note : 3 dents de requin au-dessus de 2 tiges de prismarine (2 éclats de prismarine en colonne) ; dents de requin dans la table beach_archaeology
+titre: Trident fabriqué
+sous-titre:
+
+
+[me_scaphandre]
+# tâche : obtenir hybrid_aquatic:diving_helmet x1
+# tâche : obtenir hybrid_aquatic:diving_suit x1
+# tâche : obtenir hybrid_aquatic:diving_leggings x1
+# tâche : obtenir hybrid_aquatic:diving_boots x1
+# après : me_debut
+# note : casque : 8 cuivre + vitre ; veste : 3 cuivre + 5 cuir ; jambières : 3 cuivre + 4 cuir ; bottes : 4 cuivre
+titre: Scaphandre
+sous-titre:
+
+
+[me_modele_plongee]
+# tâche : obtenir hybrid_aquatic:diving_armor_upgrade_template x1
+# après : me_scaphandre
+# note : dans les caisses pêchées d'Hybrid Aquatic et l'archéologie de plage ; se duplique avec 7 éclats et 1 cristal de prismarine
+titre: Modèle d'amélioration de plongée
+sous-titre:
+
+
+[me_scaphandre_lumi]
+# tâche : obtenir hybrid_aquatic:glowing_diving_helmet x1
+# après : me_modele_plongee
+# note : table de forgeron : modèle + casque de plongée + glowslime (boule de slime + poche d'encre luisante) ; version renforcée avec une perle noire
+titre: Casque de plongée lumineux
+sous-titre:
+
+
+[me_casier]
+# tâche : obtenir hybrid_aquatic:crab_pot x1
+# après : me_scaphandre_lumi
+# facultative
+# note : aucune recette : butin des caisses pêchées (ha_crates) et de crab_pot_treasure
+titre: Casier à crabes
+sous-titre:
+
+
+[me_bouteille]
+# tâche : obtenir hybrid_aquatic:message_in_a_bottle x1
+# après : me_debut
+# facultative
+# note : générée dans le monde (placed_feature message_in_a_bottle), table de butin dédiée
+titre: Bouteille à la mer
+sous-titre:
+
+
+[me_chantier]
+# tâche : obtenir smallships:dockyard x1
+# après : me_debut
+# note : établi au centre, papier, laine blanche, 2 ficelles, 2 laisses, lingot de fer, tonneau ; les navires s'y construisent en déposant les matériaux
+titre: Chantier naval
+sous-titre:
+
+
+[me_galere]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 96 planches, 24 laines blanches, 12 ficelles, 18 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Galère
+sous-titre:
+
+
+[me_drakkar]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 96 planches, 24 laines blanches, 12 ficelles, 36 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Drakkar
+sous-titre:
+
+
+[me_dhow]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 96 planches, 48 laines blanches, 48 ficelles ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Boutre
+sous-titre:
+
+
+[me_caravelle]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 120 planches, 48 laines blanches, 24 ficelles, 30 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Caravelle
+sous-titre:
+
+
+[me_cogue]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 192 planches, 24 laines blanches, 12 ficelles, 48 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Cogue
+sous-titre:
+
+
+[me_brick]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 240 planches, 48 laines blanches, 24 ficelles, 8 lingots de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Brick
+sous-titre:
+
+
+[me_galion]
+# tâche : case à cocher
+# après : me_chantier
+# note : recette de chantier naval : 336 planches, 72 laines blanches, 36 ficelles, 12 lingots de fer ; case à cocher car l'objet obtenu dépend du bois utilisé
+titre: Galion
+sous-titre:
+
+
+[me_ameliorations]
+# tâche : obtenir smallships:cotton_sails x1
+# tâche : obtenir smallships:copper_plating x1
+# tâche : obtenir smallships:iron_scantlings x1
+# après : me_chantier
+# note : voiles de coton : 6 laines blanches, laisse, ficelle ; doublage : bloc de cuivre + 4 lingots ; membrures : bloc de fer + 4 lingots ; améliorations de navire (effets non vérifiés)
+titre: Voiles, cuivre et membrures
+sous-titre:
+
+
+[me_canon]
+# tâche : obtenir smallships:cannon x1
+# après : me_ameliorations
+# note : 3 blocs de fer, 2 bûches, 1 ficelle ; se pose sur un navire
+titre: Canon de marine
+sous-titre:
+
+
+[me_munitions]
+# tâche : obtenir smallships:cannon_ball x2
+# tâche : obtenir smallships:fine_grain_powder x1
+# après : me_canon
+# note : boulet : poudre à canon + 4 pépites de fer (donne 2) ; poudre fine : poudre d'os + poudre à canon + charbon de bois (donne 3) ; variantes : mitraille (8 pépites + poudre) et boulets ramés (4 boulets + chaîne)
+titre: Boulets et poudre
+sous-titre:
+
+
+[me_mer_gelee]
+# tâche : case à cocher
+# après : me_chantier
+# note : Aquamirae : le Labyrinthe de glace occupe les biomes deep_frozen_ocean et deep_cold_ocean (config ice_maze_biomes) ; épaves, navires pirates, avant-postes et abris pirates s'y trouvent
+titre: La mer gelée
+sous-titre:
+
+
+[me_echo]
+# tâche : obtenir aquamirae:ship_graveyard_echo x4
+# après : me_mer_gelee
+# note : butin des créatures du Labyrinthe : scyphoïde abyssal, baudroie, maw, scuttler, spinefish
+titre: Écho du cimetière de navires
+sous-titre:
+
+
+[me_boussole_echo]
+# tâche : obtenir aquamirae:echo_compass x1
+# après : me_echo
+# note : boussole entourée de 4 échos ; pointe vers l'écho du cimetière de navires le plus proche
+titre: Boussole d'écho
+sous-titre:
+
+
+[me_recuperateur]
+# tâche : obtenir aquamirae:salvager_suit x1
+# tâche : obtenir aquamirae:salvager_waders x1
+# tâche : obtenir aquamirae:salvager_boots x1
+# après : me_boussole_echo
+# note : fer, cuir et échos ; le casque ne se fabrique pas, il tombe sur le fantôme du capitaine Cornelia ; tenue complète : air sous l'eau et protection contre le gel du Labyrinthe
+titre: Tenue de récupérateur
+sous-titre:
+
+
+[me_modele_terrible]
+# tâche : obtenir aquamirae:terrible_upgrade_smithing_template x1
+# après : me_recuperateur
+# note : dans les bourses de pirate et de trésor ; se duplique avec 4 crocs de baudroie et 4 nageoires ; s'applique à une armure de fer avec une nageoire
+titre: Modèle d'amélioration terrible
+sous-titre:
+
+
+[me_armure_terrible]
+# tâche : obtenir aquamirae:terrible_helmet x1
+# tâche : obtenir aquamirae:terrible_chestplate x1
+# tâche : obtenir aquamirae:terrible_leggings x1
+# tâche : obtenir aquamirae:terrible_boots x1
+# après : me_modele_terrible
+# note : table de forgeron : modèle terrible + pièce d'armure en fer + nageoire
+titre: Armure terrible
+sous-titre:
+
+
+[me_armes_terribles]
+# tâche : obtenir aquamirae:terrible_blade x1
+# tâche : obtenir aquamirae:terrible_cleaver x1
+# tâche : obtenir aquamirae:terrible_fang x1
+# après : me_echo
+# note : bâtons, 2 lingots de fer, 2 nageoires, plus 2 escas (lame), 2 échos (couperet) ou 2 crocs de baudroie (croc)
+titre: Armes terribles
+sous-titre:
+
+
+[me_cor]
+# tâche : obtenir aquamirae:shell_horn x1
+# après : me_mer_gelee
+# note : butin du capitaine du Labyrinthe (table maze_captain) sur les navires pirates gelés ; invoque le capitaine Cornelia, utilisable seulement près de l'eau dans le Labyrinthe (config ICE_MAZE)
+titre: Cor en coquillage
+sous-titre:
+
+
+[me_cornelia]
+# tâche : vaincre aquamirae:captain_cornelia x1
+# après : me_cor
+# note : butin : clé gelée, casque de récupérateur, bourse de trésor, disque Forsaken Drownage
+titre: Capitaine Cornelia
+sous-titre:
+
+
+[me_cle_gelee]
+# tâche : obtenir aquamirae:frozen_key x1
+# tâche : obtenir aquamirae:rune_of_the_storm x1
+# après : me_cornelia
+# note : la clé ouvre un coffre gelé caché au fond du Labyrinthe ; il contient la rune de la tempête, qui se pose sur une arme ou armure à la table de forgeron (+40 % de dégâts ou -10 % de dégâts subis en biome froid)
+titre: Clé gelée et rune
+sous-titre:
+
+
+[me_mere]
+# tâche : vaincre aquamirae:maze_mother x1
+# après : me_mer_gelee
+# note : donne l'améthyste abyssale ; apparition rare (maze_mother_spawn_chance = 0.005)
+titre: Mère du Labyrinthe
+sous-titre:
+
+
+[me_abyssal]
+# tâche : obtenir aquamirae:abyssal_upgrade_smithing_template x1
+# tâche : obtenir aquamirae:abyssal_brigandine x1
+# après : me_mere, me_modele_terrible
+# note : modèle abyssal : modèle terrible + 4 améthystes abyssales + 4 échos ; s'applique à une armure de diamant avec une améthyste abyssale
+titre: Armure abyssale
+sous-titre:
+
+
+[me_shipbreaker]
+# tâche : vaincre aquamirae:shipbreaker x1
+# après : me_cornelia
+# note : invoqué par le disque fêlé (aquamirae:cracked_record), qui se trouve dans les bourses de trésor
+titre: Le Brise-navires
+sous-titre:
+

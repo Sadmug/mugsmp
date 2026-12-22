@@ -1,0 +1,776 @@
+# Textes du chapitre « classes » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:classes]
+titre: Classes et sorts
+sous-titre:
+
+
+[cs_table]
+# tâche : obtenir spell_engine:spell_binding x1
+# note : 1 livre en haut ; éclat d'améthyste, lingot d'or, éclat d'améthyste au milieu ; 3 diorites polies en bas. Sert à créer et à remplir les livres de sorts
+titre: La table de liaison de sorts
+sous-titre:
+
+
+[cs_livre]
+# tâche : obtenir spell_engine:spell_book x1
+# après : cs_table
+# note : créé à la table de liaison (config du pack : coût 1 niveau, niveau 1 requis). Un seul objet spell_engine:spell_book pour toutes les classes : arcane, feu, givre, paladin, prêtre, voleur, guerrier, archer. Se porte dans un emplacement Curios « spell_book ». Lier un sort coûte des niveaux et du lapis-lazuli ; on peut délier (config)
+titre: Le livre de sorts
+sous-titre:
+
+
+[cs_parchemin]
+# tâche : obtenir spell_engine:spell_scroll x1
+# après : cs_livre
+# facultative
+# note : butin des coffres de structures (config rpg_series/loot_scrolls_v2.json) ; s'ajoute à un livre de sorts à la table de liaison
+titre: Les parchemins de sort
+sous-titre:
+
+
+[cs_orbe]
+# tâche : obtenir skill_tree_rpgs:orb_of_oblivion x1
+# après : cs_livre
+# facultative
+# note : diamant au centre + 4 fioles d'expérience en croix ; remet à zéro les points dépensés dans l'arbre de compétences de classe. C'est le seul objet ajouté par le mod skill_tree
+titre: L'orbe de l'oubli
+sous-titre:
+
+
+[cs_autel_runes]
+# tâche : obtenir runes:crafting_altar x1
+# après : cs_table
+# note : 2 lingots d'or aux coins du haut + 5 pierres au choix (pierre, pierre lisse, diorite polie ou andésite polie). À l'autel une rune rend 8 ou 16 exemplaires, contre 2 ou 4 dans la grille normale. Les sorts consomment des runes
+titre: L'autel de fabrication de runes
+sous-titre:
+
+
+[cs_sacoche]
+# tâche : obtenir runes:small_rune_pouch x1
+# après : cs_autel_runes
+# note : ficelle en haut, 3 laines, poche d'encre au centre ; équipée, elle fournit les runes aux sorts. Version fantôme : même forme avec une membrane de phantom
+titre: La sacoche à runes
+sous-titre:
+
+
+[cs_sacoche_mystique]
+# tâche : obtenir runes:large_rune_pouch x1
+# après : cs_sacoche, p_palier2
+# note : même forme que la sacoche avec une étoile du Nether au centre
+titre: La sacoche mystique
+sous-titre:
+
+
+[cs_novice]
+# tâche : obtenir wizards:wand_novice x1
+# après : cs_table
+# note : 1 charbon au-dessus d'1 bâton
+titre: La baguette de novice
+sous-titre:
+
+
+[cs_robe_mage]
+# tâche : obtenir wizards:wizard_robe_head x1
+# tâche : obtenir wizards:wizard_robe_chest x1
+# tâche : obtenir wizards:wizard_robe_legs x1
+# tâche : obtenir wizards:wizard_robe_feet x1
+# après : cs_novice
+# note : formes d'armure en laine avec du lapis-lazuli ; robe générique des trois écoles
+titre: La robe de mage
+sous-titre:
+
+
+[cs_baton_mage]
+# tâche : obtenir wizards:staff_wizard x1
+# après : cs_novice, p_palier2
+# note : 1 quartz du Nether en haut + 2 bâtons en diagonale
+titre: Le bâton de mage
+sous-titre:
+
+
+[cs_rune_arcane]
+# tâche : obtenir runes:arcane_stone x8
+# après : cs_robe_mage
+# note : 1 pierre d'outil (pierre taillée brute, ardoise taillée brute ou pierre noire) + 1 éclat d'améthyste : 2 runes à la main, 8 à l'autel ; avec une perle de l'Ender, un bloc ou un amas d'améthyste : 4 ou 16
+titre: Les runes d'arcane
+sous-titre:
+
+
+[cs_baton_arcane]
+# tâche : obtenir wizards:staff_arcane x1
+# après : cs_rune_arcane
+# note : en diagonale : lingot d'or en bas, bâton au centre, perle de l'Ender en haut, 2 éclats d'améthyste autour. Version simple : baguette d'arcane (éclat d'améthyste + lingot d'or)
+titre: Le bâton d'arcane
+sous-titre:
+
+
+[cs_robe_arcane]
+# tâche : obtenir wizards:arcane_robe_head x1
+# tâche : obtenir wizards:arcane_robe_chest x1
+# tâche : obtenir wizards:arcane_robe_legs x1
+# tâche : obtenir wizards:arcane_robe_feet x1
+# après : cs_baton_arcane
+# note : formes d'armure en laine avec des perles de l'Ender
+titre: La robe d'arcane
+sous-titre:
+
+
+[cs_arcane_neth]
+# tâche : obtenir wizards:staff_netherite_arcane x1
+# tâche : obtenir wizards:netherite_arcane_robe_head x1
+# tâche : obtenir wizards:netherite_arcane_robe_chest x1
+# tâche : obtenir wizards:netherite_arcane_robe_legs x1
+# tâche : obtenir wizards:netherite_arcane_robe_feet x1
+# après : cs_robe_arcane, p_palier2
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton d'arcane et sur chaque pièce de la robe
+titre: L'arcane en netherite
+sous-titre:
+
+
+[cs_baton_cristal]
+# tâche : obtenir wizards:staff_crystal_arcane x1
+# après : cs_arcane_neth, p_palier3
+# note : perle de l'Ender, 2 éclats de cristal (betterend:crystal_shards), 2 lingots d'aeternium (BetterEnd : alliage terminite + netherite)
+titre: Le bâton d'arcane en cristal
+sous-titre:
+
+
+[cs_baguette_feu]
+# tâche : obtenir wizards:wand_fire x1
+# après : cs_robe_mage
+# note : 1 poudre à canon + 1 lingot d'or en diagonale
+titre: La baguette de feu
+sous-titre:
+
+
+[cs_rune_feu]
+# tâche : obtenir runes:fire_stone x8
+# après : cs_baguette_feu
+# note : 1 pierre d'outil + poudre à canon, charbon ou charbon de bois : 2 à la main, 8 à l'autel ; avec de la poudre de blaze : 4 ou 16
+titre: Les runes de feu
+sous-titre:
+
+
+[cs_baton_feu]
+# tâche : obtenir wizards:staff_fire x1
+# après : cs_rune_feu, p_palier2
+# note : en diagonale : lingot d'or, bâton, poudre de blaze, avec 2 briques du Nether (l'objet nether_brick) autour
+titre: Le bâton de feu
+sous-titre:
+
+
+[cs_robe_feu]
+# tâche : obtenir wizards:fire_robe_head x1
+# tâche : obtenir wizards:fire_robe_chest x1
+# tâche : obtenir wizards:fire_robe_legs x1
+# tâche : obtenir wizards:fire_robe_feet x1
+# après : cs_baton_feu
+# note : formes d'armure en laine avec de la poudre de blaze
+titre: La robe de feu
+sous-titre:
+
+
+[cs_feu_neth]
+# tâche : obtenir wizards:staff_netherite_fire x1
+# tâche : obtenir wizards:netherite_fire_robe_head x1
+# tâche : obtenir wizards:netherite_fire_robe_chest x1
+# tâche : obtenir wizards:netherite_fire_robe_legs x1
+# tâche : obtenir wizards:netherite_fire_robe_feet x1
+# après : cs_robe_feu
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton de feu et sur chaque pièce de la robe
+titre: Le feu en netherite
+sous-titre:
+
+
+[cs_baton_rubis]
+# tâche : obtenir wizards:staff_ruby_fire x1
+# après : cs_baton_feu
+# note : recette d'établi : poudre de blaze, 2 rubis du Nether (betternether:nether_ruby), 2 lingots de cincinnasite (BetterNether)
+titre: Le bâton de feu en rubis
+sous-titre:
+
+
+[cs_rune_givre]
+# tâche : obtenir runes:frost_stone x8
+# après : cs_robe_mage
+# note : 1 pierre d'outil + 1 boule de neige : 2 à la main, 8 à l'autel ; avec de la glace, glace compactée ou glace bleue : 4 ou 16
+titre: Les runes de givre
+sous-titre:
+
+
+[cs_baton_givre]
+# tâche : obtenir wizards:staff_frost x1
+# après : cs_rune_givre
+# note : en diagonale : lingot de fer, bâton, cristaux de prismarine, avec 2 boules de neige autour. Version simple : baguette de givre (boule de neige + lingot de fer)
+titre: Le bâton de givre
+sous-titre:
+
+
+[cs_robe_givre]
+# tâche : obtenir wizards:frost_robe_head x1
+# tâche : obtenir wizards:frost_robe_chest x1
+# tâche : obtenir wizards:frost_robe_legs x1
+# tâche : obtenir wizards:frost_robe_feet x1
+# après : cs_baton_givre
+# note : formes d'armure en laine avec des éclats de prismarine
+titre: La robe de givre
+sous-titre:
+
+
+[cs_givre_neth]
+# tâche : obtenir wizards:staff_netherite_frost x1
+# tâche : obtenir wizards:netherite_frost_robe_head x1
+# tâche : obtenir wizards:netherite_frost_robe_chest x1
+# tâche : obtenir wizards:netherite_frost_robe_legs x1
+# tâche : obtenir wizards:netherite_frost_robe_feet x1
+# après : cs_robe_givre, p_palier2
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton de givre et sur chaque pièce de la robe
+titre: Le givre en netherite
+sous-titre:
+
+
+[cs_baton_smaragdant]
+# tâche : obtenir wizards:staff_smaragdant_frost x1
+# après : cs_givre_neth, p_palier3
+# note : cristaux de prismarine, 2 éclats de smaragdant (betterend:smaragdant_crystal_shard), 2 lingots d'aeternium
+titre: Le bâton de givre en smaragdant
+sous-titre:
+
+
+[cs_armure_paladin]
+# tâche : obtenir paladins:paladin_armor_head x1
+# tâche : obtenir paladins:paladin_armor_chest x1
+# tâche : obtenir paladins:paladin_armor_legs x1
+# tâche : obtenir paladins:paladin_armor_feet x1
+# après : cs_table
+# note : formes d'armure en lingots de fer avec du cuivre
+titre: L'armure de paladin
+sous-titre:
+
+
+[cs_masse_fer]
+# tâche : obtenir paladins:iron_mace x1
+# après : cs_armure_paladin
+# note : 2 lingots de fer en diagonale + 1 bâton. Autres armes de paladin dans le même métal : claymore (4 lingots + bâton), grand marteau (4 lingots + bâton)
+titre: La masse en fer
+sous-titre:
+
+
+[cs_bouclier]
+# tâche : obtenir paladins:iron_kite_shield x1
+# après : cs_masse_fer
+# note : 6 lingots de fer + 1 cuir en haut au centre
+titre: Le bouclier en fer
+sous-titre:
+
+
+[cs_masse_diam]
+# tâche : obtenir paladins:diamond_mace x1
+# après : cs_bouclier
+# note : 2 diamants + 1 bâton ; claymore, marteau et bouclier existent aussi en diamant et en or
+titre: La masse en diamant
+sous-titre:
+
+
+[cs_atelier_moine]
+# tâche : obtenir paladins:monk_workbench x1
+# après : cs_masse_diam, p_palier2
+# note : lingot d'or, larme de ghast, lingot d'or en haut + 4 andésites polies ; bloc de métier des villageois moines
+titre: L'établi du moine
+sous-titre:
+
+
+[cs_croise]
+# tâche : obtenir paladins:crusader_armor_head x1
+# tâche : obtenir paladins:crusader_armor_chest x1
+# tâche : obtenir paladins:crusader_armor_legs x1
+# tâche : obtenir paladins:crusader_armor_feet x1
+# après : cs_atelier_moine
+# note : lingots de fer et d'or ; casque, plastron et jambières prennent une larme de ghast
+titre: L'armure de croisé
+sous-titre:
+
+
+[cs_paladin_neth]
+# tâche : obtenir paladins:netherite_mace x1
+# tâche : obtenir paladins:netherite_crusader_armor_head x1
+# tâche : obtenir paladins:netherite_crusader_armor_chest x1
+# tâche : obtenir paladins:netherite_crusader_armor_legs x1
+# tâche : obtenir paladins:netherite_crusader_armor_feet x1
+# après : cs_croise
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur la masse en diamant et sur chaque pièce de croisé
+titre: Le paladin en netherite
+sous-titre:
+
+
+[cs_masse_rubis]
+# tâche : obtenir paladins:ruby_mace x1
+# après : cs_paladin_neth
+# note : table de forgeron : masse en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether)
+titre: La masse en rubis
+sous-titre:
+
+
+[cs_masse_aeternium]
+# tâche : obtenir paladins:aeternium_mace x1
+# après : cs_masse_rubis, p_palier3
+# note : recette d'établi : 2 lingots d'aeternium (BetterEnd) + 1 bâton ; claymore, marteau et bouclier existent aussi
+titre: La masse en aeternium
+sous-titre:
+
+
+[cs_acolyte]
+# tâche : obtenir paladins:acolyte_wand x1
+# après : cs_table
+# note : 4 bâtons + 1 ficelle
+titre: La baguette d'acolyte
+sous-titre:
+
+
+[cs_rune_soin]
+# tâche : obtenir runes:healing_stone x8
+# après : cs_acolyte
+# note : 1 pierre d'outil + 1 pépite d'or : 2 à la main, 8 à l'autel ; avec un lingot d'or ou un rayon de miel : 4 ou 16
+titre: Les runes de soin
+sous-titre:
+
+
+[cs_baguette_sacree]
+# tâche : obtenir paladins:holy_wand x1
+# après : cs_rune_soin
+# note : 1 lingot d'or + 1 lingot de fer en diagonale
+titre: La baguette sacrée
+sous-titre:
+
+
+[cs_baton_sacre]
+# tâche : obtenir paladins:holy_staff x1
+# après : cs_baguette_sacree
+# note : 3 lingots d'or + 2 lingots de fer
+titre: Le bâton sacré
+sous-titre:
+
+
+[cs_robe_pretre]
+# tâche : obtenir paladins:priest_robe_head x1
+# tâche : obtenir paladins:priest_robe_chest x1
+# tâche : obtenir paladins:priest_robe_legs x1
+# tâche : obtenir paladins:priest_robe_feet x1
+# après : cs_baton_sacre
+# note : formes d'armure en laine avec des chaînes
+titre: La robe de prêtre
+sous-titre:
+
+
+[cs_baton_sacre_diam]
+# tâche : obtenir paladins:diamond_holy_staff x1
+# après : cs_robe_pretre
+# note : 3 diamants + 2 lingots d'or ; la baguette sacrée existe aussi en diamant (1 diamant + 1 lingot d'or)
+titre: Le bâton sacré en diamant
+sous-titre:
+
+
+[cs_robe_prieur]
+# tâche : obtenir paladins:prior_robe_head x1
+# tâche : obtenir paladins:prior_robe_chest x1
+# tâche : obtenir paladins:prior_robe_legs x1
+# tâche : obtenir paladins:prior_robe_feet x1
+# après : cs_baton_sacre_diam, p_palier2
+# note : laine et lingots d'or ; capuche, robe et jambières prennent une larme de ghast
+titre: La robe de prieur
+sous-titre:
+
+
+[cs_pretre_neth]
+# tâche : obtenir paladins:netherite_holy_staff x1
+# tâche : obtenir paladins:netherite_prior_robe_head x1
+# tâche : obtenir paladins:netherite_prior_robe_chest x1
+# tâche : obtenir paladins:netherite_prior_robe_legs x1
+# tâche : obtenir paladins:netherite_prior_robe_feet x1
+# après : cs_robe_prieur
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton sacré en diamant et sur chaque pièce de prieur
+titre: Le prêtre en netherite
+sous-titre:
+
+
+[cs_baton_sacre_rubis]
+# tâche : obtenir paladins:ruby_holy_staff x1
+# après : cs_robe_prieur
+# note : recette d'établi : 2 rubis du Nether, 1 larme de ghast, 2 lingots de cincinnasite (BetterNether)
+titre: Le bâton sacré en rubis
+sous-titre:
+
+
+[cs_atelier_armes]
+# tâche : obtenir rogues:arms_workbench x1
+# après : cs_table
+# note : papier, lingot de fer, laine en haut + 3 planches ; bloc de métier des villageois marchands d'armes
+titre: Le poste d'armes
+sous-titre:
+
+
+[cs_armure_voleur]
+# tâche : obtenir rogues:rogue_armor_head x1
+# tâche : obtenir rogues:rogue_armor_chest x1
+# tâche : obtenir rogues:rogue_armor_legs x1
+# tâche : obtenir rogues:rogue_armor_feet x1
+# après : cs_atelier_armes
+# note : cuir et laine ; le masque prend une teinture rouge
+titre: L'armure de voleur
+sous-titre:
+
+
+[cs_dague_fer]
+# tâche : obtenir rogues:iron_dagger x1
+# après : cs_armure_voleur
+# note : 1 lingot de fer + 1 bâton en diagonale ; la première dague se fait en silex ; autre arme de voleur : la faucille (2 lingots + bâton)
+titre: La dague en fer
+sous-titre:
+
+
+[cs_armure_assassin]
+# tâche : obtenir rogues:assassin_armor_head x1
+# tâche : obtenir rogues:assassin_armor_chest x1
+# tâche : obtenir rogues:assassin_armor_legs x1
+# tâche : obtenir rogues:assassin_armor_feet x1
+# après : cs_dague_fer
+# note : peaux de lapin, poches d'encre et lingots d'or
+titre: L'armure d'assassin
+sous-titre:
+
+
+[cs_dague_diam]
+# tâche : obtenir rogues:diamond_dagger x1
+# après : cs_armure_assassin
+# note : 1 diamant + 1 bâton ; la faucille existe aussi en diamant
+titre: La dague en diamant
+sous-titre:
+
+
+[cs_voleur_neth]
+# tâche : obtenir rogues:netherite_dagger x1
+# tâche : obtenir rogues:netherite_assassin_armor_head x1
+# tâche : obtenir rogues:netherite_assassin_armor_chest x1
+# tâche : obtenir rogues:netherite_assassin_armor_legs x1
+# tâche : obtenir rogues:netherite_assassin_armor_feet x1
+# après : cs_dague_diam, p_palier2
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur la dague en diamant et sur chaque pièce d'assassin
+titre: Le voleur en netherite
+sous-titre:
+
+
+[cs_dague_rubis]
+# tâche : obtenir rogues:ruby_dagger x1
+# après : cs_voleur_neth
+# note : table de forgeron : dague en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether)
+titre: La dague en rubis
+sous-titre:
+
+
+[cs_dague_aeternium]
+# tâche : obtenir rogues:aeternium_dagger x1
+# après : cs_dague_rubis, p_palier3
+# note : recette d'établi : 1 lingot d'aeternium (BetterEnd) + 1 bâton ; faucille, double hache et glaive existent aussi
+titre: La dague en aeternium
+sous-titre:
+
+
+[cs_hache_pierre]
+# tâche : obtenir rogues:stone_double_axe x1
+# après : cs_table
+# note : 4 pierres d'outil + 3 bâtons au centre
+titre: La double hache en pierre
+sous-titre:
+
+
+[cs_armure_guerrier]
+# tâche : obtenir rogues:warrior_armor_head x1
+# tâche : obtenir rogues:warrior_armor_chest x1
+# tâche : obtenir rogues:warrior_armor_legs x1
+# tâche : obtenir rogues:warrior_armor_feet x1
+# après : cs_hache_pierre
+# note : lingots de fer et cuir ; le plastron prend 2 ficelles
+titre: L'armure de guerrier
+sous-titre:
+
+
+[cs_hache_fer]
+# tâche : obtenir rogues:iron_double_axe x1
+# après : cs_armure_guerrier
+# note : 4 lingots de fer + 3 bâtons ; autre arme de guerrier : le glaive (3 lingots + 2 bâtons)
+titre: La double hache en fer
+sous-titre:
+
+
+[cs_hache_diam]
+# tâche : obtenir rogues:diamond_double_axe x1
+# après : cs_hache_fer
+# note : 4 diamants + 3 bâtons ; le glaive existe aussi en diamant
+titre: La double hache en diamant
+sous-titre:
+
+
+[cs_berserker]
+# tâche : obtenir rogues:berserker_armor_head x1
+# tâche : obtenir rogues:berserker_armor_chest x1
+# tâche : obtenir rogues:berserker_armor_legs x1
+# tâche : obtenir rogues:berserker_armor_feet x1
+# après : cs_hache_diam, p_palier2
+# note : chaînes et fragments de netherite, cuir sur le plastron ; le casque prend 2 cornes de chèvre
+titre: L'armure de berserker
+sous-titre:
+
+
+[cs_guerrier_neth]
+# tâche : obtenir rogues:netherite_double_axe x1
+# tâche : obtenir rogues:netherite_berserker_armor_head x1
+# tâche : obtenir rogues:netherite_berserker_armor_chest x1
+# tâche : obtenir rogues:netherite_berserker_armor_legs x1
+# tâche : obtenir rogues:netherite_berserker_armor_feet x1
+# après : cs_berserker
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur la double hache en diamant et sur chaque pièce de berserker
+titre: Le guerrier en netherite
+sous-titre:
+
+
+[cs_hache_rubis]
+# tâche : obtenir rogues:ruby_double_axe x1
+# après : cs_guerrier_neth
+# note : table de forgeron : double hache en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether)
+titre: La double hache en rubis
+sous-titre:
+
+
+[cs_hache_aeternium]
+# tâche : obtenir rogues:aeternium_double_axe x1
+# après : cs_hache_rubis, p_palier3
+# note : recette d'établi : 4 lingots d'aeternium (BetterEnd) + 3 bâtons
+titre: La double hache en aeternium
+sous-titre:
+
+
+[cs_atelier_archer]
+# tâche : obtenir archers:archers_workbench x1
+# après : cs_table
+# note : ficelle, flèche, cuir en haut + 3 planches ; bloc de métier des villageois artisans archers
+titre: L'établi d'archerie
+sous-titre:
+
+
+[cs_armure_archer]
+# tâche : obtenir archers:archer_armor_head x1
+# tâche : obtenir archers:archer_armor_chest x1
+# tâche : obtenir archers:archer_armor_legs x1
+# tâche : obtenir archers:archer_armor_feet x1
+# après : cs_atelier_archer
+# note : cuir et chaînes
+titre: La tunique d'archer
+sous-titre:
+
+
+[cs_arc_composite]
+# tâche : obtenir archers:composite_longbow x1
+# après : cs_armure_archer
+# note : forme d'un arc : 2 bâtons, 3 ficelles, 1 os au milieu
+titre: L'arc long composite
+sous-titre:
+
+
+[cs_carquois]
+# tâche : obtenir archers:small_quiver x1
+# après : cs_arc_composite
+# note : 4 cuirs + 2 ficelles ; équipé, il fournit les flèches. Carquois de chasse : peaux de lapin + 1 lingot d'or
+titre: Le carquois
+sous-titre:
+
+
+[cs_arc_meca]
+# tâche : obtenir archers:mechanic_shortbow x1
+# après : cs_carquois
+# note : 2 lingots de fer, 3 ficelles, 1 redstone
+titre: L'arc court mécanique
+sous-titre:
+
+
+[cs_arbalete_rapide]
+# tâche : obtenir archers:rapid_crossbow x1
+# après : cs_arc_meca
+# note : 3 lingots de fer, 2 ficelles, 1 redstone, 1 crochet
+titre: L'arbalète rapide
+sous-titre:
+
+
+[cs_armure_ranger]
+# tâche : obtenir archers:ranger_armor_head x1
+# tâche : obtenir archers:ranger_armor_chest x1
+# tâche : obtenir archers:ranger_armor_legs x1
+# tâche : obtenir archers:ranger_armor_feet x1
+# après : cs_armure_archer
+# note : cuir et peaux de lapin ; capuche, tunique et jambières prennent des écailles de tortue (turtle_scute)
+titre: La tunique de rôdeur
+sous-titre:
+
+
+[cs_arc_royal]
+# tâche : obtenir archers:royal_longbow x1
+# après : cs_arc_composite
+# note : 2 lingots d'or, 3 ficelles, 1 diamant
+titre: L'arc long royal
+sous-titre:
+
+
+[cs_arbalete_lourde]
+# tâche : obtenir archers:heavy_crossbow x1
+# après : cs_arbalete_rapide
+# note : 3 lingots de fer, 2 ficelles, 1 diamant, 1 crochet
+titre: L'arbalète lourde
+sous-titre:
+
+
+[cs_archer_neth]
+# tâche : obtenir archers:netherite_longbow x1
+# tâche : obtenir archers:netherite_ranger_armor_head x1
+# tâche : obtenir archers:netherite_ranger_armor_chest x1
+# tâche : obtenir archers:netherite_ranger_armor_legs x1
+# tâche : obtenir archers:netherite_ranger_armor_feet x1
+# après : cs_arc_royal, cs_armure_ranger, p_palier2
+# note : table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur l'arc long royal et sur chaque pièce de rôdeur ; même amélioration pour l'arc court mécanique et les deux arbalètes
+titre: L'archer en netherite
+sous-titre:
+
+
+[cs_carquois_bataille]
+# tâche : obtenir archers:large_quiver x1
+# après : cs_archer_neth
+# note : 2 ficelles, 2 cuirs, 1 fragment de netherite, 1 étoile du Nether
+titre: Le carquois de bataille
+sous-titre:
+
+
+[cs_arbalete_rubis]
+# tâche : obtenir archers:ruby_heavy_crossbow x1
+# après : cs_archer_neth, cs_arbalete_lourde
+# note : table de forgeron : arbalète lourde en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether) ; il faut donc d'abord passer l'arbalète lourde en netherite
+titre: L'arbalète lourde en rubis
+sous-titre:
+
+
+[cs_arc_cristal]
+# tâche : obtenir archers:crystal_longbow x1
+# après : cs_archer_neth, p_palier3
+# note : recette d'établi : 4 éclats de cristal (betterend:crystal_shards), 1 lingot d'aeternium, 3 ficelles
+titre: L'arc long en cristal
+sous-titre:
+
+
+[cs_kit]
+# tâche : obtenir jewelry:jewelers_kit x1
+# après : cs_table
+# note : lingot de cuivre, lingot de fer, lingot d'or en haut + 3 planches ; taille les gemmes pour les loger dans les emplacements d'équipement
+titre: Le kit de joaillier
+sous-titre:
+
+
+[cs_anneau_cuivre]
+# tâche : obtenir jewelry:copper_ring x1
+# après : cs_kit
+# note : 4 lingots de cuivre en losange ; même forme en fer et en or ; les anneaux et colliers se portent dans les emplacements Curios
+titre: Le premier anneau
+sous-titre:
+
+
+[cs_gemmes]
+# tâche : obtenir jewelry:ruby x1
+# tâche : obtenir jewelry:topaz x1
+# tâche : obtenir jewelry:citrine x1
+# tâche : obtenir jewelry:jade x1
+# tâche : obtenir jewelry:sapphire x1
+# tâche : obtenir jewelry:tanzanite x1
+# après : cs_anneau_cuivre
+# note : filons de gemmes (jewelry:gem_vein, version ardoise des abîmes en profondeur) générés sous terre dans tout l'Overworld ; la table de butin du filon donne les six gemmes, plus avec Fortune
+titre: Les gemmes
+sous-titre:
+
+
+[cs_anneau_gemme]
+# tâche : obtenir jewelry:ruby_ring x1
+# après : cs_gemmes
+# note : 1 gemme en haut + 3 lingots d'or ; même recette avec chaque gemme, chacune donne un bonus différent (config jewelry/items_v8.json)
+titre: L'anneau à gemme
+sous-titre:
+
+
+[cs_collier_gemme]
+# tâche : obtenir jewelry:topaz_necklace x1
+# après : cs_anneau_gemme
+# note : en colonne : ficelle, lingot d'or, gemme ; même recette avec chaque gemme, ainsi qu'avec un diamant ou une émeraude
+titre: Le collier à gemme
+sous-titre:
+
+
+[cs_monture]
+# tâche : obtenir jewelry:socket_mount x1
+# après : cs_collier_gemme
+# note : diamant au centre, 4 lingots de fer, 4 lingots d'or ; à l'enclume, ajoute un emplacement à une pièce d'armure ; une gemme taillée au kit s'y insère à l'enclume
+titre: La monture de sertissage
+sous-titre:
+
+
+[cs_anneau_neth]
+# tâche : obtenir jewelry:netherite_ruby_ring x1
+# après : cs_monture, p_palier2
+# note : recette d'établi : gemme en haut, 2 lingots d'or, 1 lingot de netherite en bas ; collier : ficelle, lingot de netherite entre 2 pépites d'or, gemme ; même recette avec chaque gemme
+titre: Les bijoux en netherite
+sous-titre:
+
+
+[cs_gabarit]
+# tâche : obtenir armory_rpgs:epic_armor_upgrade x1
+# après : cs_table
+# note : butin seulement (catégorie rpg_series tier_5_armors, avec les cristaux) : boss, dont le Ferrous Wroughtnaut, le Frostmaw, le Warden, le Wither, Ignis, la Netherite Monstrosity et l'Ender Dragon, et trésors des cités de l'End ; se duplique avec 7 diamants (1 modèle → 2)
+titre: Le modèle d'armure épique
+sous-titre:
+
+
+[cs_cristal]
+# tâche : case à cocher
+# après : cs_gabarit
+# note : mêmes sources que le modèle. Conquérant : mage d'arcane et de feu ; Vainqueur (vanquisher) : mage de givre et archer ; Rédempteur : paladin et prêtre ; Champion : voleur et guerrier. Chaque cristal existe en « perdu » et en « oublié », qui donnent deux ensembles différents
+titre: Le cristal d'amélioration
+sous-titre:
+
+
+[cs_armure_epique]
+# tâche : case à cocher
+# après : cs_cristal
+# note : table de forgeron : modèle d'armure épique + pièce d'armure de classe du deuxième rang (robe d'arcane, de feu, de givre, prieur, croisé, assassin, berserker, rôdeur), en version normale ou netherite, + cristal ; une pièce à la fois
+titre: L'armure épique
+sous-titre:
+
+
+[cs_arme_unique]
+# tâche : case à cocher
+# après : cs_table
+# facultative
+# note : armes du mod Arsenal : aucune recette, butin seulement (catégorie rpg_series tier_5_weapons : boss et trésors des cités de l'End)
+titre: Les armes uniques
+sous-titre:
+
+
+[cs_armes_aether]
+# tâche : case à cocher
+# après : p_palier4
+# facultative
+# note : aucune recette : butin des donjons d'argent et d'or de l'Aether et de la citadelle olympienne (config rpg_series, thème aether) ; une arme par type pour chaque classe
+titre: Les armes de l'Aether
+sous-titre:
+

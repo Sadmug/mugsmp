@@ -1,0 +1,1110 @@
+{
+ "nom": "aether",
+ "repere": "L'Aether",
+ "icone": "aether:skyroot_log",
+ "groupe": "aventure",
+ "ordre": 81,
+ "quetes": [
+  {
+   "cle": "ae_debut",
+   "repere": "Le bois de skyroot",
+   "icone": "aether:skyroot_log",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_aether"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:skyroot_log",
+     16
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "les outils de l'Aether prennent des bâtons de skyroot (aether:skyroot_stick, fait en planches de skyroot)"
+  },
+  {
+   "cle": "ae_pioche_bois",
+   "repere": "La pioche en skyroot",
+   "icone": "aether:skyroot_pickaxe",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:skyroot_pickaxe",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "planches de skyroot (tag skyroot_tool_crafting) + bâtons de skyroot"
+  },
+  {
+   "cle": "ae_holystone",
+   "repere": "La holystone",
+   "icone": "aether:holystone",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "ae_pioche_bois"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:holystone",
+     32
+    ]
+   ],
+   "xp": 20,
+   "note": "pierre de l'Aether ; sert à l'autel, au congélateur, à l'incubateur et au combineur"
+  },
+  {
+   "cle": "ae_pioche_pierre",
+   "repere": "La pioche en holystone",
+   "icone": "aether:holystone_pickaxe",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "ae_holystone"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:holystone_pickaxe",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ae_ambrosium",
+   "repere": "L'ambrosium",
+   "icone": "aether:ambrosium_shard",
+   "x": 9,
+   "y": 0,
+   "apres": [
+    "ae_pioche_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:ambrosium_shard",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai aether:ambrosium_ore ; torche d'ambrosium = éclat + bâton de skyroot"
+  },
+  {
+   "cle": "ae_zanite",
+   "repere": "La zanite",
+   "icone": "aether:zanite_gemstone",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "ae_ambrosium"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_gemstone",
+     8
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "minerai aether:zanite_ore ; avancement zanite, parent de craft_altar"
+  },
+  {
+   "cle": "ae_pioche_zanite",
+   "repere": "La pioche en zanite",
+   "icone": "aether:zanite_pickaxe",
+   "x": 13,
+   "y": 0,
+   "apres": [
+    "ae_zanite"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ae_autel",
+   "repere": "L'autel",
+   "icone": "aether:altar",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "ae_pioche_zanite"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:altar",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "holystone + gemme de zanite ; recettes de type aether:enchanting : gravitite enchantée, baie enchantée, pierre de soin, verre de quicksoil, sarbacane enchantée"
+  },
+  {
+   "cle": "ae_gravitite",
+   "repere": "La gravitite enchantée",
+   "icone": "aether:enchanted_gravitite",
+   "x": 17.5,
+   "y": 0,
+   "apres": [
+    "ae_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:enchanted_gravitite",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "minerai aether:gravitite_ore passé à l'autel (recette enchanted_gravitite_enchanting)"
+  },
+  {
+   "cle": "ae_pioche_grav",
+   "repere": "La pioche en gravitite",
+   "icone": "aether:gravitite_pickaxe",
+   "x": 19.5,
+   "y": 0,
+   "apres": [
+    "ae_gravitite"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:gravitite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "ae_armure_grav",
+   "repere": "L'armure de gravitite",
+   "icone": "aether:gravitite_chestplate",
+   "x": 21.5,
+   "y": 0,
+   "apres": [
+    "ae_pioche_grav"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:gravitite_helmet",
+     1
+    ],
+    [
+     "item",
+     "aether:gravitite_chestplate",
+     1
+    ],
+    [
+     "item",
+     "aether:gravitite_leggings",
+     1
+    ],
+    [
+     "item",
+     "aether:gravitite_boots",
+     1
+    ],
+    [
+     "item",
+     "aether:gravitite_gloves",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "avancement gravitite_armor : les quatre pièces et les gants"
+  },
+  {
+   "cle": "ae_seau",
+   "repere": "Le seau en skyroot",
+   "icone": "aether:skyroot_bucket",
+   "x": 3,
+   "y": -2,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:skyroot_bucket",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "motif du seau, en planches de skyroot"
+  },
+  {
+   "cle": "ae_livre",
+   "repere": "Le livre du savoir",
+   "icone": "aether:book_of_lore",
+   "x": 5,
+   "y": -2,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:book_of_lore",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "livre + un objet du tag aether:book_of_lore_materials ; avancements read_lore et loreception"
+  },
+  {
+   "cle": "ae_torche",
+   "repere": "Les torches d'ambrosium",
+   "icone": "aether:ambrosium_torch",
+   "x": 9,
+   "y": -2,
+   "apres": [
+    "ae_ambrosium"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:ambrosium_torch",
+     16
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "ae_armure_zanite",
+   "repere": "L'armure de zanite",
+   "icone": "aether:zanite_chestplate",
+   "x": 11,
+   "y": -2,
+   "apres": [
+    "ae_zanite"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_helmet",
+     1
+    ],
+    [
+     "item",
+     "aether:zanite_chestplate",
+     1
+    ],
+    [
+     "item",
+     "aether:zanite_leggings",
+     1
+    ],
+    [
+     "item",
+     "aether:zanite_boots",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "ae_gants",
+   "repere": "Les gants",
+   "icone": "aether:zanite_gloves",
+   "x": 11,
+   "y": -4,
+   "apres": [
+    "ae_armure_zanite"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_gloves",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "emplacement d'accessoire ; existent en cuir, fer, or, diamant, zanite, gravitite"
+  },
+  {
+   "cle": "ae_anneau",
+   "repere": "Un anneau",
+   "icone": "aether:zanite_ring",
+   "x": 13,
+   "y": -4,
+   "apres": [
+    "ae_gants"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_ring",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "anneaux à fabriquer : iron_ring, zanite_ring"
+  },
+  {
+   "cle": "ae_pendentif",
+   "repere": "Un pendentif",
+   "icone": "aether:zanite_pendant",
+   "x": 15,
+   "y": -4,
+   "apres": [
+    "ae_anneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_pendant",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "gemmes de zanite + ficelle ; golden_pendant : lingots d'or + ficelle"
+  },
+  {
+   "cle": "ae_cape",
+   "repere": "Une cape",
+   "icone": "aether:white_cape",
+   "x": 17,
+   "y": -4,
+   "apres": [
+    "ae_pendentif"
+   ],
+   "taches": [
+    [
+     "choix",
+     "aether:{couleur}_cape",
+     1,
+     "Cape (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "laine blanche ; blue_cape en laine bleue, bleu clair ou cyan"
+  },
+  {
+   "cle": "ae_baie",
+   "repere": "Les baies bleues",
+   "icone": "aether:blue_berry",
+   "x": 3,
+   "y": 2,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:blue_berry",
+     8
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "ae_baie_ench",
+   "repere": "La baie enchantée",
+   "icone": "aether:enchanted_berry",
+   "x": 15,
+   "y": 2,
+   "apres": [
+    "ae_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:enchanted_berry",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "baie bleue à l'autel"
+  },
+  {
+   "cle": "ae_pierre_soin",
+   "repere": "La pierre de soin",
+   "icone": "aether:healing_stone",
+   "x": 17,
+   "y": 2,
+   "apres": [
+    "ae_baie_ench"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:healing_stone",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "holystone à l'autel"
+  },
+  {
+   "cle": "ae_icestone",
+   "repere": "L'icestone",
+   "icone": "aether:icestone",
+   "x": 13,
+   "y": 4,
+   "apres": [
+    "ae_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:icestone",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "avancement icestone, enfant de craft_altar"
+  },
+  {
+   "cle": "ae_congelateur",
+   "repere": "Le congélateur",
+   "icone": "aether:freezer",
+   "x": 15,
+   "y": 4,
+   "apres": [
+    "ae_icestone"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:freezer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "holystone, icestone et planches de skyroot ; recettes de type aether:freezing"
+  },
+  {
+   "cle": "ae_anneau_glace",
+   "repere": "L'anneau de glace",
+   "icone": "aether:ice_ring",
+   "x": 17,
+   "y": 4,
+   "apres": [
+    "ae_congelateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:ice_ring",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "un anneau (tag freezable_rings) au congélateur ; ice_pendant de même avec un pendentif"
+  },
+  {
+   "cle": "ae_petale",
+   "repere": "Le pétale d'aechor",
+   "icone": "aether:aechor_petal",
+   "x": 5,
+   "y": 2,
+   "apres": [
+    "ae_baie"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:aechor_petal",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "lâché par aether:aechor_plant ; sarbacane dorée + pétale = poison_dart_shooter"
+  },
+  {
+   "cle": "ae_incubateur",
+   "repere": "L'incubateur",
+   "icone": "aether:incubator",
+   "x": 7,
+   "y": 2,
+   "apres": [
+    "ae_petale"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:incubator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "holystone + torche d'ambrosium ; chaîne d'avancements obtain_egg, incubate_moa, black_moa"
+  },
+  {
+   "cle": "ae_moa",
+   "repere": "Faire éclore un moa",
+   "icone": "aether:blue_moa_egg",
+   "x": 9,
+   "y": 2,
+   "apres": [
+    "ae_incubateur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "œufs aether:blue_moa_egg, white_moa_egg, black_moa_egg ; les coffres du donjon d'argent en contiennent (bleu, blanc)"
+  },
+  {
+   "cle": "ae_monter",
+   "repere": "Monter un moa",
+   "icone": "aether:moa_spawn_egg",
+   "x": 11,
+   "y": 2,
+   "apres": [
+    "ae_moa"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "avancement black_moa : chevaucher un moa ; selle dans les coffres de récompense des donjons de bronze et d'argent"
+  },
+  {
+   "cle": "ae_nuage",
+   "repere": "Les aerclouds",
+   "icone": "aether:cold_aercloud",
+   "x": 3,
+   "y": 4,
+   "apres": [
+    "ae_baie"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:cold_aercloud",
+     4
+    ],
+    [
+     "item",
+     "aether:blue_aercloud",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "le zephyr lâche cold_aercloud, le swet bleu lâche blue_aercloud et swet_ball ; avancement blue_aercloud"
+  },
+  {
+   "cle": "ae_parachute",
+   "repere": "Le parachute",
+   "icone": "aether:cold_parachute",
+   "x": 5,
+   "y": 4,
+   "apres": [
+    "ae_nuage"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:cold_parachute",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "en cold_aercloud ; golden_parachute en golden_aercloud"
+  },
+  {
+   "cle": "ae_ambre",
+   "repere": "L'ambre dorée",
+   "icone": "aether:golden_amber",
+   "x": 7,
+   "y": 4,
+   "apres": [
+    "ae_parachute"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:golden_amber",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "bûche de chêne doré (golden_oak_log) récoltée avec un outil du tag aether:golden_amber_harvesters, ou écorcée"
+  },
+  {
+   "cle": "ae_sarbacane",
+   "repere": "La sarbacane dorée",
+   "icone": "aether:golden_dart_shooter",
+   "x": 9,
+   "y": 4,
+   "apres": [
+    "ae_ambre"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:golden_dart_shooter",
+     1
+    ],
+    [
+     "item",
+     "aether:golden_dart",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "sarbacane : planches de skyroot + ambre dorée ; fléchettes : ambre dorée, bâton de skyroot, plume"
+  },
+  {
+   "cle": "ae_bronze",
+   "repere": "Le donjon de bronze",
+   "icone": "aether:sentry_spawn_egg",
+   "x": 2.5,
+   "y": 7,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aether:sentry",
+     5
+    ]
+   ],
+   "xp": 80,
+   "taille": 1.5,
+   "note": "les sentries lâchent carved_stone et sentry_stone ; attention aux coffres mimics (aether:mimic)"
+  },
+  {
+   "cle": "ae_slider",
+   "repere": "Le Slider",
+   "icone": "aether:bronze_dungeon_key",
+   "x": 5,
+   "y": 7,
+   "apres": [
+    "ae_bronze"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aether:slider",
+     1
+    ]
+   ],
+   "xp": 300,
+   "taille": 2,
+   "note": "lâche bronze_dungeon_key ; avancement bronze_dungeon"
+  },
+  {
+   "cle": "ae_tresor_bronze",
+   "repere": "Le trésor de bronze",
+   "icone": "aether:hammer_of_kingbdogz",
+   "x": 7.5,
+   "y": 7,
+   "apres": [
+    "ae_slider"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "table bronze_dungeon_treasure : hammer_of_kingbdogz, valkyrie_lance, sentry_boots ; récompenses : phoenix_bow, flaming_sword, lightning_knife, cloud_staff, agility_cape, shield_of_repulsion, armure de Neptune"
+  },
+  {
+   "cle": "ae_valkyrie",
+   "repere": "Les valkyries",
+   "icone": "aether:victory_medal",
+   "x": 9.5,
+   "y": 7,
+   "apres": [
+    "ae_tresor_bronze"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aether:valkyrie",
+     10
+    ],
+    [
+     "item",
+     "aether:victory_medal",
+     10
+    ]
+   ],
+   "xp": 150,
+   "taille": 1.5,
+   "note": "donjon d'argent ; chaque valkyrie lâche aether:victory_medal"
+  },
+  {
+   "cle": "ae_reine",
+   "repere": "La Valkyrie Queen",
+   "icone": "aether:silver_dungeon_key",
+   "x": 12,
+   "y": 7,
+   "apres": [
+    "ae_valkyrie"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aether:valkyrie_queen",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 2,
+   "note": "lâche silver_dungeon_key ; avancement silver_dungeon"
+  },
+  {
+   "cle": "ae_tresor_argent",
+   "repere": "Le trésor d'argent",
+   "icone": "aether:valkyrie_lance",
+   "x": 14.5,
+   "y": 7,
+   "apres": [
+    "ae_reine"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "table silver_dungeon_treasure : holy_sword, lightning_sword, invisibility_cloak, regeneration_stone, équipement de valkyrie ; avancements valkyrie_loot, regen_stone"
+  },
+  {
+   "cle": "ae_soleil",
+   "repere": "Le Sun Spirit",
+   "icone": "aether:gold_dungeon_key",
+   "x": 17,
+   "y": 7,
+   "apres": [
+    "ae_tresor_argent"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aether:sun_spirit",
+     1
+    ]
+   ],
+   "xp": 500,
+   "taille": 2,
+   "note": "donjon d'or ; lâche gold_dungeon_key et sun_altar ; avancement gold_dungeon"
+  },
+  {
+   "cle": "ae_tresor_or",
+   "repere": "Le trésor d'or",
+   "icone": "aether:phoenix_chestplate",
+   "x": 19.5,
+   "y": 7,
+   "apres": [
+    "ae_soleil"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "table gold_dungeon_treasure : armure du phénix (5 pièces), life_shard ; récompenses : vampire_blade, pig_slayer, iron_bubble, armure de gravitite"
+  },
+  {
+   "cle": "ae_neptune",
+   "repere": "La maille de Neptune",
+   "icone": "aether_treasure_reforging:neptune_mesh",
+   "x": 7.5,
+   "y": 9.5,
+   "apres": [
+    "ae_tresor_bronze"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether_treasure_reforging:neptune_mesh",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Aether: Treasure Reforging : une pièce de Neptune fondue au four ; neptune_upgrade_smithing_template ajouté au coffre de récompense de bronze ; pièce de zanite + maille + gabarit = pièce de Neptune"
+  },
+  {
+   "cle": "ae_valkyrum",
+   "repere": "Le valkyrum",
+   "icone": "aether_treasure_reforging:valkyrum_ingot",
+   "x": 14.5,
+   "y": 9.5,
+   "apres": [
+    "ae_tresor_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether_treasure_reforging:valkyrum_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "un objet de valkyrie fondu au four ; valkyrie_upgrade_smithing_template ajouté au coffre de récompense d'argent ; pièce ou outil de gravitite + lingot + gabarit"
+  },
+  {
+   "cle": "ae_pyral",
+   "repere": "Le pyral",
+   "icone": "aether_treasure_reforging:pyral_ingot",
+   "x": 19.5,
+   "y": 9.5,
+   "apres": [
+    "ae_tresor_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether_treasure_reforging:pyral_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "une pièce du phénix fondue au four, ou pyral_shard (sun_altar fondu) + obsidienne ; phoenix_upgrade_smithing_template ajouté au coffre de récompense d'or"
+  },
+  {
+   "cle": "ae_skyjade",
+   "repere": "Le skyjade",
+   "icone": "deep_aether:skyjade",
+   "x": 3,
+   "y": 12,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:skyjade",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "Deep Aether : minerai deep_aether:skyjade_ore"
+  },
+  {
+   "cle": "ae_pioche_sj",
+   "repere": "La pioche en skyjade",
+   "icone": "deep_aether:skyjade_pickaxe",
+   "x": 5,
+   "y": 12,
+   "apres": [
+    "ae_skyjade"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:skyjade_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "skyjade + bâtons de skyroot"
+  },
+  {
+   "cle": "ae_armure_sj",
+   "repere": "L'armure de skyjade",
+   "icone": "deep_aether:skyjade_chestplate",
+   "x": 7,
+   "y": 12,
+   "apres": [
+    "ae_pioche_sj"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:skyjade_helmet",
+     1
+    ],
+    [
+     "item",
+     "deep_aether:skyjade_chestplate",
+     1
+    ],
+    [
+     "item",
+     "deep_aether:skyjade_leggings",
+     1
+    ],
+    [
+     "item",
+     "deep_aether:skyjade_boots",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "ae_combineur",
+   "repere": "Le combineur",
+   "icone": "deep_aether:combiner",
+   "x": 5,
+   "y": 14,
+   "apres": [
+    "ae_skyjade"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:combiner",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "skyjade, holystone, planches de skyroot, éclat d'ambrosium ; recettes de type deep_aether:combining (antidote, fourrage à moa)"
+  },
+  {
+   "cle": "ae_fourrage",
+   "repere": "Le fourrage à moa",
+   "icone": "deep_aether:moa_fodder",
+   "x": 7,
+   "y": 14,
+   "apres": [
+    "ae_combineur"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:moa_fodder",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "combineur : ambre dorée + frozen_goldenleaf_berries + baie bleue (saut), icestone (résistance au feu) ou quail_egg (sauts en plus)"
+  },
+  {
+   "cle": "ae_laiton",
+   "repere": "L'œil de la tempête",
+   "icone": "deep_aether:brass_dungeon_key",
+   "x": 9.5,
+   "y": 12,
+   "apres": [
+    "ae_armure_sj"
+   ],
+   "taches": [
+    [
+     "kill",
+     "deep_aether:eots_controller",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 2,
+   "note": "donjon de laiton (structure deep_aether:brass_dungeon) ; lâche brass_dungeon_key ; coffres : cloud_cape, aercloud_necklace, blade_of_luck, armure stormforged ; avancement brass_dungeon"
+  },
+  {
+   "cle": "ae_chromatique",
+   "repere": "L'aercloud chromatique",
+   "icone": "deep_aether:chromatic_aercloud",
+   "x": 9.5,
+   "y": 14.5,
+   "apres": [
+    "ae_combineur"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:chromatic_aercloud",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ae_stratus",
+   "repere": "Le stratus",
+   "icone": "deep_aether:stratus_ingot",
+   "x": 11.5,
+   "y": 14.5,
+   "apres": [
+    "ae_chromatique",
+    "ae_gravitite"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:stratus_ingot",
+     1
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "sans forme : gravitite enchantée, gemme de zanite, éclat d'ambrosium, skyjade, aercloud chromatique"
+  },
+  {
+   "cle": "ae_armure_stratus",
+   "repere": "L'armure de stratus",
+   "icone": "deep_aether:stratus_chestplate",
+   "x": 13.5,
+   "y": 14.5,
+   "apres": [
+    "ae_stratus",
+    "ae_soleil"
+   ],
+   "taches": [
+    [
+     "item",
+     "deep_aether:stratus_chestplate",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "table de forgeron : pièce de gravitite + lingot de stratus + stratus_smithing_template (loot modifier gold_loot_stratus_upgrade : donjon d'or) ; avancement stratus_armor"
+  },
+  {
+   "cle": "ae_citadelle",
+   "repere": "La citadelle olympienne",
+   "icone": "aether:angelic_stone",
+   "x": 3,
+   "y": -4.5,
+   "apres": [
+    "ae_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "structures ajoutées par Aether Villages, Deep Aether et Explore Ruins : olympic_citadel, altar_camp, holy_shrine, moa_nest, sky_lake, valkyrie_library, valkyrie_ship, small_hellfire_dungeon"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_aether",
+   "x": -3,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,885 @@
+# Textes du chapitre « tfmg » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:tfmg]
+titre: Acier et pétrole
+sous-titre:
+
+
+[tf_argile]
+# tâche : obtenir tfmg:fireclay_ball x16
+# note : Prérequis hors chapitre : Create (presse, bassin, mixeur, bec verseur, tuyaux et pompes, puis brûleur à blaze, roues de broyage, déployeur, fabricateurs mécaniques). Le bloc d'argile réfractaire se trouve dans des veines stratifiées souterraines de l'Overworld (Y -30 à 70), avec lignite, bauxite et galène ; cassé, il donne des boules. AUCUNE étape de l'acier ne demande de laiton, mais la fonte exige un bassin chauffé (brûleur à blaze) : tout ce qui suit la fonte est donc au palier 2. Avant : seulement ressources, briques et minerais.
+titre: L'argile réfractaire
+sous-titre:
+
+
+[tf_brique]
+# tâche : obtenir tfmg:fireproof_brick x16
+# après : tf_argile
+# note : Cuisson au four d'une boule d'argile réfractaire.
+titre: La brique réfractaire
+sous-titre:
+
+
+[tf_briques]
+# tâche : obtenir tfmg:fireproof_bricks x16
+# après : tf_brique
+# note : Établi : 4 briques en carré = 1 bloc. Matériau du haut fourneau, de sa sortie, de ses trappes et du poêle à vent chaud : en prévoir plusieurs piles.
+titre: Les briques réfractaires
+sous-titre:
+
+
+[tf_lignite]
+# tâche : obtenir tfmg:lignite x8
+# après : tf_argile
+# facultative
+# note : Bloc des mêmes veines stratifiées. Aux roues de broyage (palier 2) : 75 % + 20 % de chance de charbon.
+titre: Le lignite
+sous-titre:
+
+
+[tf_fil_cuivre]
+# tâche : obtenir tfmg:copper_wire x8
+# après : tf_argile
+# note : Tailleur de pierre : 1 lingot de cuivre = 2 fils. Sert plus tard aux bobines, câbles et composants.
+titre: Le fil de cuivre
+sous-titre:
+
+
+[tf_plomb]
+# tâche : obtenir tfmg:lead_ingot x8
+# après : tf_argile
+# note : Minerai de plomb dans tout l'Overworld, Y -15 à 80 ; plomb brut à cuire. La galène (veines stratifiées) broyée donne aussi du plomb concassé.
+titre: Le plomb
+sous-titre:
+
+
+[tf_tole_plomb]
+# tâche : obtenir tfmg:lead_sheet x4
+# après : tf_plomb
+# note : Presse mécanique sur un lingot de plomb. Entre dans le mécanisme en acier, les porte-électrodes, l'accumulateur.
+titre: La tôle de plomb
+sous-titre:
+
+
+[tf_nickel]
+# tâche : obtenir tfmg:nickel_ingot x8
+# après : tf_argile
+# note : Minerai de nickel dans l'Overworld, Y -63 à 20 ; nickel brut à cuire.
+titre: Le nickel
+sous-titre:
+
+
+[tf_tole_nickel]
+# tâche : obtenir tfmg:nickel_sheet x4
+# après : tf_nickel
+# note : Presse mécanique sur un lingot de nickel. Entre dans le mécanisme en acier, la cuve chimique, le transformateur.
+titre: La tôle de nickel
+sous-titre:
+
+
+[tf_lithium]
+# tâche : obtenir tfmg:lithium_ingot x4
+# après : tf_nickel
+# facultative
+# note : Minerai de lithium profond, Y -63 à -5, petits filons ; lithium brut à cuire. Sert aux torches et charges de lithium et à une variante de l'accumulateur.
+titre: Le lithium
+sous-titre:
+
+
+[tf_fonte]
+# tâche : obtenir tfmg:cast_iron_ingot x16
+# après : tf_briques, p_palier2
+# note : Compactage (presse sur bassin) CHAUFFÉ par un brûleur à blaze : 1 lingot de fer + 1 charbon = 1 lingot de fonte. C'est le brûleur qui impose le palier 2.
+titre: La fonte
+sous-titre:
+
+
+[tf_tole_fonte]
+# tâche : obtenir tfmg:cast_iron_sheet x8
+# après : tf_fonte
+# note : Presse mécanique sur un lingot de fonte.
+titre: La tôle de fonte
+sous-titre:
+
+
+[tf_tuyau_fonte]
+# tâche : obtenir tfmg:cast_iron_pipe x8
+# après : tf_tole_fonte
+# note : Établi : tôle, lingot, tôle de fonte = 4 tuyaux. Fonctionnent comme les tuyaux de Create ; pompe = tuyau + roue dentée. Le tournevis verrouille un tuyau pour qu'il ne se raccorde pas au voisin.
+titre: Les tuyaux de fonte
+sous-titre:
+
+
+[tf_reservoir_fonte]
+# tâche : obtenir tfmg:cast_iron_fluid_tank x2
+# après : tf_tuyau_fonte
+# note : Établi : tôle de fonte, tonneau, tôle de fonte. Ingrédient du poêle à vent chaud et de la trappe de haut fourneau.
+titre: Le réservoir de fonte
+sous-titre:
+
+
+[tf_four_coke]
+# tâche : obtenir tfmg:coke_oven x9
+# après : tf_fonte
+# note : Établi : 4 lingots de fonte autour d'un bloc de fer industriel (tailleur de pierre : 1 lingot de fer = 2 blocs) = 2 blocs de four. Verrouillé au palier 2. Multibloc : le ponder en montre 27 blocs pour 3 goulottes ; la taille minimale exacte n'a pas été vérifiée. Très lent : on en aligne plusieurs. Le charbon entre par n'importe quel côté.
+titre: Le four à coke
+sous-titre:
+
+
+[tf_coke]
+# tâche : obtenir tfmg:coal_coke x8
+# après : tf_four_coke
+# note : 1 charbon = 1 coke + 1 mB de créosote + 30 mB de dioxyde de carbone. Le coke tombe du four ; le CO2 sort par le haut. Des bûches donnent du charbon de bois et 2 mB de créosote.
+titre: Le coke
+sous-titre:
+
+
+[tf_creosote]
+# tâche : obtenir tfmg:creosote_bucket x1
+# après : tf_four_coke
+# note : Sous-produit du four à coke, à extraire par tuyau. Combustible du poêle à vent chaud (avec le gaz de haut fourneau).
+titre: La créosote
+sous-titre:
+
+
+[tf_planches]
+# tâche : obtenir tfmg:hardened_planks x8
+# après : tf_creosote
+# note : Bec verseur : planches + 250 mB de créosote. Base du carter en acier et, au tailleur de pierre, des bobines vides.
+titre: Les planches durcies
+sous-titre:
+
+
+[tf_poudre_coke]
+# tâche : obtenir tfmg:coal_coke_dust x8
+# après : tf_coke
+# note : Roues de broyage sur du coke. C'est le seul combustible du haut fourneau (tag tfmg:blast_furnace_fuel).
+titre: La poudre de coke
+sous-titre:
+
+
+[tf_fondant]
+# tâche : obtenir tfmg:limesand x8
+# après : tf_poudre_coke
+# note : Roues de broyage sur du calcaire de Create (create:limestone) = sable calcaire. Seul fondant accepté par le haut fourneau (tag tfmg:flux).
+titre: Le fondant
+sous-titre:
+
+
+[tf_ciment]
+# tâche : obtenir tfmg:cement x4
+# après : tf_fondant
+# note : Mixeur : boule d'argile + sable calcaire = 4 ciments.
+titre: Le ciment
+sous-titre:
+
+
+[tf_melange_beton]
+# tâche : obtenir tfmg:concrete_mixture x16
+# après : tf_ciment
+# note : Mixeur : sable + ciment + gravier = 16 (32 en remplaçant le sable par du laitier).
+titre: Le mélange à béton
+sous-titre:
+
+
+[tf_beton]
+# tâche : obtenir tfmg:liquid_concrete_bucket x1
+# après : tf_melange_beton
+# note : Mixeur : mélange à béton + 250 mB d'eau = 1000 mB de béton liquide. 144 mB dans un bassin de coulée = 1 parpaing. La façon dont le béton liquide durcit en blocs (et le rôle du tuyau à béton et des armatures) n'a pas été vérifiée dans les fichiers.
+titre: Le béton liquide
+sous-titre:
+
+
+[tf_poele]
+# tâche : obtenir tfmg:blast_stove x4
+# après : tf_creosote
+# note : Établi : 2 tuyaux de fonte, 2 réservoirs de fonte, 2 blocs de briques réfractaires = 2 poêles. Verrouillé au palier 2. Multibloc : 3 blocs empilés au minimum (ou 3x2). On y pompe de l'air et un combustible (créosote ou gaz de haut fourneau) ; il rend de l'air chaud et du CO2.
+titre: Le poêle à vent chaud
+sous-titre:
+
+
+[tf_prise_air]
+# tâche : obtenir tfmg:air_intake x1
+# après : tf_poele
+# note : Établi : arbre, hélice, tuyau de fonte, 2 roues dentées, bloc de fer industriel, barreaux d'andésite = 3. Fournit l'air à pomper vers le poêle (et plus tard vers les moteurs).
+titre: La prise d'air
+sous-titre:
+
+
+[tf_sortie]
+# tâche : obtenir tfmg:blast_furnace_output x1
+# après : tf_coke
+# note : Établi : 4 blocs de briques réfractaires, 4 tuyaux de fonte, 1 bloc de fonte au centre. Verrouillée au palier 2. C'est la pièce maîtresse, à la base du fourneau.
+titre: La sortie du haut fourneau
+sous-titre:
+
+
+[tf_trappe]
+# tâche : obtenir tfmg:blast_furnace_hatch x2
+# après : tf_sortie
+# note : Établi : 4 blocs de briques réfractaires, 2 tôles de fonte, 2 tuyaux de fonte, 1 réservoir de fonte. Une trappe dans la paroi reçoit l'air chaud ; une autre sur l'ouverture du sommet récupère le gaz de haut fourneau.
+titre: Les trappes du haut fourneau
+sous-titre:
+
+
+[tf_renfort]
+# tâche : obtenir tfmg:fireproof_brick_reinforcement x6
+# après : tf_trappe
+# note : Établi : 6 blocs de briques réfractaires = 6 renforts. Le fourneau ne marche pas sans renforts. Les renforts de haut fourneau en acier (plus tard) l'accélèrent.
+titre: Les renforts
+sous-titre:
+
+
+[tf_haut_fourneau]
+# tâche : case à cocher
+# après : tf_sortie, tf_trappe, tf_renfort, tf_prise_air, tf_fondant
+# note : Cylindre de briques réfractaires autour de la sortie, une trappe dans la paroi pour l'air chaud, renforts autour, tout se charge par le trou du sommet. Charge : fer brut ou fer concassé + sable calcaire, avec de la poudre de coke comme combustible et de l'air chaud. Les lunettes d'ingénieur affichent hauteur, combustible et temps restant.
+titre: Le haut fourneau
+sous-titre:
+
+
+[tf_bassin_coulee]
+# tâche : obtenir tfmg:casting_basin x1
+# après : tf_haut_fourneau
+# note : Établi : 3 briques réfractaires (l'objet, pas le bloc), 5 lingots de fonte, 1 tuyau de fonte. Reçoit l'acier en fusion par tuyau et moule des lingots ; sa réserve interne est petite, il faut le vider.
+titre: Le bassin de coulée
+sous-titre:
+
+
+[tf_acier]
+# tâche : obtenir tfmg:steel_ingot x8
+# après : tf_haut_fourneau, tf_bassin_coulee
+# note : 1 fer concassé + 1 fondant = 144 mB d'acier en fusion + 144 mB de laitier + gaz (le fer brut donne le double) ; 144 mB d'acier dans le bassin de coulée = 1 lingot. ATTENTION : Big Cannons a une recette au mixeur chauffé (2 fers + 1 charbon = 2 aciers) sous le même tag ; avec Almost Unified elle donne probablement l'acier de TFMG et contourne le fourneau. À vérifier en jeu.
+titre: L'acier
+sous-titre:
+
+
+[tf_laitier]
+# tâche : obtenir tfmg:slag_block x4
+# après : tf_haut_fourneau
+# facultative
+# note : 20 mB de laitier en fusion dans un bassin de coulée = 1 bloc. Broyé, il remplace le sable dans le béton et l'asphalte (rendement doublé) ; taillé, il donne des briques de laitier.
+titre: Le laitier
+sous-titre:
+
+
+[tf_outils]
+# tâche : obtenir tfmg:steel_pickaxe x1
+# tâche : obtenir tfmg:steel_sword x1
+# après : tf_engrenage
+# facultative
+# note : Recettes d'outils habituelles avec des lingots d'acier : pioche, hache, pelle, houe, épée. Il existe aussi des outils en plomb et en aluminium.
+titre: Les outils en acier
+sous-titre:
+
+
+[tf_moteur_simple]
+# tâche : obtenir tfmg:simple_large_engine x1
+# après : tf_acier
+# note : Fabrication mécanique : 5 lingots de fonte, 5 plaques lourdes, 1 mécanisme de précision. Premier moteur à combustion : il brûle diesel, kérosène, naphta ou gaz de haut fourneau, avec de l'air en entrée et un échappement pour le CO2 ; l'arbre se fixe comme sur un moteur à vapeur.
+titre: Le gros moteur simple
+sous-titre:
+
+
+[tf_echappement]
+# tâche : obtenir tfmg:exhaust x1
+# après : tf_moteur_simple
+# note : Établi : 4 barreaux de fer, 3 tuyaux de fonte, 2 lingots de fonte. Évacue le dioxyde de carbone des moteurs.
+titre: L'échappement
+sous-titre:
+
+
+[tf_plaque]
+# tâche : obtenir tfmg:heavy_plate x4
+# après : tf_acier
+# note : Assemblage séquencé : 1 lingot d'acier, 3 passages à la presse. C'est la « plaque d'acier » de toutes les recettes (tag c:plates/steel).
+titre: La plaque lourde
+sous-titre:
+
+
+[tf_engrenage]
+# tâche : obtenir tfmg:steel_cogwheel x4
+# tâche : obtenir tfmg:large_steel_cogwheel x2
+# après : tf_acier
+# note : Établi : lingot d'acier + arbre = 4 roues ; 2 lingots + arbre = 2 grandes roues.
+titre: Les roues dentées en acier
+sous-titre:
+
+
+[tf_decoupe]
+# tâche : obtenir tfmg:rebar x4
+# tâche : obtenir tfmg:screw x4
+# tâche : obtenir tfmg:industrial_pipe x8
+# après : tf_acier
+# note : Tailleur de pierre, 1 lingot d'acier = 4 fers à béton, ou 4 vis, ou 8 tuyaux industriels, ou 4 barreaux, ou 2 échafaudages.
+titre: Fers à béton, vis et gros tuyaux
+sous-titre:
+
+
+[tf_tournevis]
+# tâche : obtenir tfmg:screwdriver x1
+# après : tf_decoupe
+# note : Établi, en diagonale : fer à béton + lingot de laiton (ou d'aluminium). Verrouille les tuyaux et sert de dernière étape à plusieurs assemblages séquencés.
+titre: Le tournevis
+sous-titre:
+
+
+[tf_tuyau_acier]
+# tâche : obtenir tfmg:steel_pipe x8
+# tâche : obtenir tfmg:steel_fluid_tank x4
+# après : tf_plaque
+# note : Tuyaux : plaque lourde, lingot d'acier, plaque lourde = 4. Réservoirs : plaque lourde, tonneau, plaque lourde = 2. Les réservoirs d'acier forment la tour de distillation.
+titre: Tuyaux et réservoirs d'acier
+sous-titre:
+
+
+[tf_bombe]
+# tâche : obtenir tfmg:pipe_bomb x2
+# après : tf_tuyau_acier
+# facultative
+# note : Établi : tuyau d'acier + TNT = 2.
+titre: La bombe artisanale
+sous-titre:
+
+
+[tf_carter]
+# tâche : obtenir tfmg:steel_casing x2
+# après : tf_plaque
+# note : Clic droit avec un lingot d'acier sur des planches durcies (créosote).
+titre: Le carter en acier
+sous-titre:
+
+
+[tf_carter_lourd]
+# tâche : obtenir tfmg:heavy_machinery_casing x4
+# après : tf_carter
+# note : Clic droit avec une plaque lourde sur un carter en acier. Base de presque toutes les machines qui suivent. Avec une tôle d'aluminium à la place : carter industriel en aluminium.
+titre: Le carter de machinerie lourde
+sous-titre:
+
+
+[tf_mecanisme]
+# tâche : obtenir tfmg:steel_mechanism x2
+# après : tf_tournevis, tf_carter_lourd
+# note : Assemblage séquencé sur une plaque lourde, 2 tours, au déployeur : roue dentée en acier, tôle de nickel, grande roue dentée en acier, tôle de plomb, vis, tournevis. Peut rater (rend alors une boussole ou un lingot).
+titre: Le mécanisme en acier
+sous-titre:
+
+
+[tf_canon_patate]
+# tâche : obtenir tfmg:quad_potato_cannon x1
+# après : tf_mecanisme
+# facultative
+# note : Fabrication mécanique : 4 tuyaux d'acier, 2 mécanismes en acier, 2 lingots de fonte, 1 lingot d'acier. Tire 4 projectiles à la fois ; se recharge en air avec un réservoir dorsal.
+titre: Le quadruple canon à patates
+sous-titre:
+
+
+[tf_scanner]
+# tâche : obtenir tfmg:surface_scanner x1
+# après : tf_carter_lourd, tf_mecanisme
+# note : Établi : 6 tubes électroniques, 2 mécanismes en acier, 1 carter de machinerie lourde. Sa grille 5x5 montre les tronçons voisins ; ceux qui contiennent un gisement s'allument. Les gisements sont des blocs posés au niveau de la bedrock (Y -64).
+titre: Le scanner de surface
+sous-titre:
+
+
+[tf_pompe_base]
+# tâche : obtenir tfmg:pumpjack_base x1
+# après : tf_scanner
+# note : Établi : 2 ficelles, réservoir d'acier, 2 mécanismes en acier, carter lourd, 2 tuyaux d'acier, tuyau industriel. D'abord relier le gisement à la surface par une colonne de tuyaux industriels, puis poser la base dessus.
+titre: La base du chevalet
+sous-titre:
+
+
+[tf_pompe_marteau]
+# tâche : obtenir tfmg:pumpjack_hammer x1
+# tâche : obtenir tfmg:pumpjack_hammer_part x5
+# tâche : obtenir tfmg:pumpjack_hammer_connector x1
+# tâche : obtenir tfmg:pumpjack_hammer_head x1
+# après : tf_pompe_base
+# note : Support : 2 fers à béton, 3 lingots d'acier, 2 treillis d'acier. Segments : tailleur de pierre, bloc d'acier = 2. Raccord : segment + 2 fers à béton. Tête : plaque lourde + bloc d'acier. Support derrière la base, raccord et tête au-dessus de la manivelle et de la base, segments entre eux, le tout collé à la colle forte. Il existe une version large des mêmes pièces.
+titre: Le balancier
+sous-titre:
+
+
+[tf_pompe_manivelle]
+# tâche : obtenir tfmg:pumpjack_crank x1
+# tâche : obtenir tfmg:machine_input x1
+# après : tf_pompe_base
+# note : Manivelle : 2 ficelles, 2 plaques lourdes, mécanisme en acier, 2 fers à béton, carter lourd. Entrée de machine : arbre, carter lourd, mécanisme en acier ; c'est par elle qu'arrive la rotation, manivelle posée au-dessus.
+titre: La manivelle et l'entrée de force
+sous-titre:
+
+
+[tf_petrole]
+# tâche : obtenir tfmg:crude_oil_bucket x1
+# après : tf_pompe_base, tf_pompe_marteau, tf_pompe_manivelle
+# note : Le chevalet assemblé et entraîné remonte le brut dans la base, d'où on le pompe.
+titre: Le pétrole brut
+sous-titre:
+
+
+[tf_distill_ctrl]
+# tâche : obtenir tfmg:steel_distillation_controller x1
+# après : tf_petrole
+# note : Établi : 2 tôles de plomb, tuyau industriel, 2 tubes électroniques, boussole, 2 mécanismes en acier, carter lourd. La tour est une colonne de réservoirs d'acier ; le contrôleur se pose contre sa base et reçoit le brut.
+titre: Le contrôleur de distillation
+sous-titre:
+
+
+[tf_distill_sortie]
+# tâche : obtenir tfmg:steel_distillation_output x3
+# après : tf_distill_ctrl
+# note : Établi : 4 tuyaux d'acier, 4 réservoirs d'acier, 1 carter lourd. Jusqu'à 6 sorties empilées, séparées par des tuyaux industriels : une par produit. Chaque sortie peut arrêter la tour ou jeter l'excédent quand son réservoir est plein.
+titre: Les sorties de distillation
+sous-titre:
+
+
+[tf_foyer]
+# tâche : obtenir tfmg:firebox x1
+# après : tf_distill_ctrl
+# note : Établi : 4 blocs de briques réfractaires, réservoir d'acier, 4 tuyaux de laiton. Chauffe la machine posée dessus comme un brûleur à blaze, en brûlant GPL, butane, propane, diesel, naphta ou kérosène. La tour se chauffe par-dessous (le ponder utilise des brûleurs à blaze).
+titre: Le foyer
+sous-titre:
+
+
+[tf_distillation]
+# tâche : obtenir tfmg:heavy_oil_bucket x1
+# tâche : obtenir tfmg:diesel_bucket x1
+# tâche : obtenir tfmg:gasoline_bucket x1
+# tâche : obtenir tfmg:kerosene_bucket x1
+# après : tf_distill_ctrl, tf_distill_sortie
+# note : 340 mB de brut = 120 fioul lourd, 60 diesel, 30 kérosène, 10 naphta, 60 essence, 60 GPL. Avec moins de sorties la recette change (2 sorties : fioul lourd, diesel et un peu d'essence). Le cadran de la tour indique sa puissance de chauffe.
+titre: La distillation
+sous-titre:
+
+
+[tf_lubrifiant]
+# tâche : obtenir tfmg:lubrication_oil_bucket x1
+# après : tf_distillation
+# note : Redistiller le fioul lourd : 200 mB = 100 fioul lourd, 25 à 50 d'huile, 50 diesel, selon le nombre de sorties.
+titre: L'huile de lubrification
+sous-titre:
+
+
+[tf_burette]
+# tâche : obtenir tfmg:oil_can x1
+# après : tf_lubrifiant
+# note : Établi : 2 pépites d'acier + 5 plaques de laiton. Se remplit d'huile de lubrification et graisse les moteurs.
+titre: La burette d'huile
+sous-titre:
+
+
+[tf_torchere]
+# tâche : obtenir tfmg:flarestack x1
+# après : tf_distillation
+# facultative
+# note : Établi : 2 briquets à silex, 2 barreaux de fer, 3 tuyaux de fonte, 2 lingots d'acier. Détruit ce qu'on y pompe : sert à brûler les produits en trop.
+titre: La torchère
+sous-titre:
+
+
+[tf_bitume]
+# tâche : obtenir tfmg:bitumen x4
+# après : tf_distillation
+# note : Compactage chauffé de 1000 mB de fioul lourd.
+titre: Le bitume
+sous-titre:
+
+
+[tf_asphalte]
+# tâche : obtenir tfmg:asphalt_mixture x16
+# après : tf_bitume
+# facultative
+# note : Mixeur : sable + bitume + gravier = 16 mélanges (32 avec du laitier). Mélange + 250 mB d'eau = asphalte liquide. Le durcissement en blocs n'a pas été vérifié dans les fichiers.
+titre: L'asphalte
+sous-titre:
+
+
+[tf_cuve]
+# tâche : obtenir tfmg:steel_chemical_vat x2
+# après : tf_mecanisme
+# note : Établi : 6 plaques lourdes, 2 tôles de nickel, 1 réservoir d'acier = 2 cuves. Machine à accessoires : mélangeur, centrifugeuse, électrodes. Certaines recettes demandent de la chauffer par-dessous.
+titre: La cuve chimique
+sous-titre:
+
+
+[tf_melangeur]
+# tâche : obtenir tfmg:industrial_mixer x1
+# tâche : obtenir tfmg:mixer_blade x1
+# après : tf_cuve
+# note : Mélangeur : 4 vis, arbre, 2 mécanismes en acier, carter lourd, grande roue dentée en acier. Pale : 2 arbres, 2 plaques lourdes, hélice. Posé sur la cuve, pale insérée : la cuve devient un mixeur. Avec une centrifugeuse (lingots et barreaux d'aluminium) à la place de la pale : séparation de l'air en néon.
+titre: Le mélangeur industriel
+sous-titre:
+
+
+[tf_electrodes]
+# tâche : obtenir tfmg:electrode_holder x2
+# tâche : obtenir tfmg:copper_electrode x2
+# après : tf_cuve
+# note : Porte-électrode : 4 lingots d'acier, 2 tôles de plomb, 2 fils de cuivre, carter lourd. Électrodes au tailleur de pierre : bloc de cuivre, bloc de zinc, ou bloc de coke (graphite). Deux porte-électrodes sur la cuve = électrolyseur. Le ponder les montre reliés à des câbles : ils demandent très probablement du courant (NON vérifié). Le générateur ne contient pas d'aluminium et peut se construire avant ; c'est pourquoi la branche électricité ne dépend que de la cuve.
+titre: Les électrodes
+sous-titre:
+
+
+[tf_bauxite]
+# tâche : obtenir tfmg:bauxite_powder x8
+# après : tf_electrodes
+# note : La bauxite est une roche des veines stratifiées de l'Overworld. Roues de broyage : 75 % de chance de 2 poudres + 20 % d'une de plus.
+titre: La bauxite
+sous-titre:
+
+
+[tf_aluminium]
+# tâche : obtenir tfmg:aluminum_ingot x8
+# après : tf_bauxite
+# note : Cuve chauffée avec 2 électrodes : 4 poudres de bauxite = 1 lingot (+ des pépites par chance) et 500 mB de CO2.
+titre: L'aluminium
+sous-titre:
+
+
+[tf_thermite]
+# tâche : obtenir tfmg:thermite_grenade x2
+# après : tf_aluminium
+# facultative
+# note : Mixeur : 2 crimsites + 2 lingots d'aluminium = poudre de thermite. Établi : 4 poudres autour d'un lingot d'aluminium. Variantes en l'entourant de cuivre ou de zinc.
+titre: La grenade à thermite
+sous-titre:
+
+
+[tf_tole_alu]
+# tâche : obtenir tfmg:aluminum_sheet x8
+# tâche : obtenir tfmg:industrial_aluminum_casing x1
+# après : tf_aluminium
+# note : Presse mécanique. Tôle sur un carter en acier = carter industriel en aluminium. Au tailleur de pierre, le lingot donne fils, barreaux, sol d'usine, blocs de signalisation.
+titre: La tôle d'aluminium
+sous-titre:
+
+
+[tf_soufre]
+# tâche : obtenir tfmg:sulfur_dust x4
+# après : tf_melangeur
+# note : Le bloc de soufre n'existe que dans les veines stratifiées du Nether (Y 40 à 90). Roues de broyage : 20 % + 10 % de chance de poudre par bloc.
+titre: Le soufre
+sous-titre:
+
+
+[tf_acide]
+# tâche : obtenir tfmg:sulfuric_acid_bucket x1
+# après : tf_soufre
+# note : Cuve + mélangeur : 3 poudres de soufre + 1 poudre de nitrate + 1000 mB d'eau = 500 mB. Le nitrate vient du broyage de terre (5 % de chance). Sert à graver les circuits, à l'accumulateur, au sulfate de cuivre. Soufre + nitrate + charbon de bois donnent aussi de la poudre à canon.
+titre: L'acide sulfurique
+sous-titre:
+
+
+[tf_caoutchouc]
+# tâche : obtenir tfmg:rubber_sheet x4
+# après : tf_acide, tf_distillation
+# note : Cuve chauffée + mélangeur : 1 poudre de soufre + 250 mB de fioul lourd = 1 feuille. Presse : cuir synthétique ; tailleur de pierre : 4 ficelles synthétiques. Entre dans les gaines de câble.
+titre: Le caoutchouc
+sous-titre:
+
+
+[tf_ethylene]
+# tâche : obtenir tfmg:ethylene_bucket x1
+# après : tf_caoutchouc
+# note : Cuve chauffée + mélangeur : 500 mB de naphta = 250 éthylène + 250 propylène (gaz, se mettent en seau au bec verseur). Éthylène + eau au mixeur = liquide de refroidissement.
+titre: Le craquage du naphta
+sous-titre:
+
+
+[tf_plastique]
+# tâche : obtenir tfmg:plastic_sheet x8
+# après : tf_ethylene
+# note : Cuve chauffée + mélangeur : 500 mB d'éthylène ou de propylène = 500 mB de plastique fondu ; 200 mB dans un bassin de coulée = 1 feuille. 3 feuilles = 4 tuyaux de plastique.
+titre: Le plastique
+sous-titre:
+
+
+[tf_cylindre]
+# tâche : obtenir tfmg:diesel_engine_cylinder x4
+# tâche : obtenir tfmg:simple_engine_cylinder x4
+# après : tf_tole_alu
+# note : Cylindre diesel : 4 tôles d'aluminium. Cylindre simple : 4 plaques de fer + briquet à silex. Chaque bloc moteur indique les pièces à y insérer.
+titre: Les cylindres
+sous-titre:
+
+
+[tf_bougie]
+# tâche : obtenir tfmg:spark_plug x4
+# tâche : obtenir tfmg:engine_cylinder x4
+# tâche : obtenir tfmg:crankshaft x1
+# après : tf_cylindre
+# note : Bougie (fabrication mécanique) : silex au-dessus d'un lingot d'aluminium. Cylindre à essence : cylindre diesel + bougie. Vilebrequin : 3 fers à béton + 2 tôles d'aluminium.
+titre: Bougies et vilebrequin
+sous-titre:
+
+
+[tf_moteur]
+# tâche : obtenir tfmg:regular_engine x4
+# après : tf_cylindre
+# note : Établi : 2 lingots d'acier, 3 plaques lourdes, 1 carter lourd = 2 blocs. Aligner jusqu'à 5 blocs, insérer cylindres et arbre, raccorder carburant et échappement, démarrer par un signal de redstone. Configurations I, V, W, U, boxer. Des tuyaux industriels en amélioration lui font puiser dans les réservoirs voisins.
+titre: Le moteur à pistons
+sous-titre:
+
+
+[tf_moteur_gros]
+# tâche : obtenir tfmg:large_engine x1
+# après : tf_moteur
+# note : Fabrication mécanique : 2 lingots d'acier, 1 lingot et 2 tôles d'aluminium, 4 mécanismes en acier, carter lourd, réservoir d'acier, 3 plaques lourdes. Même fonctionnement que le gros moteur simple, en plus efficace.
+titre: Le gros moteur
+sous-titre:
+
+
+[tf_moteurs_speciaux]
+# tâche : obtenir tfmg:radial_engine x1
+# tâche : obtenir tfmg:turbine_engine x2
+# tâche : obtenir tfmg:turbine_blade x2
+# après : tf_moteur
+# facultative
+# note : Étoile : 4 pépites et 3 lingots d'acier, carter lourd, arbre. Turbine : 6 plaques lourdes, 2 tuyaux d'aluminium, carter lourd = 2 blocs ; elle reçoit des aubes (8 plaques de fer autour d'un arbre) à la place des cylindres.
+titre: Moteurs en étoile et à turbine
+sous-titre:
+
+
+[tf_turbo]
+# tâche : obtenir tfmg:turbo x1
+# après : tf_moteurs_speciaux
+# facultative
+# note : Établi : 7 tuyaux d'aluminium, barreaux d'acier, hélice. Amélioration à poser sur un bloc moteur. Un turbo doré existe sans recette.
+titre: Le turbo
+sous-titre:
+
+
+[tf_boite]
+# tâche : obtenir tfmg:engine_gearbox x1
+# tâche : obtenir tfmg:transmission x1
+# après : tf_moteur_gros
+# note : Boîte : 4 vis, 3 arbres, mécanisme et carter en acier. Transmission : 3 tôles d'aluminium, 2 roues dentées en aluminium, feuille de plastique, 3 mécanismes en acier ; elle donne 6 rapports, point mort et marche arrière.
+titre: Boîte de vitesses et transmission
+sous-titre:
+
+
+[tf_bobine]
+# tâche : obtenir tfmg:copper_spool x2
+# après : tf_cuve
+# note : Bobine vide : tailleur de pierre sur des planches durcies. Établi : 8 fils de cuivre autour d'une bobine vide. Clic droit avec la bobine sur deux isolateurs pour tirer un câble.
+titre: La bobine de cuivre
+sous-titre:
+
+
+[tf_isolateur]
+# tâche : obtenir tfmg:cable_connector x4
+# tâche : obtenir tfmg:electric_post x4
+# après : tf_bobine
+# note : Isolateur brut : tailleur de pierre sur un bloc d'argile, puis cuisson. Connecteur : 3 pépites d'acier, isolateur, lingot de cuivre. Poteau électrique : 2 pépites d'acier, 2 fils de cuivre, lingot d'acier = 4. Gaine de câble : pépites d'acier, fils, caoutchouc = 8. La clé d'électricien change le groupe d'un composant.
+titre: Câbles et isolateurs
+sous-titre:
+
+
+[tf_silicium]
+# tâche : obtenir tfmg:silicon_ingot x4
+# après : tf_bobine
+# note : Haut fourneau : 1 quartz = 40 mB de silicium liquide ; 144 mB dans un bassin de coulée = 1 lingot.
+titre: Le silicium
+sous-titre:
+
+
+[tf_alliage]
+# tâche : obtenir tfmg:magnetic_alloy_ingot x4
+# après : tf_silicium
+# note : Mixeur chauffé : 2 nickels + 1 silicium + 2 aciers = 2 lingots. Presse : tôle magnétique.
+titre: L'alliage magnétique
+sous-titre:
+
+
+[tf_enrouleuse]
+# tâche : obtenir tfmg:winding_machine x1
+# tâche : obtenir tfmg:electromagnetic_coil x4
+# après : tf_alliage
+# note : Établi : 2 lingots d'acier, arbre, plaque lourde, carter lourd, mécanisme en acier. Bobine électromagnétique : ébauche (lingot magnétique entre 2 pépites d'acier = 2) + bobine de cuivre dans la bobineuse entraînée ; on y règle le nombre de spires.
+titre: La bobineuse
+sous-titre:
+
+
+[tf_aimant]
+# tâche : obtenir tfmg:magnet x2
+# après : tf_enrouleuse
+# note : Le polariseur transforme un lingot magnétique en aimant, mais sa recette demande un voltmètre, qui demande lui-même un aimant. L'infobulle du lingot dit que la foudre lui fait « quelque chose » : c'est sans doute la voie du premier aimant, NON vérifiée dans les fichiers. À tester en jeu.
+titre: L'aimant
+sous-titre:
+
+
+[tf_polariseur]
+# tâche : obtenir tfmg:voltmeter x1
+# tâche : obtenir tfmg:polarizer x1
+# après : tf_aimant, tf_condensateur
+# note : Voltmètre : 5 pépites et 2 lingots d'acier, boussole, aimant ; posé sur un composant, il se lit avec les lunettes d'ingénieur. Polariseur : 2 plaques de laiton, fil de cuivre, 2 condensateurs, voltmètre, 2 résistances, carter en acier.
+titre: Voltmètre et polariseur
+sous-titre:
+
+
+[tf_condensateur]
+# tâche : obtenir tfmg:capacitor_item x4
+# après : tf_enrouleuse
+# note : Assemblage séquencé sur une plaque lourde : plaque de cuivre, papier, plaque de cuivre = 4.
+titre: Le condensateur
+sous-titre:
+
+
+[tf_constantan]
+# tâche : obtenir tfmg:constantan_ingot x4
+# tâche : obtenir tfmg:constantan_spool x1
+# après : tf_enrouleuse
+# note : Mixeur chauffé : cuivre + nickel = 2 lingots. Tailleur de pierre : 2 fils par lingot ; 8 fils autour d'une bobine vide = bobine de constantan.
+titre: Le constantan
+sous-titre:
+
+
+[tf_resistance]
+# tâche : obtenir tfmg:resistor x4
+# après : tf_constantan
+# note : Ébauche à l'établi : fil de cuivre, feuille de plastique (ou boule de slime), fil de cuivre ; puis bobineuse avec une bobine de constantan, où l'on règle les ohms.
+titre: La résistance
+sous-titre:
+
+
+[tf_ampoule]
+# tâche : obtenir tfmg:light_bulb x2
+# après : tf_constantan
+# facultative
+# note : Établi : 4 pépites de cuivre, fil de constantan, verre encadré, 3 pépites d'acier = 2. Brille selon la puissance reçue ; se teint. Lampes, plafonniers, tubes néon et feux tricolores en dérivent.
+titre: L'éclairage
+sous-titre:
+
+
+[tf_generateur]
+# tâche : obtenir tfmg:generator x1
+# après : tf_aimant
+# note : Assemblage séquencé sur un arbre, 3 tours : condensateur, plaque lourde, bobinage de cuivre, aimant, mécanisme en acier, tournevis. Entraîné en rotation, il fournit environ 200 V et 8 kW au maximum (chiffres du ponder). Les composants d'un même groupe se partagent la tension.
+titre: Le générateur
+sous-titre:
+
+
+[tf_rotor]
+# tâche : obtenir tfmg:rotor x1
+# tâche : obtenir tfmg:stator x3
+# après : tf_generateur
+# facultative
+# note : Fabrication mécanique. Rotor : 12 bobines électromagnétiques, 8 lingots d'aluminium, 1 bloc d'acier. Stators (3 par fabrication) : 4 bobines, 3 aimants, 4 tôles d'aluminium, 1 bloc d'acier, 1 fil de cuivre. Leur assemblage en grand générateur n'a pas été vérifié dans les fichiers.
+titre: Rotor et stators
+sous-titre:
+
+
+[tf_moteur_elec]
+# tâche : obtenir tfmg:electric_motor x1
+# après : tf_generateur
+# note : Assemblage séquencé sur un arbre, 3 tours : bobinage de cuivre, aimant, mécanisme en acier, tournevis.
+titre: Le moteur électrique
+sous-titre:
+
+
+[tf_accu]
+# tâche : obtenir tfmg:accumulator x1
+# après : tf_moteur_elec
+# note : Établi : 4 tôles de plomb, fil de cuivre, 2 seaux d'acide sulfurique, bloc de plomb, carter industriel en aluminium. Variante au lithium. Se charge par le bas, se décharge lentement par le haut.
+titre: L'accumulateur
+sous-titre:
+
+
+[tf_transfo]
+# tâche : obtenir tfmg:transformer x1
+# tâche : obtenir tfmg:converter x1
+# après : tf_generateur
+# note : Transformateur : 5 tôles magnétiques, tôle de nickel, 2 fils de cuivre, carter en acier ; il reçoit deux bobines et sort une tension selon le rapport de leurs spires. Convertisseur : 2 tôles de plomb, 3 redstone, 3 fils, transformateur ; il convertit l'énergie de TFMG en FE (et l'inverse après un coup de clé).
+titre: Transformateur et convertisseur
+sous-titre:
+
+
+[tf_circuit_vide]
+# tâche : obtenir tfmg:etched_circuit_board x1
+# après : tf_condensateur
+# note : Carte vide : colorant vert au-dessus de 3 feuilles de plastique. Déployeur : plaque d'or = carte cuivrée. Cuve : carte cuivrée + 250 mB d'acide sulfurique = carte gravée.
+titre: La carte gravée
+sous-titre:
+
+
+[tf_transistor]
+# tâche : obtenir tfmg:transistor_item x4
+# après : tf_circuit_vide
+# note : Semi-conducteur N : mixeur, poudre de soufre + silicium. P : lingot d'aluminium + silicium. Assemblage séquencé sur une feuille de plastique : fil de cuivre, N, P, N = 4 transistors.
+titre: Le transistor
+sous-titre:
+
+
+[tf_circuit]
+# tâche : obtenir tfmg:circuit_board x1
+# après : tf_transistor
+# note : Assemblage séquencé sur une carte gravée, 4 tours : condensateur, résistance, transistor, résistance.
+titre: Le circuit imprimé
+sous-titre:
+
+
+[tf_controle]
+# tâche : obtenir tfmg:engine_controller x1
+# après : tf_circuit
+# note : Fabrication mécanique : 3 caoutchoucs, 2 voltmètres, arbre, 2 fils de cuivre, carter lourd, 2 circuits imprimés, mécanisme en acier. Se lie à un moteur en cliquant le contrôleur puis le moteur avec une transmission ; les commandes se règlent dans les touches du jeu.
+titre: Le contrôleur de moteur
+sous-titre:
+
+
+[tf_pompe_elec]
+# tâche : obtenir tfmg:electric_pump x1
+# après : tf_circuit
+# facultative
+# note : Établi : 2 aimants, 2 condensateurs, 2 bobines électromagnétiques, circuit imprimé, pompe d'acier, fil de cuivre.
+titre: La pompe électrique
+sous-titre:
+
+
+[tf_four_arc]
+# tâche : obtenir tfmg:fireproof_chemical_vat x9
+# tâche : obtenir tfmg:graphite_electrode x3
+# après : tf_circuit
+# facultative
+# note : Cuve réfractaire : 4 blocs de briques réfractaires, caoutchouc, 2 circuits imprimés, cuve d'acier, carter lourd. Électrode de graphite : tailleur de pierre sur un bloc de coke. Cuve réfractaire d'au moins 9 blocs avec 3 électrodes de graphite : fer concassé + fondant + poudre de coke = 144 mB d'acier, la poudre de coke étant rendue 9 fois sur 10.
+titre: Le four à arc
+sous-titre:
+
+
+[tf_lance_flammes]
+# tâche : obtenir tfmg:flamethrower x1
+# après : tf_controle
+# facultative
+# note : Fabrication mécanique : barreaux d'aluminium, fil de cuivre, circuit imprimé, 2 tuyaux d'acier, réservoir d'acier, mécanisme en acier, bougie, lingot d'acier. Brûle gaz et liquides inflammables.
+titre: Le lance-flammes
+sous-titre:
+
+
+[tf_canon_avance]
+# tâche : obtenir tfmg:advanced_potato_cannon x1
+# tâche : obtenir tfmg:napalm_potato x1
+# après : tf_controle
+# facultative
+# note : Fabrication mécanique : 3 tuyaux d'acier, réservoir d'acier, mécanisme en acier, circuit imprimé, fer à béton. Tire des patates au napalm : bec verseur, patate + 500 mB de napalm (mixeur : lingot d'aluminium + 1000 mB d'essence = 250 mB).
+titre: Le canon à patates avancé
+sous-titre:
+
+
+[tf_lame]
+# tâche : obtenir tfmg:lithium_blade x1
+# tâche : obtenir tfmg:lithium_charge x1
+# après : tf_controle
+# facultative
+# note : Établi : plaque lourde, 2 tôles d'aluminium, épée en acier, bougie, circuit imprimé, fil de cuivre. Charge : feuille de plastique, 3 lingots de lithium, tôle d'aluminium. Allumée, elle consomme une charge et enflamme les ennemis.
+titre: La lame au lithium
+sous-titre:
+

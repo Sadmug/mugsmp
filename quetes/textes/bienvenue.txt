@@ -1,0 +1,120 @@
+# Textes du chapitre « bienvenue » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:bienvenue]
+titre: Bienvenue
+sous-titre:
+
+
+[b_debut]
+# tâche : case à cocher
+titre: Bienvenue sur MugSMP
+sous-titre:
+
+
+[b_recettes]
+# tâche : case à cocher
+# après : b_debut
+titre: Voir une recette
+sous-titre:
+
+
+[b_jade]
+# tâche : case à cocher
+# après : b_recettes
+titre: Savoir ce qu'on regarde
+sous-titre:
+
+
+[b_carte]
+# tâche : case à cocher
+# après : b_debut
+titre: La carte
+sous-titre:
+
+
+[b_minage]
+# tâche : case à cocher
+# après : b_debut
+titre: Miner un filon d'un coup
+sous-titre:
+
+
+[b_porter]
+# tâche : case à cocher
+# après : b_minage
+# facultative
+titre: Porter un coffre
+sous-titre:
+
+
+[b_paliers]
+# tâche : case à cocher
+# après : b_debut
+titre: Les paliers
+sous-titre:
+
+
+[b_equipe]
+# tâche : case à cocher
+# après : b_paliers
+titre: Créer son équipe
+sous-titre:
+
+
+[b_terrain]
+# tâche : case à cocher
+# après : b_equipe
+titre: Protéger son terrain
+sous-titre:
+
+
+[b_maison]
+# tâche : case à cocher
+# après : b_paliers
+titre: Un chez-soi
+sous-titre:
+
+
+[b_mort]
+# tâche : case à cocher
+# après : b_maison
+titre: Mourir sans tout perdre
+sous-titre:
+
+
+[b_voix]
+# tâche : case à cocher
+# après : b_paliers
+titre: Se parler
+sous-titre:
+
+
+[b_voies]
+# tâche : case à cocher
+# après : b_debut
+titre: Choisis ta voie
+sous-titre:
+
+
+[b_nature]
+# tâche : obtenir naturescompass:naturescompass x1
+# après : b_voies
+# facultative
+titre: Trouver un biome
+sous-titre:
+
+
+[b_boussole]
+# tâche : obtenir explorerscompass:explorerscompass x1
+# après : b_voies
+titre: Trouver son chemin
+sous-titre:
+

@@ -1,0 +1,352 @@
+# Textes du chapitre « compagnons » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:compagnons]
+titre: Compagnons
+sous-titre:
+
+
+[co_depart]
+# tâche : case à cocher
+# note : Point de départ du chapitre : n'importe quel animal apprivoisé (un loup avec des os pour la suite Doggy Talents). Tout le chapitre est facultatif.
+titre: Un premier animal apprivoisé
+sous-titre:
+
+
+[co_riz]
+# tâche : obtenir doggytalents:rice_grains x1
+# après : co_depart
+# note : Doggy Talents Next. Les grains de riz tombent de l'herbe courte cassée sans cisailles (1 chance sur 8). Ils se plantent sur de la terre labourée.
+titre: Grains de riz
+sous-titre:
+
+
+[co_paddy]
+# tâche : obtenir doggytalents:rice_wheat x3
+# après : co_riz
+# note : Récolte du plant de riz arrivé à maturité. 1 riz paddy redonne des grains à replanter (établi).
+titre: Riz paddy
+sous-titre:
+
+
+[co_riz_cru]
+# tâche : obtenir doggytalents:uncooked_rice x5
+# après : co_paddy
+# note : Infobulle du mod : accroupi + clic droit sur une meule pour décortiquer le riz. Le moulin à riz (1 dalle de pierre taillée, 1 riz paddy, 4 barrières, 3 bûches) sert au même usage ; son fonctionnement n'a pas été vérifié.
+titre: Riz décortiqué
+sous-titre:
+
+
+[co_bol]
+# tâche : obtenir doggytalents:rice_bowl x1
+# après : co_riz_cru
+# note : 1 bol + 5 riz décortiqués donnent un bol de riz cru, à cuire au four, au fumoir ou au feu de camp.
+titre: Bol de riz
+sous-titre:
+
+
+[co_friandise]
+# tâche : obtenir doggytalents:training_treat x1
+# après : co_bol
+# note : Sans forme : 1 ficelle, 1 os, 1 poudre à canon, 1 sucre, 1 bol de riz.
+titre: Friandise de dressage
+sous-titre:
+
+
+[co_dresser]
+# tâche : case à cocher
+# après : co_friandise
+# note : Succès du mod « Train your first dog! ». La friandise de dressage se donne à un loup déjà apprivoisé ; le geste exact et l'ouverture du menu des talents (clic droit avec un bâton ?) n'ont pas été vérifiés dans les fichiers. Messages du mod : un chien trop jeune ne peut pas apprendre.
+titre: Dresser son chien
+sous-titre:
+
+
+[co_super]
+# tâche : obtenir doggytalents:super_treat x1
+# après : co_dresser
+# facultative
+# note : 5 friandises de dressage + 1 pomme dorée. Les friandises font monter le chien de niveau ; chaque sorte a un niveau maximal (message « too advanced to benefit from these treats »).
+titre: Super friandise
+sous-titre:
+
+
+[co_maitre]
+# tâche : obtenir doggytalents:master_treat x1
+# après : co_super
+# facultative
+# note : 5 super friandises + 1 diamant.
+titre: Friandise de maître
+sous-titre:
+
+
+[co_kami]
+# tâche : obtenir doggytalents:kami_treat x1
+# après : co_maitre, p_palier3
+# facultative
+# note : 5 friandises de maître + 1 pierre de l'End. Dernier palier de niveaux du chien.
+titre: Friandise kami
+sous-titre:
+
+
+[co_collier]
+# tâche : obtenir doggytalents:wool_collar x1
+# après : co_dresser
+# facultative
+# note : 8 ficelles. Se teint (infobulle « Color »). Variantes : collier épais (2 colliers), tacheté, multicolore.
+titre: Collier en laine
+sous-titre:
+
+
+[co_sifflet]
+# tâche : obtenir doggytalents:whistle x1
+# après : co_dresser
+# facultative
+# note : 4 lingots de fer + 1 redstone. Accroupi + clic droit pour changer de mode : debout, au pied (téléporte les chiens près de soi), assis, arrêter d'attaquer, au panier…
+titre: Sifflet
+sous-titre:
+
+
+[co_radio]
+# tâche : obtenir doggytalents:radio_collar x1
+# tâche : obtenir doggytalents:canine_tracker x1
+# après : co_dresser
+# facultative
+# note : Collier radio : 3 lingots de fer + 1 redstone. Traceur canin : collier radio, 4 lingots d'or, 1 carte ; clic droit pour lancer le pistage.
+titre: Collier radio et traceur
+sous-titre:
+
+
+[co_sac_friandises]
+# tâche : obtenir doggytalents:treat_bag x1
+# après : co_dresser
+# facultative
+# note : 1 bâton énergisant (2 sucres + 2 blés) + 5 cuirs. Clic droit pour lancer de la nourriture au chien de loin ; accroupi + clic droit pour ouvrir le sac.
+titre: Sac à friandises
+sous-titre:
+
+
+[co_panier]
+# tâche : obtenir doggytalents:dog_bed x1
+# après : co_dresser
+# facultative
+# note : 7 planches de sapin + 2 laines blanches. Accroupi + clic droit sur le panier, les deux mains vides (ou un os en main) : le chien debout le plus proche se l'approprie.
+titre: Panier pour chien
+sous-titre:
+
+
+[co_gamelle]
+# tâche : obtenir doggytalents:food_bowl x1
+# après : co_dresser
+# facultative
+# note : 1 bol entouré de 8 lingots de fer.
+titre: Gamelle
+sous-titre:
+
+
+[co_jouet]
+# tâche : obtenir doggytalents:throw_bone x1
+# après : co_dresser
+# facultative
+# note : 4 os + 1 boule de slime. Aussi : bâton à lancer (4 bâtons + 1 boule de slime), frisbee (os à lancer + 2 dalles).
+titre: Os à lancer
+sous-titre:
+
+
+[co_palourde]
+# tâche : obtenir crittersandcompanions:clam x1
+# après : co_depart
+# facultative
+# note : Critters and Companions. La palourde s'obtient à la pêche (modificateur de butin du mod) ; les loutres en mangent (poisson ou palourde).
+titre: Palourde
+sous-titre:
+
+
+[co_collier_perles]
+# tâche : obtenir crittersandcompanions:pearl_necklace_1 x1
+# après : co_palourde
+# facultative
+# note : 4 perles. Ajouter une perle le passe au niveau 2 puis 3. Infobulle : vitesse de nage, et détection réduite par les noyés et les gardiens. La façon d'obtenir les perles (palourde, loutre ?) n'a pas été vérifiée.
+titre: Collier de perles
+sous-titre:
+
+
+[co_soie]
+# tâche : obtenir crittersandcompanions:silk x4
+# après : co_depart
+# facultative
+# note : Lâchée par l'araignée sauteuse et par le bloc cocon de soie. L'araignée sauteuse mange des ailes de libellule.
+titre: Soie
+sous-titre:
+
+
+[co_laisse_soie]
+# tâche : obtenir crittersandcompanions:silk_lead x1
+# après : co_soie
+# facultative
+# note : 4 soies + 1 boule de slime.
+titre: Laisse en soie
+sous-titre:
+
+
+[co_grappin]
+# tâche : obtenir crittersandcompanions:grappling_hook x1
+# après : co_laisse_soie
+# facultative
+# note : 1 lingot de fer + 4 soies.
+titre: Grappin
+sous-titre:
+
+
+[co_gland]
+# tâche : obtenir crittersandcompanions:acorn x5
+# après : co_depart
+# facultative
+# note : Tombent des feuilles de chêne (modificateur de butin du mod). Nourriture du charançon ; 5 glands font un chapeau de gland.
+titre: Glands
+sous-titre:
+
+
+[co_libellule]
+# tâche : obtenir crittersandcompanions:iron_dragonfly_armor x1
+# après : co_depart
+# facultative
+# note : 3 lingots de fer (aussi en or, en diamant, et en netherite par table de forgeron). La libellule mange des yeux d'araignée. Autres nourritures (étiquettes du mod) : furet = poulet cru, panda roux = bambou, escargot = carotte, loutre = poisson ou palourde. L'apprivoisement lui-même n'a pas été vérifié.
+titre: Armure de libellule
+sous-titre:
+
+
+[co_compendium]
+# tâche : obtenir familiarslib:familiar_compendium x1
+# après : co_depart
+# facultative
+# note : FamiliarsLib / Alshanex's Familiars. Sans forme : 1 livre + 1 patte de lapin. Infobulle : contient les informations sur tous les familiers (où ils vivent, comment les obtenir).
+titre: Compendium des familiers
+sous-titre:
+
+
+[co_essence]
+# tâche : obtenir irons_spellbooks:arcane_essence x4
+# après : co_compendium
+# facultative
+# note : Guide du mod : clic droit sur un familier sauvage avec de l'essence arcanique (Iron's Spells) ; chaque essai en consomme une et réussit 4 fois sur 10 (cœurs = réussi, fumée = raté). 10 familiers au plus sur soi.
+titre: Apprivoiser un familier
+sous-titre:
+
+
+[co_lit_familier]
+# tâche : obtenir familiarslib:pet_bed x1
+# après : co_essence
+# facultative
+# note : 2 laines, 2 planches, 1 tissu magique (Iron's Spells). Un œuf de familier se pose sur ce lit pour éclore. La maison de familiers (stockage) demande un coffre de l'Ender, donc le palier 2.
+titre: Lit de familier
+sous-titre:
+
+
+[co_filet]
+# tâche : obtenir naturalist:capture_net x1
+# après : co_depart
+# facultative
+# note : Naturalist. 3 bambous + 3 ficelles. L'usage (attraper papillons et petits animaux ?) n'a pas été vérifié dans les fichiers.
+titre: Filet de capture
+sous-titre:
+
+
+[co_sacoche]
+# tâche : obtenir naturalist:knapsack x1
+# après : co_filet
+# facultative
+# note : 3 peaux (hide). La peau tombe du sanglier, de l'éléphant, du rhinocéros et du dragon de Komodo. Usage de la sacoche non vérifié.
+titre: Sacoche
+sous-titre:
+
+
+[co_nat_animaux]
+# tâche : case à cocher
+# après : co_filet
+# facultative
+# note : Étiquettes du mod : le serpent s'apprivoise avec œil d'araignée ou lapin (cru ou cuit). Nourritures : ours = saumon, rayon de miel, baies sucrées, venaison ; hérisson = baies ; capybara = pastèque ; girafe = pomme ou botte de foin ; sanglier = carotte, pomme de terre, betterave ; rat = pain ; canard = poisson cru ; lion et tigre = viande. Succès : donner un rayon de miel à un ours, une pastèque à un hippopotame, utiliser une carte à dos de girafe.
+titre: Nourrir les animaux sauvages
+sous-titre:
+
+
+[co_mangeoire]
+# tâche : obtenir animal_feeding_trough:feeding_trough x1
+# après : co_depart
+# facultative
+# note : Animal Feeding Trough. 5 dalles en bois. Usage attendu : les animaux s'y nourrissent seuls ; le détail n'est pas décrit dans les fichiers.
+titre: Mangeoire
+sous-titre:
+
+
+[co_waystone]
+# tâche : case à cocher
+# après : co_depart
+# facultative
+# note : Waystones Pets Addon : aucun objet. Le menu d'une waystone gagne un bouton « Pets » pour choisir quels animaux proches se téléportent avec soi ; un animal assis reste sur place.
+titre: Voyager avec ses animaux
+sous-titre:
+
+
+[co_monocle]
+# tâche : obtenir horseexpert:monocle x1
+# après : co_depart
+# facultative
+# note : Horse Expert. 1 vitre + 4 pépites d'or. Porté, il affiche les statistiques de la monture regardée : vie, vitesse, hauteur de saut, et cases d'inventaire.
+titre: Monocle du cavalier
+sous-titre:
+
+
+[co_collier_animal]
+# tâche : obtenir pet_cemetery:pet_collar x1
+# après : co_depart
+# facultative
+# note : Pet Cemetery. Le collier n'a pas de recette ; il est censé tomber à la mort d'un animal apprivoisé (non vérifié dans les fichiers : c'est dans le code du mod).
+titre: Collier d'animal
+sous-titre:
+
+
+[co_ancre]
+# tâche : obtenir minecraft:respawn_anchor x1
+# après : co_collier_animal, p_palier2
+# facultative
+# note : Succès du mod : faire réapparaître un animal avec son collier sur une ancre de réapparition (obsidienne pleureuse + pierre lumineuse, Nether). Il revient en zombie (loup, chat, perroquet) ; succès suivant : l'affaiblir puis le soigner. Un zombie qui meurt revient en squelette.
+titre: Ramener un animal
+sous-titre:
+
+
+[co_couture]
+# tâche : obtenir plushie_buddies:sewing_needle x1
+# tâche : obtenir plushie_buddies:thread x1
+# tâche : obtenir plushie_buddies:fabric x1
+# tâche : obtenir plushie_buddies:stuffing x1
+# après : co_depart
+# facultative
+# note : Plushie Buddies. Aiguille : 3 pépites de fer. Fil : 3 ficelles. Tissu : 9 ficelles. Rembourrage : 8 ficelles + 1 laine blanche.
+titre: Fil, aiguille et rembourrage
+sous-titre:
+
+
+[co_atelier_peluche]
+# tâche : obtenir plushie_buddies:workbench x1
+# après : co_couture
+# facultative
+# note : 1 aiguille, 1 bloc de fer, 3 tapis blancs, 3 planches de chêne.
+titre: Atelier à peluches
+sous-titre:
+
+
+[co_peluche]
+# tâche : obtenir plushie_buddies:plushie_wolf x1
+# après : co_atelier_peluche
+# facultative
+# note : Dans l'atelier : fil + rembourrage + aiguille + tissu. Environ 80 peluches différentes ; la tâche demande celle du loup.
+titre: Une peluche
+sous-titre:
+

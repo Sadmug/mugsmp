@@ -1,0 +1,2805 @@
+{
+ "nom": "cuisine",
+ "repere": "Cuisine",
+ "icone": "farmersdelight:cooking_pot",
+ "groupe": "artisan",
+ "ordre": 10,
+ "quetes": [
+  {
+   "cle": "cu_debut",
+   "repere": "Farmer's Delight",
+   "icone": "farmersdelight:cooking_pot",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "cu_couteau",
+   "repere": "Couteau en silex",
+   "icone": "farmersdelight:flint_knife",
+   "x": 2,
+   "y": 0,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:flint_knife",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "1 silex + 1 bâton. Les couteaux existent aussi en fer, or, diamant, netherite"
+  },
+  {
+   "cle": "cu_planche",
+   "repere": "Planche à découper",
+   "icone": "farmersdelight:cutting_board",
+   "x": 4,
+   "y": 0,
+   "apres": [
+    "cu_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:cutting_board",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "2 bâtons + 4 planches. On pose l'ingrédient puis clic droit avec un couteau (ou une hache pour le bois)"
+  },
+  {
+   "cle": "cu_fourneau",
+   "repere": "Fourneau",
+   "icone": "farmersdelight:stove",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:stove",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "3 lingots de fer + 4 blocs de briques + 1 feu de camp. Cuit comme un feu de camp et chauffe poêle et marmite"
+  },
+  {
+   "cle": "cu_poele",
+   "repere": "Poêle",
+   "icone": "farmersdelight:skillet",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "cu_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:skillet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 lingots de fer + 1 brique"
+  },
+  {
+   "cle": "cu_marmite",
+   "repere": "Marmite",
+   "icone": "farmersdelight:cooking_pot",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "cu_poele"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:cooking_pot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "2 briques + 1 pelle en bois + 5 lingots de fer + 1 seau d'eau. Doit être posée sur une source de chaleur"
+  },
+  {
+   "cle": "cu_varie",
+   "repere": "Manger varié",
+   "icone": "solonion:food_book",
+   "x": 0,
+   "y": -2,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "cu_livre",
+   "repere": "Livre des repas",
+   "icone": "solonion:food_book",
+   "x": -2,
+   "y": -2,
+   "apres": [
+    "cu_varie"
+   ],
+   "taches": [
+    [
+     "item",
+     "solonion:food_book",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "Spice of Life Onion : 1 livre + 1 pomme de terre"
+  },
+  {
+   "cle": "cu_boite",
+   "repere": "Sac et boîte à repas",
+   "icone": "solonion:lunchbag",
+   "x": -4,
+   "y": -2,
+   "apres": [
+    "cu_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "solonion:lunchbag",
+     1
+    ],
+    [
+     "item",
+     "solonion:lunchbox",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "sac : 6 papiers ; boîte : sac amélioré avec 1 bloc de fer ; boîte dorée : boîte + 1 bloc d'or"
+  },
+  {
+   "cle": "cu_appleskin",
+   "repere": "Lire la faim",
+   "icone": "minecraft:apple",
+   "x": 0,
+   "y": 2,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "cu_sauvages",
+   "repere": "Cultures sauvages",
+   "icone": "farmersdelight:wild_tomatoes",
+   "x": 2,
+   "y": -2,
+   "apres": [
+    "cu_couteau"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "cu_chou",
+   "repere": "Choux",
+   "icone": "farmersdelight:cabbage_seeds",
+   "x": -2,
+   "y": -4,
+   "apres": [
+    "cu_sauvages"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:cabbage_seeds",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cabbage",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "chou sauvage sur la planche : graines de chou + teinture jaune"
+  },
+  {
+   "cle": "cu_tomate",
+   "repere": "Tomates",
+   "icone": "farmersdelight:tomato_seeds",
+   "x": 0,
+   "y": -4,
+   "apres": [
+    "cu_sauvages"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:tomato_seeds",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:tomato",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "tomate sauvage sur la planche : graines + tomate + teinture verte. Une tomate donne aussi des graines en fabrication"
+  },
+  {
+   "cle": "cu_oignon",
+   "repere": "Oignons",
+   "icone": "farmersdelight:onion",
+   "x": 2,
+   "y": -4,
+   "apres": [
+    "cu_sauvages"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:onion",
+     4
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "cu_riz",
+   "repere": "Riz",
+   "icone": "farmersdelight:rice",
+   "x": 4,
+   "y": -4,
+   "apres": [
+    "cu_sauvages"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:rice",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "riz sauvage ou panicule de riz sur la planche : riz + paille"
+  },
+  {
+   "cle": "cu_paille",
+   "repere": "Paille",
+   "icone": "farmersdelight:straw",
+   "x": 2,
+   "y": 2,
+   "apres": [
+    "cu_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:straw",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "herbe coupée au couteau (1 chance sur 5), blé et riz mûrs récoltés au couteau"
+  },
+  {
+   "cle": "cu_corde",
+   "repere": "Corde",
+   "icone": "farmersdelight:rope",
+   "x": 2,
+   "y": 4,
+   "apres": [
+    "cu_paille"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:rope",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "2 pailles"
+  },
+  {
+   "cle": "cu_filet",
+   "repere": "Filet de sécurité",
+   "icone": "farmersdelight:safety_net",
+   "x": 2,
+   "y": 6,
+   "apres": [
+    "cu_corde"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:safety_net",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 cordes"
+  },
+  {
+   "cle": "cu_toile",
+   "repere": "Toile",
+   "icone": "farmersdelight:canvas",
+   "x": 0,
+   "y": 4,
+   "apres": [
+    "cu_paille"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:canvas",
+     3
+    ]
+   ],
+   "xp": 15,
+   "note": "4 pailles"
+  },
+  {
+   "cle": "cu_panier",
+   "repere": "Panier",
+   "icone": "farmersdelight:wooden_basket",
+   "x": 0,
+   "y": 6,
+   "apres": [
+    "cu_toile"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:wooden_basket",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 bâtons + 3 toiles (ou 4 bambous + 3 toiles)"
+  },
+  {
+   "cle": "cu_tatami",
+   "repere": "Tatami",
+   "icone": "farmersdelight:tatami",
+   "x": -2,
+   "y": 4,
+   "apres": [
+    "cu_toile"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:tatami",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "2 toiles + 2 pailles"
+  },
+  {
+   "cle": "cu_ecorce",
+   "repere": "Écorce",
+   "icone": "farmersdelight:tree_bark",
+   "x": 4,
+   "y": -2,
+   "apres": [
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:tree_bark",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "bûche sur la planche avec une hache : bûche écorcée + écorce"
+  },
+  {
+   "cle": "cu_compost",
+   "repere": "Compost organique",
+   "icone": "farmersdelight:organic_compost",
+   "x": -2,
+   "y": 0,
+   "apres": [
+    "cu_paille",
+    "cu_ecorce"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:organic_compost",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 terre + 2 pailles + 2 poudres d'os + 4 écorces, ou 1 terre + 2 chairs putréfiées + 2 pailles + 4 poudres d'os"
+  },
+  {
+   "cle": "cu_sol_riche",
+   "repere": "Sol riche",
+   "icone": "farmersdelight:rich_soil",
+   "x": -4,
+   "y": 0,
+   "apres": [
+    "cu_compost"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:rich_soil",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "cu_colonie",
+   "repere": "Colonie de champignons",
+   "icone": "farmersdelight:brown_mushroom_colony",
+   "x": -6,
+   "y": 0,
+   "apres": [
+    "cu_sol_riche"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:brown_mushroom_colony",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "cu_decoupes",
+   "repere": "Découper la viande",
+   "icone": "farmersdelight:minced_beef",
+   "x": 4,
+   "y": 2,
+   "apres": [
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:minced_beef",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:chicken_cuts",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:bacon",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:mutton_chops",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "bœuf, poulet, porc et mouton crus sur la planche, au couteau"
+  },
+  {
+   "cle": "cu_poisson",
+   "repere": "Filets de poisson",
+   "icone": "farmersdelight:cod_slice",
+   "x": 4,
+   "y": 4,
+   "apres": [
+    "cu_decoupes"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:cod_slice",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:salmon_slice",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "morue et saumon crus sur la planche, au couteau"
+  },
+  {
+   "cle": "cu_jambon",
+   "repere": "Jambon",
+   "icone": "farmersdelight:ham",
+   "x": 4,
+   "y": 6,
+   "apres": [
+    "cu_decoupes"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:ham",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tombe parfois d'un cochon tué avec un couteau (jamais s'il brûle)"
+  },
+  {
+   "cle": "cu_jambon_fume",
+   "repere": "Jambon fumé",
+   "icone": "farmersdelight:smoked_ham",
+   "x": 4,
+   "y": 8,
+   "apres": [
+    "cu_jambon"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:smoked_ham",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "jambon au fumoir uniquement"
+  },
+  {
+   "cle": "cu_armoire",
+   "repere": "Armoire",
+   "icone": "farmersdelight:oak_cabinet",
+   "x": 6,
+   "y": -2,
+   "apres": [
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "choix",
+     "farmersdelight:{bois}_cabinet",
+     1,
+     "Placard (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "6 dalles + 2 trappes du même bois"
+  },
+  {
+   "cle": "cu_caisses",
+   "repere": "Caisses et sacs",
+   "icone": "farmersdelight:carrot_crate",
+   "x": 6,
+   "y": -4,
+   "apres": [
+    "cu_armoire"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:carrot_crate",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:rice_bag",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "9 carottes ; 9 riz. Se défont en fabrication"
+  },
+  {
+   "cle": "cu_crate",
+   "repere": "Crate Delight",
+   "icone": "cratedelight:apple_crate",
+   "x": 6,
+   "y": -6,
+   "apres": [
+    "cu_caisses"
+   ],
+   "taches": [
+    [
+     "item",
+     "cratedelight:apple_crate",
+     1
+    ],
+    [
+     "item",
+     "cratedelight:egg_crate",
+     1
+    ],
+    [
+     "item",
+     "cratedelight:sugar_bag",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "9 pommes ; 9 œufs ; 9 sucres"
+  },
+  {
+   "cle": "cu_grillades",
+   "repere": "Cuire sur le fourneau",
+   "icone": "farmersdelight:fried_egg",
+   "x": 6,
+   "y": 2,
+   "apres": [
+    "cu_fourneau",
+    "cu_decoupes"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:fried_egg",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:beef_patty",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cooked_bacon",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "œuf, bœuf haché et bacon : four, fumoir, feu de camp ou fourneau"
+  },
+  {
+   "cle": "cu_hamburger",
+   "repere": "Hamburger",
+   "icone": "farmersdelight:hamburger",
+   "x": 6,
+   "y": 4,
+   "apres": [
+    "cu_grillades",
+    "cu_chou",
+    "cu_tomate",
+    "cu_oignon"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:hamburger",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "pain + steak haché + chou + tomate + oignon"
+  },
+  {
+   "cle": "cu_sandwichs",
+   "repere": "Sandwichs",
+   "icone": "farmersdelight:egg_sandwich",
+   "x": 6,
+   "y": 6,
+   "apres": [
+    "cu_hamburger"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:egg_sandwich",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:bacon_sandwich",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:chicken_sandwich",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "cu_brochette",
+   "repere": "Brochette",
+   "icone": "farmersdelight:barbecue_stick",
+   "x": 6,
+   "y": 8,
+   "apres": [
+    "cu_sandwichs"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:barbecue_stick",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "tomate + oignon + viande cuite + bâton"
+  },
+  {
+   "cle": "cu_couteaux",
+   "repere": "Couteaux en fer et diamant",
+   "icone": "farmersdelight:iron_knife",
+   "x": 8,
+   "y": -2,
+   "apres": [
+    "cu_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:iron_knife",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:diamond_knife",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 lingot de fer ou 1 diamant + 1 bâton"
+  },
+  {
+   "cle": "cu_pate",
+   "repere": "Pâte à blé",
+   "icone": "farmersdelight:wheat_dough",
+   "x": 8,
+   "y": 2,
+   "apres": [
+    "cu_poele"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:wheat_dough",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "3 blés + 1 œuf"
+  },
+  {
+   "cle": "cu_pates",
+   "repere": "Pâtes crues",
+   "icone": "farmersdelight:raw_pasta",
+   "x": 8,
+   "y": 4,
+   "apres": [
+    "cu_pate"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:raw_pasta",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "pâte sur la planche, au couteau"
+  },
+  {
+   "cle": "cu_croute",
+   "repere": "Fond de tarte",
+   "icone": "farmersdelight:pie_crust",
+   "x": 8,
+   "y": 6,
+   "apres": [
+    "cu_pate"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:pie_crust",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "3 blés + 1 bouteille de lait. Bouteilles de lait : 1 seau de lait + 4 fioles"
+  },
+  {
+   "cle": "cu_riz_cuit",
+   "repere": "Riz cuit",
+   "icone": "farmersdelight:cooked_rice",
+   "x": 10,
+   "y": -2,
+   "apres": [
+    "cu_marmite",
+    "cu_riz"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:cooked_rice",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "marmite : 1 riz, servi dans un bol"
+  },
+  {
+   "cle": "cu_riz_plats",
+   "repere": "Plats de riz",
+   "icone": "farmersdelight:fried_rice",
+   "x": 10,
+   "y": -4,
+   "apres": [
+    "cu_riz_cuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:fried_rice",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:mushroom_rice",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "marmite. Riz sauté : riz + œuf + carotte + oignon"
+  },
+  {
+   "cle": "cu_sushis",
+   "repere": "Rouleaux",
+   "icone": "farmersdelight:kelp_roll",
+   "x": 10,
+   "y": -6,
+   "apres": [
+    "cu_riz_plats",
+    "cu_poisson"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:kelp_roll",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:salmon_roll",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cod_roll",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "saumon ou morue : 2 filets + 1 riz cuit ; algue : 2 riz cuits + 1 légume + 3 algues séchées"
+  },
+  {
+   "cle": "cu_sauce",
+   "repere": "Sauce tomate",
+   "icone": "farmersdelight:tomato_sauce",
+   "x": 10,
+   "y": 2,
+   "apres": [
+    "cu_marmite",
+    "cu_tomate"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:tomato_sauce",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "marmite : 2 tomates, servie dans un bol"
+  },
+  {
+   "cle": "cu_pates_plats",
+   "repere": "Plats de pâtes",
+   "icone": "farmersdelight:pasta_with_meatballs",
+   "x": 10,
+   "y": 4,
+   "apres": [
+    "cu_sauce",
+    "cu_pates"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:pasta_with_meatballs",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:vegetable_noodles",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "marmite. Boulettes : bœuf haché + pâtes + sauce tomate"
+  },
+  {
+   "cle": "cu_chien",
+   "repere": "Pâtée pour chien",
+   "icone": "farmersdelight:dog_food",
+   "x": 10,
+   "y": 6,
+   "apres": [
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:dog_food",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "marmite : chair putréfiée + poudre d'os + viande crue + riz"
+  },
+  {
+   "cle": "cu_cheval",
+   "repere": "Friandise pour cheval",
+   "icone": "farmersdelight:horse_feed",
+   "x": 10,
+   "y": 8,
+   "apres": [
+    "cu_chien"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:horse_feed",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 botte de foin (ou de riz) + 2 pommes + 1 carotte dorée"
+  },
+  {
+   "cle": "cu_soupes",
+   "repere": "Soupes",
+   "icone": "farmersdelight:vegetable_soup",
+   "x": 12,
+   "y": 0,
+   "apres": [
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:vegetable_soup",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:chicken_soup",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:pumpkin_soup",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:onion_soup",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "marmite, servies dans un bol"
+  },
+  {
+   "cle": "cu_ragouts",
+   "repere": "Ragoûts",
+   "icone": "farmersdelight:beef_stew",
+   "x": 12,
+   "y": -2,
+   "apres": [
+    "cu_soupes"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:beef_stew",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:fish_stew",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:baked_cod_stew",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "marmite. Ragoût de bœuf : bœuf cru + carotte + pomme de terre"
+  },
+  {
+   "cle": "cu_mijotes",
+   "repere": "Plats mijotés",
+   "icone": "farmersdelight:ratatouille",
+   "x": 12,
+   "y": -4,
+   "apres": [
+    "cu_ragouts"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:ratatouille",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:dumplings",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:cabbage_rolls",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "cu_boissons",
+   "repere": "Boissons chaudes et jus",
+   "icone": "farmersdelight:apple_cider",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:apple_cider",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:hot_cocoa",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:melon_juice",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "cidre : 2 pommes + sucre ; chocolat : lait + sucre + 2 cacaos (marmite). Jus de pastèque : 4 tranches + sucre + fiole (fabrication)"
+  },
+  {
+   "cle": "cu_salades",
+   "repere": "Salades",
+   "icone": "farmersdelight:mixed_salad",
+   "x": 12,
+   "y": 4,
+   "apres": [
+    "cu_chou",
+    "cu_tomate"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:mixed_salad",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:fruit_salad",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "fabrication, avec un bol"
+  },
+  {
+   "cle": "cu_assiettes",
+   "repere": "Assiettes composées",
+   "icone": "farmersdelight:steak_and_potatoes",
+   "x": 12,
+   "y": 6,
+   "apres": [
+    "cu_riz_cuit",
+    "cu_oignon"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:steak_and_potatoes",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:grilled_salmon",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:bacon_and_eggs",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "fabrication, avec un bol"
+  },
+  {
+   "cle": "cu_tartes",
+   "repere": "Tartes",
+   "icone": "farmersdelight:apple_pie",
+   "x": 14,
+   "y": 0,
+   "apres": [
+    "cu_croute"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:apple_pie",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:chocolate_pie",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:sweet_berry_cheesecake",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fond de tarte + garniture. Se coupent en 4 parts au couteau une fois posées"
+  },
+  {
+   "cle": "cu_douceurs",
+   "repere": "Biscuits et glaces",
+   "icone": "farmersdelight:sweet_berry_cookie",
+   "x": 14,
+   "y": -2,
+   "apres": [
+    "cu_tartes"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:sweet_berry_cookie",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:honey_cookie",
+     1
+    ],
+    [
+     "item",
+     "farmersdelight:melon_popsicle",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "cu_festins",
+   "repere": "Poulet rôti",
+   "icone": "farmersdelight:roast_chicken_block",
+   "x": 16,
+   "y": 0,
+   "apres": [
+    "cu_marmite",
+    "cu_oignon"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:roast_chicken_block",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "festin à poser, plusieurs parts servies au bol : oignon, œuf, pain, 2 carottes, poulet cuit, 2 pommes de terre cuites, bol"
+  },
+  {
+   "cle": "cu_citrouille",
+   "repere": "Citrouille farcie",
+   "icone": "farmersdelight:stuffed_pumpkin_block",
+   "x": 16,
+   "y": -2,
+   "apres": [
+    "cu_festins",
+    "cu_riz"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:stuffed_pumpkin_block",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "marmite, servie dans une citrouille"
+  },
+  {
+   "cle": "cu_jambon_miel",
+   "repere": "Jambon glacé au miel",
+   "icone": "farmersdelight:honey_glazed_ham_block",
+   "x": 16,
+   "y": -4,
+   "apres": [
+    "cu_festins",
+    "cu_jambon_fume",
+    "cu_riz_cuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:honey_glazed_ham_block",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "cu_hachis",
+   "repere": "Hachis parmentier",
+   "icone": "farmersdelight:shepherds_pie_block",
+   "x": 16,
+   "y": 2,
+   "apres": [
+    "cu_festins"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:shepherds_pie_block",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "cu_medley",
+   "repere": "Plateau de rouleaux",
+   "icone": "farmersdelight:rice_roll_medley_block",
+   "x": 16,
+   "y": 4,
+   "apres": [
+    "cu_festins",
+    "cu_sushis"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:rice_roll_medley_block",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "cu_md_couteaux",
+   "repere": "Couteaux en bois et pierre",
+   "icone": "moredelight:wooden_knife",
+   "x": -6,
+   "y": 12,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "moredelight:wooden_knife",
+     1
+    ],
+    [
+     "item",
+     "moredelight:stone_knife",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "More Delight : 1 planche ou 1 pierre taillée + 1 bâton"
+  },
+  {
+   "cle": "cu_md_toasts",
+   "repere": "Tranches et toasts",
+   "icone": "moredelight:bread_slice",
+   "x": -6,
+   "y": 14,
+   "apres": [
+    "cu_md_couteaux",
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "moredelight:bread_slice",
+     1
+    ],
+    [
+     "item",
+     "moredelight:toast",
+     1
+    ],
+    [
+     "item",
+     "moredelight:toast_with_honey",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pain sur la planche ; tranche cuite au four ; toast + bouteille de miel"
+  },
+  {
+   "cle": "cu_md_patates",
+   "repere": "Pommes de terre",
+   "icone": "moredelight:diced_potatoes",
+   "x": -6,
+   "y": 16,
+   "apres": [
+    "cu_md_toasts",
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "moredelight:diced_potatoes",
+     1
+    ],
+    [
+     "item",
+     "moredelight:mashed_potatoes",
+     1
+    ],
+    [
+     "item",
+     "moredelight:potato_salad",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "dés : pomme de terre sur la planche ; purée : lait + 2 dés ; salade : œuf + dés + oignon (marmite)"
+  },
+  {
+   "cle": "cu_md_burgers",
+   "repere": "Burgers",
+   "icone": "moredelight:simple_hamburger",
+   "x": -6,
+   "y": 18,
+   "apres": [
+    "cu_md_patates",
+    "cu_hamburger"
+   ],
+   "taches": [
+    [
+     "item",
+     "moredelight:simple_hamburger",
+     1
+    ],
+    [
+     "item",
+     "moredelight:loaded_hamburger",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "cu_mais",
+   "repere": "Maïs",
+   "icone": "corn_delight:corn_seeds",
+   "x": -3,
+   "y": 12,
+   "apres": [
+    "cu_sauvages"
+   ],
+   "taches": [
+    [
+     "item",
+     "corn_delight:corn_seeds",
+     1
+    ],
+    [
+     "item",
+     "corn_delight:corn",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Corn Delight : maïs sauvage sur la planche : graines + paille ; un épi donne des graines"
+  },
+  {
+   "cle": "cu_mais_cuit",
+   "repere": "Maïs grillé et pop-corn",
+   "icone": "corn_delight:grilled_corn",
+   "x": -3,
+   "y": 14,
+   "apres": [
+    "cu_mais"
+   ],
+   "taches": [
+    [
+     "item",
+     "corn_delight:grilled_corn",
+     1
+    ],
+    [
+     "item",
+     "corn_delight:popcorn",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "épi ou graines au four, au fumoir ou au feu de camp"
+  },
+  {
+   "cle": "cu_tortilla",
+   "repere": "Tortillas et tacos",
+   "icone": "corn_delight:tortilla",
+   "x": -3,
+   "y": 16,
+   "apres": [
+    "cu_mais_cuit",
+    "cu_oignon"
+   ],
+   "taches": [
+    [
+     "item",
+     "corn_delight:tortilla",
+     1
+    ],
+    [
+     "item",
+     "corn_delight:taco",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "tortilla crue : 3 maïs + seau d'eau, puis cuisson"
+  },
+  {
+   "cle": "cu_pain_mais",
+   "repere": "Pain de maïs",
+   "icone": "corn_delight:cornbread",
+   "x": -3,
+   "y": 18,
+   "apres": [
+    "cu_tortilla"
+   ],
+   "taches": [
+    [
+     "item",
+     "corn_delight:cornbread",
+     1
+    ],
+    [
+     "item",
+     "corn_delight:caramel_popcorn",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "pâte : 2 maïs + lait + œuf, puis cuisson ; pop-corn + sucre"
+  },
+  {
+   "cle": "cu_cd_sel",
+   "repere": "Sel",
+   "icone": "culturaldelights:salt",
+   "x": 0,
+   "y": 12,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:salt",
+     4
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "cu_cd_legumes",
+   "repere": "Concombres, aubergines, haricots",
+   "icone": "culturaldelights:cucumber_seeds",
+   "x": 0,
+   "y": 14,
+   "apres": [
+    "cu_cd_sel",
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:cucumber_seeds",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:eggplant_seeds",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:beans",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plants sauvages sur la planche : concombre + graines ; aubergine blanche + graines ; haricots"
+  },
+  {
+   "cle": "cu_cd_avocat",
+   "repere": "Avocats",
+   "icone": "culturaldelights:avocado",
+   "x": 0,
+   "y": 16,
+   "apres": [
+    "cu_cd_legumes"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:avocado",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:avocado_toast",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "avocat coupé au couteau : moitiés + noyau à planter ; toast : 2 avocats + pain"
+  },
+  {
+   "cle": "cu_cd_four",
+   "repere": "Four à pain",
+   "icone": "culturaldelights:oven",
+   "x": 3,
+   "y": 12,
+   "apres": [
+    "cu_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:oven",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Cultural Delights : 5 blocs de briques + 2 pierres taillées + 1 lingot de fer"
+  },
+  {
+   "cle": "cu_cd_pain",
+   "repere": "Miche et gaufrette",
+   "icone": "culturaldelights:rustic_loaf",
+   "x": 3,
+   "y": 14,
+   "apres": [
+    "cu_cd_four",
+    "cu_cd_sel",
+    "cu_pate"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:rustic_loaf",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:wafer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "four à pain : 2 pâtes + sucre + sel ; pâte + sucre"
+  },
+  {
+   "cle": "cu_cd_cuve",
+   "repere": "Cuve",
+   "icone": "culturaldelights:vat",
+   "x": 3,
+   "y": 16,
+   "apres": [
+    "cu_cd_pain"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:vat",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "5 lingots de fer + 1 dalle en bois + 2 planches + 1 rayon de miel. Fermente, refroidit ou distille"
+  },
+  {
+   "cle": "cu_cd_fromage",
+   "repere": "Fromage, tofu, cornichons",
+   "icone": "culturaldelights:cheese_wheel",
+   "x": 3,
+   "y": 18,
+   "apres": [
+    "cu_cd_cuve",
+    "cu_cd_legumes"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:cheese_wheel",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:tofu",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:pickle",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "cuve. Meule coupée au couteau : parts de fromage"
+  },
+  {
+   "cle": "cu_cd_plats",
+   "repere": "Cuisine du monde",
+   "icone": "culturaldelights:tortilla",
+   "x": 3,
+   "y": 20,
+   "apres": [
+    "cu_cd_fromage"
+   ],
+   "taches": [
+    [
+     "item",
+     "culturaldelights:tortilla",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:refried_beans",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:beef_burrito",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "pâte de maïs : seau d'eau + 3 maïs, cuite en tortilla"
+  },
+  {
+   "cle": "cu_fr_baies",
+   "repere": "Fruits sauvages",
+   "icone": "fruitsdelight:orange",
+   "x": 6,
+   "y": 12,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "cu_fr_tranches",
+   "repere": "Fruits tranchés",
+   "icone": "fruitsdelight:lemon_slice",
+   "x": 6,
+   "y": 14,
+   "apres": [
+    "cu_fr_baies",
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "fruitsdelight:lemon_slice",
+     1
+    ],
+    [
+     "item",
+     "fruitsdelight:orange_slice",
+     1
+    ],
+    [
+     "item",
+     "fruitsdelight:pineapple_slice",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "sur la planche, au couteau. Le citron rend des pépins, l'ananas deux pousses"
+  },
+  {
+   "cle": "cu_fr_confiture",
+   "repere": "Confitures",
+   "icone": "fruitsdelight:apple_jam",
+   "x": 6,
+   "y": 16,
+   "apres": [
+    "cu_fr_tranches",
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "fruitsdelight:apple_jam",
+     1
+    ],
+    [
+     "item",
+     "fruitsdelight:jam_bread",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "marmite, servie en fiole. Tartine : pain + une confiture"
+  },
+  {
+   "cle": "cu_fr_desserts",
+   "repere": "Desserts aux fruits",
+   "icone": "fruitsdelight:lemon_tart",
+   "x": 6,
+   "y": 18,
+   "apres": [
+    "cu_fr_confiture",
+    "cu_croute"
+   ],
+   "taches": [
+    [
+     "item",
+     "fruitsdelight:lemon_tart",
+     1
+    ],
+    [
+     "item",
+     "fruitsdelight:pineapple_pie",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "marmite, avec un fond de tarte"
+  },
+  {
+   "cle": "cu_ru_poivrons",
+   "repere": "Poivrons",
+   "icone": "rusticdelight:bell_pepper_seeds",
+   "x": 9,
+   "y": 12,
+   "apres": [
+    "cu_sauvages"
+   ],
+   "taches": [
+    [
+     "item",
+     "rusticdelight:bell_pepper_seeds",
+     1
+    ],
+    [
+     "item",
+     "rusticdelight:bell_pepper_red",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Rustic Delight : poivron sauvage sur la planche : graines + poivron + teinture"
+  },
+  {
+   "cle": "cu_ru_coton",
+   "repere": "Coton",
+   "icone": "rusticdelight:cotton_seeds",
+   "x": 9,
+   "y": 14,
+   "apres": [
+    "cu_ru_poivrons"
+   ],
+   "taches": [
+    [
+     "item",
+     "rusticdelight:cotton_seeds",
+     1
+    ],
+    [
+     "item",
+     "rusticdelight:cotton_boll",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "coton sauvage sur la planche ; 4 capsules de coton font 1 toile"
+  },
+  {
+   "cle": "cu_ru_cafe",
+   "repere": "Café",
+   "icone": "rusticdelight:roasted_coffee_beans",
+   "x": 9,
+   "y": 16,
+   "apres": [
+    "cu_ru_coton",
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "rusticdelight:roasted_coffee_beans",
+     1
+    ],
+    [
+     "item",
+     "rusticdelight:coffee",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "grains torréfiés au four, café à la marmite, en fiole"
+  },
+  {
+   "cle": "cu_ru_huile",
+   "repere": "Huile de cuisson",
+   "icone": "rusticdelight:cooking_oil",
+   "x": 12,
+   "y": 12,
+   "apres": [
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "rusticdelight:cooking_oil",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "marmite, en fiole"
+  },
+  {
+   "cle": "cu_ru_friture",
+   "repere": "Fritures",
+   "icone": "rusticdelight:batter",
+   "x": 12,
+   "y": 14,
+   "apres": [
+    "cu_ru_huile"
+   ],
+   "taches": [
+    [
+     "item",
+     "rusticdelight:batter",
+     1
+    ],
+    [
+     "item",
+     "rusticdelight:fried_chicken",
+     1
+    ],
+    [
+     "item",
+     "rusticdelight:fried_dough",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "pâte à frire : lait + œuf + blé (marmite, bol) ; friture : huile + pâte + ingrédient"
+  },
+  {
+   "cle": "cu_ru_crepes",
+   "repere": "Crêpes",
+   "icone": "rusticdelight:pancakes",
+   "x": 12,
+   "y": 16,
+   "apres": [
+    "cu_ru_friture"
+   ],
+   "taches": [
+    [
+     "item",
+     "rusticdelight:pancakes",
+     1
+    ],
+    [
+     "item",
+     "rusticdelight:honey_pancakes",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "pile à poser, se découpe en parts au couteau"
+  },
+  {
+   "cle": "cu_mi_tasse",
+   "repere": "Tasse en cuivre",
+   "icone": "minersdelight:copper_cup",
+   "x": 15,
+   "y": 12,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minersdelight:copper_cup",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Miner's Delight : 3 lingots de cuivre"
+  },
+  {
+   "cle": "cu_mi_pot",
+   "repere": "Marmite en cuivre",
+   "icone": "minersdelight:copper_pot",
+   "x": 15,
+   "y": 14,
+   "apres": [
+    "cu_mi_tasse"
+   ],
+   "taches": [
+    [
+     "item",
+     "minersdelight:copper_pot",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 pelle en bois + 5 lingots de cuivre + 1 seau d'eau (ou tasse d'eau)"
+  },
+  {
+   "cle": "cu_mi_carotte",
+   "repere": "Carottes des cavernes",
+   "icone": "minersdelight:cave_carrot",
+   "x": 15,
+   "y": 16,
+   "apres": [
+    "cu_mi_pot"
+   ],
+   "taches": [
+    [
+     "item",
+     "minersdelight:cave_carrot",
+     1
+    ],
+    [
+     "item",
+     "minersdelight:cave_soup",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plant sauvage coupé aux cisailles sur la planche. Soupe : carotte des cavernes + champignon rouge + 2 bruns"
+  },
+  {
+   "cle": "cu_mi_chauve",
+   "repere": "Cuisine de mineur",
+   "icone": "minersdelight:smoked_bat_wing",
+   "x": 15,
+   "y": 18,
+   "apres": [
+    "cu_mi_carotte"
+   ],
+   "taches": [
+    [
+     "item",
+     "minersdelight:smoked_bat_wing",
+     1
+    ],
+    [
+     "item",
+     "minersdelight:sticky_basket",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "aile de chauve-souris cuite ; panier collant : 4 bâtons + 3 toiles d'araignée"
+  },
+  {
+   "cle": "cu_oc_algues",
+   "repere": "Algues",
+   "icone": "oceansdelight:seagrass_salad",
+   "x": 18,
+   "y": 12,
+   "apres": [
+    "cu_marmite"
+   ],
+   "taches": [
+    [
+     "item",
+     "oceansdelight:seagrass_salad",
+     1
+    ],
+    [
+     "item",
+     "oceansdelight:honey_fried_kelp",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Ocean's Delight : herbe marine + bol ; miel + algue séchée (marmite)"
+  },
+  {
+   "cle": "cu_oc_tentacules",
+   "repere": "Tentacules",
+   "icone": "oceansdelight:tentacles",
+   "x": 18,
+   "y": 14,
+   "apres": [
+    "cu_oc_algues",
+    "cu_pate"
+   ],
+   "taches": [
+    [
+     "item",
+     "oceansdelight:tentacles",
+     1
+    ],
+    [
+     "item",
+     "oceansdelight:cut_tentacles",
+     1
+    ],
+    [
+     "item",
+     "oceansdelight:squid_rings",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "tentacules coupés sur la planche ; anneaux : tentacules coupés + pâte (marmite, bol)"
+  },
+  {
+   "cle": "cu_oc_fugu",
+   "repere": "Fugu et morue farcie",
+   "icone": "oceansdelight:fugu_slice",
+   "x": 18,
+   "y": 16,
+   "apres": [
+    "cu_oc_tentacules",
+    "cu_riz_cuit",
+    "cu_corde"
+   ],
+   "taches": [
+    [
+     "item",
+     "oceansdelight:fugu_slice",
+     1
+    ],
+    [
+     "item",
+     "oceansdelight:fugu_roll",
+     1
+    ],
+    [
+     "item",
+     "oceansdelight:stuffed_cod",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "poisson-globe sur la planche ; rouleau : 2 tranches + riz cuit ; morue + algue + oignon + tomate + champignon + corde"
+  },
+  {
+   "cle": "cu_cb_livre",
+   "repere": "Livre de recettes",
+   "icone": "cookingforblockheads:recipe_book",
+   "x": 21,
+   "y": 12,
+   "apres": [
+    "cu_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "cookingforblockheads:recipe_book",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Cooking for Blockheads : un livre cuit au four"
+  },
+  {
+   "cle": "cu_cb_artisanat",
+   "repere": "Livre de cuisine",
+   "icone": "cookingforblockheads:crafting_book",
+   "x": 21,
+   "y": 14,
+   "apres": [
+    "cu_cb_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "cookingforblockheads:crafting_book",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "2 diamants + 2 établis + 1 livre de recettes"
+  },
+  {
+   "cle": "cu_cb_table",
+   "repere": "Table de cuisine",
+   "icone": "cookingforblockheads:cooking_table",
+   "x": 21,
+   "y": 16,
+   "apres": [
+    "cu_cb_artisanat"
+   ],
+   "taches": [
+    [
+     "item",
+     "cookingforblockheads:cooking_table",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "3 pierres + 5 terres cuites + 1 livre de cuisine"
+  },
+  {
+   "cle": "cu_cb_four",
+   "repere": "Cuisinière",
+   "icone": "cookingforblockheads:white_oven",
+   "x": 21,
+   "y": 18,
+   "apres": [
+    "cu_cb_table"
+   ],
+   "taches": [
+    [
+     "choix",
+     "cookingforblockheads:{couleur}_oven",
+     1,
+     "Four (couleur au choix)"
+    ]
+   ],
+   "xp": 50,
+   "note": "3 verres teintés noirs + 5 lingots de fer + 1 four"
+  },
+  {
+   "cle": "cu_cb_frigo",
+   "repere": "Réfrigérateur",
+   "icone": "cookingforblockheads:white_fridge",
+   "x": 21,
+   "y": 20,
+   "apres": [
+    "cu_cb_four"
+   ],
+   "taches": [
+    [
+     "choix",
+     "cookingforblockheads:{couleur}_fridge",
+     1,
+     "Réfrigérateur (couleur au choix)"
+    ]
+   ],
+   "xp": 40,
+   "note": "1 coffre + 1 porte en fer"
+  },
+  {
+   "cle": "cu_cb_evier",
+   "repere": "Évier et plans de travail",
+   "icone": "cookingforblockheads:sink",
+   "x": 24,
+   "y": 16,
+   "apres": [
+    "cu_cb_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "cookingforblockheads:sink",
+     1
+    ],
+    [
+     "item",
+     "cookingforblockheads:counter",
+     1
+    ],
+    [
+     "item",
+     "cookingforblockheads:cabinet",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "évier : 3 fer + 5 terres cuites + seau d'eau ; plan : 3 pierres + 5 terres cuites + coffre ; placard : 5 terres cuites + coffre"
+  },
+  {
+   "cle": "cu_cb_accessoires",
+   "repere": "Accessoires",
+   "icone": "cookingforblockheads:tool_rack",
+   "x": 24,
+   "y": 18,
+   "apres": [
+    "cu_cb_evier"
+   ],
+   "taches": [
+    [
+     "item",
+     "cookingforblockheads:tool_rack",
+     1
+    ],
+    [
+     "item",
+     "cookingforblockheads:spice_rack",
+     1
+    ],
+    [
+     "item",
+     "cookingforblockheads:fruit_basket",
+     1
+    ],
+    [
+     "item",
+     "cookingforblockheads:toaster",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "cu_cb_lait",
+   "repere": "Jarre à lait",
+   "icone": "cookingforblockheads:milk_jar",
+   "x": 24,
+   "y": 20,
+   "apres": [
+    "cu_cb_accessoires"
+   ],
+   "taches": [
+    [
+     "item",
+     "cookingforblockheads:milk_jar",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "7 verres + 1 planche + 1 seau de lait"
+  },
+  {
+   "cle": "cu_au_trancheuse",
+   "repere": "Trancheuse",
+   "icone": "sliceanddice:slicer",
+   "x": 22,
+   "y": 0,
+   "apres": [
+    "cu_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "sliceanddice:slicer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Slice & Dice : 1 roue dentée + 1 carter en andésite + 1 plateau tournant. Fait les recettes de la planche avec un couteau"
+  },
+  {
+   "cle": "cu_au_arroseur",
+   "repere": "Arroseur",
+   "icone": "sliceanddice:sprinkler",
+   "x": 24,
+   "y": 0,
+   "apres": [
+    "cu_au_trancheuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "sliceanddice:sprinkler",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "4 plaques de cuivre + 1 tuyau + 1 barreau de fer"
+  },
+  {
+   "cle": "cu_au_bras",
+   "repere": "Bras mécanique en cuisine",
+   "icone": "create:mechanical_arm",
+   "x": 26,
+   "y": 0,
+   "apres": [
+    "cu_au_arroseur",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_arm",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Create Central Kitchen : le bras sert planche, poêle, fourneau et marmite, et prend les parts des festins"
+  },
+  {
+   "cle": "cu_au_deployeur",
+   "repere": "Déployeur au couteau",
+   "icone": "create:deployer",
+   "x": 28,
+   "y": 0,
+   "apres": [
+    "cu_au_bras"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:deployer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "un déployeur tenant un couteau coupe sur la planche ; la scie mécanique aussi"
+  },
+  {
+   "cle": "cu_ne_fourneau",
+   "repere": "Fourneau du Nether",
+   "icone": "mynethersdelight:nether_bricks_stove",
+   "x": 22,
+   "y": -4,
+   "apres": [
+    "p_palier2",
+    "cu_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:nether_bricks_stove",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "My Nether's Delight : 3 briques du Nether + 4 briques de roche noire polie + 1 feu de camp"
+  },
+  {
+   "cle": "cu_ne_hoglin",
+   "repere": "Filet de hoglin",
+   "icone": "mynethersdelight:hoglin_loin",
+   "x": 24,
+   "y": -4,
+   "apres": [
+    "cu_ne_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:hoglin_loin",
+     1
+    ],
+    [
+     "item",
+     "mynethersdelight:hoglin_hide",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "cu_ne_saucisse",
+   "repere": "Saucisses et hot-dogs",
+   "icone": "mynethersdelight:hoglin_sausage",
+   "x": 26,
+   "y": -4,
+   "apres": [
+    "cu_ne_hoglin"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:hoglin_sausage",
+     1
+    ],
+    [
+     "item",
+     "mynethersdelight:hotdog",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "filet de hoglin sur la planche ; saucisse grillée + pain"
+  },
+  {
+   "cle": "cu_ne_festin",
+   "repere": "Hoglin farci",
+   "icone": "mynethersdelight:raw_stuffed_hoglin",
+   "x": 28,
+   "y": -4,
+   "apres": [
+    "cu_ne_saucisse",
+    "cu_jambon"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:raw_stuffed_hoglin",
+     1
+    ]
+   ],
+   "xp": 150
+  },
+  {
+   "cle": "cu_ne_strider",
+   "repere": "Arpenteur",
+   "icone": "mynethersdelight:strider_slice",
+   "x": 22,
+   "y": -6,
+   "apres": [
+    "cu_ne_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:strider_slice",
+     1
+    ],
+    [
+     "item",
+     "mynethersdelight:minced_strider",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "tranche d'arpenteur sur la planche : hachis + 2 ficelles"
+  },
+  {
+   "cle": "cu_ne_ghast",
+   "repere": "Ghast",
+   "icone": "mynethersdelight:ghasta",
+   "x": 24,
+   "y": -6,
+   "apres": [
+    "cu_ne_strider"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:ghasta",
+     1
+    ],
+    [
+     "item",
+     "mynethersdelight:ghasmati",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "ghasta sur la planche : 2 ghasmati"
+  },
+  {
+   "cle": "cu_ne_couteau",
+   "repere": "Couteau en netherite",
+   "icone": "farmersdelight:netherite_knife",
+   "x": 26,
+   "y": -6,
+   "apres": [
+    "p_palier2",
+    "cu_couteaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:netherite_knife",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "couteau en diamant + lingot de netherite à la table de forgeron"
+  },
+  {
+   "cle": "cu_ne_piment",
+   "repere": "Piment",
+   "icone": "mynethersdelight:bullet_pepper",
+   "x": 22,
+   "y": -2,
+   "apres": [
+    "cu_ne_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:bullet_pepper",
+     1
+    ],
+    [
+     "item",
+     "mynethersdelight:pepper_powder",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "piment sur la planche : 2 poudres de piment"
+  },
+  {
+   "cle": "cu_ne_compost",
+   "repere": "Compost des âmes",
+   "icone": "mynethersdelight:letios_compost",
+   "x": 24,
+   "y": -2,
+   "apres": [
+    "cu_ne_piment",
+    "cu_compost"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:letios_compost",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "sable ou terre des âmes à la place de la terre"
+  },
+  {
+   "cle": "cu_ne_salade",
+   "repere": "Salade du Nether",
+   "icone": "farmersdelight:nether_salad",
+   "x": 26,
+   "y": -2,
+   "apres": [
+    "cu_ne_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:nether_salad",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "champignon carmin + champignon biscornu + bol"
+  },
+  {
+   "cle": "cu_en_couteau",
+   "repere": "Couteaux de l'End",
+   "icone": "ends_delight:end_stone_knife",
+   "x": 22,
+   "y": 6,
+   "apres": [
+    "p_palier3",
+    "cu_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:end_stone_knife",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:purpur_knife",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "End's Delight : pierre de l'End ou bloc de purpur + 1 chorus éclaté en guise de manche"
+  },
+  {
+   "cle": "cu_en_fourneau",
+   "repere": "Fourneau de l'End",
+   "icone": "ends_delight:end_stove",
+   "x": 24,
+   "y": 6,
+   "apres": [
+    "cu_en_couteau",
+    "cu_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:end_stove",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "3 chorus éclatés + 4 briques de pierre de l'End + 1 feu de camp"
+  },
+  {
+   "cle": "cu_en_chorus",
+   "repere": "Chorus en cuisine",
+   "icone": "ends_delight:chorus_fruit_grain",
+   "x": 22,
+   "y": 8,
+   "apres": [
+    "cu_en_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:chorus_fruit_grain",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:dried_chorus_flower",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:chorus_cookie",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "fruit de chorus sur la planche ; fleur de chorus au four ; 2 blés + grains de chorus"
+  },
+  {
+   "cle": "cu_en_shulker",
+   "repere": "Viande de shulker",
+   "icone": "ends_delight:shulker_meat",
+   "x": 24,
+   "y": 8,
+   "apres": [
+    "cu_en_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:shulker_meat",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:shulker_meat_slice",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "tranches : viande sur la planche"
+  },
+  {
+   "cle": "cu_en_enderman",
+   "repere": "Cartilage d'enderman",
+   "icone": "ends_delight:enderman_gristle",
+   "x": 26,
+   "y": 8,
+   "apres": [
+    "cu_en_shulker"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:enderman_gristle",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:ender_pearl_grain",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "perle de l'Ender sur la planche : grains de perle"
+  },
+  {
+   "cle": "cu_en_dragon",
+   "repere": "Viande de dragon",
+   "icone": "ends_delight:dragon_leg",
+   "x": 26,
+   "y": 6,
+   "apres": [
+    "cu_en_fourneau",
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:dragon_leg",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:raw_dragon_meat",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "cuisse sur la planche : viande de dragon + poudre d'os"
+  },
+  {
+   "cle": "cu_en_dent",
+   "repere": "Couteau en dent de dragon",
+   "icone": "ends_delight:dragon_tooth",
+   "x": 28,
+   "y": 6,
+   "apres": [
+    "cu_en_dragon"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:dragon_tooth",
+     1
+    ],
+    [
+     "item",
+     "ends_delight:dragon_tooth_knife",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : couteau en coquille d'œuf de dragon + dent de dragon"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 19.5,
+   "y": -4
+  },
+  {
+   "quete": "p_palier3",
+   "x": 19.5,
+   "y": 6
+  }
+ ]
+}

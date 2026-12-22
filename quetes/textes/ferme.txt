@@ -1,0 +1,419 @@
+# Textes du chapitre « ferme » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:ferme]
+titre: Ferme et élevage
+sous-titre:
+
+
+[fe_debut]
+# tâche : case à cocher
+titre: Ferme et élevage
+sous-titre:
+
+
+[fe_recolte]
+# tâche : case à cocher
+# après : fe_debut
+titre: Récolter au clic droit
+sous-titre:
+
+
+[fe_marche]
+# tâche : obtenir farmingforblockheads:market x1
+# après : fe_recolte
+# note : Farming for Blockheads : 2 planches + 1 laine rouge + 5 bûches. Vend graines, pousses et engrais contre des émeraudes
+titre: Étal de marché
+sous-titre:
+
+
+[fe_achats]
+# tâche : obtenir minecraft:emerald x8
+# après : fe_marche
+# note : le marché propose notamment graines de chou, de tomate, de maïs, de lin, riz, compost et sol riche
+titre: Acheter au marché
+sous-titre:
+
+
+[fe_engrais]
+# tâche : obtenir farmingforblockheads:green_fertilizer x1
+# tâche : obtenir farmingforblockheads:red_fertilizer x1
+# tâche : obtenir farmingforblockheads:yellow_fertilizer x1
+# après : fe_achats
+# note : 3 teintures + 2 pépites d'or + graines de blé + 3 blés (vert), 3 poudres d'os (rouge) ou 3 terres (jaune). Vert : plus de récolte ; rouge : pousse plus vite ; jaune : empêche le piétinement
+titre: Engrais
+sous-titre:
+
+
+[fe_terre]
+# tâche : case à cocher
+# après : fe_engrais
+titre: Terre fertilisée
+sous-titre:
+
+
+[fe_lin]
+# tâche : obtenir supplementaries:flax_seeds x1
+# tâche : obtenir supplementaries:flax x7
+# après : fe_recolte
+# note : Supplementaries. Graines de lin vendues au marché
+titre: Lin
+sous-titre:
+
+
+[fe_corde]
+# tâche : obtenir supplementaries:rope x4
+# après : fe_lin
+# note : 3 lins
+titre: Corde
+sous-titre:
+
+
+[fe_sac]
+# tâche : obtenir supplementaries:sack x1
+# après : fe_lin
+# note : 7 lins (ou 7 toiles de Farmer's Delight) + 1 ficelle
+titre: Sac
+sous-titre:
+
+
+[fe_fourrage]
+# tâche : obtenir supplementaries:fodder x1
+# après : fe_lin
+# note : 1 botte de foin + 1 bloc de lin (9 lins)
+titre: Fourrage
+sous-titre:
+
+
+[fe_jarre]
+# tâche : obtenir supplementaries:jar x1
+# après : fe_recolte
+# note : 7 verres + 1 dalle en bois
+titre: Jarre
+sous-titre:
+
+
+[fe_planteur]
+# tâche : obtenir supplementaries:planter x1
+# après : fe_jarre
+# note : 7 briques + 1 poudre d'os + 1 terre (ou sol riche)
+titre: Jardinière en briques
+sous-titre:
+
+
+[fe_bac]
+# tâche : obtenir supplementaries:flower_box x1
+# après : fe_planteur
+# note : 5 dalles en bois + 1 terre
+titre: Bac à fleurs
+sous-titre:
+
+
+[fe_reproduction]
+# tâche : case à cocher
+# après : fe_debut
+titre: Qui mange quoi
+sous-titre:
+
+
+[fe_mangeoire]
+# tâche : obtenir animal_feeding_trough:feeding_trough x1
+# après : fe_reproduction
+# note : Animal Feeding Trough : 5 dalles en bois
+titre: Mangeoire
+sous-titre:
+
+
+[fe_auge]
+# tâche : obtenir farmingforblockheads:feeding_trough x1
+# après : fe_mangeoire
+# note : 4 planches + 1 carotte dorée + 1 botte de foin. Nourrit seule les animaux prêts à se reproduire
+titre: Auge de reproduction
+sous-titre:
+
+
+[fe_nid]
+# tâche : obtenir farmingforblockheads:chicken_nest x1
+# après : fe_auge
+# note : 2 planches + 1 botte de foin. Ramasse les œufs pondus
+titre: Nid à poules
+sous-titre:
+
+
+[fe_fumier]
+# tâche : obtenir manure:manure x4
+# après : fe_mangeoire
+titre: Fumier
+sous-titre:
+
+
+[fe_abeilles]
+# tâche : case à cocher
+# après : fe_reproduction
+titre: Trouver des abeilles
+sous-titre:
+
+
+[fe_rayon]
+# tâche : obtenir minecraft:shears x1
+# tâche : obtenir minecraft:campfire x1
+# tâche : obtenir minecraft:honeycomb x3
+# après : fe_abeilles
+# note : cisailles sur un nid plein ; un feu de camp dessous calme les abeilles
+titre: Rayons de miel
+sous-titre:
+
+
+[fe_ruche]
+# tâche : obtenir minecraft:beehive x1
+# après : fe_rayon
+# note : 6 planches + 3 rayons de miel
+titre: Ruche
+sous-titre:
+
+
+[fe_miel]
+# tâche : obtenir minecraft:honey_bottle x4
+# tâche : obtenir minecraft:honey_block x1
+# après : fe_ruche
+# note : fiole vide sur une ruche pleine ; 4 bouteilles de miel font un bloc
+titre: Miel
+sous-titre:
+
+
+[fe_perchoir]
+# tâche : obtenir create_integrated_farming:roost x1
+# après : fe_debut
+# note : Create Integrated Farming : 4 bambous + 3 bottes de foin (ou 3 toiles) + 1 blé
+titre: Perchoir
+sous-titre:
+
+
+[fe_poule]
+# tâche : obtenir create_integrated_farming:chicken_roost x1
+# après : fe_perchoir
+titre: Poule au perchoir
+sous-titre:
+
+
+[fe_filet]
+# tâche : obtenir create_integrated_farming:fishing_net x1
+# après : fe_perchoir
+# note : 1 laine brune (ou 1 filet de sécurité) + 2 bâtons + 1 alliage d'andésite. Pêche en se déplaçant sur une machine
+titre: Filet de pêche
+sous-titre:
+
+
+[fe_moisson]
+# tâche : obtenir create:mechanical_harvester x1
+# après : fe_perchoir
+# note : 4 alliages d'andésite + 2 plaques de fer + 1 carter en andésite
+titre: Moissonneuse mécanique
+sous-titre:
+
+
+[fe_aspirateur]
+# tâche : obtenir create_integrated_farming:vacuum_harvester x1
+# après : p_palier2, fe_moisson
+# note : moissonneuse mécanique + ventilateur + carter en laiton + goulotte
+titre: Moissonneuse aspirante
+sous-titre:
+
+
+[fe_filet_lave]
+# tâche : obtenir create_integrated_farming:lava_fishing_net x1
+# après : p_palier2, fe_filet
+# note : 6 chaînes + 2 bâtons de blaze + 1 alliage d'andésite
+titre: Filet de pêche à lave
+sous-titre:
+
+
+[fe_noix_cendre]
+# tâche : obtenir garnished:cinder_peanut x1
+# après : p_palier2, fe_noix_garnie
+# note : déployeur : cacahuète garnie + farine de cendre
+titre: Noix à la cendre
+sous-titre:
+
+
+[fe_noix]
+# tâche : obtenir garnished:ungarnished_peanut x4
+# après : fe_debut
+# note : Create Garnished : les feuilles des arbres à noix lâchent des noix brutes
+titre: Arbres à noix
+sous-titre:
+
+
+[fe_noix_cassee]
+# tâche : obtenir garnished:cracked_peanut x4
+# après : fe_noix
+# note : meule ou roues de broyage
+titre: Casser les noix
+sous-titre:
+
+
+[fe_noix_garnie]
+# tâche : obtenir garnished:peanut x4
+# après : fe_noix_cassee
+# note : bec verseur avec du garnish liquide, ou déployeur avec du composé de garnish
+titre: Garnir les noix
+sous-titre:
+
+
+[fe_noix_sucree]
+# tâche : obtenir garnished:sweetened_peanut x1
+# tâche : obtenir garnished:nut_mix x1
+# après : fe_noix_garnie
+# note : noix garnie + sucre ; 2 noix garnies + des baies
+titre: Noix sucrées et mélange
+sous-titre:
+
+
+[fe_noix_farine]
+# tâche : obtenir garnished:nut_flour x1
+# après : fe_noix_cassee
+# note : 3 noix cassées
+titre: Farine de noix
+sous-titre:
+
+
+[fe_noix_miel]
+# tâche : obtenir garnished:honeyed_peanut x1
+# tâche : obtenir garnished:chocolate_glazed_peanut x1
+# après : fe_noix_garnie
+# note : bec verseur : noix garnie + miel ou chocolat
+titre: Noix au miel et au chocolat
+sous-titre:
+
+
+[fe_faune]
+# tâche : case à cocher
+# après : fe_debut
+titre: Faune sauvage
+sous-titre:
+
+
+[fe_na_filet]
+# tâche : obtenir naturalist:capture_net x1
+# après : fe_faune
+# note : Naturalist : 3 bambous + 3 ficelles
+titre: Filet de capture
+sous-titre:
+
+
+[fe_na_gibier]
+# tâche : obtenir naturalist:venison x1
+# tâche : obtenir naturalist:cooked_venison x1
+# après : fe_na_filet
+# note : venaison cuite au four
+titre: Gibier
+sous-titre:
+
+
+[fe_na_canard]
+# tâche : obtenir naturalist:duck x1
+# tâche : obtenir naturalist:duck_egg x1
+# après : fe_na_gibier
+titre: Canards
+sous-titre:
+
+
+[fe_na_peau]
+# tâche : obtenir naturalist:hide x3
+# tâche : obtenir naturalist:knapsack x1
+# après : fe_na_gibier
+# note : besace : 3 peaux
+titre: Peau et besace
+sous-titre:
+
+
+[fe_na_sifflet]
+# tâche : obtenir naturalist:whistle x1
+# après : fe_na_peau
+# note : 1 lingot de cuivre + 1 ficelle
+titre: Sifflet
+sous-titre:
+
+
+[fe_ec_coco]
+# tâche : obtenir ecologics:coconut x1
+# tâche : obtenir ecologics:coconut_slice x1
+# après : fe_faune
+titre: Noix de coco
+sous-titre:
+
+
+[fe_ec_crabe]
+# tâche : obtenir ecologics:crab_claw x1
+# tâche : obtenir ecologics:crab_meat x1
+# tâche : obtenir ecologics:tropical_stew x1
+# après : fe_ec_coco
+# note : Ecologics : pince cuite au four ; ragoût : tranche de coco + chair de crabe
+titre: Crabes des cocotiers
+sous-titre:
+
+
+[fe_ec_figue]
+# tâche : obtenir ecologics:prickly_pear x1
+# tâche : obtenir ecologics:cooked_prickly_pear x1
+# après : fe_faune
+# note : figue cuite au four
+titre: Figues de Barbarie
+sous-titre:
+
+
+[fe_ec_erable]
+# tâche : obtenir ecologics:spile x1
+# tâche : obtenir ecologics:maple_syrup_bottle x1
+# après : fe_faune
+# note : chalumeau : 1 pépite de fer + 1 lingot de fer
+titre: Sirop d'érable
+sous-titre:
+
+
+[fe_ec_noix]
+# tâche : obtenir ecologics:walnut x1
+# tâche : obtenir ecologics:maple_cookie x1
+# après : fe_ec_erable
+# note : biscuit : sirop d'érable + 2 blés
+titre: Noyers
+sous-titre:
+
+
+[fe_ri_village]
+# tâche : case à cocher
+# après : fe_faune
+titre: Village de Ribbits
+sous-titre:
+
+
+[fe_ri_marchand]
+# tâche : case à cocher
+# après : fe_ri_village
+titre: Grenouilles marchandes
+sous-titre:
+
+
+[fe_ri_maraca]
+# tâche : obtenir ribbits:maraca x1
+# après : fe_ri_marchand
+titre: Maracas
+sous-titre:
+
+
+[fe_ri_marais]
+# tâche : obtenir ribbits:toadstool x1
+# tâche : obtenir ribbits:giant_lilypad x1
+# tâche : obtenir ribbits:mossy_oak_planks x1
+# après : fe_ri_village
+# note : planches moussues : planches de chêne + bloc de mousse ou liane
+titre: Plantes du marais
+sous-titre:
+

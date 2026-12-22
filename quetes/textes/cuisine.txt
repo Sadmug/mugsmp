@@ -1,0 +1,1057 @@
+# Textes du chapitre « cuisine » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:cuisine]
+titre: Cuisine
+sous-titre:
+
+
+[cu_debut]
+# tâche : case à cocher
+titre: Farmer's Delight
+sous-titre:
+
+
+[cu_couteau]
+# tâche : obtenir farmersdelight:flint_knife x1
+# après : cu_debut
+# note : 1 silex + 1 bâton. Les couteaux existent aussi en fer, or, diamant, netherite
+titre: Couteau en silex
+sous-titre:
+
+
+[cu_planche]
+# tâche : obtenir farmersdelight:cutting_board x1
+# après : cu_couteau
+# note : 2 bâtons + 4 planches. On pose l'ingrédient puis clic droit avec un couteau (ou une hache pour le bois)
+titre: Planche à découper
+sous-titre:
+
+
+[cu_fourneau]
+# tâche : obtenir farmersdelight:stove x1
+# après : cu_planche
+# note : 3 lingots de fer + 4 blocs de briques + 1 feu de camp. Cuit comme un feu de camp et chauffe poêle et marmite
+titre: Fourneau
+sous-titre:
+
+
+[cu_poele]
+# tâche : obtenir farmersdelight:skillet x1
+# après : cu_fourneau
+# note : 4 lingots de fer + 1 brique
+titre: Poêle
+sous-titre:
+
+
+[cu_marmite]
+# tâche : obtenir farmersdelight:cooking_pot x1
+# après : cu_poele
+# note : 2 briques + 1 pelle en bois + 5 lingots de fer + 1 seau d'eau. Doit être posée sur une source de chaleur
+titre: Marmite
+sous-titre:
+
+
+[cu_varie]
+# tâche : case à cocher
+# après : cu_debut
+titre: Manger varié
+sous-titre:
+
+
+[cu_livre]
+# tâche : obtenir solonion:food_book x1
+# après : cu_varie
+# note : Spice of Life Onion : 1 livre + 1 pomme de terre
+titre: Livre des repas
+sous-titre:
+
+
+[cu_boite]
+# tâche : obtenir solonion:lunchbag x1
+# tâche : obtenir solonion:lunchbox x1
+# après : cu_livre
+# note : sac : 6 papiers ; boîte : sac amélioré avec 1 bloc de fer ; boîte dorée : boîte + 1 bloc d'or
+titre: Sac et boîte à repas
+sous-titre:
+
+
+[cu_appleskin]
+# tâche : case à cocher
+# après : cu_debut
+titre: Lire la faim
+sous-titre:
+
+
+[cu_sauvages]
+# tâche : case à cocher
+# après : cu_couteau
+titre: Cultures sauvages
+sous-titre:
+
+
+[cu_chou]
+# tâche : obtenir farmersdelight:cabbage_seeds x1
+# tâche : obtenir farmersdelight:cabbage x1
+# après : cu_sauvages
+# note : chou sauvage sur la planche : graines de chou + teinture jaune
+titre: Choux
+sous-titre:
+
+
+[cu_tomate]
+# tâche : obtenir farmersdelight:tomato_seeds x1
+# tâche : obtenir farmersdelight:tomato x1
+# après : cu_sauvages
+# note : tomate sauvage sur la planche : graines + tomate + teinture verte. Une tomate donne aussi des graines en fabrication
+titre: Tomates
+sous-titre:
+
+
+[cu_oignon]
+# tâche : obtenir farmersdelight:onion x4
+# après : cu_sauvages
+titre: Oignons
+sous-titre:
+
+
+[cu_riz]
+# tâche : obtenir farmersdelight:rice x4
+# après : cu_sauvages
+# note : riz sauvage ou panicule de riz sur la planche : riz + paille
+titre: Riz
+sous-titre:
+
+
+[cu_paille]
+# tâche : obtenir farmersdelight:straw x8
+# après : cu_couteau
+# note : herbe coupée au couteau (1 chance sur 5), blé et riz mûrs récoltés au couteau
+titre: Paille
+sous-titre:
+
+
+[cu_corde]
+# tâche : obtenir farmersdelight:rope x4
+# après : cu_paille
+# note : 2 pailles
+titre: Corde
+sous-titre:
+
+
+[cu_filet]
+# tâche : obtenir farmersdelight:safety_net x1
+# après : cu_corde
+# note : 4 cordes
+titre: Filet de sécurité
+sous-titre:
+
+
+[cu_toile]
+# tâche : obtenir farmersdelight:canvas x3
+# après : cu_paille
+# note : 4 pailles
+titre: Toile
+sous-titre:
+
+
+[cu_panier]
+# tâche : obtenir farmersdelight:wooden_basket x1
+# après : cu_toile
+# note : 4 bâtons + 3 toiles (ou 4 bambous + 3 toiles)
+titre: Panier
+sous-titre:
+
+
+[cu_tatami]
+# tâche : obtenir farmersdelight:tatami x1
+# après : cu_toile
+# note : 2 toiles + 2 pailles
+titre: Tatami
+sous-titre:
+
+
+[cu_ecorce]
+# tâche : obtenir farmersdelight:tree_bark x4
+# après : cu_planche
+# note : bûche sur la planche avec une hache : bûche écorcée + écorce
+titre: Écorce
+sous-titre:
+
+
+[cu_compost]
+# tâche : obtenir farmersdelight:organic_compost x1
+# après : cu_paille, cu_ecorce
+# note : 1 terre + 2 pailles + 2 poudres d'os + 4 écorces, ou 1 terre + 2 chairs putréfiées + 2 pailles + 4 poudres d'os
+titre: Compost organique
+sous-titre:
+
+
+[cu_sol_riche]
+# tâche : obtenir farmersdelight:rich_soil x1
+# après : cu_compost
+titre: Sol riche
+sous-titre:
+
+
+[cu_colonie]
+# tâche : obtenir farmersdelight:brown_mushroom_colony x1
+# après : cu_sol_riche
+titre: Colonie de champignons
+sous-titre:
+
+
+[cu_decoupes]
+# tâche : obtenir farmersdelight:minced_beef x1
+# tâche : obtenir farmersdelight:chicken_cuts x1
+# tâche : obtenir farmersdelight:bacon x1
+# tâche : obtenir farmersdelight:mutton_chops x1
+# après : cu_planche
+# note : bœuf, poulet, porc et mouton crus sur la planche, au couteau
+titre: Découper la viande
+sous-titre:
+
+
+[cu_poisson]
+# tâche : obtenir farmersdelight:cod_slice x1
+# tâche : obtenir farmersdelight:salmon_slice x1
+# après : cu_decoupes
+# note : morue et saumon crus sur la planche, au couteau
+titre: Filets de poisson
+sous-titre:
+
+
+[cu_jambon]
+# tâche : obtenir farmersdelight:ham x1
+# après : cu_decoupes
+# note : tombe parfois d'un cochon tué avec un couteau (jamais s'il brûle)
+titre: Jambon
+sous-titre:
+
+
+[cu_jambon_fume]
+# tâche : obtenir farmersdelight:smoked_ham x1
+# après : cu_jambon
+# note : jambon au fumoir uniquement
+titre: Jambon fumé
+sous-titre:
+
+
+[cu_armoire]
+# tâche : obtenir farmersdelight:{bois}_cabinet x1 (Placard (bois au choix))
+# après : cu_planche
+# note : 6 dalles + 2 trappes du même bois
+titre: Armoire
+sous-titre:
+
+
+[cu_caisses]
+# tâche : obtenir farmersdelight:carrot_crate x1
+# tâche : obtenir farmersdelight:rice_bag x1
+# après : cu_armoire
+# note : 9 carottes ; 9 riz. Se défont en fabrication
+titre: Caisses et sacs
+sous-titre:
+
+
+[cu_crate]
+# tâche : obtenir cratedelight:apple_crate x1
+# tâche : obtenir cratedelight:egg_crate x1
+# tâche : obtenir cratedelight:sugar_bag x1
+# après : cu_caisses
+# note : 9 pommes ; 9 œufs ; 9 sucres
+titre: Crate Delight
+sous-titre:
+
+
+[cu_grillades]
+# tâche : obtenir farmersdelight:fried_egg x1
+# tâche : obtenir farmersdelight:beef_patty x1
+# tâche : obtenir farmersdelight:cooked_bacon x1
+# après : cu_fourneau, cu_decoupes
+# note : œuf, bœuf haché et bacon : four, fumoir, feu de camp ou fourneau
+titre: Cuire sur le fourneau
+sous-titre:
+
+
+[cu_hamburger]
+# tâche : obtenir farmersdelight:hamburger x1
+# après : cu_grillades, cu_chou, cu_tomate, cu_oignon
+# note : pain + steak haché + chou + tomate + oignon
+titre: Hamburger
+sous-titre:
+
+
+[cu_sandwichs]
+# tâche : obtenir farmersdelight:egg_sandwich x1
+# tâche : obtenir farmersdelight:bacon_sandwich x1
+# tâche : obtenir farmersdelight:chicken_sandwich x1
+# après : cu_hamburger
+titre: Sandwichs
+sous-titre:
+
+
+[cu_brochette]
+# tâche : obtenir farmersdelight:barbecue_stick x1
+# après : cu_sandwichs
+# note : tomate + oignon + viande cuite + bâton
+titre: Brochette
+sous-titre:
+
+
+[cu_couteaux]
+# tâche : obtenir farmersdelight:iron_knife x1
+# tâche : obtenir farmersdelight:diamond_knife x1
+# après : cu_couteau
+# note : 1 lingot de fer ou 1 diamant + 1 bâton
+titre: Couteaux en fer et diamant
+sous-titre:
+
+
+[cu_pate]
+# tâche : obtenir farmersdelight:wheat_dough x1
+# après : cu_poele
+# note : 3 blés + 1 œuf
+titre: Pâte à blé
+sous-titre:
+
+
+[cu_pates]
+# tâche : obtenir farmersdelight:raw_pasta x1
+# après : cu_pate
+# note : pâte sur la planche, au couteau
+titre: Pâtes crues
+sous-titre:
+
+
+[cu_croute]
+# tâche : obtenir farmersdelight:pie_crust x1
+# après : cu_pate
+# note : 3 blés + 1 bouteille de lait. Bouteilles de lait : 1 seau de lait + 4 fioles
+titre: Fond de tarte
+sous-titre:
+
+
+[cu_riz_cuit]
+# tâche : obtenir farmersdelight:cooked_rice x1
+# après : cu_marmite, cu_riz
+# note : marmite : 1 riz, servi dans un bol
+titre: Riz cuit
+sous-titre:
+
+
+[cu_riz_plats]
+# tâche : obtenir farmersdelight:fried_rice x1
+# tâche : obtenir farmersdelight:mushroom_rice x1
+# après : cu_riz_cuit
+# note : marmite. Riz sauté : riz + œuf + carotte + oignon
+titre: Plats de riz
+sous-titre:
+
+
+[cu_sushis]
+# tâche : obtenir farmersdelight:kelp_roll x1
+# tâche : obtenir farmersdelight:salmon_roll x1
+# tâche : obtenir farmersdelight:cod_roll x1
+# après : cu_riz_plats, cu_poisson
+# note : saumon ou morue : 2 filets + 1 riz cuit ; algue : 2 riz cuits + 1 légume + 3 algues séchées
+titre: Rouleaux
+sous-titre:
+
+
+[cu_sauce]
+# tâche : obtenir farmersdelight:tomato_sauce x1
+# après : cu_marmite, cu_tomate
+# note : marmite : 2 tomates, servie dans un bol
+titre: Sauce tomate
+sous-titre:
+
+
+[cu_pates_plats]
+# tâche : obtenir farmersdelight:pasta_with_meatballs x1
+# tâche : obtenir farmersdelight:vegetable_noodles x1
+# après : cu_sauce, cu_pates
+# note : marmite. Boulettes : bœuf haché + pâtes + sauce tomate
+titre: Plats de pâtes
+sous-titre:
+
+
+[cu_chien]
+# tâche : obtenir farmersdelight:dog_food x1
+# après : cu_marmite
+# note : marmite : chair putréfiée + poudre d'os + viande crue + riz
+titre: Pâtée pour chien
+sous-titre:
+
+
+[cu_cheval]
+# tâche : obtenir farmersdelight:horse_feed x1
+# après : cu_chien
+# note : 1 botte de foin (ou de riz) + 2 pommes + 1 carotte dorée
+titre: Friandise pour cheval
+sous-titre:
+
+
+[cu_soupes]
+# tâche : obtenir farmersdelight:vegetable_soup x1
+# tâche : obtenir farmersdelight:chicken_soup x1
+# tâche : obtenir farmersdelight:pumpkin_soup x1
+# tâche : obtenir farmersdelight:onion_soup x1
+# après : cu_marmite
+# note : marmite, servies dans un bol
+titre: Soupes
+sous-titre:
+
+
+[cu_ragouts]
+# tâche : obtenir farmersdelight:beef_stew x1
+# tâche : obtenir farmersdelight:fish_stew x1
+# tâche : obtenir farmersdelight:baked_cod_stew x1
+# après : cu_soupes
+# note : marmite. Ragoût de bœuf : bœuf cru + carotte + pomme de terre
+titre: Ragoûts
+sous-titre:
+
+
+[cu_mijotes]
+# tâche : obtenir farmersdelight:ratatouille x1
+# tâche : obtenir farmersdelight:dumplings x1
+# tâche : obtenir farmersdelight:cabbage_rolls x1
+# après : cu_ragouts
+titre: Plats mijotés
+sous-titre:
+
+
+[cu_boissons]
+# tâche : obtenir farmersdelight:apple_cider x1
+# tâche : obtenir farmersdelight:hot_cocoa x1
+# tâche : obtenir farmersdelight:melon_juice x1
+# après : cu_marmite
+# note : cidre : 2 pommes + sucre ; chocolat : lait + sucre + 2 cacaos (marmite). Jus de pastèque : 4 tranches + sucre + fiole (fabrication)
+titre: Boissons chaudes et jus
+sous-titre:
+
+
+[cu_salades]
+# tâche : obtenir farmersdelight:mixed_salad x1
+# tâche : obtenir farmersdelight:fruit_salad x1
+# après : cu_chou, cu_tomate
+# note : fabrication, avec un bol
+titre: Salades
+sous-titre:
+
+
+[cu_assiettes]
+# tâche : obtenir farmersdelight:steak_and_potatoes x1
+# tâche : obtenir farmersdelight:grilled_salmon x1
+# tâche : obtenir farmersdelight:bacon_and_eggs x1
+# après : cu_riz_cuit, cu_oignon
+# note : fabrication, avec un bol
+titre: Assiettes composées
+sous-titre:
+
+
+[cu_tartes]
+# tâche : obtenir farmersdelight:apple_pie x1
+# tâche : obtenir farmersdelight:chocolate_pie x1
+# tâche : obtenir farmersdelight:sweet_berry_cheesecake x1
+# après : cu_croute
+# note : fond de tarte + garniture. Se coupent en 4 parts au couteau une fois posées
+titre: Tartes
+sous-titre:
+
+
+[cu_douceurs]
+# tâche : obtenir farmersdelight:sweet_berry_cookie x1
+# tâche : obtenir farmersdelight:honey_cookie x1
+# tâche : obtenir farmersdelight:melon_popsicle x1
+# après : cu_tartes
+titre: Biscuits et glaces
+sous-titre:
+
+
+[cu_festins]
+# tâche : obtenir farmersdelight:roast_chicken_block x1
+# après : cu_marmite, cu_oignon
+# note : festin à poser, plusieurs parts servies au bol : oignon, œuf, pain, 2 carottes, poulet cuit, 2 pommes de terre cuites, bol
+titre: Poulet rôti
+sous-titre:
+
+
+[cu_citrouille]
+# tâche : obtenir farmersdelight:stuffed_pumpkin_block x1
+# après : cu_festins, cu_riz
+# note : marmite, servie dans une citrouille
+titre: Citrouille farcie
+sous-titre:
+
+
+[cu_jambon_miel]
+# tâche : obtenir farmersdelight:honey_glazed_ham_block x1
+# après : cu_festins, cu_jambon_fume, cu_riz_cuit
+titre: Jambon glacé au miel
+sous-titre:
+
+
+[cu_hachis]
+# tâche : obtenir farmersdelight:shepherds_pie_block x1
+# après : cu_festins
+titre: Hachis parmentier
+sous-titre:
+
+
+[cu_medley]
+# tâche : obtenir farmersdelight:rice_roll_medley_block x1
+# après : cu_festins, cu_sushis
+titre: Plateau de rouleaux
+sous-titre:
+
+
+[cu_md_couteaux]
+# tâche : obtenir moredelight:wooden_knife x1
+# tâche : obtenir moredelight:stone_knife x1
+# après : cu_debut
+# note : More Delight : 1 planche ou 1 pierre taillée + 1 bâton
+titre: Couteaux en bois et pierre
+sous-titre:
+
+
+[cu_md_toasts]
+# tâche : obtenir moredelight:bread_slice x1
+# tâche : obtenir moredelight:toast x1
+# tâche : obtenir moredelight:toast_with_honey x1
+# après : cu_md_couteaux, cu_planche
+# note : pain sur la planche ; tranche cuite au four ; toast + bouteille de miel
+titre: Tranches et toasts
+sous-titre:
+
+
+[cu_md_patates]
+# tâche : obtenir moredelight:diced_potatoes x1
+# tâche : obtenir moredelight:mashed_potatoes x1
+# tâche : obtenir moredelight:potato_salad x1
+# après : cu_md_toasts, cu_marmite
+# note : dés : pomme de terre sur la planche ; purée : lait + 2 dés ; salade : œuf + dés + oignon (marmite)
+titre: Pommes de terre
+sous-titre:
+
+
+[cu_md_burgers]
+# tâche : obtenir moredelight:simple_hamburger x1
+# tâche : obtenir moredelight:loaded_hamburger x1
+# après : cu_md_patates, cu_hamburger
+titre: Burgers
+sous-titre:
+
+
+[cu_mais]
+# tâche : obtenir corn_delight:corn_seeds x1
+# tâche : obtenir corn_delight:corn x1
+# après : cu_sauvages
+# note : Corn Delight : maïs sauvage sur la planche : graines + paille ; un épi donne des graines
+titre: Maïs
+sous-titre:
+
+
+[cu_mais_cuit]
+# tâche : obtenir corn_delight:grilled_corn x1
+# tâche : obtenir corn_delight:popcorn x1
+# après : cu_mais
+# note : épi ou graines au four, au fumoir ou au feu de camp
+titre: Maïs grillé et pop-corn
+sous-titre:
+
+
+[cu_tortilla]
+# tâche : obtenir corn_delight:tortilla x1
+# tâche : obtenir corn_delight:taco x1
+# après : cu_mais_cuit, cu_oignon
+# note : tortilla crue : 3 maïs + seau d'eau, puis cuisson
+titre: Tortillas et tacos
+sous-titre:
+
+
+[cu_pain_mais]
+# tâche : obtenir corn_delight:cornbread x1
+# tâche : obtenir corn_delight:caramel_popcorn x1
+# après : cu_tortilla
+# note : pâte : 2 maïs + lait + œuf, puis cuisson ; pop-corn + sucre
+titre: Pain de maïs
+sous-titre:
+
+
+[cu_cd_sel]
+# tâche : obtenir culturaldelights:salt x4
+# après : cu_debut
+titre: Sel
+sous-titre:
+
+
+[cu_cd_legumes]
+# tâche : obtenir culturaldelights:cucumber_seeds x1
+# tâche : obtenir culturaldelights:eggplant_seeds x1
+# tâche : obtenir culturaldelights:beans x1
+# après : cu_cd_sel, cu_planche
+# note : plants sauvages sur la planche : concombre + graines ; aubergine blanche + graines ; haricots
+titre: Concombres, aubergines, haricots
+sous-titre:
+
+
+[cu_cd_avocat]
+# tâche : obtenir culturaldelights:avocado x1
+# tâche : obtenir culturaldelights:avocado_toast x1
+# après : cu_cd_legumes
+# note : avocat coupé au couteau : moitiés + noyau à planter ; toast : 2 avocats + pain
+titre: Avocats
+sous-titre:
+
+
+[cu_cd_four]
+# tâche : obtenir culturaldelights:oven x1
+# après : cu_fourneau
+# note : Cultural Delights : 5 blocs de briques + 2 pierres taillées + 1 lingot de fer
+titre: Four à pain
+sous-titre:
+
+
+[cu_cd_pain]
+# tâche : obtenir culturaldelights:rustic_loaf x1
+# tâche : obtenir culturaldelights:wafer x1
+# après : cu_cd_four, cu_cd_sel, cu_pate
+# note : four à pain : 2 pâtes + sucre + sel ; pâte + sucre
+titre: Miche et gaufrette
+sous-titre:
+
+
+[cu_cd_cuve]
+# tâche : obtenir culturaldelights:vat x1
+# après : cu_cd_pain
+# note : 5 lingots de fer + 1 dalle en bois + 2 planches + 1 rayon de miel. Fermente, refroidit ou distille
+titre: Cuve
+sous-titre:
+
+
+[cu_cd_fromage]
+# tâche : obtenir culturaldelights:cheese_wheel x1
+# tâche : obtenir culturaldelights:tofu x1
+# tâche : obtenir culturaldelights:pickle x1
+# après : cu_cd_cuve, cu_cd_legumes
+# note : cuve. Meule coupée au couteau : parts de fromage
+titre: Fromage, tofu, cornichons
+sous-titre:
+
+
+[cu_cd_plats]
+# tâche : obtenir culturaldelights:tortilla x1
+# tâche : obtenir culturaldelights:refried_beans x1
+# tâche : obtenir culturaldelights:beef_burrito x1
+# après : cu_cd_fromage
+# note : pâte de maïs : seau d'eau + 3 maïs, cuite en tortilla
+titre: Cuisine du monde
+sous-titre:
+
+
+[cu_fr_baies]
+# tâche : case à cocher
+# après : cu_debut
+titre: Fruits sauvages
+sous-titre:
+
+
+[cu_fr_tranches]
+# tâche : obtenir fruitsdelight:lemon_slice x1
+# tâche : obtenir fruitsdelight:orange_slice x1
+# tâche : obtenir fruitsdelight:pineapple_slice x1
+# après : cu_fr_baies, cu_planche
+# note : sur la planche, au couteau. Le citron rend des pépins, l'ananas deux pousses
+titre: Fruits tranchés
+sous-titre:
+
+
+[cu_fr_confiture]
+# tâche : obtenir fruitsdelight:apple_jam x1
+# tâche : obtenir fruitsdelight:jam_bread x1
+# après : cu_fr_tranches, cu_marmite
+# note : marmite, servie en fiole. Tartine : pain + une confiture
+titre: Confitures
+sous-titre:
+
+
+[cu_fr_desserts]
+# tâche : obtenir fruitsdelight:lemon_tart x1
+# tâche : obtenir fruitsdelight:pineapple_pie x1
+# après : cu_fr_confiture, cu_croute
+# note : marmite, avec un fond de tarte
+titre: Desserts aux fruits
+sous-titre:
+
+
+[cu_ru_poivrons]
+# tâche : obtenir rusticdelight:bell_pepper_seeds x1
+# tâche : obtenir rusticdelight:bell_pepper_red x1
+# après : cu_sauvages
+# note : Rustic Delight : poivron sauvage sur la planche : graines + poivron + teinture
+titre: Poivrons
+sous-titre:
+
+
+[cu_ru_coton]
+# tâche : obtenir rusticdelight:cotton_seeds x1
+# tâche : obtenir rusticdelight:cotton_boll x4
+# après : cu_ru_poivrons
+# note : coton sauvage sur la planche ; 4 capsules de coton font 1 toile
+titre: Coton
+sous-titre:
+
+
+[cu_ru_cafe]
+# tâche : obtenir rusticdelight:roasted_coffee_beans x1
+# tâche : obtenir rusticdelight:coffee x1
+# après : cu_ru_coton, cu_marmite
+# note : grains torréfiés au four, café à la marmite, en fiole
+titre: Café
+sous-titre:
+
+
+[cu_ru_huile]
+# tâche : obtenir rusticdelight:cooking_oil x1
+# après : cu_marmite
+# note : marmite, en fiole
+titre: Huile de cuisson
+sous-titre:
+
+
+[cu_ru_friture]
+# tâche : obtenir rusticdelight:batter x1
+# tâche : obtenir rusticdelight:fried_chicken x1
+# tâche : obtenir rusticdelight:fried_dough x1
+# après : cu_ru_huile
+# note : pâte à frire : lait + œuf + blé (marmite, bol) ; friture : huile + pâte + ingrédient
+titre: Fritures
+sous-titre:
+
+
+[cu_ru_crepes]
+# tâche : obtenir rusticdelight:pancakes x1
+# tâche : obtenir rusticdelight:honey_pancakes x1
+# après : cu_ru_friture
+# note : pile à poser, se découpe en parts au couteau
+titre: Crêpes
+sous-titre:
+
+
+[cu_mi_tasse]
+# tâche : obtenir minersdelight:copper_cup x1
+# après : cu_debut
+# note : Miner's Delight : 3 lingots de cuivre
+titre: Tasse en cuivre
+sous-titre:
+
+
+[cu_mi_pot]
+# tâche : obtenir minersdelight:copper_pot x1
+# après : cu_mi_tasse
+# note : 1 pelle en bois + 5 lingots de cuivre + 1 seau d'eau (ou tasse d'eau)
+titre: Marmite en cuivre
+sous-titre:
+
+
+[cu_mi_carotte]
+# tâche : obtenir minersdelight:cave_carrot x1
+# tâche : obtenir minersdelight:cave_soup x1
+# après : cu_mi_pot
+# note : plant sauvage coupé aux cisailles sur la planche. Soupe : carotte des cavernes + champignon rouge + 2 bruns
+titre: Carottes des cavernes
+sous-titre:
+
+
+[cu_mi_chauve]
+# tâche : obtenir minersdelight:smoked_bat_wing x1
+# tâche : obtenir minersdelight:sticky_basket x1
+# après : cu_mi_carotte
+# note : aile de chauve-souris cuite ; panier collant : 4 bâtons + 3 toiles d'araignée
+titre: Cuisine de mineur
+sous-titre:
+
+
+[cu_oc_algues]
+# tâche : obtenir oceansdelight:seagrass_salad x1
+# tâche : obtenir oceansdelight:honey_fried_kelp x1
+# après : cu_marmite
+# note : Ocean's Delight : herbe marine + bol ; miel + algue séchée (marmite)
+titre: Algues
+sous-titre:
+
+
+[cu_oc_tentacules]
+# tâche : obtenir oceansdelight:tentacles x1
+# tâche : obtenir oceansdelight:cut_tentacles x1
+# tâche : obtenir oceansdelight:squid_rings x1
+# après : cu_oc_algues, cu_pate
+# note : tentacules coupés sur la planche ; anneaux : tentacules coupés + pâte (marmite, bol)
+titre: Tentacules
+sous-titre:
+
+
+[cu_oc_fugu]
+# tâche : obtenir oceansdelight:fugu_slice x1
+# tâche : obtenir oceansdelight:fugu_roll x1
+# tâche : obtenir oceansdelight:stuffed_cod x1
+# après : cu_oc_tentacules, cu_riz_cuit, cu_corde
+# note : poisson-globe sur la planche ; rouleau : 2 tranches + riz cuit ; morue + algue + oignon + tomate + champignon + corde
+titre: Fugu et morue farcie
+sous-titre:
+
+
+[cu_cb_livre]
+# tâche : obtenir cookingforblockheads:recipe_book x1
+# après : cu_debut
+# note : Cooking for Blockheads : un livre cuit au four
+titre: Livre de recettes
+sous-titre:
+
+
+[cu_cb_artisanat]
+# tâche : obtenir cookingforblockheads:crafting_book x1
+# après : cu_cb_livre
+# note : 2 diamants + 2 établis + 1 livre de recettes
+titre: Livre de cuisine
+sous-titre:
+
+
+[cu_cb_table]
+# tâche : obtenir cookingforblockheads:cooking_table x1
+# après : cu_cb_artisanat
+# note : 3 pierres + 5 terres cuites + 1 livre de cuisine
+titre: Table de cuisine
+sous-titre:
+
+
+[cu_cb_four]
+# tâche : obtenir cookingforblockheads:{couleur}_oven x1 (Four (couleur au choix))
+# après : cu_cb_table
+# note : 3 verres teintés noirs + 5 lingots de fer + 1 four
+titre: Cuisinière
+sous-titre:
+
+
+[cu_cb_frigo]
+# tâche : obtenir cookingforblockheads:{couleur}_fridge x1 (Réfrigérateur (couleur au choix))
+# après : cu_cb_four
+# note : 1 coffre + 1 porte en fer
+titre: Réfrigérateur
+sous-titre:
+
+
+[cu_cb_evier]
+# tâche : obtenir cookingforblockheads:sink x1
+# tâche : obtenir cookingforblockheads:counter x1
+# tâche : obtenir cookingforblockheads:cabinet x1
+# après : cu_cb_table
+# note : évier : 3 fer + 5 terres cuites + seau d'eau ; plan : 3 pierres + 5 terres cuites + coffre ; placard : 5 terres cuites + coffre
+titre: Évier et plans de travail
+sous-titre:
+
+
+[cu_cb_accessoires]
+# tâche : obtenir cookingforblockheads:tool_rack x1
+# tâche : obtenir cookingforblockheads:spice_rack x1
+# tâche : obtenir cookingforblockheads:fruit_basket x1
+# tâche : obtenir cookingforblockheads:toaster x1
+# après : cu_cb_evier
+titre: Accessoires
+sous-titre:
+
+
+[cu_cb_lait]
+# tâche : obtenir cookingforblockheads:milk_jar x1
+# après : cu_cb_accessoires
+# note : 7 verres + 1 planche + 1 seau de lait
+titre: Jarre à lait
+sous-titre:
+
+
+[cu_au_trancheuse]
+# tâche : obtenir sliceanddice:slicer x1
+# après : cu_planche
+# note : Slice & Dice : 1 roue dentée + 1 carter en andésite + 1 plateau tournant. Fait les recettes de la planche avec un couteau
+titre: Trancheuse
+sous-titre:
+
+
+[cu_au_arroseur]
+# tâche : obtenir sliceanddice:sprinkler x1
+# après : cu_au_trancheuse
+# note : 4 plaques de cuivre + 1 tuyau + 1 barreau de fer
+titre: Arroseur
+sous-titre:
+
+
+[cu_au_bras]
+# tâche : obtenir create:mechanical_arm x1
+# après : cu_au_arroseur, p_palier2
+# note : Create Central Kitchen : le bras sert planche, poêle, fourneau et marmite, et prend les parts des festins
+titre: Bras mécanique en cuisine
+sous-titre:
+
+
+[cu_au_deployeur]
+# tâche : obtenir create:deployer x1
+# après : cu_au_bras
+# note : un déployeur tenant un couteau coupe sur la planche ; la scie mécanique aussi
+titre: Déployeur au couteau
+sous-titre:
+
+
+[cu_ne_fourneau]
+# tâche : obtenir mynethersdelight:nether_bricks_stove x1
+# après : p_palier2, cu_fourneau
+# note : My Nether's Delight : 3 briques du Nether + 4 briques de roche noire polie + 1 feu de camp
+titre: Fourneau du Nether
+sous-titre:
+
+
+[cu_ne_hoglin]
+# tâche : obtenir mynethersdelight:hoglin_loin x1
+# tâche : obtenir mynethersdelight:hoglin_hide x1
+# après : cu_ne_fourneau
+titre: Filet de hoglin
+sous-titre:
+
+
+[cu_ne_saucisse]
+# tâche : obtenir mynethersdelight:hoglin_sausage x1
+# tâche : obtenir mynethersdelight:hotdog x1
+# après : cu_ne_hoglin
+# note : filet de hoglin sur la planche ; saucisse grillée + pain
+titre: Saucisses et hot-dogs
+sous-titre:
+
+
+[cu_ne_festin]
+# tâche : obtenir mynethersdelight:raw_stuffed_hoglin x1
+# après : cu_ne_saucisse, cu_jambon
+titre: Hoglin farci
+sous-titre:
+
+
+[cu_ne_strider]
+# tâche : obtenir mynethersdelight:strider_slice x1
+# tâche : obtenir mynethersdelight:minced_strider x1
+# après : cu_ne_fourneau
+# note : tranche d'arpenteur sur la planche : hachis + 2 ficelles
+titre: Arpenteur
+sous-titre:
+
+
+[cu_ne_ghast]
+# tâche : obtenir mynethersdelight:ghasta x1
+# tâche : obtenir mynethersdelight:ghasmati x1
+# après : cu_ne_strider
+# note : ghasta sur la planche : 2 ghasmati
+titre: Ghast
+sous-titre:
+
+
+[cu_ne_couteau]
+# tâche : obtenir farmersdelight:netherite_knife x1
+# après : p_palier2, cu_couteaux
+# note : couteau en diamant + lingot de netherite à la table de forgeron
+titre: Couteau en netherite
+sous-titre:
+
+
+[cu_ne_piment]
+# tâche : obtenir mynethersdelight:bullet_pepper x1
+# tâche : obtenir mynethersdelight:pepper_powder x1
+# après : cu_ne_fourneau
+# note : piment sur la planche : 2 poudres de piment
+titre: Piment
+sous-titre:
+
+
+[cu_ne_compost]
+# tâche : obtenir mynethersdelight:letios_compost x1
+# après : cu_ne_piment, cu_compost
+# note : sable ou terre des âmes à la place de la terre
+titre: Compost des âmes
+sous-titre:
+
+
+[cu_ne_salade]
+# tâche : obtenir farmersdelight:nether_salad x1
+# après : cu_ne_fourneau
+# note : champignon carmin + champignon biscornu + bol
+titre: Salade du Nether
+sous-titre:
+
+
+[cu_en_couteau]
+# tâche : obtenir ends_delight:end_stone_knife x1
+# tâche : obtenir ends_delight:purpur_knife x1
+# après : p_palier3, cu_couteau
+# note : End's Delight : pierre de l'End ou bloc de purpur + 1 chorus éclaté en guise de manche
+titre: Couteaux de l'End
+sous-titre:
+
+
+[cu_en_fourneau]
+# tâche : obtenir ends_delight:end_stove x1
+# après : cu_en_couteau, cu_fourneau
+# note : 3 chorus éclatés + 4 briques de pierre de l'End + 1 feu de camp
+titre: Fourneau de l'End
+sous-titre:
+
+
+[cu_en_chorus]
+# tâche : obtenir ends_delight:chorus_fruit_grain x1
+# tâche : obtenir ends_delight:dried_chorus_flower x1
+# tâche : obtenir ends_delight:chorus_cookie x1
+# après : cu_en_couteau
+# note : fruit de chorus sur la planche ; fleur de chorus au four ; 2 blés + grains de chorus
+titre: Chorus en cuisine
+sous-titre:
+
+
+[cu_en_shulker]
+# tâche : obtenir ends_delight:shulker_meat x1
+# tâche : obtenir ends_delight:shulker_meat_slice x1
+# après : cu_en_fourneau
+# note : tranches : viande sur la planche
+titre: Viande de shulker
+sous-titre:
+
+
+[cu_en_enderman]
+# tâche : obtenir ends_delight:enderman_gristle x1
+# tâche : obtenir ends_delight:ender_pearl_grain x1
+# après : cu_en_shulker
+# note : perle de l'Ender sur la planche : grains de perle
+titre: Cartilage d'enderman
+sous-titre:
+
+
+[cu_en_dragon]
+# tâche : obtenir ends_delight:dragon_leg x1
+# tâche : obtenir ends_delight:raw_dragon_meat x1
+# après : cu_en_fourneau, p_dragon
+# note : cuisse sur la planche : viande de dragon + poudre d'os
+titre: Viande de dragon
+sous-titre:
+
+
+[cu_en_dent]
+# tâche : obtenir ends_delight:dragon_tooth x1
+# tâche : obtenir ends_delight:dragon_tooth_knife x1
+# après : cu_en_dragon
+# note : table de forgeron : couteau en coquille d'œuf de dragon + dent de dragon
+titre: Couteau en dent de dragon
+sous-titre:
+

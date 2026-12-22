@@ -1,0 +1,542 @@
+# Textes du chapitre « stockage » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:stockage]
+titre: Sacs et rangement
+sous-titre:
+
+
+[st_sac]
+# tâche : obtenir sophisticatedbackpacks:backpack x1
+# note : Sophisticated Backpacks. Recette : 1 coffre en bois, 4 cuirs, 4 ficelles. Touche « Open Backpack » dans les commandes (catégorie Sophisticated Backpacks).
+titre: Le sac à dos
+sous-titre:
+
+
+[st_porter]
+# tâche : case à cocher
+# après : st_sac
+# facultative
+# note : Carry On : aucun objet à fabriquer. Le mod ajoute une touche « Carry » (catégorie Carry On). Le geste exact (accroupi + clic droit à main vide ?) n'a pas été vérifié dans les fichiers.
+titre: Porter un coffre plein
+sous-titre:
+
+
+[st_poubelle]
+# tâche : case à cocher
+# après : st_sac
+# facultative
+# note : TrashSlot : aucun objet. Une case poubelle s'ajoute à l'inventaire ; touches « Show/Hide TrashSlot », « Delete Item », « Delete All Items of Type » (catégorie TrashSlot).
+titre: La case poubelle
+sous-titre:
+
+
+[st_sac_cuivre]
+# tâche : obtenir sophisticatedbackpacks:copper_backpack x1
+# après : st_sac
+# note : Sac à dos entouré de 8 lingots de cuivre. Le contenu et les améliorations sont conservés.
+titre: Sac en cuivre
+sous-titre:
+
+
+[st_sac_fer]
+# tâche : obtenir sophisticatedbackpacks:iron_backpack x1
+# après : st_sac_cuivre
+# note : Sac en cuivre + 4 lingots de fer. On peut aussi sauter le cuivre : sac de base + 8 lingots de fer.
+titre: Sac en fer
+sous-titre:
+
+
+[st_sac_or]
+# tâche : obtenir sophisticatedbackpacks:gold_backpack x1
+# après : st_sac_fer
+# note : Sac en fer entouré de 8 lingots d'or.
+titre: Sac en or
+sous-titre:
+
+
+[st_sac_diamant]
+# tâche : obtenir sophisticatedbackpacks:diamond_backpack x1
+# après : st_sac_or
+# note : Sac en or entouré de 8 diamants.
+titre: Sac en diamant
+sous-titre:
+
+
+[st_sac_netherite]
+# tâche : obtenir sophisticatedbackpacks:netherite_backpack x1
+# après : st_sac_diamant, p_palier2
+# note : Table de forgeron : sac en diamant + lingot de netherite + modèle d'amélioration en netherite (les trois viennent du Nether).
+titre: Sac en netherite
+sous-titre:
+
+
+[st_base]
+# tâche : obtenir sophisticatedbackpacks:upgrade_base x1
+# après : st_sac
+# note : 4 lingots de fer, 1 cuir, 4 ficelles. Ingrédient de presque toutes les améliorations de sac ; elles se posent dans les cases d'amélioration du sac. Une amélioration de coffre (Sophisticated Storage) se convertit en amélioration de sac avec 1 cuir + 4 ficelles, et inversement avec des planches.
+titre: Base d'amélioration
+sous-titre:
+
+
+[st_couchage]
+# tâche : obtenir sophisticatedbackpacks:sleeping_upgrade x1
+# après : st_base
+# facultative
+# note : Base + 3 laines, ou base + un sac de couchage de Comforts. Infobulle : ajoute un sac de couchage au sac, à poser au sol pour dormir.
+titre: Sac de couchage
+sous-titre:
+
+
+[st_outils]
+# tâche : obtenir sophisticatedbackpacks:tool_swapper_upgrade x1
+# après : st_couchage
+# facultative
+# note : Base, 2 fers, 2 redstones et une épée, une pioche, une hache, une pelle en bois. Infobulle : remplace l'objet en main par l'outil adapté au bloc ou à la créature frappés.
+titre: Échange d'outil
+sous-titre:
+
+
+[st_capture]
+# tâche : obtenir sophisticatedbackpacks:mob_catcher_upgrade x1
+# après : st_outils
+# facultative
+# note : Base, 1 perle de l'Ender, 2 fers, 2 laisses. Infobulle : capture les créatures passives dans le sac avec accroupi + clic droit. La version avancée (créatures hostiles) demande un crâne de wither squelette, donc le Nether.
+titre: Capture d'animaux
+sous-titre:
+
+
+[st_reservoir]
+# tâche : obtenir sophisticatedbackpacks:tank_upgrade x1
+# après : st_base
+# facultative
+# note : Base entourée de 8 blocs de verre. Infobulle : remplace une partie de l'inventaire du sac par un stockage de fluide.
+titre: Réservoir
+sous-titre:
+
+
+[st_pompe]
+# tâche : obtenir sophisticatedbackpacks:pump_upgrade x1
+# après : st_reservoir
+# facultative
+# note : Base, 4 blocs de verre, 1 piston, 1 piston collant, 2 seaux. Infobulle : pompe les fluides entre le réservoir du sac et les blocs voisins. Version avancée : pompe + 2 diamants, 2 ors, 1 distributeur, 3 redstones.
+titre: Pompe
+sous-titre:
+
+
+[st_ramassage]
+# tâche : obtenir sophisticatedbackpacks:pickup_upgrade x1
+# après : st_base
+# note : Base, 1 piston collant, 3 redstones, 2 ficelles. Infobulle : le sac ramasse les objets. Version avancée (plus de filtres) : + 1 diamant, 2 ors, 3 redstones.
+titre: Ramassage
+sous-titre:
+
+
+[st_aimant]
+# tâche : obtenir sophisticatedbackpacks:magnet_upgrade x1
+# après : st_ramassage
+# note : Amélioration de ramassage + 2 perles de l'Ender, 3 fers, 1 lapis, 1 redstone. Infobulle : attire les objets à distance. Version avancée : aimant + 1 diamant, 2 ors, 3 redstones (portée plus grande).
+titre: Aimant
+sous-titre:
+
+
+[st_filtre]
+# tâche : obtenir sophisticatedbackpacks:filter_upgrade x1
+# après : st_base
+# facultative
+# note : Base, 4 redstones, 4 ficelles. Version avancée : filtre + 2 ors, 3 redstones.
+titre: Filtre
+sous-titre:
+
+
+[st_vide]
+# tâche : obtenir sophisticatedbackpacks:void_upgrade x1
+# après : st_filtre
+# facultative
+# note : Base, 1 perle de l'Ender, 3 obsidiennes, 2 redstones. Infobulle : détruit les objets choisis dans le filtre. Version avancée : + 1 diamant, 2 ors, 3 redstones.
+titre: Destruction
+sous-titre:
+
+
+[st_alimentation]
+# tâche : obtenir sophisticatedbackpacks:feeding_upgrade x1
+# après : st_base
+# note : Base, 1 pomme dorée, 1 carotte dorée, 1 tranche de pastèque scintillante, 1 perle de l'Ender. Infobulle : nourrit le joueur avec la nourriture du sac. Version avancée : + 1 diamant, 2 ors, 3 redstones.
+titre: Alimentation
+sous-titre:
+
+
+[st_depot]
+# tâche : obtenir sophisticatedbackpacks:deposit_upgrade x1
+# après : st_base
+# facultative
+# note : Base, 1 coffre en bois, 2 fers, 1 piston, 2 redstones. Infobulle : accroupi + clic droit sur un inventaire pour y déposer le contenu du sac.
+titre: Dépôt
+sous-titre:
+
+
+[st_reappro]
+# tâche : obtenir sophisticatedbackpacks:restock_upgrade x1
+# tâche : obtenir sophisticatedbackpacks:refill_upgrade x1
+# après : st_depot
+# facultative
+# note : Réapprovisionnement : base, 1 coffre en bois, 2 fers, 1 piston collant, 2 redstones (remplit le sac depuis un inventaire, accroupi + clic droit). Recharge : base, 1 coffre en bois, 1 perle de l'Ender, 2 fers, 2 redstones (regarnit une pile choisie dans l'inventaire du joueur).
+titre: Réapprovisionnement et recharge
+sous-titre:
+
+
+[st_fabrication]
+# tâche : obtenir sophisticatedbackpacks:crafting_upgrade x1
+# après : st_base
+# note : Base, 1 coffre, 2 fers, 1 établi. Ajoute un onglet établi au sac.
+titre: Établi portatif
+sous-titre:
+
+
+[st_tailleur]
+# tâche : obtenir sophisticatedbackpacks:stonecutter_upgrade x1
+# tâche : obtenir sophisticatedbackpacks:smithing_upgrade x1
+# tâche : obtenir sophisticatedbackpacks:anvil_upgrade x1
+# après : st_fabrication
+# facultative
+# note : Tailleur de pierre : base, 2 fers, 1 redstone, 1 tailleur de pierre. Forge : base, 1 coffre en bois, 2 fers, 1 table de forgeron. Enclume : base, 2 enclumes, 1 coffre en bois, 1 diamant, 2 fers.
+titre: Ateliers portatifs
+sous-titre:
+
+
+[st_fonte]
+# tâche : obtenir sophisticatedbackpacks:smelting_upgrade x1
+# après : st_base
+# facultative
+# note : Base, 1 four, 3 fers, 4 redstones. Variantes : fumoir (base, 1 fumoir, 3 fers, 4 redstones, ou four portatif + 4 bûches) et haut fourneau (base, 1 haut fourneau, 3 fers, 4 redstones, ou four portatif + 5 fers + 3 pierres lisses).
+titre: Four portatif
+sous-titre:
+
+
+[st_fonte_auto]
+# tâche : obtenir sophisticatedbackpacks:auto_smelting_upgrade x1
+# après : st_fonte
+# facultative
+# note : Four portatif + 2 diamants, 2 ors, 3 entonnoirs, 1 redstone. Mêmes versions automatiques pour le fumoir et le haut fourneau.
+titre: Four automatique
+sous-titre:
+
+
+[st_pile1]
+# tâche : obtenir sophisticatedbackpacks:stack_upgrade_starter_tier x1
+# après : st_base
+# note : Base entourée de 8 blocs de cuivre. Les améliorations de pile augmentent le nombre d'objets par case.
+titre: Piles : niveau de départ
+sous-titre:
+
+
+[st_pile2]
+# tâche : obtenir sophisticatedbackpacks:stack_upgrade_tier_1 x1
+# après : st_pile1
+# note : Niveau de départ + 4 blocs de fer (ou base + 8 blocs de fer). Infobulle : multiplie par 2 le nombre de piles par case.
+titre: Piles : niveau 1
+sous-titre:
+
+
+[st_pile3]
+# tâche : obtenir sophisticatedbackpacks:stack_upgrade_tier_2 x1
+# après : st_pile2
+# facultative
+# note : Niveau 1 entouré de 8 blocs d'or.
+titre: Piles : niveau 2
+sous-titre:
+
+
+[st_pile4]
+# tâche : obtenir sophisticatedbackpacks:stack_upgrade_tier_3 x1
+# après : st_pile3
+# facultative
+# note : Niveau 2 entouré de 8 blocs de diamant.
+titre: Piles : niveau 3
+sous-titre:
+
+
+[st_compactage]
+# tâche : obtenir sophisticatedbackpacks:compacting_upgrade x1
+# après : st_base
+# facultative
+# note : Base, 2 fers, 4 pistons, 2 redstones. Infobulle : compacte les objets en leur version compressée, recettes 2x2 seulement. Version avancée (2x2 et 3x3) : + 1 diamant, 2 ors, 3 redstones.
+titre: Compactage
+sous-titre:
+
+
+[st_pile5]
+# tâche : obtenir sophisticatedbackpacks:stack_upgrade_tier_4 x1
+# après : st_pile4, p_palier2
+# facultative
+# note : Niveau 3 entouré de 8 blocs de netherite.
+titre: Piles : niveau 4
+sous-titre:
+
+
+[st_alchimie]
+# tâche : obtenir sophisticatedbackpacks:alchemy_upgrade x1
+# après : st_base, p_palier2
+# facultative
+# note : Base, 2 bâtons de blaze, 1 larme de ghast, 1 perle de l'Ender, 1 œil d'araignée fermenté, 1 fiole, 2 fers. Infobulle : utilise automatiquement potions, nourriture à effet ou seaux de lait.
+titre: Alchimie
+sous-titre:
+
+
+[st_pompe_xp]
+# tâche : obtenir sophisticatedbackpacks:xp_pump_upgrade x1
+# après : st_pompe, p_palier2
+# facultative
+# note : Pompe avancée + 2 fioles d'expérience, 2 yeux de l'Ender, 4 redstones. Infobulle : transfère l'expérience entre le réservoir du sac et le joueur. L'œil de l'Ender demande de la poudre de blaze.
+titre: Pompe à expérience
+sous-titre:
+
+
+[st_inception]
+# tâche : obtenir sophisticatedbackpacks:inception_upgrade x1
+# après : st_base, p_palier2
+# facultative
+# note : Base, 3 diamants, 4 yeux de l'Ender, 1 étoile du Nether (Wither). Infobulle : permet de ranger des sacs à dos dans le sac.
+titre: Sac dans le sac
+sous-titre:
+
+
+[st_eternel]
+# tâche : obtenir sophisticatedbackpacks:everlasting_upgrade x1
+# après : st_base, p_palier2
+# facultative
+# note : Base, 4 cristaux de l'End, 4 étoiles du Nether. Infobulle : le sac devient indestructible, ne disparaît pas et ne tombe pas dans le vide.
+titre: Sac indestructible
+sous-titre:
+
+
+[st_coffre]
+# tâche : obtenir sophisticatedstorage:chest x1
+# après : st_sac
+# note : Sophisticated Storage. 8 planches + 1 levier au centre, ou un coffre normal + 1 levier. Le bois utilisé donne la couleur. Accepte des améliorations, comme le sac.
+titre: Coffre amélioré
+sous-titre:
+
+
+[st_tonneau]
+# tâche : obtenir sophisticatedstorage:barrel x1
+# après : st_coffre
+# note : 6 planches, 2 dalles du même bois, 1 levier.
+titre: Tonneau amélioré
+sous-titre:
+
+
+[st_tonneau_limite]
+# tâche : obtenir sophisticatedstorage:limited_barrel_1 x1
+# après : st_tonneau
+# facultative
+# note : 7 planches, 1 dalle, 1 levier. Existe en versions I à IV (1 à 4 compartiments).
+titre: Tonneau limité
+sous-titre:
+
+
+[st_coffre_cuivre]
+# tâche : obtenir sophisticatedstorage:copper_chest x1
+# après : st_coffre
+# note : Coffre amélioré entouré de 8 lingots de cuivre. Mêmes niveaux pour les tonneaux, les tonneaux limités et les cuves.
+titre: Coffre en cuivre
+sous-titre:
+
+
+[st_coffre_fer]
+# tâche : obtenir sophisticatedstorage:iron_chest x1
+# après : st_coffre_cuivre
+# note : Coffre en cuivre + 4 lingots de fer, ou coffre de base + 8 lingots de fer.
+titre: Coffre en fer
+sous-titre:
+
+
+[st_coffre_or]
+# tâche : obtenir sophisticatedstorage:gold_chest x1
+# après : st_coffre_fer
+# note : Coffre en fer entouré de 8 lingots d'or.
+titre: Coffre en or
+sous-titre:
+
+
+[st_coffre_diamant]
+# tâche : obtenir sophisticatedstorage:diamond_chest x1
+# après : st_coffre_or
+# note : Coffre en or entouré de 8 diamants.
+titre: Coffre en diamant
+sous-titre:
+
+
+[st_coffre_netherite]
+# tâche : obtenir sophisticatedstorage:netherite_chest x1
+# après : st_coffre_diamant, p_palier2
+# facultative
+# note : Coffre en diamant + 1 lingot de netherite, sans forme, dans l'établi.
+titre: Coffre en netherite
+sous-titre:
+
+
+[st_niveau_sur_place]
+# tâche : obtenir sophisticatedstorage:basic_to_iron_tier_upgrade x1
+# après : st_coffre
+# facultative
+# note : 1 levier entouré de 8 lingots de fer. S'utilise sur un coffre déjà posé pour le passer au fer sans le casser. Il en existe un par saut de niveau (base vers cuivre, fer vers or, or vers diamant, diamant vers netherite…).
+titre: Monter de niveau sans vider
+sous-titre:
+
+
+[st_wagon]
+# tâche : obtenir sophisticatedstorageinmotion:storage_minecart x1
+# après : st_coffre
+# facultative
+# note : Sophisticated Storage in Motion. Wagonnet de stockage : wagonnet à coffre + torche de redstone. Bateau de stockage : bateau à coffre + torche de redstone. Ils montent de niveau comme les coffres.
+titre: Coffre sur rails ou sur l'eau
+sous-titre:
+
+
+[st_ruban]
+# tâche : obtenir sophisticatedstorage:packing_tape x1
+# après : st_coffre
+# facultative
+# note : 1 boule de slime + 1 papier. L'infobulle ne donne que le nombre d'utilisations restantes ; l'usage (emballer un coffre plein pour le déplacer) n'a pas été vérifié dans les fichiers.
+titre: Ruban d'emballage
+sous-titre:
+
+
+[st_cuve]
+# tâche : obtenir sophisticatedstorage:tank x1
+# après : st_coffre
+# facultative
+# note : 4 blocs de verre, 2 lingots de fer, 2 pierres. Monte de niveau comme les coffres (cuivre, fer, or, diamant, netherite).
+titre: Cuve à fluide
+sous-titre:
+
+
+[st_sd_tiroir]
+# tâche : obtenir storagedelight:{bois}_drawer x1 (Tiroir (bois au choix))
+# après : st_coffre
+# facultative
+# note : Storage Delight : meubles de rangement décoratifs. Commode en chêne : 6 dalles de chêne + 3 trappes de chêne. Chaque meuble existe dans tous les bois.
+titre: Commode
+sous-titre:
+
+
+[st_sd_armoire]
+# tâche : obtenir storagedelight:{bois}_single_door_cabinet x1 (Armoire (bois au choix))
+# tâche : obtenir storagedelight:glass_{bois}_cabinet x1 (Armoire vitrée (bois au choix))
+# après : st_sd_tiroir
+# facultative
+# note : Armoire à une porte : 6 dalles de chêne + 1 trappe de chêne. Vitrine : 6 dalles de chêne, 2 trappes de chêne, 1 vitre. Existent aussi : bibliothèque à porte (7 dalles, 1 trappe, 1 bibliothèque), petits tiroirs (8 dalles, 1 trappe), plans de travail en pierre.
+titre: Armoires et vitrines
+sous-titre:
+
+
+[st_base_coffre]
+# tâche : obtenir sophisticatedstorage:upgrade_base x1
+# après : st_coffre
+# note : 4 lingots de fer + 5 planches. Les améliorations de coffre ont les mêmes recettes que celles du sac, avec cette base : ramassage, aimant, filtre, destruction, alimentation, compactage, fabrication, fours, piles.
+titre: Base d'amélioration de coffre
+sous-titre:
+
+
+[st_compression]
+# tâche : obtenir sophisticatedstorage:compression_upgrade x1
+# après : st_tonneau_limite, st_base_coffre
+# facultative
+# note : Base de coffre, 2 fers, 2 pistons, 2 redstones. Infobulle : compresse et décompresse automatiquement les objets (pépites, lingots, blocs).
+titre: Compression
+sous-titre:
+
+
+[st_entonnoir]
+# tâche : obtenir sophisticatedstorage:hopper_upgrade x1
+# après : st_base_coffre
+# note : Base de coffre, 1 entonnoir, 2 fers, 3 redstones. Infobulle : tire les objets du bloc du dessus et/ou les pousse vers le bloc du dessous.
+titre: Entonnoir intégré
+sous-titre:
+
+
+[st_entonnoir_av]
+# tâche : obtenir sophisticatedstorage:advanced_hopper_upgrade x1
+# après : st_entonnoir
+# facultative
+# note : Entonnoir intégré + 1 diamant, 2 ors, 1 dropper, 2 redstones. Infobulle : plus rapide, entrée et sortie réglables sur chaque face.
+titre: Entonnoir avancé
+sous-titre:
+
+
+[st_pile_coffre]
+# tâche : obtenir sophisticatedstorage:stack_upgrade_tier_1 x1
+# après : st_base_coffre
+# note : Base de coffre entourée de 8 bûches. Infobulle : multiplie par 2 le nombre de piles par case. Niveaux suivants : 1+ (cuivre), 2 (fer), 3 (or), 4 (diamant), 5 (netherite).
+titre: Piles pour coffre
+sous-titre:
+
+
+[st_pile_coffre2]
+# tâche : obtenir sophisticatedstorage:stack_upgrade_tier_2 x1
+# après : st_pile_coffre
+# facultative
+# note : Niveau 1 + 2 blocs de fer + 6 lingots de fer.
+titre: Piles pour coffre : niveau 2
+sous-titre:
+
+
+[st_controleur]
+# tâche : obtenir sophisticatedstorage:controller x1
+# après : st_coffre
+# note : 1 coffre ou tonneau amélioré en bois au centre, 2 comparateurs, 2 planches, 4 pierres. Infobulle : permet de déposer et de faire circuler les objets dans tous les stockages qui le touchent (multibloc).
+titre: Contrôleur de stockage
+sous-titre:
+
+
+[st_connecteur]
+# tâche : obtenir sophisticatedstorage:{bois}_storage_connector x1 (Connecteur de stockage (bois au choix))
+# après : st_controleur
+# facultative
+# note : 4 planches de chêne + 5 bâtons (existe dans chaque bois). Infobulle : comble les vides entre les stockages d'un même multibloc.
+titre: Connecteur de stockage
+sous-titre:
+
+
+[st_lien]
+# tâche : obtenir sophisticatedstorage:storage_link x1
+# après : st_connecteur
+# facultative
+# note : 1 perle de l'Ender, 1 planche, 1 répéteur, 1 pierre, ou un contrôleur + 1 perle de l'Ender. Infobulle : relie un multibloc séparé au contrôleur ; le lien se fait avec l'outil de stockage.
+titre: Lien de stockage
+sous-titre:
+
+
+[st_outil_stockage]
+# tâche : obtenir sophisticatedstorage:storage_tool x1
+# après : st_controleur
+# facultative
+# note : 1 perle de l'Ender, 1 lingot de fer, 1 torche de redstone, 2 bâtons. Infobulle : lie, verrouille, masque les compteurs et les niveaux affichés sur les stockages.
+titre: Outil de stockage
+sous-titre:
+
+
+[st_entree_sortie]
+# tâche : obtenir sophisticatedstorage:storage_io x1
+# après : st_controleur
+# facultative
+# note : 1 stockage amélioré en bois, 1 lingot d'or, 2 planches, 1 répéteur, 4 pierres. Infobulle : placé dans le multibloc, laisse entrer et sortir les objets par tuyau. Se transforme sans coût en entrée seule (storage_input) ou sortie seule (storage_output).
+titre: Entrée et sortie
+sous-titre:
+
+
+[st_shulker]
+# tâche : obtenir sophisticatedstorage:shulker_box x1
+# après : st_coffre, p_palier3
+# note : Coffre amélioré + 2 carapaces de shulker (End), ou une boîte de shulker normale + 1 levier. Accepte les améliorations. Monte de niveau comme les coffres.
+titre: Boîte de shulker améliorée
+sous-titre:
+

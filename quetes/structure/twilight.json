@@ -1,0 +1,1214 @@
+{
+ "nom": "twilight",
+ "repere": "La Twilight Forest",
+ "icone": "twilightforest:twilight_portal_miniature_structure",
+ "groupe": "aventure",
+ "ordre": 71,
+ "quetes": [
+  {
+   "cle": "tw_debut",
+   "repere": "Premiers pas dans la forêt",
+   "icone": "twilightforest:twilight_oak_log",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:twilight_oak_log",
+     16
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "tw_torches",
+   "repere": "Les baies-torches",
+   "icone": "twilightforest:torchberries",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:torchberries",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "plante torchberry_plant ; aussi butin des skeleton_druid"
+  },
+  {
+   "cle": "tw_corbeau",
+   "repere": "La plume de corbeau",
+   "icone": "twilightforest:raven_feather",
+   "x": -2,
+   "y": -2.5,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:raven_feather",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "butin du corbeau (twilightforest:raven)"
+  },
+  {
+   "cle": "tw_focus",
+   "repere": "Le focus de carte magique",
+   "icone": "twilightforest:magic_map_focus",
+   "x": -1,
+   "y": -4.5,
+   "apres": [
+    "tw_torches",
+    "tw_corbeau"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:magic_map_focus",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plume de corbeau + baies-torches + poudre de pierre lumineuse (palier 2 : Nether, ou butin des wraiths)"
+  },
+  {
+   "cle": "tw_carte",
+   "repere": "La carte magique",
+   "icone": "twilightforest:magic_map",
+   "x": -1,
+   "y": -6.5,
+   "apres": [
+    "tw_focus"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:magic_map",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "focus entouré de 8 papiers",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_racine",
+   "repere": "Les racines vivantes",
+   "icone": "twilightforest:liveroot",
+   "x": 1,
+   "y": 2.5,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:liveroot",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "bloc liveroot_block ; aussi coffres des petites collines creuses (hill_1)"
+  },
+  {
+   "cle": "tw_bf_brut",
+   "repere": "Le bois de fer brut",
+   "icone": "twilightforest:raw_ironwood",
+   "x": 1,
+   "y": 4.5,
+   "apres": [
+    "tw_racine"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:raw_ironwood",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "racine vivante + fer brut + pépite d'or"
+  },
+  {
+   "cle": "tw_bois_fer",
+   "repere": "Le bois de fer",
+   "icone": "twilightforest:ironwood_ingot",
+   "x": 1,
+   "y": 6.5,
+   "apres": [
+    "tw_bf_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:ironwood_ingot",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "bois de fer brut cuit au four ou au haut fourneau",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_bf_outils",
+   "repere": "Les outils en bois de fer",
+   "icone": "twilightforest:ironwood_pickaxe",
+   "x": -1,
+   "y": 6.5,
+   "apres": [
+    "tw_bois_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:ironwood_pickaxe",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "tw_bf_armure",
+   "repere": "L'armure en bois de fer",
+   "icone": "twilightforest:ironwood_chestplate",
+   "x": 3,
+   "y": 6.5,
+   "apres": [
+    "tw_bois_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:ironwood_chestplate",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "tw_colline1",
+   "repere": "La petite colline creuse",
+   "icone": "twilightforest:redcap_spawn_egg",
+   "x": -3,
+   "y": 2.5,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:redcap",
+     3
+    ]
+   ],
+   "xp": 30,
+   "note": "avancement hill1 : tuer un redcap dans une small_hollow_hill"
+  },
+  {
+   "cle": "tw_colline2",
+   "repere": "La colline moyenne",
+   "icone": "twilightforest:redcap_sapper_spawn_egg",
+   "x": -5,
+   "y": 2.5,
+   "apres": [
+    "tw_colline1"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:redcap_sapper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "avancement hill2 : tuer un redcap_sapper dans une medium_hollow_hill"
+  },
+  {
+   "cle": "tw_colline3",
+   "repere": "La grande colline",
+   "icone": "twilightforest:wraith_spawn_egg",
+   "x": -7,
+   "y": 2.5,
+   "apres": [
+    "tw_colline2"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:wraith",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "avancement hill3 : tuer un wraith dans une large_hollow_hill ; le wraith lâche de la poudre de pierre lumineuse"
+  },
+  {
+   "cle": "tw_acier",
+   "repere": "Les feuilles d'acier",
+   "icone": "twilightforest:steeleaf_ingot",
+   "x": -3,
+   "y": 4.5,
+   "apres": [
+    "tw_colline1"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:steeleaf_ingot",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "ne se fabrique pas : coffres des collines (hill_1, hill_3), du labyrinthe, de la forteresse des chevaliers et de la tour sombre"
+  },
+  {
+   "cle": "tw_acier_epee",
+   "repere": "L'épée en feuilles d'acier",
+   "icone": "twilightforest:steeleaf_sword",
+   "x": -3,
+   "y": 6.5,
+   "apres": [
+    "tw_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:steeleaf_sword",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "tw_aimant",
+   "repere": "L'aimant à minerais",
+   "icone": "twilightforest:ore_magnet",
+   "x": -5,
+   "y": 4.5,
+   "apres": [
+    "tw_colline1"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:ore_magnet",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "coffres des trois tailles de collines creuses (hill_1, hill_2, hill_3)"
+  },
+  {
+   "cle": "tw_charme",
+   "repere": "Le charme de conservation",
+   "icone": "twilightforest:charm_of_keeping_1",
+   "x": -7,
+   "y": 4.5,
+   "apres": [
+    "tw_colline2"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:charm_of_keeping_1",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "coffres de nombreuses structures ; quatre charmes de niveau 1 se combinent en un charme de niveau 2"
+  },
+  {
+   "cle": "tw_poudre_t",
+   "repere": "La poudre de transformation",
+   "icone": "twilightforest:transformation_powder",
+   "x": -5,
+   "y": 6.5,
+   "apres": [
+    "tw_colline1"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:transformation_powder",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "coffres des collines creuses (hill_1, hill_2, hill_3), cimetière, puits"
+  },
+  {
+   "cle": "tw_ver",
+   "repere": "La reine des vers lunaires",
+   "icone": "twilightforest:moonworm_queen",
+   "x": -7,
+   "y": 6.5,
+   "apres": [
+    "tw_colline3"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:moonworm_queen",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "coffres hill_3 et chambres de la tour sombre",
+   "facultative": true
+  },
+  {
+   "cle": "tw_haie",
+   "repere": "Le labyrinthe de haies",
+   "icone": "twilightforest:hedge_spider_spawn_egg",
+   "x": -5,
+   "y": -1.5,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:hedge_spider",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "avancement hedge : tuer une hedge_spider ou une swarm_spider dans un hedge_maze"
+  },
+  {
+   "cle": "tw_belier",
+   "repere": "Le bélier des quêtes",
+   "icone": "twilightforest:crumble_horn",
+   "x": -5,
+   "y": -3.5,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:crumble_horn",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "récompense du bélier (table questing_ram_rewards, avec le trophée quest_ram_trophy)"
+  },
+  {
+   "cle": "tw_naga",
+   "repere": "Le Naga",
+   "icone": "twilightforest:naga_spawn_egg",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "tw_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:naga",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "premier boss (avancement progress_naga). Lâche écailles de naga et trophée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_ecaille",
+   "repere": "Les écailles de naga",
+   "icone": "twilightforest:naga_scale",
+   "x": 3,
+   "y": 2,
+   "apres": [
+    "tw_naga"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:naga_scale",
+     8
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "tw_naga_armure",
+   "repere": "L'armure de naga",
+   "icone": "twilightforest:naga_chestplate",
+   "x": 3,
+   "y": 4,
+   "apres": [
+    "tw_ecaille"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:naga_chestplate",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "8 écailles pour le plastron, 7 pour les jambières ; pas de casque ni de bottes"
+  },
+  {
+   "cle": "tw_liche",
+   "repere": "La Liche",
+   "icone": "twilightforest:lich_spawn_egg",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "tw_naga"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:lich",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "demande d'avoir vaincu le Naga (progress_lich). Lâche un sceptre au hasard parmi quatre (twilight, lifedrain, zombie, fortification) et le trophée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_labyrinthe",
+   "repere": "Le labyrinthe",
+   "icone": "twilightforest:minotaur_spawn_egg",
+   "x": 9,
+   "y": -3,
+   "apres": [
+    "tw_liche"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:minotaur",
+     3
+    ]
+   ],
+   "xp": 60,
+   "note": "les minotaures lâchent raw_meef et parfois maze_map_focus"
+  },
+  {
+   "cle": "tw_focus_laby",
+   "repere": "Le focus de labyrinthe",
+   "icone": "twilightforest:maze_map_focus",
+   "x": 9,
+   "y": -5,
+   "apres": [
+    "tw_labyrinthe"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:maze_map_focus",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "butin des minotaures ; coffres du labyrinthe et de la forteresse des chevaliers"
+  },
+  {
+   "cle": "tw_carte_laby",
+   "repere": "La carte de labyrinthe",
+   "icone": "twilightforest:maze_map",
+   "x": 9,
+   "y": -7,
+   "apres": [
+    "tw_focus_laby"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:maze_map",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "focus de labyrinthe entouré de 8 papiers"
+  },
+  {
+   "cle": "tw_detable",
+   "repere": "La table de défabrication",
+   "icone": "twilightforest:uncrafting_table",
+   "x": 7,
+   "y": -5,
+   "apres": [
+    "tw_focus_laby"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:uncrafting_table",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "focus de labyrinthe entouré de 8 établis"
+  },
+  {
+   "cle": "tw_minoshroom",
+   "repere": "Le Minoshroom",
+   "icone": "twilightforest:minoshroom_spawn_egg",
+   "x": 11,
+   "y": -3,
+   "apres": [
+    "tw_labyrinthe"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:minoshroom",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "lâche meef_stroganoff, diamond_minotaur_axe et le trophée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_hache_mino",
+   "repere": "La hache du minotaure",
+   "icone": "twilightforest:diamond_minotaur_axe",
+   "x": 11,
+   "y": -5,
+   "apres": [
+    "tw_minoshroom"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:diamond_minotaur_axe",
+     1
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "tw_brise",
+   "repere": "La pioche brise-labyrinthe",
+   "icone": "twilightforest:mazebreaker_pickaxe",
+   "x": 13,
+   "y": -5,
+   "apres": [
+    "tw_labyrinthe"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:mazebreaker_pickaxe",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffre labyrinth_vault_jackpot",
+   "facultative": true
+  },
+  {
+   "cle": "tw_stroganoff",
+   "repere": "Le stroganoff de meef",
+   "icone": "twilightforest:meef_stroganoff",
+   "x": 13,
+   "y": -3,
+   "apres": [
+    "tw_minoshroom"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:meef_stroganoff",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "avancement progress_labyrinth : le manger (après la Liche) ; requis par l'avancement de l'Hydre"
+  },
+  {
+   "cle": "tw_sang",
+   "repere": "Le sang ardent",
+   "icone": "twilightforest:fiery_blood",
+   "x": 17,
+   "y": -3,
+   "apres": [
+    "tw_stroganoff",
+    "y_hydra"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:fiery_blood",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin de l'Hydre, avec hydra_chop et le trophée"
+  },
+  {
+   "cle": "tw_ardent",
+   "repere": "Le lingot ardent",
+   "icone": "twilightforest:fiery_ingot",
+   "x": 19,
+   "y": -3,
+   "apres": [
+    "tw_sang"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:fiery_ingot",
+     2
+    ]
+   ],
+   "xp": 100,
+   "note": "sang ardent ou larmes ardentes (tag fiery_vial) + lingot de fer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_ardent_epee",
+   "repere": "L'épée ardente",
+   "icone": "twilightforest:fiery_sword",
+   "x": 21,
+   "y": -3,
+   "apres": [
+    "tw_ardent"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:fiery_sword",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "2 lingots ardents + bâton de blaze ; ou épée en fer + 2 fioles ardentes + bâton de blaze"
+  },
+  {
+   "cle": "tw_ardent_pioche",
+   "repere": "La pioche ardente",
+   "icone": "twilightforest:fiery_pickaxe",
+   "x": 21,
+   "y": -5,
+   "apres": [
+    "tw_ardent"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:fiery_pickaxe",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 lingots ardents + 2 bâtons de blaze"
+  },
+  {
+   "cle": "tw_ardent_armure",
+   "repere": "L'armure ardente",
+   "icone": "twilightforest:fiery_chestplate",
+   "x": 19,
+   "y": -5,
+   "apres": [
+    "tw_ardent"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:fiery_chestplate",
+     1
+    ]
+   ],
+   "xp": 120
+  },
+  {
+   "cle": "tw_piedestal",
+   "repere": "Le piédestal à trophée",
+   "icone": "twilightforest:trophy_pedestal",
+   "x": 9,
+   "y": 0,
+   "apres": [
+    "tw_liche"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "avancement progress_trophy_pedestal : poser un trophée sur le piédestal, après la Liche"
+  },
+  {
+   "cle": "tw_fantomes",
+   "repere": "Les chevaliers fantômes",
+   "icone": "twilightforest:knight_phantom_spawn_egg",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "tw_piedestal"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:knight_phantom",
+     6
+    ]
+   ],
+   "xp": 250,
+   "note": "avancement progress_knights : tuer tous les fantômes. Ils lâchent parfois armes en métal de chevalier, phantom_helmet, phantom_chestplate",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_eclats",
+   "repere": "Les éclats d'armure",
+   "icone": "twilightforest:armor_shard",
+   "x": 11,
+   "y": 2,
+   "apres": [
+    "tw_piedestal"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:armor_shard",
+     9
+    ]
+   ],
+   "xp": 30,
+   "note": "butin des gobelins chevaliers (lower_goblin_knight, upper_goblin_knight), blockchain_goblin, helmet_crab ; coffre stronghold_cache"
+  },
+  {
+   "cle": "tw_chevalier",
+   "repere": "Le métal de chevalier",
+   "icone": "twilightforest:knightmetal_ingot",
+   "x": 13,
+   "y": 2,
+   "apres": [
+    "tw_eclats"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:knightmetal_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "9 éclats d'armure = 1 amas (armor_shard_cluster), cuit au four ou au haut fourneau",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_chev_armure",
+   "repere": "L'armure de chevalier",
+   "icone": "twilightforest:knightmetal_chestplate",
+   "x": 15,
+   "y": 2,
+   "apres": [
+    "tw_chevalier"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:knightmetal_chestplate",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "tw_chaine",
+   "repere": "Le boulet et sa chaîne",
+   "icone": "twilightforest:block_and_chain",
+   "x": 15,
+   "y": 4,
+   "apres": [
+    "tw_chevalier"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:block_and_chain",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "bloc de métal de chevalier + 3 lingots + anneau (knightmetal_ring, 4 lingots)",
+   "facultative": true
+  },
+  {
+   "cle": "tw_tour",
+   "repere": "La tour sombre",
+   "icone": "twilightforest:carminite_golem_spawn_egg",
+   "x": 13,
+   "y": 0,
+   "apres": [
+    "tw_fantomes"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:carminite_golem",
+     1
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "tw_ghastlings",
+   "repere": "Les ghastlings de carminite",
+   "icone": "twilightforest:ghast_trap",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "tw_tour"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:carminite_ghastling",
+     3
+    ]
+   ],
+   "xp": 50,
+   "note": "avancement ghast_trap (activer un piège à ghast), parent de celui de l'Ur-Ghast"
+  },
+  {
+   "cle": "tw_urghast",
+   "repere": "L'Ur-Ghast",
+   "icone": "twilightforest:ur_ghast_spawn_egg",
+   "x": 17,
+   "y": 0,
+   "apres": [
+    "tw_ghastlings"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:ur_ghast",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "lâche 4 lots de carminite, 2 de larmes ardentes et le trophée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_larmes",
+   "repere": "Les larmes ardentes",
+   "icone": "twilightforest:fiery_tears",
+   "x": 19,
+   "y": 0,
+   "apres": [
+    "tw_urghast"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:fiery_tears",
+     1
+    ],
+    [
+     "item",
+     "twilightforest:carminite",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "les larmes ardentes remplacent le sang ardent dans les recettes (tag fiery_vial)"
+  },
+  {
+   "cle": "tw_yetis",
+   "repere": "Les yétis",
+   "icone": "twilightforest:arctic_fur",
+   "x": 9,
+   "y": 6,
+   "apres": [
+    "tw_liche"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:yeti",
+     3
+    ],
+    [
+     "item",
+     "twilightforest:arctic_fur",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "fourrure arctique : butin des yétis et des winter_wolf"
+  },
+  {
+   "cle": "tw_arctique",
+   "repere": "L'armure arctique",
+   "icone": "twilightforest:arctic_chestplate",
+   "x": 9,
+   "y": 8,
+   "apres": [
+    "tw_yetis"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:arctic_chestplate",
+     1
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "tw_alpha",
+   "repere": "Le Yéti alpha",
+   "icone": "twilightforest:alpha_yeti_spawn_egg",
+   "x": 11,
+   "y": 6,
+   "apres": [
+    "tw_yetis"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:alpha_yeti",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "avancement progress_yeti, après la Liche. Lâche alpha_yeti_fur, ice_bomb et le trophée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_yeti_armure",
+   "repere": "L'armure de yéti",
+   "icone": "twilightforest:yeti_chestplate",
+   "x": 11,
+   "y": 8,
+   "apres": [
+    "tw_alpha"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:alpha_yeti_fur",
+     1
+    ],
+    [
+     "item",
+     "twilightforest:yeti_chestplate",
+     1
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "tw_palais",
+   "repere": "Le palais d'aurore",
+   "icone": "twilightforest:snow_guardian_spawn_egg",
+   "x": 13,
+   "y": 6,
+   "apres": [
+    "tw_alpha"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:snow_guardian",
+     3
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres aurora_cache et aurora_room : ice_bow, ender_bow, ice_sword, glass_sword"
+  },
+  {
+   "cle": "tw_reine",
+   "repere": "La Reine des neiges",
+   "icone": "twilightforest:snow_queen_spawn_egg",
+   "x": 15,
+   "y": 6,
+   "apres": [
+    "tw_palais"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:snow_queen",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "avancement progress_glacier, après le Yéti alpha. Lâche un arc au hasard (triple_bow ou seeker_bow) et le trophée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_trolls",
+   "repere": "Les cavernes des trolls",
+   "icone": "twilightforest:troll_spawn_egg",
+   "x": 21,
+   "y": 3,
+   "apres": [
+    "y_hydra",
+    "tw_urghast",
+    "tw_reine"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:troll",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "avancement progress_merge : Hydre, Ur-Ghast et Reine des neiges vaincus. Les trolls lâchent des magic_beans"
+  },
+  {
+   "cle": "tw_haricots",
+   "repere": "Les haricots magiques",
+   "icone": "twilightforest:magic_beans",
+   "x": 23,
+   "y": 3,
+   "apres": [
+    "tw_trolls"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:magic_beans",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin des trolls, coffre troll_garden. Avancement beanstalk : les planter sur de la terre fertile (uberous_soil)"
+  },
+  {
+   "cle": "tw_terre",
+   "repere": "La terre fertile",
+   "icone": "twilightforest:uberous_soil",
+   "x": 23,
+   "y": 5,
+   "apres": [
+    "tw_trolls"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:uberous_soil",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "coffre troll_garden"
+  },
+  {
+   "cle": "tw_geants",
+   "repere": "Les géants",
+   "icone": "twilightforest:giant_miner_spawn_egg",
+   "x": 25,
+   "y": 3,
+   "apres": [
+    "tw_haricots"
+   ],
+   "taches": [
+    [
+     "kill",
+     "twilightforest:giant_miner",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "le giant_miner lâche une giant_pickaxe"
+  },
+  {
+   "cle": "tw_pioche_g",
+   "repere": "La pioche de géant",
+   "icone": "twilightforest:giant_pickaxe",
+   "x": 27,
+   "y": 3,
+   "apres": [
+    "tw_geants"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:giant_pickaxe",
+     1
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "tw_lampe",
+   "repere": "La lampe de braises",
+   "icone": "twilightforest:lamp_of_cinders",
+   "x": 29,
+   "y": 3,
+   "apres": [
+    "tw_pioche_g"
+   ],
+   "taches": [
+    [
+     "item",
+     "twilightforest:lamp_of_cinders",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "coffre troll_vault_with_lamp (avancement progress_troll)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "tw_plateau",
+   "repere": "Le plateau final",
+   "icone": "twilightforest:brown_thorns",
+   "x": 31,
+   "y": 3,
+   "apres": [
+    "tw_lampe"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 200,
+   "note": "avancement progression_end : entrer dans le biome final_plateau après avoir obtenu la lampe",
+   "forme": "hexagon",
+   "taille": 1.5
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_twilight",
+   "x": -2.5,
+   "y": 0
+  },
+  {
+   "quete": "y_hydra",
+   "x": 15,
+   "y": -3
+  }
+ ]
+}

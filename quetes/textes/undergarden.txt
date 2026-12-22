@@ -1,0 +1,390 @@
+# Textes du chapitre « undergarden » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:undergarden]
+titre: L'Undergarden
+sous-titre:
+
+
+[ug_debut]
+# tâche : obtenir undergarden:depthrock x16
+# après : p_undergarden
+titre: Premiers pas dans l'Undergarden
+sous-titre:
+
+
+[ug_smogstem]
+# tâche : obtenir undergarden:smogstem_log x8
+# après : ug_debut
+titre: Le bois de smogstem
+sous-titre:
+
+
+[ug_wigglewood]
+# tâche : obtenir undergarden:wigglewood_log x8
+# après : ug_smogstem
+titre: Le bois de wigglewood
+sous-titre:
+
+
+[ug_grongle]
+# tâche : obtenir undergarden:grongle_log x8
+# après : ug_wigglewood
+titre: Le bois de grongle
+sous-titre:
+
+
+[ug_brindille]
+# tâche : obtenir undergarden:twistytwig x4
+# après : ug_wigglewood
+# note : se fabriquent avec des planches de wigglewood ; tombent aussi des feuilles de wigglewood
+titre: Les brindilles tordues
+sous-titre:
+
+
+[ug_fronde]
+# tâche : obtenir undergarden:slingshot x1
+# tâche : obtenir undergarden:depthrock_pebble x8
+# après : ug_brindille
+# note : se fabrique avec des brindilles tordues. Munitions : cailloux de depthrock (blocs depthrock_pebbles, butin des stoneborn, mog, sploogie)
+titre: Le lance-pierre
+sous-titre:
+
+
+[ug_haricots]
+# tâche : obtenir undergarden:underbeans x8
+# après : ug_debut
+# note : buisson underbean_bush ; se cuisent en roasted_underbeans
+titre: Les haricots des profondeurs
+sous-titre:
+
+
+[ug_gourde]
+# tâche : obtenir undergarden:gloomgourd x4
+# après : ug_haricots
+titre: La gloomgourde
+sous-titre:
+
+
+[ug_tarte]
+# tâche : obtenir undergarden:gloomgourd_pie x1
+# après : ug_gourde
+# note : gloomgourde + glitterkelp, entre autres
+titre: La tarte à la gloomgourde
+sous-titre:
+
+
+[ug_dweller]
+# tâche : vaincre undergarden:dweller x1
+# tâche : obtenir undergarden:dweller_steak x1
+# après : ug_haricots
+# note : lâche raw_dweller_meat, à cuire
+titre: Le dweller
+sous-titre:
+
+
+[ug_gwibling]
+# tâche : obtenir undergarden:gwibling_bucket x1
+# après : ug_dweller
+# facultative
+# note : avancement catch_gwibling : attraper un gwibling avec un seau
+titre: Le gwibling
+sous-titre:
+
+
+[ug_brute]
+# tâche : vaincre undergarden:brute x1
+# tâche : obtenir undergarden:brute_tusk x1
+# après : ug_debut
+titre: La brute
+sous-titre:
+
+
+[ug_gloomper]
+# tâche : vaincre undergarden:gloomper x1
+# tâche : obtenir undergarden:gloomper_leg x1
+# après : ug_brute
+# note : lâche raw_gloomper_leg, à cuire
+titre: Le gloomper
+sous-titre:
+
+
+[ug_mog]
+# tâche : obtenir undergarden:mogmoss x4
+# après : ug_gloomper
+# note : butin du mog ; sert au lit de depthrock (depthrock + mogmoss)
+titre: Le mog
+sous-titre:
+
+
+[ug_denizen]
+# tâche : obtenir undergarden:denizen_mask x1
+# après : ug_brute
+# facultative
+# note : 5 % de chance sur un denizen tué par un joueur ; aussi coffre chests/denizen_camp
+titre: Le masque mystérieux
+sous-titre:
+
+
+[ug_clog_brut]
+# tâche : obtenir undergarden:raw_cloggrum x8
+# après : ug_debut
+# note : minerais depthrock_cloggrum_ore et shiverstone_cloggrum_ore
+titre: Le cloggrum brut
+sous-titre:
+
+
+[ug_cloggrum]
+# tâche : obtenir undergarden:cloggrum_ingot x8
+# après : ug_clog_brut
+titre: Le cloggrum
+sous-titre:
+
+
+[ug_clog_outils]
+# tâche : obtenir undergarden:cloggrum_pickaxe x1
+# après : ug_cloggrum
+titre: Les outils en cloggrum
+sous-titre:
+
+
+[ug_clog_armure]
+# tâche : obtenir undergarden:cloggrum_chestplate x1
+# après : ug_cloggrum
+# note : les bottes en cloggrum annulent le ralentissement de la glu de scintling (infobulle)
+titre: L'armure en cloggrum
+sous-titre:
+
+
+[ug_clog_bouclier]
+# tâche : obtenir undergarden:cloggrum_shield x1
+# après : ug_cloggrum
+# facultative
+titre: Le bouclier en cloggrum
+sous-titre:
+
+
+[ug_frost_brut]
+# tâche : obtenir undergarden:raw_froststeel x4
+# après : ug_clog_outils
+# note : minerai shiverstone_froststeel_ore uniquement
+titre: Le froststeel brut
+sous-titre:
+
+
+[ug_froststeel]
+# tâche : obtenir undergarden:froststeel_ingot x4
+# après : ug_frost_brut
+titre: Le froststeel
+sous-titre:
+
+
+[ug_frost_epee]
+# tâche : obtenir undergarden:froststeel_sword x1
+# après : ug_froststeel
+# note : infobulle : ralentit les cibles
+titre: L'épée en froststeel
+sous-titre:
+
+
+[ug_frost_armure]
+# tâche : obtenir undergarden:froststeel_chestplate x1
+# après : ug_froststeel
+titre: L'armure en froststeel
+sous-titre:
+
+
+[ug_uth_amas]
+# tâche : obtenir undergarden:utheric_cluster x4
+# après : ug_clog_outils
+# note : minerais d'utherium (depthrock, shiverstone, tremblecrust, dreadrock)
+titre: L'amas uthérique
+sous-titre:
+
+
+[ug_utherium]
+# tâche : obtenir undergarden:utherium_crystal x4
+# après : ug_uth_amas
+# note : amas cuit (four, haut fourneau) ou converti à l'infuseur
+titre: Le cristal d'utherium
+sous-titre:
+
+
+[ug_uth_epee]
+# tâche : obtenir undergarden:utherium_sword x1
+# après : ug_utherium
+# note : infobulle : dégâts x1,5 contre les rotspawn
+titre: L'épée en utherium
+sous-titre:
+
+
+[ug_uth_armure]
+# tâche : obtenir undergarden:utherium_chestplate x1
+# après : ug_utherium
+titre: L'armure en utherium
+sous-titre:
+
+
+[ug_regalium]
+# tâche : obtenir undergarden:regalium_crystal x4
+# après : ug_clog_outils
+# note : minerais depthrock_regalium_ore et shiverstone_regalium_ore ; aussi coffres des catacombes
+titre: Le cristal de regalium
+sous-titre:
+
+
+[ug_stoneborn]
+# tâche : case à cocher
+# après : ug_regalium
+# note : avancement stoneborn_trade : échanger avec un stoneborn (icône de l'avancement : regalium_crystal)
+titre: Le stoneborn
+sous-titre:
+
+
+[ug_rotling]
+# tâche : vaincre undergarden:rotling x1
+# après : ug_debut
+# note : le plus faible des rotspawn (avancement kill_rotling)
+titre: Le rotling
+sous-titre:
+
+
+[ug_eclat]
+# tâche : obtenir undergarden:utheric_shard x4
+# après : ug_rotling
+# note : butin des rotling, rotwalker, rotbeast, rotbelcher ; coffres des catacombes
+titre: Les éclats uthériques
+sous-titre:
+
+
+[ug_torche]
+# tâche : obtenir undergarden:shard_torch x4
+# après : ug_eclat
+# note : avancement shard_torch : torche qui blesse les rotspawn proches
+titre: La torche d'éclat
+sous-titre:
+
+
+[ug_rotspawn]
+# tâche : vaincre undergarden:rotwalker x1
+# tâche : vaincre undergarden:rotbeast x1
+# tâche : vaincre undergarden:rotbelcher x1
+# après : ug_rotling
+# note : avancement kill_all_rotspawn : rotling, rotwalker, rotbeast, rotbelcher
+titre: Tous les rotspawn
+sous-titre:
+
+
+[ug_catacombes]
+# tâche : vaincre undergarden:forgotten x1
+# après : ug_clog_outils
+# note : structure catacombs (avancement catacombs)
+titre: Les catacombes
+sous-titre:
+
+
+[ug_hache]
+# tâche : obtenir undergarden:cloggrum_battleaxe x1
+# après : ug_catacombes
+# facultative
+# note : pas de recette : avancement cloggrum_battleaxe, l'obtenir d'un forgotten qui en porte une
+titre: La hache de bataille en cloggrum
+sous-titre:
+
+
+[ug_gabarit]
+# tâche : obtenir undergarden:forgotten_upgrade_smithing_template x1
+# après : ug_catacombes
+# note : coffre chests/catacombs ; se copie avec de la depthrock
+titre: Le gabarit oublié
+sous-titre:
+
+
+[ug_pepites]
+# tâche : obtenir undergarden:forgotten_nugget x9
+# après : y_forgotten
+# note : le Forgotten Guardian en lâche 4 à 16 ; aussi coffre chests/catacombs
+titre: Les pépites oubliées
+sous-titre:
+
+
+[ug_lingot]
+# tâche : obtenir undergarden:forgotten_ingot x1
+# après : ug_pepites
+# note : 9 pépites oubliées
+titre: Le lingot oublié
+sous-titre:
+
+
+[ug_epee_o]
+# tâche : obtenir undergarden:forgotten_sword x1
+# après : ug_lingot, ug_gabarit
+# note : table de forgeron : gabarit oublié + épée en cloggrum + lingot oublié. Infobulle : dégâts x1,5 contre les créatures de l'Undergarden hors boss
+titre: L'épée oubliée
+sous-titre:
+
+
+[ug_pioche_o]
+# tâche : obtenir undergarden:forgotten_pickaxe x1
+# après : ug_lingot, ug_gabarit
+# note : gabarit oublié + pioche en cloggrum + lingot oublié. Infobulle : mine les blocs de l'Undergarden 1,5 fois plus vite
+titre: La pioche oubliée
+sous-titre:
+
+
+[ug_hache_o]
+# tâche : obtenir undergarden:forgotten_battleaxe x1
+# après : ug_lingot, ug_gabarit, ug_hache
+# facultative
+# note : gabarit oublié + hache de bataille en cloggrum + lingot oublié
+titre: La hache de bataille oubliée
+sous-titre:
+
+
+[ug_minion]
+# tâche : case à cocher
+# après : ug_lingot
+# facultative
+# note : avancement summon_minion : un bloc oublié (forgotten_block) et une gloomgourde sculptée
+titre: Le serviteur oublié
+sous-titre:
+
+
+[ug_profondeurs]
+# tâche : obtenir undergarden:dreadrock x8
+# après : ug_lingot
+# note : avancement enter_depths (parent : forgotten_ingot) : percer la barrière de dreadrock au fond de l'Undergarden
+titre: Les Profondeurs
+sous-titre:
+
+
+[ug_rogdorium]
+# tâche : obtenir undergarden:rogdorium x2
+# après : ug_profondeurs
+# note : minerai dreadrock_rogdorium_ore. Avancement cure_utheric_infection : manger du rogdorium donne l'effet purity
+titre: Le rogdorium
+sous-titre:
+
+
+[ug_infuseur]
+# tâche : obtenir undergarden:infuser x1
+# après : ug_rogdorium
+# note : dreadrock, amas uthérique, lingot de rogdorium. Convertit l'amas uthérique en cristal d'utherium et la racine ancienne en denizen_totem
+titre: L'infuseur
+sous-titre:
+
+
+[ug_lance]
+# tâche : obtenir undergarden:spear x1
+# après : ug_rogdorium
+# facultative
+titre: La lance en rogdorium
+sous-titre:
+

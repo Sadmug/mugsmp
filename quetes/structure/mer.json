@@ -1,0 +1,1659 @@
+{
+ "nom": "mer",
+ "repere": "Pêche et navigation",
+ "icone": "tide:fishing_journal",
+ "groupe": "artisan",
+ "ordre": 50,
+ "quetes": [
+  {
+   "cle": "me_debut",
+   "repere": "Première canne à pêche",
+   "icone": "minecraft:fishing_rod",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "minecraft:fishing_rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "canne vanilla ; Tide remplace la pêche par un mini-jeu et ajoute des poissons selon le lieu, la profondeur, l'heure et la météo"
+  },
+  {
+   "cle": "me_table",
+   "repere": "Table de pêcheur",
+   "icone": "tide:angling_table",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:angling_table",
+     1
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "2 ficelles, 2 lingots de cuivre, 2 planches ; interface « Upgrade Rod » : on y monte ligne, hameçon et bouchon sur une canne"
+  },
+  {
+   "cle": "me_ligne",
+   "repere": "Ligne de pêche",
+   "icone": "tide:fishing_line",
+   "x": 5.5,
+   "y": -3,
+   "apres": [
+    "me_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:fishing_line",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 ficelles en colonne ; se monte sur la canne à la table de pêcheur"
+  },
+  {
+   "cle": "me_ligne_fer",
+   "repere": "Lignes de cuivre et de fer",
+   "icone": "tide:copper_line",
+   "x": 7.5,
+   "y": -3,
+   "apres": [
+    "me_ligne"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:copper_line",
+     1
+    ],
+    [
+     "item",
+     "tide:iron_line",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "ligne de pêche entre 2 lingots (colonne) ; cuivre : -10 % de vitesse du poisson ; fer : -15 % de difficulté de prise"
+  },
+  {
+   "cle": "me_ligne_or",
+   "repere": "Lignes d'or et de diamant",
+   "icone": "tide:golden_line",
+   "x": 9.5,
+   "y": -3,
+   "apres": [
+    "me_ligne_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:golden_line",
+     1
+    ],
+    [
+     "item",
+     "tide:diamond_line",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "ligne de pêche entre 2 lingots d'or ou 2 diamants ; or : -5 % de vitesse du poisson et +1 chance ; diamant : -25 % de difficulté de prise"
+  },
+  {
+   "cle": "me_appat",
+   "repere": "Appât",
+   "icone": "tide:bait",
+   "x": 5.5,
+   "y": -1,
+   "apres": [
+    "me_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:bait",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "fabrication sans forme : une plante (tag tide:bait_plants), chair putréfiée, graines, poudre d'os ; +2 vitesse de pêche ; clic droit sur la canne dans l'inventaire pour la garnir"
+  },
+  {
+   "cle": "me_appat_special",
+   "repere": "Appâts chanceux et magnétique",
+   "icone": "tide:lucky_bait",
+   "x": 7.5,
+   "y": -1,
+   "apres": [
+    "me_appat"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:lucky_bait",
+     1
+    ],
+    [
+     "item",
+     "tide:magnetic_bait",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "chanceux : 8 appâts autour d'une patte de lapin, +2 chance ; magnétique : 2 appâts, lapis, redstone, 2 pépites de fer, cristal de prismarine"
+  },
+  {
+   "cle": "me_vers",
+   "repere": "Vers, larves et sangsues",
+   "icone": "fishofthieves:earthworms",
+   "x": 9.5,
+   "y": -1,
+   "apres": [
+    "me_appat_special"
+   ],
+   "taches": [
+    [
+     "item",
+     "fishofthieves:earthworms",
+     1
+    ],
+    [
+     "item",
+     "fishofthieves:grubs",
+     1
+    ],
+    [
+     "item",
+     "fishofthieves:leeches",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Fish of Thieves : tables de butin de blocs earthworms_drops, grubs_drops, leeches_drops (obtenus en creusant) ; Tide les accepte comme appâts (+1 vitesse pour les vers de terre)"
+  },
+  {
+   "cle": "me_bouchon",
+   "repere": "Bouchon",
+   "icone": "tide:red_bobber",
+   "x": 5.5,
+   "y": 1,
+   "apres": [
+    "me_table"
+   ],
+   "taches": [
+    [
+     "choix",
+     "tide:{couleur}_bobber",
+     1,
+     "Bouchon (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "boule de slime + planche + teinture ; une couleur par teinture, purement décoratif (non vérifié : aucun bonus trouvé dans les données)"
+  },
+  {
+   "cle": "me_bouchon_fantaisie",
+   "repere": "Bouchons canard et fer",
+   "icone": "tide:duck_bobber",
+   "x": 7.5,
+   "y": 1,
+   "apres": [
+    "me_bouchon"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:duck_bobber",
+     1
+    ],
+    [
+     "item",
+     "tide:iron_bobber",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "boule de slime + planche + poulet cru (canard) ou lingot de fer"
+  },
+  {
+   "cle": "me_hamecon",
+   "repere": "Hameçon",
+   "icone": "tide:fishing_hook",
+   "x": 5.5,
+   "y": 3,
+   "apres": [
+    "me_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:fishing_hook",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pépite de fer, pierre taillée, pépite de fer en colonne"
+  },
+  {
+   "cle": "me_hamecon_lave",
+   "repere": "Hameçon ignifuge",
+   "icone": "tide:lavaproof_hook",
+   "x": 7.5,
+   "y": 3,
+   "apres": [
+    "me_hamecon"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:lavaproof_hook",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 lingot d'or et 3 obsidiennes ; permet de pêcher dans la lave"
+  },
+  {
+   "cle": "me_hamecon_temps",
+   "repere": "Hameçons du givre et du crépuscule",
+   "icone": "tide:permafrost_hook",
+   "x": 9.5,
+   "y": 3,
+   "apres": [
+    "me_hamecon_lave"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:permafrost_hook",
+     1
+    ],
+    [
+     "item",
+     "tide:twilight_hook",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 lingots de fer + glace bleue (baisse la température de l'eau) ou + horloge (inverse les préférences horaires des poissons)"
+  },
+  {
+   "cle": "me_eau_douce",
+   "repere": "Poisson d'eau douce",
+   "icone": "tide:guppy",
+   "x": 1.5,
+   "y": 5,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:guppy",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "rivières et lacs de l'Overworld, au-dessus de y=40, sans autre condition (poids 27)"
+  },
+  {
+   "cle": "me_eau_salee",
+   "repere": "Poisson de mer",
+   "icone": "tide:mackerel",
+   "x": 3.5,
+   "y": 5,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:mackerel",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "océans de l'Overworld, au-dessus de y=40 ; le plus courant en mer (poids 55)"
+  },
+  {
+   "cle": "me_souterrain",
+   "repere": "Poisson des profondeurs",
+   "icone": "tide:deep_grouper",
+   "x": 5.5,
+   "y": 5,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:deep_grouper",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "eau souterraine de l'Overworld sous y=30 (poids 50)"
+  },
+  {
+   "cle": "me_lave",
+   "repere": "Poisson de lave",
+   "icone": "tide:magma_mackerel",
+   "x": 7.5,
+   "y": 5,
+   "apres": [
+    "me_hamecon_lave"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:magma_mackerel",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "se pêche dans la lave, toutes dimensions, avec l'hameçon ignifuge (poids 50)"
+  },
+  {
+   "cle": "me_caisse",
+   "repere": "Caisse repêchée",
+   "icone": "tide:wooden_crate",
+   "x": 9.5,
+   "y": 5,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:wooden_crate",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "les caisses se pêchent comme un poisson ; tables surface_freshwater / surface_saltwater / underground ; caisse d'obsidienne dans la lave, de purpur dans l'End"
+  },
+  {
+   "cle": "me_canne_pierre",
+   "repere": "Canne en pierre",
+   "icone": "tide:stone_fishing_rod",
+   "x": 0,
+   "y": -3,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:stone_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 pierres taillées en diagonale, 2 ficelles"
+  },
+  {
+   "cle": "me_canne_fer",
+   "repere": "Canne en fer",
+   "icone": "tide:iron_fishing_rod",
+   "x": 2,
+   "y": -5,
+   "apres": [
+    "me_canne_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:iron_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "table de forgeron : ficelle (modèle) + canne vanilla ou en pierre + lingot de fer"
+  },
+  {
+   "cle": "me_canne_or",
+   "repere": "Canne en or",
+   "icone": "tide:golden_fishing_rod",
+   "x": 4,
+   "y": -5,
+   "apres": [
+    "me_canne_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:golden_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "table de forgeron : ficelle + canne (vanilla, pierre ou fer) + lingot d'or"
+  },
+  {
+   "cle": "me_canne_cristal",
+   "repere": "Canne de cristal",
+   "icone": "tide:crystal_fishing_rod",
+   "x": 6,
+   "y": -5,
+   "apres": [
+    "me_canne_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:crystal_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "table de forgeron : ficelle + canne (jusqu'à l'or) + éclat d'améthyste"
+  },
+  {
+   "cle": "me_canne_diamant",
+   "repere": "Canne en diamant",
+   "icone": "tide:diamond_fishing_rod",
+   "x": 8,
+   "y": -5,
+   "apres": [
+    "me_canne_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:diamond_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "table de forgeron : ficelle + canne (jusqu'au cristal) + diamant"
+  },
+  {
+   "cle": "me_canne_tournesol",
+   "repere": "Canne tournesol",
+   "icone": "tide:sunflower_fishing_rod",
+   "x": 2,
+   "y": -7,
+   "apres": [
+    "me_canne_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:sunflower_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "se pêche dans les biomes du tag tide:has_plains_fish (butin rare, poids 1,5)"
+  },
+  {
+   "cle": "me_canne_midas",
+   "repere": "Canne de Midas",
+   "icone": "tide:midas_fishing_rod",
+   "x": 4,
+   "y": -7,
+   "apres": [
+    "me_canne_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:midas_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 150,
+   "facultative": true,
+   "note": "table de forgeron : ficelle + canne en or + poisson de Midas ; ce poisson légendaire se pêche sous y=41 avec au moins 5 de chance de pêche"
+  },
+  {
+   "cle": "me_canne_echo",
+   "repere": "Canne d'écho",
+   "icone": "tide:echo_fishing_rod",
+   "x": 6.5,
+   "y": -7,
+   "apres": [
+    "me_canne_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:echo_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "10 % de chance dans les coffres des cités antiques"
+  },
+  {
+   "cle": "me_canne_netherite",
+   "repere": "Canne en netherite",
+   "icone": "tide:netherite_fishing_rod",
+   "x": 14,
+   "y": -5,
+   "apres": [
+    "me_canne_diamant",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:netherite_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + canne en diamant + lingot de netherite"
+  },
+  {
+   "cle": "me_canne_braise",
+   "repere": "Canne ardente",
+   "icone": "tide:blazing_fishing_rod",
+   "x": 14,
+   "y": -7,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:blazing_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "20 % de chance dans les coffres des forteresses du Nether ; fait partie du tag tide:lava_fishing_rods (pêche dans la lave)"
+  },
+  {
+   "cle": "me_hamecon_feu",
+   "repere": "Hameçon ardent",
+   "icone": "tide:fiery_hook",
+   "x": 14,
+   "y": -3,
+   "apres": [
+    "me_hamecon",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:fiery_hook",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 lingots de fer + bâton de blaze ; augmente la température de l'eau"
+  },
+  {
+   "cle": "me_nether",
+   "repere": "Poisson du Nether",
+   "icone": "tide:witherfin",
+   "x": 16,
+   "y": -5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:witherfin",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "lave du Nether uniquement (rare, poids 17) ; il faut l'hameçon ignifuge ou la canne ardente"
+  },
+  {
+   "cle": "me_hamecon_vide",
+   "repere": "Hameçon du vide",
+   "icone": "tide:void_hook",
+   "x": 14.5,
+   "y": 3,
+   "apres": [
+    "me_hamecon",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:void_hook",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "4 obsidiennes pleureuses autour d'un souffle de dragon ; permet de pêcher dans le vide"
+  },
+  {
+   "cle": "me_end",
+   "repere": "Poisson de l'End",
+   "icone": "tide:pale_clubfish",
+   "x": 16.5,
+   "y": 3,
+   "apres": [
+    "me_hamecon_vide"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:pale_clubfish",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "End, groupe « void » (poids 55) ; donne l'appât des abysses (tide:abyss_bait)"
+  },
+  {
+   "cle": "me_journal",
+   "repere": "Journal de pêche",
+   "icone": "tide:fishing_journal",
+   "x": -3,
+   "y": 0,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:fishing_journal",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "un livre + n'importe quel poisson (tag tide:fish) ; chaque fiche indique lieu, profondeur, heure, météo, lune et rareté"
+  },
+  {
+   "cle": "me_vitrine",
+   "repere": "Vitrine et sacoche",
+   "icone": "tide:fish_display",
+   "x": -5,
+   "y": 0,
+   "apres": [
+    "me_journal"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:fish_display",
+     1
+    ],
+    [
+     "item",
+     "tide:fish_satchel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "vitrine : une bûche entourée de 8 bâtons ; sacoche : 4 cuirs autour d'un poisson, ramasse les poissons automatiquement quand elle est ouverte"
+  },
+  {
+   "cle": "me_cuisson",
+   "repere": "Poisson cuit",
+   "icone": "tide:cooked_fish",
+   "x": -7,
+   "y": 0,
+   "apres": [
+    "me_journal"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:cooked_fish",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "four, fumoir ou feu de camp, pour les poissons du tag tide:cookable/cooked_fish"
+  },
+  {
+   "cle": "me_instruments",
+   "repere": "Montre et calendrier lunaire",
+   "icone": "tide:pocket_watch",
+   "x": -3,
+   "y": -2,
+   "apres": [
+    "me_journal"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:pocket_watch",
+     1
+    ],
+    [
+     "item",
+     "tide:lunar_calendar",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "montre : horloge + chaîne ; calendrier : papier + poche d'encre + longue-vue"
+  },
+  {
+   "cle": "me_mesures",
+   "repere": "Profondimètre, jauge et radio météo",
+   "icone": "tide:depth_meter",
+   "x": -5,
+   "y": -2,
+   "apres": [
+    "me_instruments"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:depth_meter",
+     1
+    ],
+    [
+     "item",
+     "tide:climate_gauge",
+     1
+    ],
+    [
+     "item",
+     "tide:weather_radio",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "profondimètre : 3 fer, bâton, redstone ; jauge : 4 verres, pépite de fer, redstone ; radio : paratonnerre, 5 cuivre, redstone"
+  },
+  {
+   "cle": "me_sonar",
+   "repere": "Détecteur de poissons",
+   "icone": "tide:fish_finder",
+   "x": -7,
+   "y": -2,
+   "apres": [
+    "me_mesures"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:fish_finder",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "fabrication sans forme : montre + calendrier lunaire + profondimètre + jauge climatique + radio météo ; affiche les informations de pêche"
+  },
+  {
+   "cle": "me_village",
+   "repere": "Village sur l'eau",
+   "icone": "minecraft:prismarine_bricks",
+   "x": -3,
+   "y": -4.5,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Tidal Towns : structure joshie:village_ocean, un village bâti sur l'océan"
+  },
+  {
+   "cle": "me_monument",
+   "repere": "Monument océanique",
+   "icone": "minecraft:sea_lantern",
+   "x": -5,
+   "y": -4.5,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "YUNG's Better Ocean Monuments refait le monument ; pêcher dans son enceinte donne la table tide:gameplay/fishing/ocean_monument (éclats et cristaux de prismarine, éponge mouillée, modèle d'ornement Tide)"
+  },
+  {
+   "cle": "me_canne_prismarine",
+   "repere": "Canne de prismarine",
+   "icone": "tide:prismarine_fishing_rod",
+   "x": -10,
+   "y": -4.5,
+   "apres": [
+    "y_guardian"
+   ],
+   "taches": [
+    [
+     "item",
+     "tide:prismarine_fishing_rod",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "40 % de chance sur l'Elder Guardian (modificateur de butin Tide)"
+  },
+  {
+   "cle": "me_splashtail",
+   "repere": "Splashtail",
+   "icone": "fishofthieves:splashtail",
+   "x": -3,
+   "y": 2,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "fishofthieves:splashtail",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Fish of Thieves : apparaît dans tous les océans (tag is_ocean) ; se pêche ou s'attrape au seau"
+  },
+  {
+   "cle": "me_pondie",
+   "repere": "Pondie",
+   "icone": "fishofthieves:pondie",
+   "x": -5,
+   "y": 2,
+   "apres": [
+    "me_splashtail"
+   ],
+   "taches": [
+    [
+     "item",
+     "fishofthieves:pondie",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "rivières et forêts (tags is_river et is_forest)"
+  },
+  {
+   "cle": "me_plaque",
+   "repere": "Plaque à poisson",
+   "icone": "fishofthieves:oak_fish_plaque",
+   "x": -7,
+   "y": 2,
+   "apres": [
+    "me_pondie"
+   ],
+   "taches": [
+    [
+     "choix",
+     "fishofthieves:{bois}_fish_plaque",
+     1,
+     "Plaque à poisson (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "un cadre entouré de 8 planches de chêne ; version à bord de fer avec 8 pépites de fer ; sert à exposer un poisson"
+  },
+  {
+   "cle": "me_radeau",
+   "repere": "Radeau",
+   "icone": "hybrid_aquatic:oak_raft",
+   "x": -3,
+   "y": 4,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "choix",
+     "hybrid_aquatic:{bois}_raft",
+     1,
+     "Radeau (bois au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "3 bâtons et 1 planche de chêne (une recette par essence)"
+  },
+  {
+   "cle": "me_bouee",
+   "repere": "Bouées",
+   "icone": "hybrid_aquatic:buoy",
+   "x": -5,
+   "y": 4,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:buoy",
+     1
+    ],
+    [
+     "item",
+     "hybrid_aquatic:bell_buoy",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "colonne lanterne (ou lingot d'or pour la bouée à cloche), bâton, planche"
+  },
+  {
+   "cle": "me_hamecons_ha",
+   "repere": "Hameçons barbelé et magnétique",
+   "icone": "hybrid_aquatic:barbed_hook",
+   "x": -7,
+   "y": 4,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:barbed_hook",
+     1
+    ],
+    [
+     "item",
+     "hybrid_aquatic:magnetic_hook",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "barbelé : 6 pépites de fer ; magnétique : 3 lingots et 4 pépites de fer ; effets non vérifiés dans les données"
+  },
+  {
+   "cle": "me_coquillage",
+   "repere": "Outils en coquillage",
+   "icone": "hybrid_aquatic:seashell_pickaxe",
+   "x": -9,
+   "y": 4,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:seashell_pickaxe",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "coquilles de nautile + bâtons, mêmes formes que les outils vanilla (pioche, hache, pelle, houe, lance)"
+  },
+  {
+   "cle": "me_trident",
+   "repere": "Trident fabriqué",
+   "icone": "minecraft:trident",
+   "x": -11,
+   "y": 4,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:trident",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 dents de requin au-dessus de 2 tiges de prismarine (2 éclats de prismarine en colonne) ; dents de requin dans la table beach_archaeology"
+  },
+  {
+   "cle": "me_scaphandre",
+   "repere": "Scaphandre",
+   "icone": "hybrid_aquatic:diving_helmet",
+   "x": -3,
+   "y": 6,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:diving_helmet",
+     1
+    ],
+    [
+     "item",
+     "hybrid_aquatic:diving_suit",
+     1
+    ],
+    [
+     "item",
+     "hybrid_aquatic:diving_leggings",
+     1
+    ],
+    [
+     "item",
+     "hybrid_aquatic:diving_boots",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "casque : 8 cuivre + vitre ; veste : 3 cuivre + 5 cuir ; jambières : 3 cuivre + 4 cuir ; bottes : 4 cuivre"
+  },
+  {
+   "cle": "me_modele_plongee",
+   "repere": "Modèle d'amélioration de plongée",
+   "icone": "hybrid_aquatic:diving_armor_upgrade_template",
+   "x": -5.5,
+   "y": 6,
+   "apres": [
+    "me_scaphandre"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:diving_armor_upgrade_template",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "dans les caisses pêchées d'Hybrid Aquatic et l'archéologie de plage ; se duplique avec 7 éclats et 1 cristal de prismarine"
+  },
+  {
+   "cle": "me_scaphandre_lumi",
+   "repere": "Casque de plongée lumineux",
+   "icone": "hybrid_aquatic:glowing_diving_helmet",
+   "x": -7.5,
+   "y": 6,
+   "apres": [
+    "me_modele_plongee"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:glowing_diving_helmet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "table de forgeron : modèle + casque de plongée + glowslime (boule de slime + poche d'encre luisante) ; version renforcée avec une perle noire"
+  },
+  {
+   "cle": "me_casier",
+   "repere": "Casier à crabes",
+   "icone": "hybrid_aquatic:crab_pot",
+   "x": -9.5,
+   "y": 6,
+   "apres": [
+    "me_scaphandre_lumi"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:crab_pot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "note": "aucune recette : butin des caisses pêchées (ha_crates) et de crab_pot_treasure"
+  },
+  {
+   "cle": "me_bouteille",
+   "repere": "Bouteille à la mer",
+   "icone": "hybrid_aquatic:message_in_a_bottle",
+   "x": -11.5,
+   "y": 6,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hybrid_aquatic:message_in_a_bottle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "générée dans le monde (placed_feature message_in_a_bottle), table de butin dédiée"
+  },
+  {
+   "cle": "me_chantier",
+   "repere": "Chantier naval",
+   "icone": "smallships:dockyard",
+   "x": 0,
+   "y": 8,
+   "apres": [
+    "me_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:dockyard",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "établi au centre, papier, laine blanche, 2 ficelles, 2 laisses, lingot de fer, tonneau ; les navires s'y construisent en déposant les matériaux"
+  },
+  {
+   "cle": "me_galere",
+   "repere": "Galère",
+   "icone": "smallships:oak_galley",
+   "x": -7,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "recette de chantier naval : 96 planches, 24 laines blanches, 12 ficelles, 18 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_drakkar",
+   "repere": "Drakkar",
+   "icone": "smallships:oak_drakkar",
+   "x": -5,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "recette de chantier naval : 96 planches, 24 laines blanches, 12 ficelles, 36 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_dhow",
+   "repere": "Boutre",
+   "icone": "smallships:oak_dhow",
+   "x": -3,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "recette de chantier naval : 96 planches, 48 laines blanches, 48 ficelles ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_caravelle",
+   "repere": "Caravelle",
+   "icone": "smallships:oak_caravel",
+   "x": -1,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "recette de chantier naval : 120 planches, 48 laines blanches, 24 ficelles, 30 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_cogue",
+   "repere": "Cogue",
+   "icone": "smallships:oak_cog",
+   "x": 1,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "recette de chantier naval : 192 planches, 24 laines blanches, 12 ficelles, 48 pépites de fer ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_brick",
+   "repere": "Brick",
+   "icone": "smallships:oak_brigg",
+   "x": 3,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "recette de chantier naval : 240 planches, 48 laines blanches, 24 ficelles, 8 lingots de fer ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_galion",
+   "repere": "Galion",
+   "icone": "smallships:oak_galleon",
+   "x": 5,
+   "y": 10.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "recette de chantier naval : 336 planches, 72 laines blanches, 36 ficelles, 12 lingots de fer ; case à cocher car l'objet obtenu dépend du bois utilisé"
+  },
+  {
+   "cle": "me_ameliorations",
+   "repere": "Voiles, cuivre et membrures",
+   "icone": "smallships:cotton_sails",
+   "x": 2.5,
+   "y": 8,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:cotton_sails",
+     1
+    ],
+    [
+     "item",
+     "smallships:copper_plating",
+     1
+    ],
+    [
+     "item",
+     "smallships:iron_scantlings",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "voiles de coton : 6 laines blanches, laisse, ficelle ; doublage : bloc de cuivre + 4 lingots ; membrures : bloc de fer + 4 lingots ; améliorations de navire (effets non vérifiés)"
+  },
+  {
+   "cle": "me_canon",
+   "repere": "Canon de marine",
+   "icone": "smallships:cannon",
+   "x": 4.5,
+   "y": 8,
+   "apres": [
+    "me_ameliorations"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:cannon",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "3 blocs de fer, 2 bûches, 1 ficelle ; se pose sur un navire"
+  },
+  {
+   "cle": "me_munitions",
+   "repere": "Boulets et poudre",
+   "icone": "smallships:cannon_ball",
+   "x": 6.5,
+   "y": 8,
+   "apres": [
+    "me_canon"
+   ],
+   "taches": [
+    [
+     "item",
+     "smallships:cannon_ball",
+     2
+    ],
+    [
+     "item",
+     "smallships:fine_grain_powder",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "boulet : poudre à canon + 4 pépites de fer (donne 2) ; poudre fine : poudre d'os + poudre à canon + charbon de bois (donne 3) ; variantes : mitraille (8 pépites + poudre) et boulets ramés (4 boulets + chaîne)"
+  },
+  {
+   "cle": "me_mer_gelee",
+   "repere": "La mer gelée",
+   "icone": "aquamirae:wisteria_niveis",
+   "x": 0,
+   "y": 13.5,
+   "apres": [
+    "me_chantier"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Aquamirae : le Labyrinthe de glace occupe les biomes deep_frozen_ocean et deep_cold_ocean (config ice_maze_biomes) ; épaves, navires pirates, avant-postes et abris pirates s'y trouvent"
+  },
+  {
+   "cle": "me_echo",
+   "repere": "Écho du cimetière de navires",
+   "icone": "aquamirae:ship_graveyard_echo",
+   "x": 2.5,
+   "y": 13.5,
+   "apres": [
+    "me_mer_gelee"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:ship_graveyard_echo",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "butin des créatures du Labyrinthe : scyphoïde abyssal, baudroie, maw, scuttler, spinefish"
+  },
+  {
+   "cle": "me_boussole_echo",
+   "repere": "Boussole d'écho",
+   "icone": "aquamirae:echo_compass",
+   "x": 4.5,
+   "y": 13.5,
+   "apres": [
+    "me_echo"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:echo_compass",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "boussole entourée de 4 échos ; pointe vers l'écho du cimetière de navires le plus proche"
+  },
+  {
+   "cle": "me_recuperateur",
+   "repere": "Tenue de récupérateur",
+   "icone": "aquamirae:salvager_suit",
+   "x": 6.5,
+   "y": 13.5,
+   "apres": [
+    "me_boussole_echo"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:salvager_suit",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:salvager_waders",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:salvager_boots",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "fer, cuir et échos ; le casque ne se fabrique pas, il tombe sur le fantôme du capitaine Cornelia ; tenue complète : air sous l'eau et protection contre le gel du Labyrinthe"
+  },
+  {
+   "cle": "me_modele_terrible",
+   "repere": "Modèle d'amélioration terrible",
+   "icone": "aquamirae:terrible_upgrade_smithing_template",
+   "x": 8.5,
+   "y": 13.5,
+   "apres": [
+    "me_recuperateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:terrible_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "dans les bourses de pirate et de trésor ; se duplique avec 4 crocs de baudroie et 4 nageoires ; s'applique à une armure de fer avec une nageoire"
+  },
+  {
+   "cle": "me_armure_terrible",
+   "repere": "Armure terrible",
+   "icone": "aquamirae:terrible_helmet",
+   "x": 10.5,
+   "y": 13.5,
+   "apres": [
+    "me_modele_terrible"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:terrible_helmet",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:terrible_chestplate",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:terrible_leggings",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:terrible_boots",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle terrible + pièce d'armure en fer + nageoire"
+  },
+  {
+   "cle": "me_armes_terribles",
+   "repere": "Armes terribles",
+   "icone": "aquamirae:terrible_blade",
+   "x": 12.5,
+   "y": 13.5,
+   "apres": [
+    "me_echo"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:terrible_blade",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:terrible_cleaver",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:terrible_fang",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "bâtons, 2 lingots de fer, 2 nageoires, plus 2 escas (lame), 2 échos (couperet) ou 2 crocs de baudroie (croc)"
+  },
+  {
+   "cle": "me_cor",
+   "repere": "Cor en coquillage",
+   "icone": "aquamirae:shell_horn",
+   "x": 2.5,
+   "y": 15.5,
+   "apres": [
+    "me_mer_gelee"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:shell_horn",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin du capitaine du Labyrinthe (table maze_captain) sur les navires pirates gelés ; invoque le capitaine Cornelia, utilisable seulement près de l'eau dans le Labyrinthe (config ICE_MAZE)"
+  },
+  {
+   "cle": "me_cornelia",
+   "repere": "Capitaine Cornelia",
+   "icone": "aquamirae:captain_cornelia_spawn_egg",
+   "x": 5,
+   "y": 15.5,
+   "apres": [
+    "me_cor"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aquamirae:captain_cornelia",
+     1
+    ]
+   ],
+   "xp": 300,
+   "forme": "hexagon",
+   "taille": 1.5,
+   "note": "butin : clé gelée, casque de récupérateur, bourse de trésor, disque Forsaken Drownage"
+  },
+  {
+   "cle": "me_cle_gelee",
+   "repere": "Clé gelée et rune",
+   "icone": "aquamirae:frozen_key",
+   "x": 7.5,
+   "y": 15.5,
+   "apres": [
+    "me_cornelia"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:frozen_key",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:rune_of_the_storm",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "la clé ouvre un coffre gelé caché au fond du Labyrinthe ; il contient la rune de la tempête, qui se pose sur une arme ou armure à la table de forgeron (+40 % de dégâts ou -10 % de dégâts subis en biome froid)"
+  },
+  {
+   "cle": "me_mere",
+   "repere": "Mère du Labyrinthe",
+   "icone": "aquamirae:maze_mother_spawn_egg",
+   "x": 9.5,
+   "y": 15.5,
+   "apres": [
+    "me_mer_gelee"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aquamirae:maze_mother",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "donne l'améthyste abyssale ; apparition rare (maze_mother_spawn_chance = 0.005)"
+  },
+  {
+   "cle": "me_abyssal",
+   "repere": "Armure abyssale",
+   "icone": "aquamirae:abyssal_upgrade_smithing_template",
+   "x": 11.5,
+   "y": 15.5,
+   "apres": [
+    "me_mere",
+    "me_modele_terrible"
+   ],
+   "taches": [
+    [
+     "item",
+     "aquamirae:abyssal_upgrade_smithing_template",
+     1
+    ],
+    [
+     "item",
+     "aquamirae:abyssal_brigandine",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "modèle abyssal : modèle terrible + 4 améthystes abyssales + 4 échos ; s'applique à une armure de diamant avec une améthyste abyssale"
+  },
+  {
+   "cle": "me_shipbreaker",
+   "repere": "Le Brise-navires",
+   "icone": "aquamirae:cracked_record",
+   "x": 14,
+   "y": 15.5,
+   "apres": [
+    "me_cornelia"
+   ],
+   "taches": [
+    [
+     "kill",
+     "aquamirae:shipbreaker",
+     1
+    ]
+   ],
+   "xp": 400,
+   "forme": "hexagon",
+   "taille": 1.5,
+   "note": "invoqué par le disque fêlé (aquamirae:cracked_record), qui se trouve dans les bourses de trésor"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 11.5,
+   "y": -5
+  },
+  {
+   "quete": "p_palier3",
+   "x": 12,
+   "y": 3
+  },
+  {
+   "quete": "y_guardian",
+   "x": -7.5,
+   "y": -4.5
+  }
+ ]
+}

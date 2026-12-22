@@ -1,0 +1,1505 @@
+{
+ "nom": "nether",
+ "repere": "Le Nether",
+ "icone": "minecraft:netherrack",
+ "groupe": "aventure",
+ "ordre": 70,
+ "quetes": [
+  {
+   "cle": "ne_debut",
+   "repere": "Premiers pas dans le Nether",
+   "icone": "minecraft:netherrack",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherrack",
+     16
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "ne_retour",
+   "repere": "Le portail de retour",
+   "icone": "minecraft:obsidian",
+   "x": 0,
+   "y": 2,
+   "apres": [
+    "ne_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "mod Nether Portal Fix présent dans le pack (netherportalfix) : aucun objet, rien à fabriquer"
+  },
+  {
+   "cle": "ne_quartz",
+   "repere": "Le quartz",
+   "icone": "minecraft:quartz",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "ne_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:quartz",
+     16
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ne_or",
+   "repere": "L'or du Nether",
+   "icone": "minecraft:gold_nugget",
+   "x": 2,
+   "y": -2.5,
+   "apres": [
+    "ne_quartz"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:gold_nugget",
+     32
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ne_glowstone",
+   "repere": "La pierre lumineuse",
+   "icone": "minecraft:glowstone_dust",
+   "x": 0,
+   "y": -4.5,
+   "apres": [
+    "ne_quartz"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:glowstone_dust",
+     16
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ne_ghast",
+   "repere": "Les ghasts",
+   "icone": "minecraft:ghast_tear",
+   "x": 0,
+   "y": -6.5,
+   "apres": [
+    "ne_glowstone"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:ghast",
+     1
+    ],
+    [
+     "item",
+     "minecraft:ghast_tear",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ne_magma",
+   "repere": "La crème de magma",
+   "icone": "minecraft:magma_cream",
+   "x": 4,
+   "y": -4.5,
+   "apres": [
+    "ne_sable"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:magma_cream",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "lâchée par les cubes de magma ; BetterNether : le bloc magma_flower en donne aussi (table de butin blocks/magma_flower)"
+  },
+  {
+   "cle": "ne_sable",
+   "repere": "La vallée des âmes",
+   "icone": "minecraft:soul_sand",
+   "x": 2,
+   "y": -4.5,
+   "apres": [
+    "ne_quartz"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:soul_sand",
+     8
+    ],
+    [
+     "item",
+     "minecraft:soul_soil",
+     8
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ne_basalte",
+   "repere": "Les deltas de basalte",
+   "icone": "minecraft:basalt",
+   "x": 2,
+   "y": -6.5,
+   "apres": [
+    "ne_sable"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:basalt",
+     16
+    ],
+    [
+     "item",
+     "minecraft:blackstone",
+     16
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ne_citadelle",
+   "repere": "La citadelle",
+   "icone": "bygonenether:warped_ender_pearl",
+   "x": 2,
+   "y": -8.5,
+   "apres": [
+    "ne_basalte"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bygonenether:warped_enderman",
+     1
+    ],
+    [
+     "item",
+     "bygonenether:warped_ender_pearl",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Bygone Nether, structure citadel. La perle biscornue tombe du warped_enderman et se trouve dans les coffres chests/citadel"
+  },
+  {
+   "cle": "ne_or_armure",
+   "repere": "Porter de l'or",
+   "icone": "minecraft:golden_helmet",
+   "x": -2,
+   "y": 2,
+   "apres": [
+    "ne_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:golden_helmet",
+     1
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ne_troc",
+   "repere": "Le troc avec les piglins",
+   "icone": "minecraft:crying_obsidian",
+   "x": -4,
+   "y": 2,
+   "apres": [
+    "ne_or_armure"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:crying_obsidian",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "l'obsidienne pleureuse vient du troc (lingot d'or donné à un piglin) ; My Nether's Delight ajoute au troc : hoglin_loin, strider_rock, strider_egg, ghasta, bullet_pepper"
+  },
+  {
+   "cle": "ne_hoglin",
+   "repere": "Les hoglins",
+   "icone": "mynethersdelight:hoglin_loin",
+   "x": -4,
+   "y": 4,
+   "apres": [
+    "ne_or_armure"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:hoglin",
+     3
+    ],
+    [
+     "item",
+     "mynethersdelight:hoglin_loin",
+     3
+    ]
+   ],
+   "xp": 30,
+   "note": "My Nether's Delight remplace la côtelette des hoglins par hoglin_loin (loot_modifiers/remplace_hoglin_pork_loin)"
+  },
+  {
+   "cle": "ne_fourneau",
+   "repere": "Le fourneau du Nether",
+   "icone": "mynethersdelight:nether_bricks_stove",
+   "x": -6,
+   "y": 4,
+   "apres": [
+    "ne_hoglin"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:nether_bricks_stove",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "My Nether's Delight, recette crafting/nethers_stove : feu de camp et briques de pierre noire polie, entre autres"
+  },
+  {
+   "cle": "ne_piment",
+   "repere": "Le piment",
+   "icone": "mynethersdelight:bullet_pepper",
+   "x": -8,
+   "y": 4,
+   "apres": [
+    "ne_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "mynethersdelight:bullet_pepper",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "lâché par les blocs powdery_cane et powdery_cannon, aussi au troc piglin ; coupé à la planche, donne pepper_powder"
+  },
+  {
+   "cle": "ne_bastion",
+   "repere": "Le bastion",
+   "icone": "minecraft:piglin_brute_spawn_egg",
+   "x": -2,
+   "y": 4,
+   "apres": [
+    "ne_or_armure"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:piglin_brute",
+     1
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "ne_gabarit",
+   "repere": "Le gabarit de netherite",
+   "icone": "minecraft:netherite_upgrade_smithing_template",
+   "x": 0,
+   "y": 6,
+   "apres": [
+    "ne_bastion"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres de bastion ; aussi coffres BetterNether (chests/city, library, wither_tower) et Bygone Nether (chests/bunker/forge, bunker/treasury)"
+  },
+  {
+   "cle": "ne_manoir",
+   "repere": "Le manoir piglin",
+   "icone": "bygonenether:piglin_hunter_spawn_egg",
+   "x": -4,
+   "y": 6,
+   "apres": [
+    "ne_bastion"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bygonenether:piglin_hunter",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Bygone Nether : structures piglin_manor, bunker et portlet"
+  },
+  {
+   "cle": "ne_prisonnier",
+   "repere": "Le prisonnier",
+   "icone": "bygonenether:netherite_bell",
+   "x": -6,
+   "y": 6,
+   "apres": [
+    "ne_manoir"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Bygone Nether, avancement rescue_piglin_prisoner : sonner une cloche de netherite délivre un piglin prisonnier",
+   "facultative": true
+  },
+  {
+   "cle": "ne_pavane",
+   "repere": "Le disque des piglins",
+   "icone": "bygonenether:piglin_pavane_music_disc",
+   "x": -8,
+   "y": 6,
+   "apres": [
+    "ne_manoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "bygonenether:piglin_pavane_music_disc",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "coffres chests/bunker/treasury et chests/portlet/cargo",
+   "facultative": true
+  },
+  {
+   "cle": "ne_forteresse",
+   "repere": "La forteresse",
+   "icone": "minecraft:nether_bricks",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "ne_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:nether_bricks",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "YUNG's Better Nether Fortresses remplace la forteresse ; ses coffres (chests/nether_fortress/fort_inside) contiennent entre autres bâtons de blaze et gabarit Côte"
+  },
+  {
+   "cle": "ne_blaze",
+   "repere": "Les blazes",
+   "icone": "minecraft:blaze_spawn_egg",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "ne_forteresse"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:blaze",
+     5
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ne_baton",
+   "repere": "Les bâtons de blaze",
+   "icone": "minecraft:blaze_rod",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "ne_blaze"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:blaze_rod",
+     6
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "ne_poudre",
+   "repere": "La poudre de blaze",
+   "icone": "minecraft:blaze_powder",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "ne_baton"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:blaze_powder",
+     4
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ne_oeil_ender",
+   "repere": "L'œil de l'Ender",
+   "icone": "minecraft:ender_eye",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "ne_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ender_eye",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "poudre de blaze + perle de l'Ender ; sert de base aux deux yeux de Cataclysm (flame_eye, monstrous_eye)"
+  },
+  {
+   "cle": "ne_alambic",
+   "repere": "L'alambic",
+   "icone": "minecraft:brewing_stand",
+   "x": 6.5,
+   "y": 2,
+   "apres": [
+    "ne_baton"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:brewing_stand",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ne_verrue",
+   "repere": "Les verrues du Nether",
+   "icone": "minecraft:nether_wart",
+   "x": 8.5,
+   "y": 2,
+   "apres": [
+    "ne_alambic"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:nether_wart",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "forteresse ; aussi dans les coffres BetterNether (chests/city, library, wither_tower)"
+  },
+  {
+   "cle": "ne_potion",
+   "repere": "Les premières potions",
+   "icone": "minecraft:potion",
+   "x": 10.5,
+   "y": 2,
+   "apres": [
+    "ne_verrue"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:potion",
+     3
+    ]
+   ],
+   "xp": 40,
+   "note": "la tâche accepte n'importe quelle fiole minecraft:potion, fiole d'eau comprise : elle ne distingue pas les effets"
+  },
+  {
+   "cle": "ne_squelette",
+   "repere": "Les wither squelettes",
+   "icone": "minecraft:wither_skeleton_spawn_egg",
+   "x": 4.5,
+   "y": -2,
+   "apres": [
+    "ne_forteresse"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:wither_skeleton",
+     5
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "ne_crane",
+   "repere": "Les trois crânes",
+   "icone": "minecraft:wither_skeleton_skull",
+   "x": 6.5,
+   "y": -2,
+   "apres": [
+    "ne_squelette"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:wither_skeleton_skull",
+     3
+    ]
+   ],
+   "xp": 80,
+   "note": "mène au Wither (quête y_wither du chapitre des yeux). Le crâne tombe aussi des wither_skeleton_knight, wraither, corpor (Bygone Nether) et des naga et skull de BetterNether"
+  },
+  {
+   "cle": "ne_catacombe",
+   "repere": "La catacombe",
+   "icone": "bygonenether:wither_skeleton_knight_spawn_egg",
+   "x": 6.5,
+   "y": -4,
+   "apres": [
+    "ne_squelette"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bygonenether:wither_skeleton_knight",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Bygone Nether, structure catacomb"
+  },
+  {
+   "cle": "ne_wraither",
+   "repere": "Le wraither",
+   "icone": "bygonenether:wraither_spawn_egg",
+   "x": 8.5,
+   "y": -4,
+   "apres": [
+    "ne_catacombe"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bygonenether:wraither",
+     1
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "ne_fletri",
+   "repere": "Les débris flétris",
+   "icone": "bygonenether:withered_debris",
+   "x": 6.5,
+   "y": -6,
+   "apres": [
+    "ne_catacombe"
+   ],
+   "taches": [
+    [
+     "item",
+     "bygonenether:withered_debris",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bloc de la catacombe. Broyé avec Create (compat/create/crushing/withered_debris), donne crushed_withered_debris et des netherite_scrap_nugget"
+  },
+  {
+   "cle": "ne_valse",
+   "repere": "Le disque du Wither",
+   "icone": "bygonenether:wither_waltz_music_disc",
+   "x": 8.5,
+   "y": -6,
+   "apres": [
+    "ne_catacombe"
+   ],
+   "taches": [
+    [
+     "item",
+     "bygonenether:wither_waltz_music_disc",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "coffre chests/catacomb/treasure_rib",
+   "facultative": true
+  },
+  {
+   "cle": "ne_debris",
+   "repere": "Les débris antiques",
+   "icone": "minecraft:ancient_debris",
+   "x": 2,
+   "y": 4.5,
+   "apres": [
+    "ne_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ancient_debris",
+     4
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "ne_fragment",
+   "repere": "Les fragments de netherite",
+   "icone": "minecraft:netherite_scrap",
+   "x": 4,
+   "y": 4.5,
+   "apres": [
+    "ne_debris"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_scrap",
+     4
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "ne_lingot",
+   "repere": "Le lingot de netherite",
+   "icone": "minecraft:netherite_ingot",
+   "x": 6,
+   "y": 4.5,
+   "apres": [
+    "ne_fragment"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ne_pioche",
+   "repere": "La pioche en netherite",
+   "icone": "minecraft:netherite_pickaxe",
+   "x": 8,
+   "y": 4.5,
+   "apres": [
+    "ne_lingot",
+    "ne_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "ne_plastron",
+   "repere": "L'armure en netherite",
+   "icone": "minecraft:netherite_chestplate",
+   "x": 10,
+   "y": 4.5,
+   "apres": [
+    "ne_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_chestplate",
+     1
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "ne_roseau",
+   "repere": "Les nouveaux biomes",
+   "icone": "betternether:nether_reed_stem",
+   "x": -3,
+   "y": -4,
+   "apres": [
+    "ne_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:nether_reed_stem",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "BetterNether. La tige de roseau du Nether sert de manche aux outils en cincinnasite et en rubis",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ne_sq_jungle",
+   "repere": "Le squelette de la jungle",
+   "icone": "betternether:spawn_egg_jungle_skeleton",
+   "x": -3,
+   "y": -2,
+   "apres": [
+    "ne_roseau"
+   ],
+   "taches": [
+    [
+     "kill",
+     "betternether:jungle_skeleton",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "ne_naga_bn",
+   "repere": "Le naga du Nether",
+   "icone": "betternether:spawn_egg_naga",
+   "x": -5,
+   "y": -2,
+   "apres": [
+    "ne_sq_jungle"
+   ],
+   "taches": [
+    [
+     "kill",
+     "betternether:naga",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "BetterNether : lâche charbon, os et parfois un crâne de wither squelette"
+  },
+  {
+   "cle": "ne_crane_volant",
+   "repere": "Le crâne volant",
+   "icone": "betternether:spawn_egg_skull",
+   "x": -7,
+   "y": -2,
+   "apres": [
+    "ne_naga_bn"
+   ],
+   "taches": [
+    [
+     "kill",
+     "betternether:skull",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ne_cincinnasite",
+   "repere": "La cincinnasite",
+   "icone": "betternether:cincinnasite",
+   "x": -5,
+   "y": -4,
+   "apres": [
+    "ne_roseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "lâchée par le minerai cincinnasite_ore"
+  },
+  {
+   "cle": "ne_cinc_lingot",
+   "repere": "Le lingot de cincinnasite",
+   "icone": "betternether:cincinnasite_ingot",
+   "x": -7,
+   "y": -4,
+   "apres": [
+    "ne_cincinnasite"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_ingot",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai cuit au four ou au haut fourneau ; aussi dans les coffres des cités du Nether (chests/city)"
+  },
+  {
+   "cle": "ne_forge",
+   "repere": "La forge en cincinnasite",
+   "icone": "betternether:cincinnasite_forge",
+   "x": -9,
+   "y": -4,
+   "apres": [
+    "ne_cinc_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_forge",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "cincinnasite forgée + briques du Nether. Avancement : utiliser la forge pour cuire quelque chose",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ne_cinc_forgee",
+   "repere": "La cincinnasite forgée",
+   "icone": "betternether:cincinnasite_forged",
+   "x": -11,
+   "y": -4,
+   "apres": [
+    "ne_cinc_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_forged",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "fabriquée à partir de lingots, ou bloc de cincinnasite cuit"
+  },
+  {
+   "cle": "ne_enclume",
+   "repere": "L'enclume en cincinnasite",
+   "icone": "betternether:cincinnasite_anvil",
+   "x": -13,
+   "y": -4,
+   "apres": [
+    "ne_cinc_forgee"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_anvil",
+     1
+    ]
+   ],
+   "xp": 40,
+   "facultative": true
+  },
+  {
+   "cle": "ne_cinc_outils",
+   "repere": "Les outils en cincinnasite",
+   "icone": "betternether:cincinnasite_pickaxe",
+   "x": -9,
+   "y": -2,
+   "apres": [
+    "ne_cinc_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lingots de cincinnasite + tige de roseau du Nether"
+  },
+  {
+   "cle": "ne_cinc_armure",
+   "repere": "L'armure en cincinnasite",
+   "icone": "betternether:cincinnasite_chestplate",
+   "x": -11,
+   "y": -2,
+   "apres": [
+    "ne_cinc_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_chestplate",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "ne_cinc_gabarit",
+   "repere": "Le gabarit diamant",
+   "icone": "betternether:cincinnasite_diamond_upgrade_smithing_template",
+   "x": -13,
+   "y": -2,
+   "apres": [
+    "ne_cinc_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_diamond_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres BetterNether : chests/city, city_common, library, wither_tower. Se copie avec lingot de cincinnasite et diamant"
+  },
+  {
+   "cle": "ne_cinc_diamant",
+   "repere": "La pioche cincinnasite-diamant",
+   "icone": "betternether:cincinnasite_pickaxe_diamond",
+   "x": -15,
+   "y": -2,
+   "apres": [
+    "ne_cinc_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:cincinnasite_pickaxe_diamond",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "table de forgeron : gabarit + pioche en cincinnasite + diamant"
+  },
+  {
+   "cle": "ne_rubis",
+   "repere": "Le rubis du Nether",
+   "icone": "betternether:nether_ruby",
+   "x": -5,
+   "y": -6,
+   "apres": [
+    "ne_roseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:nether_ruby",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "minerai nether_ruby_ore ; aussi coffres chests/city et wither_tower"
+  },
+  {
+   "cle": "ne_rubis_outils",
+   "repere": "Les outils en rubis",
+   "icone": "betternether:nether_ruby_pickaxe",
+   "x": -7,
+   "y": -6,
+   "apres": [
+    "ne_rubis"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:nether_ruby_pickaxe",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "rubis + tige de roseau du Nether"
+  },
+  {
+   "cle": "ne_rubis_armure",
+   "repere": "L'armure en rubis",
+   "icone": "betternether:nether_ruby_chestplate",
+   "x": -9,
+   "y": -6,
+   "apres": [
+    "ne_rubis"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:nether_ruby_chestplate",
+     1
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "ne_rubis_gabarit",
+   "repere": "Le gabarit rubis flamboyant",
+   "icone": "betternether:flaming_ruby_upgrade_smithing_template",
+   "x": -11,
+   "y": -6,
+   "apres": [
+    "ne_rubis_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:flaming_ruby_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres chests/library, wither_tower, wither_tower_bonus"
+  },
+  {
+   "cle": "ne_rubis_flamme",
+   "repere": "L'épée en rubis flamboyant",
+   "icone": "betternether:flaming_ruby_sword",
+   "x": -13,
+   "y": -6,
+   "apres": [
+    "ne_rubis_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:flaming_ruby_sword",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : gabarit + épée en rubis + catalyseur de sculk (minecraft:sculk_catalyst, qui vient des abîmes de l'Overworld)"
+  },
+  {
+   "cle": "ne_stalagnate",
+   "repere": "La stalagnate",
+   "icone": "betternether:stalagnate_stem",
+   "x": -3,
+   "y": -6,
+   "apres": [
+    "ne_roseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:stalagnate_stem",
+     8
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "ne_bol",
+   "repere": "Le bol en stalagnate",
+   "icone": "betternether:stalagnate_bowl",
+   "x": -3,
+   "y": -8,
+   "apres": [
+    "ne_stalagnate"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:stalagnate_bowl",
+     4
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "ne_remede",
+   "repere": "Le remède d'agave",
+   "icone": "betternether:agave_medicine",
+   "x": -5,
+   "y": -8,
+   "apres": [
+    "ne_bol"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:agave_medicine",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "bol en stalagnate + feuilles d'agave (agave_leaf)"
+  },
+  {
+   "cle": "ne_pomme",
+   "repere": "La pomme noire",
+   "icone": "betternether:black_apple",
+   "x": -3,
+   "y": -10,
+   "apres": [
+    "ne_bol"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:black_apple",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "récoltée sur le bloc black_apple ; aussi coffre chests/ghast_hive"
+  },
+  {
+   "cle": "ne_herbes",
+   "repere": "Le remède aux herbes",
+   "icone": "betternether:herbal_medicine",
+   "x": -5,
+   "y": -10,
+   "apres": [
+    "ne_remede",
+    "ne_pomme"
+   ],
+   "taches": [
+    [
+     "item",
+     "betternether:herbal_medicine",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bol en stalagnate, feuille d'agave, pomme noire, champignon crochu cuit (hook_mushroom_cooked) et verrue du Nether"
+  },
+  {
+   "cle": "ne_oeil_flamme",
+   "repere": "L'œil de flamme",
+   "icone": "cataclysm:flame_eye",
+   "x": 12.5,
+   "y": -1,
+   "apres": [
+    "ne_oeil_ender"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:flame_eye",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Cataclysm : œil de l'Ender, poudre de blaze, fragment de netherite, sable des âmes. Avancement lié : trouver la Burning Arena"
+  },
+  {
+   "cle": "ne_revenant",
+   "repere": "Les revenants embrasés",
+   "icone": "cataclysm:ignited_revenant_spawn_egg",
+   "x": 14.5,
+   "y": -1,
+   "apres": [
+    "ne_oeil_flamme"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:ignited_revenant",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lâche des burning_ashes"
+  },
+  {
+   "cle": "ne_berserker",
+   "repere": "Le berserker embrasé",
+   "icone": "cataclysm:ignited_berserker_spawn_egg",
+   "x": 16.5,
+   "y": -1,
+   "apres": [
+    "ne_revenant"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:ignited_berserker",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lâche dying_ember"
+  },
+  {
+   "cle": "ne_cendres",
+   "repere": "Les cendres ardentes",
+   "icone": "cataclysm:burning_ashes",
+   "x": 18.5,
+   "y": -1,
+   "apres": [
+    "ne_berserker"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:burning_ashes",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin des ignited_revenant, ou fabriquées avec dying_ember. Avancement kill_ignis : invoquer puis vaincre Ignis"
+  },
+  {
+   "cle": "ne_ignitium",
+   "repere": "L'ignitium",
+   "icone": "cataclysm:ignitium_ingot",
+   "x": 22.5,
+   "y": -1,
+   "apres": [
+    "p_ignis"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:ignitium_ingot",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "butin d'Ignis",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ne_incinerateur",
+   "repere": "L'Incinérateur",
+   "icone": "cataclysm:the_incinerator",
+   "x": 24.5,
+   "y": -1,
+   "apres": [
+    "ne_ignitium"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:the_incinerator",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "lingot d'ignitium, bâton de blaze, épée en netherite"
+  },
+  {
+   "cle": "ne_rempart",
+   "repere": "Le rempart de la flamme",
+   "icone": "cataclysm:bulwark_of_the_flame",
+   "x": 24.5,
+   "y": -3,
+   "apres": [
+    "ne_ignitium"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:bulwark_of_the_flame",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "lingot d'ignitium, bâton de blaze, brique du Nether, bouclier"
+  },
+  {
+   "cle": "ne_ign_gabarit",
+   "repere": "Le gabarit d'ignitium",
+   "icone": "cataclysm:ignitium_upgrade_smithing_template",
+   "x": 22.5,
+   "y": -3,
+   "apres": [
+    "ne_ignitium"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:ignitium_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "gabarit de netherite, poudre de blaze, briques du Nether"
+  },
+  {
+   "cle": "ne_ign_armure",
+   "repere": "L'armure d'ignitium",
+   "icone": "cataclysm:ignitium_chestplate",
+   "x": 22.5,
+   "y": -5,
+   "apres": [
+    "ne_ign_gabarit",
+    "ne_plastron"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:ignitium_chestplate",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : gabarit d'ignitium + plastron en netherite + lingot d'ignitium"
+  },
+  {
+   "cle": "ne_oeil_monstre",
+   "repere": "L'œil du monstre",
+   "icone": "cataclysm:monstrous_eye",
+   "x": 12.5,
+   "y": 1,
+   "apres": [
+    "ne_oeil_ender"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:monstrous_eye",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Cataclysm : œil de l'Ender, fragment de netherite, pierre noire, seau de lave. Avancement lié : trouver la Soul Forge (soul_black_smith)"
+  },
+  {
+   "cle": "ne_corne",
+   "repere": "La corne monstrueuse",
+   "icone": "cataclysm:monstrous_horn",
+   "x": 16.5,
+   "y": 1,
+   "apres": [
+    "p_monstrosity"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:monstrous_horn",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "butin de la Netherite Monstrosity"
+  },
+  {
+   "cle": "ne_heaume",
+   "repere": "Le heaume monstrueux",
+   "icone": "cataclysm:monstrous_helm",
+   "x": 18.5,
+   "y": 1,
+   "apres": [
+    "ne_corne",
+    "ne_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:monstrous_helm",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : gabarit de netherite + casque en netherite + corne monstrueuse"
+  },
+  {
+   "cle": "ne_forge_inf",
+   "repere": "La forge infernale",
+   "icone": "cataclysm:infernal_forge",
+   "x": 16.5,
+   "y": 3,
+   "apres": [
+    "p_monstrosity"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:infernal_forge",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "butin de la Netherite Monstrosity ; c'est une pioche (description de l'objet), clic droit sur un bloc : dégâts de zone"
+  },
+  {
+   "cle": "ne_cellule",
+   "repere": "La cellule de lave",
+   "icone": "cataclysm:lava_power_cell",
+   "x": 18.5,
+   "y": 3,
+   "apres": [
+    "p_monstrosity"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:lava_power_cell",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin de la Netherite Monstrosity. Sert à apprivoiser la Netherite Ministrosity"
+  },
+  {
+   "cle": "ne_effigie",
+   "repere": "L'effigie de netherite",
+   "icone": "cataclysm:netherite_effigy",
+   "x": 20.5,
+   "y": 3,
+   "apres": [
+    "ne_cellule",
+    "ne_lingot"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:netherite_effigy",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "lingot de netherite, totem d'immortalité, bloc de redstone, lingot d'or, brique du Nether. Invoque une Netherite Ministrosity, apprivoisable avec une cellule de lave",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_nether",
+   "x": -2.5,
+   "y": 0
+  },
+  {
+   "quete": "p_ignis",
+   "x": 20.5,
+   "y": -1
+  },
+  {
+   "quete": "p_monstrosity",
+   "x": 14.5,
+   "y": 1
+  }
+ ]
+}

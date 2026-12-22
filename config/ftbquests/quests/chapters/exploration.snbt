@@ -1,0 +1,1779 @@
+{
+	id: "0A3B42A5357FD060"
+	filename: "exploration"
+	group: "3573318901C42FF5"
+	order_index: 0
+	icon: {
+		id: "naturescompass:naturescompass"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "7134A91D13A58545"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:leather_boots"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4AD6863448F0F7AD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "62F41D57C082A730"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "0F2F2638DC85EFFE"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:compass"
+				count: 1
+			}
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "410314AF6A83652D"
+					type: "item"
+					item: {
+						id: "minecraft:compass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "211982BA44ED6DAF"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "62BE41FE093EA227"
+			x: 3.0d
+			y: -2.5d
+			icon: {
+				id: "minecraft:spyglass"
+				count: 1
+			}
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "46C0FA51C291B420"
+					type: "item"
+					item: {
+						id: "minecraft:spyglass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2BDDD457F4F04AD2"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "490BC64E776CB8A5"
+			x: 5.5d
+			y: -1.5d
+			icon: {
+				id: "naturescompass:naturescompass"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"0F2F2638DC85EFFE"
+			]
+			tasks: [
+				{
+					id: "6129C70B42959E8E"
+					type: "item"
+					item: {
+						id: "naturescompass:naturescompass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E72A52D41636833"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "6FF320FDC53435AF"
+			x: 5.5d
+			y: 1.5d
+			icon: {
+				id: "explorerscompass:explorerscompass"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"0F2F2638DC85EFFE"
+			]
+			tasks: [
+				{
+					id: "16846FFCB0595F23"
+					type: "item"
+					item: {
+						id: "explorerscompass:explorerscompass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A1439872F3A130A"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "7B30DDE71906E945"
+			x: 8.0d
+			y: -1.5d
+			icon: {
+				id: "minecraft:spruce_sapling"
+				count: 1
+			}
+			dependencies: [
+				"490BC64E776CB8A5"
+			]
+			tasks: [
+				{
+					id: "00835788CB29CB17"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "703A6EDEEB977257"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "33B9E48B146373D2"
+			x: 10.0d
+			y: -1.5d
+			icon: {
+				id: "regions_unexplored:baobab_sapling"
+				count: 1
+			}
+			dependencies: [
+				"7B30DDE71906E945"
+			]
+			tasks: [
+				{
+					id: "53BC1E8166C06096"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4408A49ACBBB9BE0"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "19349A0CE96DBBD3"
+			x: 12.0d
+			y: -1.5d
+			icon: {
+				id: "yungscavebiomes:icicle"
+				count: 1
+			}
+			dependencies: [
+				"33B9E48B146373D2"
+			]
+			tasks: [
+				{
+					id: "09565EFA97D1A8F1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6143B51ED85295B6"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "1BEC1F0768842CFB"
+			x: 8.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:bell"
+				count: 1
+			}
+			dependencies: [
+				"6FF320FDC53435AF"
+			]
+			tasks: [
+				{
+					id: "1C38BC624FE7B1E4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0324D31EA43C35B9"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "3A2398DCAEEBDAA6"
+			x: 10.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:barrel"
+				count: 1
+			}
+			dependencies: [
+				"1BEC1F0768842CFB"
+			]
+			tasks: [
+				{
+					id: "089B3BCD66404807"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "2537DF68717B2D64"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "42E5863504760954"
+			x: 12.5d
+			y: 1.5d
+			icon: {
+				id: "minecraft:lily_pad"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"3A2398DCAEEBDAA6"
+			]
+			tasks: [
+				{
+					id: "3C4BC05C8D2E4E23"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0D2B7CE33BD99DD4"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "406B41DA20213E19"
+			x: 8.5d
+			y: 3.5d
+			icon: {
+				id: "minecraft:crossbow"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6FF320FDC53435AF"
+			]
+			tasks: [
+				{
+					id: "6A62568252FA6DD4"
+					type: "kill"
+					entity: "minecraft:pillager"
+					value: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "309771FDA67CA904"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "4A1059A710126A8E"
+			x: 10.5d
+			y: 3.5d
+			icon: {
+				id: "minecraft:totem_of_undying"
+				count: 1
+			}
+			dependencies: [
+				"406B41DA20213E19"
+			]
+			tasks: [
+				{
+					id: "6EFEE711E4804B44"
+					type: "item"
+					item: {
+						id: "minecraft:totem_of_undying"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4F9D195BC49829CD"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1976730289AB3113"
+			x: 12.5d
+			y: 3.5d
+			icon: {
+				id: "takesapillage:ravager_horn"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4A1059A710126A8E"
+			]
+			tasks: [
+				{
+					id: "64DF3D84C8CEC975"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7ECD20B2872D0BF2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "343727C0841F19B1"
+			x: 8.5d
+			y: 5.5d
+			icon: {
+				id: "minecraft:mossy_cobblestone"
+				count: 1
+			}
+			dependencies: [
+				"6FF320FDC53435AF"
+			]
+			tasks: [
+				{
+					id: "42C5DD915FD5A671"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1A8113EE6A48CAAE"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "403DD1C2C0317AFA"
+			x: 10.5d
+			y: 5.5d
+			icon: {
+				id: "minecraft:rail"
+				count: 1
+			}
+			dependencies: [
+				"343727C0841F19B1"
+			]
+			tasks: [
+				{
+					id: "18121293E34C51FB"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0EBBC728B9B07C00"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "346853314ADEA190"
+			x: 12.5d
+			y: 5.5d
+			icon: {
+				id: "minecraft:chiseled_sandstone"
+				count: 1
+			}
+			dependencies: [
+				"403DD1C2C0317AFA"
+			]
+			tasks: [
+				{
+					id: "382E3B82E72BB196"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5A6AE233E38BD694"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "053916A316455642"
+			x: 14.5d
+			y: 5.5d
+			icon: {
+				id: "minecraft:lodestone"
+				count: 1
+			}
+			dependencies: [
+				"346853314ADEA190"
+			]
+			tasks: [
+				{
+					id: "259BDE28FFDA2DB2"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "268BFA2CE7DE0B48"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "6C98ADA2A05421AC"
+			x: 8.5d
+			y: 7.5d
+			icon: {
+				id: "minecraft:trial_key"
+				count: 1
+			}
+			dependencies: [
+				"6FF320FDC53435AF"
+			]
+			tasks: [
+				{
+					id: "650979CC7242C50C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "16F9AB847A751D46"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "0EBF8312890BC104"
+			x: 10.5d
+			y: 7.5d
+			icon: {
+				id: "minecraft:campfire"
+				count: 1
+			}
+			dependencies: [
+				"6C98ADA2A05421AC"
+			]
+			tasks: [
+				{
+					id: "6F23284821731DE0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "37FC4B9F3C0A941E"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "28AAED97114162B8"
+			x: 12.5d
+			y: 7.5d
+			icon: {
+				id: "graveyard:dark_iron_ingot"
+				count: 1
+			}
+			dependencies: [
+				"0EBF8312890BC104"
+			]
+			tasks: [
+				{
+					id: "6B792AE5609DF5F9"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3A5FB2BF182A5812"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "44DB007C8DDC3C82"
+			x: 14.5d
+			y: 7.5d
+			icon: {
+				id: "graveyard:ghoul_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"28AAED97114162B8"
+			]
+			tasks: [
+				{
+					id: "5A35DCDB593AD8A1"
+					type: "kill"
+					entity: "graveyard:ghoul"
+					value: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "53345890DEA0A39B"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "11BB931376D3633F"
+			x: 16.5d
+			y: 7.5d
+			icon: {
+				id: "graveyard:lich_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			optional: true
+			dependencies: [
+				"44DB007C8DDC3C82"
+			]
+			tasks: [
+				{
+					id: "53BB0D6CE2CBD359"
+					type: "kill"
+					entity: "graveyard:lich"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1C3F19341249C65B"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "1E0D8F116985A333"
+			x: 8.5d
+			y: 9.5d
+			icon: {
+				id: "legendary_monsters:overgrown_colossus_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6FF320FDC53435AF"
+			]
+			tasks: [
+				{
+					id: "09908F4332FA1393"
+					type: "kill"
+					entity: "legendary_monsters:overgrown_colossus"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "68BBDA931E275393"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "4B49A8127A658FDD"
+			x: 10.5d
+			y: 9.5d
+			icon: {
+				id: "legendary_monsters:frostbitten_golem_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"1E0D8F116985A333"
+			]
+			tasks: [
+				{
+					id: "34AEF93368B216B1"
+					type: "kill"
+					entity: "legendary_monsters:frostbitten_golem"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "59AA0AAC53266C9C"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "34E949C51B545558"
+			x: 12.5d
+			y: 9.5d
+			icon: {
+				id: "legendary_monsters:dune_sentinel_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"4B49A8127A658FDD"
+			]
+			tasks: [
+				{
+					id: "29F0F0CFF1709582"
+					type: "kill"
+					entity: "legendary_monsters:dune_sentinel"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "29F0A565F22015E4"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1FED0E9359614B26"
+			x: 14.5d
+			y: 9.5d
+			icon: {
+				id: "legendary_monsters:cloud_golem_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"34E949C51B545558"
+			]
+			tasks: [
+				{
+					id: "0BDFAE13342947CC"
+					type: "kill"
+					entity: "legendary_monsters:cloud_golem"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "381ED1A1388F56CD"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3256C39BB9BFEED4"
+			x: 16.5d
+			y: 9.5d
+			icon: {
+				id: "legendary_monsters:posessed_paladin_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"1FED0E9359614B26"
+			]
+			tasks: [
+				{
+					id: "261326E8621C6F63"
+					type: "kill"
+					entity: "legendary_monsters:posessed_paladin"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "58C73302ADC123C3"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "5BBF2175F70EABAB"
+			x: 18.5d
+			y: 9.5d
+			icon: {
+				id: "legendary_monsters:ancient_guardian_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"3256C39BB9BFEED4"
+			]
+			tasks: [
+				{
+					id: "14C6A393DEF612EE"
+					type: "kill"
+					entity: "legendary_monsters:ancient_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0EE8670C3EFA5EE1"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "372156D5EFD9BA13"
+			x: 0.0d
+			y: -3.0d
+			icon: {
+				id: "waystones:waystone"
+				count: 1
+			}
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "14B05900D76E1AE5"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0AD61E89F3C88BC0"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "10A8B142902BB68F"
+			x: 0.0d
+			y: 3.0d
+			icon: {
+				id: "gravestone:gravestone"
+				count: 1
+			}
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "2F0F529639C383B4"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3E14F4113AECF794"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "0C1494C7BB14E7FD"
+			x: 5.5d
+			y: -5.5d
+			icon: {
+				id: "minecraft:redstone"
+				count: 1
+			}
+			dependencies: [
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "2670A477C3BDD666"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "26008701CE749F72"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "19296AEB14103D71"
+			x: 7.5d
+			y: -5.5d
+			icon: {
+				id: "minecraft:wheat"
+				count: 1
+			}
+			dependencies: [
+				"0C1494C7BB14E7FD"
+			]
+			tasks: [
+				{
+					id: "742271ACB36759DD"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "72EE1025CB44F7D3"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "599F352759D6056F"
+			x: 9.5d
+			y: -5.5d
+			icon: {
+				id: "minecraft:lapis_lazuli"
+				count: 1
+			}
+			dependencies: [
+				"19296AEB14103D71"
+			]
+			tasks: [
+				{
+					id: "6271D2CAADECFE11"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "13BE8DD526A9A85B"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "4D2A6BEB515726C6"
+			x: -3.0d
+			y: -6.0d
+			icon: {
+				id: "mowziesmobs:foliaath_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "525627B8BC4006E4"
+					type: "kill"
+					entity: "mowziesmobs:foliaath"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "4834697606E990E3"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "263D6AACCD8F840C"
+			x: -5.0d
+			y: -6.0d
+			icon: {
+				id: "mowziesmobs:lantern_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"4D2A6BEB515726C6"
+			]
+			tasks: [
+				{
+					id: "559E1BB598CC1564"
+					type: "kill"
+					entity: "mowziesmobs:lantern"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1186CED9E8B51853"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "520DA52352B86A83"
+			x: -7.0d
+			y: -6.0d
+			icon: {
+				id: "mowziesmobs:grottol_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"263D6AACCD8F840C"
+			]
+			tasks: [
+				{
+					id: "7FA364486C2855DE"
+					type: "kill"
+					entity: "mowziesmobs:grottol"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "73956BF56CAAEFEF"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "7A3FE0DE29BF687F"
+			x: -9.0d
+			y: -6.0d
+			icon: {
+				id: "mowziesmobs:naga_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"520DA52352B86A83"
+			]
+			tasks: [
+				{
+					id: "039DF602AA33CC26"
+					type: "kill"
+					entity: "mowziesmobs:naga"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1761B788034C9079"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "5A864DCEA5473404"
+			x: -11.0d
+			y: -6.0d
+			icon: {
+				id: "mowziesmobs:naga_fang_dagger"
+				count: 1
+			}
+			dependencies: [
+				"7A3FE0DE29BF687F"
+			]
+			tasks: [
+				{
+					id: "21A9241ED8EC8916"
+					type: "item"
+					item: {
+						id: "mowziesmobs:naga_fang_dagger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51807F0624EEA53E"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "7806DC0A8F08EE62"
+			x: -3.0d
+			y: -4.0d
+			icon: {
+				id: "mowziesmobs:umvuthana_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "7F180272A18A3AC7"
+					type: "kill"
+					entity: "mowziesmobs:umvuthana"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "5FDD95CC7B252587"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "59DE7E16BF31C0E9"
+			x: -5.0d
+			y: -4.0d
+			icon: {
+				id: "mowziesmobs:umvuthi_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7806DC0A8F08EE62"
+			]
+			tasks: [
+				{
+					id: "63E939447F6893F1"
+					type: "kill"
+					entity: "mowziesmobs:umvuthi"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7F7FB61982DFB5B6"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "165CF8F1159D77F1"
+			x: -7.0d
+			y: -4.0d
+			icon: {
+				id: "mowziesmobs:sculptor_spawn_egg"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"59DE7E16BF31C0E9"
+			]
+			tasks: [
+				{
+					id: "0217FF3C36C00D10"
+					type: "item"
+					item: {
+						id: "mowziesmobs:earthrend_gauntlet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ACB926EBBD077A9"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "190B635D6179F6FF"
+			x: -3.0d
+			y: -2.0d
+			icon: {
+				id: "creeperoverhaul:cave_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "19AD66B1F34FFFC5"
+					type: "kill"
+					entity: "creeperoverhaul:cave_creeper"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "7A7FEDE8A5CBFB02"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "46E0E7CD0100B1CB"
+			x: -5.0d
+			y: -2.0d
+			icon: {
+				id: "endermanoverhaul:cave_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"190B635D6179F6FF"
+			]
+			tasks: [
+				{
+					id: "2415B01F6DBACDCD"
+					type: "kill"
+					entity: "endermanoverhaul:cave_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "564BE399F699B6B7"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "25465FE02DB27CA2"
+			x: -3.0d
+			y: 0.0d
+			icon: {
+				id: "mutantmonsters:mutant_zombie_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "495CC4DCCF37FA4B"
+					type: "kill"
+					entity: "mutantmonsters:mutant_zombie"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "50D29E98035FF830"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "757D9FEA32CC2BB6"
+			x: -5.0d
+			y: 0.0d
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"25465FE02DB27CA2"
+			]
+			tasks: [
+				{
+					id: "4DB4845968B8CA22"
+					type: "kill"
+					entity: "mutantmonsters:mutant_skeleton"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6644995C7B44FE17"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "67B02D51914CC983"
+			x: -7.0d
+			y: 0.0d
+			icon: {
+				id: "mutantmonsters:mutant_skeleton_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"757D9FEA32CC2BB6"
+			]
+			tasks: [
+				{
+					id: "7D56B60982F46C7C"
+					type: "item"
+					item: {
+						id: "mutantmonsters:mutant_skeleton_skull"
+						count: 1
+					}
+				}
+				{
+					id: "76CAF8B7F70553A0"
+					type: "item"
+					item: {
+						id: "mutantmonsters:mutant_skeleton_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "2B178F49B6496A7F"
+					type: "item"
+					item: {
+						id: "mutantmonsters:mutant_skeleton_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "37CA2EF06F2752FB"
+					type: "item"
+					item: {
+						id: "mutantmonsters:mutant_skeleton_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D402BC06AECB902"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "7D7FCAFF4F509DB3"
+			x: -9.0d
+			y: 0.0d
+			icon: {
+				id: "mutantmonsters:mutant_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"67B02D51914CC983"
+			]
+			tasks: [
+				{
+					id: "334B207E5C0FAE7A"
+					type: "kill"
+					entity: "mutantmonsters:mutant_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "30838B10844A29EB"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3EEA73B50ED6E313"
+			x: -11.0d
+			y: 0.0d
+			icon: {
+				id: "mutantmonsters:mutant_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7D7FCAFF4F509DB3"
+			]
+			tasks: [
+				{
+					id: "22B853E348F8F2D5"
+					type: "kill"
+					entity: "mutantmonsters:mutant_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "46377AD733D43870"
+					type: "xp"
+					xp: 250
+				}
+			]
+		}
+		{
+			id: "338C1D6485528D46"
+			x: -3.0d
+			y: 2.0d
+			icon: {
+				id: "friendsandfoes:iceologer_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "68B2202AB09732C6"
+					type: "kill"
+					entity: "friendsandfoes:iceologer"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "6E133E8361565085"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "4F086EA69348676A"
+			x: -5.0d
+			y: 2.0d
+			icon: {
+				id: "friendsandfoes:illusioner_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"338C1D6485528D46"
+			]
+			tasks: [
+				{
+					id: "0F5A31EC7E109EA8"
+					type: "kill"
+					entity: "friendsandfoes:illusioner"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0A8BF791462E10CE"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "0822E0B8BB601675"
+			x: -7.0d
+			y: 2.0d
+			icon: {
+				id: "illagerinvasion:sorcerer_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"4F086EA69348676A"
+			]
+			tasks: [
+				{
+					id: "5E852226A23B1F3C"
+					type: "kill"
+					entity: "illagerinvasion:sorcerer"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1E90647BA47F4F9D"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "6C423D9B616CE599"
+			x: -9.0d
+			y: 2.0d
+			icon: {
+				id: "illagerinvasion:platinum_sheet"
+				count: 1
+			}
+			dependencies: [
+				"0822E0B8BB601675"
+			]
+			tasks: [
+				{
+					id: "35FE8AC8689713C2"
+					type: "item"
+					item: {
+						id: "illagerinvasion:platinum_sheet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "519DC3A976806F96"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "710B216EDA66494D"
+			x: -13.0d
+			y: 2.0d
+			icon: {
+				id: "illagerinvasion:imbuing_table"
+				count: 1
+			}
+			dependencies: [
+				"6C423D9B616CE599"
+				"46E0EAF31E774420"
+			]
+			tasks: [
+				{
+					id: "26BC7CE75D0D4651"
+					type: "item"
+					item: {
+						id: "illagerinvasion:imbuing_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6492CAD7E07D2063"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "3E6ACDFE38E5F47C"
+			x: -3.0d
+			y: 4.0d
+			icon: {
+				id: "rottencreatures:mummy_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "5D10AA00D59980F1"
+					type: "kill"
+					entity: "rottencreatures:mummy"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "2BE3099BD25D4B51"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "0AA0BBCAB112D75F"
+			x: -5.0d
+			y: 4.0d
+			icon: {
+				id: "rottencreatures:undead_miner_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"3E6ACDFE38E5F47C"
+			]
+			tasks: [
+				{
+					id: "2295BBE5DB2A52C9"
+					type: "kill"
+					entity: "rottencreatures:undead_miner"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "6B694A96D295F979"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "71E90EE6D39511FB"
+			x: -7.0d
+			y: 4.0d
+			icon: {
+				id: "rottencreatures:dead_beard_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"0AA0BBCAB112D75F"
+			]
+			tasks: [
+				{
+					id: "4AE3F6C075F2A66B"
+					type: "kill"
+					entity: "rottencreatures:dead_beard"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1EA6073F50B45A18"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "780497710EBDEB29"
+			x: -3.0d
+			y: 6.0d
+			icon: {
+				id: "aquamirae:wisteria_niveis"
+				count: 1
+			}
+			dependencies: [
+				"7134A91D13A58545"
+			]
+			tasks: [
+				{
+					id: "1DA9A23382581E3A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3BDF18F80B9BD053"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "7B7D340215F69B94"
+			x: -5.0d
+			y: 6.0d
+			icon: {
+				id: "aquamirae:anglerfish_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"780497710EBDEB29"
+			]
+			tasks: [
+				{
+					id: "0023907D8FFF7A29"
+					type: "kill"
+					entity: "aquamirae:anglerfish"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4DFBFA2061CB9EA0"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "125F860E468E6039"
+			x: -7.0d
+			y: 6.0d
+			icon: {
+				id: "aquamirae:maze_mother_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7B7D340215F69B94"
+			]
+			tasks: [
+				{
+					id: "6692704C17C73EFF"
+					type: "kill"
+					entity: "aquamirae:maze_mother"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7F149BF694925E49"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "0A168CABE4FA5741"
+			x: -9.0d
+			y: 6.0d
+			icon: {
+				id: "aquamirae:captain_cornelia_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"125F860E468E6039"
+			]
+			tasks: [
+				{
+					id: "7F6EEFF01A0674CF"
+					type: "kill"
+					entity: "aquamirae:captain_cornelia"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1138EC552AE4F4E3"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "4632AD8329136F3A"
+			x: -11.0d
+			y: 6.0d
+			icon: {
+				id: "aquamirae:frozen_chest"
+				count: 1
+			}
+			dependencies: [
+				"0A168CABE4FA5741"
+			]
+			tasks: [
+				{
+					id: "2DA2F30B7193C67E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6345146563D57E47"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "6BB893FF561DA605"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 3.0d
+			y: -5.5d
+		}
+		{
+			id: "116CAE0309FC11C9"
+			linked_quest: "46E0EAF31E774420"
+			shape: "diamond"
+			size: 1.5d
+			x: -11.0d
+			y: 2.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "7134A91D13A58545"
+}

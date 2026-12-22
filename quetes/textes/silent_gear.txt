@@ -1,0 +1,450 @@
+# Textes du chapitre « silent_gear » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:silent_gear]
+titre: Silent Gear
+sous-titre:
+
+
+[sg_depart]
+# tâche : case à cocher
+# note : donné à la première connexion (spawn_with_starter_blueprints = true). Clic droit pour l'ouvrir : plans de manche, pioche, pelle, hache, houe et épée. Principe du mod : un outil s'assemble à partir de pièces, et chaque pièce prend les statistiques et les traits de son matériau
+titre: Le colis de plans
+sous-titre:
+
+
+[sg_enclume]
+# tâche : obtenir silentgear:stone_anvil x1
+# après : sg_depart
+# note : 3 pierres taillées + 1 terre. On y pose un objet puis on le frappe avec un couteau ou un marteau (recettes « tool action »)
+titre: Enclume de pierre
+sous-titre:
+
+
+[sg_pieces]
+# tâche : obtenir silentgear:crude_tool_parts x2
+# après : sg_enclume
+# note : donne 4 : 1 pierre taillée, 1 terre, 1 bâton
+titre: Pièces d'outil grossières
+sous-titre:
+
+
+[sg_couteau]
+# tâche : obtenir silentgear:crude_knife x1
+# après : sg_pieces
+# note : 1 pierre taillée + 1 pièce d'outil grossière
+titre: Couteau grossier
+sous-titre:
+
+
+[sg_marteau]
+# tâche : obtenir silentgear:crude_hammer x1
+# après : sg_pieces
+# note : 2 pierres taillées + 1 pièce grossière. Sur l'enclume de pierre : 1 pierre taillée donne 9 cailloux, un lingot donne sa poudre, une carapace de shulker donne de la carapace broyée
+titre: Marteau grossier
+sous-titre:
+
+
+[sg_planche]
+# tâche : obtenir silentgear:template_board x6
+# après : sg_couteau
+# note : une bûche frappée au couteau sur l'enclume de pierre donne 6 planches ; le tailleur de pierre en donne 8 par bûche
+titre: Planches à gabarit
+sous-titre:
+
+
+[sg_gabarit]
+# tâche : obtenir silentgear:pickaxe_template x1
+# après : sg_planche
+# note : même recette qu'un plan, avec des planches à gabarit à la place du papier (pioche : 3 planches + 2 bâtons). Un gabarit ne sert qu'une fois, un plan sert indéfiniment
+titre: Un gabarit
+sous-titre:
+
+
+[sg_papier]
+# tâche : obtenir silentgear:blueprint_paper x4
+# après : sg_couteau
+# note : donne 4 : 4 papiers + 1 colorant bleu. Les fleurs de lin donnent du colorant bleu
+titre: Papier à plans
+sous-titre:
+
+
+[sg_plan]
+# tâche : obtenir silentgear:pickaxe_blueprint x1
+# après : sg_papier
+# note : pioche : 3 papiers à plans + 2 bâtons. Un plan par type d'objet. Le classeur de plans (1 livre, 1 laine, 1 lingot d'or, 3 planches à gabarit) les range et s'utilise comme un plan
+titre: Un plan
+sous-titre:
+
+
+[sg_manche]
+# tâche : obtenir silentgear:rod x1
+# après : sg_plan
+# note : plan de manche : 2 papiers à plans + 2 bâtons. Manches : le plan + 2 matériaux de manche, donne 4. Tiges vanilla utilisables : tiges de pierre (2 pierres taillées donnent 4) et de fer (2 lingots donnent 4)
+titre: Manches
+sous-titre:
+
+
+[sg_tete]
+# tâche : obtenir silentgear:pickaxe_head x1
+# après : sg_plan
+# note : le plan de pioche + 3 matériaux principaux. Le plan n'est pas consommé. Hors table spéciale, les matériaux doivent tous être les mêmes
+titre: Tête de pioche
+sous-titre:
+
+
+[sg_pioche]
+# tâche : obtenir silentgear:pickaxe x1
+# après : sg_tete, sg_manche
+# note : tête de pioche + manche. Un outil vanilla posé seul dans la grille se convertit en outil Silent Gear (recettes gear/convert : pierre, fer, or, diamant, netherite, armures en cuir comprises)
+titre: Première pioche Silent Gear
+sous-titre:
+
+
+[sg_materiaux]
+# tâche : case à cocher
+# après : sg_pioche
+# note : l'infobulle d'un objet utilisable porte la mention « SGear Material » avec ses statistiques et ses traits par type de pièce. Le mod déclare 92 matériaux (bois, pierre, silex, fer, or, diamant, émeraude, obsidienne, netherite, cuir, laine, os...) et Silent's Gems y ajoute ses gemmes
+titre: Lire un matériau
+sous-titre:
+
+
+[sg_outils]
+# tâche : obtenir silentgear:axe x1
+# tâche : obtenir silentgear:shovel x1
+# après : sg_pioche
+# note : plan de hache : 3 papiers + 2 bâtons. Outils de zone (plans à part) : marteau (mine en 3x3), excavatrice (creuse en 3x3), scie (abat un arbre entier), faucille, mattock, paxel (pioche, hache et pelle en un)
+titre: Hache et pelle
+sous-titre:
+
+
+[sg_epee]
+# tâche : obtenir silentgear:sword x1
+# après : sg_pioche
+# note : plan d'épée : 2 papiers + 1 bâton. Autres armes : dague (rapide, faible), katana (plus lourd), machette (épée, hache et faucille), lance (plus longue portée), masse, trident, fronde
+titre: Épée
+sous-titre:
+
+
+[sg_arc]
+# tâche : obtenir silentgear:cord x1
+# tâche : obtenir silentgear:bow x1
+# après : sg_epee
+# note : branches d'arc (plan : 3 papiers + 3 bâtons) + manche + corde. Corde : plan de corde (3 papiers + 3 ficelles) + 3 matériaux de corde. Flèches : pointes + manche + empennage
+titre: Arc
+sous-titre:
+
+
+[sg_armure]
+# tâche : obtenir silentgear:chestplate x1
+# après : sg_pioche
+# note : plan de plastron : 8 papiers à plans ; casque 5, bottes 4. Les plaques demandent le plan + des matériaux principaux, puis se fabriquent seules en plastron
+titre: Plastron
+sous-titre:
+
+
+[sg_doublure]
+# tâche : obtenir silentgear:lining x1
+# après : sg_armure
+# facultative
+# note : plan de doublure : 3 papiers à plans, 2 laines, 2 ficelles. Doublure : le plan + 1 matériau. Se fabrique avec les plaques pour une armure doublée
+titre: Doublure
+sous-titre:
+
+
+[sg_pointe]
+# tâche : obtenir silentgear:tip x1
+# après : sg_pioche
+# note : plan de pointe : 2 papiers à plans, 1 papier, 1 pierre. Pointe : le plan + 1 matériau. Se fabrique ensuite avec un outil ou une arme existants pour changer leurs statistiques
+titre: Pointe
+sous-titre:
+
+
+[sg_poignee]
+# tâche : obtenir silentgear:grip x1
+# tâche : obtenir silentgear:binding x1
+# après : sg_pointe
+# facultative
+# note : plan de poignée : 2 papiers à plans + 1 laine. Plan de lien : 1 papier à plans + 2 ficelles. Chaque pièce : son plan + 1 matériau
+titre: Poignée et lien
+sous-titre:
+
+
+[sg_base_amelioration]
+# tâche : obtenir silentgear:upgrade_base x1
+# après : sg_pointe
+# facultative
+# note : donne 4 : 2 papiers, 1 planche, 1 pierre. Base avancée : 3 pépites de diamant, 2 colorants bleus, 1 base, 3 pépites d'or. Améliorations : cuillère (base avancée + pelle en diamant, la pioche creuse aussi la terre), carton rouge, traceur de chemin. Elles se posent à la table de forgeron avec un bâton à la place du gabarit
+titre: Base d'amélioration
+sous-titre:
+
+
+[sg_kit]
+# tâche : obtenir silentgear:very_crude_repair_kit x1
+# après : sg_planche
+# note : 1 bâton, 5 planches à gabarit, 1 pierre. On le remplit en le fabriquant avec des matériaux, puis on le fabrique avec l'objet abîmé. Un objet Silent Gear usé jusqu'au bout devient « cassé » mais reste réparable
+titre: Kit de réparation
+sous-titre:
+
+
+[sg_kit_solide]
+# tâche : obtenir silentgear:sturdy_repair_kit x1
+# après : sg_kit
+# note : 1 tige de fer, 5 lingots de fer, 1 diamant. Entre les deux : kit grossier (1 bâton, 5 planches à gabarit, 1 lingot de fer). Kit de modification (4 planches à gabarit, 1 lingot de fer, 1 bâton) : retire une pièce d'un objet
+titre: Kit de réparation solide
+sous-titre:
+
+
+[sg_lin]
+# tâche : obtenir silentgear:flax_fiber x2
+# après : sg_depart
+# note : le lin sauvage pousse dans le monde de base. Autres fibres : plante duveteuse sauvage (boules de duvet), tendon lâché par certains animaux (à sécher au four puis à défaire en 3 fibres), soie fine lâchée rarement par les araignées
+titre: Lin
+sous-titre:
+
+
+[sg_ficelle]
+# tâche : obtenir silentgear:flax_string x1
+# après : sg_lin
+# note : 2 fibres de lin
+titre: Ficelle de lin
+sous-titre:
+
+
+[sg_melangeur]
+# tâche : obtenir silentgear:crude_mixer x1
+# après : sg_ficelle
+# note : 5 pierres, 1 ficelle de lin, 1 planche. Première machine à alliages
+titre: Mélangeur grossier
+sous-titre:
+
+
+[sg_alliage_brut]
+# tâche : obtenir silentgear:crude_alloy x1
+# après : sg_melangeur
+# note : produit du mélangeur grossier ; quels matériaux il accepte et en quelles proportions : non vérifié (dans le code du mod)
+titre: Alliage brut
+sous-titre:
+
+
+[sg_bort]
+# tâche : obtenir silentgear:bort x1
+# après : sg_depart
+# note : minerai du monde de base (versions pierre et ardoise des abîmes)
+titre: Bort
+sous-titre:
+
+
+[sg_bijoutier]
+# tâche : obtenir silentgear:jeweler_tools x1
+# après : sg_bort, sg_papier
+# note : 2 planches, 1 diamant, 1 papier à plans, 2 bâtons, 1 lingot de fer
+titre: Outils de bijoutier
+sous-titre:
+
+
+[sg_anneau]
+# tâche : obtenir silentgear:ring x1
+# après : sg_bijoutier
+# facultative
+# note : plan d'anneau : 4 papiers à plans + 2 lingots d'or. L'anneau se fabrique en métal et peut recevoir une sertissure (bort + matériau). Existe aussi : bracelet et collier. Ils se portent dans les emplacements Curios
+titre: Anneau
+sous-titre:
+
+
+[sg_g_gemme]
+# tâche : case à cocher
+# après : sg_depart
+# note : 21 gemmes : rubis, cornaline, topaze, citrine, héliodore, moldavite, péridot, turquoise, kyanite, saphir, iolite, alexandrite, ammolite, quartz rose, diamant noir, diamant blanc, grenat, aigue-marine, tanzanite, opale, perle. Chacune a un minerai dans le monde de base, le Nether et l'End. Chaque gemme est un matériau Silent Gear (rubis : durabilité 1024, vitesse 6) et donne des blocs décoratifs par 12 (briques, tuiles, verre), une lampe et une « glowrose »
+titre: Une gemme de Silent's Gems
+sous-titre:
+
+
+[sg_g_engrais]
+# tâche : obtenir silentgems:sparkling_bone_meal x1
+# après : sg_g_gemme
+# facultative
+# note : donne 8 : 1 gemme + 3 poudres d'os. Fait pousser des glowroses sur l'herbe
+titre: Poudre d'os scintillante
+sous-titre:
+
+
+[sg_g_chaos]
+# tâche : obtenir silentgems:chaos_essence x1
+# après : sg_g_gemme
+# note : minerai de chaos, monde de base seulement
+titre: Essence de chaos
+sous-titre:
+
+
+[sg_g_argent]
+# tâche : obtenir silentgems:silver_ingot x1
+# après : sg_g_gemme
+# note : minerai d'argent du monde de base, à fondre. L'argent fait partie des matériaux unifiés du pack (config/almostunified) : objet final à confirmer en jeu
+titre: Argent
+sous-titre:
+
+
+[sg_g_manche]
+# tâche : obtenir silentgems:reinforced_gold_rod x1
+# après : sg_g_chaos
+# note : donne 2 : 1 lingot d'or, 1 lingot de fer, 1 essence de chaos. Version argent : lingot d'argent à la place de l'or. Ce sont des matériaux de manche
+titre: Manche renforcé
+sous-titre:
+
+
+[sg_fer_cramoisi]
+# tâche : obtenir silentgear:crimson_iron_ingot x4
+# après : sg_outils, p_palier2
+# note : minerai du Nether (versions netherrack et pierre noire), à fondre
+titre: Fer cramoisi
+sous-titre:
+
+
+[sg_or_blaze]
+# tâche : obtenir silentgear:blaze_gold_ingot x1
+# après : sg_outils, p_palier2
+# note : 1 lingot d'or + 4 poudres de blaze ; 2 poudres seulement à la forge à alliages
+titre: Or de blaze
+sous-titre:
+
+
+[sg_acier_cramoisi]
+# tâche : obtenir silentgear:crimson_steel_ingot x4
+# après : sg_fer_cramoisi
+# note : 2 bâtons de blaze, 4 lingots de fer cramoisi, 1 crème de magma
+titre: Acier cramoisi
+sous-titre:
+
+
+[sg_forge]
+# tâche : obtenir silentgear:alloy_forge x1
+# après : sg_acier_cramoisi
+# note : 4 lingots d'acier cramoisi, 3 pierres noires, 1 bloc de fer. Alliages de métaux. Recettes fixes lues : acier à haute teneur en carbone (1 lingot de fer + 3 charbons), or de blaze, acier cramoisi (1 bloc de fer cramoisi, 2 bâtons de blaze, 1 crème de magma), électrum azur, acier tyrien
+titre: Forge à alliages
+sous-titre:
+
+
+[sg_alliage]
+# tâche : obtenir silentgear:alloy_ingot x1
+# après : sg_forge
+# note : lingot produit par la forge à partir d'un mélange de métaux choisi par le joueur ; règles du mélange non vérifiées (dans le code du mod)
+titre: Lingot d'alliage
+sous-titre:
+
+
+[sg_recycleur]
+# tâche : obtenir silentgear:salvager x1
+# après : sg_fer_cramoisi
+# facultative
+# note : 1 piston, 4 lingots de fer cramoisi, 1 bloc de fer, 1 obsidienne. Démonte un objet en ses composants
+titre: Recycleur
+sous-titre:
+
+
+[sg_revetement]
+# tâche : obtenir silentgear:coating_smithing_template x1
+# tâche : obtenir silentgear:coating x1
+# après : sg_forge
+# note : plan de revêtement : 4 papiers à plans, 1 diamant, 1 émeraude. Revêtement : le plan + 1 fiole vide + 1 matériau. Gabarit de revêtement : 1 gabarit d'amélioration en netherite + 1 papier à plans + 1 bort ; se duplique avec 7 diamants et 1 netherrack. Pose à la table de forgeron : objet + revêtement + gabarit
+titre: Revêtement
+sous-titre:
+
+
+[sg_classeur_grades]
+# tâche : obtenir silentgear:material_grader x1
+# tâche : obtenir silentgear:glowing_dust x1
+# après : sg_or_blaze
+# note : 2 quartz, 3 lingots de fer, 1 base d'amélioration avancée, 3 lingots d'or de blaze. Donne un grade à un matériau (E, D, C, B, A, S, SS, SSS, MAX) en consommant un catalyseur. Niveau 1 : poudre luisante (1 bâton, 2 poudres de pierre lumineuse, 1 quartz, donne 4). Niveau 2 : poudre ardente (poudre d'or de blaze + 2 poudres de pierre lumineuse). Niveau 3 : poudre scintillante (fruit de chorus éclaté : palier 3)
+titre: Classeur de matériaux
+sous-titre:
+
+
+[sg_chargeur]
+# tâche : obtenir silentgear:starlight_charger x1
+# après : sg_or_blaze
+# note : 2 blocs de quartz, 2 verres, 4 pierres noires polies, 1 bloc d'or de blaze (9 lingots). Se charge quand il est exposé à la lumière des étoiles ; son interface affiche une charge et un « niveau de structure » (ce qui fait monter ce niveau : non vérifié)
+titre: Chargeur stellaire
+sous-titre:
+
+
+[sg_charge]
+# tâche : case à cocher
+# après : sg_chargeur
+# note : le chargeur pose l'enchantement « Star Charged » sur un matériau, ce qui augmente nettement ses statistiques. Catalyseurs : niveau 1 poudre d'or de blaze (lingot frappé au marteau sur l'enclume de pierre), niveau 2 poudre d'argent azur (End), niveau 3 poudre de métal stellaire
+titre: Matériau chargé
+sous-titre:
+
+
+[sg_argent_azur]
+# tâche : obtenir silentgear:azure_silver_ingot x4
+# après : sg_forge, p_palier3
+# note : minerai de l'End, à fondre
+titre: Argent azur
+sous-titre:
+
+
+[sg_electrum_azur]
+# tâche : obtenir silentgear:azure_electrum_ingot x1
+# après : sg_argent_azur
+# note : 2 lingots d'or, 4 lingots d'argent azur, 1 perle de l'Ender
+titre: Électrum azur
+sous-titre:
+
+
+[sg_acier_tyrien]
+# tâche : obtenir silentgear:tyrian_steel_ingot x1
+# après : sg_electrum_azur
+# note : forge à alliages seulement : 1 lingot d'acier cramoisi, 1 lingot d'électrum azur, 1 carapace de shulker broyée, 1 fragment de netherite
+titre: Acier tyrien
+sous-titre:
+
+
+[sg_super_melangeur]
+# tâche : obtenir silentgear:super_mixer x1
+# après : sg_acier_tyrien
+# note : 5 blocs d'acier tyrien, 1 gemme sur mesure (diamant + émeraude au recristalliseur), 1 balise. Fait des alliages de n'importe quels matériaux. Recristalliseur (alliages de gemmes) : 4 lingots d'électrum azur, 1 émeraude, 1 diamant, 2 blocs de purpur, 1 bloc d'or
+titre: Super mélangeur
+sous-titre:
+
+
+[sg_metal_stellaire]
+# tâche : obtenir silentgear:starmetal_dust x1
+# après : sg_electrum_azur, sg_chargeur
+# note : donne 3 : 1 poudre d'électrum azur, 2 poudres d'argent azur, 1 poudre d'or de blaze, 1 fragment d'étoile du Nether (1 étoile donne 9 fragments). Catalyseur de niveau 3 du chargeur stellaire
+titre: Poudre de métal stellaire
+sous-titre:
+
+
+[sg_presse]
+# tâche : obtenir silentgear:metal_press x1
+# tâche : obtenir silentgear:sheet_metal x1
+# après : sg_acier_tyrien
+# facultative
+# note : 4 obsidiennes, 2 lingots d'acier tyrien, 2 tiges de fer. Un matériau métallique donne 2 tôles. Les tôles et les tissus sont les matériaux des ailes d'élytre
+titre: Presse à métaux
+sous-titre:
+
+
+[sg_elytre_plan]
+# tâche : obtenir silentgear:elytra_blueprint x1
+# après : sg_acier_tyrien, p_palier4
+# note : recette retirée avant le palier 4 (plan et gabarit). 2 lingots d'or, 1 élytre, 4 membranes de phantom, 1 papier à plans
+titre: Plan d'élytre
+sous-titre:
+
+
+[sg_elytre]
+# tâche : obtenir silentgear:elytra x1
+# après : sg_elytre_plan
+# note : ailes (le plan + matériaux de type tissu ou tôle) + un lien. Avant le palier 4, le script la retire du torse comme toute élytre. Le mod la déclare aussi dans l'emplacement Curios « dos »
+titre: Élytre Silent Gear
+sous-titre:
+

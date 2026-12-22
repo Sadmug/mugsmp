@@ -1,0 +1,442 @@
+# Textes du chapitre « loisirs » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:loisirs]
+titre: Commerce et loisirs
+sous-titre:
+
+
+[lo_debut]
+# tâche : case à cocher
+titre: Commerce et loisirs
+sous-titre:
+
+
+[lo_pieces]
+# tâche : case à cocher
+# après : lo_debut
+# note : Create Numismatics : six pièces (spur, bevel, sprocket, cog, crown, sun) ; aucune recette ni table de butin dans le mod, elles doivent être mises en circulation par le serveur
+titre: Les pièces
+sous-titre:
+
+
+[lo_villageois]
+# tâche : case à cocher
+# après : lo_debut
+# note : Villagers Trading Plus : aucun objet ; effet exact non vérifié dans les fichiers
+titre: Échanges des villageois
+sous-titre:
+
+
+[lo_deposeur]
+# tâche : obtenir numismatics:andesite_depositor x1
+# après : lo_pieces
+# note : carter d'andésite + plaque de fer (sans forme), faisable au palier 1 ; accepte une seule pièce, émet une impulsion de redstone au paiement ; maj+clic sur le dessus pour régler le prix
+titre: Déposeur en andésite
+sous-titre:
+
+
+[lo_guide]
+# tâche : obtenir numismatics:banking_guide x1
+# après : lo_pieces, p_palier2
+# note : sans forme : une pièce cog + tôle robuste (sturdy sheet) + papier
+titre: Guide bancaire
+sous-titre:
+
+
+[lo_banquier]
+# tâche : obtenir numismatics:blaze_banker x1
+# après : lo_guide
+# note : utiliser le guide bancaire sur un brûleur à blaze ; crée un compte au nom du banquier, à partager entre plusieurs joueurs
+titre: Blaze banquier
+sous-titre:
+
+
+[lo_terminal]
+# tâche : obtenir numismatics:bank_terminal x1
+# après : lo_guide
+# note : sans forme : mécanisme de précision + bloc de fer industriel + tube électronique ; donne accès à son propre compte
+titre: Terminal bancaire
+sous-titre:
+
+
+[lo_carte]
+# tâche : obtenir numismatics:{couleur}_card x1 (Carte bancaire (couleur au choix))
+# après : p_palier2
+# note : mécanisme de précision + plaque de fer + teinture ; clic droit pour la lier à son compte ; se place dans un distributeur ou un déposeur pour encaisser
+titre: Carte bancaire
+sous-titre:
+
+
+[lo_carte_id]
+# tâche : obtenir numismatics:{couleur}_id_card x1 (Carte d'identité (couleur au choix))
+# après : p_palier2
+# note : teinture, plaque de fer, papier, pépite de laiton ; clic droit pour la lier à soi ; se place dans le menu « Trusted » d'un bloc pour donner accès à quelqu'un
+titre: Carte d'identité
+sous-titre:
+
+
+[lo_carte_auth]
+# tâche : obtenir numismatics:{couleur}_authorized_card x1 (Carte autorisée (couleur au choix))
+# après : lo_carte
+# note : mécanisme de précision + plaque d'or + teinture ; se lie à un sous-compte dans le terminal bancaire
+titre: Carte autorisée
+sous-titre:
+
+
+[lo_distributeur]
+# tâche : obtenir numismatics:vendor x1
+# après : p_palier2
+# note : colonne verre encadré, carter de laiton, tube électronique ; vend ou achète un objet contre des pièces ; maj+clic pour le configurer
+titre: Distributeur
+sous-titre:
+
+
+[lo_deposeur_laiton]
+# tâche : obtenir numismatics:brass_depositor x1
+# après : p_palier2
+# note : sans forme : carter de laiton + tôle robuste + tube électronique ; accepte un prix composé de plusieurs pièces
+titre: Déposeur en laiton
+sous-titre:
+
+
+[lo_point_vente]
+# tâche : obtenir numismatics:salepoint x1
+# après : lo_distributeur
+# note : distributeur + pancarte (placard) + 2 tubes électroniques + mécanisme de précision ; vend en gros objets ou fluides par une interface de stockage portable
+titre: Point de vente
+sous-titre:
+
+
+[lo_appareil]
+# tâche : obtenir exposure:camera x1
+# après : lo_debut
+# note : Exposure : levier, bouton, vitre, 6 lingots de fer
+titre: Appareil photo
+sous-titre:
+
+
+[lo_trepied]
+# tâche : obtenir exposure:camera_stand x1
+# après : lo_appareil
+# note : lingot de fer, 4 bâtons, 2 dalles de pierre lisse
+titre: Trépied
+sous-titre:
+
+
+[lo_pellicule]
+# tâche : obtenir exposure:black_and_white_film x1
+# après : lo_appareil
+# note : pépite et 2 lingots de fer, 2 poudres d'os, 2 poudres à canon, 2 algues séchées
+titre: Pellicule noir et blanc
+sous-titre:
+
+
+[lo_photo]
+# tâche : case à cocher
+# après : lo_pellicule
+# note : la pellicule se charge dans l'appareil (geste non vérifié dans les fichiers)
+titre: Prendre des photos
+sous-titre:
+
+
+[lo_developper]
+# tâche : obtenir exposure:developed_black_and_white_film x1
+# après : lo_photo
+# note : recette exposure:film_developing : pellicule noir et blanc exposée + fiole d'eau
+titre: Développer la pellicule
+sous-titre:
+
+
+[lo_labo]
+# tâche : obtenir exposure:lightroom x1
+# après : lo_developper
+# note : bloc exposure:lightroom : trappe en fer, torche de redstone, 4 planches ; imprime les photos depuis une pellicule développée
+titre: Agrandisseur
+sous-titre:
+
+
+[lo_tirage]
+# tâche : obtenir exposure:photograph x1
+# après : lo_labo
+# note : noir et blanc : papier photo (tag exposure:photo_papers) + teinture noire ; couleur : + cyan, magenta et jaune
+titre: Tirage papier
+sous-titre:
+
+
+[lo_cadre]
+# tâche : obtenir exposure:photograph_frame x1
+# après : lo_tirage
+# note : cadre entouré de 4 bâtons et 4 planches ; version vitrée avec 4 vitres
+titre: Cadre photo
+sous-titre:
+
+
+[lo_album]
+# tâche : obtenir exposure:album x1
+# après : lo_tirage
+# note : sans forme : livre vierge (writable_book) + membrane de phantom
+titre: Album photo
+sous-titre:
+
+
+[lo_couleur]
+# tâche : obtenir exposure:color_film x1
+# tâche : obtenir exposure:developed_color_film x1
+# après : lo_developper, p_palier2
+# note : pellicule couleur : or, lapis, poudre à canon, algues séchées (palier 1) ; le développement demande une potion étrange (awkward), donc de la verrue du Nether, puis d'autres potions de base
+titre: Photo en couleur
+sous-titre:
+
+
+[lo_projecteur]
+# tâche : obtenir exposure:interplanar_projector x1
+# après : lo_appareil, p_palier2
+# facultative
+# note : œil de l'Ender entouré de 4 verres teintés et 4 redstones ; rôle non vérifié
+titre: Projecteur interplanaire
+sous-titre:
+
+
+[lo_fil]
+# tâche : obtenir simpleradio:copper_wire x1
+# tâche : obtenir simpleradio:antenna x1
+# après : lo_debut
+# note : Simple Radio : fil = 4 lingots de cuivre en losange ; antenne = 2 barreaux de fer sur un lingot de fer
+titre: Fil de cuivre et antenne
+sous-titre:
+
+
+[lo_modules]
+# tâche : obtenir simpleradio:speaker_module x1
+# tâche : obtenir simpleradio:listener_module x1
+# tâche : obtenir simpleradio:receiving_module x1
+# tâche : obtenir simpleradio:transmitting_module x1
+# après : lo_fil
+# note : haut-parleur : bloc musical, fer, fil ; écoute : laine, fer, fil ; réception : antenne, 2 fils, fer, éclat d'améthyste ; émission : antenne, 2 fils, fer, perle de l'Ender
+titre: Modules radio
+sous-titre:
+
+
+[lo_talkie]
+# tâche : obtenir simpleradio:walkie_talkie x1
+# après : lo_fil
+# note : colonne lingot de fer, bloc de cuivre, fil de cuivre ; variante spuddie talkie avec une pomme de terre
+titre: Talkie-walkie
+sous-titre:
+
+
+[lo_transceiver]
+# tâche : obtenir simpleradio:transceiver x1
+# après : lo_modules
+# note : antenne, fil, éclat d'améthyste, lingot de fer et les quatre modules ; passe par Simple Voice Chat
+titre: Émetteur-récepteur portatif
+sous-titre:
+
+
+[lo_poste]
+# tâche : obtenir simpleradio:radio x1
+# après : lo_modules
+# note : module de réception, antenne, redstone, fer, fil, module haut-parleur
+titre: Poste de radio
+sous-titre:
+
+
+[lo_micro]
+# tâche : obtenir simpleradio:microphone x1
+# tâche : obtenir simpleradio:speaker x1
+# après : lo_modules
+# note : micro : laine, redstone, module d'écoute, fil, fer ; enceinte : module haut-parleur, 3 fer, fil, redstone
+titre: Micro et enceinte
+sous-titre:
+
+
+[lo_forge_radio]
+# tâche : obtenir simpleradio:radiosmither x1
+# après : lo_fil
+# note : bloc simpleradio:radiosmither : fil, 2 fer, éclat d'améthyste, 3 ardoises polies ; rôle (réglage des fréquences) non vérifié
+titre: Atelier radio
+sous-titre:
+
+
+[lo_emetteur]
+# tâche : obtenir simpleradio:transmitter x1
+# tâche : obtenir simpleradio:receiver x1
+# après : lo_modules, p_palier2
+# note : antenne, quartz du Nether, bloc de fer, fil et module d'émission (émetteur) ou de réception (récepteur)
+titre: Émetteur et récepteur fixes
+sous-titre:
+
+
+[lo_flute]
+# tâche : obtenir immersive_melodies:flute x1
+# après : lo_debut
+# note : Immersive Melodies : un os et 2 bâtons en diagonale
+titre: Flûte
+sous-titre:
+
+
+[lo_cordes]
+# tâche : obtenir immersive_melodies:lute x1
+# tâche : obtenir immersive_melodies:vielle x1
+# après : lo_debut
+# note : luth : 3 planches, ficelle, bâton ; vielle : 3 bûches, ficelle, bâton
+titre: Luth et vielle
+sous-titre:
+
+
+[lo_percussions]
+# tâche : obtenir immersive_melodies:tiny_drum x1
+# tâche : obtenir immersive_melodies:triangle x1
+# tâche : obtenir immersive_melodies:handpan x1
+# après : lo_debut
+# note : tambour : 3 cuirs, 2 ficelles, bûche ; triangle : 6 lingots de cuivre ; handpan : 3 lingots et 3 blocs de cuivre
+titre: Tambour, triangle et handpan
+sous-titre:
+
+
+[lo_vents]
+# tâche : obtenir immersive_melodies:trumpet x1
+# tâche : obtenir immersive_melodies:didgeridoo x1
+# tâche : obtenir immersive_melodies:bagpipe x1
+# après : lo_debut
+# note : trompette : 2 fer, 3 cuivre ; didgeridoo : 3 planches, lapis ; cornemuse : 3 flûtes, 5 cuirs
+titre: Trompette, didgeridoo et cornemuse
+sous-titre:
+
+
+[lo_claviers]
+# tâche : obtenir immersive_melodies:piano x1
+# tâche : obtenir immersive_melodies:ender_bass x1
+# après : lo_debut
+# note : piano : 3 os sur 3 blocs musicaux ; basse : perle de l'Ender entre 2 blocs musicaux
+titre: Piano et basse de l'Ender
+sous-titre:
+
+
+[lo_etiquette]
+# tâche : obtenir etched:music_label x1
+# après : lo_debut
+# note : Etched : 4 papiers en losange ; se teint, et deux étiquettes se fusionnent en étiquette complexe
+titre: Étiquette de disque
+sous-titre:
+
+
+[lo_disque_vierge]
+# tâche : obtenir etched:blank_music_disc x1
+# après : lo_etiquette
+# note : cuire au four n'importe quel disque (tag c:music_discs)
+titre: Disque vierge
+sous-titre:
+
+
+[lo_gravure]
+# tâche : obtenir etched:etching_table x1
+# après : lo_disque_vierge
+# note : diamant, lingot de fer, 3 planches ; grave un disque vierge + une étiquette à partir d'une adresse internet (champ « Music URL »)
+titre: Table de gravure
+sous-titre:
+
+
+[lo_disque_grave]
+# tâche : obtenir etched:etched_music_disc x1
+# après : lo_gravure
+titre: Disque gravé
+sous-titre:
+
+
+[lo_boombox]
+# tâche : obtenir etched:boombox x1
+# après : lo_disque_grave
+# note : jukebox, redstone, 4 lingots de cuivre ; joue un disque en le tenant en main
+titre: Boombox
+sous-titre:
+
+
+[lo_radio_web]
+# tâche : obtenir etched:radio x1
+# tâche : obtenir etched:album_jukebox x1
+# après : lo_etiquette
+# note : radio : bloc musical, cuivre, 2 fer, 2 redstone, 3 planches, lit une adresse de radio ; jukebox à albums : jukebox, coffre, répéteur, 5 redstone ; pochette d'album : étiquette entourée de 8 papiers
+titre: Radio et jukebox à albums
+sous-titre:
+
+
+[lo_voix]
+# tâche : case à cocher
+# après : lo_debut
+# note : Simple Voice Chat : aucun objet ; touches non vérifiées
+titre: Chat vocal
+sous-titre:
+
+
+[lo_ping]
+# tâche : case à cocher
+# après : lo_debut
+# note : Ping Wheel : aucun objet ; touche non vérifiée
+titre: Roue de ping
+sous-titre:
+
+
+[lo_emotes]
+# tâche : case à cocher
+# après : lo_debut
+# note : Emotecraft : aucun objet ; touche non vérifiée
+titre: Emotes
+sous-titre:
+
+
+[lo_emoji]
+# tâche : case à cocher
+# après : lo_debut
+# note : Emojiful : aucun objet ; syntaxe non vérifiée
+titre: Emojis dans le chat
+sous-titre:
+
+
+[lo_cosmetique]
+# tâche : case à cocher
+# après : lo_debut
+# note : Cosmetic Armor Reworked : bouton « CosmeticArmor » dans l'inventaire ; les pièces posées là s'affichent à la place de l'armure réelle
+titre: Armure cosmétique
+sous-titre:
+
+
+[lo_chapeau]
+# tâche : obtenir simplehats:special x1
+# après : lo_debut
+# note : Simple Hats : 4 cuirs et 2 ficelles
+titre: Le chapeau simple
+sous-titre:
+
+
+[lo_sac_chapeaux]
+# tâche : obtenir simplehats:hatbag_common x1
+# après : lo_chapeau
+# note : 4 chutes de chapeau communes ; 2 chutes communes font une chute peu commune, 2 peu communes une rare ; origine des sacs et des chutes non trouvée dans les tables de butin du mod
+titre: Sac à chapeaux
+sous-titre:
+
+
+[lo_presentoir]
+# tâche : obtenir simplehats:hatdisplay x1
+# après : lo_sac_chapeaux
+# note : une bûche sur une dalle de bois
+titre: Présentoir à chapeau
+sous-titre:
+
+
+[lo_tome]
+# tâche : obtenir xpbook:xp_tome x1
+# après : lo_debut
+# note : XP Tome : un livre entouré de 4 perles de l'Ender ; stocke les niveaux d'expérience (fonctionnement non vérifié)
+titre: Tome d'expérience
+sous-titre:
+

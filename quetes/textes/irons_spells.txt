@@ -1,0 +1,639 @@
+# Textes du chapitre « irons_spells » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:irons_spells]
+titre: Iron's Spells 'n Spellbooks
+sous-titre:
+
+
+[is_depart]
+# tâche : obtenir irons_spellbooks:arcane_essence x1
+# note : ne se fabrique pas : coffres des structures magiques et de structures vanilla (donjons, bibliothèques de forteresse, cités antiques, chambres d'épreuves), et butin des mages (pyromancien, cryomancien, archévocateur, prêtre, nécromancien, cultiste, apothicaire)
+titre: L'essence arcanique
+sous-titre:
+
+
+[is_guide]
+# tâche : obtenir patchouli:guide_book x1
+# après : is_depart
+# facultative
+# note : livre + essence arcanique (sans forme) ; guide Patchouli du mod, en anglais. N'importe quel guide Patchouli valide la tâche
+titre: Le livre de guide
+sous-titre:
+
+
+[is_table]
+# tâche : obtenir irons_spellbooks:inscription_table x1
+# après : is_depart
+# note : 1 livre + 2 barrières en bois + 3 dalles en bois ; sert à inscrire les parchemins dans un grimoire
+titre: La table d'inscription
+sous-titre:
+
+
+[is_cuivre]
+# tâche : obtenir irons_spellbooks:copper_spell_book x1
+# après : is_table
+# note : 2 lingots de cuivre + 6 papiers + 1 ficelle (nom anglais : Flimsy Journal) ; le grimoire s'équipe dans un emplacement Curios « spellbook »
+titre: Le premier grimoire
+sous-titre:
+
+
+[is_parchemin]
+# tâche : obtenir irons_spellbooks:scroll x1
+# après : is_cuivre
+# note : au palier 1 : coffres et butin des mages seulement. S'utilise une fois tel quel, ou s'inscrit dans un grimoire à la table d'inscription pour être relancé à volonté (le retirer du grimoire le désinscrit)
+titre: Un premier parchemin
+sous-titre:
+
+
+[is_forge]
+# tâche : obtenir irons_spellbooks:scroll_forge x1
+# après : is_parchemin
+# note : 3 ardoises des abîmes polies + 4 obsidiennes pleureuses ; fabrique un parchemin avec une encre (rareté, donc niveau), du papier et un focus (école)
+titre: La forge à parchemins
+sous-titre:
+
+
+[is_enclume]
+# tâche : obtenir irons_spellbooks:arcane_anvil x1
+# après : is_forge, p_palier2
+# note : recette verrouillée jusqu'au palier 2 (paliers.js) : 3 blocs d'améthyste + 1 diamant + 2 ardoises des abîmes polies + 1 enclume. Monte le niveau d'un parchemin (parchemin + encre de la rareté du niveau suivant), pose les orbes d'amélioration sur armures et grimoires, imprègne une arme d'un sort
+titre: L'enclume arcanique
+sous-titre:
+
+
+[is_orbe]
+# tâche : obtenir irons_spellbooks:upgrade_orb x1
+# après : is_enclume, is_cendre, is_mithril_lingot
+# note : 4 essences de cendre + 4 lingots arcaniques + 1 lingot de mithril (ou Arcane Salvage) ; aussi dans les coffres-forts funestes des chambres d'épreuves
+titre: L'orbe d'amélioration vide
+sous-titre:
+
+
+[is_orbe_mana]
+# tâche : obtenir irons_spellbooks:arcane_rune x1
+# tâche : obtenir irons_spellbooks:mana_upgrade_orb x1
+# après : is_orbe
+# note : rune arcanique = 8 essences arcaniques autour d'une rune vierge ; orbe de mana = orbe vide + 8 runes arcaniques
+titre: L'orbe de mana
+sous-titre:
+
+
+[is_orbe_recup]
+# tâche : obtenir irons_spellbooks:cooldown_rune x1
+# tâche : obtenir irons_spellbooks:cooldown_upgrade_orb x1
+# après : is_orbe
+# note : rune de récupération = 8 membranes de phantom autour d'une rune vierge ; orbe = orbe vide + 8 runes
+titre: L'orbe de récupération
+sous-titre:
+
+
+[is_orbe_prot]
+# tâche : obtenir irons_spellbooks:protection_rune x1
+# tâche : obtenir irons_spellbooks:protection_upgrade_orb x1
+# après : is_orbe
+# note : rune de protection = 8 poissons-globes autour d'une rune vierge ; orbe = orbe vide + 8 runes
+titre: L'orbe de protection
+sous-titre:
+
+
+[is_orbe_ecole]
+# tâche : case à cocher
+# après : is_orbe
+# note : orbe d'une école = orbe vide + 8 runes de cette école (feu, glace, foudre, sacré, ender, sang, évocation, nature). La pierre d'absolution (shriving stone : fer brut + éclat d'améthyste) retire améliorations et imprégnation à l'enclume
+titre: Les orbes d'école
+sous-titre:
+
+
+[is_fer]
+# tâche : obtenir irons_spellbooks:iron_spell_book x1
+# après : is_cuivre
+# note : 3 chaînes + 4 cuirs + 2 papiers (Ironbound Tome)
+titre: Le grimoire de fer
+sous-titre:
+
+
+[is_pourri]
+# tâche : obtenir irons_spellbooks:rotten_spell_book x1
+# après : is_fer
+# facultative
+# note : butin seulement : cercueils et murs des catacombes, coffres de donjons et structures de l'Overworld
+titre: Le grimoire pourri
+sous-titre:
+
+
+[is_druide]
+# tâche : obtenir irons_spellbooks:druidic_spell_book x1
+# après : is_pourri, is_etoffe
+# facultative
+# note : grimoire pourri + 2 étoffes arcaniques + 1 grappe d'améthyste + 1 poche d'encre luisante + 1 fiole de miel + 1 fleur à spores
+titre: Le tome druidique
+sous-titre:
+
+
+[is_peau]
+# tâche : obtenir irons_spellbooks:hogskin x6
+# après : is_fer, p_palier2
+# note : lâchée par les hoglins (Nether). 2 pour le grimoire d'or, 4 pour celui de diamant
+titre: La peau de hoglin
+sous-titre:
+
+
+[is_blaze]
+# tâche : obtenir irons_spellbooks:blaze_spell_book x1
+# après : p_palier2
+# facultative
+# note : butin rare des blazes (Blaze Instruction Manual)
+titre: Le manuel du blaze
+sous-titre:
+
+
+[is_cs_ignis]
+# tâche : obtenir cataclysm_spellbooks:ignis_spell_book x1
+# après : is_blaze
+# facultative
+# note : Cataclysm Spellbooks, table de forgeron : manuel du blaze + lingot d'ignitium (butin d'Ignis) + modèle d'amélioration d'ignitium (4 poudres de blaze + 4 briques du Nether + 1 modèle d'amélioration en netherite)
+titre: Le grimoire d'Ignis
+sous-titre:
+
+
+[is_or]
+# tâche : obtenir irons_spellbooks:gold_spell_book x1
+# après : is_peau
+# note : 3 lingots d'or + 2 peaux de hoglin + 4 essences arcaniques (Apprentice's Spell Book)
+titre: Le grimoire d'or
+sous-titre:
+
+
+[is_emplacement]
+# tâche : obtenir irons_spellbooks:lesser_spell_slot_upgrade x1
+# après : is_peau, is_etoffe
+# facultative
+# note : 3 étoffes arcaniques + 6 peaux de hoglin ; augmente la capacité d'un grimoire (limite indiquée sur l'objet)
+titre: Un emplacement de sort en plus
+sous-titre:
+
+
+[is_diamant]
+# tâche : obtenir irons_spellbooks:diamond_spell_book x1
+# après : is_or, is_etoffe
+# note : 2 diamants + 1 livre enchanté + 4 peaux de hoglin + 2 étoffes arcaniques (Enchanted Spell Book)
+titre: Le grimoire de diamant
+sous-titre:
+
+
+[is_ruine]
+# tâche : obtenir irons_spellbooks:ruined_book x1
+# après : is_diamant
+# note : butin seulement : coffres des cités antiques (Overworld) et bibliothèques de la Citadelle (Nether)
+titre: Le livre en ruine
+sous-titre:
+
+
+[is_givre]
+# tâche : obtenir irons_spellbooks:ice_spell_book x1
+# après : is_ruine, is_chaudron, is_mithril_eclat
+# facultative
+# note : livre en ruine + 3 étoffes arcaniques + 2 éclats de mithril + 3 fioles de venin de glace (croc glacé d'araignée de glace dans 250 mB d'eau au chaudron d'alchimiste)
+titre: Le livre marqué par le givre
+sous-titre:
+
+
+[is_netherite]
+# tâche : obtenir irons_spellbooks:netherite_spell_book x1
+# après : is_ruine, is_f_sang, is_f_foudre
+# note : livre en ruine + 1 lingot de netherite + 4 étoffes arcaniques + 2 fioles de sang + 1 bouteille de foudre (Ancient Codex)
+titre: Le codex ancien
+sous-titre:
+
+
+[is_vampire]
+# tâche : obtenir irons_spellbooks:cursed_doll_spell_book x1
+# après : is_ruine, is_chaudron, is_f_sang
+# facultative
+# note : livre en ruine + 2 lingots arcaniques + 4 vélins sanglants (une peau de hoglin trempée dans 1000 mB de sang au chaudron d'alchimiste)
+titre: Le grimoire vampirique
+sous-titre:
+
+
+[is_peau_dragon]
+# tâche : obtenir irons_spellbooks:dragonskin x6
+# après : is_ruine, p_palier3
+# note : lâchée par l'Ender Dragon
+titre: La peau de dragon
+sous-titre:
+
+
+[is_dragon]
+# tâche : obtenir irons_spellbooks:dragonskin_spell_book x1
+# après : is_peau_dragon
+# note : 6 peaux de dragon + 2 obsidiennes + 1 livre en ruine
+titre: Le grimoire en peau de dragon
+sous-titre:
+
+
+[is_encre1]
+# tâche : obtenir irons_spellbooks:common_ink x1
+# après : is_parchemin
+# note : aucune recette : coffres (tour du pyromancien, hutte de mangrove, maison du prêtre, fort des évocateurs, donjons). Chaque encre fabrique les parchemins de sa rareté à la forge
+titre: L'encre commune
+sous-titre:
+
+
+[is_chaudron]
+# tâche : obtenir irons_spellbooks:alchemist_cauldron x1
+# après : is_encre1, is_cendre
+# note : 1 chaudron + 4 lingots de fer + 2 essences arcaniques + 1 essence de cendre. Raffine les encres, cuit les créatures en sang, prépare les élixirs, recycle les parchemins
+titre: Le chaudron d'alchimiste
+sous-titre:
+
+
+[is_encre2]
+# tâche : obtenir irons_spellbooks:uncommon_ink x1
+# après : is_chaudron
+# note : chaudron d'alchimiste : 1000 mB d'encre commune (4 fioles) + 1 lingot de cuivre donnent 250 mB (1 fiole). Aussi en butin
+titre: L'encre peu commune
+sous-titre:
+
+
+[is_encre3]
+# tâche : obtenir irons_spellbooks:rare_ink x1
+# après : is_encre2
+# note : chaudron : 1000 mB d'encre peu commune + 1 lingot de fer donnent 250 mB. Aussi en butin
+titre: L'encre rare
+sous-titre:
+
+
+[is_encre4]
+# tâche : obtenir irons_spellbooks:epic_ink x1
+# après : is_encre3
+# note : chaudron : 1000 mB d'encre rare + 1 lingot d'or donnent 250 mB. Aussi en butin (trésors magiques)
+titre: L'encre épique
+sous-titre:
+
+
+[is_encre5]
+# tâche : obtenir irons_spellbooks:legendary_ink x1
+# après : is_encre4
+# note : chaudron : 1000 mB d'encre épique + 1 éclat d'améthyste donnent 250 mB. Certains sorts ont plusieurs niveaux légendaires, atteints à l'enclume arcanique
+titre: L'encre légendaire
+sous-titre:
+
+
+[is_vagabond]
+# tâche : obtenir irons_spellbooks:wandering_magician_helmet x1
+# tâche : obtenir irons_spellbooks:wandering_magician_chestplate x1
+# tâche : obtenir irons_spellbooks:wandering_magician_leggings x1
+# tâche : obtenir irons_spellbooks:wandering_magician_boots x1
+# après : is_depart
+# note : chaque pièce = la pièce d'armure en cuir correspondante + 1 essence arcanique (sans forme) ; augmente le mana maximal
+titre: La tenue du magicien errant
+sous-titre:
+
+
+[is_baton]
+# tâche : obtenir irons_spellbooks:graybeard_staff x1
+# après : is_depart
+# note : 1 essence arcanique + 1 lingot de fer + 1 pelle en bois ; un bâton lance le sort actif au clic droit
+titre: Le bâton du vieux sage
+sous-titre:
+
+
+[is_lingot]
+# tâche : obtenir irons_spellbooks:arcane_ingot x1
+# après : is_depart
+# note : 8 essences arcaniques autour d'un lingot de fer, de cuivre ou d'or
+titre: Le lingot arcanique
+sous-titre:
+
+
+[is_etoffe]
+# tâche : obtenir irons_spellbooks:magic_cloth x4
+# après : is_depart
+# note : 8 essences arcaniques autour d'une laine : 1 étoffe
+titre: L'étoffe arcanique
+sous-titre:
+
+
+[is_mage]
+# tâche : obtenir irons_spellbooks:wizard_chestplate x1
+# tâche : obtenir irons_spellbooks:wizard_leggings x1
+# tâche : obtenir irons_spellbooks:wizard_boots x1
+# après : is_etoffe
+# note : étoffes arcaniques seules : plastron 8, jambières 7, bottes 4, casque 5 (deux modèles au choix : chapeau ou capuche). Base des armures d'école
+titre: L'armure de sorcier
+sous-titre:
+
+
+[is_cendre]
+# tâche : obtenir irons_spellbooks:cinder_essence x4
+# après : p_palier2
+# note : lâchée par les Chevaliers anciens (citadel_keeper), réveillés en cassant les tas d'armures des champs de bataille anciens et de la Citadelle (Nether, biomes des bastions) ; aussi dans les coffres de ces structures
+titre: L'essence de cendre
+sous-titre:
+
+
+[is_mithril_brut]
+# tâche : obtenir irons_spellbooks:raw_mithril x1
+# après : p_palier2
+# note : Overworld, entre y = -63 et y = -38, jamais au contact de l'air, par veines de 3 ; demande une pioche en netherite
+titre: Le minerai de mithril
+sous-titre:
+
+
+[is_mithril_eclat]
+# tâche : obtenir irons_spellbooks:mithril_scrap x4
+# après : is_mithril_brut
+# note : mithril brut au haut fourneau : 1 éclat
+titre: L'éclat de mithril
+sous-titre:
+
+
+[is_mithril_lingot]
+# tâche : obtenir irons_spellbooks:mithril_ingot x1
+# après : is_mithril_eclat
+# note : 4 éclats de mithril ; sert à l'orbe d'amélioration, au tissage de mithril et aux pièces d'arme
+titre: Le lingot de mithril
+sous-titre:
+
+
+[is_affinite]
+# tâche : obtenir irons_spellbooks:affinity_ring x1
+# après : is_mithril_eclat
+# note : 1 seau + 1 éclat de mithril ; se trouve aussi en butin (tour de montagne, tour du pyromancien). Un anneau accordé donne +1 niveau à un sort précis ; sans sort, il affiche « Unattuned »
+titre: L'anneau d'affinité
+sous-titre:
+
+
+[is_ecoles]
+# tâche : case à cocher
+# après : is_forge
+# note : neuf écoles, chacune avec son focus : feu (bâton de blaze), glace (os gelé), foudre (bouteille de foudre), sacré (perle divine), ender (perle de l'Ender), sang (fiole de sang), évocation (émeraude), nature (pomme de terre empoisonnée), eldritch (éclat d'écho, après un manuscrit). Le focus sert à la forge à parchemins et aux runes
+titre: Les écoles de magie
+sous-titre:
+
+
+[is_rune]
+# tâche : obtenir irons_spellbooks:blank_rune x1
+# après : is_depart
+# note : aucune recette : coffres des structures magiques, des cités antiques, des chambres d'épreuves. Une rune inscrite redevient vierge avec une pierre d'absolution (fer brut + éclat d'améthyste)
+titre: La rune vierge
+sous-titre:
+
+
+[is_f_evoc]
+# tâche : obtenir minecraft:emerald x1
+# après : is_ecoles
+# note : émeraude
+titre: Le focus de l'évocation
+sous-titre:
+
+
+[is_r_evoc]
+# tâche : obtenir irons_spellbooks:evocation_rune x1
+# après : is_f_evoc, is_rune
+# note : 8 focus de l'école autour d'une rune vierge ; l'archévocateur en lâche aussi
+titre: La rune de l'évocation
+sous-titre:
+
+
+[is_f_nature]
+# tâche : obtenir minecraft:poisonous_potato x1
+# après : is_ecoles
+# note : pomme de terre empoisonnée ; le mod ajoute une recette : 1 pomme de terre empoisonnée + 8 pommes de terre donnent 4 empoisonnées
+titre: Le focus de la nature
+sous-titre:
+
+
+[is_r_nature]
+# tâche : obtenir irons_spellbooks:nature_rune x1
+# après : is_f_nature, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune de la nature
+sous-titre:
+
+
+[is_f_ender]
+# tâche : obtenir minecraft:ender_pearl x1
+# après : is_ecoles
+# note : perle de l'Ender
+titre: Le focus de l'Ender
+sous-titre:
+
+
+[is_r_ender]
+# tâche : obtenir irons_spellbooks:ender_rune x1
+# après : is_f_ender, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune de l'Ender
+sous-titre:
+
+
+[is_f_sacre]
+# tâche : obtenir irons_spellbooks:divine_pearl x1
+# après : is_ecoles
+# note : perle divine : 1 lingot d'or + 1 éclat d'améthyste (sans forme)
+titre: Le focus du sacré
+sous-titre:
+
+
+[is_r_sacre]
+# tâche : obtenir irons_spellbooks:holy_rune x1
+# après : is_f_sacre, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune du sacré
+sous-titre:
+
+
+[is_f_glace]
+# tâche : obtenir irons_spellbooks:frozen_bone x1
+# après : is_ecoles
+# note : os gelé : lâché par les vagabonds (strays), coffres de la tanière des araignées de glace et de la tour de montagne
+titre: Le focus de la glace
+sous-titre:
+
+
+[is_r_glace]
+# tâche : obtenir irons_spellbooks:ice_rune x1
+# après : is_f_glace, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune de la glace
+sous-titre:
+
+
+[is_f_sang]
+# tâche : obtenir irons_spellbooks:blood_vial x1
+# après : is_ecoles
+# note : fiole de sang : cuire une créature dans un chaudron vanilla chauffé par un feu de camp (ou dans un chaudron d'alchimiste), puis remplir des fioles vides
+titre: Le focus du sang
+sous-titre:
+
+
+[is_r_sang]
+# tâche : obtenir irons_spellbooks:blood_rune x1
+# après : is_f_sang, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune du sang
+sous-titre:
+
+
+[is_f_foudre]
+# tâche : obtenir irons_spellbooks:lightning_bottle x1
+# après : is_ecoles
+# note : bouteille de foudre : fiole vide utilisée sur un creeper chargé
+titre: Le focus de la foudre
+sous-titre:
+
+
+[is_r_foudre]
+# tâche : obtenir irons_spellbooks:lightning_rune x1
+# après : is_f_foudre, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune de la foudre
+sous-titre:
+
+
+[is_f_feu]
+# tâche : obtenir minecraft:blaze_rod x1
+# après : is_ecoles, p_palier2
+# note : bâton de blaze (Nether)
+titre: Le focus du feu
+sous-titre:
+
+
+[is_r_feu]
+# tâche : obtenir irons_spellbooks:fire_rune x1
+# après : is_f_feu, is_rune
+# note : 8 focus de l'école autour d'une rune vierge
+titre: La rune du feu
+sous-titre:
+
+
+[is_fragment]
+# tâche : obtenir irons_spellbooks:ancient_knowledge_fragment x8
+# après : is_ecoles
+# note : butin : cités antiques, bibliothèques de forteresse, trésors, murs des catacombes, Citadelle, cités de l'End
+titre: Les fragments de savoir ancien
+sous-titre:
+
+
+[is_manuscrit]
+# tâche : obtenir irons_spellbooks:eldritch_manuscript x1
+# après : is_fragment
+# note : 8 fragments de savoir ancien autour d'un éclat d'écho ; se consomme pour apprendre un sort eldritch, qui se fabrique ensuite avec un éclat d'écho comme focus
+titre: Le manuscrit eldritch
+sous-titre:
+
+
+[is_cs_abysse]
+# tâche : obtenir cataclysm_spellbooks:abyssal_rune x1
+# après : is_rune
+# facultative
+# note : Cataclysm Spellbooks : 8 coraux cristallisés (ou fragments, lâchés par les golems de corail de Cataclysm ; 4 fragments = 1 corail) autour d'une rune vierge. Sert aux robes de sorcier abyssal (étoffes arcaniques + 1 rune par pièce) et à l'orbe abyssal
+titre: La rune abyssale
+sous-titre:
+
+
+[is_arm_ecole]
+# tâche : case à cocher
+# après : is_mage, is_rune
+# note : une pièce d'armure de sorcier + 1 rune d'école + 1 essence arcanique, à l'établi (sans forme) ou à la table de forgeron (rune en modèle). Feu : pyromancien ; glace : cryomancien ; foudre : électromancien ; sacré : prêtre ; ender : marcheur de l'ombre ; sang : cultiste ; évocation : archévocateur ; nature : pestiféré
+titre: Une armure d'école
+sous-titre:
+
+
+[is_arm_netherite]
+# tâche : obtenir irons_spellbooks:netherite_mage_helmet x1
+# tâche : obtenir irons_spellbooks:netherite_mage_chestplate x1
+# tâche : obtenir irons_spellbooks:netherite_mage_leggings x1
+# tâche : obtenir irons_spellbooks:netherite_mage_boots x1
+# après : is_mage, p_palier2
+# note : table de forgeron : pièce d'armure de sorcier + modèle d'amélioration en netherite + lingot de netherite
+titre: L'armure de mage de bataille
+sous-titre:
+
+
+[is_baton_glace]
+# tâche : obtenir irons_spellbooks:frosted_helve x1
+# tâche : obtenir irons_spellbooks:ice_staff x1
+# après : is_r_glace, is_lingot
+# facultative
+# note : manche givré = 4 os gelés + 3 lingots arcaniques ; bâton = manche givré + éclat de permafrost (sans forme). L'éclat de permafrost se trouve dans les quartiers du capitaine du brise-glace empalé (océans gelés, pics de glace)
+titre: Le bâton de glace
+sous-titre:
+
+
+[is_baguette]
+# tâche : obtenir irons_spellbooks:energized_core x1
+# tâche : obtenir irons_spellbooks:lightning_rod x1
+# après : is_r_foudre
+# facultative
+# note : cœur énergisé = 8 bouteilles de foudre autour d'un bloc de cuivre ; s'utilise sur un paratonnerre posé pour obtenir la baguette (Rod o' Lightning)
+titre: La baguette de foudre
+sous-titre:
+
+
+[is_boussole]
+# tâche : obtenir irons_spellbooks:wayward_compass x1
+# après : is_depart
+# facultative
+# note : 4 essences arcaniques + 4 lingots de fer + 1 lanterne des âmes ; pointe vers les catacombes les plus proches
+titre: La boussole errante
+sous-titre:
+
+
+[is_catacombes]
+# tâche : case à cocher
+# après : is_depart
+# note : structure souterraine de l'Overworld (sous y = 20), dans la plupart des biomes tempérés, de forêt, de taïga, de jungle, de plaine, de savane, de désert et de marais
+titre: Les catacombes
+sous-titre:
+
+
+[is_roi]
+# tâche : vaincre irons_spellbooks:dead_king x1
+# après : is_catacombes
+# note : boss des catacombes ; lâche à chaque joueur une clé d'os qui ouvre les coffres-forts des catacombes. Son œil du portail de l'End (endrem:evil_eye) ne tombe qu'à la première victoire du serveur (paliers.js)
+titre: Le Roi mort
+sous-titre:
+
+
+[is_butin_roi]
+# tâche : obtenir irons_spellbooks:blood_staff x1
+# après : is_roi
+# facultative
+# note : butin du Roi mort, comme le Necronomicon (grimoire unique aux sorts verrouillés) ; aucune recette
+titre: Le sceptre du Roi mort
+sous-titre:
+
+
+[is_tyros]
+# tâche : vaincre irons_spellbooks:fire_boss x1
+# après : is_cendre
+# note : boss de la Citadelle (Nether, biomes des bastions) ; lâche essence de cendre, éclat d'âme divin, faux décrépite, chevalière du traître, et à chaque joueur une clé décrépite qui ouvre les coffres-forts de la Citadelle
+titre: L'Écho de Tyros
+sous-titre:
+
+
+[is_pyrium]
+# tâche : obtenir irons_spellbooks:pyrium_ingot x2
+# après : is_tyros
+# note : butin des coffres-forts de la Citadelle seulement (avec éclats de mithril, débris antiques, netherite)
+titre: Le lingot de pyrium
+sous-titre:
+
+
+[is_baton_pyrium]
+# tâche : obtenir irons_spellbooks:pyrium_staff x1
+# après : is_pyrium, is_etoffe
+# note : 2 lingots de pyrium + 1 lingot de netherite + 1 étoffe arcanique
+titre: Le bâton de pyrium
+sous-titre:
+

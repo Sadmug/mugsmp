@@ -1,0 +1,931 @@
+{
+ "nom": "psi",
+ "repere": "Psi",
+ "icone": "psi:cad_assembler",
+ "groupe": "magie",
+ "ordre": 40,
+ "quetes": [
+  {
+   "cle": "ps_assembleur",
+   "repere": "L'assembleur de CAD",
+   "icone": "psi:cad_assembler",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "psi:cad_assembler",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "5 lingots de fer + 1 piston ; assemble un CAD à partir de ses composants et charge les balles de sort dans un CAD, un outil ou une armure",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "ps_chassis_fer",
+   "repere": "Le châssis en fer",
+   "icone": "psi:cad_assembly_iron",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "ps_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_assembly_iron",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 lingots de fer en L couché ; le châssis est le seul composant obligatoire d'un CAD"
+  },
+  {
+   "cle": "ps_cad",
+   "repere": "Le premier CAD",
+   "icone": "psi:cad",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "ps_chassis_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "poser le châssis dans l'assembleur de CAD : le CAD sort à droite. Un CAD fait d'un seul châssis ne sait que fabriquer la poudre psi ; remis dans une grille de fabrication, il redevient un châssis"
+  },
+  {
+   "cle": "ps_poudre",
+   "repere": "La poudre psi",
+   "icone": "psi:psidust",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "ps_cad"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:psidust",
+     8
+    ]
+   ],
+   "xp": 60,
+   "note": "jeter de la poudre de redstone au sol, se tenir à côté et lancer avec un CAD sans sort sélectionné (clic droit) : chaque redstone devient une poudre psi",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ps_guide",
+   "repere": "L'Encyclopaedia Psionica",
+   "icone": "patchouli:guide_book",
+   "x": 6.5,
+   "y": -2,
+   "apres": [
+    "ps_cad"
+   ],
+   "taches": [
+    [
+     "item",
+     "patchouli:guide_book",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "jeter un livre au sol et lancer avec le CAD, comme pour la poudre : il devient le guide du mod (en anglais, avec des tutoriels de programmation). N'importe quel guide Patchouli valide la tâche",
+   "facultative": true
+  },
+  {
+   "cle": "ps_coeur",
+   "repere": "Le cœur basique",
+   "icone": "psi:cad_core_basic",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "ps_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_core_basic",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 lingots de fer autour d'une poudre psi ; le cœur fixe la complexité des sorts et le nombre de « tricks » par sort (un seul pour le cœur basique)"
+  },
+  {
+   "cle": "ps_socket",
+   "repere": "Le socket basique",
+   "icone": "psi:cad_socket_basic",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "ps_coeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_socket_basic",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 poudre psi + 2 lingots de fer ; 4 balles, sorts jusqu'à 5x5. Un CAD capable de lancer des sorts demande châssis + cœur + socket, assemblés dans l'assembleur"
+  },
+  {
+   "cle": "ps_programmeur",
+   "repere": "Le programmeur de sorts",
+   "icone": "psi:programmer",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "ps_socket"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:programmer",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 poudre psi + 5 lingots de fer ; grille 9x9 où l'on écrit les sorts pièce par pièce (clic droit sur une case pour choisir une pièce)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ps_balle",
+   "repere": "La balle de sort",
+   "icone": "psi:spell_bullet",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "ps_programmeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:spell_bullet",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 poudre psi + 1 lingot de fer côte à côte. Clic droit avec la balle sur le programmeur pour y copier le sort, puis la charger dans le CAD à l'assembleur"
+  },
+  {
+   "cle": "ps_psimetal",
+   "repere": "Le psimétal",
+   "icone": "psi:psimetal",
+   "x": 17,
+   "y": 0,
+   "apres": [
+    "ps_balle"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:psimetal",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "jeter des lingots d'or au sol et lancer à côté un sort contenant « Trick: Infusion » (un CAD en fer suffit) : chaque lingot devient un psimétal",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ps_chassis_psimetal",
+   "repere": "Le châssis en psimétal",
+   "icone": "psi:cad_assembly_psimetal",
+   "x": 19,
+   "y": 0,
+   "apres": [
+    "ps_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_assembly_psimetal",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 psimétaux en L couché, ou un châssis en or jeté au sol et infusé par « Trick: Infusion ». Exigé pour « Trick: Greater Infusion » et « Trick: Ebony & Ivory »"
+  },
+  {
+   "cle": "ps_psigemme",
+   "repere": "La gemme psi",
+   "icone": "psi:psigem",
+   "x": 21.5,
+   "y": 0,
+   "apres": [
+    "ps_chassis_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:psigem",
+     2
+    ]
+   ],
+   "xp": 120,
+   "note": "jeter des diamants au sol et lancer à côté un sort contenant « Trick: Greater Infusion » avec un CAD à châssis en psimétal ou mieux",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ps_chassis_or",
+   "repere": "Le châssis en or",
+   "icone": "psi:cad_assembly_gold",
+   "x": 2.5,
+   "y": 2,
+   "apres": [
+    "ps_cad"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_assembly_gold",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 lingots d'or en L couché ; plus de puissance et de rendement que le fer",
+   "facultative": true
+  },
+  {
+   "cle": "ps_batterie",
+   "repere": "La batterie basique",
+   "icone": "psi:cad_battery_basic",
+   "x": 8.5,
+   "y": -2,
+   "apres": [
+    "ps_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_battery_basic",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 poudre psi entre 1 lingot de fer et 1 lingot d'or ; composant facultatif, petite réserve d'énergie psi utilisée avant que le CAD ne puise dans la vie du lanceur"
+  },
+  {
+   "cle": "ps_colorant",
+   "repere": "Le colorant de CAD",
+   "icone": "psi:cad_colorizer_psi",
+   "x": 10.5,
+   "y": -2,
+   "apres": [
+    "ps_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_colorizer_psi",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 lingot de fer, 2 verres, 1 poudre psi au-dessus et un colorant au centre (les seize teintures ; ici une seconde poudre psi). Composant facultatif, purement esthétique : couleur des sorts",
+   "facultative": true
+  },
+  {
+   "cle": "ps_arcenciel",
+   "repere": "Le colorant arc-en-ciel",
+   "icone": "psi:cad_colorizer_rainbow",
+   "x": 12.5,
+   "y": -2,
+   "apres": [
+    "ps_colorant"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_colorizer_rainbow",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "même recette avec des cristaux de prismarine au centre",
+   "facultative": true
+  },
+  {
+   "cle": "ps_b_projectile",
+   "repere": "La balle projectile",
+   "icone": "psi:spell_bullet_projectile",
+   "x": 10.5,
+   "y": 2,
+   "apres": [
+    "ps_balle"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:spell_bullet_projectile",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "flèche + poudre psi + lingot de fer, ou balle simple + flèche ; le sort s'exécute là où le projectile arrive"
+  },
+  {
+   "cle": "ps_b_boucle",
+   "repere": "La balle en boucle",
+   "icone": "psi:spell_bullet_loop",
+   "x": 12.5,
+   "y": 2,
+   "apres": [
+    "ps_balle"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:spell_bullet_loop",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ficelle + poudre psi + lingot de fer, ou balle simple + ficelle ; relance le sort quatre fois par seconde tant que le CAD reste en main"
+  },
+  {
+   "cle": "ps_b_cercle",
+   "repere": "La balle en cercle",
+   "icone": "psi:spell_bullet_circle",
+   "x": 14.5,
+   "y": 2,
+   "apres": [
+    "ps_balle"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:spell_bullet_circle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "boule de slime ou boule de neige + poudre psi + lingot de fer, ou balle simple + boule"
+  },
+  {
+   "cle": "ps_b_retard",
+   "repere": "Les balles à déclenchement",
+   "icone": "psi:spell_bullet_charge",
+   "x": 12.5,
+   "y": 4,
+   "apres": [
+    "ps_balle"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:spell_bullet_grenade",
+     1
+    ],
+    [
+     "item",
+     "psi:spell_bullet_charge",
+     1
+    ],
+    [
+     "item",
+     "psi:spell_bullet_mine",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "poudre psi + lingot de fer + poudre à canon (grenade), poudre de redstone (charge) ou bouton (mine) ; ou balle simple + l'ingrédient"
+  },
+  {
+   "cle": "ps_detonateur",
+   "repere": "Le détonateur",
+   "icone": "psi:detonator",
+   "x": 12.5,
+   "y": 6,
+   "apres": [
+    "ps_b_retard"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:detonator",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 bouton + 2 lingots de fer + 1 poudre psi ; déclenche toutes vos charges de sort dans un rayon de 32 blocs"
+  },
+  {
+   "cle": "ps_batterie2",
+   "repere": "La batterie étendue",
+   "icone": "psi:cad_battery_extended",
+   "x": 17,
+   "y": -2,
+   "apres": [
+    "ps_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_battery_extended",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 psimétal entre 1 lingot de fer et 1 lingot d'or"
+  },
+  {
+   "cle": "ps_coeur2",
+   "repere": "Le cœur surcadencé",
+   "icone": "psi:cad_core_overclocked",
+   "x": 19,
+   "y": -2,
+   "apres": [
+    "ps_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_core_overclocked",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 psimétaux autour d'une poudre de redstone ; deux fois la complexité du cœur basique, trois tricks par sort"
+  },
+  {
+   "cle": "ps_socket2",
+   "repere": "Le socket de signalisation",
+   "icone": "psi:cad_socket_signaling",
+   "x": 21,
+   "y": -2,
+   "apres": [
+    "ps_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_socket_signaling",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 poudre de redstone + 2 psimétaux ; 6 balles, sorts jusqu'à 7x7"
+  },
+  {
+   "cle": "ps_coeur2b",
+   "repere": "Le cœur conducteur",
+   "icone": "psi:cad_core_conductive",
+   "x": 19,
+   "y": -4,
+   "apres": [
+    "ps_psimetal",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_core_conductive",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 psimétaux autour d'une poudre de glowstone ; moins de complexité que le surcadencé, quatre tricks par sort"
+  },
+  {
+   "cle": "ps_socket2b",
+   "repere": "Le grand socket",
+   "icone": "psi:cad_socket_large",
+   "x": 21,
+   "y": -4,
+   "apres": [
+    "ps_psimetal",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_socket_large",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 poudre de glowstone + 2 psimétaux ; 8 balles, sorts jusqu'à 6x6"
+  },
+  {
+   "cle": "ps_batterie3",
+   "repere": "La batterie ultradense",
+   "icone": "psi:cad_battery_ultradense",
+   "x": 23.5,
+   "y": -2,
+   "apres": [
+    "ps_psigemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_battery_ultradense",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 gemme psi entre 1 lingot de fer et 1 lingot d'or"
+  },
+  {
+   "cle": "ps_coeur3",
+   "repere": "Le cœur hypercadencé",
+   "icone": "psi:cad_core_hyperclocked",
+   "x": 25.5,
+   "y": -2,
+   "apres": [
+    "ps_psigemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_core_hyperclocked",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 poudre de redstone + 2 gemmes psi + 2 psimétaux"
+  },
+  {
+   "cle": "ps_socket3",
+   "repere": "Le socket transmissif",
+   "icone": "psi:cad_socket_transmissive",
+   "x": 27.5,
+   "y": -2,
+   "apres": [
+    "ps_psigemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_socket_transmissive",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 poudre de redstone + 1 gemme psi + 2 psimétaux ; 10 balles, tout sort qui tient dans le programmeur"
+  },
+  {
+   "cle": "ps_coeur3b",
+   "repere": "Le cœur radiatif",
+   "icone": "psi:cad_core_radiative",
+   "x": 25.5,
+   "y": -4,
+   "apres": [
+    "ps_psigemme",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_core_radiative",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 poudre de glowstone + 2 gemmes psi + 2 psimétaux ; sept tricks par sort"
+  },
+  {
+   "cle": "ps_socket3b",
+   "repere": "L'énorme socket",
+   "icone": "psi:cad_socket_huge",
+   "x": 27.5,
+   "y": -4,
+   "apres": [
+    "ps_psigemme",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_socket_huge",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 poudre de glowstone + 1 gemme psi + 2 psimétaux ; 12 balles, sorts jusqu'à 8x8"
+  },
+  {
+   "cle": "ps_lecteur",
+   "repere": "Le lecteur de sorts",
+   "icone": "psi:spell_drive",
+   "x": 17,
+   "y": 2.5,
+   "apres": [
+    "ps_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:spell_drive",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 psimétaux + 1 poudre de redstone ; garde un sort en mémoire (accroupi, clic droit sur le programmeur pour copier dans un sens ou dans l'autre)",
+   "facultative": true
+  },
+  {
+   "cle": "ps_outils",
+   "repere": "Les outils en psimétal",
+   "icone": "psi:psimetal_pickaxe",
+   "x": 19.5,
+   "y": 2.5,
+   "apres": [
+    "ps_psigemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:psimetal_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "psi:psimetal_shovel",
+     1
+    ],
+    [
+     "item",
+     "psi:psimetal_axe",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 gemme psi + psimétaux à la place du matériau + lingots de fer à la place des bâtons ; qualité proche du diamant. Chaque outil reçoit jusqu'à 3 balles à l'assembleur et lance son sort à chaque bloc cassé ; ils se réparent avec l'énergie psi"
+  },
+  {
+   "cle": "ps_epee",
+   "repere": "L'épée en psimétal",
+   "icone": "psi:psimetal_sword",
+   "x": 21.5,
+   "y": 2.5,
+   "apres": [
+    "ps_psigemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:psimetal_sword",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 gemme psi + 1 psimétal + 1 lingot de fer ; lance son sort à chaque coup porté à une créature"
+  },
+  {
+   "cle": "ps_controleur",
+   "repere": "Le contrôleur d'exosuit",
+   "icone": "psi:exosuit_controller",
+   "x": 19.5,
+   "y": 4.5,
+   "apres": [
+    "ps_psimetal"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:exosuit_controller",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 verre + 1 psimétal + 1 poudre de redstone ; choisit le sort actif de chaque pièce de l'exosuit"
+  },
+  {
+   "cle": "ps_exosuit",
+   "repere": "L'exosuit en psimétal",
+   "icone": "psi:psimetal_exosuit_chestplate",
+   "x": 21.5,
+   "y": 4.5,
+   "apres": [
+    "ps_psigemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:psimetal_exosuit_helmet",
+     1
+    ],
+    [
+     "item",
+     "psi:psimetal_exosuit_chestplate",
+     1
+    ],
+    [
+     "item",
+     "psi:psimetal_exosuit_leggings",
+     1
+    ],
+    [
+     "item",
+     "psi:psimetal_exosuit_boots",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "2 gemmes psi par pièce + psimétaux (casque 3, plastron 6, jambières 5, bottes 2). Un peu mieux que le fer ; 3 balles par pièce. Casque : sort déclenché par son capteur ; plastron : à chaque dégât reçu ; jambières : en continu ; bottes : au saut"
+  },
+  {
+   "cle": "ps_capteurs",
+   "repere": "Les capteurs d'exosuit",
+   "icone": "psi:exosuit_sensor_stress",
+   "x": 21.5,
+   "y": 6.5,
+   "apres": [
+    "ps_exosuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:exosuit_sensor_stress",
+     1
+    ],
+    [
+     "item",
+     "psi:exosuit_sensor_water",
+     1
+    ],
+    [
+     "item",
+     "psi:exosuit_sensor_trigger",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 psimétaux + 2 lingots de fer + un réactif : tranche de pastèque scintillante (stress : 3 cœurs ou moins), cristaux de prismarine (eau), poudre à canon (détonation). Un capteur se fixe au casque dans une grille de fabrication, un seul à la fois"
+  },
+  {
+   "cle": "ps_capteurs2",
+   "repere": "Les capteurs de lumière et de chaleur",
+   "icone": "psi:exosuit_sensor_light",
+   "x": 23.5,
+   "y": 6.5,
+   "apres": [
+    "ps_exosuit",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:exosuit_sensor_light",
+     1
+    ],
+    [
+     "item",
+     "psi:exosuit_sensor_heat",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "même recette avec une poudre de glowstone (lumière : entrée dans une zone sombre) ou une boule de feu (chaleur : le porteur prend feu)"
+  },
+  {
+   "cle": "ps_subst_ebene",
+   "repere": "La substance d'ébène",
+   "icone": "psi:ebony_substance",
+   "x": 26.5,
+   "y": 0,
+   "apres": [
+    "ps_psigemme",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:ebony_substance",
+     8
+    ]
+   ],
+   "xp": 100,
+   "note": "dans l'End seulement : jeter du charbon au sol et lancer à côté un sort contenant « Trick: Ebony & Ivory » avec un CAD à châssis en psimétal"
+  },
+  {
+   "cle": "ps_ebene",
+   "repere": "Le psimétal d'ébène",
+   "icone": "psi:ebony_psimetal",
+   "x": 28.5,
+   "y": 0,
+   "apres": [
+    "ps_subst_ebene"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:ebony_psimetal",
+     4
+    ]
+   ],
+   "xp": 120,
+   "note": "recette verrouillée jusqu'au palier 3 (paliers.js) : 8 substances d'ébène autour d'un psimétal"
+  },
+  {
+   "cle": "ps_chassis_ebene",
+   "repere": "Le châssis en ébène",
+   "icone": "psi:cad_assembly_ebony_psimetal",
+   "x": 30.5,
+   "y": 0,
+   "apres": [
+    "ps_ebene"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_assembly_ebony_psimetal",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "recette verrouillée jusqu'au palier 3 (paliers.js) : 4 psimétaux d'ébène en L couché ; châssis de plus haut rang, plus de puissance que l'ivoire",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ps_subst_ivoire",
+   "repere": "La substance d'ivoire",
+   "icone": "psi:ivory_substance",
+   "x": 26.5,
+   "y": 2.5,
+   "apres": [
+    "ps_psigemme",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:ivory_substance",
+     8
+    ]
+   ],
+   "xp": 100,
+   "note": "dans l'End seulement : jeter du quartz du Nether au sol et lancer à côté un sort contenant « Trick: Ebony & Ivory » avec un CAD à châssis en psimétal"
+  },
+  {
+   "cle": "ps_ivoire",
+   "repere": "Le psimétal d'ivoire",
+   "icone": "psi:ivory_psimetal",
+   "x": 28.5,
+   "y": 2.5,
+   "apres": [
+    "ps_subst_ivoire"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:ivory_psimetal",
+     4
+    ]
+   ],
+   "xp": 120,
+   "note": "recette verrouillée jusqu'au palier 3 (paliers.js) : 8 substances d'ivoire autour d'un psimétal"
+  },
+  {
+   "cle": "ps_chassis_ivoire",
+   "repere": "Le châssis en ivoire",
+   "icone": "psi:cad_assembly_ivory_psimetal",
+   "x": 30.5,
+   "y": 2.5,
+   "apres": [
+    "ps_ivoire"
+   ],
+   "taches": [
+    [
+     "item",
+     "psi:cad_assembly_ivory_psimetal",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "recette verrouillée jusqu'au palier 3 (paliers.js) : 4 psimétaux d'ivoire en L couché ; châssis de plus haut rang, meilleur rendement que l'ébène",
+   "forme": "hexagon",
+   "taille": 1.5
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 17,
+   "y": -4
+  },
+  {
+   "quete": "p_palier3",
+   "x": 24,
+   "y": 0
+  }
+ ]
+}

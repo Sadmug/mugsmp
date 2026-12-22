@@ -1,0 +1,2239 @@
+{
+	id: "7EECB75694CB162A"
+	filename: "equipement"
+	group: "3573318901C42FF5"
+	order_index: 1
+	icon: {
+		id: "minecraft:iron_chestplate"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "354772B4A04B58B3"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:stone_pickaxe"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "258090808384A161"
+					type: "item"
+					item: {
+						id: "minecraft:stone_pickaxe"
+						count: 1
+					}
+				}
+				{
+					id: "30A3649D8F80F599"
+					type: "item"
+					item: {
+						id: "minecraft:stone_axe"
+						count: 1
+					}
+				}
+				{
+					id: "6750470F52571B4A"
+					type: "item"
+					item: {
+						id: "minecraft:stone_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "393D5698F0DFCCEA"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "43F555E34E22D133"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_ingot"
+				count: 1
+			}
+			dependencies: [
+				"354772B4A04B58B3"
+			]
+			tasks: [
+				{
+					id: "3A0108D81153F47B"
+					type: "item"
+					item: {
+						id: "minecraft:iron_ingot"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "617B36823FC092AF"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "1315F10BCE37B3C5"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:iron_pickaxe"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"43F555E34E22D133"
+			]
+			tasks: [
+				{
+					id: "265A86D93A69D714"
+					type: "item"
+					item: {
+						id: "minecraft:iron_pickaxe"
+						count: 1
+					}
+				}
+				{
+					id: "548F6DDEE785809A"
+					type: "item"
+					item: {
+						id: "minecraft:iron_axe"
+						count: 1
+					}
+				}
+				{
+					id: "1A1A4E334969D0F9"
+					type: "item"
+					item: {
+						id: "minecraft:iron_shovel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "66F47423BECB1634"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "64D28BB970115195"
+			x: 4.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			dependencies: [
+				"43F555E34E22D133"
+			]
+			tasks: [
+				{
+					id: "4E9A6C4D4458B0A8"
+					type: "item"
+					item: {
+						id: "minecraft:iron_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51D9F2F63A060C9C"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "3E5DEF37AF4E8B04"
+			x: 6.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:shield"
+				count: 1
+			}
+			dependencies: [
+				"64D28BB970115195"
+			]
+			tasks: [
+				{
+					id: "6404295B8E8F5E08"
+					type: "item"
+					item: {
+						id: "minecraft:shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0FEE2A8F79E6FE75"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "14F7801813F998E3"
+			x: 0.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:bow"
+				count: 1
+			}
+			dependencies: [
+				"354772B4A04B58B3"
+			]
+			tasks: [
+				{
+					id: "353409E0434576AF"
+					type: "item"
+					item: {
+						id: "minecraft:bow"
+						count: 1
+					}
+				}
+				{
+					id: "3FDE49823C6275C9"
+					type: "item"
+					item: {
+						id: "minecraft:arrow"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "2416EC7C064B23DD"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "217CF99F6EE36DF3"
+			x: -2.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:crossbow"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"14F7801813F998E3"
+			]
+			tasks: [
+				{
+					id: "4ECB62CCA662BDE9"
+					type: "item"
+					item: {
+						id: "minecraft:crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B55FEA432ACFCF4"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "2BBDE8C3E8E919D4"
+			x: 4.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:iron_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"43F555E34E22D133"
+			]
+			tasks: [
+				{
+					id: "5644E44E63509B01"
+					type: "item"
+					item: {
+						id: "minecraft:iron_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "3DA4F42D23B45F1E"
+					type: "item"
+					item: {
+						id: "minecraft:iron_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D3A551DA46B570A"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7F54BF182FDD7DCB"
+			x: 6.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:iron_leggings"
+				count: 1
+			}
+			dependencies: [
+				"2BBDE8C3E8E919D4"
+			]
+			tasks: [
+				{
+					id: "6AD010B556841B88"
+					type: "item"
+					item: {
+						id: "minecraft:iron_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "24263E5DD55300BA"
+					type: "item"
+					item: {
+						id: "minecraft:iron_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18A8F0E6B636D738"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "2CA95F48CCA24B66"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"1315F10BCE37B3C5"
+			]
+			tasks: [
+				{
+					id: "6CC9F7F4C3DE0BE0"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "5DDFED65BA203DA1"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "7B53676713DB8D5F"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:diamond_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"2CA95F48CCA24B66"
+			]
+			tasks: [
+				{
+					id: "1F42FBCECB0BCB14"
+					type: "item"
+					item: {
+						id: "minecraft:diamond_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7F9A83BD64666B96"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "28D08BAD690DC731"
+			x: 8.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:diamond_sword"
+				count: 1
+			}
+			dependencies: [
+				"2CA95F48CCA24B66"
+				"64D28BB970115195"
+			]
+			tasks: [
+				{
+					id: "7D49DB708852F871"
+					type: "item"
+					item: {
+						id: "minecraft:diamond_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "285C0EC471C3CBFE"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "3FA974AAA6E51126"
+			x: 8.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:diamond_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"2CA95F48CCA24B66"
+				"7F54BF182FDD7DCB"
+			]
+			tasks: [
+				{
+					id: "60FFB52EB8CE7CF9"
+					type: "item"
+					item: {
+						id: "minecraft:diamond_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "6F05B819104EA8F9"
+					type: "item"
+					item: {
+						id: "minecraft:diamond_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "63469C442B4C5C08"
+					type: "item"
+					item: {
+						id: "minecraft:diamond_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "356958F4CEFC2C80"
+					type: "item"
+					item: {
+						id: "minecraft:diamond_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5C7D612646F49CCD"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "7421DF330536AFC6"
+			x: 10.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:obsidian"
+				count: 1
+			}
+			dependencies: [
+				"7B53676713DB8D5F"
+			]
+			tasks: [
+				{
+					id: "2C9A1EDE91739BC5"
+					type: "item"
+					item: {
+						id: "minecraft:obsidian"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "7C0E3451BEF0C8AB"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "2D104A595851A297"
+			x: 12.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:enchanting_table"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"7421DF330536AFC6"
+			]
+			tasks: [
+				{
+					id: "5D5BABA4C885DBF6"
+					type: "item"
+					item: {
+						id: "minecraft:enchanting_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "00B17411D379ABF2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "7322A9A58416840D"
+			x: 14.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:lapis_lazuli"
+				count: 1
+			}
+			dependencies: [
+				"2D104A595851A297"
+			]
+			tasks: [
+				{
+					id: "15E0F2D9877F92A0"
+					type: "item"
+					item: {
+						id: "minecraft:lapis_lazuli"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "3A5DCC749B11D9EA"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "73E3667742ACE121"
+			x: 10.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:anvil"
+				count: 1
+			}
+			dependencies: [
+				"7B53676713DB8D5F"
+			]
+			tasks: [
+				{
+					id: "09FA2E8DF392C620"
+					type: "item"
+					item: {
+						id: "minecraft:anvil"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7EDED9E104360E22"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "475B6FD8D2C959CD"
+			x: 12.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:smithing_table"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"73E3667742ACE121"
+			]
+			tasks: [
+				{
+					id: "54C0FAA7400C2435"
+					type: "item"
+					item: {
+						id: "minecraft:smithing_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14BEF9492081C7F5"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "0BAE0FC27C0FBFFC"
+			x: 14.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:grindstone"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"475B6FD8D2C959CD"
+			]
+			tasks: [
+				{
+					id: "62362F35319B7454"
+					type: "item"
+					item: {
+						id: "minecraft:grindstone"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6D73C43894142871"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "1F62A10E8635C230"
+			x: 4.0d
+			y: -4.0d
+			icon: {
+				id: "minecraft:iron_sword"
+				count: 1
+			}
+			dependencies: [
+				"64D28BB970115195"
+			]
+			tasks: [
+				{
+					id: "72A4E2D579513F9B"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "7C8E40983A9D7FED"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "054FF7337B18328D"
+			x: 6.0d
+			y: -4.0d
+			icon: {
+				id: "simplyswords:iron_claymore"
+				count: 1
+			}
+			dependencies: [
+				"1F62A10E8635C230"
+			]
+			tasks: [
+				{
+					id: "1D7F965DAD88925D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "53BD2215AEEBF080"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "3EDDB4840A4E82BD"
+			x: 8.0d
+			y: -4.0d
+			icon: {
+				id: "simplyswords:iron_sai"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"054FF7337B18328D"
+			]
+			tasks: [
+				{
+					id: "2D1DA5CB059F5075"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "15A1A711B043EB44"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "30FD90DC1729F447"
+			x: 2.0d
+			y: -4.0d
+			icon: {
+				id: "minecraft:diamond_sword"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1F62A10E8635C230"
+			]
+			tasks: [
+				{
+					id: "4D5E75248CC0325F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "432A252B3BED47A5"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "7D2B7695FE3BF272"
+			x: 2.0d
+			y: -8.0d
+			icon: {
+				id: "simplyswords:iron_longsword"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"1F62A10E8635C230"
+			]
+			tasks: [
+				{
+					id: "296841E728F23460"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_longsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C9B2D29AB61BFFB"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "17456A809DEC8222"
+			x: 4.0d
+			y: -6.0d
+			icon: {
+				id: "simplyswords:iron_rapier"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"7D2B7695FE3BF272"
+			]
+			tasks: [
+				{
+					id: "02072542E3B3FC81"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_rapier"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "68A401F69A3B19EC"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "540A848E6C00543D"
+			x: 6.0d
+			y: -6.0d
+			icon: {
+				id: "simplyswords:iron_cutlass"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"17456A809DEC8222"
+			]
+			tasks: [
+				{
+					id: "06624E5C708E6024"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_cutlass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "46C8D9EAB42B8763"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "5928E28CC5A44F1F"
+			x: 8.0d
+			y: -6.0d
+			icon: {
+				id: "simplyswords:iron_katana"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"17456A809DEC8222"
+			]
+			tasks: [
+				{
+					id: "457E23F1E177A100"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_katana"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D07158357E3AECE"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "062059532AAA669E"
+			x: 10.0d
+			y: -6.0d
+			icon: {
+				id: "simplyswords:iron_sai"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"17456A809DEC8222"
+			]
+			tasks: [
+				{
+					id: "5AFEDE9E5FE2F42C"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_sai"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51A25E4C4D989591"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "0ED269A793941D24"
+			x: 4.0d
+			y: -8.0d
+			icon: {
+				id: "simplyswords:iron_claymore"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"7D2B7695FE3BF272"
+			]
+			tasks: [
+				{
+					id: "2054A88A7222276E"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_claymore"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "00473C88DD0C80E7"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "3D4C62EB31F5572E"
+			x: 6.0d
+			y: -8.0d
+			icon: {
+				id: "simplyswords:iron_greataxe"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0ED269A793941D24"
+			]
+			tasks: [
+				{
+					id: "746AF1F26F229390"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_greataxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4D1A68AAED2F53C4"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "12EE52532CE07980"
+			x: 8.0d
+			y: -8.0d
+			icon: {
+				id: "simplyswords:iron_greathammer"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0ED269A793941D24"
+			]
+			tasks: [
+				{
+					id: "6CD62DEF462A0A27"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_greathammer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0635873F2080E8A4"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "609FD859225D52C6"
+			x: 10.0d
+			y: -8.0d
+			icon: {
+				id: "simplyswords:iron_twinblade"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0ED269A793941D24"
+			]
+			tasks: [
+				{
+					id: "4E6B57DA58B46D85"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_twinblade"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39B597305CAE4764"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "6693E965D3AB853D"
+			x: 12.0d
+			y: -8.0d
+			icon: {
+				id: "simplyswords:iron_warglaive"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0ED269A793941D24"
+			]
+			dep_line_visibility: {
+				0ED269A793941D24: false
+			}
+			tasks: [
+				{
+					id: "6BD4582B658BBEAC"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_warglaive"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10B48B7043998F31"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "65F4A81D2CC72290"
+			x: 4.0d
+			y: -10.0d
+			icon: {
+				id: "simplyswords:iron_spear"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"7D2B7695FE3BF272"
+			]
+			tasks: [
+				{
+					id: "5125D40C3DB61CFF"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_spear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18D993E1D65CBFE0"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "27E5CD53B8BFB182"
+			x: 6.0d
+			y: -10.0d
+			icon: {
+				id: "simplyswords:iron_glaive"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"65F4A81D2CC72290"
+			]
+			tasks: [
+				{
+					id: "64C53BFB11C19715"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_glaive"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6FE78E5FB7523843"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "572D856FA1877222"
+			x: 8.0d
+			y: -10.0d
+			icon: {
+				id: "simplyswords:iron_halberd"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"65F4A81D2CC72290"
+			]
+			tasks: [
+				{
+					id: "1335191652B3C13C"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_halberd"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2BF695308EB3DEA8"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "03EF9297897D5DC4"
+			x: 10.0d
+			y: -10.0d
+			icon: {
+				id: "simplyswords:iron_scythe"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"65F4A81D2CC72290"
+			]
+			tasks: [
+				{
+					id: "2D3FE7803317E728"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_scythe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C6AE20AD707EE3C"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "1E029FC5B2630F48"
+			x: 12.0d
+			y: -10.0d
+			icon: {
+				id: "simplyswords:iron_chakram"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"65F4A81D2CC72290"
+			]
+			dep_line_visibility: {
+				65F4A81D2CC72290: false
+			}
+			tasks: [
+				{
+					id: "1466F7A57CC4A379"
+					type: "item"
+					item: {
+						id: "simplyswords:iron_chakram"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "60E8FAC14732C487"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "5816F2F1F0F818F1"
+			x: 14.0d
+			y: -6.0d
+			icon: {
+				id: "simplyswords:diamond_longsword"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"7D2B7695FE3BF272"
+				"2CA95F48CCA24B66"
+			]
+			dep_line_visibility: {
+				7D2B7695FE3BF272: false
+				2CA95F48CCA24B66: false
+			}
+			tasks: [
+				{
+					id: "3D5E15D3CCE5CEA6"
+					type: "item"
+					item: {
+						id: "simplyswords:diamond_longsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "01AC61EB5BCEBFE8"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "60CD2BB2D8C8D8ED"
+			x: 6.0d
+			y: 4.0d
+			icon: {
+				id: "immersive_armors:warrior_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"7F54BF182FDD7DCB"
+			]
+			tasks: [
+				{
+					id: "31A76EC526792F03"
+					type: "item"
+					item: {
+						id: "immersive_armors:warrior_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5D61B98D6EFDBE79"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "4C29746786461DA6"
+			x: 2.0d
+			y: 4.0d
+			icon: {
+				id: "immersive_armors:wooden_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+			]
+			tasks: [
+				{
+					id: "112C51C1AA4C012F"
+					type: "item"
+					item: {
+						id: "immersive_armors:wooden_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "525FCD5D08EE8C07"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "697841EB602FC60F"
+			x: 4.0d
+			y: 4.0d
+			icon: {
+				id: "immersive_armors:bone_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+			]
+			tasks: [
+				{
+					id: "43D011C6A21B7732"
+					type: "item"
+					item: {
+						id: "immersive_armors:bone_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18DD916143ABE64E"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "4376603B104CFB11"
+			x: 8.0d
+			y: 4.0d
+			icon: {
+				id: "immersive_armors:heavy_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+			]
+			tasks: [
+				{
+					id: "1FAE07050596F4B5"
+					type: "item"
+					item: {
+						id: "immersive_armors:heavy_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6FE50AF5621A5FA3"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "2FD0A7E1325F886A"
+			x: 4.0d
+			y: 6.0d
+			icon: {
+				id: "immersive_armors:slime_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+			]
+			tasks: [
+				{
+					id: "7F4B91CE2BBB7A29"
+					type: "item"
+					item: {
+						id: "immersive_armors:slime_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1361363F7DAFB7DF"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "01EE31D00F75924E"
+			x: 6.0d
+			y: 6.0d
+			icon: {
+				id: "immersive_armors:steampunk_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+			]
+			tasks: [
+				{
+					id: "05AF8333FA4FCB29"
+					type: "item"
+					item: {
+						id: "immersive_armors:steampunk_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38641C1709B49B0B"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "14A8DF84CDA9CF16"
+			x: 8.0d
+			y: 6.0d
+			icon: {
+				id: "immersive_armors:prismarine_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+			]
+			tasks: [
+				{
+					id: "12E03156EAF423CA"
+					type: "item"
+					item: {
+						id: "immersive_armors:prismarine_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13044039C0A5E958"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "39B17B1F60AA529E"
+			x: -2.0d
+			y: 0.0d
+			icon: {
+				id: "artifacts:lucky_scarf"
+				count: 1
+			}
+			dependencies: [
+				"354772B4A04B58B3"
+			]
+			tasks: [
+				{
+					id: "14716DA921D5897D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "596E9CC78FCAC435"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "6BC369E66AF7B69B"
+			x: -4.0d
+			y: 0.0d
+			icon: {
+				id: "artifacts:running_shoes"
+				count: 1
+			}
+			dependencies: [
+				"39B17B1F60AA529E"
+			]
+			tasks: [
+				{
+					id: "73725A5ABDFECA3A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "3F40378EFECD6C9E"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "1CFDD33AB8809A18"
+			x: -6.0d
+			y: 0.0d
+			icon: {
+				id: "artifacts:mimic_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			optional: true
+			dependencies: [
+				"6BC369E66AF7B69B"
+			]
+			tasks: [
+				{
+					id: "43C2137BCE39B367"
+					type: "kill"
+					entity: "artifacts:mimic"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "68E58CF9BE11FD62"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "036411B4748CDAC9"
+			x: -4.0d
+			y: 2.0d
+			icon: {
+				id: "relics_rpgs:lesser_evasion"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"39B17B1F60AA529E"
+			]
+			tasks: [
+				{
+					id: "6CF5F823ED95CF2E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "23CD99A3916D36CE"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "67D14645CE413DA3"
+			x: -2.0d
+			y: 2.0d
+			icon: {
+				id: "jewelry:gold_ring"
+				count: 1
+			}
+			dependencies: [
+				"39B17B1F60AA529E"
+			]
+			tasks: [
+				{
+					id: "52B3A60FCFD1DFAC"
+					type: "item"
+					item: {
+						id: "jewelry:gold_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0DB247B6358381AD"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "6A544C9E2E04CBF5"
+			x: -2.0d
+			y: 4.0d
+			icon: {
+				id: "jewelry:emerald_necklace"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"67D14645CE413DA3"
+			]
+			tasks: [
+				{
+					id: "7EAD0CD4FF9AA569"
+					type: "item"
+					item: {
+						id: "jewelry:emerald_necklace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7067BBA3FEC8AC35"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "10C6FF207C7AFD87"
+			x: 19.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:ancient_debris"
+				count: 1
+			}
+			dependencies: [
+				"475B6FD8D2C959CD"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				475B6FD8D2C959CD: false
+			}
+			tasks: [
+				{
+					id: "5B7C724BD7223F4A"
+					type: "item"
+					item: {
+						id: "minecraft:ancient_debris"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "33AE35683C063007"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6060B35483E2860F"
+			x: 21.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_scrap"
+				count: 1
+			}
+			dependencies: [
+				"10C6FF207C7AFD87"
+			]
+			tasks: [
+				{
+					id: "77F21C78BD9B85AF"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_scrap"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "515BB90EDA2B5223"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "3573A0C81FC4D39A"
+			x: 23.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"6060B35483E2860F"
+			]
+			tasks: [
+				{
+					id: "6452D19ABCCD2272"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "163E0F8141D15869"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "0E8CB5BF68660699"
+			x: 23.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:netherite_upgrade_smithing_template"
+				count: 1
+			}
+			dependencies: [
+				"10C6FF207C7AFD87"
+			]
+			tasks: [
+				{
+					id: "34D139D96F44AE7B"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_upgrade_smithing_template"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B4E1C05C255BE06"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2A4FF5201B73BFBC"
+			x: 25.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:netherite_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"3573A0C81FC4D39A"
+				"0E8CB5BF68660699"
+			]
+			tasks: [
+				{
+					id: "75618838E1E6234E"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B716D0DE1842080"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "5D51A79B27A9512A"
+			x: 25.0d
+			y: -2.0d
+			icon: {
+				id: "minecraft:netherite_sword"
+				count: 1
+			}
+			dependencies: [
+				"3573A0C81FC4D39A"
+				"0E8CB5BF68660699"
+			]
+			tasks: [
+				{
+					id: "079986D90CABF6A2"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D3524658AD8005D"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "30DBBE1C1D958DC6"
+			x: 25.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:netherite_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"3573A0C81FC4D39A"
+				"0E8CB5BF68660699"
+			]
+			tasks: [
+				{
+					id: "34A13158413A6278"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "0268FC6517B1965E"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "448B49708BA1B63B"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "495B6A70EE96D5E5"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D7DBE3B34536475"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "2CBCC471D3DAA83D"
+			x: 27.0d
+			y: 2.0d
+			icon: {
+				id: "fantasy_armor:moon_crystal"
+				count: 1
+			}
+			dependencies: [
+				"30DBBE1C1D958DC6"
+			]
+			tasks: [
+				{
+					id: "1F4CF0D2FA415EC4"
+					type: "item"
+					item: {
+						id: "fantasy_armor:moon_crystal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BF434DBD7DDFA94"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "0C54B2FB388543A4"
+			x: 29.0d
+			y: 2.0d
+			icon: {
+				id: "fantasy_armor:hero_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"2CBCC471D3DAA83D"
+			]
+			tasks: [
+				{
+					id: "6E6D995464FAB7FB"
+					type: "item"
+					item: {
+						id: "fantasy_armor:hero_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2449D20D1C7A41BB"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "5CA533EC2C90DC91"
+			x: 25.0d
+			y: -4.0d
+			icon: {
+				id: "simplyswords:netherite_longsword"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5816F2F1F0F818F1"
+				"5D51A79B27A9512A"
+			]
+			dep_line_visibility: {
+				5816F2F1F0F818F1: false
+			}
+			tasks: [
+				{
+					id: "3EEE279FA3555318"
+					type: "item"
+					item: {
+						id: "simplyswords:netherite_longsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "29B3F2B2B86B97B3"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "523945E0E3D2FF29"
+			x: 27.0d
+			y: -4.0d
+			icon: {
+				id: "simplyswords:runic_tablet"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5CA533EC2C90DC91"
+			]
+			tasks: [
+				{
+					id: "6941C894D9FBB258"
+					type: "item"
+					item: {
+						id: "simplyswords:runic_tablet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0771650778007CF8"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "4C946A32B3CA8703"
+			x: 29.0d
+			y: -4.0d
+			icon: {
+				id: "simplyswords:runic_longsword"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"523945E0E3D2FF29"
+			]
+			tasks: [
+				{
+					id: "5B3E51B61D0E6455"
+					type: "item"
+					item: {
+						id: "simplyswords:runic_longsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5D11BF4589D2E34D"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "0A9E65E5C05DF515"
+			x: 19.0d
+			y: 4.0d
+			icon: {
+				id: "immersive_armors:robe_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"60CD2BB2D8C8D8ED"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				60CD2BB2D8C8D8ED: false
+			}
+			tasks: [
+				{
+					id: "06A98D89C11D42B2"
+					type: "item"
+					item: {
+						id: "immersive_armors:robe_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "71FEBB3268544C7E"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "6E0D83BF7BD153AD"
+			x: 21.0d
+			y: 4.0d
+			icon: {
+				id: "immersive_armors:wither_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"697841EB602FC60F"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				697841EB602FC60F: false
+			}
+			tasks: [
+				{
+					id: "3A0257010DB5C972"
+					type: "item"
+					item: {
+						id: "immersive_armors:wither_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "08C5C07738348FF1"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "47CE4433F25DEDB5"
+			x: 19.0d
+			y: 6.0d
+			icon: {
+				id: "immersive_armors:divine_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0A9E65E5C05DF515"
+			]
+			tasks: [
+				{
+					id: "5ADE956AD3297B85"
+					type: "item"
+					item: {
+						id: "immersive_armors:divine_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E057403922274EA"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "4B1BB9E96C7A0B31"
+			x: 30.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:elytra"
+				count: 1
+			}
+			dependencies: [
+				"3573A0C81FC4D39A"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				3573A0C81FC4D39A: false
+			}
+			tasks: [
+				{
+					id: "7D75AD51FE10F6C8"
+					type: "item"
+					item: {
+						id: "minecraft:elytra"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "58C2D0A4A1122E77"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "4E34CA5254FB56FB"
+			x: 35.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:firework_rocket"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"4B1BB9E96C7A0B31"
+				"1EDE0DFD03C10132"
+			]
+			tasks: [
+				{
+					id: "58565770D0351C12"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1123AC45CAE0A7F0"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "2CCB159AC91CFEA9"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 16.5d
+			y: 0.0d
+		}
+		{
+			id: "42BA8DC83D0282C0"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 28.0d
+			y: 0.0d
+		}
+		{
+			id: "75B4F2EA23A3BD87"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 33.0d
+			y: 0.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "354772B4A04B58B3"
+}

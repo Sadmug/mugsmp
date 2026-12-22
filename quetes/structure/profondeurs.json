@@ -1,0 +1,687 @@
+{
+ "nom": "profondeurs",
+ "repere": "Les profondeurs",
+ "icone": "minecraft:sculk",
+ "groupe": "aventure",
+ "ordre": 74,
+ "quetes": [
+  {
+   "cle": "pr_debut",
+   "repere": "Les abîmes",
+   "icone": "minecraft:sculk",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "minecraft:sculk",
+     16
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "pr_glace",
+   "repere": "Les grottes gelées",
+   "icone": "yungscavebiomes:icicle",
+   "x": 0,
+   "y": -2.5,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "yungscavebiomes:icicle",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "YUNG's Cave Biomes, biome frosted_caves (Overworld)"
+  },
+  {
+   "cle": "pr_glace_rare",
+   "repere": "La glace rare",
+   "icone": "yungscavebiomes:rare_ice",
+   "x": 2,
+   "y": -2.5,
+   "apres": [
+    "pr_glace"
+   ],
+   "taches": [
+    [
+     "item",
+     "yungscavebiomes:rare_ice",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true
+  },
+  {
+   "cle": "pr_lys",
+   "repere": "Le lys de givre",
+   "icone": "yungscavebiomes:frost_lily",
+   "x": 4,
+   "y": -2.5,
+   "apres": [
+    "pr_glace_rare"
+   ],
+   "taches": [
+    [
+     "item",
+     "yungscavebiomes:frost_lily",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true
+  },
+  {
+   "cle": "pr_sable",
+   "repere": "Les grottes perdues",
+   "icone": "yungscavebiomes:ancient_sand",
+   "x": -2,
+   "y": -2.5,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "yungscavebiomes:ancient_sand",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "YUNG's Cave Biomes, biome lost_caves (Overworld)"
+  },
+  {
+   "cle": "pr_gab_ancien",
+   "repere": "Le gabarit Ancien",
+   "icone": "yungscavebiomes:ancient_armor_trim_smithing_template",
+   "x": -4,
+   "y": -2.5,
+   "apres": [
+    "pr_sable"
+   ],
+   "taches": [
+    [
+     "item",
+     "yungscavebiomes:ancient_armor_trim_smithing_template",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "table de fouilles archaeology/sand_snapper_loot ; se copie avec diamant et grès ancien",
+   "facultative": true
+  },
+  {
+   "cle": "pr_cite",
+   "repere": "La cité antique",
+   "icone": "minecraft:echo_shard",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "pr_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:echo_shard",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Deeper and Darker ajoute aux coffres de la cité (chests/ancient_city) : warden_carapace (20 %), gabarit Warden (44,7 %), gabarit résonarium (44,7 %)"
+  },
+  {
+   "cle": "pr_capteur",
+   "repere": "Les blocs de sculk",
+   "icone": "minecraft:sculk_sensor",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "pr_cite"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:sculk_sensor",
+     1
+    ],
+    [
+     "item",
+     "minecraft:sculk_catalyst",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "pr_boussole_r",
+   "repere": "La boussole de récupération",
+   "icone": "minecraft:recovery_compass",
+   "x": 4.5,
+   "y": 2.5,
+   "apres": [
+    "pr_cite"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:recovery_compass",
+     1
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "pr_carapace",
+   "repere": "La carapace de Warden",
+   "icone": "deeperdarker:warden_carapace",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "pr_cite"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:warden_carapace",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres de la cité antique (20 %), ou 1 à 3 sur le Warden"
+  },
+  {
+   "cle": "pr_boussole_a",
+   "repere": "La boussole antique",
+   "icone": "deeperdarker:ancient_compass",
+   "x": 6.5,
+   "y": 2.5,
+   "apres": [
+    "pr_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:ancient_compass",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "boussole + carapace de Warden"
+  },
+  {
+   "cle": "pr_warden",
+   "repere": "Le Warden",
+   "icone": "minecraft:warden_spawn_egg",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "pr_carapace"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:warden",
+     1
+    ]
+   ],
+   "xp": 500,
+   "note": "Deeper and Darker lui fait lâcher 1 heart_of_the_deep et 1 à 3 warden_carapace (loot_modifiers)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "pr_coeur",
+   "repere": "Le cœur des profondeurs",
+   "icone": "deeperdarker:heart_of_the_deep",
+   "x": 9.5,
+   "y": 0,
+   "apres": [
+    "pr_warden"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:heart_of_the_deep",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "butin du Warden ; demandé par la quête p_otherside_portail (palier 3)"
+  },
+  {
+   "cle": "pr_eclat",
+   "repere": "L'éclat d'écho renforcé",
+   "icone": "deeperdarker:reinforced_echo_shard",
+   "x": 8.5,
+   "y": 2.5,
+   "apres": [
+    "pr_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:reinforced_echo_shard",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "éclat d'écho + carapace de Warden + membrane de phantom"
+  },
+  {
+   "cle": "pr_gab_warden",
+   "repere": "Le gabarit Warden",
+   "icone": "deeperdarker:warden_upgrade_smithing_template",
+   "x": 6.5,
+   "y": 4.5,
+   "apres": [
+    "pr_cite"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:warden_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "coffres de la cité antique (44,7 %) et chests/ancient_temple_secret ; se copie avec diamant et sculk"
+  },
+  {
+   "cle": "pr_epee_w",
+   "repere": "L'épée du Warden",
+   "icone": "deeperdarker:warden_sword",
+   "x": 11,
+   "y": 4.5,
+   "apres": [
+    "pr_eclat",
+    "pr_gab_warden",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:warden_sword",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : gabarit Warden + épée en netherite + éclat d'écho renforcé"
+  },
+  {
+   "cle": "pr_armure_w",
+   "repere": "L'armure du Warden",
+   "icone": "deeperdarker:warden_chestplate",
+   "x": 13,
+   "y": 4.5,
+   "apres": [
+    "pr_epee_w"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:warden_chestplate",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "gabarit Warden + plastron en netherite + éclat d'écho renforcé"
+  },
+  {
+   "cle": "pr_pioche_w",
+   "repere": "La pioche du Warden",
+   "icone": "deeperdarker:warden_pickaxe",
+   "x": 11,
+   "y": 6.5,
+   "apres": [
+    "pr_epee_w"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:warden_pickaxe",
+     1
+    ]
+   ],
+   "xp": 200,
+   "facultative": true
+  },
+  {
+   "cle": "pr_pierre",
+   "repere": "Les Deeplands",
+   "icone": "deeperdarker:sculk_stone",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "p_otherside"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:sculk_stone",
+     16
+    ]
+   ],
+   "xp": 40,
+   "note": "biomes de l'Otherside (avancement explore_otherside) : deeplands, echoing_forest, overcast_columns, blooming_caverns"
+  },
+  {
+   "cle": "pr_gloomslate",
+   "repere": "La gloomslate",
+   "icone": "deeperdarker:gloomslate",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "pr_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:gloomslate",
+     16
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "pr_echo",
+   "repere": "La forêt d'écho",
+   "icone": "deeperdarker:echo_log",
+   "x": 16.5,
+   "y": 0,
+   "apres": [
+    "pr_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:echo_log",
+     8
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "pr_bloom",
+   "repere": "Les cavernes en fleurs",
+   "icone": "deeperdarker:blooming_stem",
+   "x": 16.5,
+   "y": -2,
+   "apres": [
+    "pr_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:blooming_stem",
+     4
+    ],
+    [
+     "item",
+     "deeperdarker:bloom_berries",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "les bloom_berries viennent du bloc glowing_vines_plant"
+  },
+  {
+   "cle": "pr_os",
+   "repere": "Les shattered",
+   "icone": "deeperdarker:sculk_bone",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "pr_echo"
+   ],
+   "taches": [
+    [
+     "kill",
+     "deeperdarker:shattered",
+     1
+    ],
+    [
+     "item",
+     "deeperdarker:sculk_bone",
+     2
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "pr_poussiere",
+   "repere": "La poussière d'âme",
+   "icone": "deeperdarker:soul_dust",
+   "x": 18.5,
+   "y": 2,
+   "apres": [
+    "pr_echo"
+   ],
+   "taches": [
+    [
+     "kill",
+     "deeperdarker:sculk_snapper",
+     1
+    ],
+    [
+     "item",
+     "deeperdarker:soul_dust",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "butin des sculk_snapper et sculk_leech ; coffres du temple antique"
+  },
+  {
+   "cle": "pr_verre",
+   "repere": "Le verre insonorisé",
+   "icone": "deeperdarker:soundproof_glass",
+   "x": 20.5,
+   "y": 2,
+   "apres": [
+    "pr_poussiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:soundproof_glass",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "verre + poussière d'âme",
+   "facultative": true
+  },
+  {
+   "cle": "pr_sludge",
+   "repere": "Le résonarium",
+   "icone": "deeperdarker:resonarium",
+   "x": 18.5,
+   "y": -2,
+   "apres": [
+    "pr_echo"
+   ],
+   "taches": [
+    [
+     "kill",
+     "deeperdarker:sludge",
+     1
+    ],
+    [
+     "item",
+     "deeperdarker:resonarium",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "butin du sludge"
+  },
+  {
+   "cle": "pr_gab_res",
+   "repere": "Le gabarit résonarium",
+   "icone": "deeperdarker:resonarium_upgrade_smithing_template",
+   "x": 20.5,
+   "y": -2,
+   "apres": [
+    "pr_sludge"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:resonarium_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "ajouté aux coffres de cité antique (44,7 %), de couloir de forteresse de l'End (31,6 %), de trial chambers (28,3 %) ; aussi chests/ancient_temple_apex"
+  },
+  {
+   "cle": "pr_res_epee",
+   "repere": "L'épée en résonarium",
+   "icone": "deeperdarker:resonarium_sword",
+   "x": 22.5,
+   "y": -2,
+   "apres": [
+    "pr_gab_res"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:resonarium_plate",
+     1
+    ],
+    [
+     "item",
+     "deeperdarker:resonarium_sword",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "plaque de résonarium (fabriquée avec du résonarium) ; table de forgeron : gabarit + épée en diamant + plaque"
+  },
+  {
+   "cle": "pr_res_armure",
+   "repere": "L'armure en résonarium",
+   "icone": "deeperdarker:resonarium_chestplate",
+   "x": 24.5,
+   "y": -2,
+   "apres": [
+    "pr_res_epee"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:resonarium_chestplate",
+     1
+    ]
+   ],
+   "xp": 150
+  },
+  {
+   "cle": "pr_traqueur",
+   "repere": "Le stalker",
+   "icone": "deeperdarker:soul_crystal",
+   "x": 20.5,
+   "y": 0,
+   "apres": [
+    "pr_os"
+   ],
+   "taches": [
+    [
+     "kill",
+     "deeperdarker:stalker",
+     1
+    ],
+    [
+     "item",
+     "deeperdarker:soul_crystal",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "le cristal d'âme tombe du stalker ; aussi coffre chests/ancient_temple_fountain",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "pr_temple",
+   "repere": "Le temple antique",
+   "icone": "deeperdarker:sculk_transmitter",
+   "x": 23,
+   "y": 0,
+   "apres": [
+    "pr_traqueur"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:sculk_transmitter",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "structure ancient_temple de l'Otherside ; le transmetteur est dans chests/ancient_temple_secret"
+  },
+  {
+   "cle": "pr_baton",
+   "repere": "Le bâton sonore",
+   "icone": "deeperdarker:sonorous_staff",
+   "x": 22.5,
+   "y": 2,
+   "apres": [
+    "pr_traqueur",
+    "pr_coeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:sonorous_staff",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "cœur des profondeurs + os de sculk + cristal d'âme"
+  },
+  {
+   "cle": "pr_elytres",
+   "repere": "Les élytres d'âme",
+   "icone": "deeperdarker:soul_elytra",
+   "x": 26.5,
+   "y": 2,
+   "apres": [
+    "pr_baton",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:soul_elytra",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "élytres + cristal d'âme + poussière d'âme + os de sculk"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_otherside",
+   "x": 12,
+   "y": 0
+  },
+  {
+   "quete": "p_nether",
+   "x": 9,
+   "y": 4.5
+  },
+  {
+   "quete": "p_palier4",
+   "x": 24.5,
+   "y": 2
+  }
+ ]
+}

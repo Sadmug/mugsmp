@@ -1,0 +1,536 @@
+# Textes du chapitre « natures_aura » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:natures_aura]
+titre: Nature's Aura
+sous-titre:
+
+
+[na_livre]
+# tâche : obtenir patchouli:guide_book x1
+# note : recette sans forme : 2 papiers + 1 cuir + 1 pousse d'arbre ; le résultat est un livre Patchouli (patchouli:guide_book), la tâche accepte donc n'importe quel livre Patchouli
+titre: Le livre du mod
+sous-titre:
+
+
+[na_fibre]
+# tâche : obtenir naturesaura:gold_fiber x4
+# après : na_livre
+# note : 4 pépites d'or + 1 herbe courte au centre + 4 feuilles d'arbre aux coins → 4 fibres ; se pose dans le feuillage d'un arbre, qui devient doré avec le temps (livre : Brilliant Trees)
+titre: La fibre brillante
+sous-titre:
+
+
+[na_feuille]
+# tâche : obtenir naturesaura:gold_leaf x8
+# après : na_fibre
+# note : tombent quand on récolte les feuilles dorées d'un arbre traité à la fibre brillante (livre : Brilliant Trees)
+titre: Les feuilles d'or
+sous-titre:
+
+
+[na_poudre]
+# tâche : obtenir naturesaura:gold_powder x16
+# après : na_feuille
+# note : 1 feuille d'or dans la grille → 2 poudres ; se pose au sol pour dessiner le cercle du rituel
+titre: La poudre d'or
+sous-titre:
+
+
+[na_support]
+# tâche : obtenir naturesaura:wood_stand x8
+# après : na_poudre
+# note : 1 feuille d'or au-dessus d'1 bûche (toute essence) ; les supports portent les ingrédients du rituel, il n'est pas obligatoire de tous les poser
+titre: Les supports en bois
+sous-titre:
+
+
+[na_rituel]
+# tâche : obtenir naturesaura:ancient_sapling x1
+# après : na_support
+# note : cercle de poudre d'or + supports autour d'une pousse, disposition montrée dans le livre (Ritual of the Forest) ; la pousse grandit et consomme les ingrédients. Première recette : pousse de chêne au centre + pissenlit, coquelicot, graines de blé, canne à sucre, feuille d'or → 2 pousses anciennes
+titre: Le rituel de la forêt
+sous-titre:
+
+
+[na_oeil]
+# tâche : obtenir naturesaura:eye x1
+# après : na_rituel
+# note : rituel de la forêt : œil d'araignée, lingot d'or, 2 feuilles d'or ; dans la barre d'objets il affiche le niveau d'aura des environs
+titre: L'œil de l'environnement
+sous-titre:
+
+
+[na_bois_ancien]
+# tâche : obtenir naturesaura:ancient_log x4
+# après : na_rituel
+# note : la pousse ancienne pousse comme un arbre normal ; ses feuilles remontent l'aura des environs puis fanent ; ne fonctionne que dans l'Overworld (livre : Ancient Trees)
+titre: L'arbre ancien
+sous-titre:
+
+
+[na_baton_ancien]
+# tâche : obtenir naturesaura:ancient_stick x4
+# après : na_bois_ancien
+# note : bûche ancienne → 2 planches ; planches → dalles ; 2 dalles anciennes l'une au-dessus de l'autre → 2 bâtons ; manche de tous les outils du mod
+titre: Les bâtons anciens
+sous-titre:
+
+
+[na_bloom]
+# tâche : obtenir naturesaura:aura_bloom x1
+# après : na_livre
+# facultative
+# note : poussent naturellement par petites touffes là où il y a de l'herbe ; l'aura y est plus haute (cactus d'aura dans les déserts et mesas, champignon d'aura sur les îles champignon)
+titre: Les plantes d'aura
+sous-titre:
+
+
+[na_bouchon]
+# tâche : obtenir naturesaura:bottle_two_the_rebottling x3
+# après : na_livre
+# note : recette sans forme : 1 fiole en verre + 1 planche
+titre: La bouteille à bouchon
+sous-titre:
+
+
+[na_bouteille]
+# tâche : obtenir naturesaura:aura_bottle x1
+# après : na_bouchon
+# note : utiliser la bouteille à bouchon dans l'air : elle se remplit de l'aura de la dimension où l'on se trouve (Overworld, Nether ou End) ; automatisable avec un distributeur
+titre: L'aura en bouteille
+sous-titre:
+
+
+[na_vide]
+# tâche : obtenir naturesaura:vacuum_bottle x1
+# après : na_bouteille
+# facultative
+# note : utiliser la bouteille à bouchon là où l'aura est très basse, plus bas que ce que l'œil peut afficher (livre : Aura Bottling)
+titre: Le vide en bouteille
+sous-titre:
+
+
+[na_brique_or]
+# tâche : obtenir naturesaura:gold_brick x8
+# après : na_fibre
+# note : recette sans forme : 1 pierre taillée (stone bricks) + 1 fibre brillante ; elles entrent dans la structure de l'autel. Le nombre exact par autel est à lire sur la page du livre
+titre: Les briques dorées
+sous-titre:
+
+
+[na_joie]
+# tâche : obtenir naturesaura:token_joy x1
+# après : na_rituel, na_bouteille
+# note : rituel de la forêt : bouteille d'aura de l'Overworld, feuille d'or, petite fleur, pomme, torche, lingot de fer → 2 jetons
+titre: Le jeton de joie
+sous-titre:
+
+
+[na_autel]
+# tâche : obtenir naturesaura:nature_altar x1
+# après : na_joie
+# note : rituel de la forêt : 3 pierres, feuille d'or, lingot d'or, jeton de joie
+titre: L'autel de la nature
+sous-titre:
+
+
+[na_autel_monte]
+# tâche : case à cocher
+# après : na_autel, na_brique_or
+# note : structure montrée dans le livre (The Natural Altar) : briques dorées, pierre taillée, pierre taillée sculptée et planches autour de l'autel ; une fois montée, l'autel aspire lentement l'aura des environs
+titre: Monter l'autel
+sous-titre:
+
+
+[na_fer_infuse]
+# tâche : obtenir naturesaura:infused_iron x4
+# après : na_autel_monte
+# note : poser un lingot de fer sur l'autel monté : 15 000 d'aura par lingot ; fonctionne aussi avec le bloc
+titre: Le fer infusé
+sous-titre:
+
+
+[na_pierre_infusee]
+# tâche : obtenir naturesaura:infused_stone x8
+# tâche : obtenir naturesaura:infused_brick x4
+# après : na_autel_monte
+# note : pierre posée sur l'autel : 7 500 d'aura ; 4 pierres infusées en carré → 4 briques infusées
+titre: La pierre infusée
+sous-titre:
+
+
+[na_or_corrompu]
+# tâche : obtenir naturesaura:tainted_gold x2
+# après : na_autel_monte
+# note : lingot d'or posé sur l'autel : 3 000 d'aura mais infusion longue
+titre: L'or corrompu
+sous-titre:
+
+
+[na_reserve]
+# tâche : obtenir naturesaura:aura_cache x1
+# après : na_fer_infuse, na_pierre_infusee
+# note : 4 pierres infusées aux coins, 4 fers infusés sur les côtés, 1 seau au centre ; se remplit posée sur l'autel ; répare les outils et armures du mod quand on reste accroupi
+titre: La réserve d'aura
+sous-titre:
+
+
+[na_detecteur]
+# tâche : obtenir naturesaura:aura_detector x1
+# après : na_pierre_infusee, na_oeil
+# note : œil de l'environnement au centre, 4 pierres infusées, 4 redstones ; émet un signal de redstone selon l'aura des environs
+titre: Le détecteur d'aura
+sous-titre:
+
+
+[na_outils_inf]
+# tâche : obtenir naturesaura:infused_iron_pickaxe x1
+# tâche : obtenir naturesaura:infused_iron_axe x1
+# tâche : obtenir naturesaura:infused_iron_shovel x1
+# tâche : obtenir naturesaura:infused_iron_hoe x1
+# tâche : obtenir naturesaura:infused_iron_sword x1
+# après : na_fer_infuse, na_baton_ancien
+# note : recettes des outils en fer, avec du fer infusé et des bâtons anciens ; se réparent accroupi avec une réserve d'aura sur soi
+titre: Les outils du botaniste
+sous-titre:
+
+
+[na_armure_inf]
+# tâche : obtenir naturesaura:infused_iron_helmet x1
+# tâche : obtenir naturesaura:infused_iron_chest x1
+# tâche : obtenir naturesaura:infused_iron_pants x1
+# tâche : obtenir naturesaura:infused_iron_shoes x1
+# après : na_fer_infuse, na_baton_ancien
+# note : formes des armures classiques en fer infusé ; le casque et le plastron prennent 1 bâton ancien au milieu ; ensemble complet : l'attaquant subit un court effet de Wither
+titre: L'armure du botaniste
+sous-titre:
+
+
+[na_loupe]
+# tâche : obtenir naturesaura:range_visualizer x1
+# après : na_baton_ancien, na_fer_infuse
+# note : 1 fer infusé, 4 planches anciennes, 1 verre, 1 bâton ancien ; clic sur un appareil du mod pour afficher sa portée
+titre: La loupe mystique
+sous-titre:
+
+
+[na_absorbeur]
+# tâche : obtenir naturesaura:flower_generator x1
+# après : na_fer_infuse, na_joie
+# note : 4 planches, 3 fers infusés, 1 pivoine, 1 jeton de joie ; consomme les petites fleurs proches et crée de l'aura ; il faut varier les fleurs (environ six sortes)
+titre: L'absorbeur herbivore
+sous-titre:
+
+
+[na_homi]
+# tâche : obtenir naturesaura:moss_generator x1
+# après : na_absorbeur
+# note : 4 fers infusés, 4 pierres moussues, 1 jeton de joie ; retire la mousse des blocs moussus proches et crée de l'aura
+titre: Le homi des marais
+sous-titre:
+
+
+[na_bouteille_nether]
+# tâche : entrer dans minecraft:the_nether
+# tâche : obtenir naturesaura:aura_bottle x1
+# après : p_palier2, na_bouteille
+# note : remplir une bouteille à bouchon dans le Nether. La tâche objet ne distingue pas le type d'aura : n'importe quelle bouteille d'aura la valide
+titre: L'aura du Nether
+sous-titre:
+
+
+[na_peur]
+# tâche : obtenir naturesaura:token_fear x1
+# après : na_bouteille_nether
+# note : rituel de la forêt : bouteille d'aura du Nether, feuille d'or, chair putréfiée, plume, os, sable des âmes → 2 jetons
+titre: Le jeton de peur
+sous-titre:
+
+
+[na_chagrin]
+# tâche : obtenir naturesaura:token_sorrow x1
+# après : na_bouteille_nether
+# note : rituel de la forêt : bouteille d'aura de l'Overworld, feuille d'or, larme de ghast, viande crue (bœuf, mouton, poulet ou porc), verre, poisson → 2 jetons
+titre: Le jeton de chagrin
+sous-titre:
+
+
+[na_colere]
+# tâche : obtenir naturesaura:token_anger x1
+# après : na_bouteille_nether
+# note : rituel de la forêt : bouteille d'aura du Nether, feuille d'or, bloc de magma, poudre de blaze, poudre à canon, perle de l'Ender → 2 jetons
+titre: Le jeton de colère
+sous-titre:
+
+
+[na_table]
+# tâche : obtenir naturesaura:offering_table x1
+# après : na_peur, na_chagrin
+# note : 2 pierres + 1 fer infusé en haut ; jeton de peur, pierre, jeton de chagrin au milieu ; 3 bûches en bas. Elle s'entoure de fleurs (disposition dans le livre : Offering to the Gods)
+titre: La table d'offrandes
+sous-titre:
+
+
+[na_esprit]
+# tâche : obtenir naturesaura:calling_spirit x3
+# après : na_table
+# note : diamant au centre, fer infusé à gauche, or corrompu à droite, bouteille d'aura de l'Overworld au-dessus, bouteille d'aura du Nether en dessous → 3 esprits ; on pose l'offrande sur la table puis on jette l'esprit à côté
+titre: L'esprit de l'appel
+sous-titre:
+
+
+[na_ciel]
+# tâche : obtenir naturesaura:sky_ingot x2
+# après : na_esprit
+# note : offrande : 1 fer infusé → 1 lingot du ciel, ou 1 or corrompu → 2 lingots
+titre: Le lingot du ciel
+sous-titre:
+
+
+[na_euphorie]
+# tâche : obtenir naturesaura:token_euphoria x1
+# après : na_esprit, na_joie
+# note : offrande : jeton de joie
+titre: Le jeton d'euphorie
+sous-titre:
+
+
+[na_terreur]
+# tâche : obtenir naturesaura:token_terror x1
+# après : na_esprit, na_peur
+# note : offrande : jeton de peur
+titre: Le jeton de terreur
+sous-titre:
+
+
+[na_rage]
+# tâche : obtenir naturesaura:token_rage x1
+# après : na_esprit, na_colere
+# note : offrande : jeton de colère
+titre: Le jeton de rage
+sous-titre:
+
+
+[na_deuil]
+# tâche : obtenir naturesaura:token_grief x1
+# après : na_esprit, na_chagrin
+# note : offrande : jeton de chagrin
+titre: Le jeton de deuil
+sous-titre:
+
+
+[na_createur]
+# tâche : obtenir naturesaura:generator_limit_remover x1
+# après : na_terreur, na_euphorie
+# note : or corrompu au centre, 4 pierres infusées aux coins, jetons d'euphorie, de terreur, de rage et de deuil ; posé sous un générateur d'aura, il lève sa limite de production
+titre: Le catalyseur de création
+sous-titre:
+
+
+[na_garde]
+# tâche : obtenir naturesaura:lower_limiter x1
+# après : na_createur, na_vide
+# note : même recette que le catalyseur de création avec un vide en bouteille au centre ; posé contre un appareil, il l'arrête quand l'aura des environs devient trop basse
+titre: Le garde-fou d'aura
+sous-titre:
+
+
+[na_cat_broyage]
+# tâche : obtenir naturesaura:crushing_catalyst x1
+# après : na_colere
+# note : rituel de la forêt : brique dorée, pierre infusée, piston, silex, jeton de colère ; posé sur une des quatre briques dorées basses de l'autel, il fait broyer : os → 6 poudres d'os, feuille d'or → 4 poudres d'or, bloc d'améthyste → éclat, bâton de blaze → 4 poudres
+titre: Le catalyseur de broyage
+sous-titre:
+
+
+[na_cat_transmut]
+# tâche : obtenir naturesaura:conversion_catalyst x1
+# après : na_ciel
+# note : rituel de la forêt : brique dorée, pierre infusée, alambic, lingot du ciel, feuille d'or, glowstone ; sur l'autel il transmute : chair putréfiée → cuir, éclat d'améthyste → perle de l'Ender, sable → sable des âmes, terre des âmes → larme de ghast, charbon de bois → charbon
+titre: Le catalyseur de transmutation
+sous-titre:
+
+
+[na_chauffe]
+# tâche : obtenir naturesaura:furnace_heater x1
+# après : na_peur
+# note : rituel de la forêt : 2 pierres infusées, or corrompu, fer infusé, boule de feu, silex, bloc de magma, jeton de peur ; posé contre un four, il le chauffe et l'accélère en consommant l'aura
+titre: L'allume-feu
+sous-titre:
+
+
+[na_canopee]
+# tâche : obtenir naturesaura:oak_generator x1
+# après : na_peur
+# note : bûche au centre, 2 pousses, 2 fers infusés, 2 poudres d'os, jeton de peur, bouteille d'aura de l'Overworld ; empêche les grands chênes à moins de 10 blocs et crée de l'aura à la place ; Overworld seulement
+titre: Le réducteur de canopée
+sous-titre:
+
+
+[na_demeleur]
+# tâche : obtenir naturesaura:animal_generator x1
+# après : na_chagrin
+# note : 4 briques du Nether, 2 barreaux de fer, or corrompu, sable des âmes, jeton de chagrin ; crée beaucoup d'aura quand un animal passif meurt à côté
+titre: Le démêleur des mortels
+sous-titre:
+
+
+[na_outils_ciel]
+# tâche : obtenir naturesaura:sky_pickaxe x1
+# tâche : obtenir naturesaura:sky_axe x1
+# tâche : obtenir naturesaura:sky_shovel x1
+# tâche : obtenir naturesaura:sky_hoe x1
+# tâche : obtenir naturesaura:sky_sword x1
+# après : na_ciel
+# note : recettes d'outils classiques en lingots du ciel avec des bâtons anciens ; la pioche envoie directement les objets minés dans l'inventaire
+titre: Les outils du ciel
+sous-titre:
+
+
+[na_armure_ciel]
+# tâche : obtenir naturesaura:sky_helmet x1
+# tâche : obtenir naturesaura:sky_chest x1
+# tâche : obtenir naturesaura:sky_pants x1
+# tâche : obtenir naturesaura:sky_shoes x1
+# après : na_outils_ciel
+# note : formes d'armure classiques en lingots du ciel, bâton ancien au milieu du casque et du plastron ; ensemble complet : vitesse et hauteur de pas augmentées
+titre: L'armure du ciel
+sous-titre:
+
+
+[na_trove]
+# tâche : obtenir naturesaura:aura_trove x1
+# après : na_ciel, na_reserve
+# note : réserve d'aura au centre, 4 pierres infusées, 4 lingots du ciel ; trois fois la capacité de la réserve
+titre: Le trésor d'aura
+sous-titre:
+
+
+[na_baton_lumiere]
+# tâche : obtenir naturesaura:light_staff x1
+# après : na_ciel, na_terreur
+# note : 2 bâtons anciens, 1 lingot du ciel, 1 glowstone, 1 jeton de terreur
+titre: Le bâton de Baldur
+sous-titre:
+
+
+[na_profondeur]
+# tâche : obtenir naturesaura:depth_ingot x1
+# après : na_ciel
+# note : fragment de netherite au centre, 2 lingots du ciel (haut et bas), 2 ors corrompus (gauche et droite) → 1 lingot
+titre: Le lingot des profondeurs
+sous-titre:
+
+
+[na_outils_prof]
+# tâche : obtenir naturesaura:depth_pickaxe x1
+# tâche : obtenir naturesaura:depth_axe x1
+# tâche : obtenir naturesaura:depth_shovel x1
+# tâche : obtenir naturesaura:depth_hoe x1
+# tâche : obtenir naturesaura:depth_sword x1
+# après : na_profondeur
+# note : recettes d'outils classiques en lingots des profondeurs avec des bâtons anciens ; la pioche, activée accroupi, mine un filon entier
+titre: Les outils des profondeurs
+sous-titre:
+
+
+[na_armure_prof]
+# tâche : obtenir naturesaura:depth_helmet x1
+# tâche : obtenir naturesaura:depth_chest x1
+# tâche : obtenir naturesaura:depth_pants x1
+# tâche : obtenir naturesaura:depth_shoes x1
+# après : na_outils_prof
+# note : formes d'armure classiques en lingots des profondeurs, bâton ancien au milieu du casque et du plastron
+titre: L'armure des profondeurs
+sous-titre:
+
+
+[na_eir]
+# tâche : obtenir naturesaura:break_prevention x1
+# après : na_ciel, na_peur
+# note : rituel de la forêt : diamant, or corrompu, lingot du ciel, jeton de peur ; appliqué à un outil sur une enclume, l'outil cesse de fonctionner à 0 de durabilité au lieu de casser
+titre: Le jeton d'Eir
+sous-titre:
+
+
+[na_naissance]
+# tâche : obtenir naturesaura:animal_spawner x1
+# tâche : obtenir naturesaura:birth_spirit x1
+# après : na_ciel, na_euphorie
+# note : 4 lingots du ciel, 2 bottes de foin, 2 barreaux de fer, jeton d'euphorie au centre ; structure autour de l'autel dans le livre (Altar of Birthing). L'esprit de naissance apparaît parfois quand on fait se reproduire deux animaux là où l'aura est en léger excès. On jette l'esprit et les ingrédients de la créature près de l'autel
+titre: L'autel des naissances
+sous-titre:
+
+
+[na_poudre_effet]
+# tâche : obtenir naturesaura:effect_powder x1
+# après : na_ciel
+# note : rituel de la forêt, par exemple 2 poudres d'or + lingot du ciel + blé → 24 poudres (croissance des plantes) ; posée au sol, elle bloque ou déclenche un effet positif de l'aura sur un rayon égal à la taille de la pile
+titre: La poudre d'effet
+sous-titre:
+
+
+[na_forge_rf]
+# tâche : obtenir naturesaura:rf_converter x1
+# après : na_cat_transmut
+# note : catalyseur de transmutation au centre, 4 blocs de redstone, 2 lingots du ciel, jeton de peur, jeton de colère ; convertit l'aura en énergie (FE), activé dans la config du pack (rfConverter = true)
+titre: La forge d'aura énergétique
+sous-titre:
+
+
+[na_bouteille_end]
+# tâche : entrer dans minecraft:the_end
+# tâche : obtenir naturesaura:aura_bottle x1
+# après : p_palier3, na_bouteille
+# note : remplir une bouteille à bouchon dans l'End. La tâche objet ne distingue pas le type d'aura
+titre: L'aura de l'End
+sous-titre:
+
+
+[na_rose]
+# tâche : obtenir naturesaura:end_flower x1
+# après : na_bouteille_end, p_dragon
+# note : pousse sur l'île de l'End après la mort de l'Ender Dragon ; se replante partout ; un œil de l'Ender jeté à côté lui fait libérer une grande quantité d'aura
+titre: La rose de l'oubli
+sous-titre:
+
+
+[na_oeil_ameliore]
+# tâche : obtenir naturesaura:eye_improved x1
+# après : na_rose, na_ciel
+# note : rituel de la forêt : œil de l'environnement, 2 lingots du ciel, rose de l'oubli, 2 feuilles d'or
+titre: L'oculaire de l'environnement
+sous-titre:
+
+
+[na_faucheur]
+# tâche : obtenir naturesaura:chorus_generator x1
+# après : na_bouteille_end, na_rage
+# note : 4 pierres de l'End, 2 chorus éclatés, fleur de chorus au centre, jeton de rage, jeton de joie
+titre: Le faucheur des hauteurs
+sous-titre:
+
+
+[na_caisse]
+# tâche : obtenir naturesaura:ender_crate x1
+# après : na_bouteille_end
+# note : coffre de l'Ender au centre, œil de l'Ender au-dessus, 3 bouteilles d'aura de l'End, 4 obsidiennes
+titre: La caisse de l'Ender
+sous-titre:
+
+
+[na_lampe]
+# tâche : obtenir naturesaura:spawn_lamp x1
+# après : na_bouteille_end, na_terreur
+# note : 4 lingots de fer, 2 verres, glowstone au centre, jeton de terreur, bouteille d'aura de l'End ; alimentée en redstone, elle empêche l'apparition des monstres jusqu'à environ 48 blocs
+titre: La lampe du sanctuaire
+sous-titre:
+

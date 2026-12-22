@@ -1,0 +1,2140 @@
+{
+	id: "1F7BA8628ED8DB42"
+	filename: "natures_aura"
+	group: "55B8BF2D5CA32A40"
+	order_index: 4
+	icon: {
+		id: "naturesaura:gold_leaf"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "0EC8558665723840"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "patchouli:guide_book"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "0B136585D040C268"
+					type: "item"
+					item: {
+						id: "patchouli:guide_book"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "49978DCD4362204B"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "504C001996E60382"
+			x: 2.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:gold_fiber"
+				count: 1
+			}
+			dependencies: [
+				"0EC8558665723840"
+			]
+			tasks: [
+				{
+					id: "7BF5B375FE47CD9D"
+					type: "item"
+					item: {
+						id: "naturesaura:gold_fiber"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3A16266AA910F11C"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "7C1512B5335D8F03"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:gold_leaf"
+				count: 1
+			}
+			dependencies: [
+				"504C001996E60382"
+			]
+			tasks: [
+				{
+					id: "70BAB4F3059DDD7F"
+					type: "item"
+					item: {
+						id: "naturesaura:gold_leaf"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "45696F4FBC369DE0"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7D93B1E25655E02E"
+			x: 6.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:gold_powder"
+				count: 1
+			}
+			dependencies: [
+				"7C1512B5335D8F03"
+			]
+			tasks: [
+				{
+					id: "4C46F3CE81E54EA1"
+					type: "item"
+					item: {
+						id: "naturesaura:gold_powder"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "68EDEAA68FB37ED7"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7F356CF208AB16DD"
+			x: 8.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:wood_stand"
+				count: 1
+			}
+			dependencies: [
+				"7D93B1E25655E02E"
+			]
+			tasks: [
+				{
+					id: "1ACCE528638B1D4B"
+					type: "item"
+					item: {
+						id: "naturesaura:wood_stand"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "2C2E279F62600FD7"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7D1AD90E5E5872BE"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:ancient_sapling"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"7F356CF208AB16DD"
+			]
+			tasks: [
+				{
+					id: "2F60AC74223C4105"
+					type: "item"
+					item: {
+						id: "naturesaura:ancient_sapling"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1746F73D28A479B5"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2F796562B26840D0"
+			x: 10.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:eye"
+				count: 1
+			}
+			dependencies: [
+				"7D1AD90E5E5872BE"
+			]
+			tasks: [
+				{
+					id: "308BAD15E818A092"
+					type: "item"
+					item: {
+						id: "naturesaura:eye"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1EC8B040953A3536"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "44FEB83DDFE33F9F"
+			x: 10.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:ancient_log"
+				count: 1
+			}
+			dependencies: [
+				"7D1AD90E5E5872BE"
+			]
+			tasks: [
+				{
+					id: "42DFD7C5265DD957"
+					type: "item"
+					item: {
+						id: "naturesaura:ancient_log"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "4163802C0FEDE11A"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "12FE49A1227A4CE1"
+			x: 10.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:ancient_stick"
+				count: 1
+			}
+			dependencies: [
+				"44FEB83DDFE33F9F"
+			]
+			tasks: [
+				{
+					id: "3A1C8E9ABB1925D4"
+					type: "item"
+					item: {
+						id: "naturesaura:ancient_stick"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3F7EC0C988EF298F"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "04ABCEB3A2CCC44D"
+			x: 0.0d
+			y: 2.5d
+			icon: {
+				id: "naturesaura:aura_bloom"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0EC8558665723840"
+			]
+			tasks: [
+				{
+					id: "56AF11A394D6CD5A"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_bloom"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3FCBA7B26A13AAAF"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "37269F99830E7A0E"
+			x: 2.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:bottle_two_the_rebottling"
+				count: 1
+			}
+			dependencies: [
+				"0EC8558665723840"
+			]
+			tasks: [
+				{
+					id: "34C24B606CA22F4C"
+					type: "item"
+					item: {
+						id: "naturesaura:bottle_two_the_rebottling"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "6AF5B0CAC50E3489"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "78717E082071941D"
+			x: 4.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:aura_bottle"
+				count: 1
+			}
+			dependencies: [
+				"37269F99830E7A0E"
+			]
+			tasks: [
+				{
+					id: "4942ADC92974242E"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_bottle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1900CAA6E1115232"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "374FB978CFF65069"
+			x: 4.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:vacuum_bottle"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"78717E082071941D"
+			]
+			tasks: [
+				{
+					id: "51EEDAF7D5284DE5"
+					type: "item"
+					item: {
+						id: "naturesaura:vacuum_bottle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3417C7C49F678378"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "1D0524BD58A3A1F9"
+			x: 2.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:gold_brick"
+				count: 1
+			}
+			dependencies: [
+				"504C001996E60382"
+			]
+			tasks: [
+				{
+					id: "0E7713F27D5891F7"
+					type: "item"
+					item: {
+						id: "naturesaura:gold_brick"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3F402DB822EEC3C5"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "7E2471893CCC61ED"
+			x: 12.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:token_joy"
+				count: 1
+			}
+			dependencies: [
+				"7D1AD90E5E5872BE"
+				"78717E082071941D"
+			]
+			dep_line_visibility: {
+				78717E082071941D: false
+			}
+			tasks: [
+				{
+					id: "5583E34C6A27AA00"
+					type: "item"
+					item: {
+						id: "naturesaura:token_joy"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5E9C13746E5DB6CA"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "3BB7459DBA45B6CE"
+			x: 14.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:nature_altar"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"7E2471893CCC61ED"
+			]
+			tasks: [
+				{
+					id: "2FEE9591927674BF"
+					type: "item"
+					item: {
+						id: "naturesaura:nature_altar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4D4039C68F221947"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "57A6D58BC25C1135"
+			x: 16.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:gold_brick"
+				count: 1
+			}
+			dependencies: [
+				"3BB7459DBA45B6CE"
+				"1D0524BD58A3A1F9"
+			]
+			dep_line_visibility: {
+				1D0524BD58A3A1F9: false
+			}
+			tasks: [
+				{
+					id: "5FCF2E38FB3AA211"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "486C869B2AA01D7B"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "66545860B1832C28"
+			x: 18.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:infused_iron"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"57A6D58BC25C1135"
+			]
+			tasks: [
+				{
+					id: "1C623EAB7A9D483D"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0B15174F2C64C526"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "2AF2BBDC918B7DD9"
+			x: 18.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:infused_stone"
+				count: 1
+			}
+			dependencies: [
+				"57A6D58BC25C1135"
+			]
+			tasks: [
+				{
+					id: "3EF11949E708B740"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_stone"
+						count: 1
+					}
+					count: 8L
+				}
+				{
+					id: "215A17AFB1A54DF0"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_brick"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "32A3BDA564BB8098"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "4937FACE2C468BC5"
+			x: 16.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:tainted_gold"
+				count: 1
+			}
+			dependencies: [
+				"57A6D58BC25C1135"
+			]
+			tasks: [
+				{
+					id: "33267ECCE3AB790D"
+					type: "item"
+					item: {
+						id: "naturesaura:tainted_gold"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "49B78EFFB3420B92"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "013122D9DC358880"
+			x: 20.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:aura_cache"
+				count: 1
+			}
+			dependencies: [
+				"66545860B1832C28"
+				"2AF2BBDC918B7DD9"
+			]
+			tasks: [
+				{
+					id: "66F6320F32D2FA34"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_cache"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "25307A36BC483D72"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3884BDD55827DB58"
+			x: 20.5d
+			y: -4.0d
+			icon: {
+				id: "naturesaura:aura_detector"
+				count: 1
+			}
+			dependencies: [
+				"2AF2BBDC918B7DD9"
+				"2F796562B26840D0"
+			]
+			dep_line_visibility: {
+				2F796562B26840D0: false
+			}
+			tasks: [
+				{
+					id: "1349FAB349AD4551"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_detector"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6DDE839561492D65"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "5CF8518A43AE8C01"
+			x: 18.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:infused_iron_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"66545860B1832C28"
+				"12FE49A1227A4CE1"
+			]
+			dep_line_visibility: {
+				12FE49A1227A4CE1: false
+			}
+			tasks: [
+				{
+					id: "12BB19C82ADFAA3C"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_pickaxe"
+						count: 1
+					}
+				}
+				{
+					id: "512C90A819B7A5D0"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_axe"
+						count: 1
+					}
+				}
+				{
+					id: "3AF3AD0ABE4765B4"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_shovel"
+						count: 1
+					}
+				}
+				{
+					id: "722A60FF4E0EBECA"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_hoe"
+						count: 1
+					}
+				}
+				{
+					id: "3C14430A1626F054"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38F0277CCA7FAD1B"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "7E9CA7040CB29657"
+			x: 16.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:infused_iron_chest"
+				count: 1
+			}
+			dependencies: [
+				"66545860B1832C28"
+				"12FE49A1227A4CE1"
+			]
+			dep_line_visibility: {
+				12FE49A1227A4CE1: false
+			}
+			tasks: [
+				{
+					id: "585AE4FF9D131C27"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "537DC4319BAFEE90"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_chest"
+						count: 1
+					}
+				}
+				{
+					id: "6411E5C1F18D0FBC"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_pants"
+						count: 1
+					}
+				}
+				{
+					id: "026DEB90B8241564"
+					type: "item"
+					item: {
+						id: "naturesaura:infused_iron_shoes"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BEED3152633E7E2"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "1E6C96C504D88613"
+			x: 12.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:range_visualizer"
+				count: 1
+			}
+			dependencies: [
+				"12FE49A1227A4CE1"
+				"66545860B1832C28"
+			]
+			dep_line_visibility: {
+				66545860B1832C28: false
+			}
+			tasks: [
+				{
+					id: "112D3ABF1B280127"
+					type: "item"
+					item: {
+						id: "naturesaura:range_visualizer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6CF33444BB708550"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "08A9A38ECC51B586"
+			x: 20.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:flower_generator"
+				count: 1
+			}
+			dependencies: [
+				"66545860B1832C28"
+				"7E2471893CCC61ED"
+			]
+			dep_line_visibility: {
+				7E2471893CCC61ED: false
+			}
+			tasks: [
+				{
+					id: "2A4E6639DCBCFDB3"
+					type: "item"
+					item: {
+						id: "naturesaura:flower_generator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "73F33226057AB8AA"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "25EF3DE828A18A34"
+			x: 20.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:moss_generator"
+				count: 1
+			}
+			dependencies: [
+				"08A9A38ECC51B586"
+			]
+			tasks: [
+				{
+					id: "6FA1CAE8BCEB164E"
+					type: "item"
+					item: {
+						id: "naturesaura:moss_generator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E8DA3AC6CD67AEE"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "53696232FCB58092"
+			x: 25.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:soul_sand"
+				count: 1
+			}
+			shape: "diamond"
+			size: 1.5d
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"78717E082071941D"
+			]
+			dep_line_visibility: {
+				78717E082071941D: false
+			}
+			tasks: [
+				{
+					id: "593A50ADBA4417B9"
+					type: "dimension"
+					dimension: "minecraft:the_nether"
+				}
+				{
+					id: "6FBE488C5A987429"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_bottle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "55C6A8DADC840D13"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "5876031EBE65C7AA"
+			x: 27.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:token_fear"
+				count: 1
+			}
+			dependencies: [
+				"53696232FCB58092"
+			]
+			tasks: [
+				{
+					id: "0189B4FDCB6773DF"
+					type: "item"
+					item: {
+						id: "naturesaura:token_fear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2441E9FE14157521"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "55732384EB52B5E4"
+			x: 27.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:token_sorrow"
+				count: 1
+			}
+			dependencies: [
+				"53696232FCB58092"
+			]
+			tasks: [
+				{
+					id: "4C56B7AEB039EFF8"
+					type: "item"
+					item: {
+						id: "naturesaura:token_sorrow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "47373C2517021DF2"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "368FFF50DCA37ADE"
+			x: 27.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:token_anger"
+				count: 1
+			}
+			dependencies: [
+				"53696232FCB58092"
+			]
+			tasks: [
+				{
+					id: "33CC1F9BCC1F3B44"
+					type: "item"
+					item: {
+						id: "naturesaura:token_anger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "445BC1CEC02E70A2"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "56047F49DFC0D68A"
+			x: 29.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:offering_table"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"5876031EBE65C7AA"
+				"55732384EB52B5E4"
+			]
+			tasks: [
+				{
+					id: "43242F5F81B26007"
+					type: "item"
+					item: {
+						id: "naturesaura:offering_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "080D96741DF39202"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "318D43E89B1F5B38"
+			x: 31.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:calling_spirit"
+				count: 1
+			}
+			dependencies: [
+				"56047F49DFC0D68A"
+			]
+			tasks: [
+				{
+					id: "0A5508FCA23CA758"
+					type: "item"
+					item: {
+						id: "naturesaura:calling_spirit"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "03478DD91AC6BDF1"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2F313579FBDB5A47"
+			x: 33.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:sky_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"318D43E89B1F5B38"
+			]
+			tasks: [
+				{
+					id: "17F8C7B05A57FDFB"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_ingot"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1A00D88978BBAF0C"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "35E8B9457A8E86FA"
+			x: 31.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:token_euphoria"
+				count: 1
+			}
+			dependencies: [
+				"318D43E89B1F5B38"
+				"7E2471893CCC61ED"
+			]
+			dep_line_visibility: {
+				7E2471893CCC61ED: false
+			}
+			tasks: [
+				{
+					id: "048BB7B1ECD345DC"
+					type: "item"
+					item: {
+						id: "naturesaura:token_euphoria"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3ED9D2FBE292B4EA"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "79862EF156A8ADA6"
+			x: 33.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:token_terror"
+				count: 1
+			}
+			dependencies: [
+				"318D43E89B1F5B38"
+				"5876031EBE65C7AA"
+			]
+			dep_line_visibility: {
+				5876031EBE65C7AA: false
+			}
+			tasks: [
+				{
+					id: "1952FBD045445F63"
+					type: "item"
+					item: {
+						id: "naturesaura:token_terror"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "300D783137994A63"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "40FA4350AE7F0E48"
+			x: 31.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:token_rage"
+				count: 1
+			}
+			dependencies: [
+				"318D43E89B1F5B38"
+				"368FFF50DCA37ADE"
+			]
+			tasks: [
+				{
+					id: "753B1DDAA0FE099A"
+					type: "item"
+					item: {
+						id: "naturesaura:token_rage"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6B72F84A30410F0A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "4EC35E566D25D249"
+			x: 33.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:token_grief"
+				count: 1
+			}
+			dependencies: [
+				"318D43E89B1F5B38"
+				"55732384EB52B5E4"
+			]
+			dep_line_visibility: {
+				55732384EB52B5E4: false
+			}
+			tasks: [
+				{
+					id: "3E588E474B269F19"
+					type: "item"
+					item: {
+						id: "naturesaura:token_grief"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3989A521F77E3BFB"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "2EF28EEA8DF1F1A0"
+			x: 33.5d
+			y: -4.0d
+			icon: {
+				id: "naturesaura:generator_limit_remover"
+				count: 1
+			}
+			dependencies: [
+				"79862EF156A8ADA6"
+				"35E8B9457A8E86FA"
+			]
+			tasks: [
+				{
+					id: "2643BCA0B8FA5FC0"
+					type: "item"
+					item: {
+						id: "naturesaura:generator_limit_remover"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7AB2612CA2B9FED4"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "7F183BC31E6587AA"
+			x: 31.5d
+			y: -4.0d
+			icon: {
+				id: "naturesaura:lower_limiter"
+				count: 1
+			}
+			dependencies: [
+				"2EF28EEA8DF1F1A0"
+				"374FB978CFF65069"
+			]
+			dep_line_visibility: {
+				374FB978CFF65069: false
+			}
+			tasks: [
+				{
+					id: "7ADBA097D095A356"
+					type: "item"
+					item: {
+						id: "naturesaura:lower_limiter"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "74850CE1CE3E930E"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "51128F8E0F3351FF"
+			x: 29.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:crushing_catalyst"
+				count: 1
+			}
+			dependencies: [
+				"368FFF50DCA37ADE"
+			]
+			tasks: [
+				{
+					id: "5CD7B70D2A8F27A2"
+					type: "item"
+					item: {
+						id: "naturesaura:crushing_catalyst"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5D4542AA6A717E73"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "136EA8D0A020F85F"
+			x: 35.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:conversion_catalyst"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+			]
+			tasks: [
+				{
+					id: "6317BF533735B1A4"
+					type: "item"
+					item: {
+						id: "naturesaura:conversion_catalyst"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "758DFA8979A8833B"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "59925D8C485CFA6E"
+			x: 27.5d
+			y: -4.0d
+			icon: {
+				id: "naturesaura:furnace_heater"
+				count: 1
+			}
+			dependencies: [
+				"5876031EBE65C7AA"
+			]
+			tasks: [
+				{
+					id: "40BDC9819B22566A"
+					type: "item"
+					item: {
+						id: "naturesaura:furnace_heater"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "281EC4033C3F3D26"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2E43C1FA1DF9ABD1"
+			x: 27.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:oak_generator"
+				count: 1
+			}
+			dependencies: [
+				"5876031EBE65C7AA"
+			]
+			tasks: [
+				{
+					id: "74AEEF4278F19F5A"
+					type: "item"
+					item: {
+						id: "naturesaura:oak_generator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3913A8918055B1FC"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "1EEDDD2B1194F4F2"
+			x: 29.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:animal_generator"
+				count: 1
+			}
+			dependencies: [
+				"55732384EB52B5E4"
+			]
+			tasks: [
+				{
+					id: "0CE02AB7EC0C0623"
+					type: "item"
+					item: {
+						id: "naturesaura:animal_generator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2493268827A32E22"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "43DBC5906FC44139"
+			x: 35.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:sky_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+			]
+			tasks: [
+				{
+					id: "642DCC865623FBE0"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_pickaxe"
+						count: 1
+					}
+				}
+				{
+					id: "1CD144D1A4770842"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_axe"
+						count: 1
+					}
+				}
+				{
+					id: "67A89E37D3656E72"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_shovel"
+						count: 1
+					}
+				}
+				{
+					id: "111DECC4FE77F697"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_hoe"
+						count: 1
+					}
+				}
+				{
+					id: "7C28A9B6D1048966"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "25204BD9D1C43650"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "5154EFD7DE971246"
+			x: 37.5d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:sky_chest"
+				count: 1
+			}
+			dependencies: [
+				"43DBC5906FC44139"
+			]
+			tasks: [
+				{
+					id: "73F035AF39BAA78A"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "49838FF9332DCF4E"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_chest"
+						count: 1
+					}
+				}
+				{
+					id: "4673D8603E35A1B9"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_pants"
+						count: 1
+					}
+				}
+				{
+					id: "6DFA7AB5162D789A"
+					type: "item"
+					item: {
+						id: "naturesaura:sky_shoes"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1927F691B4CC2208"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "6843098A3B358F6D"
+			x: 35.5d
+			y: -4.0d
+			icon: {
+				id: "naturesaura:aura_trove"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+				"013122D9DC358880"
+			]
+			dep_line_visibility: {
+				013122D9DC358880: false
+			}
+			tasks: [
+				{
+					id: "1B7482AEDB003E50"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_trove"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4FE04847DD2017A6"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "275FC4855F99B8AA"
+			x: 37.5d
+			y: -4.0d
+			icon: {
+				id: "naturesaura:light_staff"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+				"79862EF156A8ADA6"
+			]
+			dep_line_visibility: {
+				2F313579FBDB5A47: false
+			}
+			tasks: [
+				{
+					id: "7BA8D4B7C9C4C968"
+					type: "item"
+					item: {
+						id: "naturesaura:light_staff"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5F7FC5DA8308B39C"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "570D1B55DE85D437"
+			x: 35.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:depth_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"2F313579FBDB5A47"
+			]
+			tasks: [
+				{
+					id: "0B1500E5AADE20BB"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "59287B31D85A3C72"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "29EB2AF70EE8CF13"
+			x: 37.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:depth_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"570D1B55DE85D437"
+			]
+			tasks: [
+				{
+					id: "0B73E79D5B64CB08"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_pickaxe"
+						count: 1
+					}
+				}
+				{
+					id: "7B4B0DD2B035CA6B"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_axe"
+						count: 1
+					}
+				}
+				{
+					id: "27910AA0A85858DC"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_shovel"
+						count: 1
+					}
+				}
+				{
+					id: "603440C3376A8854"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_hoe"
+						count: 1
+					}
+				}
+				{
+					id: "4CE683A2525E41ED"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51D878FD5EAA6054"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "17B22327B84A7D22"
+			x: 39.5d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:depth_chest"
+				count: 1
+			}
+			dependencies: [
+				"29EB2AF70EE8CF13"
+			]
+			tasks: [
+				{
+					id: "54C7E2709CB1B1D6"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "56EC036FD1C580CD"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_chest"
+						count: 1
+					}
+				}
+				{
+					id: "31B9E57641F815B3"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_pants"
+						count: 1
+					}
+				}
+				{
+					id: "4DC85AD38FD31CAF"
+					type: "item"
+					item: {
+						id: "naturesaura:depth_shoes"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0EA4C2DBEA2395E9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "69755CE9B96E652D"
+			x: 31.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:break_prevention"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+				"5876031EBE65C7AA"
+			]
+			dep_line_visibility: {
+				5876031EBE65C7AA: false
+			}
+			tasks: [
+				{
+					id: "2F16F25B76869F70"
+					type: "item"
+					item: {
+						id: "naturesaura:break_prevention"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "78CAE65A3B75BF1A"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "626E1E7038124251"
+			x: 33.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:animal_spawner"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+				"35E8B9457A8E86FA"
+			]
+			dep_line_visibility: {
+				35E8B9457A8E86FA: false
+			}
+			tasks: [
+				{
+					id: "4E8506A851ED7CB3"
+					type: "item"
+					item: {
+						id: "naturesaura:animal_spawner"
+						count: 1
+					}
+				}
+				{
+					id: "1939E0284D98794F"
+					type: "item"
+					item: {
+						id: "naturesaura:birth_spirit"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5F6046B9BADDF2C6"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "3CC1DB6860BDB7F0"
+			x: 35.5d
+			y: 4.0d
+			icon: {
+				id: "naturesaura:effect_powder"
+				count: 1
+			}
+			dependencies: [
+				"2F313579FBDB5A47"
+			]
+			tasks: [
+				{
+					id: "6C31CC191CBE34E0"
+					type: "item"
+					item: {
+						id: "naturesaura:effect_powder"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "216BF90693DA9E45"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "78B27BE198D3449A"
+			x: 37.5d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:rf_converter"
+				count: 1
+			}
+			dependencies: [
+				"136EA8D0A020F85F"
+			]
+			tasks: [
+				{
+					id: "1A9C23DCB64A3399"
+					type: "item"
+					item: {
+						id: "naturesaura:rf_converter"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2F38ACDFF58862AE"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "349DF7EF5FE258EE"
+			x: 44.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:end_stone"
+				count: 1
+			}
+			shape: "diamond"
+			size: 1.5d
+			dependencies: [
+				"45C594487A04A220"
+				"78717E082071941D"
+			]
+			dep_line_visibility: {
+				78717E082071941D: false
+			}
+			tasks: [
+				{
+					id: "5DC853D9B8061DA0"
+					type: "dimension"
+					dimension: "minecraft:the_end"
+				}
+				{
+					id: "06B28E1D55D61FFD"
+					type: "item"
+					item: {
+						id: "naturesaura:aura_bottle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "50DFECAAAE723B7E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3F2F29F507C232AE"
+			x: 46.0d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:end_flower"
+				count: 1
+			}
+			dependencies: [
+				"349DF7EF5FE258EE"
+				"56DD9DBDFA9C2608"
+			]
+			tasks: [
+				{
+					id: "40FC3DC5FC9ECF70"
+					type: "item"
+					item: {
+						id: "naturesaura:end_flower"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D4E6480BFF2248D"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "566665425A25FEA4"
+			x: 48.0d
+			y: 0.0d
+			icon: {
+				id: "naturesaura:eye_improved"
+				count: 1
+			}
+			dependencies: [
+				"3F2F29F507C232AE"
+				"2F313579FBDB5A47"
+			]
+			dep_line_visibility: {
+				2F313579FBDB5A47: false
+			}
+			tasks: [
+				{
+					id: "476735E253453BCF"
+					type: "item"
+					item: {
+						id: "naturesaura:eye_improved"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C7740A0C8FA8A5B"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "353AB7124D3EFE7D"
+			x: 44.0d
+			y: -2.0d
+			icon: {
+				id: "naturesaura:chorus_generator"
+				count: 1
+			}
+			dependencies: [
+				"349DF7EF5FE258EE"
+				"40FA4350AE7F0E48"
+			]
+			dep_line_visibility: {
+				40FA4350AE7F0E48: false
+			}
+			tasks: [
+				{
+					id: "76E0228C75BAA42F"
+					type: "item"
+					item: {
+						id: "naturesaura:chorus_generator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "457F54831553B4EC"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "218A8E7166EA85CD"
+			x: 44.0d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:ender_crate"
+				count: 1
+			}
+			dependencies: [
+				"349DF7EF5FE258EE"
+			]
+			tasks: [
+				{
+					id: "7FA3D8B54560ADAE"
+					type: "item"
+					item: {
+						id: "naturesaura:ender_crate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3332EFE8AF2FC2C5"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "231063EDF4E24263"
+			x: 46.0d
+			y: 2.0d
+			icon: {
+				id: "naturesaura:spawn_lamp"
+				count: 1
+			}
+			dependencies: [
+				"349DF7EF5FE258EE"
+				"79862EF156A8ADA6"
+			]
+			dep_line_visibility: {
+				79862EF156A8ADA6: false
+			}
+			tasks: [
+				{
+					id: "37C3FA0D3F51498A"
+					type: "item"
+					item: {
+						id: "naturesaura:spawn_lamp"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "08468A81A6ACDBE0"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "23D046322D3CC405"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 23.5d
+			y: 0.0d
+		}
+		{
+			id: "030AE19DFD3BC5A6"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 42.0d
+			y: 0.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "0EC8558665723840"
+}

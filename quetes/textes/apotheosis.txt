@@ -1,0 +1,541 @@
+# Textes du chapitre « apotheosis » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:apotheosis]
+titre: Apotheosis
+sous-titre:
+
+
+[ap_depart]
+# tâche : obtenir patchouli:guide_book x1
+# note : livre de guide d'Apotheosis (Patchouli) : 1 livre + 1 lingot d'or. Quatre parties : aventure (affixes, gemmes, niveaux de monde), enchantement, potions, générateurs. L'objet patchouli:guide_book sert à tous les livres Patchouli : la quête accepte n'importe lequel
+titre: La Chronique des ombres
+sous-titre:
+
+
+[ap_attributs]
+# tâche : case à cocher
+# après : ap_depart
+# note : Apothic Attributes : bouton « Show Attributes » dans l'inventaire, qui liste chaque attribut avec sa base et ses modificateurs. Nouveaux attributs décrits dans le livre : chance et dégâts critiques, vol de vie, perçage d'armure, dégâts de feu et de froid, vitesse de minage, vitesse de tir... Le mod ajoute aussi des potions à l'alambic (résistance, hâte, absorption, vitalité, savoir ancien, et leurs contraires)
+titre: La fenêtre des attributs
+sous-titre:
+
+
+[ap_affixe]
+# tâche : case à cocher
+# après : ap_depart
+# note : outil, arme ou armure avec des bonus et une rareté : commun, peu commun, rare, épique, mythique. Sources (succès du mod) : coffres, monstres, envahisseurs, marchand ambulant. Tant qu'aucun niveau de monde n'a été activé, l'objet s'affiche « Unidentified »
+titre: Un objet à affixes
+sous-titre:
+
+
+[ap_niveaux]
+# tâche : case à cocher
+# après : ap_affixe
+# note : Ctrl+T ouvre l'écran. Cinq niveaux propres à chaque joueur : Haven, Frontier, Ascent, Summit, Pinnacle. Un niveau se débloque par un succès puis s'active à la main dans cet écran. Plafond du serveur (apotheosis.js) : Frontier au palier 1, Ascent au palier 2, Summit au palier 3, Pinnacle au palier 4 ; au-dessus, le joueur est ramené au niveau permis. Poids des raretés lus dans rarities/ : Haven = commun 600, peu commun 360, rare 40 ; l'épique apparaît en Frontier (10 sur 1000), le mythique en Summit
+titre: Les niveaux de monde
+sous-titre:
+
+
+[ap_frontier]
+# tâche : case à cocher
+# après : ap_niveaux
+# note : succès : porter un objet à affixes dans chaque emplacement d'armure et en tenir un en main (toute rareté). À activer ensuite avec Ctrl+T. Les envahisseurs n'apparaissent qu'à partir de Frontier. Enchantement : Eterna plafonnée à 30 en Haven, 45 en Frontier (modificateurs max_eterna -70 et -55, en supposant une base de 100)
+titre: Niveau Frontier
+sous-titre:
+
+
+[ap_gemme]
+# tâche : obtenir apotheosis:gem x1
+# après : ap_affixe
+# note : coffres, rarement les monstres, plus souvent les boss. Six puretés : cracked, chipped, flawed, normal, flawless, perfect. Chaque gemme indique dans quels objets elle se sertit ; son bonus change selon l'objet
+titre: Une gemme
+sous-titre:
+
+
+[ap_sertir]
+# tâche : case à cocher
+# après : ap_gemme
+# note : table de forgeron (objet + gemme), ou prendre la gemme et faire un clic droit sur l'objet dans un inventaire. L'objet doit avoir une châsse libre
+titre: Sertir une gemme
+sous-titre:
+
+
+[ap_sceau_sertissage]
+# tâche : obtenir apotheosis:sigil_of_socketing x1
+# après : ap_ardoise, ap_sertir
+# note : donne 3 : 4 poussières de gemme, 1 poudre à canon, 3 ardoises, 1 éclat d'améthyste. Ajoute une châsse à un objet, deux châsses au maximum par ce moyen (max_sockets = 2)
+titre: Sceau de sertissage
+sous-titre:
+
+
+[ap_poussiere]
+# tâche : obtenir apotheosis:gem_dust x2
+# après : ap_gemme
+# note : au début : faire tomber une enclume sur une gemme posée au sol. Ensuite la table de récupération : 1 à 2 poussières pour une gemme cracked, jusqu'à 5 à 10 pour une perfect
+titre: Poussière de gemme
+sous-titre:
+
+
+[ap_ardoise]
+# tâche : obtenir apotheosis:gem_fused_slate x8
+# après : ap_poussiere
+# note : donne 8 : 8 ardoises des abîmes (deepslate) autour d'1 poussière de gemme. Base de tous les sceaux et des runes
+titre: Ardoise fusionnée
+sous-titre:
+
+
+[ap_recuperation]
+# tâche : obtenir apotheosis:salvaging_table x1
+# après : ap_poussiere, ap_frontier
+# note : 3 lingots de cuivre, 1 pioche en fer, 1 table de forgeron, 1 hache en fer, 2 poussières de gemme, 1 seau de lave. Détruit un objet à affixes contre 1 à 4 matériaux de sa rareté ; marche aussi sur les gemmes et l'équipement ordinaire (armure en fer : 1 à 3 lingots)
+titre: Table de récupération
+sous-titre:
+
+
+[ap_metal]
+# tâche : obtenir apotheosis:mysterious_scrap_metal x1
+# après : ap_recuperation
+# note : matériau des objets communs
+titre: Métal mystérieux
+sous-titre:
+
+
+[ap_tissu]
+# tâche : obtenir apotheosis:timeworn_fabric x1
+# après : ap_recuperation
+# note : matériau des objets peu communs
+titre: Tissu usé par le temps
+sous-titre:
+
+
+[ap_eclat]
+# tâche : obtenir apotheosis:luminous_crystal_shard x1
+# après : ap_recuperation
+# note : matériau des objets rares
+titre: Éclat de cristal lumineux
+sous-titre:
+
+
+[ap_renaissance]
+# tâche : obtenir apotheosis:sigil_of_rebirth x6
+# après : ap_ardoise
+# note : donne 6 : 6 ardoises fusionnées + 3 poussières de gemme. Carburant des tables de reforge
+titre: Sceau de renaissance
+sous-titre:
+
+
+[ap_reforge_simple]
+# tâche : obtenir apotheosis:simple_reforging_table x1
+# après : ap_recuperation, ap_renaissance
+# note : 1 lingot de fer, 2 poussières de gemme, 1 table d'enchantement, 3 pierres lisses. Donne de nouveaux affixes à un objet, même sans affixes, jusqu'à la rareté rare. Trois choix proposés. Coûts de base : commun = 2 niveaux, 1 matériau, 0 sceau ; peu commun = 5 niveaux, 2 matériaux, 1 sceau ; rare = 15 niveaux, 2 matériaux, 2 sceaux
+titre: Table de reforge simple
+sous-titre:
+
+
+[ap_envahisseur]
+# tâche : case à cocher
+# après : ap_frontier
+# note : monstre renforcé annoncé par un bruit, un message et un faisceau de lumière ; jamais en Haven (chance d'apparition 0). Lâche toujours un objet à affixes de sa rareté, plus (table boss_drops) une gemme (30) ou un sceau de malice (25) sur 100. Donjons souterrains d'Apotheosis avec un envahisseur en cage et des coffres. L'objet « Apothic Invader Summoner » n'a ni recette ni butin : il ne s'obtient pas en survie
+titre: Vaincre un envahisseur
+sous-titre:
+
+
+[ap_ascent]
+# tâche : case à cocher
+# après : ap_envahisseur, p_palier2
+# note : succès : armure complète et arme de rareté peu commune au moins, et un envahisseur vaincu. Fermé par le serveur avant le palier 2. Eterna plafonnée à 60. Épique : 100 sur 1000
+titre: Niveau Ascent
+sous-titre:
+
+
+[ap_sables]
+# tâche : obtenir apotheosis:arcane_sands x2
+# après : ap_ascent
+# note : matériau des objets épiques, par la table de récupération
+titre: Sables arcaniques
+sous-titre:
+
+
+[ap_reforge]
+# tâche : obtenir apotheosis:reforging_table x1
+# après : ap_sables, ap_reforge_simple
+# note : recette retirée avant le palier 2. 1 lingot de netherite, 2 sables arcaniques, la table simple, 3 blocs de briques du Nether. Seule table pour l'épique (30 niveaux, 2 matériaux, 4 sceaux) et le mythique (50 niveaux, 3 matériaux, 5 sceaux)
+titre: Table de reforge
+sous-titre:
+
+
+[ap_taille]
+# tâche : obtenir apotheosis:gem_cutting_table x1
+# après : ap_ascent, ap_poussiere
+# note : recette retirée avant le palier 2. 2 pierres lisses, 1 cisaille, 4 planches, 1 poussière de gemme
+titre: Table de taille de gemmes
+sous-titre:
+
+
+[ap_tailler]
+# tâche : case à cocher
+# après : ap_taille
+# note : deux gemmes identiques de même pureté + poussière + matériaux de rareté donnent une gemme de la pureté suivante. Coûts lus dans gem_cutting/ : recette « cracked » = 1 poussière, 3 métaux, 1 tissu ; « chipped » = 3 poussières, 9 métaux, 3 tissus, 1 éclat ; « flawless » = 9 poussières, 27 éclats, 9 sables, 3 perles (non vérifié : si le nom désigne la pureté de départ ou d'arrivée). L'écrin à gemmes (3 verres, 4 basaltes, la table de taille, 1 coffre de l'Ender) stocke les gemmes et fait la même amélioration
+titre: Améliorer une gemme
+sous-titre:
+
+
+[ap_retrait]
+# tâche : obtenir apotheosis:sigil_of_withdrawal x1
+# après : ap_ascent, ap_ardoise
+# note : donne 4 : 4 ardoises fusionnées, 1 bâton de blaze, 2 perles de l'Ender, 1 seau de lave, 1 poussière. À la table de forgeron, retire toutes les gemmes d'un objet et rend l'objet et les gemmes
+titre: Sceau de retrait
+sous-titre:
+
+
+[ap_charme]
+# tâche : obtenir apotheosis:potion_charm x1
+# après : ap_ascent
+# facultative
+# note : 3 potions identiques + 6 poudres de blaze. Clic droit pour l'allumer : applique l'effet tant qu'il est actif dans l'inventaire ou dans l'emplacement Charme de Curios, en perdant de la durabilité. Rendu incassable par infusion (Eterna 100, donc Pinnacle)
+titre: Charme de potion
+sous-titre:
+
+
+[ap_summit]
+# tâche : case à cocher
+# après : ap_reforge, p_palier3
+# note : succès : équipement complet rare au moins et le Wither vaincu. Fermé par le serveur avant le palier 3. Eterna plafonnée à 75. Mythique : 50 sur 1000 ; plus aucun objet commun
+titre: Niveau Summit
+sous-titre:
+
+
+[ap_perle]
+# tâche : obtenir apotheosis:godforged_pearl x3
+# après : ap_summit
+# note : matériau des objets mythiques, par la table de récupération
+titre: Perle forgée par les dieux
+sous-titre:
+
+
+[ap_augmentation]
+# tâche : obtenir apotheosis:augmenting_table x1
+# après : ap_perle
+# note : recette retirée avant le palier 3. 1 étoile du Nether, 2 perles forgées par les dieux, 1 table d'enchantement, 3 pierres noires polies. Améliore ou retire au sort un seul affixe d'un objet en gardant les autres
+titre: Table d'augmentation
+sous-titre:
+
+
+[ap_amelioration]
+# tâche : obtenir apotheosis:sigil_of_enhancement x4
+# après : ap_augmentation
+# note : recette retirée avant le palier 3. Donne 4 : 4 poussières de gemme, 4 ardoises fusionnées, 1 perle. Carburant de la table d'augmentation
+titre: Sceau d'amélioration
+sous-titre:
+
+
+[ap_pinnacle]
+# tâche : case à cocher
+# après : ap_augmentation, p_palier4
+# note : succès : équipement complet épique au moins et l'Ender Dragon vaincu. Fermé par le serveur avant le palier 4. Plus de plafond d'Eterna (100). Mythique : 250 sur 1000
+titre: Niveau Pinnacle
+sous-titre:
+
+
+[ap_e_table]
+# tâche : obtenir minecraft:enchanting_table x1
+# après : ap_depart
+# note : Apothic Enchanting ajoute trois statistiques, affichées sur les blocs et dans la table : Eterna (niveau d'enchantement maximal), Quanta (hasard), Arcana (enchantements rares plus fréquents et plus nombreux). Le bouton « ? » de la table liste les enchantements possibles. L'Apothic Enchanting Table (1 tome, 2 diamants, 4 obsidiennes) n'est qu'une variante décorative
+titre: La table d'enchantement
+sous-titre:
+
+
+[ap_e_bibliotheques]
+# tâche : obtenir minecraft:bookshelf x15
+# après : ap_e_table
+# note : livre du mod : une bibliothèque vanilla donne 2 d'Eterna, quinze font le niveau 30. Bougies pour l'Arcana, crânes pour la Quanta (+5 chacun)
+titre: Quinze bibliothèques
+sous-titre:
+
+
+[ap_e_tome_recup]
+# tâche : obtenir apothic_enchanting:scrap_tome x1
+# après : ap_e_table
+# note : donne 8 : 8 livres autour d'1 enclume. À l'enclume avec un objet enchanté : détruit l'objet et rend la moitié de ses enchantements (arrondie au-dessus) sur un livre
+titre: Tome de récupération
+sous-titre:
+
+
+[ap_e_toile]
+# tâche : obtenir apothic_enchanting:prismatic_web x1
+# après : ap_e_table
+# facultative
+# note : 4 éclats de prismarine autour d'1 toile d'araignée (toile : 8 ficelles + 1 rayon de miel). À l'enclume, retire toutes les malédictions d'un objet
+titre: Toile prismatique
+sous-titre:
+
+
+[ap_e_mer]
+# tâche : obtenir apothic_enchanting:seashelf x1
+# après : ap_e_bibliotheques
+# note : 6 briques de prismarine, 1 fiole d'eau, 1 bibliothèque, 1 poisson-globe (aussi : 4 bambous + 1 poisson). +3 Eterna jusqu'à 45, +3 Arcana. Seule voie vers 45 au palier 1 : celle du Nether demande un blaze. Il faut être en Frontier pour dépasser 30
+titre: Bibliothèque marine
+sous-titre:
+
+
+[ap_e_infusion]
+# tâche : obtenir apothic_enchanting:infused_seashelf x1
+# après : ap_e_mer, ap_frontier
+# note : l'infusion est une recette faite dans la table d'enchantement : poser l'objet, la troisième ligne s'allume si les statistiques conviennent ; coût 3 lapis et les niveaux de l'Eterna demandée. Bibliothèque marine infusée : Eterna 45, Quanta 15, Arcana 10 au moins. Elle donne +5 Eterna jusqu'à 60 et +5 Arcana
+titre: Première infusion
+sous-titre:
+
+
+[ap_e_mer_cristal]
+# tâche : obtenir apothic_enchanting:crystal_seashelf x1
+# après : ap_e_infusion
+# note : 3 cristaux de prismarine + 1 bibliothèque marine infusée. +5 Eterna (max 60), +3 Quanta, +5 Arcana. Variante « Heart-Forged » : 1 cœur de la mer + 5 éclats de prismarine + 1 infusée, +15 Eterna et +20 Arcana. Seashelf of Aquatic Filtration (4 briques de prismarine, 2 infusées, 3 dalles) : jusqu'à six livres qui interdisent leurs enchantements
+titre: Bibliothèque marine cristalline
+sous-titre:
+
+
+[ap_e_tome_sup]
+# tâche : obtenir apothic_enchanting:improved_scrap_tome x1
+# après : ap_e_infusion, ap_e_tome_recup
+# note : infusion d'un tome de récupération (donne 4) : Eterna 45, Quanta 25 à 50, Arcana 35. Rend tous les enchantements de l'objet, qui est détruit
+titre: Tome de récupération supérieur
+sous-titre:
+
+
+[ap_e_tomes]
+# tâche : obtenir apothic_enchanting:weapon_tome x1
+# après : ap_e_bibliotheques, p_palier2
+# note : livres qui ne reçoivent que les enchantements d'un type d'objet et deviennent un livre enchanté. Tous demandent un bâton ou de la poudre de blaze. Armes : 2 livres + 1 poudre (donne 2). Casque 5 livres, plastron 8, jambières 7, bottes 4, pioche 3 livres + bâton, arc, canne à pêche, « autres » 6 livres : chacun avec 1 bâton de blaze
+titre: Tomes par type d'objet
+sous-titre:
+
+
+[ap_e_bibliotheque_ench]
+# tâche : obtenir apothic_enchanting:library x1
+# après : ap_e_tomes, ap_e_infusion
+# note : 4 coffres de l'Ender, 4 bibliothèques infusées (marines ou infernales), 1 table d'enchantement. Stocke les enchantements des livres en points ; un clic retire un niveau, Maj+clic le plus haut possible. Capacité : niveau XVI
+titre: Bibliothèque d'enchantements
+sous-titre:
+
+
+[ap_e_tome_extraction]
+# tâche : obtenir apothic_enchanting:extraction_tome x1
+# après : ap_e_tome_sup, p_palier2
+# note : infusion d'un tome supérieur (donne 4) : Eterna 60, Quanta 25 à 75, Arcana 45. Rend tous les enchantements sans détruire l'objet. Eterna 60 demande le niveau Ascent
+titre: Tome d'extraction
+sous-titre:
+
+
+[ap_e_enfer]
+# tâche : obtenir apothic_enchanting:hellshelf x1
+# après : ap_e_bibliotheques, p_palier2
+# note : 6 blocs de briques du Nether, 1 bâton de blaze, 1 bibliothèque, 1 potion de régénération. +3 Eterna (max 45), +3 Quanta
+titre: Bibliothèque infernale
+sous-titre:
+
+
+[ap_e_enfer_infusee]
+# tâche : obtenir apothic_enchanting:infused_hellshelf x1
+# après : ap_e_enfer
+# note : infusion : Eterna 45, Quanta 30, Arcana 0. +5 Eterna (max 60), +5 Quanta
+titre: Bibliothèque infernale infusée
+sous-titre:
+
+
+[ap_e_enfer_ardente]
+# tâche : obtenir apothic_enchanting:blazing_hellshelf x1
+# après : ap_e_enfer_infusee
+# note : 3 boules de feu, 1 infusée, 3 poudres de blaze. +10 Eterna (max 65), +10 Quanta, -1 indice. Variante lumineuse : 3 blocs de pierre lumineuse + 1 infusée, +5 Eterna (max 60), +5 Quanta, +3.33 Arcana
+titre: Bibliothèque infernale ardente
+sous-titre:
+
+
+[ap_e_vision]
+# tâche : obtenir apothic_enchanting:sightshelf x1
+# après : ap_e_enfer_infusee
+# facultative
+# note : 4 blocs d'or, 2 infernales infusées, 1 potion de vision nocturne, 1 œil de l'Ender, 1 longue-vue. +1 indice : la table montre un enchantement de plus avant de payer. Version supérieure (+2) : 4 blocs d'émeraude, 2 lingots de netherite, 2 potions longues de vision nocturne
+titre: Bibliothèque de vision
+sous-titre:
+
+
+[ap_e_abimes_dormante]
+# tâche : obtenir apothic_enchanting:dormant_deepshelf x1
+# après : ap_e_infusion
+# note : 6 tuiles d'ardoise des abîmes craquelées + 3 livres : faisable au palier 1, mais son infusion demande Eterna 60
+titre: Bibliothèque des abîmes dormante
+sous-titre:
+
+
+[ap_e_abimes]
+# tâche : obtenir apothic_enchanting:deepshelf x1
+# après : ap_e_abimes_dormante, p_palier2
+# note : infusion de la dormante : Eterna 60, Quanta 40, Arcana 40. +5 Eterna (max 70), +5 Quanta, +5 Arcana
+titre: Bibliothèque des abîmes
+sous-titre:
+
+
+[ap_e_abimes_echo]
+# tâche : obtenir apothic_enchanting:echoing_deepshelf x1
+# après : ap_e_abimes
+# note : 1 éclat d'écho, 1 bibliothèque des abîmes, 3 bougies. +5 Eterna (max 75), +15 Arcana. Variante « Soul-Touched » : 1 lanterne des âmes + 3 sculk, +5 Eterna (max 75), +15 Quanta
+titre: Bibliothèque des abîmes à écho
+sous-titre:
+
+
+[ap_e_sculk]
+# tâche : obtenir apothic_enchanting:echoing_sculkshelf x1
+# après : ap_e_abimes_echo
+# note : 1 vrille de Warden (lâchée par le Warden), 4 sculk, 1 bibliothèque des abîmes à écho, 1 catalyseur de sculk. +10 Eterna (max 80), +10 Quanta, +15 Arcana, +1 indice. Au-delà de 75 d'Eterna il faut Pinnacle
+titre: Bibliothèque de sculk
+sous-titre:
+
+
+[ap_e_tresors]
+# tâche : obtenir apothic_enchanting:treasure_shelf x1
+# après : ap_e_abimes
+# facultative
+# note : 4 blocs d'or, 2 bibliothèques des abîmes, 2 diamants, 1 bloc d'émeraude. Fait apparaître les enchantements « trésor » dans la table ; la plupart des malédictions en font partie
+titre: Bibliothèque aux trésors
+sous-titre:
+
+
+[ap_e_stabilite]
+# tâche : obtenir apothic_enchanting:geode_shelf x1
+# après : ap_e_abimes_dormante, p_palier2
+# facultative
+# note : 7 calcites, 1 bibliothèque, 1 améthyste bourgeonnante. L'améthyste bourgeonnante s'obtient par infusion d'un bloc d'améthyste : Eterna 60, Quanta 30 à 50, Arcana 50. Donne la stabilité quantique : plus de tirage négatif de Quanta
+titre: Bibliothèque de stabilité
+sous-titre:
+
+
+[ap_e_souffle]
+# tâche : obtenir apothic_enchanting:infused_breath x1
+# après : ap_e_tome_extraction, p_palier4
+# note : infusion d'un souffle de dragon (donne 3) : Eterna 80, Quanta 15 à 30, Arcana 60. Eterna 80 dépasse le plafond de Summit (75) : il faut Pinnacle, donc le palier 4
+titre: Souffle de dragon infusé
+sous-titre:
+
+
+[ap_e_end]
+# tâche : obtenir apothic_enchanting:endshelf x1
+# après : ap_e_souffle
+# note : 6 briques de pierre de l'End, 1 souffle infusé, 1 bibliothèque, 1 perle de l'Ender. +5 Eterna (max 90), +5 Quanta, +5 Arcana. Variante nacrée : 4 barres de l'End + 2 perles, +10 Eterna, +7.5 Quanta, +7.5 Arcana
+titre: Bibliothèque de l'End
+sous-titre:
+
+
+[ap_e_draconique]
+# tâche : obtenir apothic_enchanting:draconic_endshelf x1
+# après : ap_e_end
+# note : 1 tête de dragon (vaisseaux des cités de l'End), 5 perles de l'Ender, 1 bibliothèque de l'End. +20 Eterna jusqu'à 100, aucun autre bonus : seule bibliothèque qui atteint le niveau 100
+titre: Bibliothèque draconique
+sous-titre:
+
+
+[ap_e_alexandrie]
+# tâche : obtenir apothic_enchanting:ender_library x1
+# après : ap_e_bibliotheque_ench, p_palier4
+# note : infusion d'une bibliothèque d'enchantements, qui garde son contenu : Eterna 100, Quanta 45 à 50, Arcana 100. Capacité : niveau XXXI
+titre: Bibliothèque d'Alexandrie
+sous-titre:
+
+
+[ap_s_generateur]
+# tâche : case à cocher
+# après : ap_depart
+# note : Apothic Spawners : un générateur se ramasse avec Toucher de soie (coût de durabilité en plus) et affiche ses statistiques (délais, nombre de créatures, portée...). Un œuf d'apparition change la créature ; l'enchantement Capture donne une petite chance d'œuf à la mort d'une créature. Apotheosis ajoute des générateurs « rogue » (brutal : créatures plus fortes ; swarm : beaucoup de créatures faibles). REGLES.md prévoit de restreindre le déplacement des générateurs : encore une proposition
+titre: Un générateur de monstres
+sous-titre:
+
+
+[ap_s_chaine]
+# tâche : obtenir apotheosis:spawner_chain x5
+# après : ap_s_generateur
+# note : tombent quand un générateur est détruit par une explosion : il détone quelques secondes après et lâche sa créature et des chaînes
+titre: Chaînes de générateur
+sous-titre:
+
+
+[ap_s_rune]
+# tâche : obtenir apotheosis:spawner_rune x1
+# après : ap_s_chaine, ap_ardoise
+# note : donne 2 : 2 poussières de gemme, 2 ardoises fusionnées, 5 chaînes. Une rune s'applique par clic droit sur le générateur. Quartz du Nether en main secondaire : l'effet est inversé, le quartz n'est pas consommé. Apotheosis désactive les anciens modificateurs d'Apothic Spawners (objets vanilla appliqués directement)
+titre: Rune de générateur
+sous-titre:
+
+
+[ap_s_runes_simples]
+# tâche : obtenir apotheosis:silent_spawner_rune x1
+# après : ap_s_rune
+# facultative
+# note : une rune vierge entourée de 4 objets. Laine = silence ; feux de camp = créatures en feu ; œufs de tortue = créatures bébés ; spéléothèmes pointus = vie de départ réduite ; pistons = portée d'apparition ; comparateurs = contrôle par redstone (quartz : palier 2) ; lanternes des âmes = ignore la lumière
+titre: Runes simples
+sous-titre:
+
+
+[ap_s_rune_frontier]
+# tâche : obtenir apotheosis:frontier_spawner_upgrade_rune x1
+# après : ap_s_rune, ap_tissu
+# note : 4 tissus usés, 2 horloges, 2 silex, 1 rune vierge. Les runes d'amélioration règlent délais, nombre de créatures, maximum de créatures et distance d'activation. Frontier : délai de 150 à 600 ticks
+titre: Rune d'amélioration Frontier
+sous-titre:
+
+
+[ap_s_laisse]
+# tâche : obtenir apothic_enchanting:flimsy_ender_lead x1
+# après : ap_s_generateur
+# facultative
+# note : 1 perle de l'Ender, 1 laisse, 1 lingot d'or. Capture et déplace les animaux. Infusion (Eterna 45, Quanta 25, Arcana 40) : Laisse de l'Ender, pour la plupart des créatures
+titre: Laisse de l'Ender fragile
+sous-titre:
+
+
+[ap_s_rune_ascent]
+# tâche : obtenir apotheosis:ascent_spawner_upgrade_rune x1
+# après : ap_s_rune_frontier, p_palier2
+# note : 4 éclats de cristal lumineux, 1 œuf d'apparition, 2 quartz, 1 rune vierge, 1 sceau de sertissage. Délai de 100 à 400 ticks
+titre: Rune d'amélioration Ascent
+sous-titre:
+
+
+[ap_s_rune_infusee]
+# tâche : obtenir apotheosis:infused_spawner_rune x1
+# après : ap_s_rune_ascent, p_palier3
+# note : infusion d'une rune vierge : Eterna 70, Quanta 30, Arcana 50. Eterna 70 demande Summit. Base des runes fortes
+titre: Rune infusée
+sous-titre:
+
+
+[ap_s_rune_summit]
+# tâche : obtenir apotheosis:summit_spawner_upgrade_rune x1
+# après : ap_s_rune_infusee
+# note : 4 sables arcaniques, 1 vrille de Warden, 2 membranes de phantom, 1 rune infusée, 1 sceau de malice. Délai de 50 à 200 ticks
+titre: Rune d'amélioration Summit
+sous-titre:
+
+
+[ap_s_rune_echo]
+# tâche : obtenir apotheosis:echoing_spawner_rune x1
+# après : ap_s_rune_infusee
+# facultative
+# note : 8 éclats d'écho autour d'une rune infusée. Les créatures lâchent une copie de plus de leur butin ; s'applique jusqu'à 3 fois. Autres runes infusées : sans IA (3 fruits de chorus, potion de fatigue), ignore les conditions (1 conduit, 3 perles de l'Ender), sans joueur à proximité (1 étoile du Nether, 2 membranes, 1 œil de l'Ender)
+titre: Rune d'écho
+sous-titre:
+
+
+[ap_s_rune_pinnacle]
+# tâche : obtenir apotheosis:pinnacle_spawner_upgrade_rune x1
+# après : ap_s_rune_summit, p_palier4
+# note : 4 perles forgées par les dieux, 1 gemme Endersurge, 2 souffles de dragon infusés, 1 rune infusée, 1 étoile du Nether. Délai fixé à 20 ticks. Le souffle infusé demande Pinnacle
+titre: Rune d'amélioration Pinnacle
+sous-titre:
+

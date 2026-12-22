@@ -1,0 +1,260 @@
+{
+ "nom": "bienvenue",
+ "repere": "Bienvenue",
+ "icone": "minecraft:oak_sign",
+ "groupe": "demarrer",
+ "ordre": 10,
+ "quetes": [
+  {
+   "cle": "b_debut",
+   "repere": "Bienvenue sur MugSMP",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2,
+   "icone": "ftbquests:book"
+  },
+  {
+   "cle": "b_recettes",
+   "repere": "Voir une recette",
+   "x": -2,
+   "y": -2.5,
+   "apres": [
+    "b_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:crafting_table"
+  },
+  {
+   "cle": "b_jade",
+   "repere": "Savoir ce qu'on regarde",
+   "x": -4,
+   "y": -2.5,
+   "apres": [
+    "b_recettes"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:spyglass"
+  },
+  {
+   "cle": "b_carte",
+   "repere": "La carte",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "b_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:filled_map"
+  },
+  {
+   "cle": "b_minage",
+   "repere": "Miner un filon d'un coup",
+   "x": 2,
+   "y": -2.5,
+   "apres": [
+    "b_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:iron_pickaxe"
+  },
+  {
+   "cle": "b_porter",
+   "repere": "Porter un coffre",
+   "x": 4,
+   "y": -2.5,
+   "apres": [
+    "b_minage"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "icone": "minecraft:chest"
+  },
+  {
+   "cle": "b_paliers",
+   "repere": "Les paliers",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "b_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 1.5,
+   "icone": "minecraft:ender_eye"
+  },
+  {
+   "cle": "b_equipe",
+   "repere": "Créer son équipe",
+   "x": 5.5,
+   "y": -1,
+   "apres": [
+    "b_paliers"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:white_banner"
+  },
+  {
+   "cle": "b_terrain",
+   "repere": "Protéger son terrain",
+   "x": 7.5,
+   "y": -1,
+   "apres": [
+    "b_equipe"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:oak_fence"
+  },
+  {
+   "cle": "b_maison",
+   "repere": "Un chez-soi",
+   "x": 5.5,
+   "y": 0.5,
+   "apres": [
+    "b_paliers"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "icone": "waystones:waystone"
+  },
+  {
+   "cle": "b_mort",
+   "repere": "Mourir sans tout perdre",
+   "x": 7.5,
+   "y": 0.5,
+   "apres": [
+    "b_maison"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "gravestone:gravestone"
+  },
+  {
+   "cle": "b_voix",
+   "repere": "Se parler",
+   "x": 5.5,
+   "y": 2,
+   "apres": [
+    "b_paliers"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "icone": "minecraft:note_block"
+  },
+  {
+   "cle": "b_voies",
+   "repere": "Choisis ta voie",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "b_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 1.5,
+   "icone": "minecraft:oak_sign"
+  },
+  {
+   "cle": "b_nature",
+   "repere": "Trouver un biome",
+   "x": -2,
+   "y": 4.5,
+   "apres": [
+    "b_voies"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturescompass:naturescompass",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "icone": "naturescompass:naturescompass"
+  },
+  {
+   "cle": "b_boussole",
+   "repere": "Trouver son chemin",
+   "x": 2,
+   "y": 4.5,
+   "apres": [
+    "b_voies"
+   ],
+   "taches": [
+    [
+     "item",
+     "explorerscompass:explorerscompass",
+     1
+    ]
+   ],
+   "xp": 30,
+   "icone": "explorerscompass:explorerscompass"
+  }
+ ],
+ "rappels": []
+}

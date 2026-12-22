@@ -1,0 +1,1913 @@
+{
+ "nom": "create_bases",
+ "repere": "Create : les bases",
+ "icone": "create:cogwheel",
+ "groupe": "tech",
+ "ordre": 10,
+ "quetes": [
+  {
+   "cle": "cb_andesite",
+   "repere": "L'andésite",
+   "icone": "minecraft:andesite",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "minecraft:andesite",
+     16
+    ]
+   ],
+   "xp": 10,
+   "note": "pierre commune de l'Overworld ; base de presque tout Create",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "cb_alliage",
+   "repere": "L'alliage d'andésite",
+   "icone": "create:andesite_alloy",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "cb_andesite"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:andesite_alloy",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "andésite + pépites de fer (ou pépites de zinc) à l'établi ; plus tard au mélangeur",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_arbre",
+   "repere": "Les arbres",
+   "icone": "create:shaft",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "cb_alliage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:shaft",
+     8
+    ]
+   ],
+   "xp": 10,
+   "note": "fabriqués à l'établi avec de l'alliage d'andésite"
+  },
+  {
+   "cle": "cb_rouage",
+   "repere": "Les rouages",
+   "icone": "create:cogwheel",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "cb_arbre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:cogwheel",
+     4
+    ]
+   ],
+   "xp": 10,
+   "note": "un arbre + des planches"
+  },
+  {
+   "cle": "cb_carter",
+   "repere": "Le carter en andésite",
+   "icone": "create:andesite_casing",
+   "x": 9.5,
+   "y": 0,
+   "apres": [
+    "cb_rouage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:andesite_casing",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "appliquer de l'alliage d'andésite sur une bûche ou du bois écorcé posé au sol (recette item_application)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_presse",
+   "repere": "La presse mécanique",
+   "icone": "create:mechanical_press",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "cb_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_press",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "carter en andésite + arbre + bloc de fer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_plaque_fer",
+   "repere": "Plaques de fer",
+   "icone": "create:iron_sheet",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "cb_presse"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:iron_sheet",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "un lingot de fer sous la presse donne une plaque"
+  },
+  {
+   "cle": "cb_zinc",
+   "repere": "Le zinc",
+   "icone": "create:zinc_ingot",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "cb_andesite"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:raw_zinc",
+     1
+    ],
+    [
+     "item",
+     "create:zinc_ingot",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "minerai de zinc (create:zinc_ore, create:deepslate_zinc_ore) à fondre ; les pépites de zinc remplacent les pépites de fer dans l'alliage"
+  },
+  {
+   "cle": "cb_copycats",
+   "repere": "Blocs imitateurs",
+   "icone": "create:copycat_panel",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "cb_zinc"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copycat_panel",
+     4
+    ],
+    [
+     "item",
+     "create:copycat_step",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "lingot de zinc au tailleur de pierre ; Create Connected ajoute d'autres formes (create_connected:copycat_block, _slab, _stairs…)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_plan_vide",
+   "repere": "Schéma vide",
+   "icone": "create:empty_schematic",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "cb_andesite"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:empty_schematic",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "papier + colorant bleu clair",
+   "facultative": true
+  },
+  {
+   "cle": "cb_plume",
+   "repere": "Schéma et plume",
+   "icone": "create:schematic_and_quill",
+   "x": 2.5,
+   "y": 4.5,
+   "apres": [
+    "cb_plan_vide"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:schematic_and_quill",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "schéma vide + plume",
+   "facultative": true
+  },
+  {
+   "cle": "cb_table_schemas",
+   "repere": "Table à schémas",
+   "icone": "create:schematic_table",
+   "x": 2.5,
+   "y": 6.5,
+   "apres": [
+    "cb_plume"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:schematic_table",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "dalles de bois + pierre lisse",
+   "facultative": true
+  },
+  {
+   "cle": "cb_canon_schemas",
+   "repere": "Schématicanon",
+   "icone": "create:schematicannon",
+   "x": 0,
+   "y": 6.5,
+   "apres": [
+    "cb_table_schemas"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:schematicannon",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "bûches + distributeur + bloc de fer + pierre lisse",
+   "facultative": true
+  },
+  {
+   "cle": "cb_bloc_notes",
+   "repere": "Bloc-notes",
+   "icone": "create:clipboard",
+   "x": 5,
+   "y": 6.5,
+   "apres": [
+    "cb_table_schemas"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:clipboard",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "planches + papier + alliage d'andésite",
+   "facultative": true
+  },
+  {
+   "cle": "cb_manivelle",
+   "repere": "La manivelle",
+   "icone": "create:hand_crank",
+   "x": 3,
+   "y": -2,
+   "apres": [
+    "cb_alliage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:hand_crank",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "planches + alliage d'andésite ; première source de force, à la main"
+  },
+  {
+   "cle": "cb_manivelle_roue",
+   "repere": "Roues à manivelle",
+   "icone": "create_connected:crank_wheel",
+   "x": 3,
+   "y": -4,
+   "apres": [
+    "cb_manivelle",
+    "cb_rouage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:crank_wheel",
+     1
+    ],
+    [
+     "item",
+     "create_connected:large_crank_wheel",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Create Connected : manivelle + rouage (ou grand rouage)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_voile",
+   "repere": "Les voiles",
+   "icone": "create:white_sail",
+   "x": 1,
+   "y": -2,
+   "apres": [
+    "cb_alliage"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_sail",
+     8,
+     "Voile (couleur au choix)"
+    ]
+   ],
+   "xp": 15,
+   "note": "bâtons + laine + alliage d'andésite"
+  },
+  {
+   "cle": "cb_moulin",
+   "repere": "Le moulin à vent",
+   "icone": "create:windmill_bearing",
+   "x": 1,
+   "y": -4,
+   "apres": [
+    "cb_voile",
+    "cb_arbre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:windmill_bearing",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "roulement de moulin : dalles de bois + pierre + arbre ; les voiles se collent dessus"
+  },
+  {
+   "cle": "cb_roue_eau",
+   "repere": "La roue à eau",
+   "icone": "create:water_wheel",
+   "x": 5,
+   "y": -2,
+   "apres": [
+    "cb_arbre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:water_wheel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "planches + arbre"
+  },
+  {
+   "cle": "cb_grande_roue",
+   "repere": "La grande roue à eau",
+   "icone": "create:large_water_wheel",
+   "x": 5,
+   "y": -4,
+   "apres": [
+    "cb_roue_eau"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:large_water_wheel",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "une roue à eau + des planches"
+  },
+  {
+   "cle": "cb_grand_rouage",
+   "repere": "Les grands rouages",
+   "icone": "create:large_cogwheel",
+   "x": 7,
+   "y": -2,
+   "apres": [
+    "cb_rouage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:large_cogwheel",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "un arbre ou un rouage + des planches"
+  },
+  {
+   "cle": "cb_plateau",
+   "repere": "Plateau tournant",
+   "icone": "create:turntable",
+   "x": 5,
+   "y": 2,
+   "apres": [
+    "cb_arbre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:turntable",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "dalles de bois + arbre",
+   "facultative": true
+  },
+  {
+   "cle": "cb_trancheur",
+   "repere": "Le trancheur",
+   "icone": "sliceanddice:slicer",
+   "x": 5,
+   "y": 4,
+   "apres": [
+    "cb_plateau",
+    "cb_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "sliceanddice:slicer",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Slice & Dice : carter en andésite + rouage + plateau tournant",
+   "facultative": true
+  },
+  {
+   "cle": "cb_boite",
+   "repere": "Boîte d'engrenages",
+   "icone": "create:gearbox",
+   "x": 9.5,
+   "y": -2,
+   "apres": [
+    "cb_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:gearbox",
+     1
+    ],
+    [
+     "item",
+     "create:vertical_gearbox",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "carter en andésite + rouages, pour la boîte normale comme pour la verticale"
+  },
+  {
+   "cle": "cb_boites_plus",
+   "repere": "Boîtes d'engrenages spéciales",
+   "icone": "create_connected:six_way_gearbox",
+   "x": 7,
+   "y": -4,
+   "apres": [
+    "cb_boite"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:six_way_gearbox",
+     1
+    ],
+    [
+     "item",
+     "create_connected:parallel_gearbox",
+     1
+    ],
+    [
+     "item",
+     "create_connected:cross_connector",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Connected : six voies (carter + rouage + grand rouage), parallèle (boîte + grand rouage), connecteur en croix (boîte + arbres) ; Create Encased ajoute createcasing:andesite_configurable_gearbox (boîte + grand rouage)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_chaine",
+   "repere": "Transmission par chaîne",
+   "icone": "create:encased_chain_drive",
+   "x": 9.5,
+   "y": -4,
+   "apres": [
+    "cb_boite"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:encased_chain_drive",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "carter en andésite + pépites de fer ou de zinc"
+  },
+  {
+   "cle": "cb_embrayage",
+   "repere": "L'embrayage",
+   "icone": "create:clutch",
+   "x": 7,
+   "y": -6.5,
+   "apres": [
+    "cb_boite"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:clutch",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "carter en andésite + arbre + redstone"
+  },
+  {
+   "cle": "cb_inverseur",
+   "repere": "L'inverseur",
+   "icone": "create:gearshift",
+   "x": 5,
+   "y": -6.5,
+   "apres": [
+    "cb_embrayage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:gearshift",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "carter en andésite + rouage + redstone"
+  },
+  {
+   "cle": "cb_embrayages_plus",
+   "repere": "Embrayages spéciaux",
+   "icone": "create_connected:centrifugal_clutch",
+   "x": 3,
+   "y": -6.5,
+   "apres": [
+    "cb_inverseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:freewheel_clutch",
+     1
+    ],
+    [
+     "item",
+     "create_connected:centrifugal_clutch",
+     1
+    ],
+    [
+     "item",
+     "create_connected:brake",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Connected : roue libre (carter, rouage, plaque de fer, arbre), centrifuge (carter, plaque de fer, arbre, compteur de vitesse), frein (carter, arbre, obsidienne, redstone)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_levier",
+   "repere": "Levier analogique",
+   "icone": "create:analog_lever",
+   "x": 7,
+   "y": -8.5,
+   "apres": [
+    "cb_embrayage"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:analog_lever",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "carter en andésite + bâton"
+  },
+  {
+   "cle": "cb_contact",
+   "repere": "Contact de redstone",
+   "icone": "create:redstone_contact",
+   "x": 5,
+   "y": -8.5,
+   "apres": [
+    "cb_levier"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:redstone_contact",
+     2
+    ]
+   ],
+   "xp": 15,
+   "note": "plaque de fer + redstone + pierre taillée"
+  },
+  {
+   "cle": "cb_loquets",
+   "repere": "Loquets",
+   "icone": "create:powered_latch",
+   "x": 3,
+   "y": -8.5,
+   "apres": [
+    "cb_contact"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:powered_latch",
+     1
+    ],
+    [
+     "item",
+     "create:powered_toggle_latch",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "pierre + torche de redstone + levier (+ redstone pour le loquet alimenté)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_meule",
+   "repere": "La meule",
+   "icone": "create:millstone",
+   "x": 7.5,
+   "y": 2,
+   "apres": [
+    "cb_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:millstone",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "carter en andésite + rouage + pierre"
+  },
+  {
+   "cle": "cb_farine",
+   "repere": "Farine de blé",
+   "icone": "create:wheat_flour",
+   "x": 7.5,
+   "y": 4,
+   "apres": [
+    "cb_meule"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:wheat_flour",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "blé dans la meule ; la meule broie aussi os, gravier (silex), pavé (gravier), argile"
+  },
+  {
+   "cle": "cb_pate",
+   "repere": "Pâte",
+   "icone": "create:dough",
+   "x": 7.5,
+   "y": 6,
+   "apres": [
+    "cb_farine"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:dough",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "farine + seau d'eau à l'établi, ou farine lavée au ventilateur, ou au mélangeur avec de l'eau",
+   "facultative": true
+  },
+  {
+   "cle": "cb_plaque_or",
+   "repere": "Plaques d'or",
+   "icone": "create:golden_sheet",
+   "x": 12.5,
+   "y": -2,
+   "apres": [
+    "cb_presse"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:golden_sheet",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot d'or sous la presse"
+  },
+  {
+   "cle": "cb_lunettes",
+   "repere": "Lunettes d'ingénieur",
+   "icone": "create:goggles",
+   "x": 12.5,
+   "y": -4,
+   "apres": [
+    "cb_plaque_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:goggles",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plaques d'or + verre + ficelle"
+  },
+  {
+   "cle": "cb_cle",
+   "repere": "La clé",
+   "icone": "create:wrench",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "cb_plaque_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:wrench",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plaques d'or + rouage + bâton"
+  },
+  {
+   "cle": "cb_mesures",
+   "repere": "Compteur et jauge",
+   "icone": "create:stressometer",
+   "x": 14.5,
+   "y": -4,
+   "apres": [
+    "cb_lunettes"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:speedometer",
+     1
+    ],
+    [
+     "item",
+     "create:stressometer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "compteur de vitesse : carter en andésite + boussole ; la jauge de contrainte s'obtient par conversion à l'établi"
+  },
+  {
+   "cle": "cb_boite_outils",
+   "repere": "Boîte à outils",
+   "icone": "create:brown_toolbox",
+   "x": 16.5,
+   "y": -4,
+   "apres": [
+    "cb_cle"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_toolbox",
+     1,
+     "Boîte à outils (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "plaques d'or + rouage + coffre + cuir",
+   "facultative": true
+  },
+  {
+   "cle": "cb_recarteur",
+   "repere": "Le recarteur",
+   "icone": "createcasing:recaser",
+   "x": 18.5,
+   "y": -4,
+   "apres": [
+    "cb_boite_outils"
+   ],
+   "taches": [
+    [
+     "item",
+     "createcasing:recaser",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Create Encased : plaque d'alliage d'andésite (createcasing:andesite_sheet, alliage sous la presse) + plaque d'or + rouage + bâton ; change l'habillage des machines",
+   "facultative": true
+  },
+  {
+   "cle": "cb_bassin",
+   "repere": "Le bassin",
+   "icone": "create:basin",
+   "x": 17,
+   "y": -2,
+   "apres": [
+    "cb_plaque_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:basin",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "alliage d'andésite à l'établi"
+  },
+  {
+   "cle": "cb_melangeur",
+   "repere": "Le mélangeur mécanique",
+   "icone": "create:mechanical_mixer",
+   "x": 19.5,
+   "y": -2,
+   "apres": [
+    "cb_bassin"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_mixer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "carter en andésite + rouage + fouet (create:whisk : alliage d'andésite + plaques de fer)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_pulpe",
+   "repere": "Pulpe",
+   "icone": "create:pulp",
+   "x": 22,
+   "y": -2,
+   "apres": [
+    "cb_melangeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:pulp",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "au mélangeur : canne à sucre, bambou ou pousses d'arbre (tag create:pulpifiable) + eau"
+  },
+  {
+   "cle": "cb_carton",
+   "repere": "Carton",
+   "icone": "create:cardboard",
+   "x": 24,
+   "y": -2,
+   "apres": [
+    "cb_pulpe"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:cardboard",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "pulpe sous la presse"
+  },
+  {
+   "cle": "cb_ventilateur",
+   "repere": "Le ventilateur",
+   "icone": "create:encased_fan",
+   "x": 17.5,
+   "y": 0,
+   "apres": [
+    "cb_plaque_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:encased_fan",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "carter en andésite + arbre + hélice (create:propeller : alliage d'andésite + plaques de fer)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_lavage",
+   "repere": "Lavage en masse",
+   "icone": "minecraft:water_bucket",
+   "x": 20,
+   "y": 0,
+   "apres": [
+    "cb_ventilateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:water_bucket",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_nugget",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "ventilateur soufflant à travers de l'eau ; gravier lavé : silex (25 %) et pépite de fer (12,5 %) ; sable rouge lavé : pépites d'or (12,5 %)"
+  },
+  {
+   "cle": "cb_fumage",
+   "repere": "Fumage en masse",
+   "icone": "minecraft:campfire",
+   "x": 22,
+   "y": 0,
+   "apres": [
+    "cb_lavage"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:campfire",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ventilateur soufflant à travers un feu ou un feu de camp (tag create:fan_processing_catalysts/smoking)"
+  },
+  {
+   "cle": "cb_cuisson",
+   "repere": "Cuisson en masse",
+   "icone": "minecraft:lava_bucket",
+   "x": 24,
+   "y": 0,
+   "apres": [
+    "cb_fumage"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:lava_bucket",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ventilateur soufflant à travers de la lave (tag fluide create:fan_processing_catalysts/blasting)"
+  },
+  {
+   "cle": "cb_buse",
+   "repere": "La buse",
+   "icone": "create:nozzle",
+   "x": 17.5,
+   "y": 2,
+   "apres": [
+    "cb_ventilateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:nozzle",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "laine + alliage d'andésite",
+   "facultative": true
+  },
+  {
+   "cle": "cb_plaque_cuivre",
+   "repere": "Plaques de cuivre",
+   "icone": "create:copper_sheet",
+   "x": 12.5,
+   "y": 2,
+   "apres": [
+    "cb_presse"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copper_sheet",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot de cuivre sous la presse"
+  },
+  {
+   "cle": "cb_carter_cuivre",
+   "repere": "Le carter en cuivre",
+   "icone": "create:copper_casing",
+   "x": 12.5,
+   "y": 4,
+   "apres": [
+    "cb_plaque_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copper_casing",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "appliquer un lingot de cuivre sur une bûche ou du bois écorcé",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_tuyau",
+   "repere": "Les tuyaux",
+   "icone": "create:fluid_pipe",
+   "x": 14.75,
+   "y": 4,
+   "apres": [
+    "cb_plaque_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:fluid_pipe",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "plaques de cuivre + lingot de cuivre"
+  },
+  {
+   "cle": "cb_pompe",
+   "repere": "La pompe mécanique",
+   "icone": "create:mechanical_pump",
+   "x": 16.75,
+   "y": 4,
+   "apres": [
+    "cb_tuyau"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_pump",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "un tuyau + un rouage"
+  },
+  {
+   "cle": "cb_reservoir",
+   "repere": "Le réservoir",
+   "icone": "create:fluid_tank",
+   "x": 18.75,
+   "y": 4,
+   "apres": [
+    "cb_pompe"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:fluid_tank",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "plaques de cuivre + tonneau"
+  },
+  {
+   "cle": "cb_vapeur",
+   "repere": "La machine à vapeur",
+   "icone": "create:steam_engine",
+   "x": 21.25,
+   "y": 4,
+   "apres": [
+    "cb_reservoir",
+    "cb_plaque_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:steam_engine",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "plaque d'or + alliage d'andésite + bloc de cuivre ; se pose sur un réservoir rempli d'eau et chauffé ; un feu de camp, de la lave ou un bloc de magma chauffent passivement (tag create:passive_boiler_heaters)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_sifflet",
+   "repere": "Sifflet à vapeur",
+   "icone": "create:steam_whistle",
+   "x": 23.75,
+   "y": 4,
+   "apres": [
+    "cb_vapeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:steam_whistle",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "plaque d'or + lingots de cuivre",
+   "facultative": true
+  },
+  {
+   "cle": "cb_drain",
+   "repere": "Le drain",
+   "icone": "create:item_drain",
+   "x": 12.5,
+   "y": 6.25,
+   "apres": [
+    "cb_carter_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:item_drain",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "carter en cuivre + barreaux de fer"
+  },
+  {
+   "cle": "cb_bec",
+   "repere": "Le bec verseur",
+   "icone": "create:spout",
+   "x": 14.75,
+   "y": 6.25,
+   "apres": [
+    "cb_carter_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:spout",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "carter en cuivre + algue séchée"
+  },
+  {
+   "cle": "cb_poulie_tuyau",
+   "repere": "Poulie à tuyau",
+   "icone": "create:hose_pulley",
+   "x": 16.75,
+   "y": 6.25,
+   "apres": [
+    "cb_pompe",
+    "cb_carter_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:hose_pulley",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en cuivre + bloc d'algues séchées + plaques de cuivre"
+  },
+  {
+   "cle": "cb_vanne",
+   "repere": "Vanne et volant",
+   "icone": "create:fluid_valve",
+   "x": 18.75,
+   "y": 6.25,
+   "apres": [
+    "cb_reservoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:fluid_valve",
+     1
+    ],
+    [
+     "item",
+     "create:copper_valve_handle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "vanne : tuyau + plaque de fer ; volant : plaques de cuivre + alliage d'andésite"
+  },
+  {
+   "cle": "cb_plongee",
+   "repere": "Équipement de plongée",
+   "icone": "create:copper_diving_helmet",
+   "x": 21.25,
+   "y": 6.5,
+   "apres": [
+    "cb_reservoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copper_backtank",
+     1
+    ],
+    [
+     "item",
+     "create:copper_diving_helmet",
+     1
+    ],
+    [
+     "item",
+     "create:copper_diving_boots",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "réservoir dorsal : bloc de cuivre, lingots de cuivre, arbre, alliage ; casque : cuivre + verre ; bottes : cuivre + alliage",
+   "facultative": true
+  },
+  {
+   "cle": "cb_cuve",
+   "repere": "Cuve à fluides",
+   "icone": "create_connected:fluid_vessel",
+   "x": 23.75,
+   "y": 6.5,
+   "apres": [
+    "cb_reservoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:fluid_vessel",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Connected : plaques de cuivre + tonneau (disposition différente du réservoir)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_trappe_fluide",
+   "repere": "Trappe à fluides",
+   "icone": "create_dragons_plus:fluid_hatch",
+   "x": 12.5,
+   "y": 8.25,
+   "apres": [
+    "cb_drain"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_dragons_plus:fluid_hatch",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Dragons Plus : un drain + un lingot de cuivre",
+   "facultative": true
+  },
+  {
+   "cle": "cb_arroseur",
+   "repere": "L'arroseur",
+   "icone": "sliceanddice:sprinkler",
+   "x": 14.75,
+   "y": 8.25,
+   "apres": [
+    "cb_bec"
+   ],
+   "taches": [
+    [
+     "item",
+     "sliceanddice:sprinkler",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Slice & Dice : tuyau + plaques de cuivre + barreaux de fer",
+   "facultative": true
+  },
+  {
+   "cle": "cb_tapis",
+   "repere": "Les tapis roulants",
+   "icone": "create:belt_connector",
+   "x": 9.5,
+   "y": -6.75,
+   "apres": [
+    "cb_chaine"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:belt_connector",
+     8
+    ]
+   ],
+   "xp": 60,
+   "note": "algues séchées seulement ; se tend entre deux arbres",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_depot",
+   "repere": "Le dépôt",
+   "icone": "create:depot",
+   "x": 12,
+   "y": -6.75,
+   "apres": [
+    "cb_tapis"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:depot",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "carter en andésite + alliage d'andésite"
+  },
+  {
+   "cle": "cb_entonnoir",
+   "repere": "Entonnoir en andésite",
+   "icone": "create:andesite_funnel",
+   "x": 14,
+   "y": -6.75,
+   "apres": [
+    "cb_depot"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:andesite_funnel",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "alliage d'andésite + algue séchée"
+  },
+  {
+   "cle": "cb_tunnel",
+   "repere": "Tunnel en andésite",
+   "icone": "create:andesite_tunnel",
+   "x": 16,
+   "y": -6.75,
+   "apres": [
+    "cb_entonnoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:andesite_tunnel",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "alliage d'andésite + algue séchée"
+  },
+  {
+   "cle": "cb_glissiere",
+   "repere": "La glissière",
+   "icone": "create:chute",
+   "x": 18,
+   "y": -6.75,
+   "apres": [
+    "cb_tunnel"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:chute",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "plaques de fer + lingot de fer"
+  },
+  {
+   "cle": "cb_filtre",
+   "repere": "Le filtre",
+   "icone": "create:filter",
+   "x": 20,
+   "y": -6.75,
+   "apres": [
+    "cb_glissiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:filter",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "laine + pépites de fer"
+  },
+  {
+   "cle": "cb_ejecteur",
+   "repere": "Éjecteur à contrepoids",
+   "icone": "create:weighted_ejector",
+   "x": 12,
+   "y": -8.75,
+   "apres": [
+    "cb_depot",
+    "cb_plaque_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:weighted_ejector",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "dépôt + rouage + plaque d'or",
+   "facultative": true
+  },
+  {
+   "cle": "cb_trappe",
+   "repere": "Trappe à objets",
+   "icone": "create:item_hatch",
+   "x": 14,
+   "y": -8.75,
+   "apres": [
+    "cb_entonnoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:item_hatch",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "trappe en fer + alliage d'andésite",
+   "facultative": true
+  },
+  {
+   "cle": "cb_coffre_fort",
+   "repere": "Le coffre-fort",
+   "icone": "create:item_vault",
+   "x": 18,
+   "y": -8.75,
+   "apres": [
+    "cb_glissiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:item_vault",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "plaques de fer + tonneau ; les blocs voisins fusionnent en un grand stockage",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_silo",
+   "repere": "Le silo",
+   "icone": "create_connected:item_silo",
+   "x": 20.25,
+   "y": -8.75,
+   "apres": [
+    "cb_coffre_fort"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_connected:item_silo",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Connected : plaques de fer + tonneau (version verticale du coffre-fort)",
+   "facultative": true
+  },
+  {
+   "cle": "cb_foreuse",
+   "repere": "La foreuse mécanique",
+   "icone": "create:mechanical_drill",
+   "x": 9.5,
+   "y": 8.75,
+   "apres": [
+    "cb_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_drill",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "carter en andésite + alliage d'andésite + lingots de fer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_scie",
+   "repere": "La scie mécanique",
+   "icone": "create:mechanical_saw",
+   "x": 7.25,
+   "y": 8.75,
+   "apres": [
+    "cb_foreuse",
+    "cb_plaque_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_saw",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "carter en andésite + plaques de fer + lingot de fer"
+  },
+  {
+   "cle": "cb_recolteuse",
+   "repere": "La récolteuse",
+   "icone": "create:mechanical_harvester",
+   "x": 5.25,
+   "y": 8.75,
+   "apres": [
+    "cb_scie"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     3
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en andésite + alliage d'andésite + plaques de fer"
+  },
+  {
+   "cle": "cb_charrue",
+   "repere": "La charrue",
+   "icone": "create:mechanical_plough",
+   "x": 3.25,
+   "y": 8.75,
+   "apres": [
+    "cb_recolteuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_plough",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "carter en andésite + alliage d'andésite + plaques de fer",
+   "facultative": true
+  },
+  {
+   "cle": "cb_extrudeur",
+   "repere": "L'extrudeur mécanique",
+   "icone": "create_mechanical_extruder:mechanical_extruder",
+   "x": 1.25,
+   "y": 8.75,
+   "apres": [
+    "cb_charrue"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_mechanical_extruder:mechanical_extruder",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Mechanical Extruder : carter en andésite + arbre + verre ; placé entre eau et lave il produit du pavé, et de l'andésite entre y=0 et y=60",
+   "facultative": true
+  },
+  {
+   "cle": "cb_roulement",
+   "repere": "Le roulement mécanique",
+   "icone": "create:mechanical_bearing",
+   "x": 9.5,
+   "y": 11.25,
+   "apres": [
+    "cb_foreuse"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_bearing",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "carter en andésite + arbre + dalle de bois ; fait tourner une structure collée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "cb_colle",
+   "repere": "La super colle",
+   "icone": "create:super_glue",
+   "x": 7.25,
+   "y": 11.25,
+   "apres": [
+    "cb_roulement"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:super_glue",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "boule de slime + plaque de fer + pépite de fer"
+  },
+  {
+   "cle": "cb_chassis",
+   "repere": "Les châssis",
+   "icone": "create:linear_chassis",
+   "x": 5.25,
+   "y": 11.25,
+   "apres": [
+    "cb_colle"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:linear_chassis",
+     4
+    ],
+    [
+     "item",
+     "create:radial_chassis",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "bûches + alliage d'andésite ; deux formes : linéaire et radial"
+  },
+  {
+   "cle": "cb_colleur",
+   "repere": "Le colleur",
+   "icone": "create:sticker",
+   "x": 3.25,
+   "y": 11.25,
+   "apres": [
+    "cb_chassis"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:sticker",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "alliage d'andésite + pavé + redstone + boule de slime",
+   "facultative": true
+  },
+  {
+   "cle": "cb_siege",
+   "repere": "Les sièges",
+   "icone": "create:white_seat",
+   "x": 1.25,
+   "y": 11.25,
+   "apres": [
+    "cb_colleur"
+   ],
+   "taches": [
+    [
+     "choix",
+     "create:{couleur}_seat",
+     1,
+     "Siège (couleur au choix)"
+    ]
+   ],
+   "xp": 10,
+   "note": "dalle de bois + laine de la couleur voulue",
+   "facultative": true
+  },
+  {
+   "cle": "cb_piston",
+   "repere": "Le piston mécanique",
+   "icone": "create:mechanical_piston",
+   "x": 9.5,
+   "y": 13.75,
+   "apres": [
+    "cb_roulement"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_piston",
+     1
+    ],
+    [
+     "item",
+     "create:piston_extension_pole",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "piston : carter en andésite + dalle de bois + rallonge ; rallonge (create:piston_extension_pole) : planches + alliage d'andésite"
+  },
+  {
+   "cle": "cb_piston_collant",
+   "repere": "Piston mécanique collant",
+   "icone": "create:sticky_mechanical_piston",
+   "x": 7.25,
+   "y": 13.75,
+   "apres": [
+    "cb_piston"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:sticky_mechanical_piston",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "piston mécanique + boule de slime",
+   "facultative": true
+  },
+  {
+   "cle": "cb_poulie",
+   "repere": "La poulie à corde",
+   "icone": "create:rope_pulley",
+   "x": 5.25,
+   "y": 13.75,
+   "apres": [
+    "cb_piston"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:rope_pulley",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "carter en andésite + laine + plaque de fer"
+  },
+  {
+   "cle": "cb_portique",
+   "repere": "Le portique",
+   "icone": "create:gantry_carriage",
+   "x": 3.25,
+   "y": 13.75,
+   "apres": [
+    "cb_poulie"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:gantry_carriage",
+     1
+    ],
+    [
+     "item",
+     "create:gantry_shaft",
+     8
+    ]
+   ],
+   "xp": 50,
+   "note": "chariot : carter en andésite + rouage + dalle de bois ; arbre de portique : alliage d'andésite + redstone"
+  },
+  {
+   "cle": "cb_wagonnet",
+   "repere": "Assembleur de wagonnet",
+   "icone": "create:cart_assembler",
+   "x": 1.25,
+   "y": 13.75,
+   "apres": [
+    "cb_portique"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:cart_assembler",
+     1
+    ],
+    [
+     "item",
+     "create:minecart_coupling",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "assembleur : bûches + alliage d'andésite + redstone ; attelage : alliage d'andésite + plaques de fer",
+   "facultative": true
+  },
+  {
+   "cle": "cb_interface",
+   "repere": "Interface de stockage mobile",
+   "icone": "create:portable_storage_interface",
+   "x": 9.5,
+   "y": 15.75,
+   "apres": [
+    "cb_piston",
+    "cb_glissiere"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:portable_storage_interface",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en andésite + glissière"
+  },
+  {
+   "cle": "cb_interface_fluide",
+   "repere": "Interface de fluides mobile",
+   "icone": "create:portable_fluid_interface",
+   "x": 7.25,
+   "y": 15.75,
+   "apres": [
+    "cb_interface",
+    "cb_carter_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:portable_fluid_interface",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "carter en cuivre + glissière",
+   "facultative": true
+  }
+ ],
+ "rappels": []
+}

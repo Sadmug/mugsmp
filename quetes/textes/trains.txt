@@ -1,0 +1,589 @@
+# Textes du chapitre « trains » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:trains]
+titre: Trains et véhicules
+sous-titre:
+
+
+[tr_depart]
+# tâche : case à cocher
+# note : trois branches : navires de Small Ships et véhicules de Create Simulated dès le palier 1, trains de Create au palier 2
+titre: Se déplacer autrement
+sous-titre:
+
+
+[tr_obsidienne]
+# tâche : obtenir create:powdered_obsidian x1
+# après : tr_depart, p_palier2
+# note : obsidienne passée aux roues de broyage (recette create:crushing, pas la meule)
+titre: Poudre d'obsidienne
+sous-titre:
+
+
+[tr_plaque]
+# tâche : obtenir create:sturdy_sheet x1
+# après : tr_obsidienne
+# note : assemblage séquencé sur la poudre d'obsidienne : bec verseur avec 500 mB de lave, puis presse deux fois
+titre: Plaque robuste
+sous-titre:
+
+
+[tr_casing_laiton]
+# tâche : obtenir create:brass_casing x1
+# après : tr_depart, p_palier2
+# note : lingot de laiton appliqué sur une bûche ou un bois écorcé
+titre: Carter en laiton
+sous-titre:
+
+
+[tr_carter]
+# tâche : obtenir create:railway_casing x1
+# après : tr_plaque, tr_casing_laiton
+# note : plaque robuste appliquée (clic droit) sur un carter en laiton posé
+titre: Carter de train
+sous-titre:
+
+
+[tr_traverses]
+# tâche : obtenir minecraft:stone_slab x16
+# après : tr_depart, p_palier2
+# note : le rail part d'une dalle : pierre, pierre lisse ou andésite (tag create:sleepers) ; la quête ne compte que la dalle de pierre
+titre: Traverses
+sous-titre:
+
+
+[tr_deployeur]
+# tâche : obtenir create:deployer x1
+# après : tr_depart, p_palier2
+# note : tube électronique, carter d'andésite, main en laiton en colonne ; la main : alliage d'andésite et 4 plaques de laiton
+titre: Le déployeur
+sous-titre:
+
+
+[tr_rails]
+# tâche : obtenir create:track x16
+# après : tr_traverses, tr_deployeur
+# note : assemblage séquencé sur la dalle : déployeur avec une pépite de fer ou de zinc, deux fois, puis presse ; une dalle donne un rail
+titre: Premiers rails
+sous-titre:
+
+
+[tr_ligne]
+# tâche : obtenir create:track x64
+# après : tr_rails
+# note : pose en série : clic sur un rail posé puis sur le point d'arrivée, virages et pentes compris ; touche de sprint pour la courbe la plus longue ; les blocs en main gauche pavent sous les rails
+titre: Une vraie ligne
+sous-titre:
+
+
+[tr_poutre]
+# tâche : obtenir create:metal_girder x8
+# après : tr_ligne
+# facultative
+# note : 3 plaques de fer au-dessus de 3 alliages d'andésite
+titre: Poutres métalliques
+sous-titre:
+
+
+[tr_gare]
+# tâche : obtenir create:track_station x1
+# après : tr_carter, tr_rails
+# note : carter de train + boussole ; on sélectionne un rail avec la gare en main puis on la pose à côté
+titre: La gare
+sous-titre:
+
+
+[tr_bogies]
+# tâche : obtenir create:railway_casing x2
+# après : tr_gare
+# note : gare en mode assemblage, puis carter de train utilisé sur le rail : chaque carter devient un bogie ; un nouveau clic change de modèle. Le bogie n'a pas de recette
+titre: Les bogies
+sous-titre:
+
+
+[tr_colle]
+# tâche : obtenir create:super_glue x1
+# après : tr_gare
+# note : 2 boules de slime, 1 plaque de fer, 1 pépite de fer ; sert à attacher les blocs du train aux bogies
+titre: Super glu
+sous-titre:
+
+
+[tr_sieges]
+# tâche : obtenir create:{couleur}_seat x2 (Siège (couleur au choix))
+# après : tr_gare
+# note : laine + dalle de bois
+titre: Sièges
+sous-titre:
+
+
+[tr_mecanisme]
+# tâche : obtenir create:precision_mechanism x1
+# après : tr_deployeur
+# note : assemblage séquencé sur une plaque d'or : déployeur avec roue dentée, grande roue dentée, pépite de fer, cinq tours ; le résultat peut échouer (poids 120 sur 150)
+titre: Mécanisme de précision
+sous-titre:
+
+
+[tr_controles]
+# tâche : obtenir create:controls x1
+# après : tr_bogies, tr_mecanisme
+# note : levier, carter de train, mécanisme de précision, en colonne ; obligatoires sur chaque train, un second permet de repartir dans l'autre sens
+titre: Contrôles de train
+sous-titre:
+
+
+[tr_assembler]
+# tâche : case à cocher
+# après : tr_controles, tr_colle
+# note : interface de la gare : confirmer l'assemblage ; un train ne se démonte qu'en gare ; du combustible dans un coffre ou un tonneau du train le fait rouler plus vite ; clic droit sur les contrôles pour conduire, espace pour s'approcher d'une gare
+titre: Assembler le train
+sous-titre:
+
+
+[tr_horaire]
+# tâche : obtenir create:schedule x1
+# après : tr_assembler
+# note : plaque robuste + papier ; clic droit en main pour le programmer, puis on le donne au conducteur
+titre: Horaire
+sous-titre:
+
+
+[tr_conducteur]
+# tâche : case à cocher
+# après : tr_horaire
+# note : toute créature ou brûleur à blaze assis devant les contrôles peut conduire ; une créature en laisse se place plus facilement sur le siège
+titre: Un conducteur
+sous-titre:
+
+
+[tr_gare2]
+# tâche : obtenir create:track_station x2
+# après : tr_conducteur
+# note : une gare ne s'aborde que dans le sens indiqué ; un horaire posé dans une gare se copie sur les trains présents
+titre: Deuxième gare
+sous-titre:
+
+
+[tr_observateur]
+# tâche : obtenir create:track_observer x1
+# après : tr_gare2
+# note : carter de train + plaque de pression ; détecte les trains qui passent, filtrable selon la cargaison
+titre: Observateur de train
+sous-titre:
+
+
+[tr_signal]
+# tâche : obtenir create:track_signal x2
+# après : tr_gare2
+# note : carter de train + tube électronique ; ne concerne que les trains à horaire, qui ne franchissent pas un signal à contresens sauf second signal en face
+titre: Signaux
+sous-titre:
+
+
+[tr_nixie]
+# tâche : obtenir create:nixie_tube x2
+# après : tr_signal
+# facultative
+# note : 2 tubes électroniques ; un tube Nixie accolé à un signal rend ses feux plus visibles
+titre: Feux visibles
+sous-titre:
+
+
+[tr_tableau]
+# tâche : obtenir create:display_board x4
+# tâche : obtenir create:display_link x1
+# après : tr_gare2
+# note : tableau : alliage, tube électronique, alliage en ligne ; liaison d'affichage : émetteur sur carter en laiton
+titre: Tableau des départs
+sous-titre:
+
+
+[tr_interface]
+# tâche : obtenir create:portable_storage_interface x2
+# après : tr_assembler
+# note : carter d'andésite + glissière ; la quête en demande deux, une pour le train et une pour le quai
+titre: Interface de stockage portable
+sous-titre:
+
+
+[tr_interface_fluide]
+# tâche : obtenir create:portable_fluid_interface x2
+# après : tr_interface
+# note : carter de cuivre + glissière
+titre: Interface de fluides portable
+sous-titre:
+
+
+[tr_commandes]
+# tâche : obtenir create:contraption_controls x1
+# après : tr_interface
+# facultative
+# note : bouton, carter d'andésite, tube électronique, en colonne
+titre: Commandes de machine
+sous-titre:
+
+
+[tr_portes]
+# tâche : obtenir create:train_door x1
+# tâche : obtenir create:train_trapdoor x1
+# après : tr_assembler
+# note : porte ou trappe en bois + carter de train
+titre: Portes de train
+sous-titre:
+
+
+[tr_sifflet]
+# tâche : obtenir create:steam_whistle x1
+# après : tr_assembler
+# facultative
+# note : plaque d'or sur lingot de cuivre ; sur un train, il s'actionne avec la touche de sprint
+titre: Sifflet à vapeur
+sous-titre:
+
+
+[tr_navigateur]
+# tâche : obtenir createrailwaysnavigator:navigator x1
+# après : tr_gare2
+# note : fabrication mécanique 3 par 4 : 4 alliages d'andésite, 5 plaques de fer, 1 vitre, 1 mécanisme de précision, 1 plaque de cuivre
+titre: Navigateur ferroviaire
+sous-titre:
+
+
+[tr_horloge]
+# tâche : obtenir createrailwaysnavigator:train_station_clock x1
+# après : tr_navigateur
+# facultative
+# note : 3 plaques de fer autour d'une horloge, mécanisme de précision dessous
+titre: Horloge de gare
+sous-titre:
+
+
+[tr_ecran]
+# tâche : obtenir createrailwaysnavigator:advanced_display x6
+# après : tr_navigateur, tr_tableau
+# note : 4 alliages d'andésite, 2 plaques robustes, 3 tableaux d'affichage : donne 6 écrans ; se recoupent ensuite en panneau, petit, bloc, dalle, incliné
+titre: Écrans d'information
+sous-titre:
+
+
+[tr_quai]
+# tâche : obtenir bellsandwhistles:station_platform x8
+# après : tr_gare
+# facultative
+# note : pierre lisse au tailleur de pierre (2 par bloc)
+titre: Quai de gare
+sous-titre:
+
+
+[tr_phare]
+# tâche : obtenir bellsandwhistles:headlight x2
+# après : tr_assembler
+# facultative
+# note : 3 pépites de fer en colonne et une torche : donne 2 phares
+titre: Phares
+sous-titre:
+
+
+[tr_chasse]
+# tâche : obtenir bellsandwhistles:metal_pilot x1
+# après : tr_assembler
+# facultative
+# note : 2 plaques de fer et 4 pépites de fer ; existe aussi en andésite, laiton, cuivre et pierres polies
+titre: Chasse-pierres
+sous-titre:
+
+
+[tr_marches]
+# tâche : obtenir bellsandwhistles:andesite_bogie_steps x2
+# tâche : obtenir bellsandwhistles:andesite_door_step x2
+# tâche : obtenir bellsandwhistles:andesite_grab_rails x2
+# après : tr_assembler
+# facultative
+# note : tous trois au tailleur de pierre à partir d'alliage d'andésite ; versions laiton et cuivre à partir du lingot
+titre: Marchepieds et rambardes
+sous-titre:
+
+
+[tr_metro]
+# tâche : obtenir bellsandwhistles:metro_casing x4
+# tâche : obtenir bellsandwhistles:metro_window x6
+# après : tr_assembler
+# facultative
+# note : plaque de fer + teinture verte : 4 revêtements ; revêtement + verre : 6 fenêtres ; aucune recette trouvée pour les portes de métro
+titre: Habillage de métro
+sous-titre:
+
+
+[tr_chantier]
+# tâche : obtenir smallships:dockyard x1
+# après : tr_depart
+# note : établi au centre, papier, laine blanche, lingot de fer, tonneau, 2 ficelles, 2 laisses
+titre: Chantier naval
+sous-titre:
+
+
+[tr_navire]
+# tâche : case à cocher
+# après : tr_chantier
+# note : le navire se construit dans l'interface du chantier, près d'une eau assez grande et profonde ; il apparaît sur l'eau. Coûts : galère 96 planches, 24 laines blanches, 12 ficelles, 18 pépites de fer ; drakkar idem avec 36 pépites ; boutre 96 planches, 48 laines, 48 ficelles ; caravelle 120 planches ; cogue 192 ; brick 240 ; galion 336
+titre: Premier navire
+sous-titre:
+
+
+[tr_bordage]
+# tâche : obtenir smallships:iron_scantlings x1
+# après : tr_navire
+# facultative
+# note : bloc de fer entouré de 4 lingots en coins ; amélioration de solidité, gérée depuis le chantier naval sur le navire le plus proche (16 blocs)
+titre: Membrures de fer
+sous-titre:
+
+
+[tr_cuivrage]
+# tâche : obtenir smallships:copper_plating x1
+# après : tr_navire
+# facultative
+# note : bloc de cuivre entouré de 4 lingots ; amélioration de maniabilité
+titre: Doublage de cuivre
+sous-titre:
+
+
+[tr_voiles_coton]
+# tâche : obtenir smallships:cotton_sails x1
+# après : tr_navire
+# facultative
+# note : 7 laines blanches, 1 laisse, 1 ficelle ; amélioration de vitesse
+titre: Voiles de coton
+sous-titre:
+
+
+[tr_canon]
+# tâche : obtenir smallships:cannon x1
+# après : tr_navire
+# facultative
+# note : 3 blocs de fer en ligne, 2 bûches, 1 ficelle
+titre: Canon de bord
+sous-titre:
+
+
+[tr_boulets]
+# tâche : obtenir smallships:cannon_ball x8
+# après : tr_canon
+# facultative
+# note : 4 pépites de fer autour d'une poudre à canon : 2 boulets ; variantes : mitraille (8 pépites), boulets chaînés (4 boulets + chaîne), poudre fine (poudre d'os, poudre à canon, charbon de bois) pour 50 % de portée en plus
+titre: Munitions
+sous-titre:
+
+
+[tr_assembleur]
+# tâche : obtenir simulated:physics_assembler x1
+# après : tr_depart
+# note : levier au-dessus d'un carter d'andésite entre 2 alliages d'andésite ; on délimite les blocs à la colle puis on maintient le clic droit sur le levier ; n'importe quel assembleur sert ensuite à démonter
+titre: Assembleur physique
+sous-titre:
+
+
+[tr_miel]
+# tâche : obtenir simulated:honey_glue x1
+# après : tr_assembleur
+# note : bec verseur : plaque de fer + 500 mB de miel ; deux clics délimitent la zone collée ; ne colle que les machines physiques, la super glu fonctionne aussi
+titre: Colle au miel
+sous-titre:
+
+
+[tr_ressort]
+# tâche : obtenir simulated:spring x2
+# après : tr_assembleur
+# note : plaque de fer, pépite de fer, plaque de fer en colonne : donne 2 ressorts
+titre: Ressorts
+sous-titre:
+
+
+[tr_support]
+# tâche : obtenir offroad:wheel_mount x4
+# après : tr_ressort
+# note : carter d'andésite, ressort, plaque de fer en colonne ; signal de redstone par le dessus : frein ; par le côté : la roue braque de ce côté
+titre: Supports de roue
+sous-titre:
+
+
+[tr_pneus]
+# tâche : obtenir offroad:tire x4
+# après : tr_support
+# note : 4 algues séchées autour d'un arbre ; clic droit sur un support de roue pour le monter
+titre: Pneus
+sous-titre:
+
+
+[tr_gros_pneus]
+# tâche : obtenir offroad:small_tire x1
+# tâche : obtenir offroad:large_tire x1
+# tâche : obtenir offroad:monstrous_tire x1
+# après : tr_pneus
+# facultative
+# note : petit : arbre + algue séchée ; grand : arbre + 4 courroies ; monstrueux : arbre + 4 blocs d'algues séchées
+titre: Autres pneus
+sous-titre:
+
+
+[tr_bloc_moteur]
+# tâche : obtenir simulated:engine_assembly x1
+# après : tr_assembleur
+# note : assemblage séquencé sur une plaque de fer : scie puis presse, huit tours ; une chance sur deux d'obtenir le bloc moteur (poids 50 sur 100)
+titre: Bloc moteur
+sous-titre:
+
+
+[tr_moteur]
+# tâche : obtenir simulated:{couleur}_portable_engine x1 (Moteur portable (couleur au choix))
+# après : tr_bloc_moteur
+# note : plaque de fer, bloc moteur, haut fourneau en colonne ; brûle du combustible pour fournir de la rotation, sens réglable ; la recette donne le moteur rouge
+titre: Moteur portable
+sous-titre:
+
+
+[tr_volant]
+# tâche : obtenir simulated:steering_wheel x1
+# après : tr_assembleur
+# note : grande roue dentée, carter d'andésite, arbre en colonne ; se tourne à la main, un comparateur lit son angle
+titre: Volant
+sous-titre:
+
+
+[tr_voiture]
+# tâche : case à cocher
+# après : tr_pneus, tr_moteur, tr_volant, tr_miel
+# note : une fois assemblée, la machine a une masse et reste utilisable bloc par bloc ; les parties qui ne tiennent plus se détachent ; une boule de slime fusionne deux machines
+titre: Premier véhicule
+sous-titre:
+
+
+[tr_diagramme]
+# tâche : obtenir simulated:contraption_diagram x1
+# après : tr_voiture
+# note : papier + assembleur physique ; clic droit sur une machine : masse totale, centre de masse et forces
+titre: Diagramme de machine
+sous-titre:
+
+
+[tr_nom]
+# tâche : obtenir simulated:{couleur}_nameplate x1 (Plaque de nom (couleur au choix))
+# tâche : obtenir simulated:iron_handle x2
+# après : tr_voiture
+# facultative
+# note : plaque : papier, bâton, alliage d'andésite, elle nomme la machine ; poignée : pépite de fer sur alliage d'andésite, clic droit maintenu pour s'y accrocher
+titre: Plaque et poignées
+sous-titre:
+
+
+[tr_inverseur]
+# tâche : obtenir simulated:directional_gearshift x1
+# après : tr_voiture
+# note : carter d'andésite, roue dentée, torche de redstone, arbre ; sans signal il ne transmet aucune rotation
+titre: Inverseur directionnel
+sous-titre:
+
+
+[tr_torsion]
+# tâche : obtenir simulated:torsion_spring x1
+# après : tr_voiture
+# facultative
+# note : arbre, ressort, carter d'andésite en colonne ; revient seul à sa position d'origine
+titre: Ressort de torsion
+sous-titre:
+
+
+[tr_pivot]
+# tâche : obtenir simulated:swivel_bearing x1
+# après : tr_inverseur
+# note : dalle de bois, bloc de fer industriel, roue dentée en colonne ; assemble ce qui est collé devant lui quand sa roue est entraînée ; la rotation d'un arbre le traverse
+titre: Palier pivotant
+sous-titre:
+
+
+[tr_treuil]
+# tâche : obtenir simulated:rope_winch x1
+# tâche : obtenir simulated:rope_connector x1
+# tâche : obtenir simulated:rope_coupling x1
+# après : tr_diagramme
+# note : treuil : plaque de fer, arbre, bloc de fer industriel ; attache : plaque de fer sur bloc de fer industriel ; corde : 3 ficelles et 2 pépites de fer ; les cisailles retirent la corde
+titre: Treuil et cordes
+sous-titre:
+
+
+[tr_aimant]
+# tâche : obtenir simulated:redstone_magnet x1
+# après : tr_diagramme
+# facultative
+# note : redstone, plaque de cuivre, bloc de fer industriel ; alimentés, deux aimants s'attirent ou se repoussent
+titre: Aimant de redstone
+sous-titre:
+
+
+[tr_foreuse]
+# tâche : obtenir offroad:borehead_bearing x1
+# après : tr_inverseur
+# note : dalle de bois, boîte d'engrenages, bloc de fer industriel en colonne ; plus il a de blocs à casser, plus il ralentit
+titre: Palier de foreuse
+sous-titre:
+
+
+[tr_roue_coupe]
+# tâche : obtenir offroad:rockcutting_wheel x1
+# après : tr_foreuse, p_palier2
+# note : roue de broyage, bloc de fer industriel, plaque de fer en colonne ; casse les blocs dans un rayon autour d'elle ; la roue de broyage demande le palier 2
+titre: Roue de taille
+sous-titre:
+
+
+[tr_voiles]
+# tâche : obtenir create:{couleur}_sail x4 (Voile (couleur au choix))
+# tâche : obtenir simulated:{couleur}_symmetric_sail x2 (Voile symétrique (couleur au choix))
+# après : tr_voiture
+# note : 2 voiles de Create donnent 2 voiles symétriques ; sur une machine en mouvement la voile normale porte, la symétrique ne fait que freiner (gouverne, stabilisateur)
+titre: Voiles
+sous-titre:
+
+
+[tr_tuyere]
+# tâche : obtenir create:nozzle x1
+# tâche : obtenir create:encased_fan x1
+# après : tr_voiles
+# note : une buse sur un ventilateur repousse la machine des surfaces proches, murs et liquides compris
+titre: Aéroglisseur
+sous-titre:
+
+
+[tr_manette]
+# tâche : obtenir simulated:throttle_lever x1
+# après : tr_voiture, p_palier2
+# note : bâton sur carter en laiton ; signal de redstone réglable avec précision
+titre: Manette des gaz
+sous-titre:
+
+
+[tr_transmission]
+# tâche : obtenir simulated:analog_transmission x1
+# après : tr_manette
+# note : carter en laiton, arbre, roue dentée, tube électronique ; sans signal elle se comporte comme une roue dentée sous carter
+titre: Transmission analogique
+sous-titre:
+
+
+[tr_ventouse]
+# tâche : obtenir simulated:plunger_launcher x1
+# après : tr_manette
+# facultative
+# note : fabrication mécanique 4 par 3 : 2 boules de slime, alliage d'andésite, mécanisme de précision, tuyau, corde, 2 lingots de cuivre ; deux ventouses tirées se relient et rapprochent ce qu'elles tiennent
+titre: Lance-ventouse
+sous-titre:
+

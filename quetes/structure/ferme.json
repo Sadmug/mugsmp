@@ -1,0 +1,1037 @@
+{
+ "nom": "ferme",
+ "repere": "Ferme et élevage",
+ "icone": "farmingforblockheads:market",
+ "groupe": "artisan",
+ "ordre": 30,
+ "quetes": [
+  {
+   "cle": "fe_debut",
+   "repere": "Ferme et élevage",
+   "icone": "minecraft:iron_hoe",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "fe_recolte",
+   "repere": "Récolter au clic droit",
+   "icone": "minecraft:wheat",
+   "x": 2,
+   "y": 0,
+   "apres": [
+    "fe_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "fe_marche",
+   "repere": "Étal de marché",
+   "icone": "farmingforblockheads:market",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "fe_recolte"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmingforblockheads:market",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Farming for Blockheads : 2 planches + 1 laine rouge + 5 bûches. Vend graines, pousses et engrais contre des émeraudes"
+  },
+  {
+   "cle": "fe_achats",
+   "repere": "Acheter au marché",
+   "icone": "minecraft:emerald",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "fe_marche"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:emerald",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "le marché propose notamment graines de chou, de tomate, de maïs, de lin, riz, compost et sol riche"
+  },
+  {
+   "cle": "fe_engrais",
+   "repere": "Engrais",
+   "icone": "farmingforblockheads:green_fertilizer",
+   "x": 9,
+   "y": 0,
+   "apres": [
+    "fe_achats"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmingforblockheads:green_fertilizer",
+     1
+    ],
+    [
+     "item",
+     "farmingforblockheads:red_fertilizer",
+     1
+    ],
+    [
+     "item",
+     "farmingforblockheads:yellow_fertilizer",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 teintures + 2 pépites d'or + graines de blé + 3 blés (vert), 3 poudres d'os (rouge) ou 3 terres (jaune). Vert : plus de récolte ; rouge : pousse plus vite ; jaune : empêche le piétinement"
+  },
+  {
+   "cle": "fe_terre",
+   "repere": "Terre fertilisée",
+   "icone": "farmingforblockheads:fertilized_farmland_rich",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "fe_engrais"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "fe_lin",
+   "repere": "Lin",
+   "icone": "supplementaries:flax_seeds",
+   "x": 4,
+   "y": -2,
+   "apres": [
+    "fe_recolte"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:flax_seeds",
+     1
+    ],
+    [
+     "item",
+     "supplementaries:flax",
+     7
+    ]
+   ],
+   "xp": 20,
+   "note": "Supplementaries. Graines de lin vendues au marché"
+  },
+  {
+   "cle": "fe_corde",
+   "repere": "Corde",
+   "icone": "supplementaries:rope",
+   "x": 6,
+   "y": -2,
+   "apres": [
+    "fe_lin"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:rope",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "3 lins"
+  },
+  {
+   "cle": "fe_sac",
+   "repere": "Sac",
+   "icone": "supplementaries:sack",
+   "x": 8,
+   "y": -2,
+   "apres": [
+    "fe_lin"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:sack",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "7 lins (ou 7 toiles de Farmer's Delight) + 1 ficelle"
+  },
+  {
+   "cle": "fe_fourrage",
+   "repere": "Fourrage",
+   "icone": "supplementaries:fodder",
+   "x": 10,
+   "y": -2,
+   "apres": [
+    "fe_lin"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:fodder",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 botte de foin + 1 bloc de lin (9 lins)"
+  },
+  {
+   "cle": "fe_jarre",
+   "repere": "Jarre",
+   "icone": "supplementaries:jar",
+   "x": 4,
+   "y": 2,
+   "apres": [
+    "fe_recolte"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:jar",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "7 verres + 1 dalle en bois"
+  },
+  {
+   "cle": "fe_planteur",
+   "repere": "Jardinière en briques",
+   "icone": "supplementaries:planter",
+   "x": 6,
+   "y": 2,
+   "apres": [
+    "fe_jarre"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:planter",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "7 briques + 1 poudre d'os + 1 terre (ou sol riche)"
+  },
+  {
+   "cle": "fe_bac",
+   "repere": "Bac à fleurs",
+   "icone": "supplementaries:flower_box",
+   "x": 8,
+   "y": 2,
+   "apres": [
+    "fe_planteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "supplementaries:flower_box",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "5 dalles en bois + 1 terre"
+  },
+  {
+   "cle": "fe_reproduction",
+   "repere": "Qui mange quoi",
+   "icone": "minecraft:wheat_seeds",
+   "x": 0,
+   "y": 2,
+   "apres": [
+    "fe_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "fe_mangeoire",
+   "repere": "Mangeoire",
+   "icone": "animal_feeding_trough:feeding_trough",
+   "x": 0,
+   "y": 4,
+   "apres": [
+    "fe_reproduction"
+   ],
+   "taches": [
+    [
+     "item",
+     "animal_feeding_trough:feeding_trough",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Animal Feeding Trough : 5 dalles en bois"
+  },
+  {
+   "cle": "fe_auge",
+   "repere": "Auge de reproduction",
+   "icone": "farmingforblockheads:feeding_trough",
+   "x": 2,
+   "y": 4,
+   "apres": [
+    "fe_mangeoire"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmingforblockheads:feeding_trough",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 planches + 1 carotte dorée + 1 botte de foin. Nourrit seule les animaux prêts à se reproduire"
+  },
+  {
+   "cle": "fe_nid",
+   "repere": "Nid à poules",
+   "icone": "farmingforblockheads:chicken_nest",
+   "x": 4,
+   "y": 4,
+   "apres": [
+    "fe_auge"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmingforblockheads:chicken_nest",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 planches + 1 botte de foin. Ramasse les œufs pondus"
+  },
+  {
+   "cle": "fe_fumier",
+   "repere": "Fumier",
+   "icone": "manure:manure",
+   "x": -2,
+   "y": 4,
+   "apres": [
+    "fe_mangeoire"
+   ],
+   "taches": [
+    [
+     "item",
+     "manure:manure",
+     4
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "fe_abeilles",
+   "repere": "Trouver des abeilles",
+   "icone": "minecraft:bee_nest",
+   "x": 0,
+   "y": 6,
+   "apres": [
+    "fe_reproduction"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "fe_rayon",
+   "repere": "Rayons de miel",
+   "icone": "minecraft:shears",
+   "x": 2,
+   "y": 6,
+   "apres": [
+    "fe_abeilles"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:shears",
+     1
+    ],
+    [
+     "item",
+     "minecraft:campfire",
+     1
+    ],
+    [
+     "item",
+     "minecraft:honeycomb",
+     3
+    ]
+   ],
+   "xp": 30,
+   "note": "cisailles sur un nid plein ; un feu de camp dessous calme les abeilles"
+  },
+  {
+   "cle": "fe_ruche",
+   "repere": "Ruche",
+   "icone": "minecraft:beehive",
+   "x": 4,
+   "y": 6,
+   "apres": [
+    "fe_rayon"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:beehive",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "6 planches + 3 rayons de miel"
+  },
+  {
+   "cle": "fe_miel",
+   "repere": "Miel",
+   "icone": "minecraft:honey_bottle",
+   "x": 6,
+   "y": 6,
+   "apres": [
+    "fe_ruche"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:honey_bottle",
+     4
+    ],
+    [
+     "item",
+     "minecraft:honey_block",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "fiole vide sur une ruche pleine ; 4 bouteilles de miel font un bloc"
+  },
+  {
+   "cle": "fe_perchoir",
+   "repere": "Perchoir",
+   "icone": "create_integrated_farming:roost",
+   "x": -2,
+   "y": 0,
+   "apres": [
+    "fe_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_integrated_farming:roost",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Create Integrated Farming : 4 bambous + 3 bottes de foin (ou 3 toiles) + 1 blé"
+  },
+  {
+   "cle": "fe_poule",
+   "repere": "Poule au perchoir",
+   "icone": "create_integrated_farming:chicken_roost",
+   "x": -4,
+   "y": 0,
+   "apres": [
+    "fe_perchoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_integrated_farming:chicken_roost",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "fe_filet",
+   "repere": "Filet de pêche",
+   "icone": "create_integrated_farming:fishing_net",
+   "x": -6,
+   "y": 0,
+   "apres": [
+    "fe_perchoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_integrated_farming:fishing_net",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 laine brune (ou 1 filet de sécurité) + 2 bâtons + 1 alliage d'andésite. Pêche en se déplaçant sur une machine"
+  },
+  {
+   "cle": "fe_moisson",
+   "repere": "Moissonneuse mécanique",
+   "icone": "create:mechanical_harvester",
+   "x": -4,
+   "y": 2,
+   "apres": [
+    "fe_perchoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:mechanical_harvester",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 alliages d'andésite + 2 plaques de fer + 1 carter en andésite"
+  },
+  {
+   "cle": "fe_aspirateur",
+   "repere": "Moissonneuse aspirante",
+   "icone": "create_integrated_farming:vacuum_harvester",
+   "x": -11,
+   "y": 0,
+   "apres": [
+    "p_palier2",
+    "fe_moisson"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_integrated_farming:vacuum_harvester",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "moissonneuse mécanique + ventilateur + carter en laiton + goulotte"
+  },
+  {
+   "cle": "fe_filet_lave",
+   "repere": "Filet de pêche à lave",
+   "icone": "create_integrated_farming:lava_fishing_net",
+   "x": -11,
+   "y": -2,
+   "apres": [
+    "p_palier2",
+    "fe_filet"
+   ],
+   "taches": [
+    [
+     "item",
+     "create_integrated_farming:lava_fishing_net",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "6 chaînes + 2 bâtons de blaze + 1 alliage d'andésite"
+  },
+  {
+   "cle": "fe_noix_cendre",
+   "repere": "Noix à la cendre",
+   "icone": "garnished:cinder_peanut",
+   "x": -11,
+   "y": 2,
+   "apres": [
+    "p_palier2",
+    "fe_noix_garnie"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:cinder_peanut",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "déployeur : cacahuète garnie + farine de cendre"
+  },
+  {
+   "cle": "fe_noix",
+   "repere": "Arbres à noix",
+   "icone": "garnished:ungarnished_peanut",
+   "x": -2,
+   "y": -4,
+   "apres": [
+    "fe_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:ungarnished_peanut",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "Create Garnished : les feuilles des arbres à noix lâchent des noix brutes"
+  },
+  {
+   "cle": "fe_noix_cassee",
+   "repere": "Casser les noix",
+   "icone": "garnished:cracked_peanut",
+   "x": -4,
+   "y": -4,
+   "apres": [
+    "fe_noix"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:cracked_peanut",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "meule ou roues de broyage"
+  },
+  {
+   "cle": "fe_noix_garnie",
+   "repere": "Garnir les noix",
+   "icone": "garnished:peanut",
+   "x": -6,
+   "y": -4,
+   "apres": [
+    "fe_noix_cassee"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:peanut",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "bec verseur avec du garnish liquide, ou déployeur avec du composé de garnish"
+  },
+  {
+   "cle": "fe_noix_sucree",
+   "repere": "Noix sucrées et mélange",
+   "icone": "garnished:sweetened_peanut",
+   "x": -8,
+   "y": -4,
+   "apres": [
+    "fe_noix_garnie"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:sweetened_peanut",
+     1
+    ],
+    [
+     "item",
+     "garnished:nut_mix",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "noix garnie + sucre ; 2 noix garnies + des baies"
+  },
+  {
+   "cle": "fe_noix_farine",
+   "repere": "Farine de noix",
+   "icone": "garnished:nut_flour",
+   "x": -4,
+   "y": -6,
+   "apres": [
+    "fe_noix_cassee"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:nut_flour",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 noix cassées"
+  },
+  {
+   "cle": "fe_noix_miel",
+   "repere": "Noix au miel et au chocolat",
+   "icone": "garnished:honeyed_peanut",
+   "x": -6,
+   "y": -6,
+   "apres": [
+    "fe_noix_garnie"
+   ],
+   "taches": [
+    [
+     "item",
+     "garnished:honeyed_peanut",
+     1
+    ],
+    [
+     "item",
+     "garnished:chocolate_glazed_peanut",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "bec verseur : noix garnie + miel ou chocolat"
+  },
+  {
+   "cle": "fe_faune",
+   "repere": "Faune sauvage",
+   "icone": "naturalist:capture_net",
+   "x": 0,
+   "y": -2,
+   "apres": [
+    "fe_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10
+  },
+  {
+   "cle": "fe_na_filet",
+   "repere": "Filet de capture",
+   "icone": "naturalist:capture_net",
+   "x": 0,
+   "y": -4,
+   "apres": [
+    "fe_faune"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:capture_net",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Naturalist : 3 bambous + 3 ficelles"
+  },
+  {
+   "cle": "fe_na_gibier",
+   "repere": "Gibier",
+   "icone": "naturalist:venison",
+   "x": 0,
+   "y": -6,
+   "apres": [
+    "fe_na_filet"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:venison",
+     1
+    ],
+    [
+     "item",
+     "naturalist:cooked_venison",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "venaison cuite au four"
+  },
+  {
+   "cle": "fe_na_canard",
+   "repere": "Canards",
+   "icone": "naturalist:duck",
+   "x": 2,
+   "y": -6,
+   "apres": [
+    "fe_na_gibier"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:duck",
+     1
+    ],
+    [
+     "item",
+     "naturalist:duck_egg",
+     1
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "fe_na_peau",
+   "repere": "Peau et besace",
+   "icone": "naturalist:hide",
+   "x": 4,
+   "y": -6,
+   "apres": [
+    "fe_na_gibier"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:hide",
+     3
+    ],
+    [
+     "item",
+     "naturalist:knapsack",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "besace : 3 peaux"
+  },
+  {
+   "cle": "fe_na_sifflet",
+   "repere": "Sifflet",
+   "icone": "naturalist:whistle",
+   "x": 6,
+   "y": -6,
+   "apres": [
+    "fe_na_peau"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:whistle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 lingot de cuivre + 1 ficelle"
+  },
+  {
+   "cle": "fe_ec_coco",
+   "repere": "Noix de coco",
+   "icone": "ecologics:coconut",
+   "x": 0,
+   "y": -8,
+   "apres": [
+    "fe_faune"
+   ],
+   "taches": [
+    [
+     "item",
+     "ecologics:coconut",
+     1
+    ],
+    [
+     "item",
+     "ecologics:coconut_slice",
+     1
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "fe_ec_crabe",
+   "repere": "Crabes des cocotiers",
+   "icone": "ecologics:crab_claw",
+   "x": 2,
+   "y": -8,
+   "apres": [
+    "fe_ec_coco"
+   ],
+   "taches": [
+    [
+     "item",
+     "ecologics:crab_claw",
+     1
+    ],
+    [
+     "item",
+     "ecologics:crab_meat",
+     1
+    ],
+    [
+     "item",
+     "ecologics:tropical_stew",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Ecologics : pince cuite au four ; ragoût : tranche de coco + chair de crabe"
+  },
+  {
+   "cle": "fe_ec_figue",
+   "repere": "Figues de Barbarie",
+   "icone": "ecologics:prickly_pear",
+   "x": 4,
+   "y": -8,
+   "apres": [
+    "fe_faune"
+   ],
+   "taches": [
+    [
+     "item",
+     "ecologics:prickly_pear",
+     1
+    ],
+    [
+     "item",
+     "ecologics:cooked_prickly_pear",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "figue cuite au four"
+  },
+  {
+   "cle": "fe_ec_erable",
+   "repere": "Sirop d'érable",
+   "icone": "ecologics:spile",
+   "x": 6,
+   "y": -8,
+   "apres": [
+    "fe_faune"
+   ],
+   "taches": [
+    [
+     "item",
+     "ecologics:spile",
+     1
+    ],
+    [
+     "item",
+     "ecologics:maple_syrup_bottle",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "chalumeau : 1 pépite de fer + 1 lingot de fer"
+  },
+  {
+   "cle": "fe_ec_noix",
+   "repere": "Noyers",
+   "icone": "ecologics:walnut",
+   "x": 8,
+   "y": -8,
+   "apres": [
+    "fe_ec_erable"
+   ],
+   "taches": [
+    [
+     "item",
+     "ecologics:walnut",
+     1
+    ],
+    [
+     "item",
+     "ecologics:maple_cookie",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "biscuit : sirop d'érable + 2 blés"
+  },
+  {
+   "cle": "fe_ri_village",
+   "repere": "Village de Ribbits",
+   "icone": "ribbits:swamp_lantern",
+   "x": 0,
+   "y": -10,
+   "apres": [
+    "fe_faune"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "fe_ri_marchand",
+   "repere": "Grenouilles marchandes",
+   "icone": "ribbits:ribbit_merchant_spawn_egg",
+   "x": 2,
+   "y": -10,
+   "apres": [
+    "fe_ri_village"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "fe_ri_maraca",
+   "repere": "Maracas",
+   "icone": "ribbits:maraca",
+   "x": 4,
+   "y": -10,
+   "apres": [
+    "fe_ri_marchand"
+   ],
+   "taches": [
+    [
+     "item",
+     "ribbits:maraca",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "fe_ri_marais",
+   "repere": "Plantes du marais",
+   "icone": "ribbits:toadstool",
+   "x": 6,
+   "y": -10,
+   "apres": [
+    "fe_ri_village"
+   ],
+   "taches": [
+    [
+     "item",
+     "ribbits:toadstool",
+     1
+    ],
+    [
+     "item",
+     "ribbits:giant_lilypad",
+     1
+    ],
+    [
+     "item",
+     "ribbits:mossy_oak_planks",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "planches moussues : planches de chêne + bloc de mousse ou liane"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": -8.5,
+   "y": 0
+  }
+ ]
+}

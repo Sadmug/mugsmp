@@ -1,0 +1,613 @@
+# Textes du chapitre « nether » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:nether]
+titre: Le Nether
+sous-titre:
+
+
+[ne_debut]
+# tâche : obtenir minecraft:netherrack x16
+# après : p_nether
+titre: Premiers pas dans le Nether
+sous-titre:
+
+
+[ne_retour]
+# tâche : case à cocher
+# après : ne_debut
+# note : mod Nether Portal Fix présent dans le pack (netherportalfix) : aucun objet, rien à fabriquer
+titre: Le portail de retour
+sous-titre:
+
+
+[ne_quartz]
+# tâche : obtenir minecraft:quartz x16
+# après : ne_debut
+titre: Le quartz
+sous-titre:
+
+
+[ne_or]
+# tâche : obtenir minecraft:gold_nugget x32
+# après : ne_quartz
+titre: L'or du Nether
+sous-titre:
+
+
+[ne_glowstone]
+# tâche : obtenir minecraft:glowstone_dust x16
+# après : ne_quartz
+titre: La pierre lumineuse
+sous-titre:
+
+
+[ne_ghast]
+# tâche : vaincre minecraft:ghast x1
+# tâche : obtenir minecraft:ghast_tear x1
+# après : ne_glowstone
+titre: Les ghasts
+sous-titre:
+
+
+[ne_magma]
+# tâche : obtenir minecraft:magma_cream x4
+# après : ne_sable
+# note : lâchée par les cubes de magma ; BetterNether : le bloc magma_flower en donne aussi (table de butin blocks/magma_flower)
+titre: La crème de magma
+sous-titre:
+
+
+[ne_sable]
+# tâche : obtenir minecraft:soul_sand x8
+# tâche : obtenir minecraft:soul_soil x8
+# après : ne_quartz
+titre: La vallée des âmes
+sous-titre:
+
+
+[ne_basalte]
+# tâche : obtenir minecraft:basalt x16
+# tâche : obtenir minecraft:blackstone x16
+# après : ne_sable
+titre: Les deltas de basalte
+sous-titre:
+
+
+[ne_citadelle]
+# tâche : vaincre bygonenether:warped_enderman x1
+# tâche : obtenir bygonenether:warped_ender_pearl x1
+# après : ne_basalte
+# note : Bygone Nether, structure citadel. La perle biscornue tombe du warped_enderman et se trouve dans les coffres chests/citadel
+titre: La citadelle
+sous-titre:
+
+
+[ne_or_armure]
+# tâche : obtenir minecraft:golden_helmet x1
+# après : ne_debut
+titre: Porter de l'or
+sous-titre:
+
+
+[ne_troc]
+# tâche : obtenir minecraft:crying_obsidian x4
+# après : ne_or_armure
+# note : l'obsidienne pleureuse vient du troc (lingot d'or donné à un piglin) ; My Nether's Delight ajoute au troc : hoglin_loin, strider_rock, strider_egg, ghasta, bullet_pepper
+titre: Le troc avec les piglins
+sous-titre:
+
+
+[ne_hoglin]
+# tâche : vaincre minecraft:hoglin x3
+# tâche : obtenir mynethersdelight:hoglin_loin x3
+# après : ne_or_armure
+# note : My Nether's Delight remplace la côtelette des hoglins par hoglin_loin (loot_modifiers/remplace_hoglin_pork_loin)
+titre: Les hoglins
+sous-titre:
+
+
+[ne_fourneau]
+# tâche : obtenir mynethersdelight:nether_bricks_stove x1
+# après : ne_hoglin
+# note : My Nether's Delight, recette crafting/nethers_stove : feu de camp et briques de pierre noire polie, entre autres
+titre: Le fourneau du Nether
+sous-titre:
+
+
+[ne_piment]
+# tâche : obtenir mynethersdelight:bullet_pepper x4
+# après : ne_fourneau
+# note : lâché par les blocs powdery_cane et powdery_cannon, aussi au troc piglin ; coupé à la planche, donne pepper_powder
+titre: Le piment
+sous-titre:
+
+
+[ne_bastion]
+# tâche : vaincre minecraft:piglin_brute x1
+# après : ne_or_armure
+titre: Le bastion
+sous-titre:
+
+
+[ne_gabarit]
+# tâche : obtenir minecraft:netherite_upgrade_smithing_template x1
+# après : ne_bastion
+# note : coffres de bastion ; aussi coffres BetterNether (chests/city, library, wither_tower) et Bygone Nether (chests/bunker/forge, bunker/treasury)
+titre: Le gabarit de netherite
+sous-titre:
+
+
+[ne_manoir]
+# tâche : vaincre bygonenether:piglin_hunter x1
+# après : ne_bastion
+# note : Bygone Nether : structures piglin_manor, bunker et portlet
+titre: Le manoir piglin
+sous-titre:
+
+
+[ne_prisonnier]
+# tâche : case à cocher
+# après : ne_manoir
+# facultative
+# note : Bygone Nether, avancement rescue_piglin_prisoner : sonner une cloche de netherite délivre un piglin prisonnier
+titre: Le prisonnier
+sous-titre:
+
+
+[ne_pavane]
+# tâche : obtenir bygonenether:piglin_pavane_music_disc x1
+# après : ne_manoir
+# facultative
+# note : coffres chests/bunker/treasury et chests/portlet/cargo
+titre: Le disque des piglins
+sous-titre:
+
+
+[ne_forteresse]
+# tâche : obtenir minecraft:nether_bricks x8
+# après : ne_debut
+# note : YUNG's Better Nether Fortresses remplace la forteresse ; ses coffres (chests/nether_fortress/fort_inside) contiennent entre autres bâtons de blaze et gabarit Côte
+titre: La forteresse
+sous-titre:
+
+
+[ne_blaze]
+# tâche : vaincre minecraft:blaze x5
+# après : ne_forteresse
+titre: Les blazes
+sous-titre:
+
+
+[ne_baton]
+# tâche : obtenir minecraft:blaze_rod x6
+# après : ne_blaze
+titre: Les bâtons de blaze
+sous-titre:
+
+
+[ne_poudre]
+# tâche : obtenir minecraft:blaze_powder x4
+# après : ne_baton
+titre: La poudre de blaze
+sous-titre:
+
+
+[ne_oeil_ender]
+# tâche : obtenir minecraft:ender_eye x2
+# après : ne_poudre
+# note : poudre de blaze + perle de l'Ender ; sert de base aux deux yeux de Cataclysm (flame_eye, monstrous_eye)
+titre: L'œil de l'Ender
+sous-titre:
+
+
+[ne_alambic]
+# tâche : obtenir minecraft:brewing_stand x1
+# après : ne_baton
+titre: L'alambic
+sous-titre:
+
+
+[ne_verrue]
+# tâche : obtenir minecraft:nether_wart x8
+# après : ne_alambic
+# note : forteresse ; aussi dans les coffres BetterNether (chests/city, library, wither_tower)
+titre: Les verrues du Nether
+sous-titre:
+
+
+[ne_potion]
+# tâche : obtenir minecraft:potion x3
+# après : ne_verrue
+# note : la tâche accepte n'importe quelle fiole minecraft:potion, fiole d'eau comprise : elle ne distingue pas les effets
+titre: Les premières potions
+sous-titre:
+
+
+[ne_squelette]
+# tâche : vaincre minecraft:wither_skeleton x5
+# après : ne_forteresse
+titre: Les wither squelettes
+sous-titre:
+
+
+[ne_crane]
+# tâche : obtenir minecraft:wither_skeleton_skull x3
+# après : ne_squelette
+# note : mène au Wither (quête y_wither du chapitre des yeux). Le crâne tombe aussi des wither_skeleton_knight, wraither, corpor (Bygone Nether) et des naga et skull de BetterNether
+titre: Les trois crânes
+sous-titre:
+
+
+[ne_catacombe]
+# tâche : vaincre bygonenether:wither_skeleton_knight x1
+# après : ne_squelette
+# note : Bygone Nether, structure catacomb
+titre: La catacombe
+sous-titre:
+
+
+[ne_wraither]
+# tâche : vaincre bygonenether:wraither x1
+# après : ne_catacombe
+titre: Le wraither
+sous-titre:
+
+
+[ne_fletri]
+# tâche : obtenir bygonenether:withered_debris x1
+# après : ne_catacombe
+# note : bloc de la catacombe. Broyé avec Create (compat/create/crushing/withered_debris), donne crushed_withered_debris et des netherite_scrap_nugget
+titre: Les débris flétris
+sous-titre:
+
+
+[ne_valse]
+# tâche : obtenir bygonenether:wither_waltz_music_disc x1
+# après : ne_catacombe
+# facultative
+# note : coffre chests/catacomb/treasure_rib
+titre: Le disque du Wither
+sous-titre:
+
+
+[ne_debris]
+# tâche : obtenir minecraft:ancient_debris x4
+# après : ne_debut
+titre: Les débris antiques
+sous-titre:
+
+
+[ne_fragment]
+# tâche : obtenir minecraft:netherite_scrap x4
+# après : ne_debris
+titre: Les fragments de netherite
+sous-titre:
+
+
+[ne_lingot]
+# tâche : obtenir minecraft:netherite_ingot x1
+# après : ne_fragment
+titre: Le lingot de netherite
+sous-titre:
+
+
+[ne_pioche]
+# tâche : obtenir minecraft:netherite_pickaxe x1
+# après : ne_lingot, ne_gabarit
+titre: La pioche en netherite
+sous-titre:
+
+
+[ne_plastron]
+# tâche : obtenir minecraft:netherite_chestplate x1
+# après : ne_pioche
+titre: L'armure en netherite
+sous-titre:
+
+
+[ne_roseau]
+# tâche : obtenir betternether:nether_reed_stem x8
+# après : ne_debut
+# note : BetterNether. La tige de roseau du Nether sert de manche aux outils en cincinnasite et en rubis
+titre: Les nouveaux biomes
+sous-titre:
+
+
+[ne_sq_jungle]
+# tâche : vaincre betternether:jungle_skeleton x1
+# après : ne_roseau
+titre: Le squelette de la jungle
+sous-titre:
+
+
+[ne_naga_bn]
+# tâche : vaincre betternether:naga x1
+# après : ne_sq_jungle
+# note : BetterNether : lâche charbon, os et parfois un crâne de wither squelette
+titre: Le naga du Nether
+sous-titre:
+
+
+[ne_crane_volant]
+# tâche : vaincre betternether:skull x1
+# après : ne_naga_bn
+titre: Le crâne volant
+sous-titre:
+
+
+[ne_cincinnasite]
+# tâche : obtenir betternether:cincinnasite x8
+# après : ne_roseau
+# note : lâchée par le minerai cincinnasite_ore
+titre: La cincinnasite
+sous-titre:
+
+
+[ne_cinc_lingot]
+# tâche : obtenir betternether:cincinnasite_ingot x8
+# après : ne_cincinnasite
+# note : minerai cuit au four ou au haut fourneau ; aussi dans les coffres des cités du Nether (chests/city)
+titre: Le lingot de cincinnasite
+sous-titre:
+
+
+[ne_forge]
+# tâche : obtenir betternether:cincinnasite_forge x1
+# après : ne_cinc_lingot
+# note : cincinnasite forgée + briques du Nether. Avancement : utiliser la forge pour cuire quelque chose
+titre: La forge en cincinnasite
+sous-titre:
+
+
+[ne_cinc_forgee]
+# tâche : obtenir betternether:cincinnasite_forged x4
+# après : ne_cinc_lingot
+# note : fabriquée à partir de lingots, ou bloc de cincinnasite cuit
+titre: La cincinnasite forgée
+sous-titre:
+
+
+[ne_enclume]
+# tâche : obtenir betternether:cincinnasite_anvil x1
+# après : ne_cinc_forgee
+# facultative
+titre: L'enclume en cincinnasite
+sous-titre:
+
+
+[ne_cinc_outils]
+# tâche : obtenir betternether:cincinnasite_pickaxe x1
+# après : ne_cinc_lingot
+# note : lingots de cincinnasite + tige de roseau du Nether
+titre: Les outils en cincinnasite
+sous-titre:
+
+
+[ne_cinc_armure]
+# tâche : obtenir betternether:cincinnasite_chestplate x1
+# après : ne_cinc_lingot
+titre: L'armure en cincinnasite
+sous-titre:
+
+
+[ne_cinc_gabarit]
+# tâche : obtenir betternether:cincinnasite_diamond_upgrade_smithing_template x1
+# après : ne_cinc_outils
+# note : coffres BetterNether : chests/city, city_common, library, wither_tower. Se copie avec lingot de cincinnasite et diamant
+titre: Le gabarit diamant
+sous-titre:
+
+
+[ne_cinc_diamant]
+# tâche : obtenir betternether:cincinnasite_pickaxe_diamond x1
+# après : ne_cinc_gabarit
+# note : table de forgeron : gabarit + pioche en cincinnasite + diamant
+titre: La pioche cincinnasite-diamant
+sous-titre:
+
+
+[ne_rubis]
+# tâche : obtenir betternether:nether_ruby x4
+# après : ne_roseau
+# note : minerai nether_ruby_ore ; aussi coffres chests/city et wither_tower
+titre: Le rubis du Nether
+sous-titre:
+
+
+[ne_rubis_outils]
+# tâche : obtenir betternether:nether_ruby_pickaxe x1
+# après : ne_rubis
+# note : rubis + tige de roseau du Nether
+titre: Les outils en rubis
+sous-titre:
+
+
+[ne_rubis_armure]
+# tâche : obtenir betternether:nether_ruby_chestplate x1
+# après : ne_rubis
+titre: L'armure en rubis
+sous-titre:
+
+
+[ne_rubis_gabarit]
+# tâche : obtenir betternether:flaming_ruby_upgrade_smithing_template x1
+# après : ne_rubis_outils
+# note : coffres chests/library, wither_tower, wither_tower_bonus
+titre: Le gabarit rubis flamboyant
+sous-titre:
+
+
+[ne_rubis_flamme]
+# tâche : obtenir betternether:flaming_ruby_sword x1
+# après : ne_rubis_gabarit
+# note : table de forgeron : gabarit + épée en rubis + catalyseur de sculk (minecraft:sculk_catalyst, qui vient des abîmes de l'Overworld)
+titre: L'épée en rubis flamboyant
+sous-titre:
+
+
+[ne_stalagnate]
+# tâche : obtenir betternether:stalagnate_stem x8
+# après : ne_roseau
+titre: La stalagnate
+sous-titre:
+
+
+[ne_bol]
+# tâche : obtenir betternether:stalagnate_bowl x4
+# après : ne_stalagnate
+titre: Le bol en stalagnate
+sous-titre:
+
+
+[ne_remede]
+# tâche : obtenir betternether:agave_medicine x1
+# après : ne_bol
+# note : bol en stalagnate + feuilles d'agave (agave_leaf)
+titre: Le remède d'agave
+sous-titre:
+
+
+[ne_pomme]
+# tâche : obtenir betternether:black_apple x2
+# après : ne_bol
+# note : récoltée sur le bloc black_apple ; aussi coffre chests/ghast_hive
+titre: La pomme noire
+sous-titre:
+
+
+[ne_herbes]
+# tâche : obtenir betternether:herbal_medicine x1
+# après : ne_remede, ne_pomme
+# note : bol en stalagnate, feuille d'agave, pomme noire, champignon crochu cuit (hook_mushroom_cooked) et verrue du Nether
+titre: Le remède aux herbes
+sous-titre:
+
+
+[ne_oeil_flamme]
+# tâche : obtenir cataclysm:flame_eye x1
+# après : ne_oeil_ender
+# note : Cataclysm : œil de l'Ender, poudre de blaze, fragment de netherite, sable des âmes. Avancement lié : trouver la Burning Arena
+titre: L'œil de flamme
+sous-titre:
+
+
+[ne_revenant]
+# tâche : vaincre cataclysm:ignited_revenant x1
+# après : ne_oeil_flamme
+# note : lâche des burning_ashes
+titre: Les revenants embrasés
+sous-titre:
+
+
+[ne_berserker]
+# tâche : vaincre cataclysm:ignited_berserker x1
+# après : ne_revenant
+# note : lâche dying_ember
+titre: Le berserker embrasé
+sous-titre:
+
+
+[ne_cendres]
+# tâche : obtenir cataclysm:burning_ashes x1
+# après : ne_berserker
+# note : butin des ignited_revenant, ou fabriquées avec dying_ember. Avancement kill_ignis : invoquer puis vaincre Ignis
+titre: Les cendres ardentes
+sous-titre:
+
+
+[ne_ignitium]
+# tâche : obtenir cataclysm:ignitium_ingot x1
+# après : p_ignis
+# note : butin d'Ignis
+titre: L'ignitium
+sous-titre:
+
+
+[ne_incinerateur]
+# tâche : obtenir cataclysm:the_incinerator x1
+# après : ne_ignitium
+# note : lingot d'ignitium, bâton de blaze, épée en netherite
+titre: L'Incinérateur
+sous-titre:
+
+
+[ne_rempart]
+# tâche : obtenir cataclysm:bulwark_of_the_flame x1
+# après : ne_ignitium
+# note : lingot d'ignitium, bâton de blaze, brique du Nether, bouclier
+titre: Le rempart de la flamme
+sous-titre:
+
+
+[ne_ign_gabarit]
+# tâche : obtenir cataclysm:ignitium_upgrade_smithing_template x1
+# après : ne_ignitium
+# note : gabarit de netherite, poudre de blaze, briques du Nether
+titre: Le gabarit d'ignitium
+sous-titre:
+
+
+[ne_ign_armure]
+# tâche : obtenir cataclysm:ignitium_chestplate x1
+# après : ne_ign_gabarit, ne_plastron
+# note : table de forgeron : gabarit d'ignitium + plastron en netherite + lingot d'ignitium
+titre: L'armure d'ignitium
+sous-titre:
+
+
+[ne_oeil_monstre]
+# tâche : obtenir cataclysm:monstrous_eye x1
+# après : ne_oeil_ender
+# note : Cataclysm : œil de l'Ender, fragment de netherite, pierre noire, seau de lave. Avancement lié : trouver la Soul Forge (soul_black_smith)
+titre: L'œil du monstre
+sous-titre:
+
+
+[ne_corne]
+# tâche : obtenir cataclysm:monstrous_horn x1
+# après : p_monstrosity
+# note : butin de la Netherite Monstrosity
+titre: La corne monstrueuse
+sous-titre:
+
+
+[ne_heaume]
+# tâche : obtenir cataclysm:monstrous_helm x1
+# après : ne_corne, ne_gabarit
+# note : table de forgeron : gabarit de netherite + casque en netherite + corne monstrueuse
+titre: Le heaume monstrueux
+sous-titre:
+
+
+[ne_forge_inf]
+# tâche : obtenir cataclysm:infernal_forge x1
+# après : p_monstrosity
+# note : butin de la Netherite Monstrosity ; c'est une pioche (description de l'objet), clic droit sur un bloc : dégâts de zone
+titre: La forge infernale
+sous-titre:
+
+
+[ne_cellule]
+# tâche : obtenir cataclysm:lava_power_cell x1
+# après : p_monstrosity
+# note : butin de la Netherite Monstrosity. Sert à apprivoiser la Netherite Ministrosity
+titre: La cellule de lave
+sous-titre:
+
+
+[ne_effigie]
+# tâche : obtenir cataclysm:netherite_effigy x1
+# après : ne_cellule, ne_lingot
+# facultative
+# note : lingot de netherite, totem d'immortalité, bloc de redstone, lingot d'or, brique du Nether. Invoque une Netherite Ministrosity, apprivoisable avec une cellule de lave
+titre: L'effigie de netherite
+sous-titre:
+

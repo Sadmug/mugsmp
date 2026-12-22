@@ -1,0 +1,471 @@
+# Textes du chapitre « vol » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:vol]
+titre: Voler
+sous-titre:
+
+
+[vo_depart]
+# tâche : case à cocher
+# note : tout ce chapitre attend le palier 4 : élytre non portable avant, recettes d'Aeronautics, des jetpacks et des ailes retirées avant
+titre: Prendre son envol
+sous-titre:
+
+
+[vo_elytre]
+# tâche : obtenir minecraft:elytra x1
+# après : vo_depart, p_palier4
+# note : se trouve dès l'End (palier 3) mais ne se porte qu'au palier 4 ; sert d'ingrédient au jetpack de Create Jetpack et à toutes les ailes d'Icarus
+titre: L'élytre
+sous-titre:
+
+
+[vo_fusees]
+# tâche : obtenir minecraft:firework_rocket x16
+# après : vo_elytre
+titre: Fusées
+sous-titre:
+
+
+[vo_dorsal]
+# tâche : obtenir create:copper_backtank x1
+# après : vo_depart, p_palier4
+# note : bloc de cuivre, 3 lingots de cuivre, 2 alliages d'andésite, 1 arbre
+titre: Réservoir dorsal
+sous-titre:
+
+
+[vo_meca]
+# tâche : obtenir create:precision_mechanism x2
+# après : vo_depart, p_palier4
+# note : assemblage séquencé sur plaque d'or au déployeur : roue dentée, grande roue dentée, pépite de fer, cinq tours
+titre: Deux mécanismes de précision
+sous-titre:
+
+
+[vo_jetpack]
+# tâche : obtenir create_jetpack:jetpack x1
+# après : vo_elytre, vo_dorsal, vo_meca
+# note : fabrication mécanique 5 par 4 : 6 plaques de laiton, 1 arbre, 2 mécanismes de précision, 1 réservoir dorsal, 4 glissières, 1 élytre ; vole à l'air comprimé ; saut pour monter, accroupi pour descendre, G moteur, H vol stationnaire
+titre: Jetpack
+sous-titre:
+
+
+[vo_jetpack_n]
+# tâche : obtenir create_jetpack:netherite_jetpack x1
+# après : vo_jetpack
+# note : table de forgeron : jetpack + lingot de netherite + modèle d'amélioration en netherite
+titre: Jetpack en netherite
+sous-titre:
+
+
+[vo_ailes_plumes]
+# tâche : obtenir icarus:{couleur}_feathered_wings x1 (Ailes de plumes (couleur au choix))
+# après : vo_elytre
+# note : 3 rayons de miel en haut, élytre au centre, 4 plumes ; chaque paire d'ailes consomme une élytre ; une teinture change la couleur
+titre: Ailes à plumes
+sous-titre:
+
+
+[vo_ailes_meca]
+# tâche : obtenir icarus:{couleur}_mechanical_feathered_wings x1 (Ailes de plumes mécaniques (couleur au choix))
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 2 lingots de fer, 2 plumes
+titre: Ailes mécaniques à plumes
+sous-titre:
+
+
+[vo_ailes_cuir]
+# tâche : obtenir icarus:{couleur}_mechanical_leather_wings x1 (Ailes de cuir mécaniques (couleur au choix))
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 2 lingots de fer, 2 cuirs
+titre: Ailes mécaniques en cuir
+sous-titre:
+
+
+[vo_ailes_lumiere]
+# tâche : obtenir icarus:{couleur}_light_wings x1 (Ailes de lumière (couleur au choix))
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 4 poudres de glowstone
+titre: Ailes de lumière
+sous-titre:
+
+
+[vo_ailes_dragon]
+# tâche : obtenir icarus:{couleur}_dragon_wings x1 (Ailes de dragon (couleur au choix))
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 4 souffles de dragon
+titre: Ailes de dragon
+sous-titre:
+
+
+[vo_ailes_zanza]
+# tâche : obtenir icarus:zanzas_wings x1
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 2 étoiles du Nether, 2 poudres de glowstone
+titre: Ailes de Zanza
+sous-titre:
+
+
+[vo_ailes_flandre]
+# tâche : obtenir icarus:flandres_wings x1
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 2 étoiles du Nether, 1 diamant, 1 émeraude
+titre: Ailes de Flandre
+sous-titre:
+
+
+[vo_ailes_discord]
+# tâche : obtenir icarus:discords_wings x1
+# après : vo_elytre
+# facultative
+# note : 3 rayons de miel en haut, élytre au centre, 2 étoiles du Nether, 1 cuir, 1 plume
+titre: Ailes de Discord
+sous-titre:
+
+
+[vo_assembleur]
+# tâche : obtenir simulated:physics_assembler x1
+# après : vo_depart, p_palier4
+# note : levier, carter d'andésite, 2 alliages d'andésite ; il n'est pas verrouillé par palier, ce sont les pièces de vol qui le sont
+titre: Assembleur physique
+sous-titre:
+
+
+[vo_helice]
+# tâche : obtenir create:propeller x2
+# après : vo_assembleur
+# note : alliage d'andésite entouré de 4 plaques de fer
+titre: Hélice de Create
+sous-titre:
+
+
+[vo_petite_helice]
+# tâche : obtenir aeronautics:andesite_propeller x2
+# après : vo_helice, p_palier4
+# note : hélice de Create, dalle de bois, arbre en colonne ; pousse dès qu'elle tourne, inverser la rotation ou un coup de clé inverse la poussée ; se convertit en hélice en bois et inversement
+titre: Hélice propulsive
+sous-titre:
+
+
+[vo_palier]
+# tâche : obtenir aeronautics:propeller_bearing x1
+# après : vo_petite_helice, p_palier4
+# note : dalle de bois, plaque de fer, carter en laiton en colonne ; fait tourner la structure fixée devant lui, valable comme hélice dès 2 blocs de type voile
+titre: Palier d'hélice
+sous-titre:
+
+
+[vo_pales]
+# tâche : obtenir create:{couleur}_sail x8 (Voile (couleur au choix))
+# après : vo_palier
+# note : laine, 2 bâtons, alliage d'andésite ; plus il y a de voiles, plus l'hélice pousse ; la poussée baisse quand la machine avance déjà
+titre: Pales en voile
+sous-titre:
+
+
+[vo_moteur]
+# tâche : obtenir simulated:{couleur}_portable_engine x1 (Moteur portable (couleur au choix))
+# après : vo_assembleur
+# note : plaque de fer, bloc moteur (plaque de fer, scie puis presse, huit tours, une chance sur deux), haut fourneau ; un gâteau de blaze le surchauffe pour plus de puissance
+titre: Moteur portable
+sous-titre:
+
+
+[vo_gyro]
+# tâche : obtenir simulated:gyroscopic_mechanism x1
+# après : vo_assembleur
+# note : assemblage séquencé sur plaque de fer au déployeur : roue dentée, arbre, pépite de laiton, cinq tours ; le résultat peut échouer (poids 200 sur 222)
+titre: Mécanisme gyroscopique
+sous-titre:
+
+
+[vo_palier_gyro]
+# tâche : obtenir aeronautics:gyroscopic_propeller_bearing x1
+# après : vo_gyro, vo_palier, p_palier4
+# note : dalle de bois, mécanisme gyroscopique, carter en laiton en colonne ; sert à stabiliser un hélicoptère, se commande à la redstone
+titre: Palier d'hélice gyroscopique
+sous-titre:
+
+
+[vo_helice_intel]
+# tâche : obtenir aeronautics:smart_propeller x2
+# après : vo_gyro, vo_petite_helice, p_palier4
+# note : hélice de Create, mécanisme gyroscopique, carter en laiton en colonne : donne 2 ; s'incline sur un axe pour tenter de rester tournée vers le haut ; la clé inverse sa poussée
+titre: Hélice intelligente
+sous-titre:
+
+
+[vo_enveloppe]
+# tâche : obtenir aeronautics:{couleur}_envelope x16 (Enveloppe de ballon (couleur au choix))
+# après : vo_assembleur
+# note : 2 laines et 2 bâtons en damier : 4 enveloppes de la couleur de la laine (au déployeur, bâton sur laine : 3) ; teinture au clic droit ; le volume doit être fermé par des blocs étanches, il se remplit par le haut
+titre: Enveloppe de ballon
+sous-titre:
+
+
+[vo_bruleur]
+# tâche : obtenir aeronautics:adjustable_burner x1
+# après : vo_enveloppe, p_palier4
+# note : 4 plaques de fer, 1 bloc de charbon, 2 alliages d'andésite, 1 redstone ; alimenté en redstone il remplit d'air chaud le ballon placé au-dessus, débit maximal réglable sur sa face
+titre: Brûleur réglable
+sous-titre:
+
+
+[vo_ballon]
+# tâche : case à cocher
+# après : vo_bruleur
+# note : la portance est limitée par la taille du ballon ; les blocs à l'intérieur réduisent le volume ; plusieurs brûleurs peuvent remplir le même ballon
+titre: Premier ballon
+sous-titre:
+
+
+[vo_event]
+# tâche : obtenir aeronautics:steam_vent x1
+# après : vo_ballon, p_palier4
+# note : plaque d'or sur bloc de cuivre ; remplit le ballon de vapeur, demande chaleur, eau et chaudière comme une machine à vapeur
+titre: Évent à vapeur
+sous-titre:
+
+
+[vo_poudre]
+# tâche : obtenir aeronautics:end_stone_powder x4
+# après : vo_assembleur
+# note : pierre de l'End aux roues de broyage
+titre: Poudre de pierre de l'End
+sous-titre:
+
+
+[vo_melange]
+# tâche : obtenir aeronautics:levitite_blend_bucket x1
+# après : vo_poudre, p_palier4
+# note : mélangeur chauffé : 4 poudres de pierre de l'End, 2 pépites de zinc, 500 mB d'eau ; c'est un liquide
+titre: Mélange de lévitite
+sous-titre:
+
+
+[vo_levitite]
+# tâche : case à cocher
+# après : vo_melange
+# note : le mélange cristallise avec de la chaleur ou un catalyseur (briquet, boule de feu, torche, feu de camp) et la réaction gagne tout le liquide ; d'après le guide du mod elle ne se récupère plus ensuite, et le bloc n'a pas de table de butin : on la coule à l'endroit voulu. Elle maintient la machine en l'air mais ne la fait pas monter
+titre: Cristalliser la lévitite
+sous-titre:
+
+
+[vo_perle]
+# tâche : case à cocher
+# après : vo_levitite
+# facultative
+# note : progrès caché du mod ; catalyseurs d'âme d'après les tags : torche des âmes ou feu de camp des âmes
+titre: Lévitite nacrée
+sous-titre:
+
+
+[vo_aeronef]
+# tâche : case à cocher
+# après : vo_pales, vo_moteur
+# note : poussée et flux d'air d'une hélice se lisent avec les lunettes d'ingénieur ; hélices, brûleurs et évents dépendent de la pression de l'air
+titre: Premier aéronef
+sous-titre:
+
+
+[vo_altitude]
+# tâche : obtenir simulated:altitude_sensor x1
+# après : vo_aeronef
+# note : papier, plaque de fer, carter d'andésite en colonne ; signal de redstone selon la hauteur
+titre: Capteur d'altitude
+sous-titre:
+
+
+[vo_vitesse]
+# tâche : obtenir simulated:velocity_sensor x1
+# après : vo_altitude
+# note : hélice de Create, tonneau, carter d'andésite en colonne
+titre: Capteur de vitesse
+sous-titre:
+
+
+[vo_gimbal]
+# tâche : obtenir simulated:gimbal_sensor x1
+# après : vo_vitesse, vo_gyro
+# note : boussole, mécanisme gyroscopique, carter en laiton en colonne ; signal de redstone selon l'orientation
+titre: Capteur d'inclinaison
+sous-titre:
+
+
+[vo_nav]
+# tâche : obtenir simulated:navigation_table x1
+# après : vo_gimbal
+# note : plaque de laiton, mécanisme de précision, carter en laiton en colonne ; renvoie un signal de redstone à partir d'un objet de navigation
+titre: Table de navigation
+sous-titre:
+
+
+[vo_manette]
+# tâche : obtenir simulated:throttle_lever x1
+# après : vo_aeronef
+# note : bâton sur carter en laiton ; source de redstone compacte et précise
+titre: Manette des gaz
+sous-titre:
+
+
+[vo_volant]
+# tâche : obtenir simulated:steering_wheel x1
+# après : vo_manette
+# note : grande roue dentée, carter d'andésite, arbre en colonne
+titre: Volant
+sous-titre:
+
+
+[vo_machine]
+# tâche : obtenir simulated:linked_typewriter x1
+# après : vo_volant
+# note : fabrication mécanique 5 par 3 : 9 boutons, 1 émetteur, 2 plaques d'or, 1 mécanisme de précision ; associe des touches du clavier à des fréquences de liaison redstone
+titre: Machine à écrire liée
+sous-titre:
+
+
+[vo_lunettes]
+# tâche : obtenir aeronautics:aviators_goggles x1
+# après : vo_aeronef
+# facultative
+# note : lunettes d'ingénieur + cuir ; même affichage que les lunettes d'ingénieur
+titre: Lunettes d'aviateur
+sous-titre:
+
+
+[vo_canon]
+# tâche : obtenir aeronautics:mounted_potato_cannon x1
+# après : vo_aeronef
+# facultative
+# note : fabrication mécanique 4 par 3 : 2 plaques de cuivre, 2 redstones, bloc d'algues séchées, roue dentée, 2 tuyaux
+titre: Canon à patates monté
+sous-titre:
+
+
+[vo_amarrage]
+# tâche : obtenir simulated:docking_connector x2
+# après : vo_aeronef
+# note : fabrication mécanique 3 par 4 : 2 plaques de fer, 2 glissières, 2 pistons, carter en laiton, 2 plaques de laiton, tube électronique : donne 2 ; deux connecteurs alignés se verrouillent, objets et fluides passent alors d'un côté à l'autre
+titre: Connecteurs d'amarrage
+sous-titre:
+
+
+[vo_voile_sym]
+# tâche : obtenir simulated:{couleur}_symmetric_sail x4 (Voile symétrique (couleur au choix))
+# après : vo_aeronef
+# note : 2 voiles de Create donnent 2 voiles symétriques ; en mouvement la voile normale crée de la portance perpendiculaire à sa surface, la symétrique seulement de la traînée, pour tourner ou stabiliser
+titre: Ailes et gouvernes
+sous-titre:
+
+
+[vo_disque]
+# tâche : obtenir aeronautics:music_disc_cloud_skipper x1
+# après : vo_aeronef
+# facultative
+# note : progrès du mod : jeter un disque de musique dans les nuages ; tout disque convient (tag converts_to_cloud_skipper)
+titre: Le disque des nuages
+sous-titre:
+
+
+[vo_carapace]
+# tâche : obtenir minecraft:shulker_shell x1
+# après : vo_depart, p_palier4
+# note : sur ce serveur chaque jetpack de Stuff 'N Additions demande une carapace de shulker (recettes modifiées dans palier4.js)
+titre: Carapace de shulker
+sous-titre:
+
+
+[vo_sa_hydro]
+# tâche : obtenir create_sa:hydraulic_engine x1
+# après : vo_depart, p_palier4
+# note : assemblage séquencé sur plaque de cuivre : bec verseur 250 mB d'eau, presse deux fois, trois tours
+titre: Moteur hydraulique
+sous-titre:
+
+
+[vo_sa_cuivre]
+# tâche : obtenir create_sa:copper_jetpack_chestplate x1
+# après : vo_sa_hydro, vo_carapace
+# note : établi : 4 lingots de cuivre, roue dentée, moteur hydraulique, 2 réservoirs à fluide, carapace de shulker en bas au centre
+titre: Jetpack de cuivre
+sous-titre:
+
+
+[vo_sa_carburant]
+# tâche : obtenir create_sa:small_fueling_tank x1
+# après : vo_sa_cuivre
+# note : réservoir à fluide entouré de 4 plaques robustes ; recharge seul les équipements à carburant ; moyen et grand : le précédent + 4 plaques robustes
+titre: Réservoir de carburant
+sous-titre:
+
+
+[vo_sa_eau]
+# tâche : obtenir create_sa:small_filling_tank x1
+# après : vo_sa_cuivre
+# note : un réservoir à fluide seul dans la grille ; moyen et grand : le précédent + 4 lingots de cuivre
+titre: Réservoir d'eau
+sous-titre:
+
+
+[vo_sa_therm]
+# tâche : obtenir create_sa:heat_engine x1
+# après : vo_depart, p_palier4
+# note : assemblage séquencé sur alliage d'andésite au déployeur : roue dentée, grande roue dentée, pépite de zinc, pépite de cuivre, trois tours
+titre: Moteur thermique
+sous-titre:
+
+
+[vo_sa_andesite]
+# tâche : obtenir create_sa:andesite_jetpack_chestplate x1
+# après : vo_sa_therm, vo_carapace
+# note : fabrication mécanique 5 par 3 : 2 roues dentées, 1 courroie, 4 alliages d'andésite, 4 ventilateurs, moteur thermique, 2 lingots de zinc, carapace de shulker ; fonctionne au carburant (charbon ou réservoir de carburant)
+titre: Jetpack d'andésite
+sous-titre:
+
+
+[vo_sa_vapeur]
+# tâche : obtenir create_sa:steam_engine x1
+# après : vo_depart, p_palier4
+# note : assemblage séquencé sur plaque de laiton au déployeur : roue dentée, grande roue dentée, hélice, alliage d'andésite, trois tours ; à ne pas confondre avec la machine à vapeur de Create
+titre: Moteur à vapeur de poche
+sous-titre:
+
+
+[vo_sa_laiton]
+# tâche : obtenir create_sa:brass_jetpack_chestplate x1
+# après : vo_sa_vapeur, vo_carapace
+# note : fabrication mécanique 5 par 3 : 3 roues dentées, 6 lingots de laiton, 2 ventilateurs, moteur à vapeur de poche, carapace de shulker ; consomme eau et carburant
+titre: Jetpack de laiton
+sous-titre:
+
+
+[vo_sa_netherite]
+# tâche : obtenir create_sa:netherite_jetpack_chestplate x1
+# après : vo_sa_laiton
+# note : table de forgeron : réservoir à fluide à la place du modèle, jetpack de laiton, lingot de netherite
+titre: Jetpack de netherite
+sous-titre:
+
+
+[vo_sa_dos]
+# tâche : obtenir create_sa:curios_jetpack x1
+# après : vo_sa_vapeur, vo_carapace
+# note : assemblage séquencé sur le moteur à vapeur de poche au déployeur : ventilateur, carapace de shulker, arbre, roue dentée, deux tours ; résultat non garanti (poids 29 sur 53) ; se porte dans l'emplacement de dos, un seul jetpack à la fois
+titre: Jetpack dorsal
+sous-titre:
+

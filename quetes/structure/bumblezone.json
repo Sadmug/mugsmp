@@ -1,0 +1,720 @@
+{
+ "nom": "bumblezone",
+ "repere": "La Bumblezone",
+ "icone": "the_bumblezone:honeycomb_brood_block",
+ "groupe": "aventure",
+ "ordre": 72,
+ "quetes": [
+  {
+   "cle": "bz_debut",
+   "repere": "Premiers pas dans la ruche",
+   "icone": "the_bumblezone:pollen_puff",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_bumblezone"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:pollen_puff",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "les tas de pollen (pile_of_pollen) donnent des pollen_puff",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bz_seau_miel",
+   "repere": "Le seau de miel",
+   "icone": "the_bumblezone:honey_bucket",
+   "x": 2,
+   "y": -2,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:honey_bucket",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "seau + bloc de miel, ou seau + fioles de miel"
+  },
+  {
+   "cle": "bz_eau_sucree",
+   "repere": "L'eau sucrée",
+   "icone": "the_bumblezone:sugar_water_bucket",
+   "x": 4,
+   "y": -2,
+   "apres": [
+    "bz_seau_miel"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:sugar_water_bucket",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "seau d'eau + sucre"
+  },
+  {
+   "cle": "bz_pain",
+   "repere": "Le pain d'abeille",
+   "icone": "the_bumblezone:bee_bread",
+   "x": 6,
+   "y": -2,
+   "apres": [
+    "bz_eau_sucree"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:bee_bread",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "pollen_puff + fiole de miel"
+  },
+  {
+   "cle": "bz_soupe",
+   "repere": "La soupe d'abeille",
+   "icone": "the_bumblezone:bee_soup",
+   "x": 8,
+   "y": -2,
+   "apres": [
+    "bz_pain",
+    "bz_dard"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:bee_soup",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bol, pain d'abeille, dard, rayon de miel, betterave, pomme de terre"
+  },
+  {
+   "cle": "bz_beehemoth",
+   "repere": "Le béhémoth",
+   "icone": "the_bumblezone:beehemoth_spawn_egg",
+   "x": 2,
+   "y": -4,
+   "apres": [
+    "bz_seau_miel"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "avancement tamed_beehemoth (apprivoiser un beehemoth), placé après l'obtention du seau de miel"
+  },
+  {
+   "cle": "bz_dard",
+   "repere": "Les dards",
+   "icone": "the_bumblezone:bee_stinger",
+   "x": -2,
+   "y": -2,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:bee_stinger",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "table entities/bee_stinger_drops ; aussi fouilles (pile_of_pollen_suspicious)"
+  },
+  {
+   "cle": "bz_lance",
+   "repere": "La lance à dard",
+   "icone": "the_bumblezone:stinger_spear",
+   "x": -4,
+   "y": -2,
+   "apres": [
+    "bz_dard"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:stinger_spear",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "dards + bâton ; aussi coffres de structures"
+  },
+  {
+   "cle": "bz_pierre_sucre",
+   "repere": "La pierre sucrée",
+   "icone": "the_bumblezone:sugar_infused_stone",
+   "x": -2,
+   "y": -4,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:sugar_infused_stone",
+     4
+    ],
+    [
+     "item",
+     "the_bumblezone:sugar_infused_cobblestone",
+     2
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "bz_canon",
+   "repere": "Le canon à abeilles",
+   "icone": "the_bumblezone:bee_cannon",
+   "x": -4,
+   "y": -4,
+   "apres": [
+    "bz_pierre_sucre"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:bee_cannon",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 pierres sucrées, 2 pierres taillées sucrées, 1 poudre à canon"
+  },
+  {
+   "cle": "bz_canon_cristal",
+   "repere": "Le canon à cristaux",
+   "icone": "the_bumblezone:crystal_cannon",
+   "x": -6,
+   "y": -4,
+   "apres": [
+    "bz_canon",
+    "bz_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:crystal_cannon",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "canon à abeilles + cristal de miel + éclats de cristal de miel"
+  },
+  {
+   "cle": "bz_eclats",
+   "repere": "Les éclats de cristal de miel",
+   "icone": "the_bumblezone:honey_crystal_shards",
+   "x": 2,
+   "y": 2,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:honey_crystal_shards",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "butin des blocs honey_crystal et glistering_honey_crystal"
+  },
+  {
+   "cle": "bz_cristal",
+   "repere": "Le cristal de miel scintillant",
+   "icone": "the_bumblezone:glistering_honey_crystal",
+   "x": 4,
+   "y": 2,
+   "apres": [
+    "bz_eclats"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:glistering_honey_crystal",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "se fabrique avec des éclats"
+  },
+  {
+   "cle": "bz_bouclier",
+   "repere": "Le bouclier en cristal de miel",
+   "icone": "the_bumblezone:honey_crystal_shield",
+   "x": 6,
+   "y": 2,
+   "apres": [
+    "bz_eclats"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:honey_crystal_shield",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "se fabrique avec des éclats ; aussi coffres de structures"
+  },
+  {
+   "cle": "bz_residu",
+   "repere": "Le résidu de miel collant",
+   "icone": "the_bumblezone:sticky_honey_residue",
+   "x": 4,
+   "y": 4,
+   "apres": [
+    "bz_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:sticky_honey_residue",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "cuisson d'un cristal de miel ou d'un bloc de miel"
+  },
+  {
+   "cle": "bz_toile",
+   "repere": "La toile de miel",
+   "icone": "the_bumblezone:honey_web",
+   "x": 6,
+   "y": 4,
+   "apres": [
+    "bz_residu"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:honey_web",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true
+  },
+  {
+   "cle": "bz_cire",
+   "repere": "La cire à sculpter",
+   "icone": "the_bumblezone:carvable_wax",
+   "x": -2,
+   "y": 2,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:carvable_wax",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "se fabrique avec des rayons de miel, ou cuisson de beehive_beeswax"
+  },
+  {
+   "cle": "bz_cire_ruche",
+   "repere": "La cire de ruche",
+   "icone": "the_bumblezone:beehive_beeswax",
+   "x": -4,
+   "y": 2,
+   "apres": [
+    "bz_cire"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:beehive_beeswax",
+     8
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "bz_bougie",
+   "repere": "La super bougie",
+   "icone": "the_bumblezone:super_candle",
+   "x": -2,
+   "y": 4,
+   "apres": [
+    "bz_cire"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:super_candle",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "ficelle + 2 cires à sculpter"
+  },
+  {
+   "cle": "bz_boussole",
+   "repere": "La boussole à miel",
+   "icone": "the_bumblezone:honey_compass",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:honey_compass",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "boussole + seau de miel + éclats de cristal de miel + pollen_puff. Avancement honey_compass_use : s'en servir pour trouver une structure",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bz_labyrinthe",
+   "repere": "Le labyrinthe d'alvéoles",
+   "icone": "minecraft:honeycomb_block",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "structure cell_maze (avancement enter_cell_maze). L'avancement suivant, obtain_throne_honey_compass, y fait obtenir une boussole pointant vers le trône"
+  },
+  {
+   "cle": "bz_fleur",
+   "repere": "La fleur cristalline",
+   "icone": "the_bumblezone:crystalline_flower",
+   "x": 5,
+   "y": -4,
+   "apres": [
+    "bz_labyrinthe"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:crystalline_flower",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "avancement enter_garden (structure hanging_garden) puis grow_crystalline_flower et enchant_crystalline_flower ; aussi pêche au trésor"
+  },
+  {
+   "cle": "bz_reine",
+   "repere": "La reine des abeilles",
+   "icone": "the_bumblezone:bee_queen_spawn_egg",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "bz_labyrinthe"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "structure throne_pillar. Avancement the_beginning : premier échange avec la reine. Suite d'avancements the_queens_desire",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bz_gelee",
+   "repere": "La gelée royale",
+   "icone": "the_bumblezone:royal_jelly_bottle",
+   "x": 9,
+   "y": 0,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:royal_jelly_bottle",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "table advancements/queens_desire (récompenses de la reine) et coffres des sempiternal_sanctum"
+  },
+  {
+   "cle": "bz_bloc_gelee",
+   "repere": "Le bloc de gelée royale",
+   "icone": "the_bumblezone:royal_jelly_block",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "bz_gelee"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:royal_jelly_block",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "se fabrique avec des fioles de gelée royale",
+   "facultative": true
+  },
+  {
+   "cle": "bz_casque",
+   "repere": "Le casque d'abeille sans dard",
+   "icone": "the_bumblezone:stingless_bee_helmet_1",
+   "x": 7,
+   "y": -4,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:stingless_bee_helmet_1",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin : throne_pillar, sempiternal_sanctum, fouilles pollinated_field_suspicious"
+  },
+  {
+   "cle": "bz_plastron",
+   "repere": "Le plastron de bourdon",
+   "icone": "the_bumblezone:bumble_bee_chestplate_1",
+   "x": 9,
+   "y": -4,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:bumble_bee_chestplate_1",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin : throne_pillar, ancient_hoops, candle_parkour_top, fouilles pollinated_field_suspicious"
+  },
+  {
+   "cle": "bz_jambieres",
+   "repere": "Les jambières d'abeille à miel",
+   "icone": "the_bumblezone:honey_bee_leggings_1",
+   "x": 11,
+   "y": -4,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:honey_bee_leggings_1",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin : throne_pillar, sempiternal_sanctum, fouilles pollinated_field_suspicious"
+  },
+  {
+   "cle": "bz_bottes",
+   "repere": "Les bottes d'abeille charpentière",
+   "icone": "the_bumblezone:carpenter_bee_boots_1",
+   "x": 13,
+   "y": -4,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:carpenter_bee_boots_1",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin : throne_pillar, sempiternal_sanctum, fouilles pollinated_field_suspicious"
+  },
+  {
+   "cle": "bz_essence",
+   "repere": "L'essence des abeilles",
+   "icone": "the_bumblezone:essence_of_the_bees",
+   "x": 15.5,
+   "y": 0,
+   "apres": [
+    "bz_gelee",
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_of_the_bees",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "récompense de l'avancement journeys_end, qui demande les 16 avancements the_queens_desire, dont the_great_dragon_slayer (tuer l'Ender Dragon en armure d'abeille). La consommer (bee_essence_infusion) ouvre les sempiternal_sanctum",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bz_ess_rouge",
+   "repere": "L'essence de rage",
+   "icone": "the_bumblezone:essence_raging",
+   "x": 18,
+   "y": -2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_raging",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "récompense red_arena_victory",
+   "forme": "hexagon"
+  },
+  {
+   "cle": "bz_ess_violet",
+   "repere": "L'essence de savoir",
+   "icone": "the_bumblezone:essence_knowing",
+   "x": 20,
+   "y": -2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_knowing",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "récompense purple_arena_victory",
+   "forme": "hexagon"
+  },
+  {
+   "cle": "bz_ess_bleu",
+   "repere": "L'essence de calme",
+   "icone": "the_bumblezone:essence_calming",
+   "x": 22,
+   "y": -2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_calming",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "récompense blue_arena_victory",
+   "forme": "hexagon"
+  },
+  {
+   "cle": "bz_ess_vert",
+   "repere": "L'essence de vie",
+   "icone": "the_bumblezone:essence_life",
+   "x": 18,
+   "y": 2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_life",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "récompense green_arena_victory",
+   "forme": "hexagon"
+  },
+  {
+   "cle": "bz_ess_jaune",
+   "repere": "L'essence de rayonnement",
+   "icone": "the_bumblezone:essence_radiance",
+   "x": 20,
+   "y": 2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_radiance",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "récompense yellow_arena_victory",
+   "forme": "hexagon"
+  },
+  {
+   "cle": "bz_ess_blanc",
+   "repere": "L'essence de continuité",
+   "icone": "the_bumblezone:essence_continuity",
+   "x": 22,
+   "y": 2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:essence_continuity",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "récompense white_arena_victory",
+   "forme": "hexagon"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_bumblezone",
+   "x": -2.5,
+   "y": 0
+  },
+  {
+   "quete": "p_dragon",
+   "x": 13,
+   "y": 0
+  }
+ ]
+}

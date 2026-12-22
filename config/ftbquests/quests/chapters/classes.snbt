@@ -1,0 +1,3329 @@
+{
+	id: "141DB5054B663FC6"
+	filename: "classes"
+	group: "55B8BF2D5CA32A40"
+	order_index: 5
+	icon: {
+		id: "spell_engine:spell_binding"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4748193F4DCB4D5C"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "spell_engine:spell_binding"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4D93EA085B564242"
+					type: "item"
+					item: {
+						id: "spell_engine:spell_binding"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63195508EB8AAE1A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "4ACD01B28C5C9F35"
+			x: -2.5d
+			y: 0.0d
+			icon: {
+				id: "spell_engine:spell_book"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "49581B9F51593C6E"
+					type: "item"
+					item: {
+						id: "spell_engine:spell_book"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "128FB9203575A29A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "2B0D6C4F1D6A1201"
+			x: -4.5d
+			y: 0.0d
+			icon: {
+				id: "spell_engine:spell_scroll"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4ACD01B28C5C9F35"
+			]
+			tasks: [
+				{
+					id: "3CE11B3CDB9B95F6"
+					type: "item"
+					item: {
+						id: "spell_engine:spell_scroll"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "21A6F9454189F55C"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "5E6BAB454E501555"
+			x: -2.5d
+			y: 2.0d
+			icon: {
+				id: "skill_tree_rpgs:orb_of_oblivion"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4ACD01B28C5C9F35"
+			]
+			tasks: [
+				{
+					id: "7F80DB46D2788D23"
+					type: "item"
+					item: {
+						id: "skill_tree_rpgs:orb_of_oblivion"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63F689ACE211DB46"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "6F5514C8EA59E35F"
+			x: -2.5d
+			y: -2.0d
+			icon: {
+				id: "runes:crafting_altar"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "1CD80A003C067975"
+					type: "item"
+					item: {
+						id: "runes:crafting_altar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "69CB2FD5B7CEEEAC"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "7229307C50DB05B3"
+			x: -4.5d
+			y: -2.0d
+			icon: {
+				id: "runes:small_rune_pouch"
+				count: 1
+			}
+			dependencies: [
+				"6F5514C8EA59E35F"
+			]
+			tasks: [
+				{
+					id: "7ADC179C3E041945"
+					type: "item"
+					item: {
+						id: "runes:small_rune_pouch"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ADD4B05A7B742CB"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "68F8C227A4D37D65"
+			x: -8.5d
+			y: -2.0d
+			icon: {
+				id: "runes:large_rune_pouch"
+				count: 1
+			}
+			dependencies: [
+				"7229307C50DB05B3"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "008A254FD2E6738E"
+					type: "item"
+					item: {
+						id: "runes:large_rune_pouch"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "502266D4F3CF0589"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "372F79ADBBE48FA2"
+			x: 3.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:wand_novice"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "77BD61389E16870A"
+					type: "item"
+					item: {
+						id: "wizards:wand_novice"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "67F9EAEB3A02A595"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "5199AFBC1A00E0E1"
+			x: 5.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:wizard_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"372F79ADBBE48FA2"
+			]
+			tasks: [
+				{
+					id: "1C413B67E01DD286"
+					type: "item"
+					item: {
+						id: "wizards:wizard_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "11FA4E88625163CC"
+					type: "item"
+					item: {
+						id: "wizards:wizard_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "1359C8D43F9A864C"
+					type: "item"
+					item: {
+						id: "wizards:wizard_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "1294A8C0F3601A2E"
+					type: "item"
+					item: {
+						id: "wizards:wizard_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A03C957BB5B796C"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "23ACF5B422F18397"
+			x: 17.0d
+			y: -15.0d
+			icon: {
+				id: "wizards:staff_wizard"
+				count: 1
+			}
+			dependencies: [
+				"372F79ADBBE48FA2"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				372F79ADBBE48FA2: false
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "2A7B6DBA118D8BB4"
+					type: "item"
+					item: {
+						id: "wizards:staff_wizard"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "343B80BB4837A428"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "4D14981528E29422"
+			x: 7.0d
+			y: -13.0d
+			icon: {
+				id: "runes:arcane_stone"
+				count: 1
+			}
+			dependencies: [
+				"5199AFBC1A00E0E1"
+			]
+			tasks: [
+				{
+					id: "6247CE68FE5EAB98"
+					type: "item"
+					item: {
+						id: "runes:arcane_stone"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "08B1F9FE9755D610"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "10B34AFB8131D860"
+			x: 9.0d
+			y: -13.0d
+			icon: {
+				id: "wizards:staff_arcane"
+				count: 1
+			}
+			dependencies: [
+				"4D14981528E29422"
+			]
+			tasks: [
+				{
+					id: "157A5B7ADEC2EAD0"
+					type: "item"
+					item: {
+						id: "wizards:staff_arcane"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C16E366BF934F9C"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "73C8ECCD2B6B5E3D"
+			x: 11.0d
+			y: -13.0d
+			icon: {
+				id: "wizards:arcane_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"10B34AFB8131D860"
+			]
+			tasks: [
+				{
+					id: "6360EFD21446AB66"
+					type: "item"
+					item: {
+						id: "wizards:arcane_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "1C2BD6E4FB6CCECF"
+					type: "item"
+					item: {
+						id: "wizards:arcane_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "373E77C26D3FAB32"
+					type: "item"
+					item: {
+						id: "wizards:arcane_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "3800FB89ED840437"
+					type: "item"
+					item: {
+						id: "wizards:arcane_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0BBD62C9AF19FB21"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "381B4FB4C7E6ADFB"
+			x: 17.0d
+			y: -13.0d
+			icon: {
+				id: "wizards:staff_netherite_arcane"
+				count: 1
+			}
+			dependencies: [
+				"73C8ECCD2B6B5E3D"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "050B00337DCF9B9F"
+					type: "item"
+					item: {
+						id: "wizards:staff_netherite_arcane"
+						count: 1
+					}
+				}
+				{
+					id: "44F0B1036EE55135"
+					type: "item"
+					item: {
+						id: "wizards:netherite_arcane_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "6125C4C1C1419EAA"
+					type: "item"
+					item: {
+						id: "wizards:netherite_arcane_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "7A7A847A93189920"
+					type: "item"
+					item: {
+						id: "wizards:netherite_arcane_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "58F9DD2DF56AC0E4"
+					type: "item"
+					item: {
+						id: "wizards:netherite_arcane_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4C6D1EF360D26337"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "724ACE346A969AFF"
+			x: 21.0d
+			y: -13.0d
+			icon: {
+				id: "wizards:staff_crystal_arcane"
+				count: 1
+			}
+			dependencies: [
+				"381B4FB4C7E6ADFB"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "693A60CC1110E977"
+					type: "item"
+					item: {
+						id: "wizards:staff_crystal_arcane"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ABB534293E8111F"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "2B136DB3B824AC1F"
+			x: 7.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:wand_fire"
+				count: 1
+			}
+			dependencies: [
+				"5199AFBC1A00E0E1"
+			]
+			tasks: [
+				{
+					id: "5E65BAB81C265A0D"
+					type: "item"
+					item: {
+						id: "wizards:wand_fire"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DDA2C92A695AAA9"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "41F06B917BD87DAB"
+			x: 9.0d
+			y: -11.0d
+			icon: {
+				id: "runes:fire_stone"
+				count: 1
+			}
+			dependencies: [
+				"2B136DB3B824AC1F"
+			]
+			tasks: [
+				{
+					id: "3517D5D07AC48B3E"
+					type: "item"
+					item: {
+						id: "runes:fire_stone"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4BC021C968363AE2"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "067DC581E86AA615"
+			x: 17.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:staff_fire"
+				count: 1
+			}
+			dependencies: [
+				"41F06B917BD87DAB"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				41F06B917BD87DAB: false
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "3A4CD98CCDB743F2"
+					type: "item"
+					item: {
+						id: "wizards:staff_fire"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4D38DA5321E9BF45"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "084E00940C5A1636"
+			x: 19.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:fire_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"067DC581E86AA615"
+			]
+			tasks: [
+				{
+					id: "0824E55965296F51"
+					type: "item"
+					item: {
+						id: "wizards:fire_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "6DE0F1AD222B9F9B"
+					type: "item"
+					item: {
+						id: "wizards:fire_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "7CF42BF9A5B06E95"
+					type: "item"
+					item: {
+						id: "wizards:fire_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "2D7153CC4FCB01B9"
+					type: "item"
+					item: {
+						id: "wizards:fire_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37E9963267604A90"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "30D076739A65EC3C"
+			x: 21.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:staff_netherite_fire"
+				count: 1
+			}
+			dependencies: [
+				"084E00940C5A1636"
+			]
+			tasks: [
+				{
+					id: "7A0F73406B493E27"
+					type: "item"
+					item: {
+						id: "wizards:staff_netherite_fire"
+						count: 1
+					}
+				}
+				{
+					id: "69B4A200C4783476"
+					type: "item"
+					item: {
+						id: "wizards:netherite_fire_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "45634E146282F078"
+					type: "item"
+					item: {
+						id: "wizards:netherite_fire_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "2AF37249C0DCD96A"
+					type: "item"
+					item: {
+						id: "wizards:netherite_fire_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "70B8C2FFDC95D9FF"
+					type: "item"
+					item: {
+						id: "wizards:netherite_fire_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "42BCF56F89E28D58"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "1B4C7DDDB127E6E9"
+			x: 23.0d
+			y: -11.0d
+			icon: {
+				id: "wizards:staff_ruby_fire"
+				count: 1
+			}
+			dependencies: [
+				"067DC581E86AA615"
+			]
+			tasks: [
+				{
+					id: "7CC06A757C96B4F8"
+					type: "item"
+					item: {
+						id: "wizards:staff_ruby_fire"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "261ED779754708E1"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "0C42EEB63D412A03"
+			x: 7.0d
+			y: -9.0d
+			icon: {
+				id: "runes:frost_stone"
+				count: 1
+			}
+			dependencies: [
+				"5199AFBC1A00E0E1"
+			]
+			tasks: [
+				{
+					id: "1200FE77E84FEABE"
+					type: "item"
+					item: {
+						id: "runes:frost_stone"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "04A54B1A8C7DC8F7"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "77450B2908DE2D0D"
+			x: 9.0d
+			y: -9.0d
+			icon: {
+				id: "wizards:staff_frost"
+				count: 1
+			}
+			dependencies: [
+				"0C42EEB63D412A03"
+			]
+			tasks: [
+				{
+					id: "51ED983F66216EC1"
+					type: "item"
+					item: {
+						id: "wizards:staff_frost"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C2AFDD77056D40F"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "298E896CE5C92B83"
+			x: 11.0d
+			y: -9.0d
+			icon: {
+				id: "wizards:frost_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"77450B2908DE2D0D"
+			]
+			tasks: [
+				{
+					id: "2A4433DDE0977ABC"
+					type: "item"
+					item: {
+						id: "wizards:frost_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "5C9DA2CBD6F04C3F"
+					type: "item"
+					item: {
+						id: "wizards:frost_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "0F21C3051E4D6D79"
+					type: "item"
+					item: {
+						id: "wizards:frost_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "1A38B421D41FCB12"
+					type: "item"
+					item: {
+						id: "wizards:frost_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "61C25FF346380E02"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "489635E7BDE84DC6"
+			x: 17.0d
+			y: -9.0d
+			icon: {
+				id: "wizards:staff_netherite_frost"
+				count: 1
+			}
+			dependencies: [
+				"298E896CE5C92B83"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "0575D25FB8BDC1E7"
+					type: "item"
+					item: {
+						id: "wizards:staff_netherite_frost"
+						count: 1
+					}
+				}
+				{
+					id: "672A3EF4A62758E0"
+					type: "item"
+					item: {
+						id: "wizards:netherite_frost_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "28EB7498A4DA19B4"
+					type: "item"
+					item: {
+						id: "wizards:netherite_frost_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "306DD36CA3795238"
+					type: "item"
+					item: {
+						id: "wizards:netherite_frost_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "4798DA408A02B497"
+					type: "item"
+					item: {
+						id: "wizards:netherite_frost_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27DACB3D65A1D582"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "7D2C0ED91E15C78F"
+			x: 21.0d
+			y: -9.0d
+			icon: {
+				id: "wizards:staff_smaragdant_frost"
+				count: 1
+			}
+			dependencies: [
+				"489635E7BDE84DC6"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "47BA269FCB849ED4"
+					type: "item"
+					item: {
+						id: "wizards:staff_smaragdant_frost"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6447AA6879CCF9FF"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3E61D39B81FC6678"
+			x: 3.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:paladin_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "66F99D90BFF71823"
+					type: "item"
+					item: {
+						id: "paladins:paladin_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "6CD8BEF60AFC14F7"
+					type: "item"
+					item: {
+						id: "paladins:paladin_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "59C6EE2B038793D2"
+					type: "item"
+					item: {
+						id: "paladins:paladin_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "6644989A7A12D352"
+					type: "item"
+					item: {
+						id: "paladins:paladin_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "76F634AADA01993C"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "229F8262DBE228BA"
+			x: 5.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:iron_mace"
+				count: 1
+			}
+			dependencies: [
+				"3E61D39B81FC6678"
+			]
+			tasks: [
+				{
+					id: "0B9B1EDACF510650"
+					type: "item"
+					item: {
+						id: "paladins:iron_mace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "171E2A1A1370F655"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "07A27695A020B2B1"
+			x: 7.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:iron_kite_shield"
+				count: 1
+			}
+			dependencies: [
+				"229F8262DBE228BA"
+			]
+			tasks: [
+				{
+					id: "7883D4056A3A683B"
+					type: "item"
+					item: {
+						id: "paladins:iron_kite_shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EB05CE9B619E6F1"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "43599E841A2E909F"
+			x: 9.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:diamond_mace"
+				count: 1
+			}
+			dependencies: [
+				"07A27695A020B2B1"
+			]
+			tasks: [
+				{
+					id: "250025957EC4EE24"
+					type: "item"
+					item: {
+						id: "paladins:diamond_mace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BBCD725B39C3A11"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3363630BAC699F84"
+			x: 17.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:monk_workbench"
+				count: 1
+			}
+			dependencies: [
+				"43599E841A2E909F"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				43599E841A2E909F: false
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "29D58C92CF57ECF0"
+					type: "item"
+					item: {
+						id: "paladins:monk_workbench"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "334C451BD7506362"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "6F082D7FC31EF510"
+			x: 19.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:crusader_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"3363630BAC699F84"
+			]
+			tasks: [
+				{
+					id: "77E0F31369226BB7"
+					type: "item"
+					item: {
+						id: "paladins:crusader_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "3CA0379E3977D306"
+					type: "item"
+					item: {
+						id: "paladins:crusader_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "552E76020EC5ED85"
+					type: "item"
+					item: {
+						id: "paladins:crusader_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "78FCEC38DB635796"
+					type: "item"
+					item: {
+						id: "paladins:crusader_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4ABB4BCE8F847039"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "2E6169F15D360B47"
+			x: 21.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:netherite_mace"
+				count: 1
+			}
+			dependencies: [
+				"6F082D7FC31EF510"
+			]
+			tasks: [
+				{
+					id: "6F15748B6AF62E4D"
+					type: "item"
+					item: {
+						id: "paladins:netherite_mace"
+						count: 1
+					}
+				}
+				{
+					id: "4EEF1A8F8B4BB2ED"
+					type: "item"
+					item: {
+						id: "paladins:netherite_crusader_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "2357E9AE563BFF08"
+					type: "item"
+					item: {
+						id: "paladins:netherite_crusader_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "3E1C643FE3CF6386"
+					type: "item"
+					item: {
+						id: "paladins:netherite_crusader_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "34A2CF9366BD258B"
+					type: "item"
+					item: {
+						id: "paladins:netherite_crusader_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4CCC316FF6D5686B"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "0C72F12D512B78B6"
+			x: 23.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:ruby_mace"
+				count: 1
+			}
+			dependencies: [
+				"2E6169F15D360B47"
+			]
+			tasks: [
+				{
+					id: "4A7B3AE6C57E4560"
+					type: "item"
+					item: {
+						id: "paladins:ruby_mace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14B28AFE6C764970"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "7565F66197431B41"
+			x: 27.0d
+			y: -7.0d
+			icon: {
+				id: "paladins:aeternium_mace"
+				count: 1
+			}
+			dependencies: [
+				"0C72F12D512B78B6"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "60E0775B57FF85E0"
+					type: "item"
+					item: {
+						id: "paladins:aeternium_mace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "107235C73B46F068"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "0B686787479F0794"
+			x: 3.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:acolyte_wand"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "237D8EA310BBA865"
+					type: "item"
+					item: {
+						id: "paladins:acolyte_wand"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5EEF2B0ED95FFD6E"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "03BE061FB5456A67"
+			x: 5.0d
+			y: -5.0d
+			icon: {
+				id: "runes:healing_stone"
+				count: 1
+			}
+			dependencies: [
+				"0B686787479F0794"
+			]
+			tasks: [
+				{
+					id: "4A55919F721F3CF1"
+					type: "item"
+					item: {
+						id: "runes:healing_stone"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5D41A995805EB5DF"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "5B1B8071B5387B3F"
+			x: 7.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:holy_wand"
+				count: 1
+			}
+			dependencies: [
+				"03BE061FB5456A67"
+			]
+			tasks: [
+				{
+					id: "04AA41C43D7A230D"
+					type: "item"
+					item: {
+						id: "paladins:holy_wand"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "776452CA7AD731D9"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "3FE8DD9D33B6E4E1"
+			x: 9.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:holy_staff"
+				count: 1
+			}
+			dependencies: [
+				"5B1B8071B5387B3F"
+			]
+			tasks: [
+				{
+					id: "7840707769E5DD9D"
+					type: "item"
+					item: {
+						id: "paladins:holy_staff"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "409F9CD6466D798D"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "336E1A554959707C"
+			x: 11.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:priest_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"3FE8DD9D33B6E4E1"
+			]
+			tasks: [
+				{
+					id: "4B929C83D64A91F1"
+					type: "item"
+					item: {
+						id: "paladins:priest_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "3DF30760A742FA27"
+					type: "item"
+					item: {
+						id: "paladins:priest_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "1692D98E9E41983C"
+					type: "item"
+					item: {
+						id: "paladins:priest_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "01A59EC33B8F08F9"
+					type: "item"
+					item: {
+						id: "paladins:priest_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6D5802B451991707"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "3B7805F70C930BC3"
+			x: 13.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:diamond_holy_staff"
+				count: 1
+			}
+			dependencies: [
+				"336E1A554959707C"
+			]
+			tasks: [
+				{
+					id: "16B80FFD05AE1F87"
+					type: "item"
+					item: {
+						id: "paladins:diamond_holy_staff"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AAB0779F8C7CB26"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "1475786B17E8B63C"
+			x: 17.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:prior_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"3B7805F70C930BC3"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "60FA6DBF127977F6"
+					type: "item"
+					item: {
+						id: "paladins:prior_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "6488689214FFEEA2"
+					type: "item"
+					item: {
+						id: "paladins:prior_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "7CE8A33A3B97A4F7"
+					type: "item"
+					item: {
+						id: "paladins:prior_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "492EC26B9A0638D4"
+					type: "item"
+					item: {
+						id: "paladins:prior_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2AE29520D116775F"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "7B5A228690A6D483"
+			x: 19.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:netherite_holy_staff"
+				count: 1
+			}
+			dependencies: [
+				"1475786B17E8B63C"
+			]
+			tasks: [
+				{
+					id: "1B1A39C3EF1F2AE1"
+					type: "item"
+					item: {
+						id: "paladins:netherite_holy_staff"
+						count: 1
+					}
+				}
+				{
+					id: "3D273124639553B0"
+					type: "item"
+					item: {
+						id: "paladins:netherite_prior_robe_head"
+						count: 1
+					}
+				}
+				{
+					id: "504F2A156DF08470"
+					type: "item"
+					item: {
+						id: "paladins:netherite_prior_robe_chest"
+						count: 1
+					}
+				}
+				{
+					id: "63C186B7F4709076"
+					type: "item"
+					item: {
+						id: "paladins:netherite_prior_robe_legs"
+						count: 1
+					}
+				}
+				{
+					id: "10A3D9F573D5A2CD"
+					type: "item"
+					item: {
+						id: "paladins:netherite_prior_robe_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E3F3F0DD148D4C3"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "02D3ADA1F2B06EC5"
+			x: 21.0d
+			y: -5.0d
+			icon: {
+				id: "paladins:ruby_holy_staff"
+				count: 1
+			}
+			dependencies: [
+				"1475786B17E8B63C"
+			]
+			tasks: [
+				{
+					id: "71ECA659608F57EF"
+					type: "item"
+					item: {
+						id: "paladins:ruby_holy_staff"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7323C783BA2F99CC"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "7DA71FF8D865E1DF"
+			x: 3.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:arms_workbench"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "5B619E0F5CA8EAD5"
+					type: "item"
+					item: {
+						id: "rogues:arms_workbench"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37A70764CCE988BA"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "69195443AA3A0A38"
+			x: 5.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:rogue_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"7DA71FF8D865E1DF"
+			]
+			tasks: [
+				{
+					id: "59C26C3EF68FA4C2"
+					type: "item"
+					item: {
+						id: "rogues:rogue_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "416E0825D220BBF0"
+					type: "item"
+					item: {
+						id: "rogues:rogue_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "6DB5CF55E5E6DA70"
+					type: "item"
+					item: {
+						id: "rogues:rogue_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "0A8D4DAC4B07698D"
+					type: "item"
+					item: {
+						id: "rogues:rogue_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0DC00DA418C54473"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "094D99E0DBA3CA9C"
+			x: 7.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:iron_dagger"
+				count: 1
+			}
+			dependencies: [
+				"69195443AA3A0A38"
+			]
+			tasks: [
+				{
+					id: "0FCBE86F5C05926C"
+					type: "item"
+					item: {
+						id: "rogues:iron_dagger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "663C7E15111F8F0D"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "158654F6C2E6CD44"
+			x: 9.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:assassin_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"094D99E0DBA3CA9C"
+			]
+			tasks: [
+				{
+					id: "38D4ED6794056016"
+					type: "item"
+					item: {
+						id: "rogues:assassin_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "1E58EEC5DFF727AB"
+					type: "item"
+					item: {
+						id: "rogues:assassin_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "77B6E8D1219732EB"
+					type: "item"
+					item: {
+						id: "rogues:assassin_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "76DF8EFF5F4BAF7C"
+					type: "item"
+					item: {
+						id: "rogues:assassin_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "203ACBE5FA93C925"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "526BEE4698259654"
+			x: 11.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:diamond_dagger"
+				count: 1
+			}
+			dependencies: [
+				"158654F6C2E6CD44"
+			]
+			tasks: [
+				{
+					id: "4810A51FE1EE8033"
+					type: "item"
+					item: {
+						id: "rogues:diamond_dagger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "22599FFD8817EFC7"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0B3EFEAA21E0ABEC"
+			x: 17.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:netherite_dagger"
+				count: 1
+			}
+			dependencies: [
+				"526BEE4698259654"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "049385921DCF54B9"
+					type: "item"
+					item: {
+						id: "rogues:netherite_dagger"
+						count: 1
+					}
+				}
+				{
+					id: "5C83717DEF7A4E16"
+					type: "item"
+					item: {
+						id: "rogues:netherite_assassin_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "187E25688A8FF7B1"
+					type: "item"
+					item: {
+						id: "rogues:netherite_assassin_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "3EEE5FF9F2A4EF74"
+					type: "item"
+					item: {
+						id: "rogues:netherite_assassin_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "243178928095A93E"
+					type: "item"
+					item: {
+						id: "rogues:netherite_assassin_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "37E37AE25DC29AB3"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "7163D03B84D958EA"
+			x: 19.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:ruby_dagger"
+				count: 1
+			}
+			dependencies: [
+				"0B3EFEAA21E0ABEC"
+			]
+			tasks: [
+				{
+					id: "5708ECA546D86347"
+					type: "item"
+					item: {
+						id: "rogues:ruby_dagger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0EB0370072797135"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "0D83D8ABADCC34D7"
+			x: 23.0d
+			y: -3.0d
+			icon: {
+				id: "rogues:aeternium_dagger"
+				count: 1
+			}
+			dependencies: [
+				"7163D03B84D958EA"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "19B59A6FF58BCD61"
+					type: "item"
+					item: {
+						id: "rogues:aeternium_dagger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7259DC2772E744C4"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "3B309529EA119493"
+			x: 3.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:stone_double_axe"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "1B3F915ECE5960EE"
+					type: "item"
+					item: {
+						id: "rogues:stone_double_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "286BC5FCCF48BCB4"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "580909B342AD3FFD"
+			x: 5.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:warrior_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"3B309529EA119493"
+			]
+			tasks: [
+				{
+					id: "4A3286646C679CCD"
+					type: "item"
+					item: {
+						id: "rogues:warrior_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "03ABA48C0B125888"
+					type: "item"
+					item: {
+						id: "rogues:warrior_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "3C2AF643EA77FEBB"
+					type: "item"
+					item: {
+						id: "rogues:warrior_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "624B7DE5E949026E"
+					type: "item"
+					item: {
+						id: "rogues:warrior_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "26353976FF40F996"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "4F587D2E2FB6C942"
+			x: 7.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:iron_double_axe"
+				count: 1
+			}
+			dependencies: [
+				"580909B342AD3FFD"
+			]
+			tasks: [
+				{
+					id: "224A640DA6083959"
+					type: "item"
+					item: {
+						id: "rogues:iron_double_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A7BB052EFD561F1"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "575088FB63778A5C"
+			x: 9.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:diamond_double_axe"
+				count: 1
+			}
+			dependencies: [
+				"4F587D2E2FB6C942"
+			]
+			tasks: [
+				{
+					id: "72B19553D050844A"
+					type: "item"
+					item: {
+						id: "rogues:diamond_double_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A07221FB2ED8381"
+					type: "xp"
+					xp: 70
+				}
+			]
+		}
+		{
+			id: "57B87806CEF4BEF8"
+			x: 17.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:berserker_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"575088FB63778A5C"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				575088FB63778A5C: false
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "31B2DAF061F9BE1F"
+					type: "item"
+					item: {
+						id: "rogues:berserker_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "082ABAD372F8B22F"
+					type: "item"
+					item: {
+						id: "rogues:berserker_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "11715C67BA9713AD"
+					type: "item"
+					item: {
+						id: "rogues:berserker_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "1F0D1CCCBC625235"
+					type: "item"
+					item: {
+						id: "rogues:berserker_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4658F01FAC712AC3"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "0B7712D22454D4C9"
+			x: 19.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:netherite_double_axe"
+				count: 1
+			}
+			dependencies: [
+				"57B87806CEF4BEF8"
+			]
+			tasks: [
+				{
+					id: "1E92E263E2DCDE90"
+					type: "item"
+					item: {
+						id: "rogues:netherite_double_axe"
+						count: 1
+					}
+				}
+				{
+					id: "2962638952E345B0"
+					type: "item"
+					item: {
+						id: "rogues:netherite_berserker_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "5C7EB40002B0DFCE"
+					type: "item"
+					item: {
+						id: "rogues:netherite_berserker_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "380BE3D3752B5917"
+					type: "item"
+					item: {
+						id: "rogues:netherite_berserker_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "03423F70FEDD585B"
+					type: "item"
+					item: {
+						id: "rogues:netherite_berserker_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7758722F03913AE7"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "6B0B040DA91078CA"
+			x: 21.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:ruby_double_axe"
+				count: 1
+			}
+			dependencies: [
+				"0B7712D22454D4C9"
+			]
+			tasks: [
+				{
+					id: "11BEA1138E18E243"
+					type: "item"
+					item: {
+						id: "rogues:ruby_double_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "199F683E013788A9"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "5955D4E9A59D182B"
+			x: 25.0d
+			y: -1.0d
+			icon: {
+				id: "rogues:aeternium_double_axe"
+				count: 1
+			}
+			dependencies: [
+				"6B0B040DA91078CA"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "677CEFEEE4DF7CE2"
+					type: "item"
+					item: {
+						id: "rogues:aeternium_double_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "291B953AD974C1EC"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "1FD210EC029228D1"
+			x: 3.0d
+			y: 1.0d
+			icon: {
+				id: "archers:archers_workbench"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "137C1CDF55F6C1DD"
+					type: "item"
+					item: {
+						id: "archers:archers_workbench"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3E9CF8DA84A8B843"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0591FE14FB13AC2D"
+			x: 5.0d
+			y: 1.0d
+			icon: {
+				id: "archers:archer_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"1FD210EC029228D1"
+			]
+			tasks: [
+				{
+					id: "034C37228EBB3D0F"
+					type: "item"
+					item: {
+						id: "archers:archer_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "55F3AA041CB8E874"
+					type: "item"
+					item: {
+						id: "archers:archer_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "5FFE5E1ED258B277"
+					type: "item"
+					item: {
+						id: "archers:archer_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "60CEA0B145853934"
+					type: "item"
+					item: {
+						id: "archers:archer_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05787766B51B56E4"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "51A47E70D8ACD935"
+			x: 7.0d
+			y: 1.0d
+			icon: {
+				id: "archers:composite_longbow"
+				count: 1
+			}
+			dependencies: [
+				"0591FE14FB13AC2D"
+			]
+			tasks: [
+				{
+					id: "112B92461CEEB1F3"
+					type: "item"
+					item: {
+						id: "archers:composite_longbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "620D48440D6612DC"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "055BE9A4A41009E7"
+			x: 9.0d
+			y: 1.0d
+			icon: {
+				id: "archers:small_quiver"
+				count: 1
+			}
+			dependencies: [
+				"51A47E70D8ACD935"
+			]
+			tasks: [
+				{
+					id: "30A3A0EE9DCCEBD3"
+					type: "item"
+					item: {
+						id: "archers:small_quiver"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "053C5D4E100ED905"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "31294C27D958DA41"
+			x: 11.0d
+			y: 1.0d
+			icon: {
+				id: "archers:mechanic_shortbow"
+				count: 1
+			}
+			dependencies: [
+				"055BE9A4A41009E7"
+			]
+			tasks: [
+				{
+					id: "29C3C58EABAABF9A"
+					type: "item"
+					item: {
+						id: "archers:mechanic_shortbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2315904F3EF4C089"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "39234DBCE5FC78AE"
+			x: 13.0d
+			y: 1.0d
+			icon: {
+				id: "archers:rapid_crossbow"
+				count: 1
+			}
+			dependencies: [
+				"31294C27D958DA41"
+			]
+			tasks: [
+				{
+					id: "478BA6AAA98C04A9"
+					type: "item"
+					item: {
+						id: "archers:rapid_crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "78D4534219A5FF29"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "7A9B797AB9E8EA5C"
+			x: 5.0d
+			y: 3.0d
+			icon: {
+				id: "archers:ranger_armor_chest"
+				count: 1
+			}
+			dependencies: [
+				"0591FE14FB13AC2D"
+			]
+			tasks: [
+				{
+					id: "1FB52338F6165E21"
+					type: "item"
+					item: {
+						id: "archers:ranger_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "6F2CF90615F82D70"
+					type: "item"
+					item: {
+						id: "archers:ranger_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "723BDB4A926EFEFB"
+					type: "item"
+					item: {
+						id: "archers:ranger_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "532AE560856ED4E8"
+					type: "item"
+					item: {
+						id: "archers:ranger_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F91FEB549398BF8"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2D144988E152BF44"
+			x: 7.0d
+			y: 3.0d
+			icon: {
+				id: "archers:royal_longbow"
+				count: 1
+			}
+			dependencies: [
+				"51A47E70D8ACD935"
+			]
+			tasks: [
+				{
+					id: "4908E31ECD9E52EC"
+					type: "item"
+					item: {
+						id: "archers:royal_longbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3372808AA239ABB3"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "71E1F82F8BCFFB35"
+			x: 13.0d
+			y: 3.0d
+			icon: {
+				id: "archers:heavy_crossbow"
+				count: 1
+			}
+			dependencies: [
+				"39234DBCE5FC78AE"
+			]
+			tasks: [
+				{
+					id: "02555BE79AD3953D"
+					type: "item"
+					item: {
+						id: "archers:heavy_crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1DE8EC315BD9F734"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "7B11F84A0237CD44"
+			x: 17.0d
+			y: 1.0d
+			icon: {
+				id: "archers:netherite_longbow"
+				count: 1
+			}
+			dependencies: [
+				"2D144988E152BF44"
+				"7A9B797AB9E8EA5C"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				2D144988E152BF44: false
+				7A9B797AB9E8EA5C: false
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "1B9E9253FD1AD909"
+					type: "item"
+					item: {
+						id: "archers:netherite_longbow"
+						count: 1
+					}
+				}
+				{
+					id: "5CCBA2AD526346B8"
+					type: "item"
+					item: {
+						id: "archers:netherite_ranger_armor_head"
+						count: 1
+					}
+				}
+				{
+					id: "7056FE028B0ADD56"
+					type: "item"
+					item: {
+						id: "archers:netherite_ranger_armor_chest"
+						count: 1
+					}
+				}
+				{
+					id: "104A9C09846A2EDC"
+					type: "item"
+					item: {
+						id: "archers:netherite_ranger_armor_legs"
+						count: 1
+					}
+				}
+				{
+					id: "77D245242F736A71"
+					type: "item"
+					item: {
+						id: "archers:netherite_ranger_armor_feet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "18ADCE6ABF7DC728"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "386260722CE0D45A"
+			x: 19.0d
+			y: 1.0d
+			icon: {
+				id: "archers:large_quiver"
+				count: 1
+			}
+			dependencies: [
+				"7B11F84A0237CD44"
+			]
+			tasks: [
+				{
+					id: "5968B178AB3DC5AE"
+					type: "item"
+					item: {
+						id: "archers:large_quiver"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "69AA7CC337DD648A"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "0F521576BEF09D82"
+			x: 21.0d
+			y: 1.0d
+			icon: {
+				id: "archers:ruby_heavy_crossbow"
+				count: 1
+			}
+			dependencies: [
+				"7B11F84A0237CD44"
+				"71E1F82F8BCFFB35"
+			]
+			dep_line_visibility: {
+				71E1F82F8BCFFB35: false
+			}
+			tasks: [
+				{
+					id: "25393A864CC3DD51"
+					type: "item"
+					item: {
+						id: "archers:ruby_heavy_crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "328840FC5218BAC8"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "4BF5FB3D7D90773B"
+			x: 25.0d
+			y: 1.0d
+			icon: {
+				id: "archers:crystal_longbow"
+				count: 1
+			}
+			dependencies: [
+				"7B11F84A0237CD44"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				7B11F84A0237CD44: false
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "75821659DBE8AEED"
+					type: "item"
+					item: {
+						id: "archers:crystal_longbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30827A26844E59DC"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "764BF0BEFA177437"
+			x: 3.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:jewelers_kit"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "1E3289438E9521C3"
+					type: "item"
+					item: {
+						id: "jewelry:jewelers_kit"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2157966199590ECB"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "18425479CF56A02D"
+			x: 5.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:copper_ring"
+				count: 1
+			}
+			dependencies: [
+				"764BF0BEFA177437"
+			]
+			tasks: [
+				{
+					id: "07958CAECE43EF31"
+					type: "item"
+					item: {
+						id: "jewelry:copper_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A81D1F6A8803B14"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "22FD61359176D889"
+			x: 7.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:ruby"
+				count: 1
+			}
+			dependencies: [
+				"18425479CF56A02D"
+			]
+			tasks: [
+				{
+					id: "4B10CA99C062B3C6"
+					type: "item"
+					item: {
+						id: "jewelry:ruby"
+						count: 1
+					}
+				}
+				{
+					id: "759F0CE0EBBFC3EB"
+					type: "item"
+					item: {
+						id: "jewelry:topaz"
+						count: 1
+					}
+				}
+				{
+					id: "2AF39FE80B165F31"
+					type: "item"
+					item: {
+						id: "jewelry:citrine"
+						count: 1
+					}
+				}
+				{
+					id: "0E74E1C93C989BA1"
+					type: "item"
+					item: {
+						id: "jewelry:jade"
+						count: 1
+					}
+				}
+				{
+					id: "00BCC51D0BD10FA4"
+					type: "item"
+					item: {
+						id: "jewelry:sapphire"
+						count: 1
+					}
+				}
+				{
+					id: "1CA813E1D904AED1"
+					type: "item"
+					item: {
+						id: "jewelry:tanzanite"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "56C1F5C91A81BB43"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "0AE05B8C52D91099"
+			x: 9.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:ruby_ring"
+				count: 1
+			}
+			dependencies: [
+				"22FD61359176D889"
+			]
+			tasks: [
+				{
+					id: "545670EC0312CA8E"
+					type: "item"
+					item: {
+						id: "jewelry:ruby_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "43BFC409287F829B"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "1CEDF8EBB0006D75"
+			x: 11.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:topaz_necklace"
+				count: 1
+			}
+			dependencies: [
+				"0AE05B8C52D91099"
+			]
+			tasks: [
+				{
+					id: "04974D600B91A209"
+					type: "item"
+					item: {
+						id: "jewelry:topaz_necklace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "73F15575E8745EFE"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "40EDF15129B35AB8"
+			x: 13.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:socket_mount"
+				count: 1
+			}
+			dependencies: [
+				"1CEDF8EBB0006D75"
+			]
+			tasks: [
+				{
+					id: "0B1FF0519C5F849F"
+					type: "item"
+					item: {
+						id: "jewelry:socket_mount"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7E36327C195DCF79"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "0BA4D5C2970C70A9"
+			x: 17.0d
+			y: 5.0d
+			icon: {
+				id: "jewelry:netherite_ruby_ring"
+				count: 1
+			}
+			dependencies: [
+				"40EDF15129B35AB8"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "73272BCD76A8D064"
+					type: "item"
+					item: {
+						id: "jewelry:netherite_ruby_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B2BA96DB4166B8B"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "30D03E0DF4CC62E7"
+			x: 3.0d
+			y: 7.0d
+			icon: {
+				id: "armory_rpgs:epic_armor_upgrade"
+				count: 1
+			}
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			tasks: [
+				{
+					id: "5659BB6EE08C5E8A"
+					type: "item"
+					item: {
+						id: "armory_rpgs:epic_armor_upgrade"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "53CE6F96BCB8EB34"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "2AA2A7F62F57267F"
+			x: 5.0d
+			y: 7.0d
+			icon: {
+				id: "armory_rpgs:conqueror_upgrade_crystal"
+				count: 1
+			}
+			dependencies: [
+				"30D03E0DF4CC62E7"
+			]
+			tasks: [
+				{
+					id: "79097E0F8B6A6323"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "273DC61802EA8810"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "23B1D76D5199D308"
+			x: 7.0d
+			y: 7.0d
+			icon: {
+				id: "armory_rpgs:astral_robe_chest"
+				count: 1
+			}
+			dependencies: [
+				"2AA2A7F62F57267F"
+			]
+			tasks: [
+				{
+					id: "09810F7EE1DC73FF"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "50EC388B0EE55A1E"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "0492573DBD7DE3B8"
+			x: 9.0d
+			y: 7.0d
+			icon: {
+				id: "arsenal:unique_claymore_1"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4748193F4DCB4D5C"
+			]
+			dep_line_visibility: {
+				4748193F4DCB4D5C: false
+			}
+			tasks: [
+				{
+					id: "3D0142D8E6ADEA83"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "62D381C253154084"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "4BD8CA2A87A993A9"
+			x: 17.0d
+			y: 7.0d
+			icon: {
+				id: "paladins:aether_claymore"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1EDE0DFD03C10132"
+			]
+			tasks: [
+				{
+					id: "668D65A85AA8BF75"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "26885CDFE555B207"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "45FCCCCE370311D2"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: -6.5d
+			y: -2.0d
+		}
+		{
+			id: "1CCC4475DA89BBEC"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -13.0d
+		}
+		{
+			id: "3E8A27F05D6CE0D6"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 19.0d
+			y: -13.0d
+		}
+		{
+			id: "5A02D9E65897B709"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -11.0d
+		}
+		{
+			id: "36C4ADE3548D2537"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -9.0d
+		}
+		{
+			id: "6263743EB73ADA72"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 19.0d
+			y: -9.0d
+		}
+		{
+			id: "09CB8EAF341BEB6C"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -7.0d
+		}
+		{
+			id: "5AA3B96425BCF6EA"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 25.0d
+			y: -7.0d
+		}
+		{
+			id: "010C9FCF319C5835"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -5.0d
+		}
+		{
+			id: "4B285F98EB8401EC"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -3.0d
+		}
+		{
+			id: "5DCE1BC896136FAA"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 21.0d
+			y: -3.0d
+		}
+		{
+			id: "4D08F5E9C9424F3F"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: -1.0d
+		}
+		{
+			id: "1A79C96B4B89BD50"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 23.0d
+			y: -1.0d
+		}
+		{
+			id: "2A19B8A7D187646F"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: 1.0d
+		}
+		{
+			id: "551E854EDA5601D2"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 23.0d
+			y: 1.0d
+		}
+		{
+			id: "18871E7A85D9B92B"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			id: "6F80BB742A35A883"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 15.0d
+			y: 7.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "4748193F4DCB4D5C"
+}

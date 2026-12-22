@@ -1,0 +1,1113 @@
+{
+ "nom": "end",
+ "repere": "L'End",
+ "icone": "minecraft:end_stone",
+ "groupe": "aventure",
+ "ordre": 80,
+ "quetes": [
+  {
+   "cle": "en_debut",
+   "repere": "Douze yeux, un portail",
+   "icone": "minecraft:end_portal_frame",
+   "x": 0,
+   "y": 0,
+   "apres": [
+    "p_end"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "End Remastered : le portail demande douze yeux différents sur seize, chacun lâché une seule fois par un boss (paliers.js) ; config endrem.json : les yeux ne se lancent pas (THROW_EYE_OF_ENDER false), ne cassent pas (EYE_BREAK_PROBABILITY 0) et se retirent d'un cadre (CAN_REMOVE_EYE true)"
+  },
+  {
+   "cle": "en_ile",
+   "repere": "L'île centrale",
+   "icone": "minecraft:end_stone",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "en_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:end_stone",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "YUNG's Better End Island refait l'île du dragon"
+  },
+  {
+   "cle": "en_coffre",
+   "repere": "Le coffre de l'Ender",
+   "icone": "minecraft:ender_chest",
+   "x": 3,
+   "y": -2.5,
+   "apres": [
+    "en_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ender_chest",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "recette vanilla : 8 obsidiennes autour d'un œil de l'Ender"
+  },
+  {
+   "cle": "en_cristaux",
+   "repere": "Les cristaux des piliers",
+   "icone": "minecraft:end_crystal",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "en_ile"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "les cristaux soignent le dragon tant qu'ils ne sont pas détruits (vanilla)"
+  },
+  {
+   "cle": "en_souffle",
+   "repere": "Le souffle du dragon",
+   "icone": "minecraft:dragon_breath",
+   "x": 6.5,
+   "y": -2.5,
+   "apres": [
+    "en_cristaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:dragon_breath",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "fiole vide utilisée dans le nuage de souffle (vanilla) ; sert à End's Delight (dragon_breath_soda, dragon_breath_and_chorus_soup)"
+  },
+  {
+   "cle": "en_oeuf",
+   "repere": "L'œuf du dragon",
+   "icone": "minecraft:dragon_egg",
+   "x": 8.5,
+   "y": -2.5,
+   "apres": [
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:dragon_egg",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "un seul œuf, à la première victoire (vanilla) ; End's Delight ajoute ends_delight:non_hatchable_dragon_egg"
+  },
+  {
+   "cle": "en_passerelle",
+   "repere": "Les îles extérieures",
+   "icone": "minecraft:ender_pearl",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "la passerelle de l'End apparaît à la mort du dragon ; on y lance une perle de l'Ender (vanilla)"
+  },
+  {
+   "cle": "en_perle",
+   "repere": "La perle ancienne",
+   "icone": "endermanoverhaul:ancient_pearl",
+   "x": 8,
+   "y": 2.5,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:ancient_pearl",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Enderman Overhaul : lâchée par end_islands_enderman"
+  },
+  {
+   "cle": "en_chorus",
+   "repere": "Le fruit de chorus",
+   "icone": "minecraft:chorus_fruit",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:chorus_fruit",
+     16
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "en_purpur",
+   "repere": "Le purpur",
+   "icone": "minecraft:purpur_block",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "en_chorus"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:popped_chorus_fruit",
+     8
+    ],
+    [
+     "item",
+     "minecraft:purpur_block",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "fruit de chorus cuit au four, puis 4 fruits éclatés = 4 blocs de purpur (vanilla)"
+  },
+  {
+   "cle": "en_cite",
+   "repere": "Une cité de l'End",
+   "icone": "minecraft:purpur_pillar",
+   "x": 12.5,
+   "y": -2,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "autres structures de l'End : dungeons-and-taverns end_castle, end_lighthouse, end_ship ; explorify end_shipwreck"
+  },
+  {
+   "cle": "en_shulker",
+   "repere": "Les shulkers",
+   "icone": "minecraft:shulker_spawn_egg",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "en_cite"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:shulker",
+     4
+    ]
+   ],
+   "xp": 50,
+   "taille": 1
+  },
+  {
+   "cle": "en_carapace",
+   "repere": "Les carapaces",
+   "icone": "minecraft:shulker_shell",
+   "x": 16.5,
+   "y": -2,
+   "apres": [
+    "en_shulker"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:shulker_shell",
+     2
+    ]
+   ],
+   "xp": 50,
+   "note": "kubejs palier4.js : la carapace entre dans les jetpacks de Stuff 'N Additions, le contrôleur de Create Nuclear, le puits de mine dimensionnel et le contrôleur de stockage d'Occultism"
+  },
+  {
+   "cle": "en_boite",
+   "repere": "La boîte de shulker",
+   "icone": "minecraft:shulker_box",
+   "x": 18.5,
+   "y": -2,
+   "apres": [
+    "en_carapace"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:shulker_box",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 carapaces + 1 coffre (vanilla)"
+  },
+  {
+   "cle": "en_vaisseau",
+   "repere": "Le vaisseau de l'End",
+   "icone": "minecraft:purpur_stairs",
+   "x": 14.5,
+   "y": -4,
+   "apres": [
+    "en_cite"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "en_tete",
+   "repere": "La tête de dragon",
+   "icone": "minecraft:dragon_head",
+   "x": 14.5,
+   "y": -6,
+   "apres": [
+    "en_vaisseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:dragon_head",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true
+  },
+  {
+   "cle": "en_elytre",
+   "repere": "L'élytre",
+   "icone": "minecraft:elytra",
+   "x": 16.5,
+   "y": -4,
+   "apres": [
+    "en_vaisseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:elytra",
+     1
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "paliers.js MUGSMP_ELYTRE_PALIER = 4 : avant le palier 4 aucune élytre ne se porte (elle est rendue dans l'inventaire) et rien ne se fabrique avec"
+  },
+  {
+   "cle": "en_voler",
+   "repere": "Premier vol",
+   "icone": "minecraft:firework_rocket",
+   "x": 21.5,
+   "y": -4,
+   "apres": [
+    "en_elytre",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "en_dent",
+   "repere": "Les dents d'enderman",
+   "icone": "endermanoverhaul:enderman_tooth",
+   "x": 3,
+   "y": 2.5,
+   "apres": [
+    "en_ile"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:enderman_tooth",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "Enderman Overhaul : lâchée par end_enderman, avec corrupted_pearl"
+  },
+  {
+   "cle": "en_lame",
+   "repere": "La lame corrompue",
+   "icone": "endermanoverhaul:corrupted_blade",
+   "x": 5,
+   "y": 2.5,
+   "apres": [
+    "en_dent"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:corrupted_blade",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 dents + 1 bâton, en colonne ; corrupted_shield : 4 dents, 3 lingots de fer, 1 planche"
+  },
+  {
+   "cle": "en_couteau",
+   "repere": "Le couteau en pierre de l'End",
+   "icone": "ends_delight:end_stone_knife",
+   "x": 12.5,
+   "y": 2.5,
+   "apres": [
+    "en_chorus"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:end_stone_knife",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pierre de l'End au-dessus d'un fruit de chorus éclaté"
+  },
+  {
+   "cle": "en_fourneau",
+   "repere": "Le fourneau de l'End",
+   "icone": "ends_delight:end_stove",
+   "x": 14.5,
+   "y": 2.5,
+   "apres": [
+    "en_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:end_stove",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 fruits de chorus éclatés, 4 briques de pierre de l'End, 1 feu de camp"
+  },
+  {
+   "cle": "en_viande",
+   "repere": "La viande de shulker",
+   "icone": "ends_delight:shulker_meat",
+   "x": 16.5,
+   "y": 2.5,
+   "apres": [
+    "en_fourneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ends_delight:shulker_meat",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "loot modifier add_shulker_meat : shulker tué avec un couteau (tag farmersdelight:tools/knives) en main ; le dragon lâche raw_dragon_meat et dragon_tooth"
+  },
+  {
+   "cle": "en_mimic",
+   "repere": "Le Shulker Mimic",
+   "icone": "legendary_monsters:shulker_mimic_spawn_egg",
+   "x": 12.5,
+   "y": 5,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:shulker_mimic",
+     1
+    ]
+   ],
+   "xp": 200,
+   "taille": 1.5,
+   "note": "structure legendary_monsters:shulker_tower (hautes terres et terres médianes de l'End) ; lâche large_shulker_shell et carapaces de shulker"
+  },
+  {
+   "cle": "en_endersent",
+   "repere": "L'Endersent",
+   "icone": "legendary_monsters:endersent_spawn_egg",
+   "x": 14.5,
+   "y": 5,
+   "apres": [
+    "en_mimic"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:endersent",
+     1
+    ]
+   ],
+   "xp": 250,
+   "taille": 1.5,
+   "note": "structure ancient_tower_remains, avec des choruslings (infected_chorus_fruit) ; lâche chorus_crystal"
+  },
+  {
+   "cle": "en_lame_chorus",
+   "repere": "La lame de chorus",
+   "icone": "legendary_monsters:chorus_blade",
+   "x": 16.5,
+   "y": 5,
+   "apres": [
+    "en_endersent"
+   ],
+   "taches": [
+    [
+     "item",
+     "legendary_monsters:chorus_blade",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "chorus_crystal au-dessus d'une épée en fer entourée de 2 infected_chorus_fruit"
+  },
+  {
+   "cle": "en_station",
+   "repere": "La station spatiale",
+   "icone": "legendary_monsters:annihilation_pursuer_spawn_egg",
+   "x": 18.5,
+   "y": 5,
+   "apres": [
+    "en_lame_chorus"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:annihilation_pursuer",
+     1
+    ]
+   ],
+   "xp": 300,
+   "taille": 1.5,
+   "note": "structure legendary_monsters:space_station (flameborn_guard, flameborn_warrior, flame_drifter, wandering_eye) ; l'Annihilation Pursuer lâche enderitium_gem et eye_crystal"
+  },
+  {
+   "cle": "en_enderitium",
+   "repere": "L'enderitium",
+   "icone": "legendary_monsters:enderitium_ingot",
+   "x": 20.5,
+   "y": 5,
+   "apres": [
+    "en_station"
+   ],
+   "taches": [
+    [
+     "item",
+     "legendary_monsters:enderitium_ingot",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "9 enderitium_gem = 1 lingot ; gemmes : minerai enderitium_ore, coffres et gardes de la station ; outils par table de forgeron : outil en diamant + lingot + enderitium_upgrade_smithing_template (coffres de la station)"
+  },
+  {
+   "cle": "en_be",
+   "repere": "Les biomes de BetterEnd",
+   "icone": "betterend:chorus_nylium",
+   "x": 10,
+   "y": 8,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "avancement all_the_biomes : amber_land, blossoming_spires, chorus_forest, crystal_mountains, dragon_graveyards, dry_shrubland, dust_wastelands, foggy_mushroomland…"
+  },
+  {
+   "cle": "en_village",
+   "repere": "Un village de l'End",
+   "icone": "betterend:plate_upgrade_smithing_template",
+   "x": 7.5,
+   "y": 8,
+   "apres": [
+    "en_be"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "avancement betterend village ; ses coffres (end_village_template_loot, end_village_loot) contiennent tous les gabarits de forge de BetterEnd"
+  },
+  {
+   "cle": "en_marteau",
+   "repere": "Un marteau",
+   "icone": "betterend:iron_hammer",
+   "x": 12.5,
+   "y": 8,
+   "apres": [
+    "en_be"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:iron_hammer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "5 lingots de fer + 2 bâtons ; versions golden_hammer et diamond_hammer sur le même motif ; le marteau frappe les objets posés sur une enclume de BetterEnd"
+  },
+  {
+   "cle": "en_thal_brut",
+   "repere": "Le thallasium brut",
+   "icone": "betterend:thallasium_raw",
+   "x": 14.5,
+   "y": 8,
+   "apres": [
+    "en_marteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_raw",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai betterend:thallasium_ore"
+  },
+  {
+   "cle": "en_thal",
+   "repere": "Les lingots de thallasium",
+   "icone": "betterend:thallasium_ingot",
+   "x": 16.5,
+   "y": 8,
+   "apres": [
+    "en_thal_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_ingot",
+     16
+    ]
+   ],
+   "xp": 40,
+   "note": "four ou haut fourneau ; à la fonderie, deux bruts ou minerais donnent l'alliage (recette thallasium_ingot_alloy)"
+  },
+  {
+   "cle": "en_enclume",
+   "repere": "L'enclume de thallasium",
+   "icone": "betterend:thallasium_anvil",
+   "x": 18.5,
+   "y": 8,
+   "apres": [
+    "en_thal"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_anvil",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "3 blocs (ou tuiles) de thallasium en haut, 1 lingot au milieu, 3 lingots en bas"
+  },
+  {
+   "cle": "en_plaque",
+   "repere": "Les plaques forgées",
+   "icone": "betterend:thallasium_forged_plate",
+   "x": 20.5,
+   "y": 8,
+   "apres": [
+    "en_enclume"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_forged_plate",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "recette bclib:smithing : 1 lingot sur l'enclume, frappé au marteau (anvil_tool/iron, enclume de niveau 2)"
+  },
+  {
+   "cle": "en_armure_th",
+   "repere": "L'armure de thallasium",
+   "icone": "betterend:thallasium_chestplate",
+   "x": 22.5,
+   "y": 8,
+   "apres": [
+    "en_plaque"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_helmet",
+     1
+    ],
+    [
+     "item",
+     "betterend:thallasium_chestplate",
+     1
+    ],
+    [
+     "item",
+     "betterend:thallasium_leggings",
+     1
+    ],
+    [
+     "item",
+     "betterend:thallasium_boots",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "motifs d'armure habituels, en plaques forgées"
+  },
+  {
+   "cle": "en_gabarit",
+   "repere": "Le gabarit de manche",
+   "icone": "betterend:handle_attachment_smithing_template",
+   "x": 18.5,
+   "y": 10,
+   "apres": [
+    "en_enclume"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:handle_attachment_smithing_template",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "coffres de l'End : tables betterend chests/biome, chorus_forest, end_village_template_loot ; copie : 6 bâtons + 1 diamant + le gabarit"
+  },
+  {
+   "cle": "en_pioche_th",
+   "repere": "La pioche de thallasium",
+   "icone": "betterend:thallasium_pickaxe",
+   "x": 20.5,
+   "y": 10,
+   "apres": [
+    "en_gabarit"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_pickaxe",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "tête (3 lingots frappés sur l'enclume) + bâton + gabarit de manche, à la table de forgeron ; le marteau de thallasium se fait de même avec un bloc de thallasium"
+  },
+  {
+   "cle": "en_fonderie",
+   "repere": "La fonderie en pierre de l'End",
+   "icone": "betterend:end_stone_smelter",
+   "x": 16.5,
+   "y": 10,
+   "apres": [
+    "en_thal"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:end_stone_smelter",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "4 lingots de thallasium aux coins, 2 briques de pierre de l'End (haut et bas), 2 fours (tag wover:furnaces) sur les côtés ; fait les alliages (bclib:alloying)"
+  },
+  {
+   "cle": "en_eclat",
+   "repere": "Les éclats de l'Ender",
+   "icone": "betterend:ender_shard",
+   "x": 14.5,
+   "y": 12,
+   "apres": [
+    "en_be"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:ender_shard",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai betterend:ender_ore ; un éclat ou une perle frappés sur l'enclume donnent betterend:ender_dust"
+  },
+  {
+   "cle": "en_terminite",
+   "repere": "La terminite",
+   "icone": "betterend:terminite_ingot",
+   "x": 16.5,
+   "y": 12,
+   "apres": [
+    "en_fonderie",
+    "en_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:terminite_ingot",
+     8
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "fonderie : lingot de fer (ou de thallasium) + poudre de perle de l'Ender (tag c:dusts/ender_pearl : betterend:ender_dust ou garnished:crushed_ender_pearl)"
+  },
+  {
+   "cle": "en_enclume_t",
+   "repere": "L'enclume de terminite",
+   "icone": "betterend:terminite_anvil",
+   "x": 18.5,
+   "y": 12,
+   "apres": [
+    "en_terminite"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:terminite_anvil",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "3 blocs de terminite + 4 lingots, ou enclume de thallasium + lingot de terminite + terminite_upgrade_smithing_template à la table de forgeron"
+  },
+  {
+   "cle": "en_armure_t",
+   "repere": "L'armure de terminite",
+   "icone": "betterend:terminite_chestplate",
+   "x": 20.5,
+   "y": 12,
+   "apres": [
+    "en_enclume_t"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:terminite_helmet",
+     1
+    ],
+    [
+     "item",
+     "betterend:terminite_chestplate",
+     1
+    ],
+    [
+     "item",
+     "betterend:terminite_leggings",
+     1
+    ],
+    [
+     "item",
+     "betterend:terminite_boots",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "motifs d'armure habituels, en terminite_forged_plate"
+  },
+  {
+   "cle": "en_aeternium",
+   "repere": "L'aeternium",
+   "icone": "betterend:aeternium_ingot",
+   "x": 16.5,
+   "y": 14.5,
+   "apres": [
+    "en_terminite"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:aeternium_ingot",
+     4
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "fonderie : lingot de terminite + lingot de netherite"
+  },
+  {
+   "cle": "en_enclume_a",
+   "repere": "L'enclume d'aeternium",
+   "icone": "betterend:aeternium_anvil",
+   "x": 18.5,
+   "y": 14.5,
+   "apres": [
+    "en_aeternium"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:aeternium_anvil",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : enclume de terminite + lingot d'aeternium + aeternium_upgrade_smithing_template (coffres des villages de l'End)"
+  },
+  {
+   "cle": "en_armure_a",
+   "repere": "L'armure d'aeternium",
+   "icone": "betterend:aeternium_chestplate",
+   "x": 20.5,
+   "y": 14.5,
+   "apres": [
+    "en_enclume_a"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:aeternium_helmet",
+     1
+    ],
+    [
+     "item",
+     "betterend:aeternium_chestplate",
+     1
+    ],
+    [
+     "item",
+     "betterend:aeternium_leggings",
+     1
+    ],
+    [
+     "item",
+     "betterend:aeternium_boots",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "table de forgeron : pièce de terminite + aeternium_forged_plate + plate_upgrade_smithing_template"
+  },
+  {
+   "cle": "en_pioche_a",
+   "repere": "La pioche d'aeternium",
+   "icone": "betterend:aeternium_pickaxe",
+   "x": 22.5,
+   "y": 14.5,
+   "apres": [
+    "en_armure_a"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:aeternium_pickaxe",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : aeternium_pickaxe_head + leather_wrapped_stick (bâton + lanière de cuir) + leather_handle_attachment_smithing_template"
+  },
+  {
+   "cle": "en_elytre_a",
+   "repere": "L'élytre blindée",
+   "icone": "betterend:elytra_armored",
+   "x": 16.5,
+   "y": 17,
+   "apres": [
+    "en_aeternium",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:elytra_armored",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "table de forgeron : élytre + lingot d'aeternium + aeternium_upgrade_smithing_template ; verrouillée avant le palier 4 (toute recette avec une élytre)"
+  },
+  {
+   "cle": "en_piedestal",
+   "repere": "Le piédestal d'infusion",
+   "icone": "betterend:infusion_pedestal",
+   "x": 10,
+   "y": 10.5,
+   "apres": [
+    "en_be"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:infusion_pedestal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "œil de l'Ender en haut, obsidienne entre 2 perles au milieu, obsidienne en bas"
+  },
+  {
+   "cle": "en_piedestaux",
+   "repere": "Huit piédestaux autour",
+   "icone": "betterend:purpur_pedestal",
+   "x": 10,
+   "y": 12.5,
+   "apres": [
+    "en_piedestal"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "piédestal = pilier entre 2 dalles de la même pierre (purpur, quartz, andésite, diorite, granite, flavolite, violecite…) ; les recettes d'infusion placent leurs ingrédients sur huit directions (north, north_east, east…)"
+  },
+  {
+   "cle": "en_cristaux_aurore",
+   "repere": "Les éclats de cristal",
+   "icone": "betterend:crystal_shards",
+   "x": 12,
+   "y": 12.5,
+   "apres": [
+    "en_piedestaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:crystal_shards",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "lâchés par betterend:aurora_crystal"
+  },
+  {
+   "cle": "en_ambre",
+   "repere": "La gemme d'ambre",
+   "icone": "betterend:amber_gem",
+   "x": 12,
+   "y": 14.5,
+   "apres": [
+    "en_cristaux_aurore"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:amber_gem",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 betterend:raw_amber (minerai amber_ore)"
+  },
+  {
+   "cle": "en_cristal_eternel",
+   "repere": "Le cristal éternel",
+   "icone": "betterend:eternal_crystal",
+   "x": 10,
+   "y": 14.5,
+   "apres": [
+    "en_cristaux_aurore",
+    "en_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:eternal_crystal",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "infusion : cristal de l'End au centre, 4 crystal_shards (north, east, south, west) et 4 ender_shard (diagonales) ; sert au portail éternel (avancements portal, portal_on) et à respawn_obelisk"
+  },
+  {
+   "cle": "en_crystalite",
+   "repere": "Le plastron de crystalite",
+   "icone": "betterend:crystalite_chestplate",
+   "x": 12,
+   "y": 16.5,
+   "apres": [
+    "en_ambre",
+    "en_armure_t"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:crystalite_chestplate",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "infusion : plastron de terminite au centre, gemme d'ambre (north) et 4 crystal_shards (diagonales)"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_end",
+   "x": -3,
+   "y": 0
+  },
+  {
+   "quete": "p_dragon",
+   "x": 7.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 19,
+   "y": -4
+  },
+  {
+   "quete": "p_palier4",
+   "x": 14,
+   "y": 17
+  }
+ ]
+}

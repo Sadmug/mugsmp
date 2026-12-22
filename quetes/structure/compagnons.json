@@ -1,0 +1,790 @@
+{
+ "nom": "compagnons",
+ "repere": "Compagnons",
+ "icone": "doggytalents:training_treat",
+ "groupe": "aventure",
+ "ordre": 60,
+ "quetes": [
+  {
+   "cle": "co_depart",
+   "repere": "Un premier animal apprivoisé",
+   "icone": "minecraft:bone",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Point de départ du chapitre : n'importe quel animal apprivoisé (un loup avec des os pour la suite Doggy Talents). Tout le chapitre est facultatif.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "co_riz",
+   "repere": "Grains de riz",
+   "icone": "doggytalents:rice_grains",
+   "x": 2,
+   "y": 0,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:rice_grains",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "Doggy Talents Next. Les grains de riz tombent de l'herbe courte cassée sans cisailles (1 chance sur 8). Ils se plantent sur de la terre labourée."
+  },
+  {
+   "cle": "co_paddy",
+   "repere": "Riz paddy",
+   "icone": "doggytalents:rice_wheat",
+   "x": 4,
+   "y": 0,
+   "apres": [
+    "co_riz"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:rice_wheat",
+     3
+    ]
+   ],
+   "xp": 10,
+   "note": "Récolte du plant de riz arrivé à maturité. 1 riz paddy redonne des grains à replanter (établi)."
+  },
+  {
+   "cle": "co_riz_cru",
+   "repere": "Riz décortiqué",
+   "icone": "doggytalents:uncooked_rice",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "co_paddy"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:uncooked_rice",
+     5
+    ]
+   ],
+   "xp": 15,
+   "note": "Infobulle du mod : accroupi + clic droit sur une meule pour décortiquer le riz. Le moulin à riz (1 dalle de pierre taillée, 1 riz paddy, 4 barrières, 3 bûches) sert au même usage ; son fonctionnement n'a pas été vérifié."
+  },
+  {
+   "cle": "co_bol",
+   "repere": "Bol de riz",
+   "icone": "doggytalents:rice_bowl",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "co_riz_cru"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:rice_bowl",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "1 bol + 5 riz décortiqués donnent un bol de riz cru, à cuire au four, au fumoir ou au feu de camp."
+  },
+  {
+   "cle": "co_friandise",
+   "repere": "Friandise de dressage",
+   "icone": "doggytalents:training_treat",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "co_bol"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:training_treat",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Sans forme : 1 ficelle, 1 os, 1 poudre à canon, 1 sucre, 1 bol de riz.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "co_dresser",
+   "repere": "Dresser son chien",
+   "icone": "minecraft:wolf_spawn_egg",
+   "x": 12,
+   "y": 0,
+   "apres": [
+    "co_friandise"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "note": "Succès du mod « Train your first dog! ». La friandise de dressage se donne à un loup déjà apprivoisé ; le geste exact et l'ouverture du menu des talents (clic droit avec un bâton ?) n'ont pas été vérifiés dans les fichiers. Messages du mod : un chien trop jeune ne peut pas apprendre."
+  },
+  {
+   "cle": "co_super",
+   "repere": "Super friandise",
+   "icone": "doggytalents:super_treat",
+   "x": 10,
+   "y": 2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:super_treat",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "5 friandises de dressage + 1 pomme dorée. Les friandises font monter le chien de niveau ; chaque sorte a un niveau maximal (message « too advanced to benefit from these treats »).",
+   "facultative": true
+  },
+  {
+   "cle": "co_maitre",
+   "repere": "Friandise de maître",
+   "icone": "doggytalents:master_treat",
+   "x": 10,
+   "y": 4,
+   "apres": [
+    "co_super"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:master_treat",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "5 super friandises + 1 diamant.",
+   "facultative": true
+  },
+  {
+   "cle": "co_kami",
+   "repere": "Friandise kami",
+   "icone": "doggytalents:kami_treat",
+   "x": 10,
+   "y": 8,
+   "apres": [
+    "co_maitre",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:kami_treat",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "5 friandises de maître + 1 pierre de l'End. Dernier palier de niveaux du chien.",
+   "facultative": true
+  },
+  {
+   "cle": "co_collier",
+   "repere": "Collier en laine",
+   "icone": "doggytalents:wool_collar",
+   "x": 12,
+   "y": -2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:wool_collar",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "8 ficelles. Se teint (infobulle « Color »). Variantes : collier épais (2 colliers), tacheté, multicolore.",
+   "facultative": true
+  },
+  {
+   "cle": "co_sifflet",
+   "repere": "Sifflet",
+   "icone": "doggytalents:whistle",
+   "x": 14,
+   "y": -2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:whistle",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 lingots de fer + 1 redstone. Accroupi + clic droit pour changer de mode : debout, au pied (téléporte les chiens près de soi), assis, arrêter d'attaquer, au panier…",
+   "facultative": true
+  },
+  {
+   "cle": "co_radio",
+   "repere": "Collier radio et traceur",
+   "icone": "doggytalents:canine_tracker",
+   "x": 16,
+   "y": -2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:radio_collar",
+     1
+    ],
+    [
+     "item",
+     "doggytalents:canine_tracker",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Collier radio : 3 lingots de fer + 1 redstone. Traceur canin : collier radio, 4 lingots d'or, 1 carte ; clic droit pour lancer le pistage.",
+   "facultative": true
+  },
+  {
+   "cle": "co_sac_friandises",
+   "repere": "Sac à friandises",
+   "icone": "doggytalents:treat_bag",
+   "x": 14,
+   "y": 0,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:treat_bag",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 bâton énergisant (2 sucres + 2 blés) + 5 cuirs. Clic droit pour lancer de la nourriture au chien de loin ; accroupi + clic droit pour ouvrir le sac.",
+   "facultative": true
+  },
+  {
+   "cle": "co_panier",
+   "repere": "Panier pour chien",
+   "icone": "doggytalents:dog_bed",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:dog_bed",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "7 planches de sapin + 2 laines blanches. Accroupi + clic droit sur le panier, les deux mains vides (ou un os en main) : le chien debout le plus proche se l'approprie.",
+   "facultative": true
+  },
+  {
+   "cle": "co_gamelle",
+   "repere": "Gamelle",
+   "icone": "doggytalents:food_bowl",
+   "x": 14,
+   "y": 2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:food_bowl",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 bol entouré de 8 lingots de fer.",
+   "facultative": true
+  },
+  {
+   "cle": "co_jouet",
+   "repere": "Os à lancer",
+   "icone": "doggytalents:throw_bone",
+   "x": 16,
+   "y": 2,
+   "apres": [
+    "co_dresser"
+   ],
+   "taches": [
+    [
+     "item",
+     "doggytalents:throw_bone",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "4 os + 1 boule de slime. Aussi : bâton à lancer (4 bâtons + 1 boule de slime), frisbee (os à lancer + 2 dalles).",
+   "facultative": true
+  },
+  {
+   "cle": "co_palourde",
+   "repere": "Palourde",
+   "icone": "crittersandcompanions:clam",
+   "x": -2,
+   "y": -2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:clam",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "Critters and Companions. La palourde s'obtient à la pêche (modificateur de butin du mod) ; les loutres en mangent (poisson ou palourde).",
+   "facultative": true
+  },
+  {
+   "cle": "co_collier_perles",
+   "repere": "Collier de perles",
+   "icone": "crittersandcompanions:pearl_necklace_1",
+   "x": -2,
+   "y": -4.5,
+   "apres": [
+    "co_palourde"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:pearl_necklace_1",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 perles. Ajouter une perle le passe au niveau 2 puis 3. Infobulle : vitesse de nage, et détection réduite par les noyés et les gardiens. La façon d'obtenir les perles (palourde, loutre ?) n'a pas été vérifiée.",
+   "facultative": true
+  },
+  {
+   "cle": "co_soie",
+   "repere": "Soie",
+   "icone": "crittersandcompanions:silk",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:silk",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "Lâchée par l'araignée sauteuse et par le bloc cocon de soie. L'araignée sauteuse mange des ailes de libellule.",
+   "facultative": true
+  },
+  {
+   "cle": "co_laisse_soie",
+   "repere": "Laisse en soie",
+   "icone": "crittersandcompanions:silk_lead",
+   "x": 0,
+   "y": -4.5,
+   "apres": [
+    "co_soie"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:silk_lead",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "4 soies + 1 boule de slime.",
+   "facultative": true
+  },
+  {
+   "cle": "co_grappin",
+   "repere": "Grappin",
+   "icone": "crittersandcompanions:grappling_hook",
+   "x": 0,
+   "y": -6.5,
+   "apres": [
+    "co_laisse_soie"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:grappling_hook",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 lingot de fer + 4 soies.",
+   "facultative": true
+  },
+  {
+   "cle": "co_gland",
+   "repere": "Glands",
+   "icone": "crittersandcompanions:acorn",
+   "x": 2,
+   "y": -2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:acorn",
+     5
+    ]
+   ],
+   "xp": 10,
+   "note": "Tombent des feuilles de chêne (modificateur de butin du mod). Nourriture du charançon ; 5 glands font un chapeau de gland.",
+   "facultative": true
+  },
+  {
+   "cle": "co_libellule",
+   "repere": "Armure de libellule",
+   "icone": "crittersandcompanions:iron_dragonfly_armor",
+   "x": -4,
+   "y": -2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "crittersandcompanions:iron_dragonfly_armor",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 lingots de fer (aussi en or, en diamant, et en netherite par table de forgeron). La libellule mange des yeux d'araignée. Autres nourritures (étiquettes du mod) : furet = poulet cru, panda roux = bambou, escargot = carotte, loutre = poisson ou palourde. L'apprivoisement lui-même n'a pas été vérifié.",
+   "facultative": true
+  },
+  {
+   "cle": "co_compendium",
+   "repere": "Compendium des familiers",
+   "icone": "familiarslib:familiar_compendium",
+   "x": -4,
+   "y": -4.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "familiarslib:familiar_compendium",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "FamiliarsLib / Alshanex's Familiars. Sans forme : 1 livre + 1 patte de lapin. Infobulle : contient les informations sur tous les familiers (où ils vivent, comment les obtenir).",
+   "facultative": true
+  },
+  {
+   "cle": "co_essence",
+   "repere": "Apprivoiser un familier",
+   "icone": "irons_spellbooks:arcane_essence",
+   "x": -6,
+   "y": -4.5,
+   "apres": [
+    "co_compendium"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:arcane_essence",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "Guide du mod : clic droit sur un familier sauvage avec de l'essence arcanique (Iron's Spells) ; chaque essai en consomme une et réussit 4 fois sur 10 (cœurs = réussi, fumée = raté). 10 familiers au plus sur soi.",
+   "facultative": true
+  },
+  {
+   "cle": "co_lit_familier",
+   "repere": "Lit de familier",
+   "icone": "familiarslib:pet_bed",
+   "x": -8,
+   "y": -4.5,
+   "apres": [
+    "co_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "familiarslib:pet_bed",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 laines, 2 planches, 1 tissu magique (Iron's Spells). Un œuf de familier se pose sur ce lit pour éclore. La maison de familiers (stockage) demande un coffre de l'Ender, donc le palier 2.",
+   "facultative": true
+  },
+  {
+   "cle": "co_filet",
+   "repere": "Filet de capture",
+   "icone": "naturalist:capture_net",
+   "x": -3,
+   "y": 0,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:capture_net",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Naturalist. 3 bambous + 3 ficelles. L'usage (attraper papillons et petits animaux ?) n'a pas été vérifié dans les fichiers.",
+   "facultative": true
+  },
+  {
+   "cle": "co_sacoche",
+   "repere": "Sacoche",
+   "icone": "naturalist:knapsack",
+   "x": -5,
+   "y": 0,
+   "apres": [
+    "co_filet"
+   ],
+   "taches": [
+    [
+     "item",
+     "naturalist:knapsack",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 peaux (hide). La peau tombe du sanglier, de l'éléphant, du rhinocéros et du dragon de Komodo. Usage de la sacoche non vérifié.",
+   "facultative": true
+  },
+  {
+   "cle": "co_nat_animaux",
+   "repere": "Nourrir les animaux sauvages",
+   "icone": "minecraft:sweet_berries",
+   "x": -7,
+   "y": 0,
+   "apres": [
+    "co_filet"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "Étiquettes du mod : le serpent s'apprivoise avec œil d'araignée ou lapin (cru ou cuit). Nourritures : ours = saumon, rayon de miel, baies sucrées, venaison ; hérisson = baies ; capybara = pastèque ; girafe = pomme ou botte de foin ; sanglier = carotte, pomme de terre, betterave ; rat = pain ; canard = poisson cru ; lion et tigre = viande. Succès : donner un rayon de miel à un ours, une pastèque à un hippopotame, utiliser une carte à dos de girafe.",
+   "facultative": true
+  },
+  {
+   "cle": "co_mangeoire",
+   "repere": "Mangeoire",
+   "icone": "animal_feeding_trough:feeding_trough",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "animal_feeding_trough:feeding_trough",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Animal Feeding Trough. 5 dalles en bois. Usage attendu : les animaux s'y nourrissent seuls ; le détail n'est pas décrit dans les fichiers.",
+   "facultative": true
+  },
+  {
+   "cle": "co_waystone",
+   "repere": "Voyager avec ses animaux",
+   "icone": "waystones:waystone",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Waystones Pets Addon : aucun objet. Le menu d'une waystone gagne un bouton « Pets » pour choisir quels animaux proches se téléportent avec soi ; un animal assis reste sur place.",
+   "facultative": true
+  },
+  {
+   "cle": "co_monocle",
+   "repere": "Monocle du cavalier",
+   "icone": "horseexpert:monocle",
+   "x": -2,
+   "y": 2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "horseexpert:monocle",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Horse Expert. 1 vitre + 4 pépites d'or. Porté, il affiche les statistiques de la monture regardée : vie, vitesse, hauteur de saut, et cases d'inventaire.",
+   "facultative": true
+  },
+  {
+   "cle": "co_collier_animal",
+   "repere": "Collier d'animal",
+   "icone": "pet_cemetery:pet_collar",
+   "x": -4,
+   "y": 2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "pet_cemetery:pet_collar",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Pet Cemetery. Le collier n'a pas de recette ; il est censé tomber à la mort d'un animal apprivoisé (non vérifié dans les fichiers : c'est dans le code du mod).",
+   "facultative": true
+  },
+  {
+   "cle": "co_ancre",
+   "repere": "Ramener un animal",
+   "icone": "minecraft:respawn_anchor",
+   "x": -8.5,
+   "y": 2.5,
+   "apres": [
+    "co_collier_animal",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:respawn_anchor",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Succès du mod : faire réapparaître un animal avec son collier sur une ancre de réapparition (obsidienne pleureuse + pierre lumineuse, Nether). Il revient en zombie (loup, chat, perroquet) ; succès suivant : l'affaiblir puis le soigner. Un zombie qui meurt revient en squelette.",
+   "facultative": true
+  },
+  {
+   "cle": "co_couture",
+   "repere": "Fil, aiguille et rembourrage",
+   "icone": "plushie_buddies:sewing_needle",
+   "x": 2,
+   "y": 2.5,
+   "apres": [
+    "co_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "plushie_buddies:sewing_needle",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:thread",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:fabric",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:stuffing",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Plushie Buddies. Aiguille : 3 pépites de fer. Fil : 3 ficelles. Tissu : 9 ficelles. Rembourrage : 8 ficelles + 1 laine blanche.",
+   "facultative": true
+  },
+  {
+   "cle": "co_atelier_peluche",
+   "repere": "Atelier à peluches",
+   "icone": "plushie_buddies:workbench",
+   "x": 2,
+   "y": 4.5,
+   "apres": [
+    "co_couture"
+   ],
+   "taches": [
+    [
+     "item",
+     "plushie_buddies:workbench",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 aiguille, 1 bloc de fer, 3 tapis blancs, 3 planches de chêne.",
+   "facultative": true
+  },
+  {
+   "cle": "co_peluche",
+   "repere": "Une peluche",
+   "icone": "plushie_buddies:plushie_wolf",
+   "x": 4,
+   "y": 4.5,
+   "apres": [
+    "co_atelier_peluche"
+   ],
+   "taches": [
+    [
+     "item",
+     "plushie_buddies:plushie_wolf",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Dans l'atelier : fil + rembourrage + aiguille + tissu. Environ 80 peluches différentes ; la tâche demande celle du loup.",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier3",
+   "x": 10,
+   "y": 6
+  },
+  {
+   "quete": "p_palier2",
+   "x": -6.5,
+   "y": 2.5
+  }
+ ]
+}

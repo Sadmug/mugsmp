@@ -1,7 +1,8 @@
 """Bring a Prism Launcher test instance in line with dist/MugSMP-S3-test.mrpack.
 
 Deletes mod jars the pack no longer lists, downloads the ones that are missing
-(checking their SHA-512), and copies the pack's config files. Nothing else in
+(checking their SHA-512), copies the pack's config files, and deletes quest book
+chapters the pack no longer has. Nothing else in
 the instance is touched.
 
 Usage:  python tools/sync_test_instance.py [instance name]
@@ -48,4 +49,15 @@ with zipfile.ZipFile(PACK) as z:
             with open(dest, "wb") as out:
                 out.write(z.read(n))
             copied += 1
+    # Livre de quetes : un chapitre qui n'est plus dans le pack s'afficherait
+    # sans nom. Il est entierement genere, donc rien d'autre n'y est perdu.
+    quests = os.path.join(game, "config", "ftbquests", "quests")
+    packed = {os.path.normpath(os.path.join(game, *n.split("/")[1:])) for n in z.namelist() if n.startswith("overrides/config/ftbquests/quests/")}
+    if packed:
+        for folder, _, files in os.walk(quests):
+            for f in files:
+                path = os.path.join(folder, f)
+                if f.endswith(".snbt") and os.path.normpath(path) not in packed:
+                    os.remove(path)
+                    print("retire   quetes", os.path.relpath(path, quests))
 print(f"\nTermine : {len(removed)} retires, {added} ajoutes, {copied} fichiers de config copies.")

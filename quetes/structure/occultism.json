@@ -1,0 +1,1840 @@
+{
+ "nom": "occultism",
+ "repere": "Occultism",
+ "icone": "occultism:dictionary_of_spirits",
+ "groupe": "magie",
+ "ordre": 30,
+ "quetes": [
+  {
+   "cle": "oc_debut",
+   "repere": "Graines de datura",
+   "icone": "occultism:datura_seeds",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "occultism:datura_seeds",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "tombent parfois en cassant de l'herbe ou de l'herbe haute ; se plantent comme du blé",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "oc_datura",
+   "repere": "Rêve du démon",
+   "icone": "occultism:datura",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "oc_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:datura",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "fruit de la plante adulte ; le manger donne parfois le Troisième œil, qui montre les blocs de l'Outre-monde et permet de les récolter ; clic droit sur un esprit avec le fruit pour le soigner"
+  },
+  {
+   "cle": "oc_dico",
+   "repere": "Dictionnaire des esprits",
+   "icone": "occultism:dictionary_of_spirits",
+   "x": 2.5,
+   "y": -2.5,
+   "apres": [
+    "oc_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:dictionary_of_spirits",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "graines de datura + livre, sans forme ; c'est le guide du mod"
+  },
+  {
+   "cle": "oc_essence",
+   "repere": "Essence de rêve du démon",
+   "icone": "occultism:demons_dream_essence",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "oc_datura"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:demons_dream_essence",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "9 fruits ou graines de datura à l'établi ; donne le Troisième œil à coup sûr et plus longtemps, avec des effets secondaires",
+   "facultative": true
+  },
+  {
+   "cle": "oc_feu",
+   "repere": "Feu spirituel",
+   "icone": "occultism:spirit_fire",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "oc_datura"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "jeter un fruit de datura au sol et l'allumer au briquet ; ce feu ne blesse pas et transforme les objets qu'on y jette",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_essence_pure",
+   "repere": "Essence d'Outre-monde",
+   "icone": "occultism:otherworld_essence",
+   "x": 5,
+   "y": 2.5,
+   "apres": [
+    "oc_essence",
+    "oc_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherworld_essence",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "essence de rêve du démon jetée dans le feu spirituel ; mêmes effets sans les mauvais côtés",
+   "facultative": true
+  },
+  {
+   "cle": "oc_gemme",
+   "repere": "Gemme accordée",
+   "icone": "occultism:spirit_attuned_gem",
+   "x": 5,
+   "y": -2.5,
+   "apres": [
+    "oc_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:spirit_attuned_gem",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "diamant jeté dans le feu spirituel"
+  },
+  {
+   "cle": "oc_baguette",
+   "repere": "Baguette de divination",
+   "icone": "occultism:divination_rod",
+   "x": 5,
+   "y": -4.5,
+   "apres": [
+    "oc_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:divination_rod",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gemme accordée, 2 lingots d'or, 2 verres ; accroupi + clic droit sur un bloc pour l'accorder (andésite = pierre d'outre-monde), puis maintenir le clic droit : blanc = rien, plus c'est violet plus c'est proche",
+   "facultative": true
+  },
+  {
+   "cle": "oc_otherstone",
+   "repere": "Pierre d'outre-monde",
+   "icone": "occultism:otherstone",
+   "x": 7.5,
+   "y": 0,
+   "apres": [
+    "oc_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherstone",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "andésite jetée dans le feu spirituel",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_otherrock",
+   "repere": "Roche d'outre-monde",
+   "icone": "occultism:otherrock",
+   "x": 7.5,
+   "y": -4.5,
+   "apres": [
+    "oc_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherrock",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "diorite jetée dans le feu spirituel ; pour la décoration et les bols sombres, ne sert pas de base aux craies",
+   "facultative": true
+  },
+  {
+   "cle": "oc_bols",
+   "repere": "Bols de sacrifice",
+   "icone": "occultism:sacrificial_bowl",
+   "x": 9.5,
+   "y": 0,
+   "apres": [
+    "oc_otherstone"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:sacrificial_bowl",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "5 pierres d'outre-monde en U ; reçoivent les ingrédients d'un rituel, à 8 blocs au plus du bol doré, il en faut au moins 4"
+  },
+  {
+   "cle": "oc_bol_dore",
+   "repere": "Bol de sacrifice doré",
+   "icone": "occultism:golden_sacrificial_bowl",
+   "x": 11.5,
+   "y": 0,
+   "apres": [
+    "oc_bols"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:golden_sacrificial_bowl",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 bol de sacrifice entouré de 8 lingots d'or ; c'est le centre du pentacle, on lance le rituel en cliquant dessus avec le livre de liaison lié"
+  },
+  {
+   "cle": "oc_pousse",
+   "repere": "Pousse d'outre-monde",
+   "icone": "occultism:otherworld_sapling_natural",
+   "x": 7.5,
+   "y": -2.5,
+   "apres": [
+    "oc_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherworld_sapling_natural",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pousse de chêne jetée dans le feu spirituel"
+  },
+  {
+   "cle": "oc_buche",
+   "repere": "Bûches d'outre-monde",
+   "icone": "occultism:otherworld_log",
+   "x": 9.5,
+   "y": -2.5,
+   "apres": [
+    "oc_pousse"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherworld_log",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "sans le Troisième œil l'arbre ressemble à un chêne et donne du chêne ; il faut l'abattre sous l'effet du rêve du démon pour obtenir des bûches d'outre-monde"
+  },
+  {
+   "cle": "oc_cendres",
+   "repere": "Cendres d'outre-monde",
+   "icone": "occultism:otherworld_ashes",
+   "x": 11.5,
+   "y": -2.5,
+   "apres": [
+    "oc_buche"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherworld_ashes",
+     3
+    ]
+   ],
+   "xp": 20,
+   "note": "bûche d'outre-monde jetée dans le feu spirituel"
+  },
+  {
+   "cle": "oc_brulee",
+   "repere": "Pierre d'outre-monde brûlée",
+   "icone": "occultism:burnt_otherstone",
+   "x": 11.5,
+   "y": -4.5,
+   "apres": [
+    "oc_otherstone"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:burnt_otherstone",
+     3
+    ]
+   ],
+   "xp": 20,
+   "note": "pierre d'outre-monde cuite au four = polie ; polie recuite = brûlée"
+  },
+  {
+   "cle": "oc_craie",
+   "repere": "Craie blanche",
+   "icone": "occultism:chalk_white",
+   "x": 13.5,
+   "y": -2.5,
+   "apres": [
+    "oc_cendres",
+    "oc_brulee"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_white",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "établi : 3 pierres d'outre-monde brûlées + 3 cendres d'outre-monde = craie blanche impure, à purifier dans le feu spirituel ; clic droit au sol pour tracer un glyphe",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_brosse",
+   "repere": "Brosse",
+   "icone": "occultism:brush",
+   "x": 13.5,
+   "y": -4.5,
+   "apres": [
+    "oc_craie"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:brush",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "3 planches, 2 laines, 1 fil ; clic droit pour effacer un glyphe de craie",
+   "facultative": true
+  },
+  {
+   "cle": "oc_ingredients",
+   "repere": "Livre tabou, encre, plume",
+   "icone": "occultism:taboo_book",
+   "x": 7.5,
+   "y": 2.5,
+   "apres": [
+    "oc_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:taboo_book",
+     1
+    ],
+    [
+     "item",
+     "occultism:purified_ink",
+     1
+    ],
+    [
+     "item",
+     "occultism:awakened_feather",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "dans le feu spirituel : livre = livre tabou, teinture noire = encre purifiée, plume = plume éveillée"
+  },
+  {
+   "cle": "oc_livre",
+   "repere": "Livre de liaison : Foliot",
+   "icone": "occultism:book_of_binding_foliot",
+   "x": 9.5,
+   "y": 2.5,
+   "apres": [
+    "oc_ingredients"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_binding_foliot",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "établi : encre purifiée, plume éveillée, livre tabou au centre et 4 teintures bleues"
+  },
+  {
+   "cle": "oc_livre_lie",
+   "repere": "Livre de liaison lié",
+   "icone": "occultism:book_of_binding_bound_foliot",
+   "x": 11.5,
+   "y": 2.5,
+   "apres": [
+    "oc_livre",
+    "oc_dico"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_binding_bound_foliot",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "livre de liaison + dictionnaire des esprits à l'établi ; le dictionnaire n'est pas consommé ; le nom de l'esprit n'a aucune importance"
+  },
+  {
+   "cle": "oc_couteau",
+   "repere": "Couteau de boucher",
+   "icone": "occultism:butcher_knife",
+   "x": 7.5,
+   "y": 4.5,
+   "apres": [
+    "oc_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:butcher_knife",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "2 lingots de fer et 3 bâtons en diagonale"
+  },
+  {
+   "cle": "oc_suif",
+   "repere": "Suif",
+   "icone": "occultism:tallow",
+   "x": 9.5,
+   "y": 4.5,
+   "apres": [
+    "oc_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:tallow",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "tuer des cochons, vaches, moutons, chevaux, lamas… avec le couteau de boucher (4 suifs par vache)"
+  },
+  {
+   "cle": "oc_bougies",
+   "repere": "Grandes bougies",
+   "icone": "occultism:large_candle",
+   "x": 11.5,
+   "y": 4.5,
+   "apres": [
+    "oc_suif"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:large_candle",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "1 fil au-dessus d'1 suif ; les bougies de Minecraft conviennent aussi dans les pentacles ; comptent comme des bibliothèques pour l'enchantement"
+  },
+  {
+   "cle": "oc_argent",
+   "repere": "Argent",
+   "icone": "occultism:silver_ingot",
+   "x": 13.5,
+   "y": 2.5,
+   "apres": [
+    "oc_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:silver_ingot",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "minerai d'argent dans l'Overworld (pierre et ardoise des abîmes), à cuire"
+  },
+  {
+   "cle": "oc_pentacle",
+   "repere": "Cercle d'Aviar",
+   "icone": "occultism:pentacle_summon",
+   "x": 15.5,
+   "y": 0,
+   "apres": [
+    "oc_craie",
+    "oc_bol_dore",
+    "oc_bougies"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "pentacle d'invocation de Foliot : 24 glyphes de craie blanche, 4 bougies, bol doré au centre ; le dictionnaire affiche le plan et le projette au sol",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "oc_broyeur",
+   "repere": "Foliot broyeur",
+   "icone": "occultism:iron_dust",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "oc_pentacle",
+    "oc_livre_lie",
+    "oc_argent"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "rituel au Cercle d'Aviar, livre de Foliot lié ; dans les bols : lingot de fer, d'or, de cuivre, d'argent ; l'esprit broie ce qu'on lui jette (minerai = 2 poudres) et finit par disparaître",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_concierge",
+   "repere": "Foliot concierge",
+   "icone": "occultism:book_of_calling_foliot_cleaner",
+   "x": 17.5,
+   "y": -2.5,
+   "apres": [
+    "oc_pentacle",
+    "oc_livre_lie",
+    "oc_brosse"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_calling_foliot_cleaner",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Cercle d'Aviar ; bols : brosse, coffre, distributeur, entonnoir ; ramasse les objets au sol et les range",
+   "facultative": true
+  },
+  {
+   "cle": "oc_fermier",
+   "repere": "Foliot fermier",
+   "icone": "occultism:book_of_calling_foliot_farmer",
+   "x": 19.5,
+   "y": -2.5,
+   "apres": [
+    "oc_pentacle",
+    "oc_livre_lie"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_calling_foliot_farmer",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Cercle d'Aviar ; bols : datura, blé, carotte, pomme de terre, houe",
+   "facultative": true
+  },
+  {
+   "cle": "oc_marchand",
+   "repere": "Marchand de pousses",
+   "icone": "occultism:otherworld_sapling",
+   "x": 17.5,
+   "y": -4.5,
+   "apres": [
+    "oc_pentacle",
+    "oc_livre_lie"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherworld_sapling",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Cercle d'Aviar ; bols : pousses de chêne, bouleau, sapin, jungle ; l'esprit échange pendant un temps limité ; ses pousses donnent des arbres d'outre-monde visibles sans Troisième œil",
+   "facultative": true
+  },
+  {
+   "cle": "oc_bucheron",
+   "repere": "Foliot bûcheron",
+   "icone": "occultism:book_of_calling_foliot_lumberjack",
+   "x": 19.5,
+   "y": -4.5,
+   "apres": [
+    "oc_marchand"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_calling_foliot_lumberjack",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Cercle d'Aviar ; bols : pousse d'outre-monde (celle du marchand), pousses de chêne, bouleau, sapin, hache",
+   "facultative": true
+  },
+  {
+   "cle": "oc_fondeur",
+   "repere": "Foliot fondeur",
+   "icone": "minecraft:furnace",
+   "x": 17.5,
+   "y": 2.5,
+   "apres": [
+    "oc_pentacle",
+    "oc_livre_lie"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "Cercle d'Aviar ; bols : charbon, four, feu de camp ; l'esprit cuit ce qu'on lui jette",
+   "facultative": true
+  },
+  {
+   "cle": "oc_transport",
+   "repere": "Foliot transporteur",
+   "icone": "occultism:book_of_calling_foliot_transport_items",
+   "x": 19.5,
+   "y": 2.5,
+   "apres": [
+    "oc_pentacle",
+    "oc_livre_lie"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_calling_foliot_transport_items",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Cercle d'Aviar ; bols : wagonnet, coffre, distributeur, entonnoir ; déplace les objets d'un inventaire à un autre",
+   "facultative": true
+  },
+  {
+   "cle": "oc_poudre_or",
+   "repere": "Poudre d'or",
+   "icone": "occultism:gold_dust",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "oc_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:gold_dust",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot d'or (1 poudre) ou or brut (2 poudres) jeté au Foliot broyeur"
+  },
+  {
+   "cle": "oc_craie_or",
+   "repere": "Craie dorée",
+   "icone": "occultism:chalk_gold",
+   "x": 26,
+   "y": 0,
+   "apres": [
+    "p_palier2",
+    "oc_poudre_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_gold",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "verrouillée jusqu'au palier 2 ; établi : craie blanche impure + poudre de glowstone + 2 poudres d'or = craie jaune impure, à purifier dans le feu spirituel",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_possession",
+   "repere": "Leurre de Hedyrin",
+   "icone": "occultism:pentacle_possess",
+   "x": 28.5,
+   "y": 0,
+   "apres": [
+    "oc_craie_or"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 80,
+   "note": "pentacle de possession de Foliot : 12 glyphes blancs, 4 dorés, 4 bougies, bol doré au centre",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_endermite",
+   "repere": "Endermite possédé",
+   "icone": "minecraft:end_stone",
+   "x": 30.5,
+   "y": 0,
+   "apres": [
+    "oc_possession"
+   ],
+   "taches": [
+    [
+     "kill",
+     "occultism:possessed_endermite",
+     1
+    ],
+    [
+     "item",
+     "minecraft:end_stone",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "rituel au Leurre de Hedyrin, livre de Foliot lié ; bols : 2 terres, 2 pierres ; quand les particules deviennent grises, lancer un œuf près du bol doré ; l'endermite possédé lâche 1 à 2 pierres de l'End"
+  },
+  {
+   "cle": "oc_squelette",
+   "repere": "Crânes de squelette",
+   "icone": "minecraft:skeleton_skull",
+   "x": 28.5,
+   "y": 2.5,
+   "apres": [
+    "oc_possession"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:skeleton_skull",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "rituel au Leurre de Hedyrin : 4 os dans les bols, sacrifier un poulet près du bol doré ; le squelette possédé lâche un crâne ; les pentacles de Djinni en demandent 4 à 8"
+  },
+  {
+   "cle": "oc_avide",
+   "repere": "Familier avide",
+   "icone": "minecraft:chest",
+   "x": 30.5,
+   "y": 2.5,
+   "apres": [
+    "oc_possession"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:zombie",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "rituel au Leurre de Hedyrin ; bols : coffre, bloc de fer, distributeur, entonnoir ; sacrifier un zombie près du bol doré ; le familier ramasse les objets autour de son maître",
+   "facultative": true
+  },
+  {
+   "cle": "oc_perroquet",
+   "repere": "Perroquet",
+   "icone": "minecraft:feather",
+   "x": 28.5,
+   "y": -2.5,
+   "apres": [
+    "oc_possession"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "rituel au Leurre de Hedyrin ; bols : plume, teintures verte, jaune, rouge, bleue, fil ; sacrifier un poulet",
+   "facultative": true
+  },
+  {
+   "cle": "oc_poudres",
+   "repere": "Poudres d'End et d'obsidienne",
+   "icone": "occultism:obsidian_dust",
+   "x": 32.5,
+   "y": 0,
+   "apres": [
+    "oc_endermite",
+    "oc_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:crushed_end_stone",
+     1
+    ],
+    [
+     "item",
+     "occultism:obsidian_dust",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "pierre de l'End et obsidienne jetées au Foliot broyeur"
+  },
+  {
+   "cle": "oc_craie_violette",
+   "repere": "Craie violette",
+   "icone": "occultism:chalk_purple",
+   "x": 34.5,
+   "y": 0,
+   "apres": [
+    "oc_poudres",
+    "oc_craie_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_purple",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "verrouillée jusqu'au palier 2 ; craie blanche impure + poudre de pierre de l'End + 2 poudres d'obsidienne, puis feu spirituel",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_infusion",
+   "repere": "Compulsion spectrale d'Eziveus",
+   "icone": "occultism:pentacle_craft",
+   "x": 37,
+   "y": 0,
+   "apres": [
+    "oc_craie_violette"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "pentacle d'infusion de Foliot : 16 glyphes blancs, 12 violets, 8 bougies, bol doré au centre ; il lie un esprit dans un objet",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "oc_lentilles",
+   "repere": "Lentilles",
+   "icone": "occultism:lenses",
+   "x": 39.5,
+   "y": -2.5,
+   "apres": [
+    "oc_infusion",
+    "oc_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:lenses",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gemme accordée entourée de 8 vitres"
+  },
+  {
+   "cle": "oc_lentilles_inf",
+   "repere": "Lentilles infusées",
+   "icone": "occultism:infused_lenses",
+   "x": 41.5,
+   "y": -2.5,
+   "apres": [
+    "oc_lentilles",
+    "oc_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:infused_lenses",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rituel à la Compulsion d'Eziveus, livre de Foliot lié ; bols : lentilles, 2 lingots d'argent, 1 lingot d'or"
+  },
+  {
+   "cle": "oc_monture",
+   "repere": "Monture de lunettes",
+   "icone": "occultism:lens_frame",
+   "x": 41.5,
+   "y": -4.5,
+   "apres": [
+    "oc_otherstone",
+    "oc_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:lens_frame",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "6 pierres d'outre-monde et 2 lingots d'argent"
+  },
+  {
+   "cle": "oc_lunettes",
+   "repere": "Lunettes d'outre-monde",
+   "icone": "occultism:otherworld_goggles",
+   "x": 43.5,
+   "y": -2.5,
+   "apres": [
+    "oc_lentilles_inf",
+    "oc_monture"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:otherworld_goggles",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 cuirs, lentilles infusées, monture ; Troisième œil permanent, mais ne permettent pas de récolter : il faut la pioche infusée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_sacoche",
+   "repere": "Sacoche",
+   "icone": "occultism:satchel",
+   "x": 39.5,
+   "y": 2.5,
+   "apres": [
+    "oc_infusion",
+    "oc_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:satchel",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "rituel à la Compulsion d'Eziveus ; bols : coffre, 2 cuirs, fil, lingot d'argent ; un sac avec plus de place qu'il n'en a l'air",
+   "facultative": true
+  },
+  {
+   "cle": "oc_sacoche_rituel",
+   "repere": "Sacoche rituelle",
+   "icone": "occultism:ritual_satchel_t1",
+   "x": 41.5,
+   "y": 2.5,
+   "apres": [
+    "oc_sacoche"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:ritual_satchel_t1",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "rituel à la Compulsion d'Eziveus ; bols : entonnoir, distributeur, 2 laines, 2 cuirs, fil, lingot d'argent ; pose les glyphes d'un pentacle à votre place",
+   "facultative": true
+  },
+  {
+   "cle": "oc_recherche",
+   "repere": "Poudre de recherche",
+   "icone": "occultism:research_fragment_dust",
+   "x": 39.5,
+   "y": 0,
+   "apres": [
+    "oc_infusion",
+    "oc_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:research_fragment_dust",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rituel à la Compulsion d'Eziveus ; bols : poudre d'émeraude (émeraude au broyeur), 2 fioles d'expérience"
+  },
+  {
+   "cle": "oc_craie_lime",
+   "repere": "Craie vert clair",
+   "icone": "occultism:chalk_lime",
+   "x": 41.5,
+   "y": 0,
+   "apres": [
+    "oc_recherche"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_lime",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "craie blanche impure + poudre de recherche + poudre d'émeraude + boule de slime, puis feu spirituel"
+  },
+  {
+   "cle": "oc_craie_gris_clair",
+   "repere": "Craie gris clair",
+   "icone": "occultism:chalk_light_gray",
+   "x": 43.5,
+   "y": 0,
+   "apres": [
+    "oc_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_light_gray",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "craie blanche impure + poudre d'argent + poudre de fer + calcite broyée (toutes au Foliot broyeur), puis feu spirituel"
+  },
+  {
+   "cle": "oc_livre_djinni",
+   "repere": "Livre de liaison : Djinni",
+   "icone": "occultism:book_of_binding_bound_djinni",
+   "x": 45.5,
+   "y": 0,
+   "apres": [
+    "oc_ingredients",
+    "oc_dico"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_binding_bound_djinni",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "comme celui du Foliot avec 4 teintures violettes, puis à lier avec le dictionnaire"
+  },
+  {
+   "cle": "oc_djinni",
+   "repere": "Appel d'Ophyx",
+   "icone": "occultism:pentacle_summon",
+   "x": 47.5,
+   "y": 0,
+   "apres": [
+    "oc_craie_lime",
+    "oc_craie_gris_clair",
+    "oc_livre_djinni",
+    "oc_squelette"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "pentacle d'invocation de Djinni : 36 glyphes vert clair, 16 blancs, 8 gris clair, 8 bougies, 4 crânes de squelette, bol doré au centre",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "oc_broyeur_djinni",
+   "repere": "Djinni broyeur",
+   "icone": "occultism:gold_dust",
+   "x": 47,
+   "y": -2.5,
+   "apres": [
+    "oc_djinni"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "Appel d'Ophyx, livre de Djinni lié ; bols : poudres de fer, d'or, de cuivre, d'argent ; plus rapide et plus rentable que le Foliot, et sait broyer la glace",
+   "facultative": true
+  },
+  {
+   "cle": "oc_operateur",
+   "repere": "Djinni opérateur de machine",
+   "icone": "occultism:book_of_calling_djinni_manage_machine",
+   "x": 49,
+   "y": -2.5,
+   "apres": [
+    "oc_djinni"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_calling_djinni_manage_machine",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Appel d'Ophyx ; bols : bloc de charbon, lingot d'or, lingot de fer, four ; alimente une machine depuis le stockage dimensionnel",
+   "facultative": true
+  },
+  {
+   "cle": "oc_meteo",
+   "repere": "Temps et météo",
+   "icone": "minecraft:clock",
+   "x": 51,
+   "y": -2.5,
+   "apres": [
+    "oc_djinni"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "Appel d'Ophyx ; beau temps : betterave, carotte, pomme de terre, blé ; jour : torche, pousse, blé, teinture jaune ; nuit : poudre à canon, chair putréfiée, os, teinture noire",
+   "facultative": true
+  },
+  {
+   "cle": "oc_infusion_djinni",
+   "repere": "Liaison supérieure de Strigeor",
+   "icone": "occultism:pentacle_craft",
+   "x": 50,
+   "y": 0,
+   "apres": [
+    "oc_djinni"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "pentacle d'infusion de Djinni : 32 glyphes violets, 20 vert clair, 8 blancs, 8 gris clair, 8 bougies, 8 crânes de squelette, bol doré au centre",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_pioche",
+   "repere": "Pioche infusée",
+   "icone": "occultism:infused_pickaxe",
+   "x": 52.5,
+   "y": 0,
+   "apres": [
+    "oc_infusion_djinni",
+    "oc_gemme",
+    "oc_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:infused_pickaxe",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "tête de pioche accordée (3 gemmes accordées en ligne), puis rituel à la Liaison de Strigeor, livre de Djinni lié ; bols : 2 bâtons, tête de pioche, 2 lingots d'argent ; fragile"
+  },
+  {
+   "cle": "oc_iesnium",
+   "repere": "Iesnium",
+   "icone": "occultism:raw_iesnium",
+   "x": 54.5,
+   "y": 0,
+   "apres": [
+    "oc_pioche",
+    "oc_lunettes"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:raw_iesnium",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "minerai du Nether qui ressemble à de la netherrack : visible avec les lunettes d'outre-monde, minable seulement à la pioche infusée ou d'iesnium ; la baguette de divination peut le chercher",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_pioche_iesnium",
+   "repere": "Pioche d'iesnium",
+   "icone": "occultism:iesnium_pickaxe",
+   "x": 56.5,
+   "y": 0,
+   "apres": [
+    "oc_iesnium"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:iesnium_pickaxe",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "3 lingots d'iesnium et 2 bâtons, forme de pioche ; l'iesnium brut se cuit en lingot"
+  },
+  {
+   "cle": "oc_lampe",
+   "repere": "Lampe magique",
+   "icone": "occultism:magic_lamp_empty",
+   "x": 56.5,
+   "y": -2.5,
+   "apres": [
+    "oc_gemme",
+    "oc_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:magic_lamp_empty",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gemme accordée et 5 lingots d'argent ; clic droit sur un esprit travailleur pour l'y ranger et le transporter"
+  },
+  {
+   "cle": "oc_mineur",
+   "repere": "Mineur Foliot",
+   "icone": "occultism:miner_foliot_unspecialized",
+   "x": 58.5,
+   "y": 0,
+   "apres": [
+    "oc_pioche_iesnium",
+    "oc_lampe",
+    "oc_infusion"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:miner_foliot_unspecialized",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "rituel à la Compulsion d'Eziveus, livre de Foliot lié ; bols : lampe magique, pioche d'iesnium, lingot de fer, gravier ; ne sert qu'une fois placé dans un puits de mine dimensionnel"
+  },
+  {
+   "cle": "oc_puits",
+   "repere": "Puits de mine dimensionnel",
+   "icone": "occultism:dimensional_mineshaft",
+   "x": 63.5,
+   "y": 0,
+   "apres": [
+    "p_palier4",
+    "oc_mineur",
+    "oc_infusion_djinni"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:dimensional_mineshaft",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "verrouillé jusqu'au palier 4 (recette du serveur) ; rituel à la Liaison de Strigeor, livre de Djinni lié ; bols : coquille de shulker, 3 pierres ou roches d'outre-monde, lingot d'or, bloc d'iesnium, cristal accordé (4 gemmes accordées) ; on y dépose la lampe du mineur, les minerais sortent par le bas",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_mineur_djinni",
+   "repere": "Mineur Djinni",
+   "icone": "occultism:miner_djinni_ores",
+   "x": 65.5,
+   "y": 0,
+   "apres": [
+    "oc_puits"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:miner_djinni_ores",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "rituel à la Liaison de Strigeor ; bols : mineur Foliot, pioche d'iesnium, lingot d'or, lapis, cristal accordé ; ne rapporte que des minerais",
+   "facultative": true
+  },
+  {
+   "cle": "oc_base",
+   "repere": "Base d'actionneur de stockage",
+   "icone": "occultism:storage_controller_base",
+   "x": 45,
+   "y": -5.5,
+   "apres": [
+    "oc_infusion"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:storage_controller_base",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rituel à la Compulsion d'Eziveus, livre de Foliot lié ; bols : piédestal en pierre d'outre-monde, 2 lingots de cuivre, 1 lingot d'or"
+  },
+  {
+   "cle": "oc_matrice",
+   "repere": "Matrice dimensionnelle",
+   "icone": "occultism:dimensional_matrix",
+   "x": 47.5,
+   "y": -5.5,
+   "apres": [
+    "oc_infusion_djinni"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:dimensional_matrix",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rituel à la Liaison de Strigeor, livre de Djinni lié ; bols : 3 blocs de quartz, 1 perle de l'Ender"
+  },
+  {
+   "cle": "oc_stockage",
+   "repere": "Actionneur de stockage dimensionnel",
+   "icone": "occultism:storage_controller",
+   "x": 52.5,
+   "y": -5.5,
+   "apres": [
+    "p_palier4",
+    "oc_base",
+    "oc_matrice"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:storage_controller",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "verrouillé jusqu'au palier 4 (recette du serveur) : coquille de shulker, matrice dimensionnelle, base, en colonne ; de base 128 types d'objets et 256 000 objets ; cassé, il garde son contenu",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "oc_stabilisateur",
+   "repere": "Stabilisateur de stockage",
+   "icone": "occultism:storage_stabilizer_tier1",
+   "x": 55,
+   "y": -5.5,
+   "apres": [
+    "oc_stockage"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:storage_stabilizer_tier1",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rituel à la Compulsion d'Eziveus ; bols : piédestal en pierre d'outre-monde (stabilisateur de base), bloc de cuivre, poudre de blaze, gemme accordée ; pointé vers l'actionneur, il augmente sa capacité",
+   "facultative": true
+  },
+  {
+   "cle": "oc_trou_de_ver",
+   "repere": "Trou de ver stable",
+   "icone": "occultism:stable_wormhole",
+   "x": 55,
+   "y": -7.5,
+   "apres": [
+    "oc_stockage"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:stable_wormhole",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "rituel à la Compulsion d'Eziveus ; bols : cadre en pierre d'outre-monde, perle de l'Ender, 2 quartz, 2 lingots d'or ; un accès au stockage à poser ailleurs, à lier à l'actionneur",
+   "facultative": true
+  },
+  {
+   "cle": "oc_telecommande",
+   "repere": "Accès distant au stockage",
+   "icone": "occultism:storage_remote",
+   "x": 57,
+   "y": -5.5,
+   "apres": [
+    "oc_stockage",
+    "oc_iesnium"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:storage_remote",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "télécommande inerte (tablette en pierre d'outre-monde, gemme accordée, 4 pépites d'iesnium, lingot d'argent), puis rituel à la Liaison de Strigeor ; bols : télécommande inerte, 2 perles de l'Ender, quartz",
+   "facultative": true
+  },
+  {
+   "cle": "oc_possession_djinni",
+   "repere": "Envoûtement d'Ihagan",
+   "icone": "occultism:pentacle_possess",
+   "x": 47.5,
+   "y": 2.5,
+   "apres": [
+    "oc_djinni",
+    "oc_craie_or"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "pentacle de possession de Djinni : 12 glyphes vert clair, 12 dorés, 4 blancs, 8 gris clair, 8 bougies, 4 crânes de squelette, bol doré au centre"
+  },
+  {
+   "cle": "oc_miel",
+   "repere": "Miel maudit",
+   "icone": "occultism:cursed_honey",
+   "x": 45.5,
+   "y": 5,
+   "apres": [
+    "oc_possession_djinni"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:cursed_honey",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "rituel à l'Envoûtement d'Ihagan, livre de Djinni lié ; bols : rayon de miel, bloc de miel, fiole de miel, bloc de rayons de miel ; sacrifier un poulet ; l'abeille possédée lâche le miel maudit"
+  },
+  {
+   "cle": "oc_craie_orange",
+   "repere": "Craie orange",
+   "icone": "occultism:chalk_orange",
+   "x": 47.5,
+   "y": 5,
+   "apres": [
+    "oc_miel"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_orange",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "craie blanche impure + miel maudit + baies lumineuses + poudre de blaze, puis feu spirituel"
+  },
+  {
+   "cle": "oc_pate_grise",
+   "repere": "Pâte grise",
+   "icone": "occultism:gray_paste",
+   "x": 50,
+   "y": 2.5,
+   "apres": [
+    "oc_infusion_djinni"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:gray_paste",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "rituel à la Liaison de Strigeor ; bols : poudre à canon, boule d'argile, membrane de phantom, teinture grise"
+  },
+  {
+   "cle": "oc_craie_grise",
+   "repere": "Craie grise",
+   "icone": "occultism:chalk_gray",
+   "x": 49.5,
+   "y": 5,
+   "apres": [
+    "oc_pate_grise"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_gray",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "craie blanche impure + pâte grise, puis feu spirituel"
+  },
+  {
+   "cle": "oc_livre_afrit",
+   "repere": "Livre de liaison : Afrit",
+   "icone": "occultism:book_of_binding_bound_afrit",
+   "x": 51.5,
+   "y": 5,
+   "apres": [
+    "oc_livre_djinni"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_binding_bound_afrit",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "comme celui du Foliot avec 4 teintures jaunes, puis à lier avec le dictionnaire"
+  },
+  {
+   "cle": "oc_kandar",
+   "repere": "Conjuration ouverte de Kandar",
+   "icone": "occultism:pentacle_summon",
+   "x": 53.5,
+   "y": 5,
+   "apres": [
+    "oc_craie_orange",
+    "oc_craie_grise",
+    "oc_livre_afrit",
+    "oc_iesnium"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "pentacle : 40 glyphes orange, 36 vert clair, 16 blancs, 8 gris, 8 bougies, 8 crânes de squelette, bol doré au centre ; il appelle un Afrit non lié, qu'il faut combattre"
+  },
+  {
+   "cle": "oc_essence_afrit",
+   "repere": "Essence d'Afrit",
+   "icone": "occultism:afrit_essence",
+   "x": 55.5,
+   "y": 5,
+   "apres": [
+    "oc_kandar"
+   ],
+   "taches": [
+    [
+     "kill",
+     "occultism:afrit_wild",
+     1
+    ],
+    [
+     "item",
+     "occultism:afrit_essence",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "rituel à la Conjuration de Kandar, livre d'Afrit lié ; bols : netherrack, lingot d'iesnium, briquet, poudre à canon ; sacrifier une vache ; l'Afrit sauvage lâche son essence",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_craie_rouge",
+   "repere": "Craie rouge",
+   "icone": "occultism:chalk_red",
+   "x": 60.5,
+   "y": 5,
+   "apres": [
+    "p_palier3",
+    "oc_essence_afrit"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_red",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "verrouillée jusqu'au palier 3 ; craie blanche impure + essence d'Afrit + fleur-torche + poudre de redstone, puis feu spirituel",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_abras",
+   "repere": "Conjuration d'Abras",
+   "icone": "occultism:pentacle_summon",
+   "x": 62.5,
+   "y": 5,
+   "apres": [
+    "oc_craie_rouge"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "pentacle d'invocation d'Afrit lié : celui de Kandar plus 16 glyphes rouges et 4 cristaux accordés ; sert aux Afrits broyeur, fondeur, cristalliseur et aux rituels de météo"
+  },
+  {
+   "cle": "oc_sevira",
+   "repere": "Confinement permanent de Sevira",
+   "icone": "occultism:pentacle_craft",
+   "x": 64.5,
+   "y": 5,
+   "apres": [
+    "oc_craie_rouge",
+    "oc_infusion_djinni"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "pentacle d'infusion d'Afrit : 60 glyphes violets, 20 vert clair, 16 orange, 12 rouges, 8 blancs, 8 gris, 8 cristaux accordés, 8 crânes de squelette, 8 bougies, bol doré au centre"
+  },
+  {
+   "cle": "oc_witherite",
+   "repere": "Poudre de witherite",
+   "icone": "occultism:witherite_dust",
+   "x": 64.5,
+   "y": 7.5,
+   "apres": [
+    "oc_sevira"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:witherite_dust",
+     3
+    ]
+   ],
+   "xp": 80,
+   "note": "rituel au Confinement de Sevira, livre d'Afrit lié ; bols : poudre de netherite, crâne de wither squelette, poudre de pierre noire, rose de wither ; donne 3"
+  },
+  {
+   "cle": "oc_craie_noire",
+   "repere": "Craie noire",
+   "icone": "occultism:chalk_black",
+   "x": 62.5,
+   "y": 7.5,
+   "apres": [
+    "oc_witherite"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_black",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "craie blanche impure + 3 poudres de witherite, puis feu spirituel"
+  },
+  {
+   "cle": "oc_livre_marid",
+   "repere": "Livre de liaison : Marid",
+   "icone": "occultism:book_of_binding_bound_marid",
+   "x": 60.5,
+   "y": 7.5,
+   "apres": [
+    "oc_livre_afrit"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:book_of_binding_bound_marid",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "comme celui du Foliot avec 4 teintures vertes, puis à lier avec le dictionnaire"
+  },
+  {
+   "cle": "oc_tibira",
+   "repere": "Attraction de Tibira",
+   "icone": "occultism:pentacle_summon",
+   "x": 58.5,
+   "y": 7.5,
+   "apres": [
+    "oc_craie_noire",
+    "oc_livre_marid"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 200,
+   "note": "pentacle : 40 glyphes orange, 36 vert clair, 16 rouges, 16 blancs, 8 noirs, 4 cristaux accordés, 8 crânes de squelette, 4 crânes de wither squelette, 8 bougies, bol doré au centre ; il appelle un Marid non lié"
+  },
+  {
+   "cle": "oc_essence_marid",
+   "repere": "Essence de Marid",
+   "icone": "occultism:marid_essence",
+   "x": 56.5,
+   "y": 7.5,
+   "apres": [
+    "oc_tibira"
+   ],
+   "taches": [
+    [
+     "kill",
+     "occultism:marid_unbound",
+     1
+    ],
+    [
+     "item",
+     "occultism:marid_essence",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "rituel à l'Attraction de Tibira, livre de Marid lié ; bols : conduit, cristal de prismarine, éclat de prismarine, larme de ghast ; utiliser un trident près du bol doré quand les particules deviennent grises ; le Marid non lié lâche son essence",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "oc_craie_bleue",
+   "repere": "Craie bleue",
+   "icone": "occultism:chalk_blue",
+   "x": 54.5,
+   "y": 7.5,
+   "apres": [
+    "oc_essence_marid"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_blue",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "craie blanche impure + essence de Marid + poudre de lapis + corail tubulaire, puis feu spirituel"
+  },
+  {
+   "cle": "oc_fatma",
+   "repere": "Attraction motivée de Fatma",
+   "icone": "occultism:pentacle_summon",
+   "x": 52.5,
+   "y": 7.5,
+   "apres": [
+    "oc_craie_bleue"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 200,
+   "note": "pentacle d'invocation de Marid lié : celui de Tibira plus 60 glyphes bleus et 8 cristaux accordés en tout ; sert aux Marids broyeur, fondeur et cristalliseur"
+  },
+  {
+   "cle": "oc_craies_maitre",
+   "repere": "Craies arc-en-ciel et du vide",
+   "icone": "occultism:chalk_rainbow",
+   "x": 50.5,
+   "y": 7.5,
+   "apres": [
+    "oc_fatma"
+   ],
+   "taches": [
+    [
+     "item",
+     "occultism:chalk_rainbow",
+     1
+    ]
+   ],
+   "xp": 500,
+   "note": "verrouillées jusqu'au palier 3 ; rituel au Contact de Ronaza (pentacle le plus grand, qui demande toutes les craies de couleur), activé avec une brosse ; arc-en-ciel : les 12 craies de couleur dans les bols et sacrifier un mouton ; vide : craies blanche, gris clair, grise et noire",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 23.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 61,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 50,
+   "y": -5.5
+  },
+  {
+   "quete": "p_palier3",
+   "x": 58,
+   "y": 5
+  }
+ ]
+}

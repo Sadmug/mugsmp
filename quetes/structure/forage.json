@@ -1,0 +1,520 @@
+{
+ "nom": "forage",
+ "repere": "Forage de filons",
+ "icone": "createoreexcavation:drilling_machine",
+ "groupe": "tech",
+ "ordre": 32,
+ "quetes": [
+  {
+   "cle": "fo_atlas",
+   "repere": "L'atlas des filons",
+   "icone": "createoreexcavation:vein_atlas",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:vein_atlas",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Prérequis hors chapitre : Create jusqu'au laiton (mécanisme de précision, fabricateurs mécaniques, tubes électroniques, feuille robuste) pour les machines du palier 3. L'atlas se fabrique à l'établi : coffre, éclat d'améthyste, carte, livre et plume. Il enregistre les filons trouvés et sert à filtrer le chercheur.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "fo_foret",
+   "repere": "Le foret en fer",
+   "icone": "createoreexcavation:drill",
+   "x": 2.5,
+   "y": -2,
+   "apres": [
+    "fo_atlas"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:drill",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : 1 bloc de fer + 4 lingots de fer. C'est l'objet à placer dans la machine de forage ou l'extracteur (pas un outil à main)."
+  },
+  {
+   "cle": "fo_foret_diamant",
+   "repere": "Le foret en diamant",
+   "icone": "createoreexcavation:diamond_drill",
+   "x": 4.5,
+   "y": -2,
+   "apres": [
+    "fo_foret"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:diamond_drill",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : foret en fer + 1 bloc de diamant + 4 diamants."
+  },
+  {
+   "cle": "fo_foret_netherite",
+   "repere": "Le foret en netherite",
+   "icone": "createoreexcavation:netherite_drill",
+   "x": 6.5,
+   "y": -2,
+   "apres": [
+    "fo_foret_diamant",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:netherite_drill",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Table de forgeron : modèle d'amélioration en netherite + foret en diamant + lingot de netherite. Seul foret accepté par les filons de diamant durci et de netherite."
+  },
+  {
+   "cle": "fo_chercheur",
+   "repere": "Le chercheur de filon",
+   "icone": "createoreexcavation:vein_finder",
+   "x": 4.75,
+   "y": 0,
+   "apres": [
+    "fo_atlas",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:vein_finder",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Établi : œil de l'Ender, éclat d'améthyste, minerai de redstone (le bloc de minerai, tag c:ores/redstone) et 2 bâtons. L'œil de l'Ender demande de la poudre de blaze, d'où le palier 2. Clic droit : indique « Found in Chunk », « Found nearby » ou des traces, avec une distance approximative. Un délai de recharge existe entre deux usages.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "fo_filon",
+   "repere": "Repérer un filon",
+   "icone": "minecraft:filled_map",
+   "x": 6.75,
+   "y": 0,
+   "apres": [
+    "fo_chercheur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Les filons sont invisibles : ce sont des propriétés de tronçon (chunk), pas des blocs. Le chercheur affiche le tronçon exact quand on est dessus. Les filons sont finis par défaut, sauf l'eau."
+  },
+  {
+   "cle": "fo_sonde",
+   "repere": "La foreuse d'échantillon",
+   "icone": "createoreexcavation:sample_drill",
+   "x": 10.75,
+   "y": 0,
+   "apres": [
+    "fo_filon",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:sample_drill",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Fabrication mécanique (3x3) : 3 plaques de laiton, tube électronique, mécanisme de précision, carter en laiton, 2 feuilles robustes, foreuse mécanique. Verrouillée au palier 3."
+  },
+  {
+   "cle": "fo_reservoir",
+   "repere": "Le réservoir dorsal d'air",
+   "icone": "create:copper_backtank",
+   "x": 10.75,
+   "y": 2,
+   "apres": [
+    "fo_sonde"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copper_backtank",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "La foreuse d'échantillon exige un réservoir dorsal en cuivre posé au-dessus d'elle et rempli d'air (messages « Missing Copper Backtank on top », « low on air »)."
+  },
+  {
+   "cle": "fo_echantillon",
+   "repere": "Prélever un échantillon",
+   "icone": "minecraft:writable_book",
+   "x": 12.75,
+   "y": 0,
+   "apres": [
+    "fo_sonde",
+    "fo_reservoir"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "Poser la foreuse sur le tronçon du filon, cliquer pour lancer, attendre la fin, puis cliquer avec l'atlas : le filon (type, position, taille) est ajouté à l'atlas. On peut aussi cliquer avec l'atlas sur une machine de forage déjà en marche."
+  },
+  {
+   "cle": "fo_machine",
+   "repere": "La machine de forage",
+   "icone": "createoreexcavation:drilling_machine",
+   "x": 15.25,
+   "y": 0,
+   "apres": [
+    "fo_echantillon"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:drilling_machine",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Fabrication mécanique (5x5) : 4 blocs de laiton, 12 plaques de laiton, carter en laiton, carter en cuivre, 2 tubes électroniques, 2 mécanismes de précision, bec verseur, foreuse mécanique, tunnel en laiton, 3 feuilles robustes. Multibloc à poser sur sol plein dans le tronçon du filon ; il lui faut un foret, de la force de rotation (256 à 2048 de stress selon le filon) et parfois un fluide de forage.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "fo_extracteur",
+   "repere": "L'extracteur de fluides",
+   "icone": "createoreexcavation:extractor",
+   "x": 12.75,
+   "y": 2.5,
+   "apres": [
+    "fo_echantillon"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:extractor",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "Fabrication mécanique (5x5) : comme la machine de forage, avec une pompe mécanique et une poulie à tuyau à la place du bec verseur et du tunnel. Lui aussi demande un foret."
+  },
+  {
+   "cle": "fo_eau",
+   "repere": "Le puits d'eau",
+   "icone": "minecraft:water_bucket",
+   "x": 12.75,
+   "y": 4.5,
+   "apres": [
+    "fo_extracteur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "Seul filon de fluide du mod : l'eau, dans l'Overworld, jamais épuisé (finite: never). 500 mB par cycle de 20 ticks, 256 de stress."
+  },
+  {
+   "cle": "fo_charbon",
+   "repere": "Filon de charbon",
+   "icone": "minecraft:coal",
+   "x": 17.75,
+   "y": -3,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:coal",
+     64
+    ]
+   ],
+   "xp": 30,
+   "note": "Overworld. Donne du charbon, 200 ticks par cycle, 256 de stress, tout foret."
+  },
+  {
+   "cle": "fo_fer",
+   "repere": "Filon de fer",
+   "icone": "minecraft:raw_iron",
+   "x": 17.75,
+   "y": -1,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:raw_iron",
+     64
+    ]
+   ],
+   "xp": 40,
+   "note": "Overworld. Fer brut, 600 ticks par cycle, 256 de stress, tout foret."
+  },
+  {
+   "cle": "fo_cuivre",
+   "repere": "Filon de cuivre",
+   "icone": "minecraft:raw_copper",
+   "x": 17.75,
+   "y": 1,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:raw_copper",
+     64
+    ]
+   ],
+   "xp": 40,
+   "note": "Overworld. Cuivre brut, 600 ticks, 256 de stress."
+  },
+  {
+   "cle": "fo_zinc",
+   "repere": "Filon de zinc",
+   "icone": "create:raw_zinc",
+   "x": 17.75,
+   "y": 3,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:raw_zinc",
+     64
+    ]
+   ],
+   "xp": 40,
+   "note": "Overworld. Zinc brut de Create, 600 ticks, 256 de stress."
+  },
+  {
+   "cle": "fo_or",
+   "repere": "Filon d'or",
+   "icone": "minecraft:raw_gold",
+   "x": 20.25,
+   "y": 0,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:raw_gold",
+     32
+    ]
+   ],
+   "xp": 50,
+   "note": "Overworld, plus rare que fer et cuivre. Or brut, 600 ticks, 192 de stress."
+  },
+  {
+   "cle": "fo_lapis",
+   "repere": "Filon de lapis",
+   "icone": "minecraft:lapis_lazuli",
+   "x": 15.25,
+   "y": -2.5,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:lapis_lazuli",
+     64
+    ]
+   ],
+   "xp": 40,
+   "note": "Overworld. Lapis-lazuli, 400 ticks, 256 de stress."
+  },
+  {
+   "cle": "fo_redstone",
+   "repere": "Filon de redstone",
+   "icone": "createoreexcavation:raw_redstone",
+   "x": 15.25,
+   "y": 2.5,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:raw_redstone",
+     16
+    ]
+   ],
+   "xp": 40,
+   "note": "Overworld. Donne de la redstone brute (objet du mod) : meule = 3 redstone, roues de broyage = 4. 600 ticks, 256 de stress."
+  },
+  {
+   "cle": "fo_diamant",
+   "repere": "Filon de diamant",
+   "icone": "createoreexcavation:raw_diamond",
+   "x": 12.75,
+   "y": -2.5,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:raw_diamond",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "Overworld, rare. Donne du diamant brut, à passer à la scie mécanique pour obtenir un diamant. 1200 ticks, 512 de stress."
+  },
+  {
+   "cle": "fo_emeraude",
+   "repere": "Filon d'émeraude",
+   "icone": "createoreexcavation:raw_emerald",
+   "x": 12.75,
+   "y": -4.5,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "createoreexcavation:raw_emerald",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "Overworld, rare. Émeraude brute, à passer à la scie mécanique. 1200 ticks, 512 de stress."
+  },
+  {
+   "cle": "fo_quartz",
+   "repere": "Filon de quartz",
+   "icone": "minecraft:quartz",
+   "x": 20.25,
+   "y": -4,
+   "apres": [
+    "fo_machine"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:quartz",
+     64
+    ]
+   ],
+   "xp": 50,
+   "note": "Nether. Quartz, 1200 ticks, 512 de stress."
+  },
+  {
+   "cle": "fo_glowstone",
+   "repere": "Filon de glowstone",
+   "icone": "minecraft:glowstone_dust",
+   "x": 22.25,
+   "y": -4,
+   "apres": [
+    "fo_quartz"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:glowstone_dust",
+     64
+    ]
+   ],
+   "xp": 50,
+   "note": "Nether. Poudre de glowstone, 1200 ticks, 256 de stress."
+  },
+  {
+   "cle": "fo_or_nether",
+   "repere": "Filon d'or du Nether",
+   "icone": "minecraft:gold_nugget",
+   "x": 24.25,
+   "y": -4,
+   "apres": [
+    "fo_glowstone"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:gold_nugget",
+     64
+    ]
+   ],
+   "xp": 50,
+   "note": "Nether. 3 pépites d'or par cycle (+1 une fois sur deux), 400 ticks, 192 de stress."
+  },
+  {
+   "cle": "fo_diamant_durci",
+   "repere": "Filon de diamant durci",
+   "icone": "minecraft:diamond",
+   "x": 20.25,
+   "y": 4,
+   "apres": [
+    "fo_machine",
+    "fo_foret_netherite"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond",
+     16
+    ]
+   ],
+   "xp": 150,
+   "note": "Overworld, très rare. Foret en netherite obligatoire et 500 mB de lave par cycle comme fluide de forage. Diamant brut + 10 % de diamant taillé, 400 ticks, 1024 de stress."
+  },
+  {
+   "cle": "fo_netherite",
+   "repere": "Filon de netherite",
+   "icone": "minecraft:ancient_debris",
+   "x": 22.25,
+   "y": 4,
+   "apres": [
+    "fo_diamant_durci"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ancient_debris",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "Nether, très rare. Foret en netherite, 1000 mB de lave par cycle, 4000 ticks, 2048 de stress. 20 % de débris antiques par cycle, sinon pépites d'or, netherrack, bloc de magma.",
+   "forme": "hexagon",
+   "taille": 1.5
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 2.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 8.75,
+   "y": 0
+  }
+ ]
+}

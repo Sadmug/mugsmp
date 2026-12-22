@@ -1,0 +1,595 @@
+# Textes du chapitre « equipement » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:equipement]
+titre: S'équiper
+sous-titre:
+
+
+[eq_depart]
+# tâche : obtenir minecraft:stone_pickaxe x1
+# tâche : obtenir minecraft:stone_axe x1
+# tâche : obtenir minecraft:stone_sword x1
+titre: Outils en pierre
+sous-titre:
+
+
+[eq_fer]
+# tâche : obtenir minecraft:iron_ingot x8
+# après : eq_depart
+titre: Lingots de fer
+sous-titre:
+
+
+[eq_outils_fer]
+# tâche : obtenir minecraft:iron_pickaxe x1
+# tâche : obtenir minecraft:iron_axe x1
+# tâche : obtenir minecraft:iron_shovel x1
+# après : eq_fer
+titre: Outils en fer
+sous-titre:
+
+
+[eq_epee_fer]
+# tâche : obtenir minecraft:iron_sword x1
+# après : eq_fer
+titre: Épée en fer
+sous-titre:
+
+
+[eq_bouclier]
+# tâche : obtenir minecraft:shield x1
+# après : eq_epee_fer
+# note : recette vanilla : 6 planches + 1 lingot de fer. Shield API est une bibliothèque technique (aucun objet, aucune recette dans son fichier) : rien à présenter aux joueurs
+titre: Bouclier
+sous-titre:
+
+
+[eq_arc]
+# tâche : obtenir minecraft:bow x1
+# tâche : obtenir minecraft:arrow x16
+# après : eq_depart
+titre: Arc et flèches
+sous-titre:
+
+
+[eq_arbalete]
+# tâche : obtenir minecraft:crossbow x1
+# après : eq_arc
+# facultative
+titre: Arbalète
+sous-titre:
+
+
+[eq_armure_fer_haut]
+# tâche : obtenir minecraft:iron_helmet x1
+# tâche : obtenir minecraft:iron_chestplate x1
+# après : eq_fer
+titre: Casque et plastron en fer
+sous-titre:
+
+
+[eq_armure_fer_bas]
+# tâche : obtenir minecraft:iron_leggings x1
+# tâche : obtenir minecraft:iron_boots x1
+# après : eq_armure_fer_haut
+titre: Jambières et bottes en fer
+sous-titre:
+
+
+[eq_diamant]
+# tâche : obtenir minecraft:diamond x3
+# après : eq_outils_fer
+# note : le minerai de diamant demande une pioche en fer au minimum (vanilla)
+titre: Diamants
+sous-titre:
+
+
+[eq_pioche_diamant]
+# tâche : obtenir minecraft:diamond_pickaxe x1
+# après : eq_diamant
+titre: Pioche en diamant
+sous-titre:
+
+
+[eq_epee_diamant]
+# tâche : obtenir minecraft:diamond_sword x1
+# après : eq_diamant, eq_epee_fer
+titre: Épée en diamant
+sous-titre:
+
+
+[eq_armure_diamant]
+# tâche : obtenir minecraft:diamond_helmet x1
+# tâche : obtenir minecraft:diamond_chestplate x1
+# tâche : obtenir minecraft:diamond_leggings x1
+# tâche : obtenir minecraft:diamond_boots x1
+# après : eq_diamant, eq_armure_fer_bas
+titre: Armure en diamant
+sous-titre:
+
+
+[eq_obsidienne]
+# tâche : obtenir minecraft:obsidian x4
+# après : eq_pioche_diamant
+# note : se mine seulement à la pioche en diamant ou mieux (vanilla)
+titre: Obsidienne
+sous-titre:
+
+
+[eq_table_ench]
+# tâche : obtenir minecraft:enchanting_table x1
+# après : eq_obsidienne
+# note : recette vanilla : 4 obsidiennes, 2 diamants, 1 livre. Apothic Enchanting change son fonctionnement (Eterna, Quanta, Arcana, niveaux au-delà de 30) : tout le détail est dans le chapitre Apotheosis
+titre: Table d'enchantement
+sous-titre:
+
+
+[eq_lapis]
+# tâche : obtenir minecraft:lapis_lazuli x16
+# après : eq_table_ench
+titre: Lapis-lazuli
+sous-titre:
+
+
+[eq_enclume]
+# tâche : obtenir minecraft:anvil x1
+# après : eq_pioche_diamant
+# note : recette vanilla : 3 blocs de fer + 4 lingots de fer, soit 31 lingots
+titre: Enclume
+sous-titre:
+
+
+[eq_forgeron]
+# tâche : obtenir minecraft:smithing_table x1
+# après : eq_enclume
+# note : sert au netherite, aux armes runiques de Simply Swords, aux armures de Fantasy Armor, à sertir les gemmes d'Apotheosis et aux revêtements de Silent Gear (recettes de type smithing lues dans chaque mod)
+titre: Table de forgeron
+sous-titre:
+
+
+[eq_meule]
+# tâche : obtenir minecraft:grindstone x1
+# après : eq_forgeron
+# facultative
+titre: Meule
+sous-titre:
+
+
+[eq_bc_combos]
+# tâche : case à cocher
+# après : eq_epee_fer
+# note : Better Combat : chaque type d'arme a sa suite d'attaques (fichiers weapon_attributes : épée 3 attaques, katana 4, claymore 3, hallebarde 4 chez Simply Swords...). Réglages serveur lus dans config/bettercombat/server.json5 : balayage vanilla désactivé, balayage retravaillé activé, pas d'attaque à travers les murs. Touche « Feint » et bascule « Mine with weapons » dans les contrôles
+titre: Les combos
+sous-titre:
+
+
+[eq_bc_deux_mains]
+# tâche : case à cocher
+# après : eq_bc_combos
+# note : Better Combat marque certaines armes « Two-Handed » dans l'infobulle. À deux mains chez Simply Swords (fichiers weapon_attributes) : claymore, grande hache, grand marteau, glaive, hallebarde, katana, lame jumelle. Non vérifié dans les fichiers : ce qui arrive exactement à l'objet tenu en main secondaire
+titre: Armes à deux mains
+sous-titre:
+
+
+[eq_bc_double]
+# tâche : case à cocher
+# après : eq_bc_deux_mains
+# facultative
+# note : config/bettercombat/server.json5 : dual_wielding_attack_speed_multiplier = 1.2, dégâts main principale et main secondaire à 1.0
+titre: Deux armes à la fois
+sous-titre:
+
+
+[eq_weaponmaster]
+# tâche : case à cocher
+# après : eq_bc_combos
+# facultative
+# note : YDM's Weapon Master : purement visuel, affiche armes, bouclier, bannière et carquois sur le corps du joueur. Touche « Open Settings » (catégorie YDM's Weapon Master) pour régler position, rotation, taille et partie du corps. Aucun objet, aucune recette
+titre: Armes portées sur soi
+sous-titre:
+
+
+[eq_ss_epee_longue]
+# tâche : obtenir simplyswords:iron_longsword x1
+# après : eq_bc_combos
+# note : Simply Swords, famille de base : 2 lingots de fer + 1 bâton en diagonale. 15 familles d'armes, chacune en fer, or, diamant, netherite et runique. Une main, portée +0.1
+titre: Épée longue
+sous-titre:
+
+
+[eq_ss_rapiere]
+# tâche : obtenir simplyswords:iron_rapier x1
+# après : eq_ss_epee_longue
+# facultative
+# note : 2 lingots de fer + 1 bâton (diagonale inverse de l'épée longue). Une main
+titre: Rapière
+sous-titre:
+
+
+[eq_ss_coutelas]
+# tâche : obtenir simplyswords:iron_cutlass x1
+# après : eq_ss_rapiere
+# facultative
+# note : 2 lingots de fer, 1 pépite de fer, 1 bâton. Une main, 4 attaques (hérite de la faucille de Better Combat)
+titre: Coutelas
+sous-titre:
+
+
+[eq_ss_katana]
+# tâche : obtenir simplyswords:iron_katana x1
+# après : eq_ss_rapiere
+# facultative
+# note : 1 bâton + 2 lingots de fer sur une ligne. Deux mains, 4 attaques
+titre: Katana
+sous-titre:
+
+
+[eq_ss_sai]
+# tâche : obtenir simplyswords:iron_sai x1
+# après : eq_ss_rapiere
+# facultative
+# note : 1 lingot de fer + 1 bâton. Une main, portée très courte (-0.7)
+titre: Saï
+sous-titre:
+
+
+[eq_ss_claymore]
+# tâche : obtenir simplyswords:iron_claymore x1
+# après : eq_ss_epee_longue
+# facultative
+# note : 2 lingots de fer, 4 pépites de fer, 1 bâton. Deux mains, portée +0.25
+titre: Claymore
+sous-titre:
+
+
+[eq_ss_grande_hache]
+# tâche : obtenir simplyswords:iron_greataxe x1
+# après : eq_ss_claymore
+# facultative
+# note : 3 lingots de fer, 2 pépites de fer, 2 bâtons. Deux mains
+titre: Grande hache
+sous-titre:
+
+
+[eq_ss_grand_marteau]
+# tâche : obtenir simplyswords:iron_greathammer x1
+# après : eq_ss_claymore
+# facultative
+# note : 3 lingots de fer, 3 pépites de fer, 1 bâton. Deux mains
+titre: Grand marteau
+sous-titre:
+
+
+[eq_ss_lame_jumelle]
+# tâche : obtenir simplyswords:iron_twinblade x1
+# après : eq_ss_claymore
+# facultative
+# note : 2 lingots de fer + 1 bâton au centre. Deux mains, portée +0.5
+titre: Lame jumelle
+sous-titre:
+
+
+[eq_ss_glaive_guerre]
+# tâche : obtenir simplyswords:iron_warglaive x1
+# après : eq_ss_claymore
+# facultative
+# note : 2 lingots de fer, 1 pépite de fer, 1 bâton. Une main
+titre: Glaive de guerre
+sous-titre:
+
+
+[eq_ss_lance]
+# tâche : obtenir simplyswords:iron_spear x1
+# après : eq_ss_epee_longue
+# facultative
+# note : 1 lingot de fer + 2 bâtons en diagonale. Une main, se manie comme un trident de Better Combat
+titre: Lance
+sous-titre:
+
+
+[eq_ss_glaive]
+# tâche : obtenir simplyswords:iron_glaive x1
+# après : eq_ss_lance
+# facultative
+# note : 2 lingots de fer + 2 bâtons. Deux mains, portée +0.5
+titre: Glaive
+sous-titre:
+
+
+[eq_ss_hallebarde]
+# tâche : obtenir simplyswords:iron_halberd x1
+# après : eq_ss_lance
+# facultative
+# note : 3 lingots de fer, 1 pépite de fer, 2 bâtons. Deux mains, portée +1.5, 4 attaques
+titre: Hallebarde
+sous-titre:
+
+
+[eq_ss_faux]
+# tâche : obtenir simplyswords:iron_scythe x1
+# après : eq_ss_lance
+# facultative
+# note : 3 lingots de fer + 3 bâtons. Deux mains, portée +0.5 (catégorie faux de Better Combat)
+titre: Faux
+sous-titre:
+
+
+[eq_ss_chakram]
+# tâche : obtenir simplyswords:iron_chakram x1
+# après : eq_ss_lance
+# facultative
+# note : 2 lingots de fer, 4 pépites de fer, 1 bâton. Une main, portée +2.5
+titre: Chakram
+sous-titre:
+
+
+[eq_ss_diamant]
+# tâche : obtenir simplyswords:diamond_longsword x1
+# après : eq_ss_epee_longue, eq_diamant
+# facultative
+# note : mêmes formes de recette qu'en fer, avec des diamants. La quête demande l'épée longue ; les 14 autres familles existent aussi en diamant
+titre: Arme Simply Swords en diamant
+sous-titre:
+
+
+[eq_ia_guerrier]
+# tâche : obtenir immersive_armors:warrior_chestplate x1
+# après : eq_armure_fer_bas
+# note : Immersive Armors : 10 armures complètes (casque, plastron, jambières, bottes). Plastron de guerrier : plastron en cuir + 4 lingots de fer + 1 cuir. Effets de chaque armure non lus dans les fichiers (dans le code du mod)
+titre: Armure de guerrier
+sous-titre:
+
+
+[eq_ia_bois]
+# tâche : obtenir immersive_armors:wooden_chestplate x1
+# après : eq_ia_guerrier
+# facultative
+# note : plastron : 8 bûches
+titre: Armure en bois
+sous-titre:
+
+
+[eq_ia_os]
+# tâche : obtenir immersive_armors:bone_chestplate x1
+# après : eq_ia_guerrier
+# facultative
+# note : plastron : 8 os
+titre: Armure en os
+sous-titre:
+
+
+[eq_ia_lourde]
+# tâche : obtenir immersive_armors:heavy_chestplate x1
+# après : eq_ia_guerrier
+# facultative
+# note : plastron : 4 blocs de fer + 4 lingots de fer
+titre: Armure lourde
+sous-titre:
+
+
+[eq_ia_slime]
+# tâche : obtenir immersive_armors:slime_chestplate x1
+# après : eq_ia_guerrier
+# facultative
+# note : plastron : 8 boules de slime
+titre: Armure de slime
+sous-titre:
+
+
+[eq_ia_steampunk]
+# tâche : obtenir immersive_armors:steampunk_chestplate x1
+# après : eq_ia_guerrier
+# facultative
+# note : plastron : 5 lingots d'or, 1 boussole, 1 horloge, 1 piston
+titre: Armure steampunk
+sous-titre:
+
+
+[eq_ia_prismarine]
+# tâche : obtenir immersive_armors:prismarine_chestplate x1
+# après : eq_ia_guerrier
+# facultative
+# note : plastron : 7 éclats de prismarine + 1 cœur de la mer
+titre: Armure de prismarine
+sous-titre:
+
+
+[eq_curios]
+# tâche : case à cocher
+# après : eq_depart
+# note : Curios ajoute des emplacements d'accessoires à l'inventaire. Emplacements vus dans les fichiers : tête, collier, mains, ceinture, pieds (Artifacts), anneau et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)
+titre: Les emplacements d'accessoires
+sous-titre:
+
+
+[eq_artefact]
+# tâche : case à cocher
+# après : eq_curios
+# note : Artifacts : aucun artefact ne se fabrique (seule recette du mod : cuire le Everlasting Beef en Eternal Steak). On les trouve dans les coffres de structures (mine abandonnée, donjon, pyramide, temple de jungle, épave, trésor enfoui, avant-poste, manoir, forteresse, cité antique, coffres de village...), par archéologie, et sur les mimics
+titre: Un premier artefact
+sous-titre:
+
+
+[eq_mimic]
+# tâche : vaincre artifacts:mimic x1
+# après : eq_artefact
+# facultative
+# note : Artifacts génère des campements souterrains (worldgen underground_campsite). Table de butin du mimic : un artefact à chaque fois
+titre: Le mimic
+sous-titre:
+
+
+[eq_relique]
+# tâche : case à cocher
+# après : eq_curios
+# facultative
+# note : Relics (série RPG) : reliques classées en 4 niveaux, placées dans les coffres de structures par config/rpg_series/loot_equipment_v2.json. Six figurines ont une recette (2 gemmes de Jewelry + 1 lingot d'or), mais cette recette porte une condition « fabric » : non vérifié qu'elle fonctionne sur NeoForge. Emplacement exact de la relique non vérifié
+titre: Une relique
+sous-titre:
+
+
+[eq_anneau]
+# tâche : obtenir jewelry:gold_ring x1
+# après : eq_curios
+# note : Jewelry : anneau en or = 4 lingots d'or (existe aussi en cuivre et en fer). Anneau à gemme = 1 gemme + 3 lingots d'or. Les gemmes viennent du minerai « gem vein ». Atelier : jewelers kit (cuivre, fer, or, 3 planches)
+titre: Un anneau
+sous-titre:
+
+
+[eq_collier]
+# tâche : obtenir jewelry:emerald_necklace x1
+# après : eq_anneau
+# facultative
+# note : collier d'émeraude : 1 ficelle, 1 lingot d'or, 1 émeraude en colonne. Même forme avec un diamant
+titre: Un collier
+sous-titre:
+
+
+[eq_debris]
+# tâche : obtenir minecraft:ancient_debris x4
+# après : eq_forgeron, p_palier2
+# note : Nether seulement. Avant le palier 2, le script des paliers retire débris, fragments et lingots de netherite des coffres
+titre: Débris antiques
+sous-titre:
+
+
+[eq_fragments]
+# tâche : obtenir minecraft:netherite_scrap x4
+# après : eq_debris
+titre: Fragments de netherite
+sous-titre:
+
+
+[eq_netherite]
+# tâche : obtenir minecraft:netherite_ingot x1
+# après : eq_fragments
+# note : recette vanilla : 4 fragments + 4 lingots d'or
+titre: Lingot de netherite
+sous-titre:
+
+
+[eq_gabarit]
+# tâche : obtenir minecraft:netherite_upgrade_smithing_template x1
+# après : eq_debris
+# note : se trouve dans les bastions du Nether ; se duplique (vanilla : 7 diamants + 1 netherrack + le gabarit)
+titre: Gabarit d'amélioration
+sous-titre:
+
+
+[eq_pioche_netherite]
+# tâche : obtenir minecraft:netherite_pickaxe x1
+# après : eq_netherite, eq_gabarit
+titre: Pioche en netherite
+sous-titre:
+
+
+[eq_epee_netherite]
+# tâche : obtenir minecraft:netherite_sword x1
+# après : eq_netherite, eq_gabarit
+titre: Épée en netherite
+sous-titre:
+
+
+[eq_armure_netherite]
+# tâche : obtenir minecraft:netherite_helmet x1
+# tâche : obtenir minecraft:netherite_chestplate x1
+# tâche : obtenir minecraft:netherite_leggings x1
+# tâche : obtenir minecraft:netherite_boots x1
+# après : eq_netherite, eq_gabarit
+titre: Armure en netherite
+sous-titre:
+
+
+[eq_fa_cristal]
+# tâche : obtenir fantasy_armor:moon_crystal x1
+# après : eq_armure_netherite
+# note : Fantasy Armor : 8 poches d'encre luisante autour d'un éclat d'améthyste. Un cristal par pièce d'armure
+titre: Cristal de lune
+sous-titre:
+
+
+[eq_fa_armure]
+# tâche : obtenir fantasy_armor:hero_chestplate x1
+# après : eq_fa_cristal
+# note : table de forgeron : pièce d'armure en netherite + cristal de lune + un objet qui choisit le modèle (à la place du gabarit). 30 modèles : lingot de fer = Hero, lingot d'or = Ornstein, os = Dark Lord, émeraude = Redeemer, plume = Lady Maria, cuir = Thief, papier = Wind Worshipper, larme de ghast = Malenia, etc. Les réglages des effets sont dans config/fantasy_armor-armor_effects.toml (non lus)
+titre: Armure de Fantasy Armor
+sous-titre:
+
+
+[eq_ss_netherite]
+# tâche : obtenir simplyswords:netherite_longsword x1
+# après : eq_ss_diamant, eq_epee_netherite
+# facultative
+# note : table de forgeron : arme en diamant + lingot de netherite + gabarit d'amélioration
+titre: Arme Simply Swords en netherite
+sous-titre:
+
+
+[eq_ss_tablette]
+# tâche : obtenir simplyswords:runic_tablet x1
+# après : eq_ss_netherite
+# facultative
+# note : aucune recette : butin seulement (config/simplyswords/loot.toml, tabletHardPity = 60). Tables de butin exactes non vérifiées (ajoutées par le code du mod)
+titre: Tablette runique
+sous-titre:
+
+
+[eq_ss_runique]
+# tâche : obtenir simplyswords:runic_longsword x1
+# après : eq_ss_tablette
+# facultative
+# note : table de forgeron : arme en netherite + 1 diamant + tablette runique. Refaire la recette sur une arme runique (diamant + tablette) retire un nouveau pouvoir. Armes uniques : 40, un seul exemplaire chacune sur le serveur, 10 % de chance à chaque victoire sur un boss suivi (kubejs/server_scripts/mugsmp/uniques.js), jamais en coffre ; commande /uniques
+titre: Arme runique
+sous-titre:
+
+
+[eq_ia_robe]
+# tâche : obtenir immersive_armors:robe_chestplate x1
+# après : eq_ia_guerrier, p_palier2
+# facultative
+# note : plastron : 7 laines + 1 poudre de blaze (pas de blaze avant le palier 2)
+titre: Robe
+sous-titre:
+
+
+[eq_ia_wither]
+# tâche : obtenir immersive_armors:wither_chestplate x1
+# après : eq_ia_os, p_palier2
+# facultative
+# note : plastron : plastron en os + 7 briques du Nether (l'objet, pas le bloc)
+titre: Armure du Wither
+sous-titre:
+
+
+[eq_ia_divine]
+# tâche : obtenir immersive_armors:divine_chestplate x1
+# après : eq_ia_robe
+# facultative
+# note : plastron : plastron de robe + 1 totem d'immortalité + 6 lingots d'or
+titre: Armure divine
+sous-titre:
+
+
+[eq_elytre_trouver]
+# tâche : obtenir minecraft:elytra x1
+# après : eq_netherite, p_palier3
+# note : vaisseaux des cités de l'End (vanilla). Tant que le palier 4 est fermé, le script des paliers la retire du torse et la rend dans l'inventaire, et aucune recette qui utilise une élytre n'existe
+titre: Trouver une élytre
+sous-titre:
+
+
+[eq_elytre]
+# tâche : case à cocher
+# après : eq_elytre_trouver, p_palier4
+# note : MUGSMP_ELYTRE_PALIER = 4 dans paliers.js : vaut pour tout objet de torse dont l'identifiant contient « elytra », élytres des mods comprises
+titre: Voler
+sous-titre:
+

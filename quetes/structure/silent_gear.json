@@ -1,0 +1,1081 @@
+{
+ "nom": "silent_gear",
+ "repere": "Silent Gear",
+ "icone": "silentgear:pickaxe_blueprint",
+ "groupe": "aventure",
+ "ordre": 30,
+ "quetes": [
+  {
+   "cle": "sg_depart",
+   "repere": "Le colis de plans",
+   "icone": "silentgear:blueprint_package",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "donné à la première connexion (spawn_with_starter_blueprints = true). Clic droit pour l'ouvrir : plans de manche, pioche, pelle, hache, houe et épée. Principe du mod : un outil s'assemble à partir de pièces, et chaque pièce prend les statistiques et les traits de son matériau"
+  },
+  {
+   "cle": "sg_enclume",
+   "repere": "Enclume de pierre",
+   "icone": "silentgear:stone_anvil",
+   "x": 2,
+   "y": 0,
+   "apres": [
+    "sg_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:stone_anvil",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "3 pierres taillées + 1 terre. On y pose un objet puis on le frappe avec un couteau ou un marteau (recettes « tool action »)"
+  },
+  {
+   "cle": "sg_pieces",
+   "repere": "Pièces d'outil grossières",
+   "icone": "silentgear:crude_tool_parts",
+   "x": 4,
+   "y": 0,
+   "apres": [
+    "sg_enclume"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crude_tool_parts",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "donne 4 : 1 pierre taillée, 1 terre, 1 bâton"
+  },
+  {
+   "cle": "sg_couteau",
+   "repere": "Couteau grossier",
+   "icone": "silentgear:crude_knife",
+   "x": 6,
+   "y": 0,
+   "apres": [
+    "sg_pieces"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crude_knife",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "1 pierre taillée + 1 pièce d'outil grossière"
+  },
+  {
+   "cle": "sg_marteau",
+   "repere": "Marteau grossier",
+   "icone": "silentgear:crude_hammer",
+   "x": 6,
+   "y": 2,
+   "apres": [
+    "sg_pieces"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crude_hammer",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "2 pierres taillées + 1 pièce grossière. Sur l'enclume de pierre : 1 pierre taillée donne 9 cailloux, un lingot donne sa poudre, une carapace de shulker donne de la carapace broyée"
+  },
+  {
+   "cle": "sg_planche",
+   "repere": "Planches à gabarit",
+   "icone": "silentgear:template_board",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "sg_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:template_board",
+     6
+    ]
+   ],
+   "xp": 15,
+   "note": "une bûche frappée au couteau sur l'enclume de pierre donne 6 planches ; le tailleur de pierre en donne 8 par bûche"
+  },
+  {
+   "cle": "sg_gabarit",
+   "repere": "Un gabarit",
+   "icone": "silentgear:pickaxe_template",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "sg_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:pickaxe_template",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "même recette qu'un plan, avec des planches à gabarit à la place du papier (pioche : 3 planches + 2 bâtons). Un gabarit ne sert qu'une fois, un plan sert indéfiniment"
+  },
+  {
+   "cle": "sg_papier",
+   "repere": "Papier à plans",
+   "icone": "silentgear:blueprint_paper",
+   "x": 8,
+   "y": -2,
+   "apres": [
+    "sg_couteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:blueprint_paper",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "donne 4 : 4 papiers + 1 colorant bleu. Les fleurs de lin donnent du colorant bleu"
+  },
+  {
+   "cle": "sg_plan",
+   "repere": "Un plan",
+   "icone": "silentgear:pickaxe_blueprint",
+   "x": 10,
+   "y": -2,
+   "apres": [
+    "sg_papier"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:pickaxe_blueprint",
+     1
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "pioche : 3 papiers à plans + 2 bâtons. Un plan par type d'objet. Le classeur de plans (1 livre, 1 laine, 1 lingot d'or, 3 planches à gabarit) les range et s'utilise comme un plan"
+  },
+  {
+   "cle": "sg_manche",
+   "repere": "Manches",
+   "icone": "silentgear:rod",
+   "x": 12,
+   "y": -2,
+   "apres": [
+    "sg_plan"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "plan de manche : 2 papiers à plans + 2 bâtons. Manches : le plan + 2 matériaux de manche, donne 4. Tiges vanilla utilisables : tiges de pierre (2 pierres taillées donnent 4) et de fer (2 lingots donnent 4)"
+  },
+  {
+   "cle": "sg_tete",
+   "repere": "Tête de pioche",
+   "icone": "silentgear:pickaxe_head",
+   "x": 12,
+   "y": 0,
+   "apres": [
+    "sg_plan"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:pickaxe_head",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "le plan de pioche + 3 matériaux principaux. Le plan n'est pas consommé. Hors table spéciale, les matériaux doivent tous être les mêmes"
+  },
+  {
+   "cle": "sg_pioche",
+   "repere": "Première pioche Silent Gear",
+   "icone": "silentgear:pickaxe",
+   "x": 14,
+   "y": 0,
+   "apres": [
+    "sg_tete",
+    "sg_manche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:pickaxe",
+     1
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "tête de pioche + manche. Un outil vanilla posé seul dans la grille se convertit en outil Silent Gear (recettes gear/convert : pierre, fer, or, diamant, netherite, armures en cuir comprises)"
+  },
+  {
+   "cle": "sg_materiaux",
+   "repere": "Lire un matériau",
+   "icone": "minecraft:book",
+   "x": 14,
+   "y": -2,
+   "apres": [
+    "sg_pioche"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 15,
+   "note": "l'infobulle d'un objet utilisable porte la mention « SGear Material » avec ses statistiques et ses traits par type de pièce. Le mod déclare 92 matériaux (bois, pierre, silex, fer, or, diamant, émeraude, obsidienne, netherite, cuir, laine, os...) et Silent's Gems y ajoute ses gemmes"
+  },
+  {
+   "cle": "sg_outils",
+   "repere": "Hache et pelle",
+   "icone": "silentgear:axe",
+   "x": 16,
+   "y": 0,
+   "apres": [
+    "sg_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:axe",
+     1
+    ],
+    [
+     "item",
+     "silentgear:shovel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plan de hache : 3 papiers + 2 bâtons. Outils de zone (plans à part) : marteau (mine en 3x3), excavatrice (creuse en 3x3), scie (abat un arbre entier), faucille, mattock, paxel (pioche, hache et pelle en un)"
+  },
+  {
+   "cle": "sg_epee",
+   "repere": "Épée",
+   "icone": "silentgear:sword",
+   "x": 16,
+   "y": -2,
+   "apres": [
+    "sg_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:sword",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plan d'épée : 2 papiers + 1 bâton. Autres armes : dague (rapide, faible), katana (plus lourd), machette (épée, hache et faucille), lance (plus longue portée), masse, trident, fronde"
+  },
+  {
+   "cle": "sg_arc",
+   "repere": "Arc",
+   "icone": "silentgear:bow",
+   "x": 18,
+   "y": -2,
+   "apres": [
+    "sg_epee"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:cord",
+     1
+    ],
+    [
+     "item",
+     "silentgear:bow",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "branches d'arc (plan : 3 papiers + 3 bâtons) + manche + corde. Corde : plan de corde (3 papiers + 3 ficelles) + 3 matériaux de corde. Flèches : pointes + manche + empennage"
+  },
+  {
+   "cle": "sg_armure",
+   "repere": "Plastron",
+   "icone": "silentgear:chestplate",
+   "x": 16,
+   "y": 2,
+   "apres": [
+    "sg_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:chestplate",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "plan de plastron : 8 papiers à plans ; casque 5, bottes 4. Les plaques demandent le plan + des matériaux principaux, puis se fabriquent seules en plastron"
+  },
+  {
+   "cle": "sg_doublure",
+   "repere": "Doublure",
+   "icone": "silentgear:lining",
+   "x": 18,
+   "y": 2,
+   "apres": [
+    "sg_armure"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:lining",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "plan de doublure : 3 papiers à plans, 2 laines, 2 ficelles. Doublure : le plan + 1 matériau. Se fabrique avec les plaques pour une armure doublée"
+  },
+  {
+   "cle": "sg_pointe",
+   "repere": "Pointe",
+   "icone": "silentgear:tip",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "sg_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:tip",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "plan de pointe : 2 papiers à plans, 1 papier, 1 pierre. Pointe : le plan + 1 matériau. Se fabrique ensuite avec un outil ou une arme existants pour changer leurs statistiques"
+  },
+  {
+   "cle": "sg_poignee",
+   "repere": "Poignée et lien",
+   "icone": "silentgear:grip",
+   "x": 12,
+   "y": 4,
+   "apres": [
+    "sg_pointe"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:grip",
+     1
+    ],
+    [
+     "item",
+     "silentgear:binding",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "plan de poignée : 2 papiers à plans + 1 laine. Plan de lien : 1 papier à plans + 2 ficelles. Chaque pièce : son plan + 1 matériau"
+  },
+  {
+   "cle": "sg_base_amelioration",
+   "repere": "Base d'amélioration",
+   "icone": "silentgear:upgrade_base",
+   "x": 14,
+   "y": 4,
+   "apres": [
+    "sg_pointe"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:upgrade_base",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "donne 4 : 2 papiers, 1 planche, 1 pierre. Base avancée : 3 pépites de diamant, 2 colorants bleus, 1 base, 3 pépites d'or. Améliorations : cuillère (base avancée + pelle en diamant, la pioche creuse aussi la terre), carton rouge, traceur de chemin. Elles se posent à la table de forgeron avec un bâton à la place du gabarit"
+  },
+  {
+   "cle": "sg_kit",
+   "repere": "Kit de réparation",
+   "icone": "silentgear:very_crude_repair_kit",
+   "x": 6,
+   "y": -2,
+   "apres": [
+    "sg_planche"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:very_crude_repair_kit",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 bâton, 5 planches à gabarit, 1 pierre. On le remplit en le fabriquant avec des matériaux, puis on le fabrique avec l'objet abîmé. Un objet Silent Gear usé jusqu'au bout devient « cassé » mais reste réparable"
+  },
+  {
+   "cle": "sg_kit_solide",
+   "repere": "Kit de réparation solide",
+   "icone": "silentgear:sturdy_repair_kit",
+   "x": 6,
+   "y": -4,
+   "apres": [
+    "sg_kit"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:sturdy_repair_kit",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 tige de fer, 5 lingots de fer, 1 diamant. Entre les deux : kit grossier (1 bâton, 5 planches à gabarit, 1 lingot de fer). Kit de modification (4 planches à gabarit, 1 lingot de fer, 1 bâton) : retire une pièce d'un objet"
+  },
+  {
+   "cle": "sg_lin",
+   "repere": "Lin",
+   "icone": "silentgear:flax_fiber",
+   "x": 0,
+   "y": 2,
+   "apres": [
+    "sg_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:flax_fiber",
+     2
+    ]
+   ],
+   "xp": 15,
+   "note": "le lin sauvage pousse dans le monde de base. Autres fibres : plante duveteuse sauvage (boules de duvet), tendon lâché par certains animaux (à sécher au four puis à défaire en 3 fibres), soie fine lâchée rarement par les araignées"
+  },
+  {
+   "cle": "sg_ficelle",
+   "repere": "Ficelle de lin",
+   "icone": "silentgear:flax_string",
+   "x": 0,
+   "y": 4,
+   "apres": [
+    "sg_lin"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:flax_string",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "2 fibres de lin"
+  },
+  {
+   "cle": "sg_melangeur",
+   "repere": "Mélangeur grossier",
+   "icone": "silentgear:crude_mixer",
+   "x": 2,
+   "y": 4,
+   "apres": [
+    "sg_ficelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crude_mixer",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "5 pierres, 1 ficelle de lin, 1 planche. Première machine à alliages"
+  },
+  {
+   "cle": "sg_alliage_brut",
+   "repere": "Alliage brut",
+   "icone": "silentgear:crude_alloy",
+   "x": 4,
+   "y": 4,
+   "apres": [
+    "sg_melangeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crude_alloy",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "produit du mélangeur grossier ; quels matériaux il accepte et en quelles proportions : non vérifié (dans le code du mod)"
+  },
+  {
+   "cle": "sg_bort",
+   "repere": "Bort",
+   "icone": "silentgear:bort",
+   "x": 2,
+   "y": 2,
+   "apres": [
+    "sg_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:bort",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai du monde de base (versions pierre et ardoise des abîmes)"
+  },
+  {
+   "cle": "sg_bijoutier",
+   "repere": "Outils de bijoutier",
+   "icone": "silentgear:jeweler_tools",
+   "x": 4,
+   "y": 2,
+   "apres": [
+    "sg_bort",
+    "sg_papier"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:jeweler_tools",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 planches, 1 diamant, 1 papier à plans, 2 bâtons, 1 lingot de fer"
+  },
+  {
+   "cle": "sg_anneau",
+   "repere": "Anneau",
+   "icone": "silentgear:ring",
+   "x": 4,
+   "y": 6,
+   "apres": [
+    "sg_bijoutier"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:ring",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "plan d'anneau : 4 papiers à plans + 2 lingots d'or. L'anneau se fabrique en métal et peut recevoir une sertissure (bort + matériau). Existe aussi : bracelet et collier. Ils se portent dans les emplacements Curios"
+  },
+  {
+   "cle": "sg_g_gemme",
+   "repere": "Une gemme de Silent's Gems",
+   "icone": "silentgems:ruby",
+   "x": 0,
+   "y": -2,
+   "apres": [
+    "sg_depart"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "21 gemmes : rubis, cornaline, topaze, citrine, héliodore, moldavite, péridot, turquoise, kyanite, saphir, iolite, alexandrite, ammolite, quartz rose, diamant noir, diamant blanc, grenat, aigue-marine, tanzanite, opale, perle. Chacune a un minerai dans le monde de base, le Nether et l'End. Chaque gemme est un matériau Silent Gear (rubis : durabilité 1024, vitesse 6) et donne des blocs décoratifs par 12 (briques, tuiles, verre), une lampe et une « glowrose »"
+  },
+  {
+   "cle": "sg_g_engrais",
+   "repere": "Poudre d'os scintillante",
+   "icone": "silentgems:sparkling_bone_meal",
+   "x": -2,
+   "y": -2,
+   "apres": [
+    "sg_g_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgems:sparkling_bone_meal",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "donne 8 : 1 gemme + 3 poudres d'os. Fait pousser des glowroses sur l'herbe"
+  },
+  {
+   "cle": "sg_g_chaos",
+   "repere": "Essence de chaos",
+   "icone": "silentgems:chaos_essence",
+   "x": 0,
+   "y": -4,
+   "apres": [
+    "sg_g_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgems:chaos_essence",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai de chaos, monde de base seulement"
+  },
+  {
+   "cle": "sg_g_argent",
+   "repere": "Argent",
+   "icone": "silentgems:silver_ingot",
+   "x": -2,
+   "y": -4,
+   "apres": [
+    "sg_g_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgems:silver_ingot",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "minerai d'argent du monde de base, à fondre. L'argent fait partie des matériaux unifiés du pack (config/almostunified) : objet final à confirmer en jeu"
+  },
+  {
+   "cle": "sg_g_manche",
+   "repere": "Manche renforcé",
+   "icone": "silentgems:reinforced_gold_rod",
+   "x": 0,
+   "y": -6,
+   "apres": [
+    "sg_g_chaos"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgems:reinforced_gold_rod",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "donne 2 : 1 lingot d'or, 1 lingot de fer, 1 essence de chaos. Version argent : lingot d'argent à la place de l'or. Ce sont des matériaux de manche"
+  },
+  {
+   "cle": "sg_fer_cramoisi",
+   "repere": "Fer cramoisi",
+   "icone": "silentgear:crimson_iron_ingot",
+   "x": 23,
+   "y": 0,
+   "apres": [
+    "sg_outils",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crimson_iron_ingot",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "minerai du Nether (versions netherrack et pierre noire), à fondre"
+  },
+  {
+   "cle": "sg_or_blaze",
+   "repere": "Or de blaze",
+   "icone": "silentgear:blaze_gold_ingot",
+   "x": 23,
+   "y": -2,
+   "apres": [
+    "sg_outils",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:blaze_gold_ingot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 lingot d'or + 4 poudres de blaze ; 2 poudres seulement à la forge à alliages"
+  },
+  {
+   "cle": "sg_acier_cramoisi",
+   "repere": "Acier cramoisi",
+   "icone": "silentgear:crimson_steel_ingot",
+   "x": 25,
+   "y": 0,
+   "apres": [
+    "sg_fer_cramoisi"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:crimson_steel_ingot",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "2 bâtons de blaze, 4 lingots de fer cramoisi, 1 crème de magma"
+  },
+  {
+   "cle": "sg_forge",
+   "repere": "Forge à alliages",
+   "icone": "silentgear:alloy_forge",
+   "x": 27,
+   "y": 0,
+   "apres": [
+    "sg_acier_cramoisi"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:alloy_forge",
+     1
+    ]
+   ],
+   "xp": 120,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "4 lingots d'acier cramoisi, 3 pierres noires, 1 bloc de fer. Alliages de métaux. Recettes fixes lues : acier à haute teneur en carbone (1 lingot de fer + 3 charbons), or de blaze, acier cramoisi (1 bloc de fer cramoisi, 2 bâtons de blaze, 1 crème de magma), électrum azur, acier tyrien"
+  },
+  {
+   "cle": "sg_alliage",
+   "repere": "Lingot d'alliage",
+   "icone": "silentgear:alloy_ingot",
+   "x": 29,
+   "y": 0,
+   "apres": [
+    "sg_forge"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:alloy_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lingot produit par la forge à partir d'un mélange de métaux choisi par le joueur ; règles du mélange non vérifiées (dans le code du mod)"
+  },
+  {
+   "cle": "sg_recycleur",
+   "repere": "Recycleur",
+   "icone": "silentgear:salvager",
+   "x": 25,
+   "y": 2,
+   "apres": [
+    "sg_fer_cramoisi"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:salvager",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "1 piston, 4 lingots de fer cramoisi, 1 bloc de fer, 1 obsidienne. Démonte un objet en ses composants"
+  },
+  {
+   "cle": "sg_revetement",
+   "repere": "Revêtement",
+   "icone": "silentgear:coating",
+   "x": 27,
+   "y": 2,
+   "apres": [
+    "sg_forge"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:coating_smithing_template",
+     1
+    ],
+    [
+     "item",
+     "silentgear:coating",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "plan de revêtement : 4 papiers à plans, 1 diamant, 1 émeraude. Revêtement : le plan + 1 fiole vide + 1 matériau. Gabarit de revêtement : 1 gabarit d'amélioration en netherite + 1 papier à plans + 1 bort ; se duplique avec 7 diamants et 1 netherrack. Pose à la table de forgeron : objet + revêtement + gabarit"
+  },
+  {
+   "cle": "sg_classeur_grades",
+   "repere": "Classeur de matériaux",
+   "icone": "silentgear:material_grader",
+   "x": 25,
+   "y": -2,
+   "apres": [
+    "sg_or_blaze"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:material_grader",
+     1
+    ],
+    [
+     "item",
+     "silentgear:glowing_dust",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "2 quartz, 3 lingots de fer, 1 base d'amélioration avancée, 3 lingots d'or de blaze. Donne un grade à un matériau (E, D, C, B, A, S, SS, SSS, MAX) en consommant un catalyseur. Niveau 1 : poudre luisante (1 bâton, 2 poudres de pierre lumineuse, 1 quartz, donne 4). Niveau 2 : poudre ardente (poudre d'or de blaze + 2 poudres de pierre lumineuse). Niveau 3 : poudre scintillante (fruit de chorus éclaté : palier 3)"
+  },
+  {
+   "cle": "sg_chargeur",
+   "repere": "Chargeur stellaire",
+   "icone": "silentgear:starlight_charger",
+   "x": 25,
+   "y": -4,
+   "apres": [
+    "sg_or_blaze"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:starlight_charger",
+     1
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "2 blocs de quartz, 2 verres, 4 pierres noires polies, 1 bloc d'or de blaze (9 lingots). Se charge quand il est exposé à la lumière des étoiles ; son interface affiche une charge et un « niveau de structure » (ce qui fait monter ce niveau : non vérifié)"
+  },
+  {
+   "cle": "sg_charge",
+   "repere": "Matériau chargé",
+   "icone": "silentgear:blaze_gold_dust",
+   "x": 27,
+   "y": -4,
+   "apres": [
+    "sg_chargeur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "le chargeur pose l'enchantement « Star Charged » sur un matériau, ce qui augmente nettement ses statistiques. Catalyseurs : niveau 1 poudre d'or de blaze (lingot frappé au marteau sur l'enclume de pierre), niveau 2 poudre d'argent azur (End), niveau 3 poudre de métal stellaire"
+  },
+  {
+   "cle": "sg_argent_azur",
+   "repere": "Argent azur",
+   "icone": "silentgear:azure_silver_ingot",
+   "x": 34,
+   "y": 0,
+   "apres": [
+    "sg_forge",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:azure_silver_ingot",
+     4
+    ]
+   ],
+   "xp": 100,
+   "note": "minerai de l'End, à fondre"
+  },
+  {
+   "cle": "sg_electrum_azur",
+   "repere": "Électrum azur",
+   "icone": "silentgear:azure_electrum_ingot",
+   "x": 36,
+   "y": 0,
+   "apres": [
+    "sg_argent_azur"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:azure_electrum_ingot",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "2 lingots d'or, 4 lingots d'argent azur, 1 perle de l'Ender"
+  },
+  {
+   "cle": "sg_acier_tyrien",
+   "repere": "Acier tyrien",
+   "icone": "silentgear:tyrian_steel_ingot",
+   "x": 38,
+   "y": 0,
+   "apres": [
+    "sg_electrum_azur"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:tyrian_steel_ingot",
+     1
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "forge à alliages seulement : 1 lingot d'acier cramoisi, 1 lingot d'électrum azur, 1 carapace de shulker broyée, 1 fragment de netherite"
+  },
+  {
+   "cle": "sg_super_melangeur",
+   "repere": "Super mélangeur",
+   "icone": "silentgear:super_mixer",
+   "x": 40,
+   "y": 0,
+   "apres": [
+    "sg_acier_tyrien"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:super_mixer",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "5 blocs d'acier tyrien, 1 gemme sur mesure (diamant + émeraude au recristalliseur), 1 balise. Fait des alliages de n'importe quels matériaux. Recristalliseur (alliages de gemmes) : 4 lingots d'électrum azur, 1 émeraude, 1 diamant, 2 blocs de purpur, 1 bloc d'or"
+  },
+  {
+   "cle": "sg_metal_stellaire",
+   "repere": "Poudre de métal stellaire",
+   "icone": "silentgear:starmetal_dust",
+   "x": 36,
+   "y": -2,
+   "apres": [
+    "sg_electrum_azur",
+    "sg_chargeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:starmetal_dust",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "donne 3 : 1 poudre d'électrum azur, 2 poudres d'argent azur, 1 poudre d'or de blaze, 1 fragment d'étoile du Nether (1 étoile donne 9 fragments). Catalyseur de niveau 3 du chargeur stellaire"
+  },
+  {
+   "cle": "sg_presse",
+   "repere": "Presse à métaux",
+   "icone": "silentgear:metal_press",
+   "x": 38,
+   "y": 2,
+   "apres": [
+    "sg_acier_tyrien"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:metal_press",
+     1
+    ],
+    [
+     "item",
+     "silentgear:sheet_metal",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "4 obsidiennes, 2 lingots d'acier tyrien, 2 tiges de fer. Un matériau métallique donne 2 tôles. Les tôles et les tissus sont les matériaux des ailes d'élytre"
+  },
+  {
+   "cle": "sg_elytre_plan",
+   "repere": "Plan d'élytre",
+   "icone": "silentgear:elytra_blueprint",
+   "x": 45,
+   "y": 0,
+   "apres": [
+    "sg_acier_tyrien",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:elytra_blueprint",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "recette retirée avant le palier 4 (plan et gabarit). 2 lingots d'or, 1 élytre, 4 membranes de phantom, 1 papier à plans"
+  },
+  {
+   "cle": "sg_elytre",
+   "repere": "Élytre Silent Gear",
+   "icone": "silentgear:elytra",
+   "x": 47,
+   "y": 0,
+   "apres": [
+    "sg_elytre_plan"
+   ],
+   "taches": [
+    [
+     "item",
+     "silentgear:elytra",
+     1
+    ]
+   ],
+   "xp": 300,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "ailes (le plan + matériaux de type tissu ou tôle) + un lien. Avant le palier 4, le script la retire du torse comme toute élytre. Le mod la déclare aussi dans l'emplacement Curios « dos »"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 20.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 31.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 42.5,
+   "y": 0
+  }
+ ]
+}

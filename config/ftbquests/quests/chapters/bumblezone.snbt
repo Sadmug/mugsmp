@@ -1,0 +1,1116 @@
+{
+	id: "073109DD16FBBB40"
+	filename: "bumblezone"
+	group: "3573318901C42FF5"
+	order_index: 9
+	icon: {
+		id: "the_bumblezone:honeycomb_brood_block"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4751DA6B5893420F"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:pollen_puff"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"031EC31AA3F65658"
+			]
+			tasks: [
+				{
+					id: "47E82B62F0AE923E"
+					type: "item"
+					item: {
+						id: "the_bumblezone:pollen_puff"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0AEAD4BCED14E15E"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "37B33C6BA6A87411"
+			x: 2.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:honey_bucket"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			tasks: [
+				{
+					id: "35EDBC3A3F4679AC"
+					type: "item"
+					item: {
+						id: "the_bumblezone:honey_bucket"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ADF6D23B507466D"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "69F2E890E85AE363"
+			x: 4.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:sugar_water_bucket"
+				count: 1
+			}
+			dependencies: [
+				"37B33C6BA6A87411"
+			]
+			tasks: [
+				{
+					id: "2802AFD8FDDAADD4"
+					type: "item"
+					item: {
+						id: "the_bumblezone:sugar_water_bucket"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "782BAC78E34440E8"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "42F7F07B6F3D3678"
+			x: 6.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:bee_bread"
+				count: 1
+			}
+			dependencies: [
+				"69F2E890E85AE363"
+			]
+			tasks: [
+				{
+					id: "05C162EAB240231C"
+					type: "item"
+					item: {
+						id: "the_bumblezone:bee_bread"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5E36F99E29FBEF6C"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "542D5C51B210EBA6"
+			x: 8.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:bee_soup"
+				count: 1
+			}
+			dependencies: [
+				"42F7F07B6F3D3678"
+				"50C567542C830D76"
+			]
+			dep_line_visibility: {
+				50C567542C830D76: false
+			}
+			tasks: [
+				{
+					id: "1FC4D7A18A3C4BB4"
+					type: "item"
+					item: {
+						id: "the_bumblezone:bee_soup"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B27E462F369C72A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "1C42DACA29947400"
+			x: 2.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:beehemoth_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"37B33C6BA6A87411"
+			]
+			tasks: [
+				{
+					id: "5B857BA6EFE5038D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "18F6CDB7DB43317C"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "50C567542C830D76"
+			x: -2.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:bee_stinger"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			tasks: [
+				{
+					id: "17B25D60CA12CFBD"
+					type: "item"
+					item: {
+						id: "the_bumblezone:bee_stinger"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2F2A5466543D5553"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "10443B2A2B7A5A26"
+			x: -4.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+				count: 1
+			}
+			dependencies: [
+				"50C567542C830D76"
+			]
+			tasks: [
+				{
+					id: "42EB75F4304DF713"
+					type: "item"
+					item: {
+						id: "the_bumblezone:stinger_spear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14B33E348F570AC6"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "73AA97E3619E588F"
+			x: -2.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:sugar_infused_stone"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			tasks: [
+				{
+					id: "4B5AE81A512FEA33"
+					type: "item"
+					item: {
+						id: "the_bumblezone:sugar_infused_stone"
+						count: 1
+					}
+					count: 4L
+				}
+				{
+					id: "41D03ECD109397DF"
+					type: "item"
+					item: {
+						id: "the_bumblezone:sugar_infused_cobblestone"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "73EF3287AA7761CD"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "1F670D85D21B6AF3"
+			x: -4.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:bee_cannon"
+				count: 1
+			}
+			dependencies: [
+				"73AA97E3619E588F"
+			]
+			tasks: [
+				{
+					id: "78DD8741EF831888"
+					type: "item"
+					item: {
+						id: "the_bumblezone:bee_cannon"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "40F70890D8C5A9F2"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "4AEA4C30DCE1DAF0"
+			x: -6.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:crystal_cannon"
+				count: 1
+			}
+			dependencies: [
+				"1F670D85D21B6AF3"
+				"1BE744BE412AF8C0"
+			]
+			dep_line_visibility: {
+				1BE744BE412AF8C0: false
+			}
+			tasks: [
+				{
+					id: "0DC705A39C9DDCA4"
+					type: "item"
+					item: {
+						id: "the_bumblezone:crystal_cannon"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "135C60B21A58C590"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "6296661CA20FDFD1"
+			x: 2.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:honey_crystal_shards"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			tasks: [
+				{
+					id: "5BED173F8E4AF874"
+					type: "item"
+					item: {
+						id: "the_bumblezone:honey_crystal_shards"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4687DC6ABED67EB1"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "1BE744BE412AF8C0"
+			x: 4.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:glistering_honey_crystal"
+				count: 1
+			}
+			dependencies: [
+				"6296661CA20FDFD1"
+			]
+			tasks: [
+				{
+					id: "177C69F36C5788AE"
+					type: "item"
+					item: {
+						id: "the_bumblezone:glistering_honey_crystal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DBA8DD4D4906E0B"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "51B9FDBAEC83F78B"
+			x: 6.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:honey_crystal_shield"
+				count: 1
+			}
+			dependencies: [
+				"6296661CA20FDFD1"
+			]
+			tasks: [
+				{
+					id: "449FDA2F7ADFE4BC"
+					type: "item"
+					item: {
+						id: "the_bumblezone:honey_crystal_shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "315862918E36CAA2"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "6B9EDF612D707BD6"
+			x: 4.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:sticky_honey_residue"
+				count: 1
+			}
+			dependencies: [
+				"1BE744BE412AF8C0"
+			]
+			tasks: [
+				{
+					id: "612161EFF352062B"
+					type: "item"
+					item: {
+						id: "the_bumblezone:sticky_honey_residue"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "128CD3947D3E4138"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0501C4709A680C0D"
+			x: 6.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:honey_web"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6B9EDF612D707BD6"
+			]
+			tasks: [
+				{
+					id: "2C65314F97B575B7"
+					type: "item"
+					item: {
+						id: "the_bumblezone:honey_web"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "673F11A2FB787F1E"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "3491622735C32D43"
+			x: -2.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:carvable_wax"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			tasks: [
+				{
+					id: "33EF0E6B824621DC"
+					type: "item"
+					item: {
+						id: "the_bumblezone:carvable_wax"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "2543EFAB609A7FE2"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "462CD26C75737B06"
+			x: -4.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:beehive_beeswax"
+				count: 1
+			}
+			dependencies: [
+				"3491622735C32D43"
+			]
+			tasks: [
+				{
+					id: "6DDAD003CFBB4F03"
+					type: "item"
+					item: {
+						id: "the_bumblezone:beehive_beeswax"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4E61FBA1ABF73C71"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "412B2E13B9C7DEEC"
+			x: -2.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:super_candle"
+				count: 1
+			}
+			dependencies: [
+				"3491622735C32D43"
+			]
+			tasks: [
+				{
+					id: "073F6DF6C8A544BC"
+					type: "item"
+					item: {
+						id: "the_bumblezone:super_candle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4BC156E9BFFEB9DF"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "30DC6330F26CEDD8"
+			x: 3.0d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:honey_compass"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			tasks: [
+				{
+					id: "097992FFF1141157"
+					type: "item"
+					item: {
+						id: "the_bumblezone:honey_compass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7F672CED0ECEBCDF"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2C2511208F1087C4"
+			x: 5.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:honeycomb_block"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			tasks: [
+				{
+					id: "786731802A3D31A0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4D4546956BCF00A3"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6878D89A89697724"
+			x: 5.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:crystalline_flower"
+				count: 1
+			}
+			dependencies: [
+				"2C2511208F1087C4"
+			]
+			tasks: [
+				{
+					id: "4E9011B0581DBC3E"
+					type: "item"
+					item: {
+						id: "the_bumblezone:crystalline_flower"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "095F40E3A017E6F0"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "2D773F885D025BC3"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:bee_queen_spawn_egg"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"2C2511208F1087C4"
+			]
+			tasks: [
+				{
+					id: "6F54AF00DD14B4AC"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5C96E9B0ABC1AF08"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "229CA3E217CF41F8"
+			x: 9.0d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:royal_jelly_bottle"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			tasks: [
+				{
+					id: "2A2A9E8F48FB46C1"
+					type: "item"
+					item: {
+						id: "the_bumblezone:royal_jelly_bottle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CA62B575126DC45"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "6EA552CD286A79BC"
+			x: 11.0d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:royal_jelly_block"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"229CA3E217CF41F8"
+			]
+			tasks: [
+				{
+					id: "59636D1CC0265700"
+					type: "item"
+					item: {
+						id: "the_bumblezone:royal_jelly_block"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35C9EC41806B0A33"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "265AF978BC77B3A8"
+			x: 7.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:stingless_bee_helmet_1"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			tasks: [
+				{
+					id: "1230ACD2A98EC85B"
+					type: "item"
+					item: {
+						id: "the_bumblezone:stingless_bee_helmet_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41F1F44670AE8E4E"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "462D3DD1D1346296"
+			x: 9.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:bumble_bee_chestplate_1"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "6BB7A2D5419DD609"
+					type: "item"
+					item: {
+						id: "the_bumblezone:bumble_bee_chestplate_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "70418030A20091CC"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "3709D2C46007C751"
+			x: 11.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:honey_bee_leggings_1"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			tasks: [
+				{
+					id: "39837D4A1067A3CA"
+					type: "item"
+					item: {
+						id: "the_bumblezone:honey_bee_leggings_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "61D0FFEAF4F15496"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "66CD4F82C8583298"
+			x: 13.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:carpenter_bee_boots_1"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			tasks: [
+				{
+					id: "7B7CD01F92174100"
+					type: "item"
+					item: {
+						id: "the_bumblezone:carpenter_bee_boots_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "114B0F5B73AA1112"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "30EF511D5D6A84D4"
+			x: 15.5d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:essence_of_the_bees"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"229CA3E217CF41F8"
+				"56DD9DBDFA9C2608"
+			]
+			dep_line_visibility: {
+				229CA3E217CF41F8: false
+			}
+			tasks: [
+				{
+					id: "777E27A7E774D4F9"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_of_the_bees"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6589A5B48539C795"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+		{
+			id: "01FE2A92C51655D2"
+			x: 18.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:essence_raging"
+				count: 1
+			}
+			shape: "hexagon"
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "4DF12ABABF930D5E"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_raging"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2D5DFF2B29F841E4"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "48FDC9027E983D9C"
+			x: 20.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:essence_knowing"
+				count: 1
+			}
+			shape: "hexagon"
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "1C3E5E61C2278017"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_knowing"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B57DAAEBFF3AD81"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "14D0D0D5B2F763C2"
+			x: 22.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:essence_calming"
+				count: 1
+			}
+			shape: "hexagon"
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "397701CF4EBBA25C"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_calming"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0F3907160644C43A"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "4746A4174F61DD01"
+			x: 18.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:essence_life"
+				count: 1
+			}
+			shape: "hexagon"
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "2CD115ABBD190B86"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_life"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EEBEBC3E3DCD0A9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "186F376B3AEC16FB"
+			x: 20.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:essence_radiance"
+				count: 1
+			}
+			shape: "hexagon"
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "6317A8C8E9FB2E50"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_radiance"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5CDC367590716FC9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "14DE8C270534F535"
+			x: 22.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:essence_continuity"
+				count: 1
+			}
+			shape: "hexagon"
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "27D6101F98CFB45A"
+					type: "item"
+					item: {
+						id: "the_bumblezone:essence_continuity"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19DEC1439370C3C9"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "0AC250C8D350C63D"
+			linked_quest: "031EC31AA3F65658"
+			shape: "diamond"
+			size: 1.5d
+			x: -2.5d
+			y: 0.0d
+		}
+		{
+			id: "7D49468D3B061250"
+			linked_quest: "56DD9DBDFA9C2608"
+			shape: "diamond"
+			size: 1.5d
+			x: 13.0d
+			y: 0.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "4751DA6B5893420F"
+}

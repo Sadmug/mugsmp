@@ -1,0 +1,212 @@
+# Textes du chapitre « ordinateurs » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:ordinateurs]
+titre: Ordinateurs
+sous-titre:
+
+
+[or_ordinateur]
+# tâche : obtenir computercraft:computer_normal x1
+# facultative
+# note : Établi : 7 pierres (pierre lisse, pas de la pierre taillée), 1 poudre de redstone au centre, 1 vitre en bas au milieu. Aucun prérequis d'un autre mod. Tout le chapitre est facultatif.
+titre: L'ordinateur
+sous-titre:
+
+
+[or_premier]
+# tâche : case à cocher
+# après : or_ordinateur
+# facultative
+# note : Clic droit sur l'ordinateur posé pour ouvrir son écran et taper des commandes ; les programmes s'écrivent en Lua.
+titre: Premier programme
+sous-titre:
+
+
+[or_ecran]
+# tâche : obtenir computercraft:monitor_normal x4
+# après : or_premier
+# facultative
+# note : Établi : 8 pierres autour d'une vitre, donne 1. Plusieurs écrans accolés forment un grand écran. Aucune dépendance de recette avec les autres périphériques : la chaîne ne sert qu'à les présenter dans l'ordre.
+titre: Écran
+sous-titre:
+
+
+[or_haut_parleur]
+# tâche : obtenir computercraft:speaker x1
+# après : or_ecran
+# facultative
+# note : Établi : 7 pierres, 1 bloc musical au centre, 1 poudre de redstone en bas au milieu.
+titre: Haut-parleur
+sous-titre:
+
+
+[or_imprimante]
+# tâche : obtenir computercraft:printer x1
+# après : or_haut_parleur
+# facultative
+# note : Établi : 7 pierres, 1 poudre de redstone au centre, 1 colorant en bas au milieu. Elle demande du papier et de l'encre (colorant).
+titre: Imprimante
+sous-titre:
+
+
+[or_page]
+# tâche : obtenir computercraft:printed_page x1
+# après : or_imprimante
+# facultative
+# note : Sort de l'imprimante quand un programme imprime. À l'établi, plusieurs pages + 1 ficelle font une liasse ; avec 1 cuir en plus, un livre imprimé.
+titre: Page imprimée
+sous-titre:
+
+
+[or_lecteur]
+# tâche : obtenir computercraft:disk_drive x1
+# après : or_ordinateur
+# facultative
+# note : Établi : 7 pierres, 2 poudres de redstone (centre et bas au milieu). Se pose contre l'ordinateur.
+titre: Lecteur de disquettes
+sous-titre:
+
+
+[or_disquette]
+# tâche : obtenir computercraft:disk x1
+# après : or_lecteur
+# facultative
+# note : Recette spéciale de l'établi (type computercraft:disk, ingrédients définis dans le code du mod et non dans un fichier). Sert à transporter des programmes d'un ordinateur à l'autre.
+titre: Disquette
+sous-titre:
+
+
+[or_cable]
+# tâche : obtenir computercraft:cable x6
+# après : or_ordinateur
+# facultative
+# note : Établi : 1 poudre de redstone au centre, 4 pierres en croix. Donne 6.
+titre: Câble réseau
+sous-titre:
+
+
+[or_modem]
+# tâche : obtenir computercraft:wired_modem x2
+# après : or_cable
+# facultative
+# note : Établi : 8 pierres autour d'une poudre de redstone. Seul dans l'établi, il se change en modem bloc complet (wired_modem_full) et inversement. Relie par câble ordinateurs et périphériques éloignés. Sert aussi à fabriquer l'adaptateur numérique (chapitre Électricité).
+titre: Modem filaire
+sous-titre:
+
+
+[or_relais]
+# tâche : obtenir computercraft:redstone_relay x1
+# après : or_modem
+# facultative
+# note : Établi : 1 modem filaire au centre, 4 poudres de redstone sur les côtés, 4 pierres dans les coins. Permet à un ordinateur de lire et d'émettre des signaux de redstone à distance.
+titre: Relais à redstone
+sous-titre:
+
+
+[or_sans_fil]
+# tâche : obtenir computercraft:wireless_modem_normal x1
+# après : or_modem
+# facultative
+# note : Établi : 8 pierres autour d'une perle de l'Ender. Aucune dépendance de recette avec le modem filaire.
+titre: Modem sans fil
+sous-titre:
+
+
+[or_sans_fil_avance]
+# tâche : obtenir computercraft:wireless_modem_advanced x1
+# après : or_sans_fil, p_palier2
+# facultative
+# note : Établi : 8 lingots d'or autour d'un œil de l'Ender. L'œil demande de la poudre de blaze, donc le palier 2.
+titre: Modem de l'Ender
+sous-titre:
+
+
+[or_tortue]
+# tâche : obtenir computercraft:turtle_normal x1
+# après : or_ordinateur
+# facultative
+# note : Établi : 7 lingots de fer, 1 ordinateur au centre, 1 coffre en bois en bas au milieu. Un ordinateur qui se déplace, pose et casse des blocs, avec son propre inventaire ; il lui faut du combustible.
+titre: Tortue
+sous-titre:
+
+
+[or_miniere]
+# tâche : obtenir minecraft:diamond_pickaxe x1
+# tâche : case à cocher
+# après : or_tortue
+# facultative
+# note : À l'établi : une tortue + une pioche en diamant (l'outil s'installe sur un côté de la tortue). La pioche est consommée : la case à cocher confirme l'assemblage.
+titre: Tortue minière
+sous-titre:
+
+
+[or_outils]
+# tâche : case à cocher
+# après : or_tortue
+# facultative
+# note : Une tortue accepte deux améliorations, une par côté : hache, pelle, houe ou épée en diamant, établi, haut-parleur, modem sans fil ou de l'Ender.
+titre: Autres outils de tortue
+sous-titre:
+
+
+[or_tortue_avancee]
+# tâche : obtenir computercraft:turtle_advanced x1
+# après : or_tortue
+# facultative
+# note : Deux voies : 7 lingots d'or + 1 ordinateur avancé + 1 coffre en bois, ou une tortue normale entourée de 7 lingots d'or avec 1 bloc d'or en bas (elle garde ses réglages).
+titre: Tortue avancée
+sous-titre:
+
+
+[or_poche]
+# tâche : obtenir computercraft:pocket_computer_normal x1
+# après : or_ordinateur
+# facultative
+# note : Établi : 7 pierres, 1 pomme dorée au centre, 1 vitre en bas au milieu. Un ordinateur qui s'utilise en main.
+titre: Ordinateur de poche
+sous-titre:
+
+
+[or_poche_avancee]
+# tâche : obtenir computercraft:pocket_computer_advanced x1
+# après : or_poche
+# facultative
+# note : Deux voies : 7 lingots d'or + 1 pomme dorée + 1 vitre, ou un ordinateur de poche normal entouré de 7 lingots d'or.
+titre: Ordinateur de poche avancé
+sous-titre:
+
+
+[or_poche_modem]
+# tâche : case à cocher
+# après : or_poche
+# facultative
+# note : À l'établi, un ordinateur de poche reçoit une amélioration : modem sans fil, modem de l'Ender ou haut-parleur.
+titre: Poche connectée
+sous-titre:
+
+
+[or_avance]
+# tâche : obtenir computercraft:computer_advanced x1
+# après : or_ordinateur
+# facultative
+# note : Deux voies : 7 lingots d'or + 1 poudre de redstone + 1 vitre, ou un ordinateur normal entouré de 7 lingots d'or (il garde son contenu). L'ordinateur de commande (computer_command) demande un bloc de commande : impossible en survie.
+titre: Ordinateur avancé
+sous-titre:
+
+
+[or_ecran_avance]
+# tâche : obtenir computercraft:monitor_advanced x4
+# après : or_avance
+# facultative
+# note : Établi : 8 lingots d'or autour d'une vitre. Donne 4. Aucune dépendance de recette avec l'ordinateur avancé.
+titre: Écran avancé
+sous-titre:
+

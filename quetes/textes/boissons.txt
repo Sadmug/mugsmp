@@ -1,0 +1,625 @@
+# Textes du chapitre « boissons » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:boissons]
+titre: Vins et brasserie
+sous-titre:
+
+
+[bo_debut]
+# tâche : case à cocher
+titre: Vins et brasserie
+sous-titre:
+
+
+[bo_tonneau]
+# tâche : obtenir brewinandchewin:keg x1
+# après : bo_debut
+# note : 4 lingots de fer + 4 planches + 1 rayon de miel. Un liquide de base + jusqu'à 4 ingrédients, puis on sert avec le bon récipient
+titre: Tonneau de brassage
+sous-titre:
+
+
+[bo_chope]
+# tâche : obtenir brewinandchewin:tankard x4
+# après : bo_tonneau
+# note : 5 planches + 2 pépites de fer. Récipient des bières et alcools
+titre: Chope
+sous-titre:
+
+
+[bo_biere]
+# tâche : obtenir brewinandchewin:beer x1
+# après : bo_chope
+# note : eau + blé + graines de blé + champignon brun
+titre: Bière
+sous-titre:
+
+
+[bo_hydromel]
+# tâche : obtenir brewinandchewin:mead x1
+# après : bo_biere
+# note : miel + blé + graines de blé + baies sucrées
+titre: Hydromel
+sous-titre:
+
+
+[bo_vodka]
+# tâche : obtenir brewinandchewin:vodka x1
+# après : bo_hydromel
+# note : eau + pomme de terre + blé + graines de blé
+titre: Vodka
+sous-titre:
+
+
+[bo_sake]
+# tâche : obtenir brewinandchewin:rice_wine x1
+# tâche : obtenir brewinandchewin:egg_grog x1
+# après : bo_chope
+# note : eau + riz + champignon brun ; lait + œuf + chou + sucre
+titre: Vin de riz et lait de poule
+sous-titre:
+
+
+[bo_froid]
+# tâche : obtenir brewinandchewin:ice_crate x1
+# après : bo_tonneau
+# note : 4 planches + 1 ficelle + 3 dalles en bois + 1 glace compactée. Certaines recettes exigent un tonneau au froid ou au chaud
+titre: Caisse de glace
+sous-titre:
+
+
+[bo_fortes]
+# tâche : obtenir brewinandchewin:strongroot_ale x1
+# tâche : obtenir brewinandchewin:bloody_mary x1
+# tâche : obtenir brewinandchewin:saccharine_rum x1
+# après : bo_vodka
+# note : une boisson sert de base à la suivante : bière, vodka, hydromel. La bière brune demande aussi de la viande séchée
+titre: Deuxième fermentation
+sous-titre:
+
+
+[bo_rares]
+# tâche : obtenir brewinandchewin:salty_folly x1
+# tâche : obtenir brewinandchewin:pale_jane x1
+# tâche : obtenir brewinandchewin:dread_nog x1
+# après : bo_fortes, bo_froid
+# note : bases : vodka, vin de riz, lait de poule. Le dernier demande une fiole de mauvais présage, un œuf de tortue et un œil fermenté, au grand froid
+titre: Alcools rares
+sous-titre:
+
+
+[bo_conserves]
+# tâche : obtenir brewinandchewin:kimchi x1
+# tâche : obtenir brewinandchewin:jerky x1
+# tâche : obtenir brewinandchewin:kippers x1
+# après : bo_tonneau
+# note : sans liquide, tonneau au chaud. Kimchi : chou + légume + algue ; viande séchée : 3 viandes ; harengs : 2 poissons + algue séchée
+titre: Fermenter des aliments
+sous-titre:
+
+
+[bo_fromage_frais]
+# tâche : obtenir brewinandchewin:unripe_flaxen_cheese_wheel x1
+# après : bo_conserves
+# note : lait + champignon brun + graines de citrouille + sucre, tonneau au chaud, servi sur un rayon de miel
+titre: Fromage blond frais
+sous-titre:
+
+
+[bo_fromage]
+# tâche : obtenir brewinandchewin:flaxen_cheese_wheel x1
+# tâche : obtenir brewinandchewin:flaxen_cheese_wedge x4
+# après : bo_fromage_frais
+# note : la meule coupée au couteau sur la planche donne les parts
+titre: Meule affinée
+sous-titre:
+
+
+[bo_pizza]
+# tâche : obtenir brewinandchewin:pizza x1
+# tâche : obtenir brewinandchewin:quiche x1
+# après : bo_fromage
+# note : pizza : part de fromage + 2 garnitures + sauce tomate + 3 blés ; quiche : fond de tarte, lait, œufs, fromage, bacon ou champignons
+titre: Pizza et quiche
+sous-titre:
+
+
+[bo_confitures]
+# tâche : obtenir brewinandchewin:sweet_berry_jam x1
+# tâche : obtenir brewinandchewin:apple_jelly x1
+# tâche : obtenir brewinandchewin:glow_berry_marmalade x1
+# après : bo_conserves
+# note : à la marmite de Farmer's Delight : 3 fruits + sucre, en fiole
+titre: Confitures
+sous-titre:
+
+
+[bo_douceurs]
+# tâche : obtenir brewinandchewin:cocoa_fudge x1
+# tâche : obtenir brewinandchewin:pickled_pickles x1
+# après : bo_confitures, bo_froid
+# note : tonneau au froid. Lait + sucre + 2 cacaos ; miel + 2 cornichons de mer + baies lumineuses
+titre: Fudge et cornichons de mer
+sous-titre:
+
+
+[bo_chauffe]
+# tâche : obtenir brewinandchewin:heating_cask x1
+# après : p_palier2, bo_tonneau
+# note : 3 dalles en bois + 2 blocs de charbon + 1 poudre de blaze + 2 planches + 1 bloc de magma
+titre: Fût chauffant
+sous-titre:
+
+
+[bo_fromage_rouge]
+# tâche : obtenir brewinandchewin:unripe_scarlet_cheese_wheel x1
+# tâche : obtenir brewinandchewin:scarlet_cheese_wheel x1
+# après : bo_chauffe, bo_fromage
+# note : lait + champignon carmin + verrue du Nether + sucre, tonneau très chaud
+titre: Fromage écarlate
+sous-titre:
+
+
+[bo_fondue]
+# tâche : obtenir brewinandchewin:fiery_fondue_pot x1
+# après : bo_fromage_rouge
+# note : marmite, servie dans un chaudron : sauce tomate, pomme de terre, lait, meule écarlate, jambon, pain
+titre: Fondue ardente
+sous-titre:
+
+
+[bo_nether]
+# tâche : obtenir brewinandchewin:red_rum x1
+# tâche : obtenir brewinandchewin:steel_toe_stout x1
+# tâche : obtenir brewinandchewin:withering_dross x1
+# après : bo_chauffe, bo_fortes
+# note : bases : bloody mary, bière brune, folie salée. Champignon carmin et verrue du Nether
+titre: Alcools du Nether
+sous-titre:
+
+
+[bo_grenadine]
+# tâche : obtenir brewinandchewin:glittering_grenadine x1
+# après : bo_chauffe, bo_froid
+# note : eau + baies lumineuses + poudre de pierre lumineuse + poche d'encre luisante, au froid
+titre: Grenadine scintillante
+sous-titre:
+
+
+[bo_vi_raisin]
+# tâche : obtenir vinery:red_grape x1
+# tâche : obtenir vinery:white_grape x1
+# après : bo_debut
+titre: Raisins sauvages
+sous-titre:
+
+
+[bo_vi_pepins]
+# tâche : obtenir vinery:red_grape_seeds x1
+# tâche : obtenir vinery:white_grape_seeds x1
+# après : bo_vi_raisin
+# note : 1 raisin donne des pépins
+titre: Pépins
+sous-titre:
+
+
+[bo_vi_pied]
+# tâche : obtenir vinery:grapevine_stem x4
+# après : bo_vi_raisin
+# note : 2 bûches
+titre: Pied de vigne
+sous-titre:
+
+
+[bo_vi_treillis]
+# tâche : obtenir vinery:{bois}_lattice x4 (Treillis (bois au choix))
+# après : bo_vi_pied
+# note : 5 bâtons + 1 planche
+titre: Treillis
+sous-titre:
+
+
+[bo_vi_climats]
+# tâche : obtenir vinery:jungle_grape_seeds_red x1
+# tâche : obtenir vinery:savanna_grape_seeds_red x1
+# tâche : obtenir vinery:taiga_grape_seeds_red x1
+# après : bo_vi_pied
+# note : chaque raisin (jungle, savane, taïga, rouge ou blanc) donne ses pépins et son propre jus
+titre: Cépages par climat
+sous-titre:
+
+
+[bo_vi_cuve]
+# tâche : obtenir vinery:grapevine_pot x1
+# après : bo_vi_pied
+# note : 2 dalles en bois + 3 planches. On y met 6 raisins d'une même sorte, puis on remplit une bouteille de vin
+titre: Cuve à raisin
+sous-titre:
+
+
+[bo_vi_bouteille]
+# tâche : obtenir vinery:wine_bottle x4
+# après : bo_vi_cuve
+# note : 2 fioles
+titre: Bouteilles de vin
+sous-titre:
+
+
+[bo_vi_jus]
+# tâche : obtenir vinery:red_grapejuice x1
+# tâche : obtenir vinery:white_grapejuice x1
+# après : bo_vi_bouteille
+titre: Jus de raisin
+sous-titre:
+
+
+[bo_vi_fut]
+# tâche : obtenir vinery:fermentation_barrel x1
+# après : bo_vi_jus
+# note : 1 tonneau + 2 bâtons. Du jus, un ingrédient et souvent une bouteille vide
+titre: Fût de fermentation
+sous-titre:
+
+
+[bo_vi_rouge]
+# tâche : obtenir vinery:red_wine x1
+# après : bo_vi_fut
+# note : jus de raisin rouge + sucre + bouteille
+titre: Premier vin rouge
+sous-titre:
+
+
+[bo_vi_rouges]
+# tâche : obtenir vinery:noir_wine x1
+# tâche : obtenir vinery:cherry_wine x1
+# tâche : obtenir vinery:strad_wine x1
+# après : bo_vi_rouge
+# note : jus rouge + baies sucrées ; + cerise ; + cacao et sucre
+titre: Vins rouges
+sous-titre:
+
+
+[bo_vi_noir]
+# tâche : obtenir vinery:bottle_mojang_noir x1
+# après : bo_vi_rouges
+# note : jus rouge + bouteille de miel + cerise + vin rouge
+titre: Bouteille Mojang Noir
+sous-titre:
+
+
+[bo_vi_blancs]
+# tâche : obtenir vinery:glowing_wine x1
+# tâche : obtenir vinery:solaris_wine x1
+# après : bo_vi_fut
+# note : jus blanc + baies lumineuses ; jus blanc + bouteille de miel + baies sucrées
+titre: Vins blancs
+sous-titre:
+
+
+[bo_vi_jungle]
+# tâche : obtenir vinery:chenet_wine x1
+# tâche : obtenir vinery:magnetic_wine x1
+# tâche : obtenir vinery:stal_wine x1
+# tâche : obtenir vinery:clark_wine x1
+# tâche : obtenir vinery:villagers_fright x1
+# après : bo_vi_blancs, bo_vi_climats
+# note : rouge de jungle : œil d'araignée + miel ; lingot de fer ; cacao + sucre. Blanc de jungle : sucre ; flèche
+titre: Vins de jungle
+sous-titre:
+
+
+[bo_vi_savane]
+# tâche : obtenir vinery:lilitu_wine x1
+# tâche : obtenir vinery:jo_special_mixture x1
+# tâche : obtenir vinery:creepers_crush x1
+# tâche : obtenir vinery:kelp_cider x1
+# après : bo_vi_jungle
+# note : rouge de savane : miel + cerise ; œil fermenté. Blanc de savane : poudre à canon ; algue
+titre: Vins de savane
+sous-titre:
+
+
+[bo_vi_taiga]
+# tâche : obtenir vinery:bolvar_wine x1
+# tâche : obtenir vinery:eiswein x1
+# tâche : obtenir vinery:aegis_wine x1
+# après : bo_vi_savane
+# note : rouge de taïga : miel + cerise. Blanc de taïga : boule de neige ; sucre + algue + lingot de fer
+titre: Vins de taïga
+sous-titre:
+
+
+[bo_vi_pressoir]
+# tâche : obtenir vinery:apple_press x1
+# après : bo_vi_bouteille
+# note : 1 trappe en fer + 4 bâtons + 1 tonneau. Pomme en purée, puis purée en jus avec une bouteille
+titre: Pressoir à pommes
+sous-titre:
+
+
+[bo_vi_cidre]
+# tâche : obtenir vinery:apple_juice x1
+# tâche : obtenir vinery:apple_cider x1
+# tâche : obtenir vinery:apple_wine x1
+# tâche : obtenir vinery:mead x1
+# après : bo_vi_pressoir, bo_vi_fut
+# note : fût : jus de pomme + sucre ; + jus de pomme ; + bouteille de miel et sucre
+titre: Jus, cidre et vin de pomme
+sous-titre:
+
+
+[bo_vi_jellie]
+# tâche : obtenir vinery:jellie_wine x1
+# après : bo_vi_cidre, bo_vi_jungle, bo_vi_taiga
+# note : jus blanc + vin de pomme + vin Chenet + vin Bolvar
+titre: Vin Jellie
+sous-titre:
+
+
+[bo_vi_cave]
+# tâche : obtenir vinery:{bois}_wine_rack_big x1 (Grand casier à vin (bois au choix))
+# tâche : obtenir vinery:wine_box x1
+# tâche : obtenir vinery:storage_pot x1
+# après : bo_vi_rouge
+# note : grand casier : 4 planches + 5 dalles de chêne ; coffret : 5 dalles en bois + 1 vitre ; pot : 3 dalles de sapin
+titre: La cave
+sous-titre:
+
+
+[bo_vi_tenue]
+# tâche : obtenir vinery:straw_hat x1
+# tâche : obtenir vinery:winemaker_apron x1
+# tâche : obtenir vinery:winemaker_leggings x1
+# tâche : obtenir vinery:winemaker_boots x1
+# après : bo_vi_cave
+# note : chapeau : 4 blés + laine rouge ; tablier : 8 laines rouges. Tenue complète : la poudre d'os n'est plus consommée
+titre: Tenue de vigneron
+sous-titre:
+
+
+[bo_vi_cristel]
+# tâche : obtenir vinery:cristel_wine x1
+# tâche : obtenir vinery:mellohi_wine x1
+# après : p_palier2, bo_vi_fut
+# note : jus rouge + sucre + plume + bâton de blaze ; jus blanc + sucre + poudre de pierre lumineuse
+titre: Vins du Nether
+sous-titre:
+
+
+[bo_vi_chorus]
+# tâche : obtenir vinery:chorus_wine x1
+# après : p_palier3, bo_vi_taiga
+# note : jus rouge de taïga + fruit de chorus
+titre: Vin de chorus
+sous-titre:
+
+
+[bo_me_sel]
+# tâche : obtenir meadow:alpine_salt x4
+# après : bo_debut
+# note : minerai de sel alpin passé au four
+titre: Sel alpin
+sous-titre:
+
+
+[bo_me_seau]
+# tâche : obtenir meadow:wooden_bucket x1
+# après : bo_me_sel
+# note : 2 planches + 1 dalle en bois
+titre: Seau en bois
+sous-titre:
+
+
+[bo_me_lait]
+# tâche : obtenir meadow:wooden_milk_bucket x1
+# après : bo_me_seau
+titre: Lait au seau en bois
+sous-titre:
+
+
+[bo_me_marmite]
+# tâche : obtenir meadow:cookpot x1
+# tâche : obtenir meadow:cooking_frame x1
+# après : bo_me_lait
+# note : 3 lingots de cuivre + 5 lingots de fer ; support : 6 bâtons + 2 lingots de fer + 1 feu de camp
+titre: Chaudron de cuisine
+sous-titre:
+
+
+[bo_me_presure]
+# tâche : obtenir meadow:rennet x1
+# après : bo_me_marmite
+# note : cuisson : œuf + sel, avec de l'eau, servie en fiole
+titre: Présure
+sous-titre:
+
+
+[bo_me_moule]
+# tâche : obtenir meadow:cheese_form x1
+# après : bo_me_presure
+# note : 5 dalles en bois + 2 bâtons
+titre: Moule à fromage
+sous-titre:
+
+
+[bo_me_fromage]
+# tâche : obtenir meadow:cheese_wheel x1
+# après : bo_me_moule
+# note : moule : un seau de lait + de la présure
+titre: Meule de fromage
+sous-titre:
+
+
+[bo_me_laits]
+# tâche : obtenir meadow:goat_cheese_wheel x1
+# tâche : obtenir meadow:sheep_cheese_wheel x1
+# tâche : obtenir meadow:buffalo_cheese_wheel x1
+# après : bo_me_fromage
+# note : moule : seau en bois de lait de chèvre, de brebis ou de bufflonne + présure
+titre: Chèvre, brebis, bufflonne
+sous-titre:
+
+
+[bo_me_speciaux]
+# tâche : obtenir meadow:grain_cheese_wheel x1
+# tâche : obtenir meadow:amethyst_cheese_wheel x1
+# après : bo_me_fromage
+# note : lait de céréales : 3 blés cuits à l'eau dans un seau en bois ; lait d'améthyste : amas d'améthyste + sel + lait
+titre: Fromages de céréales et d'améthyste
+sous-titre:
+
+
+[bo_me_affinage]
+# tâche : obtenir meadow:pine_cheese_rack x1
+# après : bo_me_fromage
+# note : 4 planches de pin + 3 dalles de pin
+titre: Étagère à fromages
+sous-titre:
+
+
+[bo_me_fondue]
+# tâche : obtenir meadow:fondue_pot x1
+# après : bo_me_fromage
+# note : 2 bâtons + 5 lingots de fer
+titre: Caquelon à fondue
+sous-titre:
+
+
+[bo_me_plats]
+# tâche : obtenir meadow:cheese_sandwich x1
+# tâche : obtenir meadow:cheese_roll x1
+# tâche : obtenir meadow:cheesecake x1
+# tâche : obtenir meadow:cheese_tart x1
+# après : bo_me_fromage
+# note : fabrication, avec du pain, du blé, des œufs et du fromage
+titre: Cuisine d'alpage
+sous-titre:
+
+
+[bo_me_buffle]
+# tâche : obtenir meadow:raw_buffalo_meat x1
+# tâche : obtenir meadow:cooked_buffalo_meat x1
+# tâche : obtenir meadow:sausage_with_cheese x1
+# après : bo_me_marmite
+# note : cuisson à l'eau : viande + sel ; saucisse : viande + sel + fromage
+titre: Viande de buffle
+sous-titre:
+
+
+[bo_me_vaches]
+# tâche : case à cocher
+# après : bo_me_seau
+titre: Vaches laineuses
+sous-titre:
+
+
+[bo_me_bidon]
+# tâche : obtenir meadow:milk_can x1
+# tâche : obtenir meadow:watering_can x1
+# après : bo_me_lait
+# note : bidon : 5 lingots de fer ; arrosoir : 4 planches + 1 seau en bois rempli d'eau
+titre: Bidon de lait et arrosoir
+sous-titre:
+
+
+[bo_me_carmin]
+# tâche : obtenir meadow:warped_cheese_wheel x1
+# après : p_palier2, bo_me_fromage
+titre: Fromage biscornu
+sous-titre:
+
+
+[bo_pl_palmier]
+# tâche : obtenir beachparty:palm_planks x8
+# après : bo_debut
+titre: Palmiers
+sous-titre:
+
+
+[bo_pl_coco]
+# tâche : obtenir beachparty:coconut x1
+# tâche : obtenir beachparty:coconut_open x1
+# après : bo_pl_palmier
+titre: Noix de coco
+sous-titre:
+
+
+[bo_pl_bar]
+# tâche : obtenir beachparty:palm_bar x1
+# après : bo_pl_palmier
+# note : 7 planches de palmier. Mélange les cocktails
+titre: Bar de plage
+sous-titre:
+
+
+[bo_pl_frigo]
+# tâche : obtenir beachparty:mini_fridge x1
+# après : bo_pl_bar
+# note : 5 lingots de fer + 1 redstone
+titre: Mini-frigo
+sous-titre:
+
+
+[bo_pl_cocktails]
+# tâche : obtenir beachparty:melon_cocktail x1
+# tâche : obtenir beachparty:sweetberries_cocktail x1
+# tâche : obtenir beachparty:cocoa_cocktail x1
+# après : bo_pl_frigo
+# note : glace + sucre + tranche de pastèque, baies sucrées ou cacao
+titre: Cocktails fruités
+sous-titre:
+
+
+[bo_pl_cocktails2]
+# tâche : obtenir beachparty:coconut_cocktail x1
+# tâche : obtenir beachparty:honey_cocktail x1
+# tâche : obtenir beachparty:pumpkin_cocktail x1
+# après : bo_pl_cocktails, bo_pl_coco
+# note : noix de coco ouverte + glace + miel ; rayon de miel + glace + lait ; citrouille + glace + sucre + lait
+titre: Cocktails gourmands
+sous-titre:
+
+
+[bo_pl_transat]
+# tâche : obtenir beachparty:beach_chair x1
+# tâche : obtenir beachparty:beach_sun_lounger x1
+# tâche : obtenir beachparty:beach_parasol x1
+# tâche : obtenir beachparty:beach_towel x1
+# après : bo_pl_palmier
+# note : laine + planches de palmier ; serviette : 6 laines
+titre: Mobilier de plage
+sous-titre:
+
+
+[bo_pl_moules]
+# tâche : obtenir beachparty:raw_mussel_meat x1
+# tâche : obtenir beachparty:cooked_mussel_meat x1
+# après : bo_pl_transat
+# note : chair de moule cuite au four
+titre: Moules
+sous-titre:
+
+
+[bo_pl_seau]
+# tâche : obtenir beachparty:sand_bucket_empty x1
+# après : bo_pl_palmier
+# note : 5 algues séchées + 1 pelle en bois
+titre: Seau de plage
+sous-titre:
+
+
+[bo_pl_radio]
+# tâche : obtenir beachparty:radio x1
+# après : bo_pl_bar
+# note : 2 blocs musicaux + 1 disque envahi
+titre: Radio
+sous-titre:
+

@@ -1,0 +1,458 @@
+# Textes du chapitre « golems » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:golems]
+titre: Golems modulaires
+sous-titre:
+
+
+[go_depart]
+# tâche : obtenir minecraft:clay_ball x4
+# tâche : obtenir minecraft:copper_ingot x1
+# tâche : obtenir minecraft:stick x4
+# note : Ingrédients du gabarit de golem : 1 lingot de cuivre, 4 bâtons, 4 boules d'argile.
+titre: Argile, cuivre et bâtons
+sous-titre:
+
+
+[go_gabarit]
+# tâche : obtenir modulargolems:metal_golem_template x4
+# après : go_depart
+# note : 1 lingot de cuivre, 4 bâtons, 4 boules d'argile. Un gabarit par pièce de golem ; il en faut aussi pour les établis, les baguettes et les armes. Succès du mod : « Craft a Golem Template and use Stone Cutter to cut it into a golem part ».
+titre: Gabarit de golem
+sous-titre:
+
+
+[go_etabli_simple]
+# tâche : obtenir modulargolems:golem_workbench_simple x1
+# après : go_gabarit
+# note : 1 gabarit, 1 établi, 1 meule, 1 tailleur de pierre, 1 table de forgeron. Interface : emplacements pour le gabarit, la pièce ou le matériau, le golem et l'amélioration. Un message du mod indique qu'une des deux tables ne permet pas de retirer les améliorations ; laquelle n'a pas été vérifié.
+titre: Établi à golems simple
+sous-titre:
+
+
+[go_hache_diamant]
+# tâche : obtenir modulargolems:diamond_golem_axe x1
+# après : go_etabli_simple
+# note : 2 gabarits, 4 diamants, 2 bâtons. Arme pour grand golem de métal, et base de la hache de découpe.
+titre: Hache de golem en diamant
+sous-titre:
+
+
+[go_hache_decoupe]
+# tâche : obtenir modulargolems:golem_slicing_axe x1
+# après : go_hache_diamant, p_palier2
+# note : Table de forgeron : hache de golem en diamant + 1 tailleur de pierre + modèle d'amélioration en netherite. Infobulle : quand un golem de métal tue certains ennemis avec cette hache, une pièce de golem du matériau correspondant tombe (golem de fer, Warden, Ferrous Wroughtnaut, boss de Cataclysm).
+titre: Hache de découpe
+sous-titre:
+
+
+[go_echo]
+# tâche : obtenir minecraft:echo_shard x2
+# après : go_gabarit
+# note : Coffres des cités anciennes (Overworld, sous terre). Il en faut 2 pour l'établi complet. L'éclat d'écho est aussi le matériau « sculk » des pièces de golem.
+titre: Éclats d'écho
+sous-titre:
+
+
+[go_etabli]
+# tâche : obtenir modulargolems:golem_workbench x1
+# après : go_hache_decoupe, go_echo
+# note : Établi simple au centre, hache de découpe, 2 éclats d'écho, 2 éclats d'améthyste, 1 enclume, 2 redstones.
+titre: Établi à golems complet
+sous-titre:
+
+
+[go_auto]
+# tâche : obtenir create:deployer x1
+# après : go_etabli_simple
+# facultative
+# note : Guide du mod : avec Create, un déployeur applique les améliorations sans coût d'expérience. Les pièces se montent aussi en assemblage séquencé (déployeur + presse) avec le lingot du matériau.
+titre: Montage par Create
+sous-titre:
+
+
+[go_outils]
+# tâche : obtenir minecraft:stonecutter x1
+# tâche : obtenir minecraft:anvil x1
+# après : go_gabarit
+# note : Guide du mod : le tailleur de pierre découpe un gabarit en pièce (corps, bras, jambes), l'enclume applique les lingots du matériau sur la pièce, puis l'établi normal assemble les pièces en porte-golem.
+titre: Tailleur de pierre et enclume
+sous-titre:
+
+
+[go_chien_corps]
+# tâche : obtenir modulargolems:dog_golem_body x1
+# après : go_outils
+# note : 1 gabarit au tailleur de pierre, puis lingots à l'enclume. Le chien est le golem le moins cher : deux pièces seulement. Le corps porte l'attaque et 70 % de la vie.
+titre: Chien : le corps
+sous-titre:
+
+
+[go_chien_pattes]
+# tâche : obtenir modulargolems:dog_golem_legs x1
+# après : go_chien_corps
+# note : 1 gabarit au tailleur de pierre, puis lingots à l'enclume. Les pattes portent la vitesse et 30 % de la vie.
+titre: Chien : les pattes
+sous-titre:
+
+
+[go_chien]
+# tâche : obtenir modulargolems:dog_golem_holder x1
+# après : go_chien_pattes
+# note : Établi : corps + pattes de chien (les deux déjà garnis d'un matériau). Guide : rapide, forte attaque, peu de vie. Clic droit avec un objet, ou accroupi + clic, pour le faire asseoir.
+titre: Golem chien
+sous-titre:
+
+
+[go_invoquer]
+# tâche : case à cocher
+# après : go_chien
+# note : Guide : clic droit avec le porte-golem sur un bloc pour faire apparaître le golem ; clic droit à main vide sur le golem pour le reprendre.
+titre: Poser et reprendre un golem
+sous-titre:
+
+
+[go_reparer]
+# tâche : case à cocher
+# après : go_invoquer
+# note : Guide : à l'enclume, porte-golem + lingots du matériau du corps ; chaque lingot rend 1/4 de la vie maximale. Un golem de métal se soigne aussi en lui donnant directement le lingot. À sa mort, un golem ne laisse qu'un lingot par pièce (sauf amélioration de recyclage).
+titre: Réparer un golem
+sous-titre:
+
+
+[go_hum_corps]
+# tâche : obtenir modulargolems:humanoid_golem_body x1
+# après : go_outils
+# note : 1 gabarit au tailleur de pierre, puis lingots à l'enclume.
+titre: Humanoïde : le corps
+sous-titre:
+
+
+[go_hum_bras]
+# tâche : obtenir modulargolems:humanoid_golem_arms x1
+# après : go_hum_corps
+# note : 1 gabarit au tailleur de pierre, puis lingots à l'enclume. Les bras portent l'attaque.
+titre: Humanoïde : les bras
+sous-titre:
+
+
+[go_hum_jambes]
+# tâche : obtenir modulargolems:humanoid_golem_legs x1
+# après : go_hum_bras
+# note : 1 gabarit au tailleur de pierre, puis lingots à l'enclume.
+titre: Humanoïde : les jambes
+sous-titre:
+
+
+[go_humanoide]
+# tâche : obtenir modulargolems:humanoid_golem_holder x1
+# après : go_hum_jambes
+# note : Établi : corps + bras + jambes d'humanoïde. Guide : utilise armure, armes de mêlée, arc, arbalète, trident et bouclier.
+titre: Golem humanoïde
+sous-titre:
+
+
+[go_hum_equipe]
+# tâche : case à cocher
+# après : go_humanoide
+# facultative
+# note : Guide : clic droit sur le golem avec une pièce d'équipement pour la lui donner ; accroupi + clic droit pour tout lui retirer. Il ne frappe en zone que s'il tient une épée. Succès « Fully Equipped » : armure complète, épée et bouclier.
+titre: Équiper l'humanoïde
+sous-titre:
+
+
+[go_metal_corps]
+# tâche : obtenir modulargolems:metal_golem_body x1
+# après : go_outils, p_palier3
+# note : Recette verrouillée jusqu'au palier 3. 1 gabarit au tailleur de pierre, puis lingots à l'enclume. Le matériau du corps est celui qui sert aux réparations.
+titre: Grand golem : le corps
+sous-titre:
+
+
+[go_metal_bras]
+# tâche : obtenir modulargolems:metal_golem_arm x2
+# après : go_metal_corps
+# note : Un gabarit par bras au tailleur de pierre, puis lingots à l'enclume. Il en faut deux.
+titre: Grand golem : les deux bras
+sous-titre:
+
+
+[go_metal_jambes]
+# tâche : obtenir modulargolems:metal_golem_legs x1
+# après : go_metal_bras
+# note : 1 gabarit au tailleur de pierre, puis lingots à l'enclume.
+titre: Grand golem : les jambes
+sous-titre:
+
+
+[go_metal]
+# tâche : obtenir modulargolems:metal_golem_holder x1
+# après : go_metal_jambes
+# note : Établi : corps + 2 bras + jambes. Guide : proche du golem de fer ; reçoit des armures et armes spéciales par la baguette de commandement.
+titre: Grand golem de métal
+sous-titre:
+
+
+[go_metal_arme]
+# tâche : obtenir modulargolems:iron_golem_sword x1
+# après : go_metal
+# facultative
+# note : Épée : 2 gabarits, 5 lingots de fer, 2 bâtons. Hache : 4 fers. Lance : 3 fers. Mêmes recettes en diamant ; netherite par table de forgeron. Arc mécanique : 2 gabarits, 3 chaînes, 4 fers.
+titre: Arme de grand golem
+sous-titre:
+
+
+[go_metal_armure]
+# tâche : obtenir modulargolems:roman_guard_helmet x1
+# après : go_metal
+# facultative
+# note : Casque de garde romain : 1 gabarit, 1 redstone, 5 casques en fer. Plastron : 6 plastrons en fer. Jambières : 3 jambières en fer. Bottes : 2 bottes en fer. Séries suivantes en diamant (wind spirit) et en netherite (barbaric vanguard).
+titre: Armure de grand golem
+sous-titre:
+
+
+[go_mat_fer]
+# tâche : obtenir minecraft:iron_ingot x16
+# après : go_gabarit
+# note : Matériaux de base du mod : cuivre, fer, or, netherite, sculk (éclat d'écho). Chaque matériau donne des statistiques et des capacités différentes ; JEI (touche R sur une pièce) affiche le détail.
+titre: Matériau : le fer
+sous-titre:
+
+
+[go_mat_cuivre_or]
+# tâche : obtenir minecraft:copper_ingot x8
+# tâche : obtenir minecraft:gold_ingot x8
+# après : go_mat_fer
+# facultative
+titre: Matériaux : cuivre et or
+sous-titre:
+
+
+[go_mat_andesite]
+# tâche : obtenir create:andesite_alloy x8
+# après : go_mat_fer
+# facultative
+# note : Create fournit : alliage d'andésite (guide : peu cher à réparer, résistance à la magie), zinc, laiton, carton (guide : le moins cher, peu de vie), barre de chocolat, revêtement de train.
+titre: Matériaux de Create
+sous-titre:
+
+
+[go_mat_twilight]
+# tâche : obtenir twilightforest:ironwood_ingot x4
+# après : go_mat_fer, p_palier2
+# facultative
+# note : Matériaux reconnus : ironwood, steeleaf, knightmetal, fiery (lingots de la Twilight Forest).
+titre: Métaux de la Twilight Forest
+sous-titre:
+
+
+[go_mat_netherite]
+# tâche : obtenir minecraft:netherite_ingot x4
+# après : go_mat_fer, p_palier2
+# facultative
+titre: Matériau : la netherite
+sous-titre:
+
+
+[go_mat_wroughtnaut]
+# tâche : obtenir modulargolems:wroughtnaut_ingot x1
+# après : go_mat_fer
+# facultative
+# note : 4 gabarits, 4 lingots de fer, et au centre la hache ou le casque du Ferrous Wroughtnaut (Mowzie's Mobs).
+titre: Lingot du Wroughtnaut
+sous-titre:
+
+
+[go_mat_cataclysm]
+# tâche : obtenir cataclysm:ignitium_ingot x1
+# après : go_mat_netherite
+# facultative
+# note : Matériaux reconnus : ignitium (guide : boules de feu d'Ignis), witherite (rayon laser, missiles), cursium, métal ancien. Lingots lâchés par les boss de Cataclysm.
+titre: Métaux de Cataclysm
+sous-titre:
+
+
+[go_vierge]
+# tâche : obtenir modulargolems:empty_upgrade x1
+# après : go_gabarit
+# note : 1 éclat d'améthyste, 4 lingots de fer, 4 boules d'argile (fabricable dès le palier 1, mais inutile sans golem). Guide : les améliorations s'appliquent à l'enclume sur le porte-golem ; nombre limité par golem ; la meule les retire toutes.
+titre: Amélioration vierge
+sous-titre:
+
+
+[go_am_diamant]
+# tâche : obtenir modulargolems:diamond x1
+# après : go_vierge
+# facultative
+# note : Amélioration vierge entourée de 8 diamants. Guide : ajoute de l'armure, 2 niveaux au plus. Version netherite (4 lingots de netherite + 4 diamants) : armure et robustesse.
+titre: Amélioration : armure
+sous-titre:
+
+
+[go_am_quartz]
+# tâche : obtenir modulargolems:quartz x1
+# après : go_vierge, p_palier2
+# facultative
+# note : Amélioration vierge, 4 blocs de quartz, 4 quartz. Guide : augmente un peu les dégâts, 5 niveaux au plus.
+titre: Amélioration : attaque
+sous-titre:
+
+
+[go_am_or]
+# tâche : obtenir modulargolems:gold x1
+# après : go_vierge
+# facultative
+# note : Amélioration vierge, 4 pommes dorées, 4 carottes dorées. Guide : un niveau de régénération par amélioration, 5 au plus.
+titre: Amélioration : régénération
+sous-titre:
+
+
+[go_am_feu]
+# tâche : obtenir modulargolems:fire_immune x1
+# après : go_vierge, p_palier2
+# facultative
+# note : Amélioration vierge + 4 crèmes de magma. Guide : immunité au feu, flotte sur la lave. Immunité à la foudre : 4 paratonnerres.
+titre: Amélioration : immunité au feu
+sous-titre:
+
+
+[go_am_vitesse]
+# tâche : obtenir modulargolems:speed x1
+# après : go_vierge
+# facultative
+# note : Amélioration vierge + 1 patte de lapin. Guide : augmente un peu la vitesse, 5 niveaux au plus.
+titre: Amélioration : vitesse
+sous-titre:
+
+
+[go_am_eau]
+# tâche : obtenir modulargolems:float x1
+# après : go_vierge
+# facultative
+# note : Flotteur : amélioration vierge + 1 bateau (le golem flotte). Nage : amélioration vierge + 1 cœur de la mer. Éponge : 4 éponges mouillées (moins de dégâts d'explosion, les explosions ne cassent pas de blocs).
+titre: Améliorations : eau
+sous-titre:
+
+
+[go_am_ramassage]
+# tâche : obtenir modulargolems:pickup x1
+# après : go_vierge
+# facultative
+# note : Amélioration vierge, 3 entonnoirs, 1 seau de lave, 2 perles de l'Ender. Guide : le golem ramasse objets et expérience et les donne au joueur, 3 niveaux. Il peut détruire les objets qu'il ne peut pas ranger, sauf avec l'ajout « No Destroy » (amélioration vierge + tête de zombie).
+titre: Amélioration : ramassage
+sous-titre:
+
+
+[go_am_recyclage]
+# tâche : obtenir modulargolems:recycle x1
+# après : go_vierge, p_palier2
+# note : Amélioration vierge, 1 totem d'immortalité, 1 ancre de réapparition, 2 perles de l'Ender. Guide : à sa mort le golem laisse un porte-golem réparable à 0 de vie, rendu directement au propriétaire s'il est présent.
+titre: Amélioration : recyclage
+sous-titre:
+
+
+[go_am_taille]
+# tâche : obtenir modulargolems:size_upgrade x1
+# après : go_vierge
+# facultative
+# note : Amélioration vierge, 4 blocs de fer, 4 blocs de cuivre. Guide : augmente taille, vitesse, vie et portée, 2 niveaux ; un chien y gagne une place de passager.
+titre: Amélioration : taille
+sous-titre:
+
+
+[go_am_monture]
+# tâche : obtenir modulargolems:mount_upgrade x1
+# après : go_am_taille
+# facultative
+# note : Amélioration vierge + 1 selle. Guide : pour le chien seulement ; il n'attaque plus et n'est plus pris pour cible.
+titre: Amélioration : monture
+sous-titre:
+
+
+[go_extension]
+# tâche : obtenir modulargolems:diamond_expansion_template x1
+# après : go_vierge, p_palier2
+# facultative
+# note : 4 améliorations vierges, 4 diamants, 1 modèle d'amélioration en netherite. Table de forgeron : porte-golem + ce modèle + 1 lingot de fer. Ajoute 1 emplacement d'amélioration, une seule fois par golem. La version netherite (3 lingots de netherite, 1 étoile du Nether) en ajoute un autre.
+titre: Emplacement supplémentaire
+sous-titre:
+
+
+[go_bag_commande]
+# tâche : obtenir modulargolems:command_wand x1
+# après : go_gabarit
+# note : 1 gabarit, 2 lingots d'or, 2 bâtons. Guide : clic droit pour changer le mode des golems (suivre, garder, rester sur place, escouade, patrouille…) ; accroupi + clic droit sur un golem pour voir ses statistiques et régler son équipement ; frapper une cible avec la baguette lance tous les golems proches dessus.
+titre: Baguette de commandement
+sous-titre:
+
+
+[go_bag_rappel]
+# tâche : obtenir modulargolems:retrieval_wand x1
+# après : go_bag_commande
+# facultative
+# note : 1 gabarit, 2 perles de l'Ender, 2 bâtons. Guide : reprend un golem visé jusqu'à 64 blocs ; accroupi + clic droit en l'air reprend tous les golems dans un rayon de 20 blocs.
+titre: Baguette de rappel
+sous-titre:
+
+
+[go_bag_invocation]
+# tâche : obtenir modulargolems:summon_wand x1
+# après : go_bag_rappel
+# facultative
+# note : 1 gabarit, 2 distributeurs, 2 bâtons. Guide : pose un golem de l'inventaire sur le bloc visé ; accroupi + clic droit pose tous les golems de l'inventaire autour de soi.
+titre: Baguette d'invocation
+sous-titre:
+
+
+[go_carte]
+# tâche : obtenir modulargolems:{couleur}_config_card x1 (Carte de configuration (couleur au choix))
+# après : go_bag_commande
+# facultative
+# note : 1 gabarit entouré de 4 papiers ; se teint ensuite. Guide : clic droit sur un golem pour lui donner la configuration (mode par défaut, cibles à attaquer ou à épargner, filtre de ramassage, verrou anti-ramassage). En main secondaire, les baguettes ne visent que les golems de cette carte.
+titre: Carte de configuration
+sous-titre:
+
+
+[go_bag_cavalier]
+# tâche : obtenir modulargolems:rider_wand x1
+# après : go_bag_commande, go_chien
+# facultative
+# note : 1 gabarit, 2 bannières blanches, 2 bâtons. Guide : clic droit sur un golem chien pour le monter ; pour descendre, clic droit avec la baguette (la touche accroupi fait couler le chien dans l'eau).
+titre: Baguette de cavalier
+sous-titre:
+
+
+[go_bag_escouade]
+# tâche : obtenir modulargolems:squad_wand x1
+# après : go_carte
+# facultative
+# note : 1 gabarit, 1 bannière blanche, 1 bâton. Guide : désigne un capitaine (il lui faut une carte de configuration) ; les golems de la même carte en mode escouade le suivent.
+titre: Baguette d'escouade
+sous-titre:
+
+
+[go_patrouille]
+# tâche : obtenir modulargolems:patrol_path_recorder x1
+# après : go_carte
+# facultative
+# note : Sans forme : 1 gabarit, 1 carte, 1 poche d'encre. Guide : on enregistre un circuit en cliquant des blocs espacés de moins de 16 blocs, puis on le met dans la carte de configuration.
+titre: Enregistreur de patrouille
+sous-titre:
+
+
+[go_bag_omni]
+# tâche : obtenir modulargolems:omnipotent_wand_command x1
+# après : go_bag_invocation, go_bag_cavalier
+# facultative
+# note : Baguettes de commandement, d'invocation, de rappel et de cavalier + 2 lingots d'or + 1 bloc de redstone. Réunit les baguettes en une seule.
+titre: Baguette universelle
+sous-titre:
+

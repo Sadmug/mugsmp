@@ -1,0 +1,203 @@
+# Textes du chapitre « paliers » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:paliers]
+titre: Les paliers
+sous-titre:
+
+
+[p_fer]
+# tâche : obtenir minecraft:iron_helmet x1
+# tâche : obtenir minecraft:iron_chestplate x1
+# tâche : obtenir minecraft:iron_leggings x1
+# tâche : obtenir minecraft:iron_boots x1
+# tâche : obtenir minecraft:shield x1
+titre: Se préparer
+sous-titre:
+
+
+[p_wroughtnaut]
+# tâche : vaincre mowziesmobs:ferrous_wroughtnaut x1
+# après : p_fer
+titre: Le Ferrous Wroughtnaut
+sous-titre:
+
+
+[p_frostmaw]
+# tâche : vaincre mowziesmobs:frostmaw x1
+# après : p_fer
+titre: Le Frostmaw
+sous-titre:
+
+
+[p_palier2]
+# tâche : remplie par le serveur à l'ouverture du palier
+# après : p_wroughtnaut, p_frostmaw
+titre: Palier 2
+sous-titre:
+
+
+[p_nether_portail]
+# tâche : obtenir minecraft:obsidian x10
+# tâche : obtenir minecraft:flint_and_steel x1
+# après : p_palier2
+titre: Portail du Nether
+sous-titre:
+
+
+[p_nether]
+# tâche : entrer dans minecraft:the_nether
+# après : p_nether_portail
+titre: Le Nether
+sous-titre:
+
+
+[p_twilight_portail]
+# tâche : obtenir minecraft:diamond x1
+# après : p_palier2
+# facultative
+titre: Portail de la Twilight Forest
+sous-titre:
+
+
+[p_twilight]
+# tâche : entrer dans twilightforest:twilight_forest
+# après : p_twilight_portail
+# facultative
+titre: La Twilight Forest
+sous-titre:
+
+
+[p_bumble_portail]
+# tâche : obtenir minecraft:ender_pearl x1
+# après : p_palier2
+# facultative
+titre: Entrée de la Bumblezone
+sous-titre:
+
+
+[p_bumblezone]
+# tâche : entrer dans the_bumblezone:the_bumblezone
+# après : p_bumble_portail
+# facultative
+titre: La Bumblezone
+sous-titre:
+
+
+[p_ignis]
+# tâche : vaincre cataclysm:ignis x1
+# après : p_nether
+titre: Ignis
+sous-titre:
+
+
+[p_monstrosity]
+# tâche : vaincre cataclysm:netherite_monstrosity x1
+# après : p_nether
+titre: La Netherite Monstrosity
+sous-titre:
+
+
+[p_palier3]
+# tâche : remplie par le serveur à l'ouverture du palier
+# après : p_ignis, p_monstrosity
+titre: Palier 3
+sous-titre:
+
+
+[p_undergarden_portail]
+# tâche : obtenir minecraft:stone_bricks x10
+# tâche : obtenir undergarden:catalyst x1
+# après : p_palier3
+# facultative
+titre: Portail de l'Undergarden
+sous-titre:
+
+
+[p_undergarden]
+# tâche : entrer dans undergarden:undergarden
+# après : p_undergarden_portail
+# facultative
+titre: L'Undergarden
+sous-titre:
+
+
+[p_otherside_portail]
+# tâche : obtenir deeperdarker:heart_of_the_deep x1
+# après : p_palier3
+# facultative
+titre: Portail de l'Otherside
+sous-titre:
+
+
+[p_otherside]
+# tâche : entrer dans deeperdarker:otherside
+# après : p_otherside_portail
+# facultative
+titre: L'Otherside
+sous-titre:
+
+
+[p_yeux]
+# tâche : case à cocher
+# après : p_palier3
+titre: Douze yeux
+sous-titre:
+
+
+[p_end]
+# tâche : entrer dans minecraft:the_end
+# après : p_yeux
+titre: L'End
+sous-titre:
+
+
+[p_dragon]
+# tâche : vaincre minecraft:ender_dragon x1
+# après : p_end
+titre: L'Ender Dragon
+sous-titre:
+
+
+[p_palier4]
+# tâche : remplie par le serveur à l'ouverture du palier
+# après : p_dragon
+titre: Palier 4
+sous-titre:
+
+
+[p_aether_portail]
+# tâche : obtenir minecraft:glowstone x10
+# tâche : obtenir minecraft:water_bucket x1
+# après : p_palier4
+titre: Portail de l'Aether
+sous-titre:
+
+
+[p_aether]
+# tâche : entrer dans aether:the_aether
+# après : p_aether_portail
+titre: L'Aether
+sous-titre:
+
+
+[p_starlight_portail]
+# tâche : obtenir eternal_starlight:orb_of_prophecy x1
+# après : p_palier4
+titre: Portail de Starlight
+sous-titre:
+
+
+[p_starlight]
+# tâche : entrer dans eternal_starlight:starlight
+# après : p_starlight_portail
+titre: Eternal Starlight
+sous-titre:
+

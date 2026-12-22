@@ -1,0 +1,2121 @@
+{
+ "nom": "classes",
+ "repere": "Classes et sorts",
+ "icone": "spell_engine:spell_binding",
+ "groupe": "magie",
+ "ordre": 60,
+ "quetes": [
+  {
+   "cle": "cs_table",
+   "repere": "La table de liaison de sorts",
+   "icone": "spell_engine:spell_binding",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "spell_engine:spell_binding",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 livre en haut ; éclat d'améthyste, lingot d'or, éclat d'améthyste au milieu ; 3 diorites polies en bas. Sert à créer et à remplir les livres de sorts",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "cs_livre",
+   "repere": "Le livre de sorts",
+   "icone": "spell_engine:spell_book",
+   "x": -2.5,
+   "y": 0,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "spell_engine:spell_book",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "créé à la table de liaison (config du pack : coût 1 niveau, niveau 1 requis). Un seul objet spell_engine:spell_book pour toutes les classes : arcane, feu, givre, paladin, prêtre, voleur, guerrier, archer. Se porte dans un emplacement Curios « spell_book ». Lier un sort coûte des niveaux et du lapis-lazuli ; on peut délier (config)"
+  },
+  {
+   "cle": "cs_parchemin",
+   "repere": "Les parchemins de sort",
+   "icone": "spell_engine:spell_scroll",
+   "x": -4.5,
+   "y": 0,
+   "apres": [
+    "cs_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "spell_engine:spell_scroll",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "butin des coffres de structures (config rpg_series/loot_scrolls_v2.json) ; s'ajoute à un livre de sorts à la table de liaison",
+   "facultative": true
+  },
+  {
+   "cle": "cs_orbe",
+   "repere": "L'orbe de l'oubli",
+   "icone": "skill_tree_rpgs:orb_of_oblivion",
+   "x": -2.5,
+   "y": 2,
+   "apres": [
+    "cs_livre"
+   ],
+   "taches": [
+    [
+     "item",
+     "skill_tree_rpgs:orb_of_oblivion",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "diamant au centre + 4 fioles d'expérience en croix ; remet à zéro les points dépensés dans l'arbre de compétences de classe. C'est le seul objet ajouté par le mod skill_tree",
+   "facultative": true
+  },
+  {
+   "cle": "cs_autel_runes",
+   "repere": "L'autel de fabrication de runes",
+   "icone": "runes:crafting_altar",
+   "x": -2.5,
+   "y": -2,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:crafting_altar",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "2 lingots d'or aux coins du haut + 5 pierres au choix (pierre, pierre lisse, diorite polie ou andésite polie). À l'autel une rune rend 8 ou 16 exemplaires, contre 2 ou 4 dans la grille normale. Les sorts consomment des runes"
+  },
+  {
+   "cle": "cs_sacoche",
+   "repere": "La sacoche à runes",
+   "icone": "runes:small_rune_pouch",
+   "x": -4.5,
+   "y": -2,
+   "apres": [
+    "cs_autel_runes"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:small_rune_pouch",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ficelle en haut, 3 laines, poche d'encre au centre ; équipée, elle fournit les runes aux sorts. Version fantôme : même forme avec une membrane de phantom"
+  },
+  {
+   "cle": "cs_sacoche_mystique",
+   "repere": "La sacoche mystique",
+   "icone": "runes:large_rune_pouch",
+   "x": -8.5,
+   "y": -2,
+   "apres": [
+    "cs_sacoche",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:large_rune_pouch",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "même forme que la sacoche avec une étoile du Nether au centre"
+  },
+  {
+   "cle": "cs_novice",
+   "repere": "La baguette de novice",
+   "icone": "wizards:wand_novice",
+   "x": 3,
+   "y": -11,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:wand_novice",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "1 charbon au-dessus d'1 bâton"
+  },
+  {
+   "cle": "cs_robe_mage",
+   "repere": "La robe de mage",
+   "icone": "wizards:wizard_robe_chest",
+   "x": 5,
+   "y": -11,
+   "apres": [
+    "cs_novice"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:wizard_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:wizard_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:wizard_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:wizard_robe_feet",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "formes d'armure en laine avec du lapis-lazuli ; robe générique des trois écoles"
+  },
+  {
+   "cle": "cs_baton_mage",
+   "repere": "Le bâton de mage",
+   "icone": "wizards:staff_wizard",
+   "x": 17,
+   "y": -15,
+   "apres": [
+    "cs_novice",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_wizard",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 quartz du Nether en haut + 2 bâtons en diagonale"
+  },
+  {
+   "cle": "cs_rune_arcane",
+   "repere": "Les runes d'arcane",
+   "icone": "runes:arcane_stone",
+   "x": 7,
+   "y": -13,
+   "apres": [
+    "cs_robe_mage"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:arcane_stone",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "1 pierre d'outil (pierre taillée brute, ardoise taillée brute ou pierre noire) + 1 éclat d'améthyste : 2 runes à la main, 8 à l'autel ; avec une perle de l'Ender, un bloc ou un amas d'améthyste : 4 ou 16"
+  },
+  {
+   "cle": "cs_baton_arcane",
+   "repere": "Le bâton d'arcane",
+   "icone": "wizards:staff_arcane",
+   "x": 9,
+   "y": -13,
+   "apres": [
+    "cs_rune_arcane"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_arcane",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "en diagonale : lingot d'or en bas, bâton au centre, perle de l'Ender en haut, 2 éclats d'améthyste autour. Version simple : baguette d'arcane (éclat d'améthyste + lingot d'or)"
+  },
+  {
+   "cle": "cs_robe_arcane",
+   "repere": "La robe d'arcane",
+   "icone": "wizards:arcane_robe_chest",
+   "x": 11,
+   "y": -13,
+   "apres": [
+    "cs_baton_arcane"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:arcane_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:arcane_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:arcane_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:arcane_robe_feet",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "formes d'armure en laine avec des perles de l'Ender"
+  },
+  {
+   "cle": "cs_arcane_neth",
+   "repere": "L'arcane en netherite",
+   "icone": "wizards:staff_netherite_arcane",
+   "x": 17,
+   "y": -13,
+   "apres": [
+    "cs_robe_arcane",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_netherite_arcane",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_arcane_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_arcane_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_arcane_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_arcane_robe_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton d'arcane et sur chaque pièce de la robe"
+  },
+  {
+   "cle": "cs_baton_cristal",
+   "repere": "Le bâton d'arcane en cristal",
+   "icone": "wizards:staff_crystal_arcane",
+   "x": 21,
+   "y": -13,
+   "apres": [
+    "cs_arcane_neth",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_crystal_arcane",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "perle de l'Ender, 2 éclats de cristal (betterend:crystal_shards), 2 lingots d'aeternium (BetterEnd : alliage terminite + netherite)"
+  },
+  {
+   "cle": "cs_baguette_feu",
+   "repere": "La baguette de feu",
+   "icone": "wizards:wand_fire",
+   "x": 7,
+   "y": -11,
+   "apres": [
+    "cs_robe_mage"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:wand_fire",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 poudre à canon + 1 lingot d'or en diagonale"
+  },
+  {
+   "cle": "cs_rune_feu",
+   "repere": "Les runes de feu",
+   "icone": "runes:fire_stone",
+   "x": 9,
+   "y": -11,
+   "apres": [
+    "cs_baguette_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:fire_stone",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "1 pierre d'outil + poudre à canon, charbon ou charbon de bois : 2 à la main, 8 à l'autel ; avec de la poudre de blaze : 4 ou 16"
+  },
+  {
+   "cle": "cs_baton_feu",
+   "repere": "Le bâton de feu",
+   "icone": "wizards:staff_fire",
+   "x": 17,
+   "y": -11,
+   "apres": [
+    "cs_rune_feu",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_fire",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "en diagonale : lingot d'or, bâton, poudre de blaze, avec 2 briques du Nether (l'objet nether_brick) autour"
+  },
+  {
+   "cle": "cs_robe_feu",
+   "repere": "La robe de feu",
+   "icone": "wizards:fire_robe_chest",
+   "x": 19,
+   "y": -11,
+   "apres": [
+    "cs_baton_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:fire_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:fire_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:fire_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:fire_robe_feet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "formes d'armure en laine avec de la poudre de blaze"
+  },
+  {
+   "cle": "cs_feu_neth",
+   "repere": "Le feu en netherite",
+   "icone": "wizards:staff_netherite_fire",
+   "x": 21,
+   "y": -11,
+   "apres": [
+    "cs_robe_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_netherite_fire",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_fire_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_fire_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_fire_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_fire_robe_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton de feu et sur chaque pièce de la robe"
+  },
+  {
+   "cle": "cs_baton_rubis",
+   "repere": "Le bâton de feu en rubis",
+   "icone": "wizards:staff_ruby_fire",
+   "x": 23,
+   "y": -11,
+   "apres": [
+    "cs_baton_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_ruby_fire",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "recette d'établi : poudre de blaze, 2 rubis du Nether (betternether:nether_ruby), 2 lingots de cincinnasite (BetterNether)"
+  },
+  {
+   "cle": "cs_rune_givre",
+   "repere": "Les runes de givre",
+   "icone": "runes:frost_stone",
+   "x": 7,
+   "y": -9,
+   "apres": [
+    "cs_robe_mage"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:frost_stone",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "1 pierre d'outil + 1 boule de neige : 2 à la main, 8 à l'autel ; avec de la glace, glace compactée ou glace bleue : 4 ou 16"
+  },
+  {
+   "cle": "cs_baton_givre",
+   "repere": "Le bâton de givre",
+   "icone": "wizards:staff_frost",
+   "x": 9,
+   "y": -9,
+   "apres": [
+    "cs_rune_givre"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_frost",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "en diagonale : lingot de fer, bâton, cristaux de prismarine, avec 2 boules de neige autour. Version simple : baguette de givre (boule de neige + lingot de fer)"
+  },
+  {
+   "cle": "cs_robe_givre",
+   "repere": "La robe de givre",
+   "icone": "wizards:frost_robe_chest",
+   "x": 11,
+   "y": -9,
+   "apres": [
+    "cs_baton_givre"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:frost_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:frost_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:frost_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:frost_robe_feet",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "formes d'armure en laine avec des éclats de prismarine"
+  },
+  {
+   "cle": "cs_givre_neth",
+   "repere": "Le givre en netherite",
+   "icone": "wizards:staff_netherite_frost",
+   "x": 17,
+   "y": -9,
+   "apres": [
+    "cs_robe_givre",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_netherite_frost",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_frost_robe_head",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_frost_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_frost_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "wizards:netherite_frost_robe_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton de givre et sur chaque pièce de la robe"
+  },
+  {
+   "cle": "cs_baton_smaragdant",
+   "repere": "Le bâton de givre en smaragdant",
+   "icone": "wizards:staff_smaragdant_frost",
+   "x": 21,
+   "y": -9,
+   "apres": [
+    "cs_givre_neth",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "wizards:staff_smaragdant_frost",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "cristaux de prismarine, 2 éclats de smaragdant (betterend:smaragdant_crystal_shard), 2 lingots d'aeternium"
+  },
+  {
+   "cle": "cs_armure_paladin",
+   "repere": "L'armure de paladin",
+   "icone": "paladins:paladin_armor_chest",
+   "x": 3,
+   "y": -7,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:paladin_armor_head",
+     1
+    ],
+    [
+     "item",
+     "paladins:paladin_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "paladins:paladin_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "paladins:paladin_armor_feet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "formes d'armure en lingots de fer avec du cuivre"
+  },
+  {
+   "cle": "cs_masse_fer",
+   "repere": "La masse en fer",
+   "icone": "paladins:iron_mace",
+   "x": 5,
+   "y": -7,
+   "apres": [
+    "cs_armure_paladin"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:iron_mace",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "2 lingots de fer en diagonale + 1 bâton. Autres armes de paladin dans le même métal : claymore (4 lingots + bâton), grand marteau (4 lingots + bâton)"
+  },
+  {
+   "cle": "cs_bouclier",
+   "repere": "Le bouclier en fer",
+   "icone": "paladins:iron_kite_shield",
+   "x": 7,
+   "y": -7,
+   "apres": [
+    "cs_masse_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:iron_kite_shield",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "6 lingots de fer + 1 cuir en haut au centre"
+  },
+  {
+   "cle": "cs_masse_diam",
+   "repere": "La masse en diamant",
+   "icone": "paladins:diamond_mace",
+   "x": 9,
+   "y": -7,
+   "apres": [
+    "cs_bouclier"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:diamond_mace",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 diamants + 1 bâton ; claymore, marteau et bouclier existent aussi en diamant et en or"
+  },
+  {
+   "cle": "cs_atelier_moine",
+   "repere": "L'établi du moine",
+   "icone": "paladins:monk_workbench",
+   "x": 17,
+   "y": -7,
+   "apres": [
+    "cs_masse_diam",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:monk_workbench",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lingot d'or, larme de ghast, lingot d'or en haut + 4 andésites polies ; bloc de métier des villageois moines"
+  },
+  {
+   "cle": "cs_croise",
+   "repere": "L'armure de croisé",
+   "icone": "paladins:crusader_armor_chest",
+   "x": 19,
+   "y": -7,
+   "apres": [
+    "cs_atelier_moine"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:crusader_armor_head",
+     1
+    ],
+    [
+     "item",
+     "paladins:crusader_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "paladins:crusader_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "paladins:crusader_armor_feet",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lingots de fer et d'or ; casque, plastron et jambières prennent une larme de ghast"
+  },
+  {
+   "cle": "cs_paladin_neth",
+   "repere": "Le paladin en netherite",
+   "icone": "paladins:netherite_mace",
+   "x": 21,
+   "y": -7,
+   "apres": [
+    "cs_croise"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:netherite_mace",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_crusader_armor_head",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_crusader_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_crusader_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_crusader_armor_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur la masse en diamant et sur chaque pièce de croisé"
+  },
+  {
+   "cle": "cs_masse_rubis",
+   "repere": "La masse en rubis",
+   "icone": "paladins:ruby_mace",
+   "x": 23,
+   "y": -7,
+   "apres": [
+    "cs_paladin_neth"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:ruby_mace",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : masse en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether)"
+  },
+  {
+   "cle": "cs_masse_aeternium",
+   "repere": "La masse en aeternium",
+   "icone": "paladins:aeternium_mace",
+   "x": 27,
+   "y": -7,
+   "apres": [
+    "cs_masse_rubis",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:aeternium_mace",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "recette d'établi : 2 lingots d'aeternium (BetterEnd) + 1 bâton ; claymore, marteau et bouclier existent aussi"
+  },
+  {
+   "cle": "cs_acolyte",
+   "repere": "La baguette d'acolyte",
+   "icone": "paladins:acolyte_wand",
+   "x": 3,
+   "y": -5,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:acolyte_wand",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "4 bâtons + 1 ficelle"
+  },
+  {
+   "cle": "cs_rune_soin",
+   "repere": "Les runes de soin",
+   "icone": "runes:healing_stone",
+   "x": 5,
+   "y": -5,
+   "apres": [
+    "cs_acolyte"
+   ],
+   "taches": [
+    [
+     "item",
+     "runes:healing_stone",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "1 pierre d'outil + 1 pépite d'or : 2 à la main, 8 à l'autel ; avec un lingot d'or ou un rayon de miel : 4 ou 16"
+  },
+  {
+   "cle": "cs_baguette_sacree",
+   "repere": "La baguette sacrée",
+   "icone": "paladins:holy_wand",
+   "x": 7,
+   "y": -5,
+   "apres": [
+    "cs_rune_soin"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:holy_wand",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 lingot d'or + 1 lingot de fer en diagonale"
+  },
+  {
+   "cle": "cs_baton_sacre",
+   "repere": "Le bâton sacré",
+   "icone": "paladins:holy_staff",
+   "x": 9,
+   "y": -5,
+   "apres": [
+    "cs_baguette_sacree"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:holy_staff",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 lingots d'or + 2 lingots de fer"
+  },
+  {
+   "cle": "cs_robe_pretre",
+   "repere": "La robe de prêtre",
+   "icone": "paladins:priest_robe_chest",
+   "x": 11,
+   "y": -5,
+   "apres": [
+    "cs_baton_sacre"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:priest_robe_head",
+     1
+    ],
+    [
+     "item",
+     "paladins:priest_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "paladins:priest_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "paladins:priest_robe_feet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "formes d'armure en laine avec des chaînes"
+  },
+  {
+   "cle": "cs_baton_sacre_diam",
+   "repere": "Le bâton sacré en diamant",
+   "icone": "paladins:diamond_holy_staff",
+   "x": 13,
+   "y": -5,
+   "apres": [
+    "cs_robe_pretre"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:diamond_holy_staff",
+     1
+    ]
+   ],
+   "xp": 70,
+   "note": "3 diamants + 2 lingots d'or ; la baguette sacrée existe aussi en diamant (1 diamant + 1 lingot d'or)"
+  },
+  {
+   "cle": "cs_robe_prieur",
+   "repere": "La robe de prieur",
+   "icone": "paladins:prior_robe_chest",
+   "x": 17,
+   "y": -5,
+   "apres": [
+    "cs_baton_sacre_diam",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:prior_robe_head",
+     1
+    ],
+    [
+     "item",
+     "paladins:prior_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "paladins:prior_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "paladins:prior_robe_feet",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "laine et lingots d'or ; capuche, robe et jambières prennent une larme de ghast"
+  },
+  {
+   "cle": "cs_pretre_neth",
+   "repere": "Le prêtre en netherite",
+   "icone": "paladins:netherite_holy_staff",
+   "x": 19,
+   "y": -5,
+   "apres": [
+    "cs_robe_prieur"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:netherite_holy_staff",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_prior_robe_head",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_prior_robe_chest",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_prior_robe_legs",
+     1
+    ],
+    [
+     "item",
+     "paladins:netherite_prior_robe_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur le bâton sacré en diamant et sur chaque pièce de prieur"
+  },
+  {
+   "cle": "cs_baton_sacre_rubis",
+   "repere": "Le bâton sacré en rubis",
+   "icone": "paladins:ruby_holy_staff",
+   "x": 21,
+   "y": -5,
+   "apres": [
+    "cs_robe_prieur"
+   ],
+   "taches": [
+    [
+     "item",
+     "paladins:ruby_holy_staff",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "recette d'établi : 2 rubis du Nether, 1 larme de ghast, 2 lingots de cincinnasite (BetterNether)"
+  },
+  {
+   "cle": "cs_atelier_armes",
+   "repere": "Le poste d'armes",
+   "icone": "rogues:arms_workbench",
+   "x": 3,
+   "y": -3,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:arms_workbench",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "papier, lingot de fer, laine en haut + 3 planches ; bloc de métier des villageois marchands d'armes"
+  },
+  {
+   "cle": "cs_armure_voleur",
+   "repere": "L'armure de voleur",
+   "icone": "rogues:rogue_armor_chest",
+   "x": 5,
+   "y": -3,
+   "apres": [
+    "cs_atelier_armes"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:rogue_armor_head",
+     1
+    ],
+    [
+     "item",
+     "rogues:rogue_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "rogues:rogue_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "rogues:rogue_armor_feet",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "cuir et laine ; le masque prend une teinture rouge"
+  },
+  {
+   "cle": "cs_dague_fer",
+   "repere": "La dague en fer",
+   "icone": "rogues:iron_dagger",
+   "x": 7,
+   "y": -3,
+   "apres": [
+    "cs_armure_voleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:iron_dagger",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 lingot de fer + 1 bâton en diagonale ; la première dague se fait en silex ; autre arme de voleur : la faucille (2 lingots + bâton)"
+  },
+  {
+   "cle": "cs_armure_assassin",
+   "repere": "L'armure d'assassin",
+   "icone": "rogues:assassin_armor_chest",
+   "x": 9,
+   "y": -3,
+   "apres": [
+    "cs_dague_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:assassin_armor_head",
+     1
+    ],
+    [
+     "item",
+     "rogues:assassin_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "rogues:assassin_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "rogues:assassin_armor_feet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "peaux de lapin, poches d'encre et lingots d'or"
+  },
+  {
+   "cle": "cs_dague_diam",
+   "repere": "La dague en diamant",
+   "icone": "rogues:diamond_dagger",
+   "x": 11,
+   "y": -3,
+   "apres": [
+    "cs_armure_assassin"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:diamond_dagger",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 diamant + 1 bâton ; la faucille existe aussi en diamant"
+  },
+  {
+   "cle": "cs_voleur_neth",
+   "repere": "Le voleur en netherite",
+   "icone": "rogues:netherite_dagger",
+   "x": 17,
+   "y": -3,
+   "apres": [
+    "cs_dague_diam",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:netherite_dagger",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_assassin_armor_head",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_assassin_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_assassin_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_assassin_armor_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur la dague en diamant et sur chaque pièce d'assassin"
+  },
+  {
+   "cle": "cs_dague_rubis",
+   "repere": "La dague en rubis",
+   "icone": "rogues:ruby_dagger",
+   "x": 19,
+   "y": -3,
+   "apres": [
+    "cs_voleur_neth"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:ruby_dagger",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : dague en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether)"
+  },
+  {
+   "cle": "cs_dague_aeternium",
+   "repere": "La dague en aeternium",
+   "icone": "rogues:aeternium_dagger",
+   "x": 23,
+   "y": -3,
+   "apres": [
+    "cs_dague_rubis",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:aeternium_dagger",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "recette d'établi : 1 lingot d'aeternium (BetterEnd) + 1 bâton ; faucille, double hache et glaive existent aussi"
+  },
+  {
+   "cle": "cs_hache_pierre",
+   "repere": "La double hache en pierre",
+   "icone": "rogues:stone_double_axe",
+   "x": 3,
+   "y": -1,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:stone_double_axe",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "4 pierres d'outil + 3 bâtons au centre"
+  },
+  {
+   "cle": "cs_armure_guerrier",
+   "repere": "L'armure de guerrier",
+   "icone": "rogues:warrior_armor_chest",
+   "x": 5,
+   "y": -1,
+   "apres": [
+    "cs_hache_pierre"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:warrior_armor_head",
+     1
+    ],
+    [
+     "item",
+     "rogues:warrior_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "rogues:warrior_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "rogues:warrior_armor_feet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lingots de fer et cuir ; le plastron prend 2 ficelles"
+  },
+  {
+   "cle": "cs_hache_fer",
+   "repere": "La double hache en fer",
+   "icone": "rogues:iron_double_axe",
+   "x": 7,
+   "y": -1,
+   "apres": [
+    "cs_armure_guerrier"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:iron_double_axe",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 lingots de fer + 3 bâtons ; autre arme de guerrier : le glaive (3 lingots + 2 bâtons)"
+  },
+  {
+   "cle": "cs_hache_diam",
+   "repere": "La double hache en diamant",
+   "icone": "rogues:diamond_double_axe",
+   "x": 9,
+   "y": -1,
+   "apres": [
+    "cs_hache_fer"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:diamond_double_axe",
+     1
+    ]
+   ],
+   "xp": 70,
+   "note": "4 diamants + 3 bâtons ; le glaive existe aussi en diamant"
+  },
+  {
+   "cle": "cs_berserker",
+   "repere": "L'armure de berserker",
+   "icone": "rogues:berserker_armor_chest",
+   "x": 17,
+   "y": -1,
+   "apres": [
+    "cs_hache_diam",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:berserker_armor_head",
+     1
+    ],
+    [
+     "item",
+     "rogues:berserker_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "rogues:berserker_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "rogues:berserker_armor_feet",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "chaînes et fragments de netherite, cuir sur le plastron ; le casque prend 2 cornes de chèvre"
+  },
+  {
+   "cle": "cs_guerrier_neth",
+   "repere": "Le guerrier en netherite",
+   "icone": "rogues:netherite_double_axe",
+   "x": 19,
+   "y": -1,
+   "apres": [
+    "cs_berserker"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:netherite_double_axe",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_berserker_armor_head",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_berserker_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_berserker_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "rogues:netherite_berserker_armor_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur la double hache en diamant et sur chaque pièce de berserker"
+  },
+  {
+   "cle": "cs_hache_rubis",
+   "repere": "La double hache en rubis",
+   "icone": "rogues:ruby_double_axe",
+   "x": 21,
+   "y": -1,
+   "apres": [
+    "cs_guerrier_neth"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:ruby_double_axe",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : double hache en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether)"
+  },
+  {
+   "cle": "cs_hache_aeternium",
+   "repere": "La double hache en aeternium",
+   "icone": "rogues:aeternium_double_axe",
+   "x": 25,
+   "y": -1,
+   "apres": [
+    "cs_hache_rubis",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "rogues:aeternium_double_axe",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "recette d'établi : 4 lingots d'aeternium (BetterEnd) + 3 bâtons"
+  },
+  {
+   "cle": "cs_atelier_archer",
+   "repere": "L'établi d'archerie",
+   "icone": "archers:archers_workbench",
+   "x": 3,
+   "y": 1,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:archers_workbench",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ficelle, flèche, cuir en haut + 3 planches ; bloc de métier des villageois artisans archers"
+  },
+  {
+   "cle": "cs_armure_archer",
+   "repere": "La tunique d'archer",
+   "icone": "archers:archer_armor_chest",
+   "x": 5,
+   "y": 1,
+   "apres": [
+    "cs_atelier_archer"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:archer_armor_head",
+     1
+    ],
+    [
+     "item",
+     "archers:archer_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "archers:archer_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "archers:archer_armor_feet",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "cuir et chaînes"
+  },
+  {
+   "cle": "cs_arc_composite",
+   "repere": "L'arc long composite",
+   "icone": "archers:composite_longbow",
+   "x": 7,
+   "y": 1,
+   "apres": [
+    "cs_armure_archer"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:composite_longbow",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "forme d'un arc : 2 bâtons, 3 ficelles, 1 os au milieu"
+  },
+  {
+   "cle": "cs_carquois",
+   "repere": "Le carquois",
+   "icone": "archers:small_quiver",
+   "x": 9,
+   "y": 1,
+   "apres": [
+    "cs_arc_composite"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:small_quiver",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 cuirs + 2 ficelles ; équipé, il fournit les flèches. Carquois de chasse : peaux de lapin + 1 lingot d'or"
+  },
+  {
+   "cle": "cs_arc_meca",
+   "repere": "L'arc court mécanique",
+   "icone": "archers:mechanic_shortbow",
+   "x": 11,
+   "y": 1,
+   "apres": [
+    "cs_carquois"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:mechanic_shortbow",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 lingots de fer, 3 ficelles, 1 redstone"
+  },
+  {
+   "cle": "cs_arbalete_rapide",
+   "repere": "L'arbalète rapide",
+   "icone": "archers:rapid_crossbow",
+   "x": 13,
+   "y": 1,
+   "apres": [
+    "cs_arc_meca"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:rapid_crossbow",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 lingots de fer, 2 ficelles, 1 redstone, 1 crochet"
+  },
+  {
+   "cle": "cs_armure_ranger",
+   "repere": "La tunique de rôdeur",
+   "icone": "archers:ranger_armor_chest",
+   "x": 5,
+   "y": 3,
+   "apres": [
+    "cs_armure_archer"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:ranger_armor_head",
+     1
+    ],
+    [
+     "item",
+     "archers:ranger_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "archers:ranger_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "archers:ranger_armor_feet",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "cuir et peaux de lapin ; capuche, tunique et jambières prennent des écailles de tortue (turtle_scute)"
+  },
+  {
+   "cle": "cs_arc_royal",
+   "repere": "L'arc long royal",
+   "icone": "archers:royal_longbow",
+   "x": 7,
+   "y": 3,
+   "apres": [
+    "cs_arc_composite"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:royal_longbow",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 lingots d'or, 3 ficelles, 1 diamant"
+  },
+  {
+   "cle": "cs_arbalete_lourde",
+   "repere": "L'arbalète lourde",
+   "icone": "archers:heavy_crossbow",
+   "x": 13,
+   "y": 3,
+   "apres": [
+    "cs_arbalete_rapide"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:heavy_crossbow",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "3 lingots de fer, 2 ficelles, 1 diamant, 1 crochet"
+  },
+  {
+   "cle": "cs_archer_neth",
+   "repere": "L'archer en netherite",
+   "icone": "archers:netherite_longbow",
+   "x": 17,
+   "y": 1,
+   "apres": [
+    "cs_arc_royal",
+    "cs_armure_ranger",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:netherite_longbow",
+     1
+    ],
+    [
+     "item",
+     "archers:netherite_ranger_armor_head",
+     1
+    ],
+    [
+     "item",
+     "archers:netherite_ranger_armor_chest",
+     1
+    ],
+    [
+     "item",
+     "archers:netherite_ranger_armor_legs",
+     1
+    ],
+    [
+     "item",
+     "archers:netherite_ranger_armor_feet",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : modèle d'amélioration en netherite + lingot de netherite, sur l'arc long royal et sur chaque pièce de rôdeur ; même amélioration pour l'arc court mécanique et les deux arbalètes"
+  },
+  {
+   "cle": "cs_carquois_bataille",
+   "repere": "Le carquois de bataille",
+   "icone": "archers:large_quiver",
+   "x": 19,
+   "y": 1,
+   "apres": [
+    "cs_archer_neth"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:large_quiver",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "2 ficelles, 2 cuirs, 1 fragment de netherite, 1 étoile du Nether"
+  },
+  {
+   "cle": "cs_arbalete_rubis",
+   "repere": "L'arbalète lourde en rubis",
+   "icone": "archers:ruby_heavy_crossbow",
+   "x": 21,
+   "y": 1,
+   "apres": [
+    "cs_archer_neth",
+    "cs_arbalete_lourde"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:ruby_heavy_crossbow",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "table de forgeron : arbalète lourde en netherite + modèle d'amélioration en netherite + rubis du Nether (BetterNether) ; il faut donc d'abord passer l'arbalète lourde en netherite"
+  },
+  {
+   "cle": "cs_arc_cristal",
+   "repere": "L'arc long en cristal",
+   "icone": "archers:crystal_longbow",
+   "x": 25,
+   "y": 1,
+   "apres": [
+    "cs_archer_neth",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "archers:crystal_longbow",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "recette d'établi : 4 éclats de cristal (betterend:crystal_shards), 1 lingot d'aeternium, 3 ficelles"
+  },
+  {
+   "cle": "cs_kit",
+   "repere": "Le kit de joaillier",
+   "icone": "jewelry:jewelers_kit",
+   "x": 3,
+   "y": 5,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:jewelers_kit",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot de cuivre, lingot de fer, lingot d'or en haut + 3 planches ; taille les gemmes pour les loger dans les emplacements d'équipement"
+  },
+  {
+   "cle": "cs_anneau_cuivre",
+   "repere": "Le premier anneau",
+   "icone": "jewelry:copper_ring",
+   "x": 5,
+   "y": 5,
+   "apres": [
+    "cs_kit"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:copper_ring",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "4 lingots de cuivre en losange ; même forme en fer et en or ; les anneaux et colliers se portent dans les emplacements Curios"
+  },
+  {
+   "cle": "cs_gemmes",
+   "repere": "Les gemmes",
+   "icone": "jewelry:ruby",
+   "x": 7,
+   "y": 5,
+   "apres": [
+    "cs_anneau_cuivre"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:ruby",
+     1
+    ],
+    [
+     "item",
+     "jewelry:topaz",
+     1
+    ],
+    [
+     "item",
+     "jewelry:citrine",
+     1
+    ],
+    [
+     "item",
+     "jewelry:jade",
+     1
+    ],
+    [
+     "item",
+     "jewelry:sapphire",
+     1
+    ],
+    [
+     "item",
+     "jewelry:tanzanite",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "filons de gemmes (jewelry:gem_vein, version ardoise des abîmes en profondeur) générés sous terre dans tout l'Overworld ; la table de butin du filon donne les six gemmes, plus avec Fortune"
+  },
+  {
+   "cle": "cs_anneau_gemme",
+   "repere": "L'anneau à gemme",
+   "icone": "jewelry:ruby_ring",
+   "x": 9,
+   "y": 5,
+   "apres": [
+    "cs_gemmes"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:ruby_ring",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gemme en haut + 3 lingots d'or ; même recette avec chaque gemme, chacune donne un bonus différent (config jewelry/items_v8.json)"
+  },
+  {
+   "cle": "cs_collier_gemme",
+   "repere": "Le collier à gemme",
+   "icone": "jewelry:topaz_necklace",
+   "x": 11,
+   "y": 5,
+   "apres": [
+    "cs_anneau_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:topaz_necklace",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "en colonne : ficelle, lingot d'or, gemme ; même recette avec chaque gemme, ainsi qu'avec un diamant ou une émeraude"
+  },
+  {
+   "cle": "cs_monture",
+   "repere": "La monture de sertissage",
+   "icone": "jewelry:socket_mount",
+   "x": 13,
+   "y": 5,
+   "apres": [
+    "cs_collier_gemme"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:socket_mount",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "diamant au centre, 4 lingots de fer, 4 lingots d'or ; à l'enclume, ajoute un emplacement à une pièce d'armure ; une gemme taillée au kit s'y insère à l'enclume"
+  },
+  {
+   "cle": "cs_anneau_neth",
+   "repere": "Les bijoux en netherite",
+   "icone": "jewelry:netherite_ruby_ring",
+   "x": 17,
+   "y": 5,
+   "apres": [
+    "cs_monture",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "jewelry:netherite_ruby_ring",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "recette d'établi : gemme en haut, 2 lingots d'or, 1 lingot de netherite en bas ; collier : ficelle, lingot de netherite entre 2 pépites d'or, gemme ; même recette avec chaque gemme"
+  },
+  {
+   "cle": "cs_gabarit",
+   "repere": "Le modèle d'armure épique",
+   "icone": "armory_rpgs:epic_armor_upgrade",
+   "x": 3,
+   "y": 7,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "armory_rpgs:epic_armor_upgrade",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "butin seulement (catégorie rpg_series tier_5_armors, avec les cristaux) : boss, dont le Ferrous Wroughtnaut, le Frostmaw, le Warden, le Wither, Ignis, la Netherite Monstrosity et l'Ender Dragon, et trésors des cités de l'End ; se duplique avec 7 diamants (1 modèle → 2)"
+  },
+  {
+   "cle": "cs_cristal",
+   "repere": "Le cristal d'amélioration",
+   "icone": "armory_rpgs:conqueror_upgrade_crystal",
+   "x": 5,
+   "y": 7,
+   "apres": [
+    "cs_gabarit"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "mêmes sources que le modèle. Conquérant : mage d'arcane et de feu ; Vainqueur (vanquisher) : mage de givre et archer ; Rédempteur : paladin et prêtre ; Champion : voleur et guerrier. Chaque cristal existe en « perdu » et en « oublié », qui donnent deux ensembles différents"
+  },
+  {
+   "cle": "cs_armure_epique",
+   "repere": "L'armure épique",
+   "icone": "armory_rpgs:astral_robe_chest",
+   "x": 7,
+   "y": 7,
+   "apres": [
+    "cs_cristal"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : modèle d'armure épique + pièce d'armure de classe du deuxième rang (robe d'arcane, de feu, de givre, prieur, croisé, assassin, berserker, rôdeur), en version normale ou netherite, + cristal ; une pièce à la fois"
+  },
+  {
+   "cle": "cs_arme_unique",
+   "repere": "Les armes uniques",
+   "icone": "arsenal:unique_claymore_1",
+   "x": 9,
+   "y": 7,
+   "apres": [
+    "cs_table"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "armes du mod Arsenal : aucune recette, butin seulement (catégorie rpg_series tier_5_weapons : boss et trésors des cités de l'End)",
+   "facultative": true
+  },
+  {
+   "cle": "cs_armes_aether",
+   "repere": "Les armes de l'Aether",
+   "icone": "paladins:aether_claymore",
+   "x": 17,
+   "y": 7,
+   "apres": [
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "note": "aucune recette : butin des donjons d'argent et d'or de l'Aether et de la citadelle olympienne (config rpg_series, thème aether) ; une arme par type pour chaque classe",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": -6.5,
+   "y": -2
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -13
+  },
+  {
+   "quete": "p_palier3",
+   "x": 19,
+   "y": -13
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -11
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -9
+  },
+  {
+   "quete": "p_palier3",
+   "x": 19,
+   "y": -9
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -7
+  },
+  {
+   "quete": "p_palier3",
+   "x": 25,
+   "y": -7
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -5
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -3
+  },
+  {
+   "quete": "p_palier3",
+   "x": 21,
+   "y": -3
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": -1
+  },
+  {
+   "quete": "p_palier3",
+   "x": 23,
+   "y": -1
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": 1
+  },
+  {
+   "quete": "p_palier3",
+   "x": 23,
+   "y": 1
+  },
+  {
+   "quete": "p_palier2",
+   "x": 15,
+   "y": 5
+  },
+  {
+   "quete": "p_palier4",
+   "x": 15,
+   "y": 7
+  }
+ ]
+}

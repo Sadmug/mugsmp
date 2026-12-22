@@ -1,0 +1,490 @@
+{
+ "nom": "paliers",
+ "repere": "Les paliers",
+ "icone": "minecraft:ender_eye",
+ "groupe": "serveur",
+ "ordre": 10,
+ "quetes": [
+  {
+   "cle": "p_fer",
+   "repere": "Se préparer",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "minecraft:iron_helmet",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_chestplate",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_leggings",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_boots",
+     1
+    ],
+    [
+     "item",
+     "minecraft:shield",
+     1
+    ]
+   ],
+   "xp": 30,
+   "icone": "minecraft:iron_chestplate"
+  },
+  {
+   "cle": "p_wroughtnaut",
+   "repere": "Le Ferrous Wroughtnaut",
+   "x": 2.5,
+   "y": -1.5,
+   "apres": [
+    "p_fer"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:ferrous_wroughtnaut"
+    ]
+   ],
+   "xp": 100,
+   "icone": "mowziesmobs:wroughtnaut_spawn_egg"
+  },
+  {
+   "cle": "p_frostmaw",
+   "repere": "Le Frostmaw",
+   "x": 2.5,
+   "y": 1.5,
+   "apres": [
+    "p_fer"
+   ],
+   "taches": [
+    [
+     "kill",
+     "mowziesmobs:frostmaw"
+    ]
+   ],
+   "xp": 100,
+   "icone": "mowziesmobs:frostmaw_spawn_egg"
+  },
+  {
+   "cle": "p_palier2",
+   "repere": "Palier 2",
+   "x": 5.5,
+   "y": 0,
+   "apres": [
+    "p_wroughtnaut",
+    "p_frostmaw"
+   ],
+   "taches": [
+    [
+     "palier"
+    ]
+   ],
+   "xp": 200,
+   "forme": "gear",
+   "taille": 3,
+   "icone": "minecraft:netherrack"
+  },
+  {
+   "cle": "p_nether_portail",
+   "repere": "Portail du Nether",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:obsidian",
+     10
+    ],
+    [
+     "item",
+     "minecraft:flint_and_steel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "icone": "minecraft:obsidian"
+  },
+  {
+   "cle": "p_nether",
+   "repere": "Le Nether",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "p_nether_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "minecraft:the_nether"
+    ]
+   ],
+   "xp": 50,
+   "icone": "minecraft:netherrack"
+  },
+  {
+   "cle": "p_twilight_portail",
+   "repere": "Portail de la Twilight Forest",
+   "x": 8.5,
+   "y": -3.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "icone": "minecraft:diamond"
+  },
+  {
+   "cle": "p_twilight",
+   "repere": "La Twilight Forest",
+   "x": 10.5,
+   "y": -3.5,
+   "apres": [
+    "p_twilight_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "twilightforest:twilight_forest"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "icone": "twilightforest:twilight_oak_sapling"
+  },
+  {
+   "cle": "p_bumble_portail",
+   "repere": "Entrée de la Bumblezone",
+   "x": 8.5,
+   "y": 3.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "icone": "minecraft:bee_nest"
+  },
+  {
+   "cle": "p_bumblezone",
+   "repere": "La Bumblezone",
+   "x": 10.5,
+   "y": 3.5,
+   "apres": [
+    "p_bumble_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "the_bumblezone:the_bumblezone"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "icone": "minecraft:honeycomb_block"
+  },
+  {
+   "cle": "p_ignis",
+   "repere": "Ignis",
+   "x": 13,
+   "y": -1.5,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:ignis"
+    ]
+   ],
+   "xp": 200,
+   "icone": "cataclysm:ignis_spawn_egg"
+  },
+  {
+   "cle": "p_monstrosity",
+   "repere": "La Netherite Monstrosity",
+   "x": 13,
+   "y": 1.5,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:netherite_monstrosity"
+    ]
+   ],
+   "xp": 200,
+   "icone": "cataclysm:netherite_monstrosity_spawn_egg"
+  },
+  {
+   "cle": "p_palier3",
+   "repere": "Palier 3",
+   "x": 16,
+   "y": 0,
+   "apres": [
+    "p_ignis",
+    "p_monstrosity"
+   ],
+   "taches": [
+    [
+     "palier"
+    ]
+   ],
+   "xp": 300,
+   "forme": "gear",
+   "taille": 3,
+   "icone": "minecraft:end_stone"
+  },
+  {
+   "cle": "p_undergarden_portail",
+   "repere": "Portail de l'Undergarden",
+   "x": 19,
+   "y": -3.5,
+   "apres": [
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:stone_bricks",
+     10
+    ],
+    [
+     "item",
+     "undergarden:catalyst",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "icone": "undergarden:catalyst"
+  },
+  {
+   "cle": "p_undergarden",
+   "repere": "L'Undergarden",
+   "x": 21,
+   "y": -3.5,
+   "apres": [
+    "p_undergarden_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "undergarden:undergarden"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "icone": "undergarden:deepturf_block"
+  },
+  {
+   "cle": "p_otherside_portail",
+   "repere": "Portail de l'Otherside",
+   "x": 19,
+   "y": 3.5,
+   "apres": [
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "deeperdarker:heart_of_the_deep",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "icone": "deeperdarker:heart_of_the_deep"
+  },
+  {
+   "cle": "p_otherside",
+   "repere": "L'Otherside",
+   "x": 21,
+   "y": 3.5,
+   "apres": [
+    "p_otherside_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "deeperdarker:otherside"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "icone": "deeperdarker:sculk_stone"
+  },
+  {
+   "cle": "p_yeux",
+   "repere": "Douze yeux",
+   "x": 19,
+   "y": 0,
+   "apres": [
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 50,
+   "icone": "minecraft:end_portal_frame"
+  },
+  {
+   "cle": "p_end",
+   "repere": "L'End",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "p_yeux"
+   ],
+   "taches": [
+    [
+     "dim",
+     "minecraft:the_end"
+    ]
+   ],
+   "xp": 150,
+   "icone": "minecraft:end_stone"
+  },
+  {
+   "cle": "p_dragon",
+   "repere": "L'Ender Dragon",
+   "x": 23.5,
+   "y": 0,
+   "apres": [
+    "p_end"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:ender_dragon"
+    ]
+   ],
+   "xp": 500,
+   "forme": "hexagon",
+   "taille": 2,
+   "icone": "minecraft:dragon_head"
+  },
+  {
+   "cle": "p_palier4",
+   "repere": "Palier 4",
+   "x": 26.5,
+   "y": 0,
+   "apres": [
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "palier"
+    ]
+   ],
+   "xp": 500,
+   "forme": "gear",
+   "taille": 3,
+   "icone": "minecraft:elytra"
+  },
+  {
+   "cle": "p_aether_portail",
+   "repere": "Portail de l'Aether",
+   "x": 29.5,
+   "y": -1.5,
+   "apres": [
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:glowstone",
+     10
+    ],
+    [
+     "item",
+     "minecraft:water_bucket",
+     1
+    ]
+   ],
+   "xp": 50,
+   "icone": "minecraft:glowstone"
+  },
+  {
+   "cle": "p_aether",
+   "repere": "L'Aether",
+   "x": 31.5,
+   "y": -1.5,
+   "apres": [
+    "p_aether_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "aether:the_aether"
+    ]
+   ],
+   "xp": 100,
+   "icone": "aether:aether_grass_block"
+  },
+  {
+   "cle": "p_starlight_portail",
+   "repere": "Portail de Starlight",
+   "x": 29.5,
+   "y": 1.5,
+   "apres": [
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:orb_of_prophecy",
+     1
+    ]
+   ],
+   "xp": 50,
+   "icone": "eternal_starlight:orb_of_prophecy"
+  },
+  {
+   "cle": "p_starlight",
+   "repere": "Eternal Starlight",
+   "x": 31.5,
+   "y": 1.5,
+   "apres": [
+    "p_starlight_portail"
+   ],
+   "taches": [
+    [
+     "dim",
+     "eternal_starlight:starlight"
+    ]
+   ],
+   "xp": 100,
+   "icone": "eternal_starlight:grimstone"
+  }
+ ],
+ "rappels": []
+}

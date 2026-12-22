@@ -1,0 +1,736 @@
+{
+ "nom": "diesel",
+ "repere": "Moteurs diesel",
+ "icone": "createdieselgenerators:diesel_engine",
+ "groupe": "tech",
+ "ordre": 31,
+ "quetes": [
+  {
+   "cle": "di_couvercle",
+   "repere": "Le couvercle de bassin",
+   "icone": "createdieselgenerators:basin_lid",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:basin_lid",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Prérequis hors chapitre : Create de base (alliage d'andésite, bassin, presse, mixeur, scie mécanique, tuyaux, pompe). Établi : 3 alliages d'andésite + 1 horloge. Posé sur un bassin, il en fait une station de fermentation. Les moteurs, la distillation et le chevalet sont au palier 3 ; la fermentation et les outils sont libres dès le palier 1.",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "di_ethanol",
+   "repere": "L'éthanol",
+   "icone": "createdieselgenerators:ethanol_bucket",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "di_couvercle"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:ethanol_bucket",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Bassin + couvercle : 1 objet fermentable (sucre, pomme, pomme de terre, canne à sucre) + 1 poudre d'os = 200 mB d'éthanol. Un seau en demande 1000."
+  },
+  {
+   "cle": "di_fermenteur",
+   "repere": "Le fermenteur de masse",
+   "icone": "createdieselgenerators:bulk_fermenter",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "di_ethanol"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:bulk_fermenter",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : alliage d'andésite, tonneau en bois, alliage d'andésite (en ligne). Même recette de fermentation, mais 400 mB au lieu de 200. Fait aussi de la pulpe, et de la lave à partir de pierre s'il est chauffé."
+  },
+  {
+   "cle": "di_huile",
+   "repere": "L'huile végétale",
+   "icone": "createdieselgenerators:plant_oil_bucket",
+   "x": 2.5,
+   "y": -2,
+   "apres": [
+    "di_couvercle"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:plant_oil_bucket",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Compactage (presse sur bassin) de graines (tag c:seeds) : 100 mB d'huile par graine. Sert de carburant et entre dans le biodiesel."
+  },
+  {
+   "cle": "di_biodiesel",
+   "repere": "Le biodiesel",
+   "icone": "createdieselgenerators:biodiesel_bucket",
+   "x": 4.5,
+   "y": -2,
+   "apres": [
+    "di_huile",
+    "di_ethanol"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:biodiesel_bucket",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Mixeur : 100 mB d'huile végétale + 100 mB d'éthanol = 200 mB de biodiesel. C'est un carburant de moteur (types reconnus par le mod : biodiesel, diesel, essence, éthanol, huile végétale) obtenu sans pétrole.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "di_bidon",
+   "repere": "Le bidon",
+   "icone": "createdieselgenerators:canister",
+   "x": 6.75,
+   "y": -2,
+   "apres": [
+    "di_biodiesel"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:canister",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : 2 alliages d'andésite, 1 tonneau, 3 plaques de fer. Réservoir posable qui garde son contenu quand on le ramasse."
+  },
+  {
+   "cle": "di_baril",
+   "repere": "Le baril",
+   "icone": "createdieselgenerators:oil_barrel",
+   "x": 8.75,
+   "y": -2,
+   "apres": [
+    "di_bidon"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:oil_barrel",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : plaque de fer, tonneau, plaque de fer. Stocke des fluides, se pose couché ou debout, se teint."
+  },
+  {
+   "cle": "di_poutre",
+   "repere": "Les poutrelles d'andésite",
+   "icone": "createdieselgenerators:andesite_girder",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "di_couvercle"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:andesite_girder",
+     6
+    ]
+   ],
+   "xp": 15,
+   "note": "Établi : alliage d'andésite, arbre, alliage d'andésite = 6 poutrelles. Décor et structure ; se déclinent en entretoises.",
+   "facultative": true
+  },
+  {
+   "cle": "di_ciment",
+   "repere": "Le ciment liquide",
+   "icone": "createdieselgenerators:white_cement_bucket",
+   "x": 2.5,
+   "y": -4.5,
+   "apres": [
+    "di_poutre"
+   ],
+   "taches": [
+    [
+     "choix",
+     "createdieselgenerators:{couleur}_cement_bucket",
+     1,
+     "Seau de ciment (couleur au choix)"
+    ]
+   ],
+   "xp": 20,
+   "note": "Mixeur : 1 poudre de béton + 100 mB d'eau = 1000 mB de ciment de la même couleur (16 couleurs). Les tuyaux enrobés de béton du mod portent les mêmes couleurs ; leur fabrication n'apparaît pas dans les recettes du fichier.",
+   "facultative": true
+  },
+  {
+   "cle": "di_sac",
+   "repere": "Le sac du poseur de rails",
+   "icone": "createdieselgenerators:track_layers_bag",
+   "x": 0,
+   "y": -4.5,
+   "apres": [
+    "di_poutre"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:track_layers_bag",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Établi : ficelle, 3 cuirs, alliage d'andésite. Transporte beaucoup de rails ; ne fait ni pentes, ni virages. Les rails de Create eux-mêmes demandent le palier 2.",
+   "facultative": true
+  },
+  {
+   "cle": "di_marteau",
+   "repere": "Le marteau",
+   "icone": "createdieselgenerators:hammer",
+   "x": 2.5,
+   "y": 2,
+   "apres": [
+    "di_couvercle"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:hammer",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : 3 alliages d'andésite, 4 lingots de fer, 2 bâtons. Presse à la main l'objet tenu en main secondaire : lingot de fer, cuivre, or, laiton ou zinc en plaque."
+  },
+  {
+   "cle": "di_pince",
+   "repere": "La pince coupante",
+   "icone": "createdieselgenerators:wire_cutters",
+   "x": 4.5,
+   "y": 2,
+   "apres": [
+    "di_marteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:wire_cutters",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Établi : 2 plaques de fer, alliage d'andésite, 2 bâtons. Coupe l'objet tenu en main secondaire : planches en bâtons, plaques en fils et lingots en tiges de Crafts & Additions."
+  },
+  {
+   "cle": "di_copeaux",
+   "repere": "Les copeaux de bois",
+   "icone": "createdieselgenerators:wood_chip",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "di_couvercle"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:wood_chip",
+     16
+    ]
+   ],
+   "xp": 15,
+   "note": "Scie mécanique sur un bâton = 1 copeau. Les roues de broyage (palier 2) en tirent beaucoup plus de n'importe quel objet en bois (bûche = 31)."
+  },
+  {
+   "cle": "di_agglo",
+   "repere": "Le bois aggloméré",
+   "icone": "createdieselgenerators:chip_wood_block",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "di_copeaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:chip_wood_block",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "Établi : 4 copeaux en carré = 1 bloc. Se décline en poutre, dalle et escalier.",
+   "facultative": true
+  },
+  {
+   "cle": "di_moule",
+   "repere": "Le moule",
+   "icone": "createdieselgenerators:mold",
+   "x": 2.5,
+   "y": 4.5,
+   "apres": [
+    "di_copeaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:mold",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "Scie mécanique sur une plaque de fer. Quatre formes au choix : barre, lignes, chaîne, bol. Sert au moulage par compression et au coulage (tablette de chocolat avec le moule barre)."
+  },
+  {
+   "cle": "di_tole",
+   "repere": "Les panneaux de tôle",
+   "icone": "createdieselgenerators:sheet_metal_panel",
+   "x": 4.5,
+   "y": 4.5,
+   "apres": [
+    "di_moule"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:sheet_metal_panel",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "Moulage par compression avec le moule « lignes » : 1 plaque de fer = 4 panneaux. Autres moulages : seau (bol + plaque de fer), chaîne (6 pépites de fer), bâtons et bol en copeaux. La façon de poser le moule sur la presse n'a pas été vérifiée dans les fichiers."
+  },
+  {
+   "cle": "di_piston",
+   "repere": "Les pistons de moteur",
+   "icone": "createdieselgenerators:engine_piston",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "di_fermenteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:engine_piston",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi, en diagonale : alliage d'andésite, arbre (ou tige de fer), pépite de zinc = 2 pistons. Le moteur diesel en demande 2."
+  },
+  {
+   "cle": "di_scanner",
+   "repere": "Le détecteur de pétrole",
+   "icone": "createdieselgenerators:oil_scanner",
+   "x": 6.5,
+   "y": 2.5,
+   "apres": [
+    "di_piston"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:oil_scanner",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 2 alliages d'andésite, horloge, 2 plaques de fer, 2 lingots de fer. Clic droit : indique la quantité de pétrole brut du tronçon (rien, moyen, élevé). La quantité dépend du biome. Fabricable dès le palier 1 pour repérer un site."
+  },
+  {
+   "cle": "di_roulement",
+   "repere": "Les roulements de chevalet",
+   "icone": "createdieselgenerators:pumpjack_bearing",
+   "x": 8.5,
+   "y": 2.5,
+   "apres": [
+    "di_scanner"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:pumpjack_bearing",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 4 alliages d'andésite, 4 lingots de zinc, 1 roulement mécanique au centre. Le chevalet en demande deux : un pour le balancier, un côté manivelle."
+  },
+  {
+   "cle": "di_tete",
+   "repere": "La tête et le puits",
+   "icone": "createdieselgenerators:pumpjack_head",
+   "x": 11,
+   "y": 4.5,
+   "apres": [
+    "di_roulement"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:pumpjack_head",
+     1
+    ],
+    [
+     "item",
+     "createdieselgenerators:pumpjack_hole",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Tête : 4 alliages d'andésite, 2 lingots de zinc, 1 algue séchée. Puits : carter en cuivre, 2 chaînes, 2 tuyaux. Sous la tête, creuser jusqu'à la bedrock, poser une colonne de tuyaux droits et le puits en haut. Coller le balancier à la colle forte."
+  },
+  {
+   "cle": "di_briquet",
+   "repere": "Le briquet",
+   "icone": "createdieselgenerators:lighter",
+   "x": 2.5,
+   "y": 7,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:lighter",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 5 plaques de laiton, briquet à silex, ficelle, alliage d'andésite. Se remplit de carburant liquide au bec verseur."
+  },
+  {
+   "cle": "di_bruleur",
+   "repere": "Le brûleur",
+   "icone": "createdieselgenerators:burner",
+   "x": 2.5,
+   "y": 9,
+   "apres": [
+    "di_briquet"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:burner",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Établi : 2 briquets à silex, lingot de laiton, arbre, 2 alliages d'andésite, brûleur à blaze vide. Chauffe un bassin comme un brûleur à blaze, alimenté en liquide inflammable par tuyau ; une vanne règle le débit."
+  },
+  {
+   "cle": "di_pulverisateur",
+   "repere": "Le pulvérisateur",
+   "icone": "createdieselgenerators:chemical_sprayer",
+   "x": 4.5,
+   "y": 7,
+   "apres": [
+    "di_briquet"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:chemical_sprayer",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Fabrication mécanique : 2 poignées d'algue (3 algues séchées + alliage d'andésite), mécanisme de précision, bloc de cuivre, algue séchée, tuyau. Se remplit de n'importe quel fluide au bec verseur et le projette."
+  },
+  {
+   "cle": "di_pulv_briquet",
+   "repere": "Le lance-flammes",
+   "icone": "createdieselgenerators:chemical_sprayer_lighter",
+   "x": 6.5,
+   "y": 7,
+   "apres": [
+    "di_pulverisateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:chemical_sprayer_lighter",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Déployeur : pulvérisateur + briquet. Tente d'enflammer le fluide projeté."
+  },
+  {
+   "cle": "di_filtre",
+   "repere": "Le filtre d'entités",
+   "icone": "createdieselgenerators:entity_filter",
+   "x": 4.5,
+   "y": 9,
+   "apres": [
+    "di_pulverisateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:entity_filter",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "Établi : pépite de cuivre, laine, pépite de cuivre. Désigne les créatures visées par une tourelle."
+  },
+  {
+   "cle": "di_tourelle",
+   "repere": "La tourelle chimique",
+   "icone": "createdieselgenerators:chemical_turret",
+   "x": 6.5,
+   "y": 9,
+   "apres": [
+    "di_filtre",
+    "di_pulverisateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:chemical_turret",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Établi : mécanisme de précision, 3 plaques de cuivre, pulvérisateur, roue dentée, carter en cuivre. Alimentée en fluide et entraînée par une roue dentée ; tire sur signal de redstone, ou seule avec un filtre d'entités. Accepte un briquet en amélioration."
+  },
+  {
+   "cle": "di_moteur",
+   "repere": "Le moteur diesel",
+   "icone": "createdieselgenerators:diesel_engine",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "di_piston",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:diesel_engine",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Établi : briquet à silex, 2 pistons, bloc de laiton, 2 dalles de pierre noire polie, réservoir de fluide. Verrouillé au palier 3. Dès qu'il reçoit du carburant il produit de la rotation ; un signal de redstone l'arrête.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "di_silencieux",
+   "repere": "Le silencieux",
+   "icone": "createdieselgenerators:engine_silencer",
+   "x": 11,
+   "y": -2,
+   "apres": [
+    "di_moteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:engine_silencer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 2 plaques de fer, alliage d'andésite, 4 laines, tuyau. Amélioration à appliquer sur un moteur diesel pour le rendre silencieux."
+  },
+  {
+   "cle": "di_turbo",
+   "repere": "Le turbocompresseur",
+   "icone": "createdieselgenerators:engine_turbocharger",
+   "x": 13,
+   "y": -2,
+   "apres": [
+    "di_moteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:engine_turbocharger",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 3 alliages d'andésite, 2 lingots de zinc, 2 plaques de fer, hélice, tuyau. Amélioration qui rend le moteur plus rapide."
+  },
+  {
+   "cle": "di_modulaire",
+   "repere": "Le moteur modulaire",
+   "icone": "createdieselgenerators:large_diesel_engine",
+   "x": 13,
+   "y": 0,
+   "apres": [
+    "di_moteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:large_diesel_engine",
+     2
+    ]
+   ],
+   "xp": 150,
+   "note": "Établi : alliage d'andésite, 2 plaques de laiton, 1 moteur diesel, dalle de pierre noire polie. S'empile en ligne : la puissance augmente avec le nombre de modules."
+  },
+  {
+   "cle": "di_enorme",
+   "repere": "Le moteur géant",
+   "icone": "createdieselgenerators:huge_diesel_engine",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "di_modulaire"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:huge_diesel_engine",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "Établi : 2 alliages d'andésite, briquet à silex, 2 plaques de laiton, moteur à vapeur, bloc de laiton, 2 tuyaux. Se pose contre un arbre de transmission, comme un moteur à vapeur ; plusieurs moteurs autour du même arbre.",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "di_manivelle",
+   "repere": "La manivelle du chevalet",
+   "icone": "createdieselgenerators:pumpjack_crank",
+   "x": 11,
+   "y": 2.5,
+   "apres": [
+    "di_roulement",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:pumpjack_crank",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Fabrication mécanique : 5 alliages d'andésite, 3 lingots de zinc, 2 plaques de fer, 2 arbres. Verrouillée au palier 3. Reçoit la rotation et fait battre le balancier."
+  },
+  {
+   "cle": "di_brut",
+   "repere": "Le pétrole brut",
+   "icone": "createdieselgenerators:crude_oil_bucket",
+   "x": 13.25,
+   "y": 2.5,
+   "apres": [
+    "di_manivelle",
+    "di_tete"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:crude_oil_bucket",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Chevalet assemblé (roulements, balancier collé, tête, manivelle) au-dessus d'un tronçon pétrolifère ; le brut se soutire à la pompe mécanique.",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "di_distill",
+   "repere": "La tour de distillation",
+   "icone": "createdieselgenerators:distillation_controller",
+   "x": 15.5,
+   "y": 2.5,
+   "apres": [
+    "di_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:distillation_controller",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Établi : 2 tuyaux, horloge, 2 alliages d'andésite, plaque de fer = 4 contrôleurs. Verrouillé au palier 3. Appliquer un contrôleur sur un réservoir de fluide haut d'au moins 3 blocs ; pomper le brut en bas, chauffer dessous."
+  },
+  {
+   "cle": "di_carburants",
+   "repere": "Diesel et essence",
+   "icone": "createdieselgenerators:diesel_bucket",
+   "x": 17.5,
+   "y": 2.5,
+   "apres": [
+    "di_distill"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:diesel_bucket",
+     1
+    ],
+    [
+     "item",
+     "createdieselgenerators:gasoline_bucket",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "100 mB de brut = 50 mB de diesel + 50 mB d'essence en chauffe normale, 75 + 75 en surchauffe (brûleur à blaze nourri au gâteau de blaze).",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "di_asphalte",
+   "repere": "L'asphalte",
+   "icone": "createdieselgenerators:asphalt_block",
+   "x": 13.25,
+   "y": 4.75,
+   "apres": [
+    "di_brut"
+   ],
+   "taches": [
+    [
+     "item",
+     "createdieselgenerators:asphalt_block",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Établi : 3 sables, 4 graviers, 1 seau de brut = 8 blocs. Ou mixeur chauffé : 2 graviers + 2 sables + 100 mB de brut = 4 blocs. Dalles et escaliers à l'établi ou au tailleur de pierre.",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 0,
+   "y": 7
+  },
+  {
+   "quete": "p_palier3",
+   "x": 8.75,
+   "y": 0
+  }
+ ]
+}

@@ -1,0 +1,277 @@
+# Textes du chapitre « profondeurs » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:profondeurs]
+titre: Les profondeurs
+sous-titre:
+
+
+[pr_debut]
+# tâche : obtenir minecraft:sculk x16
+titre: Les abîmes
+sous-titre:
+
+
+[pr_glace]
+# tâche : obtenir yungscavebiomes:icicle x4
+# note : YUNG's Cave Biomes, biome frosted_caves (Overworld)
+titre: Les grottes gelées
+sous-titre:
+
+
+[pr_glace_rare]
+# tâche : obtenir yungscavebiomes:rare_ice x1
+# après : pr_glace
+# facultative
+titre: La glace rare
+sous-titre:
+
+
+[pr_lys]
+# tâche : obtenir yungscavebiomes:frost_lily x1
+# après : pr_glace_rare
+# facultative
+titre: Le lys de givre
+sous-titre:
+
+
+[pr_sable]
+# tâche : obtenir yungscavebiomes:ancient_sand x8
+# note : YUNG's Cave Biomes, biome lost_caves (Overworld)
+titre: Les grottes perdues
+sous-titre:
+
+
+[pr_gab_ancien]
+# tâche : obtenir yungscavebiomes:ancient_armor_trim_smithing_template x1
+# après : pr_sable
+# facultative
+# note : table de fouilles archaeology/sand_snapper_loot ; se copie avec diamant et grès ancien
+titre: Le gabarit Ancien
+sous-titre:
+
+
+[pr_cite]
+# tâche : obtenir minecraft:echo_shard x1
+# après : pr_debut
+# note : Deeper and Darker ajoute aux coffres de la cité (chests/ancient_city) : warden_carapace (20 %), gabarit Warden (44,7 %), gabarit résonarium (44,7 %)
+titre: La cité antique
+sous-titre:
+
+
+[pr_capteur]
+# tâche : obtenir minecraft:sculk_sensor x1
+# tâche : obtenir minecraft:sculk_catalyst x1
+# après : pr_cite
+titre: Les blocs de sculk
+sous-titre:
+
+
+[pr_boussole_r]
+# tâche : obtenir minecraft:recovery_compass x1
+# après : pr_cite
+titre: La boussole de récupération
+sous-titre:
+
+
+[pr_carapace]
+# tâche : obtenir deeperdarker:warden_carapace x1
+# après : pr_cite
+# note : coffres de la cité antique (20 %), ou 1 à 3 sur le Warden
+titre: La carapace de Warden
+sous-titre:
+
+
+[pr_boussole_a]
+# tâche : obtenir deeperdarker:ancient_compass x1
+# après : pr_carapace
+# note : boussole + carapace de Warden
+titre: La boussole antique
+sous-titre:
+
+
+[pr_warden]
+# tâche : vaincre minecraft:warden x1
+# après : pr_carapace
+# note : Deeper and Darker lui fait lâcher 1 heart_of_the_deep et 1 à 3 warden_carapace (loot_modifiers)
+titre: Le Warden
+sous-titre:
+
+
+[pr_coeur]
+# tâche : obtenir deeperdarker:heart_of_the_deep x1
+# après : pr_warden
+# note : butin du Warden ; demandé par la quête p_otherside_portail (palier 3)
+titre: Le cœur des profondeurs
+sous-titre:
+
+
+[pr_eclat]
+# tâche : obtenir deeperdarker:reinforced_echo_shard x1
+# après : pr_carapace
+# note : éclat d'écho + carapace de Warden + membrane de phantom
+titre: L'éclat d'écho renforcé
+sous-titre:
+
+
+[pr_gab_warden]
+# tâche : obtenir deeperdarker:warden_upgrade_smithing_template x1
+# après : pr_cite
+# note : coffres de la cité antique (44,7 %) et chests/ancient_temple_secret ; se copie avec diamant et sculk
+titre: Le gabarit Warden
+sous-titre:
+
+
+[pr_epee_w]
+# tâche : obtenir deeperdarker:warden_sword x1
+# après : pr_eclat, pr_gab_warden, p_nether
+# note : table de forgeron : gabarit Warden + épée en netherite + éclat d'écho renforcé
+titre: L'épée du Warden
+sous-titre:
+
+
+[pr_armure_w]
+# tâche : obtenir deeperdarker:warden_chestplate x1
+# après : pr_epee_w
+# note : gabarit Warden + plastron en netherite + éclat d'écho renforcé
+titre: L'armure du Warden
+sous-titre:
+
+
+[pr_pioche_w]
+# tâche : obtenir deeperdarker:warden_pickaxe x1
+# après : pr_epee_w
+# facultative
+titre: La pioche du Warden
+sous-titre:
+
+
+[pr_pierre]
+# tâche : obtenir deeperdarker:sculk_stone x16
+# après : p_otherside
+# note : biomes de l'Otherside (avancement explore_otherside) : deeplands, echoing_forest, overcast_columns, blooming_caverns
+titre: Les Deeplands
+sous-titre:
+
+
+[pr_gloomslate]
+# tâche : obtenir deeperdarker:gloomslate x16
+# après : pr_pierre
+titre: La gloomslate
+sous-titre:
+
+
+[pr_echo]
+# tâche : obtenir deeperdarker:echo_log x8
+# après : pr_pierre
+titre: La forêt d'écho
+sous-titre:
+
+
+[pr_bloom]
+# tâche : obtenir deeperdarker:blooming_stem x4
+# tâche : obtenir deeperdarker:bloom_berries x4
+# après : pr_pierre
+# note : les bloom_berries viennent du bloc glowing_vines_plant
+titre: Les cavernes en fleurs
+sous-titre:
+
+
+[pr_os]
+# tâche : vaincre deeperdarker:shattered x1
+# tâche : obtenir deeperdarker:sculk_bone x2
+# après : pr_echo
+titre: Les shattered
+sous-titre:
+
+
+[pr_poussiere]
+# tâche : vaincre deeperdarker:sculk_snapper x1
+# tâche : obtenir deeperdarker:soul_dust x4
+# après : pr_echo
+# note : butin des sculk_snapper et sculk_leech ; coffres du temple antique
+titre: La poussière d'âme
+sous-titre:
+
+
+[pr_verre]
+# tâche : obtenir deeperdarker:soundproof_glass x4
+# après : pr_poussiere
+# facultative
+# note : verre + poussière d'âme
+titre: Le verre insonorisé
+sous-titre:
+
+
+[pr_sludge]
+# tâche : vaincre deeperdarker:sludge x1
+# tâche : obtenir deeperdarker:resonarium x4
+# après : pr_echo
+# note : butin du sludge
+titre: Le résonarium
+sous-titre:
+
+
+[pr_gab_res]
+# tâche : obtenir deeperdarker:resonarium_upgrade_smithing_template x1
+# après : pr_sludge
+# note : ajouté aux coffres de cité antique (44,7 %), de couloir de forteresse de l'End (31,6 %), de trial chambers (28,3 %) ; aussi chests/ancient_temple_apex
+titre: Le gabarit résonarium
+sous-titre:
+
+
+[pr_res_epee]
+# tâche : obtenir deeperdarker:resonarium_plate x1
+# tâche : obtenir deeperdarker:resonarium_sword x1
+# après : pr_gab_res
+# note : plaque de résonarium (fabriquée avec du résonarium) ; table de forgeron : gabarit + épée en diamant + plaque
+titre: L'épée en résonarium
+sous-titre:
+
+
+[pr_res_armure]
+# tâche : obtenir deeperdarker:resonarium_chestplate x1
+# après : pr_res_epee
+titre: L'armure en résonarium
+sous-titre:
+
+
+[pr_traqueur]
+# tâche : vaincre deeperdarker:stalker x1
+# tâche : obtenir deeperdarker:soul_crystal x1
+# après : pr_os
+# note : le cristal d'âme tombe du stalker ; aussi coffre chests/ancient_temple_fountain
+titre: Le stalker
+sous-titre:
+
+
+[pr_temple]
+# tâche : obtenir deeperdarker:sculk_transmitter x1
+# après : pr_traqueur
+# note : structure ancient_temple de l'Otherside ; le transmetteur est dans chests/ancient_temple_secret
+titre: Le temple antique
+sous-titre:
+
+
+[pr_baton]
+# tâche : obtenir deeperdarker:sonorous_staff x1
+# après : pr_traqueur, pr_coeur
+# note : cœur des profondeurs + os de sculk + cristal d'âme
+titre: Le bâton sonore
+sous-titre:
+
+
+[pr_elytres]
+# tâche : obtenir deeperdarker:soul_elytra x1
+# après : pr_baton, p_palier4
+# note : élytres + cristal d'âme + poussière d'âme + os de sculk
+titre: Les élytres d'âme
+sous-titre:
+

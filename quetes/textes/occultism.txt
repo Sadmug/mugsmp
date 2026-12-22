@@ -1,0 +1,762 @@
+# Textes du chapitre « occultism » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:occultism]
+titre: Occultism
+sous-titre:
+
+
+[oc_debut]
+# tâche : obtenir occultism:datura_seeds x1
+# note : tombent parfois en cassant de l'herbe ou de l'herbe haute ; se plantent comme du blé
+titre: Graines de datura
+sous-titre:
+
+
+[oc_datura]
+# tâche : obtenir occultism:datura x4
+# après : oc_debut
+# note : fruit de la plante adulte ; le manger donne parfois le Troisième œil, qui montre les blocs de l'Outre-monde et permet de les récolter ; clic droit sur un esprit avec le fruit pour le soigner
+titre: Rêve du démon
+sous-titre:
+
+
+[oc_dico]
+# tâche : obtenir occultism:dictionary_of_spirits x1
+# après : oc_debut
+# note : graines de datura + livre, sans forme ; c'est le guide du mod
+titre: Dictionnaire des esprits
+sous-titre:
+
+
+[oc_essence]
+# tâche : obtenir occultism:demons_dream_essence x1
+# après : oc_datura
+# facultative
+# note : 9 fruits ou graines de datura à l'établi ; donne le Troisième œil à coup sûr et plus longtemps, avec des effets secondaires
+titre: Essence de rêve du démon
+sous-titre:
+
+
+[oc_feu]
+# tâche : case à cocher
+# après : oc_datura
+# note : jeter un fruit de datura au sol et l'allumer au briquet ; ce feu ne blesse pas et transforme les objets qu'on y jette
+titre: Feu spirituel
+sous-titre:
+
+
+[oc_essence_pure]
+# tâche : obtenir occultism:otherworld_essence x1
+# après : oc_essence, oc_feu
+# facultative
+# note : essence de rêve du démon jetée dans le feu spirituel ; mêmes effets sans les mauvais côtés
+titre: Essence d'Outre-monde
+sous-titre:
+
+
+[oc_gemme]
+# tâche : obtenir occultism:spirit_attuned_gem x1
+# après : oc_feu
+# note : diamant jeté dans le feu spirituel
+titre: Gemme accordée
+sous-titre:
+
+
+[oc_baguette]
+# tâche : obtenir occultism:divination_rod x1
+# après : oc_gemme
+# facultative
+# note : 1 gemme accordée, 2 lingots d'or, 2 verres ; accroupi + clic droit sur un bloc pour l'accorder (andésite = pierre d'outre-monde), puis maintenir le clic droit : blanc = rien, plus c'est violet plus c'est proche
+titre: Baguette de divination
+sous-titre:
+
+
+[oc_otherstone]
+# tâche : obtenir occultism:otherstone x16
+# après : oc_feu
+# note : andésite jetée dans le feu spirituel
+titre: Pierre d'outre-monde
+sous-titre:
+
+
+[oc_otherrock]
+# tâche : obtenir occultism:otherrock x8
+# après : oc_feu
+# facultative
+# note : diorite jetée dans le feu spirituel ; pour la décoration et les bols sombres, ne sert pas de base aux craies
+titre: Roche d'outre-monde
+sous-titre:
+
+
+[oc_bols]
+# tâche : obtenir occultism:sacrificial_bowl x4
+# après : oc_otherstone
+# note : 5 pierres d'outre-monde en U ; reçoivent les ingrédients d'un rituel, à 8 blocs au plus du bol doré, il en faut au moins 4
+titre: Bols de sacrifice
+sous-titre:
+
+
+[oc_bol_dore]
+# tâche : obtenir occultism:golden_sacrificial_bowl x1
+# après : oc_bols
+# note : 1 bol de sacrifice entouré de 8 lingots d'or ; c'est le centre du pentacle, on lance le rituel en cliquant dessus avec le livre de liaison lié
+titre: Bol de sacrifice doré
+sous-titre:
+
+
+[oc_pousse]
+# tâche : obtenir occultism:otherworld_sapling_natural x1
+# après : oc_feu
+# note : pousse de chêne jetée dans le feu spirituel
+titre: Pousse d'outre-monde
+sous-titre:
+
+
+[oc_buche]
+# tâche : obtenir occultism:otherworld_log x4
+# après : oc_pousse
+# note : sans le Troisième œil l'arbre ressemble à un chêne et donne du chêne ; il faut l'abattre sous l'effet du rêve du démon pour obtenir des bûches d'outre-monde
+titre: Bûches d'outre-monde
+sous-titre:
+
+
+[oc_cendres]
+# tâche : obtenir occultism:otherworld_ashes x3
+# après : oc_buche
+# note : bûche d'outre-monde jetée dans le feu spirituel
+titre: Cendres d'outre-monde
+sous-titre:
+
+
+[oc_brulee]
+# tâche : obtenir occultism:burnt_otherstone x3
+# après : oc_otherstone
+# note : pierre d'outre-monde cuite au four = polie ; polie recuite = brûlée
+titre: Pierre d'outre-monde brûlée
+sous-titre:
+
+
+[oc_craie]
+# tâche : obtenir occultism:chalk_white x1
+# après : oc_cendres, oc_brulee
+# note : établi : 3 pierres d'outre-monde brûlées + 3 cendres d'outre-monde = craie blanche impure, à purifier dans le feu spirituel ; clic droit au sol pour tracer un glyphe
+titre: Craie blanche
+sous-titre:
+
+
+[oc_brosse]
+# tâche : obtenir occultism:brush x1
+# après : oc_craie
+# facultative
+# note : 3 planches, 2 laines, 1 fil ; clic droit pour effacer un glyphe de craie
+titre: Brosse
+sous-titre:
+
+
+[oc_ingredients]
+# tâche : obtenir occultism:taboo_book x1
+# tâche : obtenir occultism:purified_ink x1
+# tâche : obtenir occultism:awakened_feather x1
+# après : oc_feu
+# note : dans le feu spirituel : livre = livre tabou, teinture noire = encre purifiée, plume = plume éveillée
+titre: Livre tabou, encre, plume
+sous-titre:
+
+
+[oc_livre]
+# tâche : obtenir occultism:book_of_binding_foliot x1
+# après : oc_ingredients
+# note : établi : encre purifiée, plume éveillée, livre tabou au centre et 4 teintures bleues
+titre: Livre de liaison : Foliot
+sous-titre:
+
+
+[oc_livre_lie]
+# tâche : obtenir occultism:book_of_binding_bound_foliot x1
+# après : oc_livre, oc_dico
+# note : livre de liaison + dictionnaire des esprits à l'établi ; le dictionnaire n'est pas consommé ; le nom de l'esprit n'a aucune importance
+titre: Livre de liaison lié
+sous-titre:
+
+
+[oc_couteau]
+# tâche : obtenir occultism:butcher_knife x1
+# après : oc_debut
+# note : 2 lingots de fer et 3 bâtons en diagonale
+titre: Couteau de boucher
+sous-titre:
+
+
+[oc_suif]
+# tâche : obtenir occultism:tallow x4
+# après : oc_couteau
+# note : tuer des cochons, vaches, moutons, chevaux, lamas… avec le couteau de boucher (4 suifs par vache)
+titre: Suif
+sous-titre:
+
+
+[oc_bougies]
+# tâche : obtenir occultism:large_candle x4
+# après : oc_suif
+# note : 1 fil au-dessus d'1 suif ; les bougies de Minecraft conviennent aussi dans les pentacles ; comptent comme des bibliothèques pour l'enchantement
+titre: Grandes bougies
+sous-titre:
+
+
+[oc_argent]
+# tâche : obtenir occultism:silver_ingot x4
+# après : oc_debut
+# note : minerai d'argent dans l'Overworld (pierre et ardoise des abîmes), à cuire
+titre: Argent
+sous-titre:
+
+
+[oc_pentacle]
+# tâche : case à cocher
+# après : oc_craie, oc_bol_dore, oc_bougies
+# note : pentacle d'invocation de Foliot : 24 glyphes de craie blanche, 4 bougies, bol doré au centre ; le dictionnaire affiche le plan et le projette au sol
+titre: Cercle d'Aviar
+sous-titre:
+
+
+[oc_broyeur]
+# tâche : case à cocher
+# après : oc_pentacle, oc_livre_lie, oc_argent
+# note : rituel au Cercle d'Aviar, livre de Foliot lié ; dans les bols : lingot de fer, d'or, de cuivre, d'argent ; l'esprit broie ce qu'on lui jette (minerai = 2 poudres) et finit par disparaître
+titre: Foliot broyeur
+sous-titre:
+
+
+[oc_concierge]
+# tâche : obtenir occultism:book_of_calling_foliot_cleaner x1
+# après : oc_pentacle, oc_livre_lie, oc_brosse
+# facultative
+# note : Cercle d'Aviar ; bols : brosse, coffre, distributeur, entonnoir ; ramasse les objets au sol et les range
+titre: Foliot concierge
+sous-titre:
+
+
+[oc_fermier]
+# tâche : obtenir occultism:book_of_calling_foliot_farmer x1
+# après : oc_pentacle, oc_livre_lie
+# facultative
+# note : Cercle d'Aviar ; bols : datura, blé, carotte, pomme de terre, houe
+titre: Foliot fermier
+sous-titre:
+
+
+[oc_marchand]
+# tâche : obtenir occultism:otherworld_sapling x1
+# après : oc_pentacle, oc_livre_lie
+# facultative
+# note : Cercle d'Aviar ; bols : pousses de chêne, bouleau, sapin, jungle ; l'esprit échange pendant un temps limité ; ses pousses donnent des arbres d'outre-monde visibles sans Troisième œil
+titre: Marchand de pousses
+sous-titre:
+
+
+[oc_bucheron]
+# tâche : obtenir occultism:book_of_calling_foliot_lumberjack x1
+# après : oc_marchand
+# facultative
+# note : Cercle d'Aviar ; bols : pousse d'outre-monde (celle du marchand), pousses de chêne, bouleau, sapin, hache
+titre: Foliot bûcheron
+sous-titre:
+
+
+[oc_fondeur]
+# tâche : case à cocher
+# après : oc_pentacle, oc_livre_lie
+# facultative
+# note : Cercle d'Aviar ; bols : charbon, four, feu de camp ; l'esprit cuit ce qu'on lui jette
+titre: Foliot fondeur
+sous-titre:
+
+
+[oc_transport]
+# tâche : obtenir occultism:book_of_calling_foliot_transport_items x1
+# après : oc_pentacle, oc_livre_lie
+# facultative
+# note : Cercle d'Aviar ; bols : wagonnet, coffre, distributeur, entonnoir ; déplace les objets d'un inventaire à un autre
+titre: Foliot transporteur
+sous-titre:
+
+
+[oc_poudre_or]
+# tâche : obtenir occultism:gold_dust x2
+# après : oc_broyeur
+# note : lingot d'or (1 poudre) ou or brut (2 poudres) jeté au Foliot broyeur
+titre: Poudre d'or
+sous-titre:
+
+
+[oc_craie_or]
+# tâche : obtenir occultism:chalk_gold x1
+# après : p_palier2, oc_poudre_or
+# note : verrouillée jusqu'au palier 2 ; établi : craie blanche impure + poudre de glowstone + 2 poudres d'or = craie jaune impure, à purifier dans le feu spirituel
+titre: Craie dorée
+sous-titre:
+
+
+[oc_possession]
+# tâche : case à cocher
+# après : oc_craie_or
+# note : pentacle de possession de Foliot : 12 glyphes blancs, 4 dorés, 4 bougies, bol doré au centre
+titre: Leurre de Hedyrin
+sous-titre:
+
+
+[oc_endermite]
+# tâche : vaincre occultism:possessed_endermite x1
+# tâche : obtenir minecraft:end_stone x2
+# après : oc_possession
+# note : rituel au Leurre de Hedyrin, livre de Foliot lié ; bols : 2 terres, 2 pierres ; quand les particules deviennent grises, lancer un œuf près du bol doré ; l'endermite possédé lâche 1 à 2 pierres de l'End
+titre: Endermite possédé
+sous-titre:
+
+
+[oc_squelette]
+# tâche : obtenir minecraft:skeleton_skull x4
+# après : oc_possession
+# note : rituel au Leurre de Hedyrin : 4 os dans les bols, sacrifier un poulet près du bol doré ; le squelette possédé lâche un crâne ; les pentacles de Djinni en demandent 4 à 8
+titre: Crânes de squelette
+sous-titre:
+
+
+[oc_avide]
+# tâche : vaincre minecraft:zombie x1
+# après : oc_possession
+# facultative
+# note : rituel au Leurre de Hedyrin ; bols : coffre, bloc de fer, distributeur, entonnoir ; sacrifier un zombie près du bol doré ; le familier ramasse les objets autour de son maître
+titre: Familier avide
+sous-titre:
+
+
+[oc_perroquet]
+# tâche : case à cocher
+# après : oc_possession
+# facultative
+# note : rituel au Leurre de Hedyrin ; bols : plume, teintures verte, jaune, rouge, bleue, fil ; sacrifier un poulet
+titre: Perroquet
+sous-titre:
+
+
+[oc_poudres]
+# tâche : obtenir occultism:crushed_end_stone x1
+# tâche : obtenir occultism:obsidian_dust x2
+# après : oc_endermite, oc_broyeur
+# note : pierre de l'End et obsidienne jetées au Foliot broyeur
+titre: Poudres d'End et d'obsidienne
+sous-titre:
+
+
+[oc_craie_violette]
+# tâche : obtenir occultism:chalk_purple x1
+# après : oc_poudres, oc_craie_or
+# note : verrouillée jusqu'au palier 2 ; craie blanche impure + poudre de pierre de l'End + 2 poudres d'obsidienne, puis feu spirituel
+titre: Craie violette
+sous-titre:
+
+
+[oc_infusion]
+# tâche : case à cocher
+# après : oc_craie_violette
+# note : pentacle d'infusion de Foliot : 16 glyphes blancs, 12 violets, 8 bougies, bol doré au centre ; il lie un esprit dans un objet
+titre: Compulsion spectrale d'Eziveus
+sous-titre:
+
+
+[oc_lentilles]
+# tâche : obtenir occultism:lenses x1
+# après : oc_infusion, oc_gemme
+# note : 1 gemme accordée entourée de 8 vitres
+titre: Lentilles
+sous-titre:
+
+
+[oc_lentilles_inf]
+# tâche : obtenir occultism:infused_lenses x1
+# après : oc_lentilles, oc_argent
+# note : rituel à la Compulsion d'Eziveus, livre de Foliot lié ; bols : lentilles, 2 lingots d'argent, 1 lingot d'or
+titre: Lentilles infusées
+sous-titre:
+
+
+[oc_monture]
+# tâche : obtenir occultism:lens_frame x1
+# après : oc_otherstone, oc_argent
+# note : 6 pierres d'outre-monde et 2 lingots d'argent
+titre: Monture de lunettes
+sous-titre:
+
+
+[oc_lunettes]
+# tâche : obtenir occultism:otherworld_goggles x1
+# après : oc_lentilles_inf, oc_monture
+# note : 3 cuirs, lentilles infusées, monture ; Troisième œil permanent, mais ne permettent pas de récolter : il faut la pioche infusée
+titre: Lunettes d'outre-monde
+sous-titre:
+
+
+[oc_sacoche]
+# tâche : obtenir occultism:satchel x1
+# après : oc_infusion, oc_argent
+# facultative
+# note : rituel à la Compulsion d'Eziveus ; bols : coffre, 2 cuirs, fil, lingot d'argent ; un sac avec plus de place qu'il n'en a l'air
+titre: Sacoche
+sous-titre:
+
+
+[oc_sacoche_rituel]
+# tâche : obtenir occultism:ritual_satchel_t1 x1
+# après : oc_sacoche
+# facultative
+# note : rituel à la Compulsion d'Eziveus ; bols : entonnoir, distributeur, 2 laines, 2 cuirs, fil, lingot d'argent ; pose les glyphes d'un pentacle à votre place
+titre: Sacoche rituelle
+sous-titre:
+
+
+[oc_recherche]
+# tâche : obtenir occultism:research_fragment_dust x1
+# après : oc_infusion, oc_broyeur
+# note : rituel à la Compulsion d'Eziveus ; bols : poudre d'émeraude (émeraude au broyeur), 2 fioles d'expérience
+titre: Poudre de recherche
+sous-titre:
+
+
+[oc_craie_lime]
+# tâche : obtenir occultism:chalk_lime x1
+# après : oc_recherche
+# note : craie blanche impure + poudre de recherche + poudre d'émeraude + boule de slime, puis feu spirituel
+titre: Craie vert clair
+sous-titre:
+
+
+[oc_craie_gris_clair]
+# tâche : obtenir occultism:chalk_light_gray x1
+# après : oc_broyeur
+# note : craie blanche impure + poudre d'argent + poudre de fer + calcite broyée (toutes au Foliot broyeur), puis feu spirituel
+titre: Craie gris clair
+sous-titre:
+
+
+[oc_livre_djinni]
+# tâche : obtenir occultism:book_of_binding_bound_djinni x1
+# après : oc_ingredients, oc_dico
+# note : comme celui du Foliot avec 4 teintures violettes, puis à lier avec le dictionnaire
+titre: Livre de liaison : Djinni
+sous-titre:
+
+
+[oc_djinni]
+# tâche : case à cocher
+# après : oc_craie_lime, oc_craie_gris_clair, oc_livre_djinni, oc_squelette
+# note : pentacle d'invocation de Djinni : 36 glyphes vert clair, 16 blancs, 8 gris clair, 8 bougies, 4 crânes de squelette, bol doré au centre
+titre: Appel d'Ophyx
+sous-titre:
+
+
+[oc_broyeur_djinni]
+# tâche : case à cocher
+# après : oc_djinni
+# facultative
+# note : Appel d'Ophyx, livre de Djinni lié ; bols : poudres de fer, d'or, de cuivre, d'argent ; plus rapide et plus rentable que le Foliot, et sait broyer la glace
+titre: Djinni broyeur
+sous-titre:
+
+
+[oc_operateur]
+# tâche : obtenir occultism:book_of_calling_djinni_manage_machine x1
+# après : oc_djinni
+# facultative
+# note : Appel d'Ophyx ; bols : bloc de charbon, lingot d'or, lingot de fer, four ; alimente une machine depuis le stockage dimensionnel
+titre: Djinni opérateur de machine
+sous-titre:
+
+
+[oc_meteo]
+# tâche : case à cocher
+# après : oc_djinni
+# facultative
+# note : Appel d'Ophyx ; beau temps : betterave, carotte, pomme de terre, blé ; jour : torche, pousse, blé, teinture jaune ; nuit : poudre à canon, chair putréfiée, os, teinture noire
+titre: Temps et météo
+sous-titre:
+
+
+[oc_infusion_djinni]
+# tâche : case à cocher
+# après : oc_djinni
+# note : pentacle d'infusion de Djinni : 32 glyphes violets, 20 vert clair, 8 blancs, 8 gris clair, 8 bougies, 8 crânes de squelette, bol doré au centre
+titre: Liaison supérieure de Strigeor
+sous-titre:
+
+
+[oc_pioche]
+# tâche : obtenir occultism:infused_pickaxe x1
+# après : oc_infusion_djinni, oc_gemme, oc_argent
+# note : tête de pioche accordée (3 gemmes accordées en ligne), puis rituel à la Liaison de Strigeor, livre de Djinni lié ; bols : 2 bâtons, tête de pioche, 2 lingots d'argent ; fragile
+titre: Pioche infusée
+sous-titre:
+
+
+[oc_iesnium]
+# tâche : obtenir occultism:raw_iesnium x4
+# après : oc_pioche, oc_lunettes
+# note : minerai du Nether qui ressemble à de la netherrack : visible avec les lunettes d'outre-monde, minable seulement à la pioche infusée ou d'iesnium ; la baguette de divination peut le chercher
+titre: Iesnium
+sous-titre:
+
+
+[oc_pioche_iesnium]
+# tâche : obtenir occultism:iesnium_pickaxe x1
+# après : oc_iesnium
+# note : 3 lingots d'iesnium et 2 bâtons, forme de pioche ; l'iesnium brut se cuit en lingot
+titre: Pioche d'iesnium
+sous-titre:
+
+
+[oc_lampe]
+# tâche : obtenir occultism:magic_lamp_empty x1
+# après : oc_gemme, oc_argent
+# note : 1 gemme accordée et 5 lingots d'argent ; clic droit sur un esprit travailleur pour l'y ranger et le transporter
+titre: Lampe magique
+sous-titre:
+
+
+[oc_mineur]
+# tâche : obtenir occultism:miner_foliot_unspecialized x1
+# après : oc_pioche_iesnium, oc_lampe, oc_infusion
+# note : rituel à la Compulsion d'Eziveus, livre de Foliot lié ; bols : lampe magique, pioche d'iesnium, lingot de fer, gravier ; ne sert qu'une fois placé dans un puits de mine dimensionnel
+titre: Mineur Foliot
+sous-titre:
+
+
+[oc_puits]
+# tâche : obtenir occultism:dimensional_mineshaft x1
+# après : p_palier4, oc_mineur, oc_infusion_djinni
+# note : verrouillé jusqu'au palier 4 (recette du serveur) ; rituel à la Liaison de Strigeor, livre de Djinni lié ; bols : coquille de shulker, 3 pierres ou roches d'outre-monde, lingot d'or, bloc d'iesnium, cristal accordé (4 gemmes accordées) ; on y dépose la lampe du mineur, les minerais sortent par le bas
+titre: Puits de mine dimensionnel
+sous-titre:
+
+
+[oc_mineur_djinni]
+# tâche : obtenir occultism:miner_djinni_ores x1
+# après : oc_puits
+# facultative
+# note : rituel à la Liaison de Strigeor ; bols : mineur Foliot, pioche d'iesnium, lingot d'or, lapis, cristal accordé ; ne rapporte que des minerais
+titre: Mineur Djinni
+sous-titre:
+
+
+[oc_base]
+# tâche : obtenir occultism:storage_controller_base x1
+# après : oc_infusion
+# note : rituel à la Compulsion d'Eziveus, livre de Foliot lié ; bols : piédestal en pierre d'outre-monde, 2 lingots de cuivre, 1 lingot d'or
+titre: Base d'actionneur de stockage
+sous-titre:
+
+
+[oc_matrice]
+# tâche : obtenir occultism:dimensional_matrix x1
+# après : oc_infusion_djinni
+# note : rituel à la Liaison de Strigeor, livre de Djinni lié ; bols : 3 blocs de quartz, 1 perle de l'Ender
+titre: Matrice dimensionnelle
+sous-titre:
+
+
+[oc_stockage]
+# tâche : obtenir occultism:storage_controller x1
+# après : p_palier4, oc_base, oc_matrice
+# note : verrouillé jusqu'au palier 4 (recette du serveur) : coquille de shulker, matrice dimensionnelle, base, en colonne ; de base 128 types d'objets et 256 000 objets ; cassé, il garde son contenu
+titre: Actionneur de stockage dimensionnel
+sous-titre:
+
+
+[oc_stabilisateur]
+# tâche : obtenir occultism:storage_stabilizer_tier1 x1
+# après : oc_stockage
+# facultative
+# note : rituel à la Compulsion d'Eziveus ; bols : piédestal en pierre d'outre-monde (stabilisateur de base), bloc de cuivre, poudre de blaze, gemme accordée ; pointé vers l'actionneur, il augmente sa capacité
+titre: Stabilisateur de stockage
+sous-titre:
+
+
+[oc_trou_de_ver]
+# tâche : obtenir occultism:stable_wormhole x1
+# après : oc_stockage
+# facultative
+# note : rituel à la Compulsion d'Eziveus ; bols : cadre en pierre d'outre-monde, perle de l'Ender, 2 quartz, 2 lingots d'or ; un accès au stockage à poser ailleurs, à lier à l'actionneur
+titre: Trou de ver stable
+sous-titre:
+
+
+[oc_telecommande]
+# tâche : obtenir occultism:storage_remote x1
+# après : oc_stockage, oc_iesnium
+# facultative
+# note : télécommande inerte (tablette en pierre d'outre-monde, gemme accordée, 4 pépites d'iesnium, lingot d'argent), puis rituel à la Liaison de Strigeor ; bols : télécommande inerte, 2 perles de l'Ender, quartz
+titre: Accès distant au stockage
+sous-titre:
+
+
+[oc_possession_djinni]
+# tâche : case à cocher
+# après : oc_djinni, oc_craie_or
+# note : pentacle de possession de Djinni : 12 glyphes vert clair, 12 dorés, 4 blancs, 8 gris clair, 8 bougies, 4 crânes de squelette, bol doré au centre
+titre: Envoûtement d'Ihagan
+sous-titre:
+
+
+[oc_miel]
+# tâche : obtenir occultism:cursed_honey x1
+# après : oc_possession_djinni
+# note : rituel à l'Envoûtement d'Ihagan, livre de Djinni lié ; bols : rayon de miel, bloc de miel, fiole de miel, bloc de rayons de miel ; sacrifier un poulet ; l'abeille possédée lâche le miel maudit
+titre: Miel maudit
+sous-titre:
+
+
+[oc_craie_orange]
+# tâche : obtenir occultism:chalk_orange x1
+# après : oc_miel
+# note : craie blanche impure + miel maudit + baies lumineuses + poudre de blaze, puis feu spirituel
+titre: Craie orange
+sous-titre:
+
+
+[oc_pate_grise]
+# tâche : obtenir occultism:gray_paste x1
+# après : oc_infusion_djinni
+# note : rituel à la Liaison de Strigeor ; bols : poudre à canon, boule d'argile, membrane de phantom, teinture grise
+titre: Pâte grise
+sous-titre:
+
+
+[oc_craie_grise]
+# tâche : obtenir occultism:chalk_gray x1
+# après : oc_pate_grise
+# note : craie blanche impure + pâte grise, puis feu spirituel
+titre: Craie grise
+sous-titre:
+
+
+[oc_livre_afrit]
+# tâche : obtenir occultism:book_of_binding_bound_afrit x1
+# après : oc_livre_djinni
+# note : comme celui du Foliot avec 4 teintures jaunes, puis à lier avec le dictionnaire
+titre: Livre de liaison : Afrit
+sous-titre:
+
+
+[oc_kandar]
+# tâche : case à cocher
+# après : oc_craie_orange, oc_craie_grise, oc_livre_afrit, oc_iesnium
+# note : pentacle : 40 glyphes orange, 36 vert clair, 16 blancs, 8 gris, 8 bougies, 8 crânes de squelette, bol doré au centre ; il appelle un Afrit non lié, qu'il faut combattre
+titre: Conjuration ouverte de Kandar
+sous-titre:
+
+
+[oc_essence_afrit]
+# tâche : vaincre occultism:afrit_wild x1
+# tâche : obtenir occultism:afrit_essence x1
+# après : oc_kandar
+# note : rituel à la Conjuration de Kandar, livre d'Afrit lié ; bols : netherrack, lingot d'iesnium, briquet, poudre à canon ; sacrifier une vache ; l'Afrit sauvage lâche son essence
+titre: Essence d'Afrit
+sous-titre:
+
+
+[oc_craie_rouge]
+# tâche : obtenir occultism:chalk_red x1
+# après : p_palier3, oc_essence_afrit
+# note : verrouillée jusqu'au palier 3 ; craie blanche impure + essence d'Afrit + fleur-torche + poudre de redstone, puis feu spirituel
+titre: Craie rouge
+sous-titre:
+
+
+[oc_abras]
+# tâche : case à cocher
+# après : oc_craie_rouge
+# note : pentacle d'invocation d'Afrit lié : celui de Kandar plus 16 glyphes rouges et 4 cristaux accordés ; sert aux Afrits broyeur, fondeur, cristalliseur et aux rituels de météo
+titre: Conjuration d'Abras
+sous-titre:
+
+
+[oc_sevira]
+# tâche : case à cocher
+# après : oc_craie_rouge, oc_infusion_djinni
+# note : pentacle d'infusion d'Afrit : 60 glyphes violets, 20 vert clair, 16 orange, 12 rouges, 8 blancs, 8 gris, 8 cristaux accordés, 8 crânes de squelette, 8 bougies, bol doré au centre
+titre: Confinement permanent de Sevira
+sous-titre:
+
+
+[oc_witherite]
+# tâche : obtenir occultism:witherite_dust x3
+# après : oc_sevira
+# note : rituel au Confinement de Sevira, livre d'Afrit lié ; bols : poudre de netherite, crâne de wither squelette, poudre de pierre noire, rose de wither ; donne 3
+titre: Poudre de witherite
+sous-titre:
+
+
+[oc_craie_noire]
+# tâche : obtenir occultism:chalk_black x1
+# après : oc_witherite
+# note : craie blanche impure + 3 poudres de witherite, puis feu spirituel
+titre: Craie noire
+sous-titre:
+
+
+[oc_livre_marid]
+# tâche : obtenir occultism:book_of_binding_bound_marid x1
+# après : oc_livre_afrit
+# note : comme celui du Foliot avec 4 teintures vertes, puis à lier avec le dictionnaire
+titre: Livre de liaison : Marid
+sous-titre:
+
+
+[oc_tibira]
+# tâche : case à cocher
+# après : oc_craie_noire, oc_livre_marid
+# note : pentacle : 40 glyphes orange, 36 vert clair, 16 rouges, 16 blancs, 8 noirs, 4 cristaux accordés, 8 crânes de squelette, 4 crânes de wither squelette, 8 bougies, bol doré au centre ; il appelle un Marid non lié
+titre: Attraction de Tibira
+sous-titre:
+
+
+[oc_essence_marid]
+# tâche : vaincre occultism:marid_unbound x1
+# tâche : obtenir occultism:marid_essence x1
+# après : oc_tibira
+# note : rituel à l'Attraction de Tibira, livre de Marid lié ; bols : conduit, cristal de prismarine, éclat de prismarine, larme de ghast ; utiliser un trident près du bol doré quand les particules deviennent grises ; le Marid non lié lâche son essence
+titre: Essence de Marid
+sous-titre:
+
+
+[oc_craie_bleue]
+# tâche : obtenir occultism:chalk_blue x1
+# après : oc_essence_marid
+# note : craie blanche impure + essence de Marid + poudre de lapis + corail tubulaire, puis feu spirituel
+titre: Craie bleue
+sous-titre:
+
+
+[oc_fatma]
+# tâche : case à cocher
+# après : oc_craie_bleue
+# note : pentacle d'invocation de Marid lié : celui de Tibira plus 60 glyphes bleus et 8 cristaux accordés en tout ; sert aux Marids broyeur, fondeur et cristalliseur
+titre: Attraction motivée de Fatma
+sous-titre:
+
+
+[oc_craies_maitre]
+# tâche : obtenir occultism:chalk_rainbow x1
+# après : oc_fatma
+# facultative
+# note : verrouillées jusqu'au palier 3 ; rituel au Contact de Ronaza (pentacle le plus grand, qui demande toutes les craies de couleur), activé avec une brosse ; arc-en-ciel : les 12 craies de couleur dans les bols et sacrifier un mouton ; vide : craies blanche, gris clair, grise et noire
+titre: Craies arc-en-ciel et du vide
+sous-titre:
+

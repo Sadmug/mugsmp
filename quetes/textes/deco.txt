@@ -1,0 +1,915 @@
+# Textes du chapitre « deco » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:deco]
+titre: Construire et décorer
+sous-titre:
+
+
+[de_debut]
+# tâche : case à cocher
+titre: Construire et décorer
+sous-titre:
+
+
+[de_ciseau]
+# tâche : obtenir rechiseled:chisel x1
+# après : de_debut
+# note : Rechiseled : un lingot de fer au-dessus d'un bâton
+titre: Le ciseau
+sous-titre:
+
+
+[de_ciseler]
+# tâche : case à cocher
+# après : de_ciseau
+# note : clic droit avec le ciseau ouvre une interface : on y pose un bloc et on choisit une variante (pierre, bois, briques…) ; geste non vérifié dans les fichiers
+titre: Ciseler un bloc
+sous-titre:
+
+
+[de_connecte]
+# tâche : case à cocher
+# après : de_ciseler
+# note : chaque variante existe en version « _connecting » dont les textures se raccordent entre blocs voisins
+titre: Textures connectées
+sous-titre:
+
+
+[de_ciseau_meca]
+# tâche : obtenir rechiseledcreate:mechanical_chisel x1
+# après : de_connecte
+# note : Rechiseled Create : sans forme, carter d'andésite + ciseau ; cisèle automatiquement (fonctionnement non vérifié)
+titre: Ciseau mécanique
+sous-titre:
+
+
+[de_macon]
+# tâche : obtenir chipped:mason_table x1
+# après : de_debut
+# note : Chipped : établi, 3 briques, 2 lingots de fer, 3 bûches ; transforme pierres, briques, grès, terres cuites, ardoise, prismarine, obsidienne…
+titre: Table du maçon
+sous-titre:
+
+
+[de_charpentier]
+# tâche : obtenir chipped:carpenters_table x1
+# après : de_debut
+# note : établi, hache en fer, lingot de fer, 5 planches ; transforme planches, bûches, bûches écorcées, portes, tonneaux, bibliothèques, échelles
+titre: Table du charpentier
+sous-titre:
+
+
+[de_verrier]
+# tâche : obtenir chipped:glassblower x1
+# après : de_debut
+# note : établi, haut fourneau, 3 blocs de briques, verre, 2 lingots de fer ; transforme verres et vitres, teints ou non
+titre: Souffleur de verre
+sous-titre:
+
+
+[de_tisserand]
+# tâche : obtenir chipped:loom_table x1
+# après : de_debut
+# note : établi, 3 laines, 2 bâtons, 3 bûches ; transforme laines et tapis
+titre: Table à tisser
+sous-titre:
+
+
+[de_botaniste]
+# tâche : obtenir chipped:botanist_workbench x1
+# après : de_debut
+# note : établi, 3 pots de fleurs, 2 dalles de bois, 2 bâtons ; transforme feuillages, terre, glace, neige, argile, boue, champignons, citrouilles, foin, mousse, sable, gravier
+titre: Établi du botaniste
+sous-titre:
+
+
+[de_bricoleur]
+# tâche : obtenir chipped:tinkering_table x1
+# après : de_debut
+# note : établi, 2 torches de redstone, redstone, 2 lingots de fer, 2 bûches ; transforme lanternes, barreaux de fer, lampes et blocs de redstone, lanternes marines
+titre: Table du bricoleur
+sous-titre:
+
+
+[de_verre_bord]
+# tâche : obtenir connectedglass:borderless_glass x4
+# après : de_debut
+# note : Connected Glass : 4 verres en carré ; idem avec les verres teints et le verre teinté (tinted)
+titre: Verre sans bordure
+sous-titre:
+
+
+[de_verre_clair]
+# tâche : obtenir connectedglass:clear_glass x1
+# tâche : obtenir connectedglass:scratched_glass x1
+# après : de_verre_bord
+# note : 4 verres sans bordure donnent le verre limpide, 4 verres limpides le verre rayé
+titre: Verre limpide et verre rayé
+sous-titre:
+
+
+[de_verre_encadre]
+# tâche : obtenir createframed:{couleur}_stained_framed_glass x1 (Verre teinté encadré (couleur au choix))
+# tâche : obtenir createframed:{couleur}_stained_tiled_glass x1 (Verre teinté carrelé (couleur au choix))
+# après : de_debut
+# note : Create Framed : au tailleur de pierre à partir de verre teint ; 16 couleurs
+titre: Verres encadré et carrelé teints
+sous-titre:
+
+
+[de_fenetre_alliage]
+# tâche : obtenir createframed:andesite_alloy_window x1
+# après : de_verre_encadre
+# note : 3 alliages d'andésite autour d'un verre ; existe aussi en zinc (pépites)
+titre: Fenêtre en alliage
+sous-titre:
+
+
+[de_cadre]
+# tâche : obtenir framedblocks:framed_cube x8
+# après : de_debut
+# note : FramedBlocks : 4 planches et 4 bâtons ; clic droit avec un bloc pour lui donner son apparence
+titre: Cube à cadre
+sous-titre:
+
+
+[de_scie_cadre]
+# tâche : obtenir framedblocks:framing_saw x1
+# après : de_cadre
+# note : lingot de fer sur 3 cubes à cadre ; découpe le cube en pentes, dalles, escaliers, panneaux…
+titre: Scie à cadres
+sous-titre:
+
+
+[de_marteau_cadre]
+# tâche : obtenir framedblocks:framed_hammer x1
+# tâche : obtenir framedblocks:framed_wrench x1
+# après : de_scie_cadre
+# note : marteau : 2 cubes, 2 bâtons ; clé : 2 cubes, 2 bâtons ; rôle exact non vérifié
+titre: Marteau et clé à cadre
+sous-titre:
+
+
+[de_plan]
+# tâche : obtenir framedblocks:framed_blueprint x1
+# après : de_marteau_cadre
+# note : papier entouré de 4 cubes à cadre ; rôle (copie d'un bloc habillé) non vérifié
+titre: Plan de cadre
+sous-titre:
+
+
+[de_scie_auto]
+# tâche : obtenir framedblocks:powered_framing_saw x1
+# après : de_scie_cadre
+# note : 2 redstones, lingot de fer, 3 cubes à cadre
+titre: Scie à cadres motorisée
+sous-titre:
+
+
+[de_zinc]
+# tâche : obtenir create:zinc_ingot x4
+# après : de_debut
+# note : Copycats+ : toutes les formes se taillent dans un lingot de zinc au tailleur de pierre
+titre: Lingot de zinc
+sous-titre:
+
+
+[de_copy_poutre]
+# tâche : obtenir copycats:copycat_beam x1
+# tâche : obtenir copycats:copycat_slab x1
+# après : de_zinc
+# note : poutre au tailleur de pierre ; 2 poutres font une dalle ; clic droit avec un bloc pour copier son apparence
+titre: Poutre et dalle copieuses
+sous-titre:
+
+
+[de_copy_bloc]
+# tâche : obtenir copycats:copycat_block x1
+# tâche : obtenir copycats:copycat_fence x1
+# tâche : obtenir copycats:copycat_wall x1
+# après : de_copy_poutre
+# note : bloc : 2 dalles ; clôture, mur, porte, échelle au tailleur de pierre
+titre: Bloc, clôture et mur copieurs
+sous-titre:
+
+
+[de_copy_panneau]
+# tâche : obtenir create:copycat_panel x1
+# tâche : obtenir create:copycat_step x1
+# après : de_copy_bloc
+# note : les deux formes d'origine de Create, convertibles depuis les formes de Copycats+
+titre: Panneau et marche de Create
+sous-titre:
+
+
+[de_alliage]
+# tâche : obtenir create:andesite_alloy x8
+# après : de_debut
+# note : Create Deco et Design n' Decor taillent leurs blocs dans l'alliage d'andésite
+titre: Alliage d'andésite
+sous-titre:
+
+
+[de_barreaux]
+# tâche : obtenir createdeco:andesite_bars x1
+# tâche : obtenir createdeco:andesite_catwalk x1
+# après : de_alliage
+# note : Create Deco : au tailleur de pierre depuis l'alliage ; mêmes familles en cuivre, fer, zinc, fer industriel, laiton
+titre: Barreaux et passerelle
+sous-titre:
+
+
+[de_lampe_cage]
+# tâche : obtenir createdeco:{couleur}_andesite_lamp x1 (Lampe en andésite (couleur au choix))
+# après : de_barreaux
+# note : colonne alliage, torche, tôle d'andésite (alliage passé à la presse) ; torche de redstone pour la lampe rouge
+titre: Lampe à cage
+sous-titre:
+
+
+[de_briques_deco]
+# tâche : obtenir createdeco:scarlet_bricks x8
+# après : de_lampe_cage
+# note : 8 briques autour d'un bloc de crimsite ; scorchia pour les briques « dusk » ; formes longues, courtes, en coin au tailleur de pierre
+titre: Briques colorées
+sous-titre:
+
+
+[de_sol_metal]
+# tâche : obtenir dndecor:andesite_floor x1
+# tâche : obtenir dndecor:andesite_dot_bolt x1
+# après : de_alliage
+# note : Create Design n' Decor : au tailleur de pierre depuis l'alliage d'andésite
+titre: Sol et boulons en métal
+sous-titre:
+
+
+[de_grille]
+# tâche : obtenir dndecor:ornate_grate x1
+# après : de_sol_metal
+# note : 4 lingots de fer et 4 bâtons
+titre: Grille ornée
+sous-titre:
+
+
+[de_phare]
+# tâche : obtenir dndecor:andesite_frontlight x1
+# tâche : obtenir dndecor:andesite_lamp x1
+# après : de_grille
+# note : phare : alliage ×2, pierre, et poudre de glowstone, cristal de prismarine ou bâton de blaze (le cristal de prismarine suffit au palier 1) ; 4 phares font une lampe
+titre: Phare et lampe
+sous-titre:
+
+
+[de_applique]
+# tâche : obtenir supplementaries:sconce x1
+# tâche : obtenir supplementaries:candle_holder x1
+# après : de_debut
+# note : Supplementaries : applique = torche + 3 pépites de fer ; bougeoir = bougie sur lingot de fer
+titre: Applique et bougeoir
+sous-titre:
+
+
+[de_lanterne_papier]
+# tâche : obtenir twigs:paper_lantern x1
+# tâche : obtenir twigs:lamp x1
+# après : de_debut
+# note : Twigs : torche entourée de 8 papiers ; lampe : 7 lingots de fer, torche, charbon
+titre: Lanterne en papier et lampe
+sous-titre:
+
+
+[de_lampadaire]
+# tâche : obtenir mcwlights:classic_street_lamp x1
+# après : de_debut
+# note : Macaw's Lights : colonne lanterne, clôture en bois, muret de pierre taillée
+titre: Lampadaire
+sous-titre:
+
+
+[de_lustre]
+# tâche : obtenir mcwlights:iron_chandelier x1
+# tâche : obtenir mcwlights:{bois}_tiki_torch x1 (Torche tiki (bois au choix))
+# après : de_debut
+# note : lustre : 4 lingots de fer, 2 rayons de miel, 2 ficelles ; tiki : torche sur clôture
+titre: Lustre et torche tiki
+sous-titre:
+
+
+[de_megatorche]
+# tâche : obtenir torchmaster:megatorch x1
+# après : de_debut
+# note : Torchmaster : 3 torches, 2 diamants, 2 bûches, 2 blocs d'or ; empêche l'apparition de monstres autour d'elle (rayon non vérifié)
+titre: Mégatorche
+sous-titre:
+
+
+[de_sac_couchage]
+# tâche : obtenir comforts:sleeping_bag_{couleur} x1 (Sac de couchage (couleur au choix))
+# après : de_debut
+# note : Comforts : 3 laines blanches en colonne ; se reteint ; ne change pas le point de réapparition (non vérifié)
+titre: Sac de couchage
+sous-titre:
+
+
+[de_hamac]
+# tâche : obtenir comforts:rope_and_nail x1
+# tâche : obtenir comforts:hammock_{couleur} x1 (Hamac (couleur au choix))
+# après : de_sac_couchage
+# note : hamac : laine entre 2 bâtons et 2 ficelles ; corde et clou : 3 ficelles + lingot de fer, pour l'accrocher
+titre: Hamac
+sous-titre:
+
+
+[de_craie]
+# tâche : obtenir chalk:chalk x1
+# tâche : obtenir chalk:chalk_box x1
+# après : de_debut
+# note : Chalk : un bloc de calcite donne une craie ; boîte : 5 papiers + boule de slime ; trace des marques au sol et aux murs
+titre: Craie
+sous-titre:
+
+
+[de_amendments]
+# tâche : case à cocher
+# après : de_debut
+# note : Amendments : objets sans recette, obtenus en posant l'objet vanilla autrement (lanterne contre un mur, pot de fleurs au plafond, tapis sur escalier) ; gestes non vérifiés dans les fichiers
+titre: Lanternes murales et pots suspendus
+sous-titre:
+
+
+[de_tableau]
+# tâche : obtenir immersive_paintings:painting x1
+# après : de_debut
+# note : Immersive Paintings : une teinture entourée de 8 papiers ; version luisante avec une poche d'encre luisante
+titre: Tableau sur mesure
+sous-titre:
+
+
+[de_graffiti]
+# tâche : obtenir immersive_paintings:graffiti x1
+# après : de_tableau
+# note : 7 teintures, poudre à canon, seau
+titre: Graffiti
+sous-titre:
+
+
+[de_chevalet]
+# tâche : obtenir xercapaint:item_easel x1
+# tâche : obtenir xercapaint:item_palette x1
+# après : de_debut
+# note : Joy of Painting : chevalet = 5 bâtons ; palette = pinceau (brush) sur 3 planches
+titre: Chevalet et palette
+sous-titre:
+
+
+[de_toile]
+# tâche : obtenir xercapaint:item_canvas x1
+# après : de_chevalet
+# note : papier entouré de 8 bâtons ; 4 toiles font une grande toile
+titre: Toile
+sous-titre:
+
+
+[de_statues]
+# tâche : obtenir minecraft:armor_stand x1
+# après : de_debut
+# note : Armor Statues : menu de pose, verrouillage et râtelier à outils pour les porte-armures ; façon d'ouvrir le menu non vérifiée
+titre: Poser un porte-armure
+sous-titre:
+
+
+[de_marteau]
+# tâche : obtenir handcrafted:hammer x1
+# après : de_debut
+# note : Handcrafted : 2 lingots de fer et 2 bâtons ; rôle (changer l'aspect d'un meuble) non vérifié
+titre: Marteau de menuisier
+sous-titre:
+
+
+[de_chaise_table]
+# tâche : obtenir handcrafted:{bois}_chair x1 (Chaise (bois au choix))
+# tâche : obtenir handcrafted:{bois}_table x1 (Table (bois au choix))
+# après : de_debut
+# note : chaise : dalle, 2 planches, 2 bâtons ; table : 3 planches, 2 bâtons
+titre: Chaise et table
+sous-titre:
+
+
+[de_canape]
+# tâche : obtenir handcrafted:{couleur}_cushion x1 (Coussin (couleur au choix))
+# tâche : obtenir handcrafted:{bois}_couch x1 (Canapé (bois au choix))
+# après : de_debut
+# note : coussin : 6 laines et 3 plumes ; canapé : 2 laines, coussin, 3 planches
+titre: Coussin et canapé
+sous-titre:
+
+
+[de_lit]
+# tâche : obtenir handcrafted:{couleur}_sheet x1 (Drap (couleur au choix))
+# tâche : obtenir handcrafted:{bois}_fancy_bed x1 (Lit (bois au choix))
+# après : de_debut
+# note : drap : 3 laines ; lit : coussin, drap, 2 laines, 4 planches
+titre: Lit à baldaquin
+sous-titre:
+
+
+[de_cuisine]
+# tâche : obtenir handcrafted:{bois}_counter x1 (Comptoir (bois au choix))
+# tâche : obtenir handcrafted:{bois}_cupboard x1 (Placard mural (bois au choix))
+# tâche : obtenir handcrafted:oven x1
+# après : de_debut
+# note : comptoir : 3 calcites, 2 planches, coffre ; placard : 8 planches, coffre ; four : 6 briques, barreaux de fer, fumoir ; hotte : tuyau de hotte + 3 barreaux de fer
+titre: Cuisine équipée
+sous-titre:
+
+
+[de_vaisselle]
+# tâche : obtenir handcrafted:terracotta_plate x1
+# tâche : obtenir handcrafted:wood_cup x1
+# tâche : obtenir handcrafted:terracotta_medium_pot x1
+# après : de_debut
+# note : assiette : 3 terres cuites ; tasse : 3 dalles de bois ; pot moyen : 6 terres cuites
+titre: Vaisselle et pots
+sous-titre:
+
+
+[de_trophee]
+# tâche : obtenir handcrafted:bear_trophy x1
+# tâche : obtenir handcrafted:stone_corner_trim x1
+# après : de_debut
+# note : trophée d'ours : une morue crue entourée de 8 planches ; moulure d'angle : 5 pierres ; d'autres trophées demandent une tête de créature
+titre: Trophée et moulures
+sous-titre:
+
+
+[de_marteau_meuble]
+# tâche : obtenir another_furniture:furniture_hammer x1
+# après : de_debut
+# note : Another Furniture : 2 planches, dalle de bois, 2 bâtons ; rôle non vérifié
+titre: Marteau à meubles
+sous-titre:
+
+
+[de_af_chaise]
+# tâche : obtenir another_furniture:{bois}_chair x1 (Chaise (bois au choix))
+# tâche : obtenir another_furniture:{bois}_table x1 (Table (bois au choix))
+# tâche : obtenir another_furniture:{bois}_shelf x1 (Étagère (bois au choix))
+# après : de_debut
+# note : chaise : 3 planches, 2 bâtons ; table : 3 planches, 2 bâtons ; étagère : 3 planches, 1 bâton
+titre: Chaise, table et étagère
+sous-titre:
+
+
+[de_af_sofa]
+# tâche : obtenir another_furniture:{couleur}_sofa x1 (Canapé (couleur au choix))
+# tâche : obtenir another_furniture:{couleur}_stool x1 (Tabouret (couleur au choix))
+# tâche : obtenir another_furniture:{couleur}_tall_stool x1 (Tabouret haut (couleur au choix))
+# après : de_debut
+# note : sofa : 2 planches, 3 laines, 2 bâtons ; tabouret : 2 planches, laine, 2 bâtons
+titre: Sofa et tabourets
+sous-titre:
+
+
+[de_af_rideau]
+# tâche : obtenir another_furniture:{couleur}_curtain x1 (Rideau (couleur au choix))
+# tâche : obtenir another_furniture:{bois}_shutter x1 (Volet (bois au choix))
+# après : de_debut
+# note : rideau : 2 bâtons sur 4 laines ; volet : 6 dalles de chêne
+titre: Rideaux et volets
+sous-titre:
+
+
+[de_af_lampe]
+# tâche : obtenir another_furniture:{couleur}_lamp x1 (Lampe (couleur au choix))
+# tâche : obtenir another_furniture:service_bell x1
+# après : de_debut
+# note : lampe : 3 laines, torche, bâton ; sonnette de comptoir : pépite sur 3 lingots de fer
+titre: Lampe et sonnette
+sous-titre:
+
+
+[de_mf_porte]
+# tâche : obtenir mcwfurnitures:cabinet_door x1
+# tâche : obtenir mcwfurnitures:cabinet_drawer x1
+# après : de_debut
+# note : Macaw's Furniture : pièces de base, bâtons + coffre + pépite de fer
+titre: Portes et tiroirs de meuble
+sous-titre:
+
+
+[de_mf_armoire]
+# tâche : obtenir mcwfurnitures:{bois}_wardrobe x1 (Armoire (bois au choix))
+# tâche : obtenir mcwfurnitures:{bois}_drawer x1 (Commode (bois au choix))
+# après : de_mf_porte
+# note : 8 bûches de chêne autour d'une porte de meuble (armoire) ou d'un tiroir de meuble (commode)
+titre: Armoire et commode
+sous-titre:
+
+
+[de_mf_evier]
+# tâche : obtenir mcwfurnitures:{bois}_kitchen_sink x1 (Évier (bois au choix))
+# après : de_mf_porte
+# note : 2 dalles, chaudron, 4 bûches, 2 seaux d'eau
+titre: Évier de cuisine
+sous-titre:
+
+
+[de_mf_canape]
+# tâche : obtenir mcwfurnitures:{couleur}_chaise x1 (Méridienne (couleur au choix))
+# tâche : obtenir mcwfurnitures:{couleur}_couch x1 (Canapé (couleur au choix))
+# après : de_debut
+# note : méridienne : 3 laines sur 2 planches de chêne ; canapé : une laine sur une méridienne
+titre: Méridienne et canapé
+sous-titre:
+
+
+[de_in_fauteuil]
+# tâche : obtenir interiors:{couleur}_chair x1 (Fauteuil (couleur au choix))
+# tâche : obtenir interiors:wall_mounted_table x1
+# après : de_debut
+# note : Interiors : fauteuil = dalle de bois + planche + laine (sans forme) ; table murale = planche, dalle, planche
+titre: Fauteuil et table murale
+sous-titre:
+
+
+[de_toit]
+# tâche : obtenir mcwroofs:{bois}_roof x4 (Toit (bois au choix))
+# après : de_debut
+# note : Macaw's Roofs : 2 bûches de chêne et 1 bâton ; variantes pentue, basse, faîtière ; toit de chaume avec des bottes de foin
+titre: Toit en bois
+sous-titre:
+
+
+[de_toit_pierre]
+# tâche : obtenir mcwroofs:stone_roof x4
+# après : de_toit
+# note : au tailleur de pierre depuis la pierre ; les toits colorés se taillent dans la terre cuite teinte
+titre: Toit en pierre
+sous-titre:
+
+
+[de_gouttiere]
+# tâche : obtenir mcwroofs:rain_gutter x1
+# après : de_toit_pierre
+# note : 3 pépites de fer
+titre: Gouttière
+sous-titre:
+
+
+[de_fenetre]
+# tâche : obtenir mcwwindows:window_base x1
+# tâche : obtenir mcwwindows:{bois}_window x1 (Fenêtre (bois au choix))
+# après : de_debut
+# note : Macaw's Windows : base = verre entouré de 8 bâtons ; fenêtre = 4 bases autour d'une bûche
+titre: Base de vitre et fenêtre
+sous-titre:
+
+
+[de_volets]
+# tâche : obtenir mcwwindows:{bois}_shutter x1 (Volet (bois au choix))
+# tâche : obtenir mcwwindows:{bois}_blinds x1 (Store (bois au choix))
+# après : de_fenetre
+# note : volet : 3 trappes de chêne en colonne ; store : 3 dalles sur 6 bâtons
+titre: Volets et stores
+sous-titre:
+
+
+[de_rideaux]
+# tâche : obtenir mcwwindows:{couleur}_curtain x1 (Rideau (couleur au choix))
+# tâche : obtenir mcwwindows:{bois}_curtain_rod x1 (Tringle à rideau (bois au choix))
+# après : de_volets
+# note : rideau : 2 laines en colonne ; tringle : bûche entre 2 bâtons
+titre: Rideaux et tringle
+sous-titre:
+
+
+[de_porte_grange]
+# tâche : obtenir mcwdoors:{bois}_barn_door x1 (Porte de grange (bois au choix))
+# après : de_debut
+# note : Macaw's Doors : 2 bâtons sur 4 planches
+titre: Porte de grange
+sous-titre:
+
+
+[de_patron]
+# tâche : obtenir mcwdoors:print_{bois} x1 (Patron de porte (bois au choix))
+# après : de_porte_grange
+# note : une porte entourée de 4 papiers ; le patron sert d'ingrédient aux portes de style (2 planches + patron)
+titre: Patron de porte
+sous-titre:
+
+
+[de_herse]
+# tâche : obtenir mcwdoors:iron_portcullis x1
+# tâche : obtenir mcwdoors:garage_{couleur}_door x1 (Porte de garage (couleur au choix))
+# après : de_debut
+# note : herse : 3 barreaux sur 3 lingots de fer ; garage : verre + 5 lingots de fer
+titre: Herse et porte de garage
+sous-titre:
+
+
+[de_trappe]
+# tâche : obtenir mcwtrpdoors:{bois}_glass_trapdoor x1 (Trappe vitrée (bois au choix))
+# après : de_debut
+# note : Macaw's Trapdoors : 4 planches et 2 vitres ; les trappes de style passent aussi par un patron
+titre: Trappe vitrée
+sous-titre:
+
+
+[de_balcon]
+# tâche : obtenir mcwstairs:{bois}_balcony x1 (Balcon (bois au choix))
+# tâche : obtenir mcwstairs:{bois}_loft_stairs x1 (Escalier de loft (bois au choix))
+# après : de_debut
+# note : Macaw's Stairs : balcon = 6 bâtons et 2 clôtures ; escalier = 3 bûches écorcées en diagonale
+titre: Balcon et escalier de loft
+sous-titre:
+
+
+[de_pince]
+# tâche : obtenir mcwbridges:pliers x1
+# après : de_debut
+# note : Macaw's Bridges : 2 lingots et 3 pépites de fer ; rôle non vérifié
+titre: Pince
+sous-titre:
+
+
+[de_pont]
+# tâche : obtenir mcwbridges:{bois}_log_bridge_middle x4 (Pont en rondins (bois au choix))
+# après : de_pince
+# note : 2 clôtures sur 3 dalles de chêne ; pile de pont : clôture entre 2 bûches
+titre: Pont en bois
+sous-titre:
+
+
+[de_pont_fer]
+# tâche : obtenir mcwbridges:iron_bridge x1
+# tâche : obtenir mcwbridges:glass_bridge x1
+# après : de_pont
+# note : fer : 4 pépites sur 3 lingots ; verre : 2 vitres sur 3 verres
+titre: Ponts de fer et de verre
+sous-titre:
+
+
+[de_cloture]
+# tâche : obtenir mcwfences:{bois}_picket_fence x1 (Clôture (bois au choix))
+# tâche : obtenir mcwfences:{bois}_hedge x1 (Haie (bois au choix))
+# après : de_debut
+# note : Macaw's Fences : palissade = 4 bûches, planche, bâton ; haie = 4 feuillages ; clôtures métalliques au tailleur de pierre depuis des barreaux de fer
+titre: Clôtures de jardin
+sous-titre:
+
+
+[de_chemin]
+# tâche : obtenir mcwpaths:stone_flagstone x8
+# après : de_debut
+# note : Macaw's Paths : au tailleur de pierre depuis la pierre taillée (dalles, appareillages, moulin) ; chemin de planches : une dalle de bois
+titre: Dallages
+sous-titre:
+
+
+[de_lin]
+# tâche : obtenir supplementaries:flax x3
+# après : de_debut
+# note : Supplementaries : lin sauvage dans le monde, graines dans les coffres (donjons, puits de mine, avant-postes, épaves) et les urnes
+titre: Lin
+sous-titre:
+
+
+[de_corde]
+# tâche : obtenir supplementaries:rope x3
+# après : de_lin
+# note : 3 lins ou 3 ficelles
+titre: Corde
+sous-titre:
+
+
+[de_sac]
+# tâche : obtenir supplementaries:sack x1
+# après : de_corde
+# note : 7 lins (ou blés) et une ficelle ; petit stockage portable
+titre: Sac
+sous-titre:
+
+
+[de_bocal]
+# tâche : obtenir supplementaries:jar x1
+# tâche : obtenir supplementaries:cage x1
+# après : de_debut
+# note : bocal : 7 verres et une dalle de bois ; cage : 3 lingots de fer, 2 barreaux, 3 dalles de bois
+titre: Bocal et cage
+sous-titre:
+
+
+[de_etagere]
+# tâche : obtenir supplementaries:item_shelf x1
+# tâche : obtenir supplementaries:pedestal x1
+# après : de_debut
+# note : étagère : 3 dalles de bois ; piédestal : 6 dalles de pierre taillée et une pierre taillée
+titre: Étagère et piédestal
+sous-titre:
+
+
+[de_girouette]
+# tâche : obtenir supplementaries:wind_vane x1
+# après : de_debut
+# note : 3 lingots de fer, barreaux de fer, redstone
+titre: Girouette
+sous-titre:
+
+
+[de_soufflet]
+# tâche : obtenir supplementaries:bellows x1
+# après : de_debut
+# note : 6 dalles de bois et 2 cuirs
+titre: Soufflet
+sous-titre:
+
+
+[de_robinet]
+# tâche : obtenir supplementaries:faucet x1
+# après : de_debut
+# note : bâton et 4 lingots de fer
+titre: Robinet
+sous-titre:
+
+
+[de_poulie]
+# tâche : obtenir supplementaries:pulley_block x1
+# tâche : obtenir supplementaries:turn_table x1
+# après : de_debut
+# note : poulie : 4 planches, 2 dalles, 2 lingots de fer ; plateau : 3 planches, 4 pierres taillées, cuivre, redstone
+titre: Poulie et plateau tournant
+sous-titre:
+
+
+[de_cle]
+# tâche : obtenir supplementaries:wrench x1
+# après : de_debut
+# note : 4 lingots de cuivre ; rôle (tourner les blocs) non vérifié
+titre: Clé à molette
+sous-titre:
+
+
+[de_panneau]
+# tâche : obtenir supplementaries:notice_board x1
+# tâche : obtenir supplementaries:way_sign_{bois} x1 (Panneau de direction (bois au choix))
+# après : de_debut
+# note : panneau : papier entouré de 8 planches ; enseigne directionnelle : une pancarte de chêne en donne 2
+titre: Panneau d'affichage et enseigne
+sous-titre:
+
+
+[de_drapeau]
+# tâche : obtenir supplementaries:flag_{couleur} x1 (Drapeau (couleur au choix))
+# après : de_debut
+# note : 6 laines blanches et un bâton
+titre: Drapeau
+sous-titre:
+
+
+[de_jardiniere]
+# tâche : obtenir supplementaries:planter x1
+# tâche : obtenir supplementaries:flower_box x1
+# après : de_debut
+# note : jardinière : 6 briques, poudre d'os, terre ; bac : 5 dalles de bois, terre
+titre: Jardinière et bac à fleurs
+sous-titre:
+
+
+[de_horloge]
+# tâche : obtenir supplementaries:clock_block x1
+# tâche : obtenir supplementaries:hourglass x1
+# après : de_debut
+# note : horloge : une horloge entourée de 8 planches ; sablier : 2 lingots d'or et 5 verres
+titre: Horloge et sablier
+sous-titre:
+
+
+[de_globe]
+# tâche : obtenir supplementaries:globe x1
+# après : de_debut
+# facultative
+# note : aucune recette de base : coffres au trésor des épaves et coffre du galion de Supplementaries
+titre: Globe
+sous-titre:
+
+
+[de_coffre_fort]
+# tâche : obtenir supplementaries:safe x1
+# après : p_palier3
+# note : recette spéciale supplementaries:safe : une boîte de shulker et un lingot de netherite
+titre: Coffre-fort
+sous-titre:
+
+
+[de_effortless]
+# tâche : case à cocher
+# après : de_debut
+# note : Effortless Building : modes de construction (lignes, murs, miroir…) ; touches non vérifiées
+titre: Construire plus vite
+sous-titre:
+
+
+[de_aleatoire]
+# tâche : obtenir effortlessbuilding:randomizer_tool x1
+# après : de_effortless
+# note : 3 lingots de fer, une fleur, redstone ; pose un bloc au hasard parmi ceux qu'il contient (non vérifié)
+titre: Sac aléatoire
+sous-titre:
+
+
+[de_fetes_noel]
+# tâche : obtenir mcwholidays:christmas_tree_base x1
+# tâche : obtenir mcwholidays:garland x1
+# après : de_debut
+# note : Macaw's Holidays : pied de sapin = 4 feuillages de sapin et une bûche de sapin ; guirlande = 3 feuillages de sapin
+titre: Décorations de Noël
+sous-titre:
+
+
+[de_fetes_halloween]
+# tâche : obtenir mcwholidays:scarecrow x1
+# tâche : obtenir mcwholidays:gravestone x1
+# après : de_fetes_noel
+# note : épouvantail : citrouille sculptée, botte de foin, 2 blés ; pierre tombale au tailleur de pierre depuis la pierre
+titre: Décorations d'Halloween
+sous-titre:
+
+
+[de_gazebo]
+# tâche : case à cocher
+# facultative
+# note : Gazebos : kiosques ajoutés aux villages (plaine, désert, savane, taïga, neige), avec un coffre (table gazebo:chests/gazebo)
+titre: Kiosque de village
+sous-titre:
+
+
+[de_alchimiste]
+# tâche : obtenir chipped:alchemy_bench x1
+# après : p_palier2
+# note : Chipped : établi, alambic (bâton de blaze), table d'enchantement, 4 dalles de bois ; transforme blocs de minerai (fer, or, diamant, émeraude, lapis, charbon, netherite), améthyste, glowstone, cuivre ciré, éponge
+titre: Établi d'alchimie
+sous-titre:
+
+
+[de_velours]
+# tâche : obtenir dndecor:{couleur}_velvet_block x1 (Bloc de velours (couleur au choix))
+# après : p_palier2
+# note : Design n' Decor : 2 laines et 2 pépites de laiton
+titre: Velours
+sous-titre:
+
+
+[de_fenetre_laiton]
+# tâche : obtenir createframed:brass_window x1
+# tâche : obtenir createdeco:brass_bars x1
+# après : p_palier2
+# note : fenêtre : 3 pépites de laiton autour d'un verre ; barreaux au tailleur de pierre depuis un lingot de laiton
+titre: Fenêtre et barreaux en laiton
+sous-titre:
+
+
+[de_lanterne_fauve]
+# tâche : obtenir torchmaster:feral_flare_lantern x1
+# tâche : obtenir torchmaster:dreadlamp x1
+# après : p_palier2
+# note : lanterne : 2 lingots d'or, 2 verres, poudre de glowstone ; lampe d'effroi : 5 obsidiennes, 2 vitres, glowstone, teinture noire ; effets non vérifiés
+titre: Lanterne fauve et lampe d'effroi
+sous-titre:
+
+
+[de_jardin_lumiere]
+# tâche : obtenir mcwlights:garden_light x1
+# tâche : obtenir mcwlights:{bois}_ceiling_fan_light x1 (Ventilateur de plafond (bois au choix))
+# après : p_palier2
+# note : Macaw's Lights : lampe de jardin = 3 pépites, lingot de fer, poudre de glowstone ; ventilateur-plafonnier = pépite, 2 lingots, dalle, poudre de glowstone
+titre: Lumières de jardin
+sous-titre:
+
+
+[de_cube_lumi]
+# tâche : obtenir framedblocks:framed_glowing_cube x1
+# après : p_palier2
+# note : FramedBlocks : cube à cadre entouré de 4 poudres de glowstone
+titre: Cube à cadre lumineux
+sous-titre:
+
+
+[de_pierres_twigs]
+# tâche : obtenir twigs:rhyolite x1
+# tâche : obtenir twigs:schist x1
+# tâche : obtenir twigs:bloodstone x1
+# après : p_palier2
+# note : Twigs : 2 quartz du Nether + 2 sables rouges (rhyolite), 2 boules d'argile (schiste) ou 2 pépites de fer (pierre de sang)
+titre: Rhyolite, schiste et pierre de sang
+sous-titre:
+

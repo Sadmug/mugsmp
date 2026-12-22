@@ -1,0 +1,1225 @@
+{
+	id: "3878BEDA64A20713"
+	filename: "compagnons"
+	group: "3573318901C42FF5"
+	order_index: 6
+	icon: {
+		id: "doggytalents:training_treat"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "4D984A1A0301EB16"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:bone"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "4A7556E2C774FF03"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "63198142FB105AA9"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "438673D890144756"
+			x: 2.0d
+			y: 0.0d
+			icon: {
+				id: "doggytalents:rice_grains"
+				count: 1
+			}
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "21837D8368D36E78"
+					type: "item"
+					item: {
+						id: "doggytalents:rice_grains"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "45D4CAB098B87DDE"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "775293255A69F112"
+			x: 4.0d
+			y: 0.0d
+			icon: {
+				id: "doggytalents:rice_wheat"
+				count: 1
+			}
+			dependencies: [
+				"438673D890144756"
+			]
+			tasks: [
+				{
+					id: "476FAA07E952D461"
+					type: "item"
+					item: {
+						id: "doggytalents:rice_wheat"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "10566A330B097B48"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "6BE8A873E0D4B20A"
+			x: 6.0d
+			y: 0.0d
+			icon: {
+				id: "doggytalents:uncooked_rice"
+				count: 1
+			}
+			dependencies: [
+				"775293255A69F112"
+			]
+			tasks: [
+				{
+					id: "7EFEB5E28761E5AB"
+					type: "item"
+					item: {
+						id: "doggytalents:uncooked_rice"
+						count: 1
+					}
+					count: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "1F8CACEEFBEC7478"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "10FB68CFA9BDC0B1"
+			x: 8.0d
+			y: 0.0d
+			icon: {
+				id: "doggytalents:rice_bowl"
+				count: 1
+			}
+			dependencies: [
+				"6BE8A873E0D4B20A"
+			]
+			tasks: [
+				{
+					id: "2A48EAAF794FED67"
+					type: "item"
+					item: {
+						id: "doggytalents:rice_bowl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "093754759B22F876"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "52BB8D477542961E"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "doggytalents:training_treat"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"10FB68CFA9BDC0B1"
+			]
+			tasks: [
+				{
+					id: "0C7880BFA4FFE4B2"
+					type: "item"
+					item: {
+						id: "doggytalents:training_treat"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4B76EAE23DEFE497"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "47B494E9B165EC3B"
+			x: 12.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:wolf_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"52BB8D477542961E"
+			]
+			tasks: [
+				{
+					id: "3BD894C2813BDE5D"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "07EAA8D841B89003"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "19A667F47F42A215"
+			x: 10.0d
+			y: 2.0d
+			icon: {
+				id: "doggytalents:super_treat"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "74B08FC087FED31C"
+					type: "item"
+					item: {
+						id: "doggytalents:super_treat"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B5AD8F1CFBD21BF"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "259503ED4922DE79"
+			x: 10.0d
+			y: 4.0d
+			icon: {
+				id: "doggytalents:master_treat"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"19A667F47F42A215"
+			]
+			tasks: [
+				{
+					id: "572CB5144E4489B2"
+					type: "item"
+					item: {
+						id: "doggytalents:master_treat"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A43B0F4309C3B36"
+					type: "xp"
+					xp: 80
+				}
+			]
+		}
+		{
+			id: "48646A5BEF04B6DC"
+			x: 10.0d
+			y: 8.0d
+			icon: {
+				id: "doggytalents:kami_treat"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"259503ED4922DE79"
+				"45C594487A04A220"
+			]
+			tasks: [
+				{
+					id: "5855BA56BB8DE3CD"
+					type: "item"
+					item: {
+						id: "doggytalents:kami_treat"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "64C823FBF37A27AA"
+					type: "xp"
+					xp: 200
+				}
+			]
+		}
+		{
+			id: "61C857ECA440CFDD"
+			x: 12.0d
+			y: -2.0d
+			icon: {
+				id: "doggytalents:wool_collar"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "0CE95C55BD8E40A0"
+					type: "item"
+					item: {
+						id: "doggytalents:wool_collar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "268E65E3EE029CF9"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "5323B60C7D9B3914"
+			x: 14.0d
+			y: -2.0d
+			icon: {
+				id: "doggytalents:whistle"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "188FDE8AD9E40043"
+					type: "item"
+					item: {
+						id: "doggytalents:whistle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "437B38C436B3F6E0"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "006D336A877C2B5E"
+			x: 16.0d
+			y: -2.0d
+			icon: {
+				id: "doggytalents:canine_tracker"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "0B2D239697027E62"
+					type: "item"
+					item: {
+						id: "doggytalents:radio_collar"
+						count: 1
+					}
+				}
+				{
+					id: "651A4A8DDD7FCAD0"
+					type: "item"
+					item: {
+						id: "doggytalents:canine_tracker"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A573A0D1DFAFD2A"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "33A78279DD21EFB6"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "doggytalents:treat_bag"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "6F4F5178B22F4451"
+					type: "item"
+					item: {
+						id: "doggytalents:treat_bag"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0FAD2240CECFCBCC"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "26A4DDE64760ED26"
+			x: 12.0d
+			y: 2.0d
+			icon: {
+				id: "doggytalents:dog_bed"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "5B437594309F81EE"
+					type: "item"
+					item: {
+						id: "doggytalents:dog_bed"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5084CAA5B8D3D4C9"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "2475F0FD8309C6EB"
+			x: 14.0d
+			y: 2.0d
+			icon: {
+				id: "doggytalents:food_bowl"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "1A93F9601F33C576"
+					type: "item"
+					item: {
+						id: "doggytalents:food_bowl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "38BBB03E2D5CC1EC"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "16726E012895B09A"
+			x: 16.0d
+			y: 2.0d
+			icon: {
+				id: "doggytalents:throw_bone"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"47B494E9B165EC3B"
+			]
+			tasks: [
+				{
+					id: "314E59BF5E578E2C"
+					type: "item"
+					item: {
+						id: "doggytalents:throw_bone"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16882834A5C31FCC"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "766CF2B5538BDC87"
+			x: -2.0d
+			y: -2.5d
+			icon: {
+				id: "crittersandcompanions:clam"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "3ACD7572F176C2D7"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:clam"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C0959C09F8105CE"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "6E9CCF3D6476A28E"
+			x: -2.0d
+			y: -4.5d
+			icon: {
+				id: "crittersandcompanions:pearl_necklace_1"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"766CF2B5538BDC87"
+			]
+			tasks: [
+				{
+					id: "66F076E8F8EA3129"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:pearl_necklace_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0367C70BEA50C07E"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "775DD0781B9B9B07"
+			x: 0.0d
+			y: -2.5d
+			icon: {
+				id: "crittersandcompanions:silk"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "18200BB1F6D349A6"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:silk"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "101D5B5DAC10BDC0"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "58C495D7DF586867"
+			x: 0.0d
+			y: -4.5d
+			icon: {
+				id: "crittersandcompanions:silk_lead"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"775DD0781B9B9B07"
+			]
+			tasks: [
+				{
+					id: "173C51E76E4CF4AB"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:silk_lead"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "28EE478CD3F57505"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "07B7318539694A26"
+			x: 0.0d
+			y: -6.5d
+			icon: {
+				id: "crittersandcompanions:grappling_hook"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"58C495D7DF586867"
+			]
+			tasks: [
+				{
+					id: "0D87110597AD0C65"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:grappling_hook"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "008F2447177BF4C1"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "7AFB0600FF8B70CD"
+			x: 2.0d
+			y: -2.5d
+			icon: {
+				id: "crittersandcompanions:acorn"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "5E31D75985B1E17B"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:acorn"
+						count: 1
+					}
+					count: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "220E5E8B69B76D7B"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "6BD3C8E2C989EC84"
+			x: -4.0d
+			y: -2.5d
+			icon: {
+				id: "crittersandcompanions:iron_dragonfly_armor"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "3D4EC0A048BE5F53"
+					type: "item"
+					item: {
+						id: "crittersandcompanions:iron_dragonfly_armor"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ADDCD1FA027C3F8"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "68CD15B6323E7907"
+			x: -4.0d
+			y: -4.5d
+			icon: {
+				id: "familiarslib:familiar_compendium"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			dep_line_visibility: {
+				4D984A1A0301EB16: false
+			}
+			tasks: [
+				{
+					id: "2063120CEEDBD5D9"
+					type: "item"
+					item: {
+						id: "familiarslib:familiar_compendium"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "42BBBCAE342DE3BC"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "1F70545B394F16CE"
+			x: -6.0d
+			y: -4.5d
+			icon: {
+				id: "irons_spellbooks:arcane_essence"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"68CD15B6323E7907"
+			]
+			tasks: [
+				{
+					id: "11F5E8E7B86D2437"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:arcane_essence"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "18343E57BA559E2A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "157262438D866DD0"
+			x: -8.0d
+			y: -4.5d
+			icon: {
+				id: "familiarslib:pet_bed"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1F70545B394F16CE"
+			]
+			tasks: [
+				{
+					id: "399D7DCAF6F89093"
+					type: "item"
+					item: {
+						id: "familiarslib:pet_bed"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2FF39377B51D01CA"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "2CB70CF52CC1E688"
+			x: -3.0d
+			y: 0.0d
+			icon: {
+				id: "naturalist:capture_net"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "49565A034D385AEE"
+					type: "item"
+					item: {
+						id: "naturalist:capture_net"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4FDE14F913F7F2BB"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "4D167F61027CB5EB"
+			x: -5.0d
+			y: 0.0d
+			icon: {
+				id: "naturalist:knapsack"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2CB70CF52CC1E688"
+			]
+			tasks: [
+				{
+					id: "14749010602CA52A"
+					type: "item"
+					item: {
+						id: "naturalist:knapsack"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "500D9D60D9653DAE"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "0A0A089DB4569045"
+			x: -7.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:sweet_berries"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2CB70CF52CC1E688"
+			]
+			tasks: [
+				{
+					id: "5C53EE57579B6D6F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0D3ABDE4D01163CD"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "5B3DA7FE285CBE06"
+			x: 0.0d
+			y: 2.5d
+			icon: {
+				id: "animal_feeding_trough:feeding_trough"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "30C3E4D1C6812277"
+					type: "item"
+					item: {
+						id: "animal_feeding_trough:feeding_trough"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "13214B1945DA1276"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "1FC7E67666B550F5"
+			x: 0.0d
+			y: 4.5d
+			icon: {
+				id: "waystones:waystone"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "2D5382EAFCD125E0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "1FEB4CEA655A79F1"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "2821CB1CB58D75DA"
+			x: -2.0d
+			y: 2.5d
+			icon: {
+				id: "horseexpert:monocle"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "376A936267882F40"
+					type: "item"
+					item: {
+						id: "horseexpert:monocle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "56D10DA0B49FDF76"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "042853AB824C9B0C"
+			x: -4.0d
+			y: 2.5d
+			icon: {
+				id: "pet_cemetery:pet_collar"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "5D3794BA54C1E388"
+					type: "item"
+					item: {
+						id: "pet_cemetery:pet_collar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "224ABE655AF2F9ED"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "254E2A991091235B"
+			x: -8.5d
+			y: 2.5d
+			icon: {
+				id: "minecraft:respawn_anchor"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"042853AB824C9B0C"
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "25EB213B144D5D1B"
+					type: "item"
+					item: {
+						id: "minecraft:respawn_anchor"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3863D71F5AC96CB3"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "39EB39DC39CBDC98"
+			x: 2.0d
+			y: 2.5d
+			icon: {
+				id: "plushie_buddies:sewing_needle"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4D984A1A0301EB16"
+			]
+			tasks: [
+				{
+					id: "26A6B3143C17F194"
+					type: "item"
+					item: {
+						id: "plushie_buddies:sewing_needle"
+						count: 1
+					}
+				}
+				{
+					id: "12C69B8A42E195C3"
+					type: "item"
+					item: {
+						id: "plushie_buddies:thread"
+						count: 1
+					}
+				}
+				{
+					id: "66642DE35C426A39"
+					type: "item"
+					item: {
+						id: "plushie_buddies:fabric"
+						count: 1
+					}
+				}
+				{
+					id: "7E827F4314990807"
+					type: "item"
+					item: {
+						id: "plushie_buddies:stuffing"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "188959D00056153B"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "66CB6E7FC7F1B50A"
+			x: 2.0d
+			y: 4.5d
+			icon: {
+				id: "plushie_buddies:workbench"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"39EB39DC39CBDC98"
+			]
+			tasks: [
+				{
+					id: "1CC8C51EE2BCA0FA"
+					type: "item"
+					item: {
+						id: "plushie_buddies:workbench"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0F0220F4BBE1F038"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "56832297A15B7357"
+			x: 4.0d
+			y: 4.5d
+			icon: {
+				id: "plushie_buddies:plushie_wolf"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"66CB6E7FC7F1B50A"
+			]
+			tasks: [
+				{
+					id: "5CBB6894A149747E"
+					type: "item"
+					item: {
+						id: "plushie_buddies:plushie_wolf"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F48725816AE9D15"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1ACE9D63393B11D8"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 10.0d
+			y: 6.0d
+		}
+		{
+			id: "3259950996EF5FB4"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: -6.5d
+			y: 2.5d
+		}
+	]
+	images: [ ]
+	autofocus_id: "4D984A1A0301EB16"
+}

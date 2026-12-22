@@ -1,0 +1,380 @@
+# Textes du chapitre « psi » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:psi]
+titre: Psi
+sous-titre:
+
+
+[ps_assembleur]
+# tâche : obtenir psi:cad_assembler x1
+# note : 5 lingots de fer + 1 piston ; assemble un CAD à partir de ses composants et charge les balles de sort dans un CAD, un outil ou une armure
+titre: L'assembleur de CAD
+sous-titre:
+
+
+[ps_chassis_fer]
+# tâche : obtenir psi:cad_assembly_iron x1
+# après : ps_assembleur
+# note : 4 lingots de fer en L couché ; le châssis est le seul composant obligatoire d'un CAD
+titre: Le châssis en fer
+sous-titre:
+
+
+[ps_cad]
+# tâche : obtenir psi:cad x1
+# après : ps_chassis_fer
+# note : poser le châssis dans l'assembleur de CAD : le CAD sort à droite. Un CAD fait d'un seul châssis ne sait que fabriquer la poudre psi ; remis dans une grille de fabrication, il redevient un châssis
+titre: Le premier CAD
+sous-titre:
+
+
+[ps_poudre]
+# tâche : obtenir psi:psidust x8
+# après : ps_cad
+# note : jeter de la poudre de redstone au sol, se tenir à côté et lancer avec un CAD sans sort sélectionné (clic droit) : chaque redstone devient une poudre psi
+titre: La poudre psi
+sous-titre:
+
+
+[ps_guide]
+# tâche : obtenir patchouli:guide_book x1
+# après : ps_cad
+# facultative
+# note : jeter un livre au sol et lancer avec le CAD, comme pour la poudre : il devient le guide du mod (en anglais, avec des tutoriels de programmation). N'importe quel guide Patchouli valide la tâche
+titre: L'Encyclopaedia Psionica
+sous-titre:
+
+
+[ps_coeur]
+# tâche : obtenir psi:cad_core_basic x1
+# après : ps_poudre
+# note : 4 lingots de fer autour d'une poudre psi ; le cœur fixe la complexité des sorts et le nombre de « tricks » par sort (un seul pour le cœur basique)
+titre: Le cœur basique
+sous-titre:
+
+
+[ps_socket]
+# tâche : obtenir psi:cad_socket_basic x1
+# après : ps_coeur
+# note : 1 poudre psi + 2 lingots de fer ; 4 balles, sorts jusqu'à 5x5. Un CAD capable de lancer des sorts demande châssis + cœur + socket, assemblés dans l'assembleur
+titre: Le socket basique
+sous-titre:
+
+
+[ps_programmeur]
+# tâche : obtenir psi:programmer x1
+# après : ps_socket
+# note : 1 poudre psi + 5 lingots de fer ; grille 9x9 où l'on écrit les sorts pièce par pièce (clic droit sur une case pour choisir une pièce)
+titre: Le programmeur de sorts
+sous-titre:
+
+
+[ps_balle]
+# tâche : obtenir psi:spell_bullet x1
+# après : ps_programmeur
+# note : 1 poudre psi + 1 lingot de fer côte à côte. Clic droit avec la balle sur le programmeur pour y copier le sort, puis la charger dans le CAD à l'assembleur
+titre: La balle de sort
+sous-titre:
+
+
+[ps_psimetal]
+# tâche : obtenir psi:psimetal x4
+# après : ps_balle
+# note : jeter des lingots d'or au sol et lancer à côté un sort contenant « Trick: Infusion » (un CAD en fer suffit) : chaque lingot devient un psimétal
+titre: Le psimétal
+sous-titre:
+
+
+[ps_chassis_psimetal]
+# tâche : obtenir psi:cad_assembly_psimetal x1
+# après : ps_psimetal
+# note : 4 psimétaux en L couché, ou un châssis en or jeté au sol et infusé par « Trick: Infusion ». Exigé pour « Trick: Greater Infusion » et « Trick: Ebony & Ivory »
+titre: Le châssis en psimétal
+sous-titre:
+
+
+[ps_psigemme]
+# tâche : obtenir psi:psigem x2
+# après : ps_chassis_psimetal
+# note : jeter des diamants au sol et lancer à côté un sort contenant « Trick: Greater Infusion » avec un CAD à châssis en psimétal ou mieux
+titre: La gemme psi
+sous-titre:
+
+
+[ps_chassis_or]
+# tâche : obtenir psi:cad_assembly_gold x1
+# après : ps_cad
+# facultative
+# note : 4 lingots d'or en L couché ; plus de puissance et de rendement que le fer
+titre: Le châssis en or
+sous-titre:
+
+
+[ps_batterie]
+# tâche : obtenir psi:cad_battery_basic x1
+# après : ps_poudre
+# note : 1 poudre psi entre 1 lingot de fer et 1 lingot d'or ; composant facultatif, petite réserve d'énergie psi utilisée avant que le CAD ne puise dans la vie du lanceur
+titre: La batterie basique
+sous-titre:
+
+
+[ps_colorant]
+# tâche : obtenir psi:cad_colorizer_psi x1
+# après : ps_poudre
+# facultative
+# note : 1 lingot de fer, 2 verres, 1 poudre psi au-dessus et un colorant au centre (les seize teintures ; ici une seconde poudre psi). Composant facultatif, purement esthétique : couleur des sorts
+titre: Le colorant de CAD
+sous-titre:
+
+
+[ps_arcenciel]
+# tâche : obtenir psi:cad_colorizer_rainbow x1
+# après : ps_colorant
+# facultative
+# note : même recette avec des cristaux de prismarine au centre
+titre: Le colorant arc-en-ciel
+sous-titre:
+
+
+[ps_b_projectile]
+# tâche : obtenir psi:spell_bullet_projectile x1
+# après : ps_balle
+# note : flèche + poudre psi + lingot de fer, ou balle simple + flèche ; le sort s'exécute là où le projectile arrive
+titre: La balle projectile
+sous-titre:
+
+
+[ps_b_boucle]
+# tâche : obtenir psi:spell_bullet_loop x1
+# après : ps_balle
+# note : ficelle + poudre psi + lingot de fer, ou balle simple + ficelle ; relance le sort quatre fois par seconde tant que le CAD reste en main
+titre: La balle en boucle
+sous-titre:
+
+
+[ps_b_cercle]
+# tâche : obtenir psi:spell_bullet_circle x1
+# après : ps_balle
+# note : boule de slime ou boule de neige + poudre psi + lingot de fer, ou balle simple + boule
+titre: La balle en cercle
+sous-titre:
+
+
+[ps_b_retard]
+# tâche : obtenir psi:spell_bullet_grenade x1
+# tâche : obtenir psi:spell_bullet_charge x1
+# tâche : obtenir psi:spell_bullet_mine x1
+# après : ps_balle
+# note : poudre psi + lingot de fer + poudre à canon (grenade), poudre de redstone (charge) ou bouton (mine) ; ou balle simple + l'ingrédient
+titre: Les balles à déclenchement
+sous-titre:
+
+
+[ps_detonateur]
+# tâche : obtenir psi:detonator x1
+# après : ps_b_retard
+# note : 1 bouton + 2 lingots de fer + 1 poudre psi ; déclenche toutes vos charges de sort dans un rayon de 32 blocs
+titre: Le détonateur
+sous-titre:
+
+
+[ps_batterie2]
+# tâche : obtenir psi:cad_battery_extended x1
+# après : ps_psimetal
+# note : 1 psimétal entre 1 lingot de fer et 1 lingot d'or
+titre: La batterie étendue
+sous-titre:
+
+
+[ps_coeur2]
+# tâche : obtenir psi:cad_core_overclocked x1
+# après : ps_psimetal
+# note : 4 psimétaux autour d'une poudre de redstone ; deux fois la complexité du cœur basique, trois tricks par sort
+titre: Le cœur surcadencé
+sous-titre:
+
+
+[ps_socket2]
+# tâche : obtenir psi:cad_socket_signaling x1
+# après : ps_psimetal
+# note : 1 poudre de redstone + 2 psimétaux ; 6 balles, sorts jusqu'à 7x7
+titre: Le socket de signalisation
+sous-titre:
+
+
+[ps_coeur2b]
+# tâche : obtenir psi:cad_core_conductive x1
+# après : ps_psimetal, p_palier2
+# note : 4 psimétaux autour d'une poudre de glowstone ; moins de complexité que le surcadencé, quatre tricks par sort
+titre: Le cœur conducteur
+sous-titre:
+
+
+[ps_socket2b]
+# tâche : obtenir psi:cad_socket_large x1
+# après : ps_psimetal, p_palier2
+# note : 1 poudre de glowstone + 2 psimétaux ; 8 balles, sorts jusqu'à 6x6
+titre: Le grand socket
+sous-titre:
+
+
+[ps_batterie3]
+# tâche : obtenir psi:cad_battery_ultradense x1
+# après : ps_psigemme
+# note : 1 gemme psi entre 1 lingot de fer et 1 lingot d'or
+titre: La batterie ultradense
+sous-titre:
+
+
+[ps_coeur3]
+# tâche : obtenir psi:cad_core_hyperclocked x1
+# après : ps_psigemme
+# note : 1 poudre de redstone + 2 gemmes psi + 2 psimétaux
+titre: Le cœur hypercadencé
+sous-titre:
+
+
+[ps_socket3]
+# tâche : obtenir psi:cad_socket_transmissive x1
+# après : ps_psigemme
+# note : 1 poudre de redstone + 1 gemme psi + 2 psimétaux ; 10 balles, tout sort qui tient dans le programmeur
+titre: Le socket transmissif
+sous-titre:
+
+
+[ps_coeur3b]
+# tâche : obtenir psi:cad_core_radiative x1
+# après : ps_psigemme, p_palier2
+# note : 1 poudre de glowstone + 2 gemmes psi + 2 psimétaux ; sept tricks par sort
+titre: Le cœur radiatif
+sous-titre:
+
+
+[ps_socket3b]
+# tâche : obtenir psi:cad_socket_huge x1
+# après : ps_psigemme, p_palier2
+# note : 1 poudre de glowstone + 1 gemme psi + 2 psimétaux ; 12 balles, sorts jusqu'à 8x8
+titre: L'énorme socket
+sous-titre:
+
+
+[ps_lecteur]
+# tâche : obtenir psi:spell_drive x1
+# après : ps_psimetal
+# facultative
+# note : 2 psimétaux + 1 poudre de redstone ; garde un sort en mémoire (accroupi, clic droit sur le programmeur pour copier dans un sens ou dans l'autre)
+titre: Le lecteur de sorts
+sous-titre:
+
+
+[ps_outils]
+# tâche : obtenir psi:psimetal_pickaxe x1
+# tâche : obtenir psi:psimetal_shovel x1
+# tâche : obtenir psi:psimetal_axe x1
+# après : ps_psigemme
+# note : 1 gemme psi + psimétaux à la place du matériau + lingots de fer à la place des bâtons ; qualité proche du diamant. Chaque outil reçoit jusqu'à 3 balles à l'assembleur et lance son sort à chaque bloc cassé ; ils se réparent avec l'énergie psi
+titre: Les outils en psimétal
+sous-titre:
+
+
+[ps_epee]
+# tâche : obtenir psi:psimetal_sword x1
+# après : ps_psigemme
+# note : 1 gemme psi + 1 psimétal + 1 lingot de fer ; lance son sort à chaque coup porté à une créature
+titre: L'épée en psimétal
+sous-titre:
+
+
+[ps_controleur]
+# tâche : obtenir psi:exosuit_controller x1
+# après : ps_psimetal
+# note : 1 verre + 1 psimétal + 1 poudre de redstone ; choisit le sort actif de chaque pièce de l'exosuit
+titre: Le contrôleur d'exosuit
+sous-titre:
+
+
+[ps_exosuit]
+# tâche : obtenir psi:psimetal_exosuit_helmet x1
+# tâche : obtenir psi:psimetal_exosuit_chestplate x1
+# tâche : obtenir psi:psimetal_exosuit_leggings x1
+# tâche : obtenir psi:psimetal_exosuit_boots x1
+# après : ps_psigemme
+# note : 2 gemmes psi par pièce + psimétaux (casque 3, plastron 6, jambières 5, bottes 2). Un peu mieux que le fer ; 3 balles par pièce. Casque : sort déclenché par son capteur ; plastron : à chaque dégât reçu ; jambières : en continu ; bottes : au saut
+titre: L'exosuit en psimétal
+sous-titre:
+
+
+[ps_capteurs]
+# tâche : obtenir psi:exosuit_sensor_stress x1
+# tâche : obtenir psi:exosuit_sensor_water x1
+# tâche : obtenir psi:exosuit_sensor_trigger x1
+# après : ps_exosuit
+# note : 2 psimétaux + 2 lingots de fer + un réactif : tranche de pastèque scintillante (stress : 3 cœurs ou moins), cristaux de prismarine (eau), poudre à canon (détonation). Un capteur se fixe au casque dans une grille de fabrication, un seul à la fois
+titre: Les capteurs d'exosuit
+sous-titre:
+
+
+[ps_capteurs2]
+# tâche : obtenir psi:exosuit_sensor_light x1
+# tâche : obtenir psi:exosuit_sensor_heat x1
+# après : ps_exosuit, p_palier2
+# note : même recette avec une poudre de glowstone (lumière : entrée dans une zone sombre) ou une boule de feu (chaleur : le porteur prend feu)
+titre: Les capteurs de lumière et de chaleur
+sous-titre:
+
+
+[ps_subst_ebene]
+# tâche : obtenir psi:ebony_substance x8
+# après : ps_psigemme, p_palier3
+# note : dans l'End seulement : jeter du charbon au sol et lancer à côté un sort contenant « Trick: Ebony & Ivory » avec un CAD à châssis en psimétal
+titre: La substance d'ébène
+sous-titre:
+
+
+[ps_ebene]
+# tâche : obtenir psi:ebony_psimetal x4
+# après : ps_subst_ebene
+# note : recette verrouillée jusqu'au palier 3 (paliers.js) : 8 substances d'ébène autour d'un psimétal
+titre: Le psimétal d'ébène
+sous-titre:
+
+
+[ps_chassis_ebene]
+# tâche : obtenir psi:cad_assembly_ebony_psimetal x1
+# après : ps_ebene
+# note : recette verrouillée jusqu'au palier 3 (paliers.js) : 4 psimétaux d'ébène en L couché ; châssis de plus haut rang, plus de puissance que l'ivoire
+titre: Le châssis en ébène
+sous-titre:
+
+
+[ps_subst_ivoire]
+# tâche : obtenir psi:ivory_substance x8
+# après : ps_psigemme, p_palier3
+# note : dans l'End seulement : jeter du quartz du Nether au sol et lancer à côté un sort contenant « Trick: Ebony & Ivory » avec un CAD à châssis en psimétal
+titre: La substance d'ivoire
+sous-titre:
+
+
+[ps_ivoire]
+# tâche : obtenir psi:ivory_psimetal x4
+# après : ps_subst_ivoire
+# note : recette verrouillée jusqu'au palier 3 (paliers.js) : 8 substances d'ivoire autour d'un psimétal
+titre: Le psimétal d'ivoire
+sous-titre:
+
+
+[ps_chassis_ivoire]
+# tâche : obtenir psi:cad_assembly_ivory_psimetal x1
+# après : ps_ivoire
+# note : recette verrouillée jusqu'au palier 3 (paliers.js) : 4 psimétaux d'ivoire en L couché ; châssis de plus haut rang, meilleur rendement que l'ébène
+titre: Le châssis en ivoire
+sous-titre:
+

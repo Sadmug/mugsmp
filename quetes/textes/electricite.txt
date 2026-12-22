@@ -1,0 +1,641 @@
+# Textes du chapitre « electricite » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:electricite]
+titre: Électricité
+sous-titre:
+
+
+[el_debut]
+# tâche : obtenir createaddition:rolling_mill x1
+# note : Prérequis Create (autres chapitres) : carter d'andésite, arbre, alliage d'andésite, plaques de fer (presse), une source de rotation. Recette : 2 plaques de fer, 2 arbres, 4 alliages d'andésite, 1 carter d'andésite. On jette un lingot ou une plaque sur le dessus, clic droit pour récupérer le résultat ; automatisable avec un tapis et deux entonnoirs.
+titre: Le laminoir
+sous-titre:
+
+
+[el_tiges]
+# tâche : obtenir createaddition:iron_rod x4
+# tâche : obtenir createaddition:copper_rod x4
+# après : el_debut
+# note : Laminoir : 1 lingot donne 2 tiges (fer, cuivre, or, laiton, électrum).
+titre: Tiges de fer et de cuivre
+sous-titre:
+
+
+[el_fils]
+# tâche : obtenir createaddition:copper_wire x8
+# tâche : obtenir createaddition:iron_wire x4
+# après : el_debut
+# note : Laminoir : 1 plaque (et non un lingot) donne 2 fils. Les plaques viennent de la presse de Create.
+titre: Fils de cuivre et de fer
+sous-titre:
+
+
+[el_bobine]
+# tâche : obtenir createaddition:spool x8
+# après : el_tiges
+# note : Établi, en colonne : plaque de fer, tige de fer, plaque de fer. Donne 24 bobines. Une bobine vide sert aussi à retirer un fil posé (clic droit sur ses deux extrémités).
+titre: Bobines vides
+sous-titre:
+
+
+[el_bobine_cuivre]
+# tâche : obtenir createaddition:copper_spool x4
+# après : el_bobine, el_fils
+# note : Établi : 1 bobine vide entourée de 4 fils de cuivre. C'est le fil basse tension, et un composant de l'alternateur, du moteur et de la bobine Tesla.
+titre: Bobine de cuivre
+sous-titre:
+
+
+[el_connecteur]
+# tâche : obtenir createaddition:connector x6
+# après : el_tiges
+# note : Sans forme : 1 tige de cuivre, 1 alliage d'andésite, 1 boule de slime. Donne 3 connecteurs. Basse tension : jusqu'à 4 fils par connecteur.
+titre: Connecteurs
+sous-titre:
+
+
+[el_reseau]
+# tâche : case à cocher
+# après : el_connecteur, el_bobine_cuivre
+# note : Clic droit avec une bobine de cuivre sur un connecteur puis sur un autre : le fil est posé et la bobine est rendue vide. La clé de Create fait tourner le mode du connecteur : Pull (tire l'énergie du bloc), Push (pousse l'énergie dans le bloc), None (simple relais, se pose sur n'importe quel bloc).
+titre: Tirer un premier fil
+sous-titre:
+
+
+[el_lampe]
+# tâche : obtenir createaddition:small_light_connector x2
+# après : el_connecteur
+# facultative
+# note : Sans forme : 1 fil de fer, 1 bloc de verre, 1 connecteur. Se câble comme un connecteur et éclaire quand elle reçoit du courant.
+titre: Petite lampe connecteur
+sous-titre:
+
+
+[el_tige_or]
+# tâche : obtenir createaddition:gold_rod x2
+# après : el_tiges
+# note : Laminoir : 1 lingot d'or donne 2 tiges.
+titre: Tiges d'or
+sous-titre:
+
+
+[el_grand_connecteur]
+# tâche : obtenir createaddition:large_connector x2
+# après : el_tige_or
+# note : Sans forme : 1 tige d'or ou d'électrum, 2 alliages d'andésite, 1 boule de slime. Donne 2. Haute tension : jusqu'à 6 fils, uniquement avec une bobine d'or ou d'électrum.
+titre: Grands connecteurs
+sous-titre:
+
+
+[el_fil_or]
+# tâche : obtenir createaddition:gold_wire x4
+# après : el_fils
+# note : Laminoir : 1 plaque d'or (presse de Create) donne 2 fils.
+titre: Fils d'or
+sous-titre:
+
+
+[el_bobine_or]
+# tâche : obtenir createaddition:gold_spool x2
+# après : el_fil_or, el_bobine
+# note : Établi : 1 bobine vide entourée de 4 fils d'or. Fil haute tension, pour les grands connecteurs.
+titre: Bobine d'or
+sous-titre:
+
+
+[el_barbele]
+# tâche : obtenir createaddition:barbed_wire x4
+# après : el_fils
+# facultative
+# note : Établi : 4 fils de fer en losange, donne 2. Blesse ce qui le traverse.
+titre: Fil barbelé
+sous-titre:
+
+
+[el_zinc]
+# tâche : obtenir createaddition:zinc_sheet x2
+# après : el_bobine_cuivre
+# note : Presse de Create sur un lingot de zinc (pas le laminoir). Aucune dépendance de recette avec la bobine de cuivre : placée ici parce qu'elle sert au condensateur.
+titre: Plaque de zinc
+sous-titre:
+
+
+[el_condensateur]
+# tâche : obtenir createaddition:capacitor x4
+# après : el_zinc
+# note : Établi, en colonne : plaque de zinc, plaque de cuivre, torche de redstone (zinc et cuivre peuvent s'inverser). Faisable dès le palier 1, mais ne sert qu'aux machines du palier 2 : moteur (1), bobine Tesla (2), accumulateur (2), pompe électrique (1).
+titre: Condensateur
+sous-titre:
+
+
+[el_paille]
+# tâche : obtenir createaddition:straw x1
+# après : el_debut
+# note : Laminoir : 1 bambou ou 1 papier donne 1 paille.
+titre: Paille
+sous-titre:
+
+
+[el_huile]
+# tâche : obtenir createaddition:seed_oil_bucket x1
+# après : el_debut
+# note : Compactage (presse au-dessus d'un bassin) : 1 graine donne 100 mB d'huile, donc 10 graines pour un seau. Aucune dépendance de recette avec le laminoir. Combustible liquide (4800 ticks par seau) et ingrédient de la biomasse.
+titre: Huile de graines
+sous-titre:
+
+
+[el_bruleur]
+# tâche : obtenir createaddition:straw x1
+# tâche : case à cocher
+# après : el_paille, p_palier2
+# note : Donner une paille à un brûleur à blaze de Create (palier 2) : il accepte alors les combustibles liquides, au seau ou par tuyau. Durées par seau : lave 20000, huile de graines 4800, bioéthanol 8000. La case à cocher sert à confirmer que la paille a été posée (l'objet du bloc transformé n'est pas vérifiable en inventaire).
+titre: Brûleur à combustible liquide
+sous-titre:
+
+
+[el_biomasse]
+# tâche : obtenir createaddition:biomass x4
+# tâche : obtenir createaddition:biomass_pellet x4
+# après : el_huile, p_palier2
+# note : Mélangeur chauffé (brûleur à blaze, palier 2) avec 100 mB d'huile de graines et, au choix : 2 cultures, 2 fleurs, 3 feuillages, 3 pousses, 8 bâtons, 1 rayon de miel… Granulé de biomasse : compactage d'1 biomasse (combustible solide).
+titre: Biomasse
+sous-titre:
+
+
+[el_bioethanol]
+# tâche : obtenir createaddition:bioethanol_bucket x1
+# après : el_biomasse
+# facultative
+# note : Mélangeur (sans chauffage) : 1 sucre, 1 farine de cendres (cinder flour de Create), 2 biomasses, donne 125 mB. 8 mélanges pour un seau.
+titre: Bioéthanol
+sous-titre:
+
+
+[el_abrasif]
+# tâche : obtenir createaddition:diamond_grit x1
+# tâche : obtenir createaddition:diamond_grit_sandpaper x1
+# après : p_palier2
+# facultative
+# note : Poudre de diamant : 1 diamant aux roues de broyage (palier 2). Papier abrasif : 1 papier + 1 poudre de diamant, sans forme. S'utilise comme le papier de verre de Create.
+titre: Papier abrasif au diamant
+sous-titre:
+
+
+[el_alternateur]
+# tâche : obtenir createaddition:alternator x1
+# après : el_bobine_cuivre, p_palier2
+# note : Fabrication mécanique 5x5 (fabricateurs mécaniques de Create, palier 2) : 4 bobines de cuivre, 6 plaques de fer, 1 tige de fer, 2 alliages d'andésite. Transforme la rotation en énergie (FE) ; demande au moins 32 tr/min, la production dépend de la vitesse.
+titre: Alternateur
+sous-titre:
+
+
+[el_brancher]
+# tâche : case à cocher
+# après : el_alternateur
+# note : Connecteur en mode Pull sur l'alternateur (producteur), connecteur en mode Push sur la machine (consommateur), un fil entre les deux. Les lunettes d'ingénieur de Create affichent production et consommation du réseau.
+titre: Premier courant
+sous-titre:
+
+
+[el_moteur]
+# tâche : obtenir createaddition:electric_motor x1
+# après : el_brancher, el_condensateur
+# note : Fabrication mécanique : 3 bobines de cuivre, 6 plaques de laiton, 1 tige de fer, 1 condensateur, 1 alliage d'andésite. Transforme l'énergie en rotation ; la vitesse se règle à la molette sur le panneau arrière, la consommation suit la vitesse.
+titre: Moteur électrique
+sous-titre:
+
+
+[el_servo]
+# tâche : obtenir createaddition:servo_motor x1
+# après : el_moteur
+# facultative
+# note : Sans forme : 1 palier mécanique (mechanical bearing), 1 moteur électrique, 1 tube à électrons. Tourne d'un angle précis selon le signal de redstone reçu ; consomme de l'énergie.
+titre: Servomoteur
+sous-titre:
+
+
+[el_adaptateur]
+# tâche : obtenir createaddition:digital_adapter x1
+# après : el_moteur
+# facultative
+# note : Sans forme : 1 modem filaire de CC: Tweaked (chapitre Ordinateurs), 1 plaque de laiton, 1 torche de redstone. Périphérique qui laisse un ordinateur lire et piloter des blocs de Create (compteurs de vitesse et de stress, afficheurs, poulies, contrôleur de vitesse…).
+titre: Adaptateur numérique
+sous-titre:
+
+
+[el_relais]
+# tâche : obtenir createaddition:redstone_relay x1
+# après : el_brancher
+# note : Établi : 1 poudre de redstone en haut, connecteur / tube à électrons / connecteur au milieu, 3 pierres en bas. Ne laisse passer le courant de l'entrée vers la sortie que s'il reçoit un signal de redstone.
+titre: Relais à redstone
+sous-titre:
+
+
+[el_tesla]
+# tâche : obtenir createaddition:tesla_coil x1
+# après : el_condensateur, el_brancher
+# note : Fabrication mécanique : 3 bobines de cuivre, 1 alliage d'andésite, 2 condensateurs, 1 carter de laiton, 2 plaques de laiton, 1 tube à électrons. Alimentée, elle charge l'objet placé dessous (dépôt ou tapis). Avec un signal de redstone elle électrocute joueurs et créatures proches.
+titre: Bobine Tesla
+sous-titre:
+
+
+[el_charge]
+# tâche : case à cocher
+# après : el_tesla
+# note : Sous la bobine Tesla : tout objet à énergie se recharge ; un livre devient un livre enchanté Canalisation (1 000 000 FE) ; le cuivre oxydé perd un stade d'oxydation (4000 FE) ; l'or devient de l'électrum.
+titre: Recettes de charge
+sous-titre:
+
+
+[el_electrum]
+# tâche : obtenir createaddition:electrum_ingot x4
+# après : el_tesla
+# note : Deux voies : lingot d'or sous la bobine Tesla (36 000 FE, 1 pour 1), ou mélangeur chauffé avec 1 lingot d'or + 1 lingot d'argent (donne 2). Les pépites tombent aussi du broyage de l'ochrum et du tuf.
+titre: Électrum
+sous-titre:
+
+
+[el_fil_electrum]
+# tâche : obtenir createaddition:electrum_sheet x1
+# tâche : obtenir createaddition:electrum_wire x2
+# après : el_electrum
+# note : Presse : lingot d'électrum en plaque. Laminoir : 1 plaque donne 2 fils. La bobine d'électrum (bobine vide + 4 fils) est le second fil haute tension.
+titre: Fil d'électrum
+sous-titre:
+
+
+[el_accumulateur]
+# tâche : obtenir createaddition:modular_accumulator x1
+# après : el_fil_electrum
+# note : Établi : tige de cuivre en haut, condensateur / carter de laiton / condensateur au milieu, fil d'électrum en bas. Multibloc : plusieurs accumulateurs accolés forment une seule grande batterie. On règle un connecteur d'entrée et un de sortie ; il pousse aussi l'énergie vers les blocs placés au-dessus et en dessous.
+titre: Accumulateur modulaire
+sous-titre:
+
+
+[el_interface]
+# tâche : obtenir createaddition:portable_energy_interface x2
+# après : el_accumulateur
+# facultative
+# note : Sans forme : 1 carter de laiton, 1 goulotte (chute), 1 bobine de cuivre. Il en faut deux face à face (1 ou 2 blocs d'écart) : une fixe, une sur la machine mobile ; elles échangent l'énergie avec les accumulateurs embarqués sans arrêter la machine.
+titre: Interface d'énergie portable
+sous-titre:
+
+
+[el_amulette]
+# tâche : obtenir createaddition:electrum_amulet x1
+# après : el_fil_electrum
+# facultative
+# note : Établi : 3 fils d'électrum, 2 lingots d'électrum, 1 plaque de zinc, 1 poudre de diamant (diamant aux roues de broyage). Tenue en main, elle recharge de temps en temps l'objet de l'autre main.
+titre: Amulette d'électrum
+sous-titre:
+
+
+[el_pompe]
+# tâche : obtenir createaddition:electric_pump x1
+# après : el_condensateur
+# facultative
+# note : Fabrication mécanique : 1 pompe mécanique de Create, 2 bobines de cuivre, 2 algues séchées, 1 condensateur. Une pompe à fluides qui marche au courant au lieu de la rotation ; la clé inverse le sens.
+titre: Pompe électrique
+sous-titre:
+
+
+[el_na_fil]
+# tâche : obtenir create_new_age:copper_wire x8
+# note : Second mod d'électricité, indépendant de Crafts & Additions mais même énergie (FE). Prérequis Create : scie mécanique. 1 plaque de cuivre à la scie donne 4 fils. Ces fils se tirent entre deux connecteurs électriques de New Age.
+titre: New Age : fil de cuivre
+sous-titre:
+
+
+[el_na_connecteur]
+# tâche : obtenir create_new_age:electrical_connector x4
+# après : el_na_fil
+# note : Établi, 2 colonnes en quinconce : 3 alliages d'andésite et 3 pépites de cuivre. Donne 2. Clic droit avec un fil sur deux connecteurs pour les relier.
+titre: Connecteur électrique
+sous-titre:
+
+
+[el_na_lampadaire]
+# tâche : obtenir create_new_age:lamp_post x4
+# tâche : obtenir create_new_age:street_light x1
+# après : el_na_connecteur
+# facultative
+# note : Poteau : plaque de fer au-dessus de 2 alliages d'andésite, donne 8. Lampe : plaque de fer, verre incolore, connecteur électrique, en colonne.
+titre: Lampadaire
+sous-titre:
+
+
+[el_na_balais]
+# tâche : obtenir create_new_age:carbon_brushes x1
+# après : el_na_connecteur
+# note : Établi : 3 alliages d'andésite en haut et en bas, charbon / arbre / charbon au milieu. Bloc qui collecte l'électricité produite par les bobines de générateur.
+titre: Balais de carbone
+sous-titre:
+
+
+[el_na_magnetite]
+# tâche : obtenir create_new_age:magnetite_block x8
+# après : el_na_fil
+# note : Minerai de l'Overworld, dans la pierre entre Y -20 et Y 60, petits filons (4 blocs). Se récolte à la pioche et tombe tel quel. C'est l'aimant de base.
+titre: Magnétite
+sous-titre:
+
+
+[el_na_aimant]
+# tâche : obtenir create_new_age:redstone_magnet x2
+# après : el_na_magnetite
+# note : Établi : 1 bloc de redstone entouré de 8 pépites de fer. Donne 2. Aimant plus fort que la magnétite (aucune dépendance de recette avec elle).
+titre: Aimant de redstone
+sous-titre:
+
+
+[el_na_thorium]
+# tâche : obtenir create_new_age:thorium x4
+# après : el_na_fil
+# note : Minerai de thorium de New Age : Overworld, dans la pierre entre Y 20 et Y 120, pioche en fer minimum. Se multiplie au mélangeur : 1 thorium + 1 pierre + 1 argile + 1 seau d'eau donne 2 thoriums. À ne pas confondre avec le thorium de Create Nuclear.
+titre: Thorium
+sous-titre:
+
+
+[el_na_tuyau]
+# tâche : obtenir create_new_age:heat_pipe x8
+# après : el_na_fil
+# note : Établi : pépite de zinc / terre cuite / pépite de zinc en haut, terre cuite / plaque de cuivre / terre cuite en bas (ou l'inverse). Donne 4. Transporte la chaleur en la répartissant.
+titre: Tuyaux de chaleur
+sous-titre:
+
+
+[el_na_solaire]
+# tâche : obtenir create_new_age:basic_solar_heating_plate x2
+# après : el_na_tuyau
+# note : Établi : 3 verres incolores en haut, puis deux rangées lingot de fer / tuyau de chaleur / lingot de fer. Produit de la chaleur le jour, selon la lumière reçue.
+titre: Plaque solaire chauffante
+sous-titre:
+
+
+[el_na_pompe_chaleur]
+# tâche : obtenir create_new_age:heat_pump x4
+# après : el_na_tuyau, el_na_thorium
+# note : Établi, en ligne : tuyau de chaleur, thorium, tuyau de chaleur. Donne 4. Pousse la chaleur dans un seul sens. Attention : un bloc qui surchauffe se change en lave.
+titre: Pompe à chaleur
+sous-titre:
+
+
+[el_na_stirling]
+# tâche : obtenir create_new_age:stirling_engine x1
+# après : el_na_solaire, p_palier3
+# note : Établi : pépite de fer / arbre / pépite de fer en haut, tuyau de chaleur / bloc de cuivre / tuyau de chaleur en bas. Chauffé par le dessous, il tourne ; plus il reçoit de chaleur, plus il tourne vite.
+titre: Moteur Stirling
+sous-titre:
+
+
+[el_na_bobine]
+# tâche : obtenir create_new_age:generator_coil x2
+# après : el_na_balais, el_na_magnetite, p_palier3
+# note : Établi : 1 bloc d'alliage d'andésite entouré de 8 lingots de cuivre.
+titre: Bobine de générateur
+sous-titre:
+
+
+[el_na_generateur]
+# tâche : case à cocher
+# après : el_na_bobine
+# note : Les bobines de générateur, mises en rotation et entourées d'aimants, produisent de l'électricité ; les balais de carbone la collectent. Plus la force magnétique autour est grande, plus la part de rotation convertie est élevée, et plus les bobines pèsent sur le réseau (SU). Les bobines ne produisent jamais de rotation.
+titre: Premier générateur
+sous-titre:
+
+
+[el_na_energiseur]
+# tâche : obtenir create_new_age:basic_energiser x1
+# après : el_na_generateur
+# note : Sans forme : 1 carter d'andésite + 1 paratonnerre. Demande à la fois du courant et de la rotation ; il énergise l'objet posé dessous sur un dépôt ou un tapis.
+titre: Énergiseur
+sous-titre:
+
+
+[el_na_fer]
+# tâche : obtenir create_new_age:overcharged_iron x4
+# après : el_na_energiseur
+# note : Énergiseur : 1 lingot de fer, 1000 d'énergie. La plaque (plaque de fer énergisée, ou lingot surchargé à la presse) coûte autant.
+titre: Fer surchargé
+sous-titre:
+
+
+[el_na_or]
+# tâche : obtenir create_new_age:overcharged_gold x4
+# après : el_na_fer
+# note : Énergiseur : 1 lingot d'or, 2000 d'énergie.
+titre: Or surchargé
+sous-titre:
+
+
+[el_na_diamant]
+# tâche : obtenir create_new_age:overcharged_diamond x2
+# après : el_na_or
+# note : Énergiseur : 1 diamant, 10 000 d'énergie.
+titre: Diamant surchargé
+sous-titre:
+
+
+[el_na_fils]
+# tâche : obtenir create_new_age:overcharged_iron_wire x4
+# tâche : obtenir create_new_age:overcharged_golden_wire x4
+# après : el_na_fer, el_na_or
+# note : Plaque de fer ou d'or surchargée passée à la scie mécanique : 4 fils. Ils remplacent le fil de cuivre de New Age entre les connecteurs électriques.
+titre: Fils surchargés
+sous-titre:
+
+
+[el_na_fil_diamant]
+# tâche : obtenir create_new_age:overcharged_diamond_wire x2
+# après : el_na_diamant
+# facultative
+# note : Assemblage séquencé sur 1 diamant surchargé, 3 tours : scie, puis énergiseur (100). Donne 2 fils.
+titre: Fil de diamant surchargé
+sous-titre:
+
+
+[el_na_energiseur2]
+# tâche : obtenir create_new_age:advanced_energiser x1
+# après : el_na_or
+# note : Établi : or surchargé / énergiseur de base / or surchargé en haut, puis 2 paratonnerres en colonne au centre.
+titre: Énergiseur avancé
+sous-titre:
+
+
+[el_na_energiseur3]
+# tâche : obtenir create_new_age:reinforced_energiser x1
+# après : el_na_energiseur2, el_na_diamant
+# note : Établi : diamant surchargé / énergiseur avancé / diamant surchargé en haut, diamant / lingot de cuivre / diamant au milieu, bloc de cuivre en bas au centre.
+titre: Énergiseur renforcé
+sous-titre:
+
+
+[el_na_aimant2]
+# tâche : obtenir create_new_age:layered_magnet x4
+# après : el_na_fils
+# note : Établi : 3 fers surchargés, 3 ors surchargés, 3 fers surchargés, en rangées. Donne 4. Aucune dépendance de recette avec les fils.
+titre: Aimant en couches
+sous-titre:
+
+
+[el_na_aimant3]
+# tâche : obtenir create_new_age:fluxuated_magnetite x2
+# après : el_na_aimant2, el_na_diamant
+# note : Établi : 1 diamant surchargé au centre, 4 blocs de magnétite sur les côtés, 4 ors surchargés dans les coins. Donne 2.
+titre: Magnétite fluxée
+sous-titre:
+
+
+[el_na_aimant4]
+# tâche : obtenir create_new_age:netherite_magnet x2
+# après : el_na_aimant3
+# note : Établi : 5 diamants surchargés en croix, 4 fragments de netherite dans les coins. Donne 2. Le plus fort des aimants fabricables.
+titre: Aimant de netherite
+sous-titre:
+
+
+[el_na_moteur]
+# tâche : obtenir create_new_age:basic_motor x1
+# après : el_na_generateur
+# note : Établi : 3 pépites de fer en haut et en bas, bloc de magnétite / carter d'andésite / arbre au milieu. Transforme le courant en rotation ; la vitesse se règle à la clé (la capacité en SU ne change pas), un signal de redstone l'arrête.
+titre: Moteur de base
+sous-titre:
+
+
+[el_na_moteur2]
+# tâche : obtenir create_new_age:advanced_motor x1
+# après : el_na_fer, el_na_moteur
+# note : Établi : 3 pépites d'or en haut et en bas, fer surchargé / carter de laiton / arbre au milieu.
+titre: Moteur avancé
+sous-titre:
+
+
+[el_na_moteur3]
+# tâche : obtenir create_new_age:reinforced_motor x1
+# après : el_na_diamant, el_na_moteur2
+# note : Fabrication mécanique 5x3 : 4 diamants, 4 diamants surchargés, 4 plaques de fer, 1 carter de laiton, 1 bloc de redstone, 2 arbres. Donne 2.
+titre: Moteur renforcé
+sous-titre:
+
+
+[el_na_circuit]
+# tâche : obtenir create_new_age:blank_circuit x2
+# tâche : obtenir create_new_age:copper_circuit x2
+# après : el_na_moteur
+# note : Circuit vierge : compactage surchauffé (brûleur à blaze nourri d'un gâteau de blaze) de 1 pierre, 1 poudre de redstone, 1 lingot de fer, 1 quartz, donne 4. Circuit de cuivre : un déployeur pose un fil de cuivre de New Age sur le circuit vierge.
+titre: Circuit de cuivre
+sous-titre:
+
+
+[el_na_extension]
+# tâche : obtenir create_new_age:basic_motor_extension x1
+# après : el_na_circuit, el_na_moteur2
+# note : Établi : 3 fers surchargés en haut et en bas, moteur de base / circuit de cuivre / circuit de cuivre au milieu. Se place derrière un moteur pour régler son multiplicateur de capacité en SU ; la consommation de courant suit. La recette ne demande pas le moteur avancé.
+titre: Extension de moteur
+sous-titre:
+
+
+[el_na_extension2]
+# tâche : obtenir create_new_age:advanced_motor_extension x1
+# après : el_na_extension, el_na_moteur3
+# note : Fabrication mécanique 5x3 : 10 plaques de fer surchargé, 2 diamants surchargés, 2 circuits de cuivre, 1 moteur renforcé. Donne 2.
+titre: Extension avancée
+sous-titre:
+
+
+[el_na_chauffe]
+# tâche : obtenir create_new_age:heater x1
+# après : el_na_stirling, el_na_fer
+# note : Établi : pépites de fer en U autour d'un brûleur à blaze vide, puis tuyau de chaleur / fer surchargé / tuyau de chaleur en bas. Remplace un brûleur à blaze sous un bassin ou une chaudière, mais consomme de la chaleur au lieu de combustible.
+titre: Chauffe-chaudière
+sous-titre:
+
+
+[el_na_solaire2]
+# tâche : obtenir create_new_age:advanced_solar_heating_plate x2
+# après : el_na_chauffe
+# note : Même recette que la plaque de base avec du fer surchargé à la place des lingots de fer. Aucune dépendance de recette avec le chauffe-chaudière.
+titre: Plaque solaire avancée
+sous-titre:
+
+
+[el_na_carter]
+# tâche : obtenir create_new_age:reactor_casing x8
+# après : el_na_energiseur
+# note : Assemblage séquencé sur un bloc de briques : énergiseur (500), déployeur avec une plaque de fer, presse. Donne 4. Les blocs du réacteur arrêtent les radiations.
+titre: Carter de réacteur
+sous-titre:
+
+
+[el_na_verre]
+# tâche : obtenir create_new_age:reactor_glass x4
+# après : el_na_carter
+# note : Établi : 5 verres incolores en croix, 4 carters de réacteur dans les coins.
+titre: Verre de réacteur
+sous-titre:
+
+
+[el_na_accepteur]
+# tâche : obtenir create_new_age:reactor_fuel_acceptor x1
+# après : el_na_carter
+# note : Établi : carter / entonnoir d'andésite / carter en haut, carter / entonnoir de laiton / carter en bas. C'est par lui que le combustible entre dans le réacteur.
+titre: Accepteur de combustible
+sous-titre:
+
+
+[el_na_event]
+# tâche : obtenir create_new_age:reactor_heat_vent x1
+# après : el_na_carter
+# note : Sans forme : 2 carters de réacteur + 2 tuyaux de chaleur. Collecte la chaleur du réacteur et la donne aux tuyaux reliés.
+titre: Évent de chaleur
+sous-titre:
+
+
+[el_na_radioactif]
+# tâche : obtenir create_new_age:radioactive_thorium x2
+# après : el_na_carter
+# note : Roues de broyage sur du thorium de New Age : 10 % de chance par thorium (plus des pépites de fer). Prévoir beaucoup de thorium, qui se multiplie au mélangeur. Aucune dépendance de recette avec le carter.
+titre: Thorium radioactif
+sous-titre:
+
+
+[el_na_combustible]
+# tâche : obtenir create_new_age:nuclear_fuel x2
+# après : el_na_radioactif
+# note : Assemblage séquencé sur 1 thorium radioactif : presse, déployeur avec une plaque de fer, presse.
+titre: Combustible nucléaire
+sous-titre:
+
+
+[el_na_barre]
+# tâche : obtenir create_new_age:reactor_rod x2
+# après : el_na_verre, el_na_combustible
+# note : Fabrication mécanique 5x4 : 4 carters de réacteur dans les coins, 6 plaques d'or, 4 verres de réacteur, 2 combustibles nucléaires. Donne 2. C'est dans les barres que la réaction a lieu.
+titre: Barres de réacteur
+sous-titre:
+
+
+[el_na_reacteur]
+# tâche : case à cocher
+# après : el_na_barre, el_na_event, el_na_accepteur
+# note : Trois éléments : barres de réacteur, accepteur de combustible, évent de chaleur relié à des tuyaux. Produit beaucoup de chaleur (pour Stirling et chauffe-chaudières). Il émet des radiations mortelles : armure de cuir complète, ou réacteur entièrement enfermé dans des carters et du verre de réacteur. Si rien ne consomme la chaleur, il fond.
+titre: Réacteur au thorium
+sous-titre:
+
+
+[el_na_pomme]
+# tâche : obtenir minecraft:enchanted_golden_apple x1
+# après : el_na_energiseur3
+# facultative
+# note : Assemblage séquencé sur une pomme, 4 tours : énergiseur (2 000 000) puis deux blocs d'or au déployeur. L'énergiseur change aussi une fiole vide en fiole d'expérience (50 000). La recette ne demande pas l'énergiseur renforcé, mais la quantité d'énergie le justifie.
+titre: Pomme dorée enchantée
+sous-titre:
+

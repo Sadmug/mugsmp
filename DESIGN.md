@@ -40,8 +40,8 @@ Chaque voie a quatre paliers. Pour passer au suivant, il faut une clé qui vient
 | Palier | Ouverture | Clé | Ce qui s'ouvre |
 |---|---|---|---|
 | 1 | Départ | Aucune | Monde de base : fer, Create mécanique, premiers sorts, cuisine |
-| 2 | Au choix des administrateurs | Ferrous Wroughtnaut et Frostmaw | Nether, Twilight Forest, Bumblezone |
-| 3 | Au choix des administrateurs | Ignis et Netherite Monstrosity | Undergarden, Deeper and Darker, et l'End une fois douze yeux réunis |
+| 2 | Au choix des administrateurs | Ferrous Wroughtnaut et Frostmaw | Nether, Twilight Forest, Bumblezone ; laiton et netherite ; acier, électricité, enclume arcanique, runes, reforge |
+| 3 | Au choix des administrateurs | Ignis et Netherite Monstrosity | Undergarden, Deeper and Darker, et l'End une fois douze yeux réunis ; diesel, New Age, canons, forage, CAD supérieurs, augmentation |
 | 4 | Au choix des administrateurs | Ender Dragon | Aether, Eternal Starlight, vol, Create Nuclear |
 
 Les paliers sont communs à tout le serveur et s'ouvrent lors d'une cérémonie, quand les boss sont vaincus et qu'un administrateur lance la commande. Aucune date n'est imposée. Le détail est dans [REGLES.md](REGLES.md).
@@ -66,7 +66,7 @@ Les freins au rush, l'accès aux mods secrets et les règles de serveur sont dan
 3. Configs des règles spéciales : Waystones, `/home` et `/tpa`, Dimensional Doors, Apotheosis, End Remastered, Sparse Structures.
 4. Verrouillage des recettes par palier (KubeJS) et masquage des mods secrets.
 5. Butin des structures par palier (LootJS) et taux d'apparition des créatures (In Control!).
-6. Livre de quêtes (FTB Quests), conçu ici : une branche par voie, en français.
+6. Livre de quêtes (FTB Quests), conçu ici : un chapitre par mod, regroupés par voie, en français. Structure écrite (`quetes/structure/`), textes à rédiger (`quetes/textes/`), à relire en jeu.
 7. Arbres de compétences (Pufferfish's Skills, Skill Tree de la RPG Series).
 8. Interface : placement des éléments à l'écran, carte de FTB Chunks désactivée au profit de Xaero, touches par défaut (Default Options).
 9. Textes en français : astuces de Tips, kit de départ, messages du serveur.

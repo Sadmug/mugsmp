@@ -1,0 +1,802 @@
+{
+	id: "5606B608167BD899"
+	filename: "forage"
+	group: "0343793742C2E3CC"
+	order_index: 6
+	icon: {
+		id: "createoreexcavation:drilling_machine"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "715E39F6E4DBA8F3"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "createoreexcavation:vein_atlas"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "53A91938C208533F"
+					type: "item"
+					item: {
+						id: "createoreexcavation:vein_atlas"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C40103ECB787AD6"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "60E7EBACC9963F49"
+			x: 2.5d
+			y: -2.0d
+			icon: {
+				id: "createoreexcavation:drill"
+				count: 1
+			}
+			dependencies: [
+				"715E39F6E4DBA8F3"
+			]
+			tasks: [
+				{
+					id: "3BFA62003CA81B82"
+					type: "item"
+					item: {
+						id: "createoreexcavation:drill"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6C873E61F5D4631D"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "69D802136427910C"
+			x: 4.5d
+			y: -2.0d
+			icon: {
+				id: "createoreexcavation:diamond_drill"
+				count: 1
+			}
+			dependencies: [
+				"60E7EBACC9963F49"
+			]
+			tasks: [
+				{
+					id: "624A30A21E6DA34E"
+					type: "item"
+					item: {
+						id: "createoreexcavation:diamond_drill"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "21B4E1BDAB4B764A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "5B90B20E2CB18FA4"
+			x: 6.5d
+			y: -2.0d
+			icon: {
+				id: "createoreexcavation:netherite_drill"
+				count: 1
+			}
+			dependencies: [
+				"69D802136427910C"
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "0D0D051E95394254"
+					type: "item"
+					item: {
+						id: "createoreexcavation:netherite_drill"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4346EB13173F4B73"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "13B1AF6B1414645B"
+			x: 4.75d
+			y: 0.0d
+			icon: {
+				id: "createoreexcavation:vein_finder"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"715E39F6E4DBA8F3"
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "1723EF5CB642A0EA"
+					type: "item"
+					item: {
+						id: "createoreexcavation:vein_finder"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2F6DD38F67E2B7E2"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "2898563BCF99F794"
+			x: 6.75d
+			y: 0.0d
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			dependencies: [
+				"13B1AF6B1414645B"
+			]
+			tasks: [
+				{
+					id: "3DF9536B3FC739FE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "032FB43A36340E30"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "14A43715B125D702"
+			x: 10.75d
+			y: 0.0d
+			icon: {
+				id: "createoreexcavation:sample_drill"
+				count: 1
+			}
+			dependencies: [
+				"2898563BCF99F794"
+				"45C594487A04A220"
+			]
+			tasks: [
+				{
+					id: "5F74E98CCDE6C81A"
+					type: "item"
+					item: {
+						id: "createoreexcavation:sample_drill"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C46AD72C338EAEC"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "323E5AF9333D265B"
+			x: 10.75d
+			y: 2.0d
+			icon: {
+				id: "create:copper_backtank"
+				count: 1
+			}
+			dependencies: [
+				"14A43715B125D702"
+			]
+			tasks: [
+				{
+					id: "5731E363C50C8E62"
+					type: "item"
+					item: {
+						id: "create:copper_backtank"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4994E39FA283ACBB"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "587C19ED93FD0D9E"
+			x: 12.75d
+			y: 0.0d
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			dependencies: [
+				"14A43715B125D702"
+				"323E5AF9333D265B"
+			]
+			tasks: [
+				{
+					id: "4401D657FBCE631F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6EDB9A1DE2E70671"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "6253163381E049B1"
+			x: 15.25d
+			y: 0.0d
+			icon: {
+				id: "createoreexcavation:drilling_machine"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"587C19ED93FD0D9E"
+			]
+			tasks: [
+				{
+					id: "52602B83AEB353D4"
+					type: "item"
+					item: {
+						id: "createoreexcavation:drilling_machine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "62EF65A14387E444"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "3C7F755CA9A5D2AA"
+			x: 12.75d
+			y: 2.5d
+			icon: {
+				id: "createoreexcavation:extractor"
+				count: 1
+			}
+			dependencies: [
+				"587C19ED93FD0D9E"
+			]
+			tasks: [
+				{
+					id: "0C20D4D3CAEEE9A1"
+					type: "item"
+					item: {
+						id: "createoreexcavation:extractor"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05A917F79F13FD74"
+					type: "xp"
+					xp: 120
+				}
+			]
+		}
+		{
+			id: "5B8F5B20D559FC74"
+			x: 12.75d
+			y: 4.5d
+			icon: {
+				id: "minecraft:water_bucket"
+				count: 1
+			}
+			dependencies: [
+				"3C7F755CA9A5D2AA"
+			]
+			tasks: [
+				{
+					id: "3F59E384BD65F5A8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0FEBEFF63ED35078"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "1640655927E1FD5E"
+			x: 17.75d
+			y: -3.0d
+			icon: {
+				id: "minecraft:coal"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "313025280161922C"
+					type: "item"
+					item: {
+						id: "minecraft:coal"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "3E1FD90CF1B75CBF"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "03FED2DD677429A2"
+			x: 17.75d
+			y: -1.0d
+			icon: {
+				id: "minecraft:raw_iron"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "77A02B58A7CE5152"
+					type: "item"
+					item: {
+						id: "minecraft:raw_iron"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "2F30121821B4CFD1"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "083B9CADF4CB0DF7"
+			x: 17.75d
+			y: 1.0d
+			icon: {
+				id: "minecraft:raw_copper"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "433469C5E04DFD4F"
+					type: "item"
+					item: {
+						id: "minecraft:raw_copper"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "3EE0393814D11482"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "79D0B46C900EFADB"
+			x: 17.75d
+			y: 3.0d
+			icon: {
+				id: "create:raw_zinc"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "7CD2BCA1F77ADB65"
+					type: "item"
+					item: {
+						id: "create:raw_zinc"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "69D8592DBBF43B0A"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "14A269AFB2EF7902"
+			x: 20.25d
+			y: 0.0d
+			icon: {
+				id: "minecraft:raw_gold"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "317A7EBFE4024EDF"
+					type: "item"
+					item: {
+						id: "minecraft:raw_gold"
+						count: 1
+					}
+					count: 32L
+				}
+			]
+			rewards: [
+				{
+					id: "61BFA21E255D0D51"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "0FEB0D8649A0E5DA"
+			x: 15.25d
+			y: -2.5d
+			icon: {
+				id: "minecraft:lapis_lazuli"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "2A3A72FB7128200A"
+					type: "item"
+					item: {
+						id: "minecraft:lapis_lazuli"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "3AD4C2A7E5AB1301"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "33C66D7F46799C08"
+			x: 15.25d
+			y: 2.5d
+			icon: {
+				id: "createoreexcavation:raw_redstone"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "5D50FD32E2B526F7"
+					type: "item"
+					item: {
+						id: "createoreexcavation:raw_redstone"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "51ACE2361ACF6C17"
+					type: "xp"
+					xp: 40
+				}
+			]
+		}
+		{
+			id: "5CB86A8D213E4F37"
+			x: 12.75d
+			y: -2.5d
+			icon: {
+				id: "createoreexcavation:raw_diamond"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "3FD0C67268D7B527"
+					type: "item"
+					item: {
+						id: "createoreexcavation:raw_diamond"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1754B4E79CBE0EE7"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "1F7F221E72254B60"
+			x: 12.75d
+			y: -4.5d
+			icon: {
+				id: "createoreexcavation:raw_emerald"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "785272AA69B53CBA"
+					type: "item"
+					item: {
+						id: "createoreexcavation:raw_emerald"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "56BB8E93E2341391"
+					type: "xp"
+					xp: 100
+				}
+			]
+		}
+		{
+			id: "4EE2F3042328FCBA"
+			x: 20.25d
+			y: -4.0d
+			icon: {
+				id: "minecraft:quartz"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+			]
+			tasks: [
+				{
+					id: "1949592DB2243B15"
+					type: "item"
+					item: {
+						id: "minecraft:quartz"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "5530375ECD9CC275"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "3B1B28484BFF46C0"
+			x: 22.25d
+			y: -4.0d
+			icon: {
+				id: "minecraft:glowstone_dust"
+				count: 1
+			}
+			dependencies: [
+				"4EE2F3042328FCBA"
+			]
+			tasks: [
+				{
+					id: "08DA708FD27DEE22"
+					type: "item"
+					item: {
+						id: "minecraft:glowstone_dust"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "7FC09DFE8FE0A70A"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2CFD824D36C464F8"
+			x: 24.25d
+			y: -4.0d
+			icon: {
+				id: "minecraft:gold_nugget"
+				count: 1
+			}
+			dependencies: [
+				"3B1B28484BFF46C0"
+			]
+			tasks: [
+				{
+					id: "6E783685D998662C"
+					type: "item"
+					item: {
+						id: "minecraft:gold_nugget"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "0D06A3BBF19492F6"
+					type: "xp"
+					xp: 50
+				}
+			]
+		}
+		{
+			id: "2CE263DD40018EAC"
+			x: 20.25d
+			y: 4.0d
+			icon: {
+				id: "minecraft:diamond"
+				count: 1
+			}
+			dependencies: [
+				"6253163381E049B1"
+				"5B90B20E2CB18FA4"
+			]
+			dep_line_visibility: {
+				5B90B20E2CB18FA4: false
+			}
+			tasks: [
+				{
+					id: "5F6F6FC0D6BC8651"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "7C5BF9830A11BDA8"
+					type: "xp"
+					xp: 150
+				}
+			]
+		}
+		{
+			id: "05E9B8E8CF7CDCBC"
+			x: 22.25d
+			y: 4.0d
+			icon: {
+				id: "minecraft:ancient_debris"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"2CE263DD40018EAC"
+			]
+			tasks: [
+				{
+					id: "29A84C9DF6416501"
+					type: "item"
+					item: {
+						id: "minecraft:ancient_debris"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30996DAE9F888D8E"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "310013320F68FC25"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 2.5d
+			y: 0.0d
+		}
+		{
+			id: "10BFDA244B25D24B"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 8.75d
+			y: 0.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "715E39F6E4DBA8F3"
+}

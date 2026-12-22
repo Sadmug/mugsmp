@@ -1,0 +1,1072 @@
+{
+ "nom": "loisirs",
+ "repere": "Commerce et loisirs",
+ "icone": "numismatics:sprocket",
+ "groupe": "artisan",
+ "ordre": 60,
+ "quetes": [
+  {
+   "cle": "lo_debut",
+   "repere": "Commerce et loisirs",
+   "icone": "numismatics:sprocket",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "lo_pieces",
+   "repere": "Les pièces",
+   "icone": "numismatics:spur",
+   "x": 3,
+   "y": 0,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Create Numismatics : six pièces (spur, bevel, sprocket, cog, crown, sun) ; aucune recette ni table de butin dans le mod, elles doivent être mises en circulation par le serveur"
+  },
+  {
+   "cle": "lo_villageois",
+   "repere": "Échanges des villageois",
+   "icone": "minecraft:emerald",
+   "x": 3,
+   "y": 2,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Villagers Trading Plus : aucun objet ; effet exact non vérifié dans les fichiers"
+  },
+  {
+   "cle": "lo_deposeur",
+   "repere": "Déposeur en andésite",
+   "icone": "numismatics:andesite_depositor",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "lo_pieces"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:andesite_depositor",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "carter d'andésite + plaque de fer (sans forme), faisable au palier 1 ; accepte une seule pièce, émet une impulsion de redstone au paiement ; maj+clic sur le dessus pour régler le prix"
+  },
+  {
+   "cle": "lo_guide",
+   "repere": "Guide bancaire",
+   "icone": "numismatics:banking_guide",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "lo_pieces",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:banking_guide",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "sans forme : une pièce cog + tôle robuste (sturdy sheet) + papier"
+  },
+  {
+   "cle": "lo_banquier",
+   "repere": "Blaze banquier",
+   "icone": "numismatics:blaze_banker",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "lo_guide"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:blaze_banker",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "utiliser le guide bancaire sur un brûleur à blaze ; crée un compte au nom du banquier, à partager entre plusieurs joueurs"
+  },
+  {
+   "cle": "lo_terminal",
+   "repere": "Terminal bancaire",
+   "icone": "numismatics:bank_terminal",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "lo_guide"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:bank_terminal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "sans forme : mécanisme de précision + bloc de fer industriel + tube électronique ; donne accès à son propre compte"
+  },
+  {
+   "cle": "lo_carte",
+   "repere": "Carte bancaire",
+   "icone": "numismatics:white_card",
+   "x": 10,
+   "y": -2,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "choix",
+     "numismatics:{couleur}_card",
+     1,
+     "Carte bancaire (couleur au choix)"
+    ]
+   ],
+   "xp": 50,
+   "note": "mécanisme de précision + plaque de fer + teinture ; clic droit pour la lier à son compte ; se place dans un distributeur ou un déposeur pour encaisser"
+  },
+  {
+   "cle": "lo_carte_id",
+   "repere": "Carte d'identité",
+   "icone": "numismatics:white_id_card",
+   "x": 12,
+   "y": -2,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "choix",
+     "numismatics:{couleur}_id_card",
+     1,
+     "Carte d'identité (couleur au choix)"
+    ]
+   ],
+   "xp": 30,
+   "note": "teinture, plaque de fer, papier, pépite de laiton ; clic droit pour la lier à soi ; se place dans le menu « Trusted » d'un bloc pour donner accès à quelqu'un"
+  },
+  {
+   "cle": "lo_carte_auth",
+   "repere": "Carte autorisée",
+   "icone": "numismatics:white_authorized_card",
+   "x": 15,
+   "y": -2,
+   "apres": [
+    "lo_carte"
+   ],
+   "taches": [
+    [
+     "choix",
+     "numismatics:{couleur}_authorized_card",
+     1,
+     "Carte autorisée (couleur au choix)"
+    ]
+   ],
+   "xp": 50,
+   "note": "mécanisme de précision + plaque d'or + teinture ; se lie à un sous-compte dans le terminal bancaire"
+  },
+  {
+   "cle": "lo_distributeur",
+   "repere": "Distributeur",
+   "icone": "numismatics:vendor",
+   "x": 10,
+   "y": 2,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:vendor",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "colonne verre encadré, carter de laiton, tube électronique ; vend ou achète un objet contre des pièces ; maj+clic pour le configurer"
+  },
+  {
+   "cle": "lo_deposeur_laiton",
+   "repere": "Déposeur en laiton",
+   "icone": "numismatics:brass_depositor",
+   "x": 12.5,
+   "y": 2,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:brass_depositor",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "sans forme : carter de laiton + tôle robuste + tube électronique ; accepte un prix composé de plusieurs pièces"
+  },
+  {
+   "cle": "lo_point_vente",
+   "repere": "Point de vente",
+   "icone": "numismatics:salepoint",
+   "x": 15,
+   "y": 3.5,
+   "apres": [
+    "lo_distributeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "numismatics:salepoint",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "distributeur + pancarte (placard) + 2 tubes électroniques + mécanisme de précision ; vend en gros objets ou fluides par une interface de stockage portable"
+  },
+  {
+   "cle": "lo_appareil",
+   "repere": "Appareil photo",
+   "icone": "exposure:camera",
+   "x": 3,
+   "y": -4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:camera",
+     1
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Exposure : levier, bouton, vitre, 6 lingots de fer"
+  },
+  {
+   "cle": "lo_trepied",
+   "repere": "Trépied",
+   "icone": "exposure:camera_stand",
+   "x": 5.5,
+   "y": -2,
+   "apres": [
+    "lo_appareil"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:camera_stand",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "lingot de fer, 4 bâtons, 2 dalles de pierre lisse"
+  },
+  {
+   "cle": "lo_pellicule",
+   "repere": "Pellicule noir et blanc",
+   "icone": "exposure:black_and_white_film",
+   "x": 5.5,
+   "y": -4,
+   "apres": [
+    "lo_appareil"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:black_and_white_film",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pépite et 2 lingots de fer, 2 poudres d'os, 2 poudres à canon, 2 algues séchées"
+  },
+  {
+   "cle": "lo_photo",
+   "repere": "Prendre des photos",
+   "icone": "exposure:camera",
+   "x": 7.5,
+   "y": -4,
+   "apres": [
+    "lo_pellicule"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "la pellicule se charge dans l'appareil (geste non vérifié dans les fichiers)"
+  },
+  {
+   "cle": "lo_developper",
+   "repere": "Développer la pellicule",
+   "icone": "exposure:developed_black_and_white_film",
+   "x": 7.5,
+   "y": -6,
+   "apres": [
+    "lo_photo"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:developed_black_and_white_film",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "recette exposure:film_developing : pellicule noir et blanc exposée + fiole d'eau"
+  },
+  {
+   "cle": "lo_labo",
+   "repere": "Agrandisseur",
+   "icone": "exposure:lightroom",
+   "x": 5.5,
+   "y": -6,
+   "apres": [
+    "lo_developper"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:lightroom",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bloc exposure:lightroom : trappe en fer, torche de redstone, 4 planches ; imprime les photos depuis une pellicule développée"
+  },
+  {
+   "cle": "lo_tirage",
+   "repere": "Tirage papier",
+   "icone": "exposure:photograph",
+   "x": 3.5,
+   "y": -6,
+   "apres": [
+    "lo_labo"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:photograph",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "noir et blanc : papier photo (tag exposure:photo_papers) + teinture noire ; couleur : + cyan, magenta et jaune"
+  },
+  {
+   "cle": "lo_cadre",
+   "repere": "Cadre photo",
+   "icone": "exposure:photograph_frame",
+   "x": 3.5,
+   "y": -8,
+   "apres": [
+    "lo_tirage"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:photograph_frame",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "cadre entouré de 4 bâtons et 4 planches ; version vitrée avec 4 vitres"
+  },
+  {
+   "cle": "lo_album",
+   "repere": "Album photo",
+   "icone": "exposure:album",
+   "x": 5.5,
+   "y": -8,
+   "apres": [
+    "lo_tirage"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:album",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "sans forme : livre vierge (writable_book) + membrane de phantom"
+  },
+  {
+   "cle": "lo_couleur",
+   "repere": "Photo en couleur",
+   "icone": "exposure:color_film",
+   "x": 10,
+   "y": -4,
+   "apres": [
+    "lo_developper",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:color_film",
+     1
+    ],
+    [
+     "item",
+     "exposure:developed_color_film",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "pellicule couleur : or, lapis, poudre à canon, algues séchées (palier 1) ; le développement demande une potion étrange (awkward), donc de la verrue du Nether, puis d'autres potions de base"
+  },
+  {
+   "cle": "lo_projecteur",
+   "repere": "Projecteur interplanaire",
+   "icone": "exposure:interplanar_projector",
+   "x": 12,
+   "y": -4,
+   "apres": [
+    "lo_appareil",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "exposure:interplanar_projector",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "œil de l'Ender entouré de 4 verres teintés et 4 redstones ; rôle non vérifié"
+  },
+  {
+   "cle": "lo_fil",
+   "repere": "Fil de cuivre et antenne",
+   "icone": "simpleradio:copper_wire",
+   "x": 3,
+   "y": 4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:copper_wire",
+     1
+    ],
+    [
+     "item",
+     "simpleradio:antenna",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Simple Radio : fil = 4 lingots de cuivre en losange ; antenne = 2 barreaux de fer sur un lingot de fer"
+  },
+  {
+   "cle": "lo_modules",
+   "repere": "Modules radio",
+   "icone": "simpleradio:speaker_module",
+   "x": 5,
+   "y": 4,
+   "apres": [
+    "lo_fil"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:speaker_module",
+     1
+    ],
+    [
+     "item",
+     "simpleradio:listener_module",
+     1
+    ],
+    [
+     "item",
+     "simpleradio:receiving_module",
+     1
+    ],
+    [
+     "item",
+     "simpleradio:transmitting_module",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "haut-parleur : bloc musical, fer, fil ; écoute : laine, fer, fil ; réception : antenne, 2 fils, fer, éclat d'améthyste ; émission : antenne, 2 fils, fer, perle de l'Ender"
+  },
+  {
+   "cle": "lo_talkie",
+   "repere": "Talkie-walkie",
+   "icone": "simpleradio:walkie_talkie",
+   "x": 7,
+   "y": 4,
+   "apres": [
+    "lo_fil"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:walkie_talkie",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "colonne lingot de fer, bloc de cuivre, fil de cuivre ; variante spuddie talkie avec une pomme de terre"
+  },
+  {
+   "cle": "lo_transceiver",
+   "repere": "Émetteur-récepteur portatif",
+   "icone": "simpleradio:transceiver",
+   "x": 5,
+   "y": 6,
+   "apres": [
+    "lo_modules"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:transceiver",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "antenne, fil, éclat d'améthyste, lingot de fer et les quatre modules ; passe par Simple Voice Chat"
+  },
+  {
+   "cle": "lo_poste",
+   "repere": "Poste de radio",
+   "icone": "simpleradio:radio",
+   "x": 7.5,
+   "y": 6,
+   "apres": [
+    "lo_modules"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:radio",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "module de réception, antenne, redstone, fer, fil, module haut-parleur"
+  },
+  {
+   "cle": "lo_micro",
+   "repere": "Micro et enceinte",
+   "icone": "simpleradio:microphone",
+   "x": 3,
+   "y": 6,
+   "apres": [
+    "lo_modules"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:microphone",
+     1
+    ],
+    [
+     "item",
+     "simpleradio:speaker",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "micro : laine, redstone, module d'écoute, fil, fer ; enceinte : module haut-parleur, 3 fer, fil, redstone"
+  },
+  {
+   "cle": "lo_forge_radio",
+   "repere": "Atelier radio",
+   "icone": "simpleradio:radiosmither",
+   "x": 9.5,
+   "y": 6,
+   "apres": [
+    "lo_fil"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:radiosmither",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bloc simpleradio:radiosmither : fil, 2 fer, éclat d'améthyste, 3 ardoises polies ; rôle (réglage des fréquences) non vérifié"
+  },
+  {
+   "cle": "lo_emetteur",
+   "repere": "Émetteur et récepteur fixes",
+   "icone": "simpleradio:transmitter",
+   "x": 10,
+   "y": 4,
+   "apres": [
+    "lo_modules",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "simpleradio:transmitter",
+     1
+    ],
+    [
+     "item",
+     "simpleradio:receiver",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "antenne, quartz du Nether, bloc de fer, fil et module d'émission (émetteur) ou de réception (récepteur)"
+  },
+  {
+   "cle": "lo_flute",
+   "repere": "Flûte",
+   "icone": "immersive_melodies:flute",
+   "x": -3,
+   "y": -4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_melodies:flute",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Immersive Melodies : un os et 2 bâtons en diagonale"
+  },
+  {
+   "cle": "lo_cordes",
+   "repere": "Luth et vielle",
+   "icone": "immersive_melodies:lute",
+   "x": -5,
+   "y": -4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_melodies:lute",
+     1
+    ],
+    [
+     "item",
+     "immersive_melodies:vielle",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "luth : 3 planches, ficelle, bâton ; vielle : 3 bûches, ficelle, bâton"
+  },
+  {
+   "cle": "lo_percussions",
+   "repere": "Tambour, triangle et handpan",
+   "icone": "immersive_melodies:tiny_drum",
+   "x": -7,
+   "y": -4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_melodies:tiny_drum",
+     1
+    ],
+    [
+     "item",
+     "immersive_melodies:triangle",
+     1
+    ],
+    [
+     "item",
+     "immersive_melodies:handpan",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "tambour : 3 cuirs, 2 ficelles, bûche ; triangle : 6 lingots de cuivre ; handpan : 3 lingots et 3 blocs de cuivre"
+  },
+  {
+   "cle": "lo_vents",
+   "repere": "Trompette, didgeridoo et cornemuse",
+   "icone": "immersive_melodies:trumpet",
+   "x": -9,
+   "y": -4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_melodies:trumpet",
+     1
+    ],
+    [
+     "item",
+     "immersive_melodies:didgeridoo",
+     1
+    ],
+    [
+     "item",
+     "immersive_melodies:bagpipe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "trompette : 2 fer, 3 cuivre ; didgeridoo : 3 planches, lapis ; cornemuse : 3 flûtes, 5 cuirs"
+  },
+  {
+   "cle": "lo_claviers",
+   "repere": "Piano et basse de l'Ender",
+   "icone": "immersive_melodies:piano",
+   "x": -11,
+   "y": -4,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "immersive_melodies:piano",
+     1
+    ],
+    [
+     "item",
+     "immersive_melodies:ender_bass",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "piano : 3 os sur 3 blocs musicaux ; basse : perle de l'Ender entre 2 blocs musicaux"
+  },
+  {
+   "cle": "lo_etiquette",
+   "repere": "Étiquette de disque",
+   "icone": "etched:music_label",
+   "x": -3,
+   "y": -2,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "etched:music_label",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "Etched : 4 papiers en losange ; se teint, et deux étiquettes se fusionnent en étiquette complexe"
+  },
+  {
+   "cle": "lo_disque_vierge",
+   "repere": "Disque vierge",
+   "icone": "etched:blank_music_disc",
+   "x": -5,
+   "y": -2,
+   "apres": [
+    "lo_etiquette"
+   ],
+   "taches": [
+    [
+     "item",
+     "etched:blank_music_disc",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "cuire au four n'importe quel disque (tag c:music_discs)"
+  },
+  {
+   "cle": "lo_gravure",
+   "repere": "Table de gravure",
+   "icone": "etched:etching_table",
+   "x": -7.5,
+   "y": -2,
+   "apres": [
+    "lo_disque_vierge"
+   ],
+   "taches": [
+    [
+     "item",
+     "etched:etching_table",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "diamant, lingot de fer, 3 planches ; grave un disque vierge + une étiquette à partir d'une adresse internet (champ « Music URL »)"
+  },
+  {
+   "cle": "lo_disque_grave",
+   "repere": "Disque gravé",
+   "icone": "etched:etched_music_disc",
+   "x": -10,
+   "y": -2,
+   "apres": [
+    "lo_gravure"
+   ],
+   "taches": [
+    [
+     "item",
+     "etched:etched_music_disc",
+     1
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "lo_boombox",
+   "repere": "Boombox",
+   "icone": "etched:boombox",
+   "x": -12,
+   "y": -2,
+   "apres": [
+    "lo_disque_grave"
+   ],
+   "taches": [
+    [
+     "item",
+     "etched:boombox",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "jukebox, redstone, 4 lingots de cuivre ; joue un disque en le tenant en main"
+  },
+  {
+   "cle": "lo_radio_web",
+   "repere": "Radio et jukebox à albums",
+   "icone": "etched:radio",
+   "x": -14,
+   "y": -0.5,
+   "apres": [
+    "lo_etiquette"
+   ],
+   "taches": [
+    [
+     "item",
+     "etched:radio",
+     1
+    ],
+    [
+     "item",
+     "etched:album_jukebox",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "radio : bloc musical, cuivre, 2 fer, 2 redstone, 3 planches, lit une adresse de radio ; jukebox à albums : jukebox, coffre, répéteur, 5 redstone ; pochette d'album : étiquette entourée de 8 papiers"
+  },
+  {
+   "cle": "lo_voix",
+   "repere": "Chat vocal",
+   "icone": "simpleradio:microphone",
+   "x": -3,
+   "y": 1,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Simple Voice Chat : aucun objet ; touches non vérifiées"
+  },
+  {
+   "cle": "lo_ping",
+   "repere": "Roue de ping",
+   "icone": "minecraft:spyglass",
+   "x": -5,
+   "y": 1,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Ping Wheel : aucun objet ; touche non vérifiée"
+  },
+  {
+   "cle": "lo_emotes",
+   "repere": "Emotes",
+   "icone": "minecraft:armor_stand",
+   "x": -7,
+   "y": 1,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Emotecraft : aucun objet ; touche non vérifiée"
+  },
+  {
+   "cle": "lo_emoji",
+   "repere": "Emojis dans le chat",
+   "icone": "minecraft:oak_sign",
+   "x": -9,
+   "y": 1,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Emojiful : aucun objet ; syntaxe non vérifiée"
+  },
+  {
+   "cle": "lo_cosmetique",
+   "repere": "Armure cosmétique",
+   "icone": "minecraft:leather_chestplate",
+   "x": -11,
+   "y": 1,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "Cosmetic Armor Reworked : bouton « CosmeticArmor » dans l'inventaire ; les pièces posées là s'affichent à la place de l'armure réelle"
+  },
+  {
+   "cle": "lo_chapeau",
+   "repere": "Le chapeau simple",
+   "icone": "simplehats:special",
+   "x": -3,
+   "y": 3,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplehats:special",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "Simple Hats : 4 cuirs et 2 ficelles"
+  },
+  {
+   "cle": "lo_sac_chapeaux",
+   "repere": "Sac à chapeaux",
+   "icone": "simplehats:hatbag_common",
+   "x": -5,
+   "y": 3,
+   "apres": [
+    "lo_chapeau"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplehats:hatbag_common",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 chutes de chapeau communes ; 2 chutes communes font une chute peu commune, 2 peu communes une rare ; origine des sacs et des chutes non trouvée dans les tables de butin du mod"
+  },
+  {
+   "cle": "lo_presentoir",
+   "repere": "Présentoir à chapeau",
+   "icone": "simplehats:hatdisplay",
+   "x": -7,
+   "y": 3,
+   "apres": [
+    "lo_sac_chapeaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "simplehats:hatdisplay",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "une bûche sur une dalle de bois"
+  },
+  {
+   "cle": "lo_tome",
+   "repere": "Tome d'expérience",
+   "icone": "xpbook:xp_tome",
+   "x": -3,
+   "y": 5,
+   "apres": [
+    "lo_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "xpbook:xp_tome",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "XP Tome : un livre entouré de 4 perles de l'Ender ; stocke les niveaux d'expérience (fonctionnement non vérifié)"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 7.5,
+   "y": 0
+  }
+ ]
+}
