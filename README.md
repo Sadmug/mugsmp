@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-389 projects: 364 on both sides, 21 client-only, 4 server-only.
+392 projects: 368 on both sides, 20 client-only, 4 server-only.
 
 ### Client and server
 
@@ -150,6 +150,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Cultural Delights | 0.19.9-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/cultural-delights) / [Source](https://github.com/Baisylia/Cultural-Delights-1.19.2) |
 | Cupboard | 1.21.1-4.4 | See project page | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cupboard) |
 | Curios API | 9.6.1+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/curios) / [Source](https://github.com/TheIllusiveC4/Curios) |
+| Customizable Player Models | 0.6.28a | MIT | [Modrinth](https://modrinth.com/mod/custom-player-models) / [Source](https://github.com/tom5454/CustomPlayerModels) |
 | Data Anchor | 2.0.0.18-neoforge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/data-anchor) / [Source](https://github.com/CorgiTaco/Data-Anchor) |
 | Datapatched | 2.2.2-neoforge-21.1 | MIT | [Modrinth](https://modrinth.com/mod/datapatched) / [Source](https://github.com/Apollounknowndev/datapatched) |
 | Deep Aether | 1.21.1-1.1.5.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/deep-aether) / [Source](https://github.com/RazorDevs/Deep-Aether) |
@@ -261,6 +262,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Malum | 1.8.2 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/malum) / [Source](https://github.com/SammySemicolon/Malum-Mod) |
 | Mechanicals Lib | 1.21.1-1.1.6 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mechanicals-lib) / [Source](https://github.com/oierbravo/mechanicals-lib) |
 | MezzConfig | 0.7.6 | MIT | [Modrinth](https://modrinth.com/mod/mezzconfig) / [Source](https://github.com/mezz/MezzConfig) |
+| Minecraft SQLite JDBC | 3.53.4.0 | Apache-2.0 | [Modrinth](https://modrinth.com/mod/minecraft-sqlite-jdbc) / [Source](https://github.com/Axionize/minecraft-sqlite-jdbc) |
 | Miner's Delight | 1.4.5 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/miners-delight) / [Source](https://github.com/SammySemicolon/MinersDelight) |
 | Mobs of Mythology | 3.1.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/mobs-of-mythology) / [Source](https://github.com/thrasosc/mobs-of-mythology-mod) |
 | ModernFix | 5.28.0+mc1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/modernfix) / [Source](https://github.com/embeddedt/ModernFix) |
@@ -279,6 +281,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Naturalist | 2.0.7+1.21.1-neoforge | LicenseRef-Custom | [Modrinth](https://modrinth.com/mod/naturalist) |
 | Nature's Aura | 41.10 | MIT | [Modrinth](https://modrinth.com/mod/natures-aura) / [Source](https://github.com/Ellpeck/NaturesAura) |
 | Nature's Compass | 1.21.1-3.4.0-neoforge | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/mod/natures-compass) / [Source](https://github.com/MattCzyr/NaturesCompass) |
+| NCL Skins | 1.4.0-beta.6 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/nclskins) / [Source](https://github.com/NaoCraftLab/nclskins) |
 | Necronomicon API | 1.6.0+1.21 | MIT | [Modrinth](https://modrinth.com/mod/necronomicon) |
 | NetherPortalFix | 21.1.1+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/netherportalfix) / [Source](https://github.com/TwelveIterations/NetherPortalFix) |
 | No Chat Reports | NeoForge-1.21.1-v2.9.1 | WTFPL | [Modrinth](https://modrinth.com/mod/no-chat-reports) / [Source](https://github.com/Aizistral-Studios/No-Chat-Reports) |
@@ -290,6 +293,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Packet Fixer | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/packet-fixer) / [Source](https://github.com/TonimatasDEV/PacketFixer) |
 | Paladins & Priests (RPG Series) | 3.1.3+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/paladins-and-priests) / [Source](https://github.com/ZsoltMolnarrr/Paladins) |
 | Patchouli | 1.21.1-93-neoforge | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/patchouli) / [Source](https://github.com/VazkiiMods/Patchouli/) |
+| Pehkui | 3.8.3 | MIT | [Modrinth](https://modrinth.com/mod/pehkui) / [Source](https://github.com/Virtuoel/Pehkui) |
 | Pet Cemetery | 3.0.1 | LicenseRef-Abnormals-License | [Modrinth](https://modrinth.com/mod/pet-cemetery) / [Source](https://github.com/team-abnormals/pet-cemetery) |
 | Ping Wheel | 1.13.0 | MIT | [Modrinth](https://modrinth.com/mod/ping-wheel) / [Source](https://github.com/LukenSkyne/Minecraft-Ping-Wheel) |
 | Placebo | 1.21.1-9.9.4 | MIT | [Modrinth](https://modrinth.com/mod/placebo) / [Source](https://github.com/Shadows-of-Fire/Placebo) |
@@ -429,7 +433,6 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/iris) / [Source](https://github.com/IrisShaders/Iris) |
 | Just Enough Breeding (JEBr) | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/justenoughbreeding) / [Source](https://github.com/Christofmeg/JustEnoughBreeding) |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [Source](https://github.com/YaLTeR/MouseTweaks) |
-| NCL Skins | 1.3.4 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/nclskins) / [Source](https://github.com/NaoCraftLab/nclskins) |
 | Searchables | 1.0.2 | MIT | [Modrinth](https://modrinth.com/mod/searchables) / [Source](https://github.com/jaredlll08/searchables) |
 | Simple Discord Rich Presence | 88.0.1 | All Rights Reserved | [Modrinth](https://modrinth.com/mod/srdp) / [Source](https://github.com/nanite/Simple-Discord-Rich-Presence) |
 | Sodium | mc1.21.1-0.8.15-neoforge | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [Source](https://github.com/CaffeineMC/sodium) |

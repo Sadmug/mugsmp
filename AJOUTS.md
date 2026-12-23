@@ -143,7 +143,8 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - authmug : portage NeoForge du mod d'authentification personnel du serveur, ajouté le 21 décembre 2026. Il n'est pas sur Modrinth : son jar est livré directement dans `mods/`, seule exception à la règle « pas de jar dans le dépôt ».
 - Simple Discord Rich Presence, ajouté le 23 décembre 2026 : Discord affiche « MugSMP S3 », le palier et la dimension (voir `tools/discord/LISEZMOI.md`).
 - 14 tableaux de l'équipe, phrases du menu et réglages par défaut (`config/defaultoptions/options.txt`), ajoutés par Sadmug le 23 décembre 2026.
-- NCL Skins, ajouté le 23 décembre 2026, côté joueur : galerie de skins en jeu. Le serveur étant hors ligne, un skin choisi localement n'est pas envoyé aux autres joueurs.
+- NCL Skins, ajouté le 23 décembre 2026, galerie de skins en jeu (version bêta 1.4.0, celle du serveur). Le serveur étant hors ligne, un skin choisi localement n'est pas envoyé aux autres joueurs.
+- Customizable Player Models, Pehkui (taille des modèles) et Minecraft SQLite JDBC (pour NCL Skins), d'abord mis à la main sur le serveur, gardés et ajoutés au pack le 23 décembre 2026.
 - Skin Restorer, ajouté le 23 décembre 2026, côté serveur : `/skin set mojang <pseudo>` ou `/skin set web classic|slim "<lien>"`, visible par tout le monde. À la première connexion, le serveur prend le skin du compte Minecraft qui porte le même pseudo.
 
 ## Refusé
@@ -151,7 +152,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Ars Nouveau et ses addons (trop puissant)
 - Guard Villagers, The Hordes, Bountiful
 - Aquaculture 2, Bountiful Fares, Veggies Delight, Create: Winery, Mythic Upgrades, Just Enough Resources
-- Transmog, Wavey Capes, Not Enough Animations, Customizable Player Models, Armourer's Workshop, Figura
+- Transmog, Wavey Capes, Not Enough Animations, Armourer's Workshop, Figura
 - Easy Magic, Trade Cycling, Quality Food
 - Cold Sweat, Tough As Nails, Hexerei, Theurgy
 - Nether Depths Upgrade, Ad Astra
