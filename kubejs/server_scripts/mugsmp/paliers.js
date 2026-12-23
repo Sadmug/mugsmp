@@ -411,8 +411,8 @@ function mugsmpMusique(serveur, palier) {
   serveur.runCommandSilent('execute as @a at @s run playsound mugsmp:interlude_' + palier + ' record @s ~ ~ ~ 1 1')
 }
 
-// Commandes : /palier pour tout le monde ; /palier musique <n>, /palier ouvrir, /palier forcer et
-// /palier oeil <nom> pour les administrateurs.
+// Commandes : /palier pour tout le monde ; /palier musique <n>, /palier ouvrir, /palier forcer,
+// /palier set <n> et /palier oeil <nom> pour les administrateurs.
 ServerEvents.commandRegistry(event => {
   const Commands = event.commands
 
@@ -475,6 +475,32 @@ ServerEvents.commandRegistry(event => {
     )
   })
 
+  // Réglage libre, vers le haut ou vers le bas, sans annonce ni musique. Les
+  // boss vaincus et les quêtes déjà validées ne bougent pas.
+  let regler = Commands.literal('set').requires(source => source.hasPermission(2))
+  // Palier 1, puis ceux qui ont une condition d'ouverture (2, 3 et 4).
+  let numeros = ['1'].concat(Object.keys(MUGSMP_BOSS))
+  numeros.forEach(cle => {
+    let choisi = Number(cle)
+    regler.then(
+      Commands.literal(cle).executes(contexte => {
+        let serveur = contexte.source.server
+        let etat = mugsmpEtat()
+        let avant = etat.palier
+        if (avant === choisi) {
+          contexte.source.sendSystemMessage(Text.of('Le serveur est déjà au palier ' + choisi + '.'))
+          return 0
+        }
+        etat.palier = choisi
+        mugsmpEcrire(etat)
+        if (choisi > avant) mugsmpQuetes(serveur, '@a')
+        serveur.players.forEach(joueur => mugsmpDiscordEnvoyer(joueur, choisi))
+        contexte.source.sendSystemMessage(Text.of('Palier ' + avant + ' -> ' + choisi + '. Les recettes et les coffres suivront au prochain redémarrage du serveur (pas de /reload).'))
+        return 1
+      })
+    )
+  })
+
   event.register(
     Commands.literal('palier')
       .executes(afficher)
@@ -488,6 +514,7 @@ ServerEvents.commandRegistry(event => {
           .requires(source => source.hasPermission(2))
           .executes(contexte => ouvrir(contexte, true))
       )
+      .then(regler)
       .then(oeil)
       .then(musique)
   )

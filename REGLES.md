@@ -128,6 +128,7 @@ Verrous naturels du palier 1, vérifiés dans les fichiers des mods : le laiton 
 - `/palier` : tout le monde voit le palier actuel, le nombre d'yeux obtenus, les boss qui en portent encore un et ce qu'il manque pour le palier suivant.
 - `/palier ouvrir` : administrateurs, refuse s'il manque un boss.
 - `/palier forcer` : administrateurs, ouvre sans vérifier.
+- `/palier set <1 à 4>` : administrateurs, règle le palier librement, vers le haut ou vers le bas, sans annonce ni musique. Les recettes et les coffres suivent au redémarrage ; les boss vaincus et les quêtes validées ne bougent pas.
 - **Après une ouverture, redémarrer le serveur** : dimensions, quêtes et musique s'ouvrent tout de suite, mais les recettes et les coffres du palier attendent le redémarrage. Ne jamais faire `/reload` en jeu : au test du 22 décembre 2026, il a figé le serveur 152 secondes, puis JEI a gelé le jeu jusqu'à ce que Windows le ferme.
 - `/palier oeil <nom>` : administrateurs, redonne un œil perdu (par exemple `/palier oeil cold_eye`).
 
