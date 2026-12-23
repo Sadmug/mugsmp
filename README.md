@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-387 projects: 364 on both sides, 20 client-only, 3 server-only.
+389 projects: 364 on both sides, 21 client-only, 4 server-only.
 
 ### Client and server
 
@@ -429,6 +429,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/iris) / [Source](https://github.com/IrisShaders/Iris) |
 | Just Enough Breeding (JEBr) | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/justenoughbreeding) / [Source](https://github.com/Christofmeg/JustEnoughBreeding) |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [Source](https://github.com/YaLTeR/MouseTweaks) |
+| NCL Skins | 1.3.4 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/nclskins) / [Source](https://github.com/NaoCraftLab/nclskins) |
 | Searchables | 1.0.2 | MIT | [Modrinth](https://modrinth.com/mod/searchables) / [Source](https://github.com/jaredlll08/searchables) |
 | Simple Discord Rich Presence | 88.0.1 | All Rights Reserved | [Modrinth](https://modrinth.com/mod/srdp) / [Source](https://github.com/nanite/Simple-Discord-Rich-Presence) |
 | Sodium | mc1.21.1-0.8.15-neoforge | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [Source](https://github.com/CaffeineMC/sodium) |
@@ -442,3 +443,4 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | GriefLogger | 9.1.0 | Apache-2.0 | [Modrinth](https://modrinth.com/mod/grieflogger) / [Source](https://github.com/DAQEM/GriefLogger) |
 | ServerCore | 1.5.19+1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/servercore) / [Source](https://github.com/Wesley1808/ServerCore) |
 | Simple Discord Link | 3.4.5 | MIT | [Modrinth](https://modrinth.com/mod/sdlink) / [Source](https://github.com/hypherionmc/sdlink) |
+| Skin Restorer | 2.11.1 | MIT | [Modrinth](https://modrinth.com/mod/skinrestorer) / [Source](https://github.com/Suiranoil/SkinRestorer) |

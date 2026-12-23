@@ -143,6 +143,8 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - authmug : portage NeoForge du mod d'authentification personnel du serveur, ajouté le 21 décembre 2026. Il n'est pas sur Modrinth : son jar est livré directement dans `mods/`, seule exception à la règle « pas de jar dans le dépôt ».
 - Simple Discord Rich Presence, ajouté le 23 décembre 2026 : Discord affiche « MugSMP S3 », le palier et la dimension (voir `tools/discord/LISEZMOI.md`).
 - 14 tableaux de l'équipe, phrases du menu et réglages par défaut (`config/defaultoptions/options.txt`), ajoutés par Sadmug le 23 décembre 2026.
+- NCL Skins, ajouté le 23 décembre 2026, côté joueur : galerie de skins en jeu. Le serveur étant hors ligne, un skin choisi localement n'est pas envoyé aux autres joueurs.
+- Skin Restorer, ajouté le 23 décembre 2026, côté serveur : `/skin set mojang <pseudo>` ou `/skin set web classic|slim "<lien>"`, visible par tout le monde. À la première connexion, le serveur prend le skin du compte Minecraft qui porte le même pseudo.
 
 ## Refusé
 
