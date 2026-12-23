@@ -441,6 +441,7 @@ ServerEvents.commandRegistry(event => {
     serveur.runCommandSilent('title @a title {"text":"Palier ' + suivant + '","color":"gold"}')
     mugsmpQuetes(serveur, '@a')
     mugsmpMusique(serveur, suivant)
+    serveur.players.forEach(joueur => mugsmpDiscordEnvoyer(joueur, suivant))
     // Pas de /reload ici : avec autant de mods, il fige le serveur et fait
     // recharger JEI chez tous les joueurs. Les recettes et les coffres du
     // palier suivent au redémarrage.

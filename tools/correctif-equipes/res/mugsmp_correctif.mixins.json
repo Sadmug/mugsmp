@@ -4,7 +4,8 @@
 	"package": "fr.mugsmp.correctif.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"client": [
-		"EquipesHorsLigneMixin"
+		"EquipesHorsLigneMixin",
+		"TitreMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

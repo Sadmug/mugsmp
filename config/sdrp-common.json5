@@ -1,0 +1,23 @@
+{
+	// Numéro de l'application Discord (Application ID), voir tools/discord/LISEZMOI.md.
+	"clientId": 1585301937086009416,
+	"enabled": true,
+	"logState": false,
+	"buttons": [],
+	// Géré par kubejs/client_scripts/mugsmp/discord.js, qui ajoute le palier.
+	"enableUpdateDimensionPresence": false,
+	"dimensionsSupport": [],
+	"enableUpdateScreenPresence": true,
+	"screens": [
+		{
+			"screenClass": [
+				"net.minecraft.client.gui.screens.TitleScreen",
+				"net.minecraft.client.gui.screens.multiplayer.JoinMultiplayerScreen",
+				"net.minecraft.client.gui.screens.worldselection.SelectWorldScreen"
+			],
+			"message": "sdrp.mainmenu",
+			"imageName": "sdrp.mainmenu",
+			"imageKey": "menu"
+		}
+	]
+}

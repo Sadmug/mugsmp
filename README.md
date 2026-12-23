@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-386 projects: 364 on both sides, 19 client-only, 3 server-only.
+387 projects: 364 on both sides, 20 client-only, 3 server-only.
 
 ### Client and server
 
@@ -271,7 +271,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Armor Trims | 1.5.4.1-1.21.1 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/more-armor-trims) / [Source](https://github.com/masik16u/More-Armor-Trims-Fabric) |
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
-| MugSMP Correctif | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.0.0.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.1.0 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.1.0.jar`, source in `tools/correctif-equipes/`) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
 | My Nether's Delight | 1.10.4.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/my-nethers-delight) / [Source](https://github.com/SoyTutta/MyNethersDelight) |
@@ -430,6 +430,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Just Enough Breeding (JEBr) | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/justenoughbreeding) / [Source](https://github.com/Christofmeg/JustEnoughBreeding) |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [Source](https://github.com/YaLTeR/MouseTweaks) |
 | Searchables | 1.0.2 | MIT | [Modrinth](https://modrinth.com/mod/searchables) / [Source](https://github.com/jaredlll08/searchables) |
+| Simple Discord Rich Presence | 88.0.1 | All Rights Reserved | [Modrinth](https://modrinth.com/mod/srdp) / [Source](https://github.com/nanite/Simple-Discord-Rich-Presence) |
 | Sodium | mc1.21.1-0.8.15-neoforge | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [Source](https://github.com/CaffeineMC/sodium) |
 | Sodium Extra | mc1.21.1-0.9.7+neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/sodium-extra) / [Source](https://github.com/FlashyReese/sodium-extra-fabric) |
 | Spyglass Improvements | 1.5.7+mc1.21+neoforge | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/spyglass-improvements) / [Source](https://github.com/juancarloscp52/spyglass-improvements) |

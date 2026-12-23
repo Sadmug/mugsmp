@@ -212,7 +212,7 @@ Les arbres « classes » et « armes » viennent du mod Skill Tree. Cinq arbres 
 - Message de bienvenue à la première connexion : `accueil.js`.
 - Kit de départ : épée en bois, bouclier, bottes, livre de quêtes, nourriture (8 pains, 4 steaks, 4 pommes, 8 cookies) et un Tome akashique avec 12 guides. Réglage : `config/serilum/starterkit/kits/Default.txt`. Donné à la première connexion ; pour un joueur déjà venu : `/sk give <joueur>`. Create n'a pas de livre : ses explications sont dans le jeu (Ponder). Pas dans le tome : le guide de Silent Gear (vide) et celui de Yuushya (en chinois, et il ne charge pas). Le guide des golems ne chargeait pas non plus : les pages sur des mods absents sont masquées dans `kubejs/assets/modulargolems/`.
 - Astuces de chargement en français : `kubejs/assets/mugsmp/tips/`.
-- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, K les compétences, F6 les emotes, F7 le vocal, F8 coupe le micro. Les doublons les plus gênants sont retirés. Un joueur qui a déjà lancé le pack garde peut-être ses anciennes touches.
+- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, O les compétences, P le marqueur (ping), H le menu de construction, C la roulade, F6 les emotes, F7 le vocal, F8 coupe le micro, G pour parler si le micro est en appui continu. Les doublons les plus gênants sont retirés. Un joueur qui a déjà lancé le pack garde peut-être ses anciennes touches.
 
 ## Vie du serveur (écrit le 22 décembre 2026, logique testée hors jeu, pas encore en jeu)
 
@@ -281,4 +281,4 @@ Repère : 1 dinar en jeu = 1 dinar algérien. SNMG 2026 : 24 000 DA par mois, so
 
 ## Serveur hors ligne et équipes
 
-Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.0.0.jar` corrige ça ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.
+Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.1.0.jar` corrige ça (et agrandit le titre du menu) ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.

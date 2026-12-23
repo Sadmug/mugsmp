@@ -326,7 +326,7 @@ hash = "7baaa9ee158d6bfdc5688a08126fcfe6b6ed37a8eec097adfcc7b2d4865bd4cb"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "94ceb32c5873b1acdf2b45bf69b07fb8344ddcf2f452c7bf0f9302f93a8df0e3"
+hash = "aa9d1cc1c36e1ce6f8319ffe36c19e18bb66332c749593da0f49db74c317a604"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -539,6 +539,10 @@ hash = "58b4691f99e107a0e0aec5574c99b85fa7e6f76fa551b49004a867f3f0e9ba1e"
 [[files]]
 file = "config/puffish_skills/config.json"
 hash = "bb607348f9c8cc3f15ead366c5c378e485b44501e194f7e1229bddb1f88c6715"
+
+[[files]]
+file = "config/sdrp-common.json5"
+hash = "0af4c6d781e0f58b12bb5643ea223a7b4de2e86d479b0657140b6f95da297828"
 
 [[files]]
 file = "config/serilum/starterkit/descriptions/Default.txt"
@@ -881,8 +885,24 @@ file = "kubejs/assets/numismatics_treasury/lang/fr_fr.json"
 hash = "2fefbdaf5c489d833045ceadd58dedff37b6a71dfdffee12271e0c751d70be66"
 
 [[files]]
+file = "kubejs/assets/sdrp/lang/en_us.json"
+hash = "3c718c65e7ee1f6a636692e1e7d654e923d78096f32b6ce700e8d0f42c68b0c0"
+
+[[files]]
+file = "kubejs/assets/sdrp/lang/fr_fr.json"
+hash = "3c718c65e7ee1f6a636692e1e7d654e923d78096f32b6ce700e8d0f42c68b0c0"
+
+[[files]]
+file = "kubejs/client_scripts/mugsmp/discord.js"
+hash = "ab672d0f74088bc534eb13a601c53052fd40e6f357cb7bab042462dd88967974"
+
+[[files]]
 file = "kubejs/client_scripts/mugsmp/secrets.js"
 hash = "0587bff3025d5b681530a1c7d9a2db5ba0079e06af1e9da964e6b6b495220bef"
+
+[[files]]
+file = "kubejs/config/packicon.png"
+hash = "fca23179a2bcfc08f969933246b5f6ca9da2c829b00e92549cd48b3a7f679e21"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/painting_variant/placeable.json"
@@ -977,6 +997,10 @@ file = "kubejs/server_scripts/mugsmp/creatures.js"
 hash = "873725801a703f1ce3f6588cf2c22b2660908ea1b39fd3c83c1d4f1229e23489"
 
 [[files]]
+file = "kubejs/server_scripts/mugsmp/discord.js"
+hash = "4ba947ee4ea7e3966ff6249f0e61e1359fd90df824630164c33df4126cbd2759"
+
+[[files]]
 file = "kubejs/server_scripts/mugsmp/exploits.js"
 hash = "6dd41032bf28ca0c9643abe0b22c7d7ff4c3300ee74867beb25995e6f64d8fcc"
 
@@ -998,7 +1022,7 @@ hash = "5e31314e01033675544d60c64ad4b2d2f61380819a2d719bc6c432e9d1713e76"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/paliers.js"
-hash = "13ae7b543a830d56febbc4ab25a5100cb30583c167fd305056f2addf5821f99d"
+hash = "e29c30f71ee7d6fe1baa011ffee2fe5395fc9bbc7f85d527210251fe08437967"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/pistes.js"
@@ -2247,8 +2271,8 @@ hash = "02aa4dcb8fa24cffcd2182c66683c2a476a95abf53002373f953a49737a587e3"
 metafile = true
 
 [[files]]
-file = "mods/mugsmp-correctif-1.0.0.jar"
-hash = "dc05eac8ca71a6a7562dcc348b303bcb5b85ad6a99dc0b00a78d557383366424"
+file = "mods/mugsmp-correctif-1.1.0.jar"
+hash = "b167b5dbfcc166c59384e700b1a7bb4811e8595cddefe70b2f7173b07dd72dbc"
 
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
@@ -2518,6 +2542,11 @@ metafile = true
 [[files]]
 file = "mods/simple-backups.pw.toml"
 hash = "95852dac201a784091aaccc2249151b527a418935e78b8cafd276384eea532d5"
+metafile = true
+
+[[files]]
+file = "mods/simple-discord-rich-presence.pw.toml"
+hash = "a1afbd3bbeb4a14f9fa87373285f34ed2a5d3ac03602b85a8f3802d60ee75433"
 metafile = true
 
 [[files]]
@@ -2970,11 +2999,11 @@ hash = "9c646b653b680663ab1ce8151fa9439499f1f6b163a02011c88b777b7919acb0"
 
 [[files]]
 file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/edition.png"
-hash = "af0366b971c5425f60ba4557220a6ec1630136ac3a766c5ea91f75f03e9566b8"
+hash = "180a839b1126146e3efb31339eb2c881e51244f922697e66d8849e65c41ae7ea"
 
 [[files]]
 file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/minecraft.png"
-hash = "28a2c532afbccbce60f2d045a7e1ccced435284f5e93c946d1aa953d5ab5cd46"
+hash = "e16936e7a53032767ce0a2aa41b18027ae1453389b9c391beb1a353fb0970820"
 
 [[files]]
 file = "resourcepacks/Mugsmp_title/pack.mcmeta"

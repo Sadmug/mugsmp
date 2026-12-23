@@ -141,6 +141,8 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 - Connectivity et Cupboard (CurseForge), ajoutés le 21 décembre 2026 : le serveur coupait le client au bout de 30 s alors que JEI fige le jeu 40 s à la connexion.
 - authmug : portage NeoForge du mod d'authentification personnel du serveur, ajouté le 21 décembre 2026. Il n'est pas sur Modrinth : son jar est livré directement dans `mods/`, seule exception à la règle « pas de jar dans le dépôt ».
+- Simple Discord Rich Presence, ajouté le 23 décembre 2026 : Discord affiche « MugSMP S3 », le palier et la dimension (voir `tools/discord/LISEZMOI.md`).
+- 14 tableaux de l'équipe, phrases du menu et réglages par défaut (`config/defaultoptions/options.txt`), ajoutés par Sadmug le 23 décembre 2026.
 
 ## Refusé
 
