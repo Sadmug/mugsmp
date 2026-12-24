@@ -194,7 +194,7 @@ hash = "ef18fc6e86e029cd3e35955cf7a154a205e00c2f8e480291d91923ee51b09859"
 
 [[files]]
 file = "config/entity_model_features.json"
-hash = "ef102bcff4a5c2c45023cf858a8196a57e1e692d9859c0e6039ff1cd2136faab"
+hash = "ce3fb402d82b6a99a24da11b7f65cf752a38dfb2c18f9cd02b508fd7757ad266"
 
 [[files]]
 file = "config/entity_texture_features.json"
@@ -426,7 +426,7 @@ hash = "1aef0599e87baebe720eea8d9230023298bda730343eb81d9a88c4d0ac8c9a8b"
 
 [[files]]
 file = "config/immediatelyfast.json"
-hash = "671c439b0f2930638a6558cff571a00af34a9de32f126378befbdca67be28649"
+hash = "e7fd8e8b3d842db1715dcbcb4a3cd33aec1372f775754ab714493f76eb7b3ae0"
 
 [[files]]
 file = "config/immersive_paintings/common_config.toml"
@@ -478,7 +478,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
-hash = "d1057ef46cdb26ff84a75179863b935e7c64c2f650b529c0ecaddd1f4c9e4267"
+hash = "12f4c25285cfc40490a4bc4ea8c408221993c27d47be4e1eced676bbb9b3c0a4"
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
@@ -741,6 +741,26 @@ file = "config/xaero/minimap/default_radar_categories_server.json"
 hash = "260f30d3164ea009cae34c560aa50bcdb6592ee9d97b9eed1944fa744e305e63"
 
 [[files]]
+file = "kubejs/assets/aether/tips/deep_aether_tips.json"
+hash = "94ffb32308a0a1cbc6a9f605c3d9c5dfcc194e1e615c150ac80705207b8d2db1"
+
+[[files]]
+file = "kubejs/assets/aether/tips/poison.json"
+hash = "6f6181c27d30932cd2d6b0e9eb053e228a2436bae457bcf958c3c69bc03729cb"
+
+[[files]]
+file = "kubejs/assets/aether/tips/poison_squashes.json"
+hash = "2c73218852ca7ea1adea5fc8320ba28a73290e593692bc17eb8e6a681ca77bf6"
+
+[[files]]
+file = "kubejs/assets/aether/tips/squashes.json"
+hash = "a9117f91b14233139e97a9665a79ca64aead56d4ad020df852285a5a7beab072"
+
+[[files]]
+file = "kubejs/assets/aether/tips/sterling_aercloud.json"
+hash = "ab3ea1f78d93810836f2a1845c0e87bcc4685e6c3a4104f1c9afbcd46b368d05"
+
+[[files]]
 file = "kubejs/assets/ftblibrary/sidebar_buttons/config.json"
 hash = "0f95da839a80d775a4787b7e807c9bdb7eaf6f5d6c08d742b45699fd5f5083f9"
 
@@ -749,8 +769,12 @@ file = "kubejs/assets/ftbultimine/sidebar_buttons/config.json"
 hash = "f6dfccac8a14b93d38c4d1db80656a01481547549bb3fcebbeb402238875189c"
 
 [[files]]
+file = "kubejs/assets/garnished/textures/item/volatile_dust.png.mcmeta"
+hash = "eb373c4afcc174a746c1399d111598deb1844f86422ad96fb34f431fe0b9947e"
+
+[[files]]
 file = "kubejs/assets/minecraft/atlases/blocks.json"
-hash = "b2e7cd498bc10002ae4bc8895a7fa88debe44d2a9fe43836db20753baf904d98"
+hash = "79e5471f31006c8a596df38660f3e5e3428f5813a1946af04696a71e37b2493f"
 
 [[files]]
 file = "kubejs/assets/minecraft/lang/en_us.json"
@@ -2273,6 +2297,10 @@ file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_steel_silencer.json"
 hash = "871a32055064322cd2e2c9bebbff49896126ba51e1759c1555bc68ac88edbdd7"
 
 [[files]]
+file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"
+hash = "fe16203088b321e6e3b7cc68c73928ed7e2ecf84aa61f142600d9903c95b9694"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/painting_variant/placeable.json"
 hash = "cb21808b3d11e668bc03e7d0011198854872a97b2400d35bcdf9599411f4577b"
 
@@ -2358,7 +2386,7 @@ hash = "c2ad2db6921a96b7d667e180ca2009023d1d6fb20c1f54ca68293c532f754fb8"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/commun.js"
-hash = "d53f6a5a658d35af5fd68cc222212c0e216efc5c30833015f33b98273a09c1d3"
+hash = "b1be43962ed352ae75b209ed55e3ed7f86121f62faecc85db06ca16c1c7b65ba"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/competences.js"
@@ -2402,7 +2430,7 @@ hash = "913ad5e8a6cd75d145bfd43f284f0a7368791ba086d13968deca6589d4caf70b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/paliers.js"
-hash = "df75c21e6e407ee6928f2a5d6a1c94bc148cc30b0d8411dd3e1909e0aa18e8c5"
+hash = "ebd8ef45e07debb3936d899083603ce65c90c0c2899bc19d64dfae0b44be7a98"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/pistes.js"
@@ -2438,7 +2466,7 @@ hash = "6e772c5436131748314308c5e7baea556e9f921c77da42a7be2c67012afa1ab4"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/ventes.js"
-hash = "e2649132b93df520620a50a1e379b0cd8601fed5b671693e95f85cb374a5953e"
+hash = "3e6d3bb1d409c456f6e19a86d2eba2aa00a5570b3b4a43cf77585463833ac9b9"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/waystones.js"
@@ -3718,8 +3746,8 @@ file = "mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar"
 hash = "6b263047b60c8afb987db734f3f18d24a3171de90f021e8dc8151dbdcb5579d6"
 
 [[files]]
-file = "mods/mugsmp-correctif-1.2.0.jar"
-hash = "e2a76a4369515df1a2cdf6b955da5b489d85ca72a6573ad03935bb57887f467c"
+file = "mods/mugsmp-correctif-1.2.2.jar"
+hash = "eb0f7bd6782143f5f81f031d15c8500c77f4caa282a30f74983aba9d462b2afd"
 
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
@@ -4451,6 +4479,14 @@ file = "resourcepacks/Mugsmp_title/alt2/pack.png"
 hash = "f0e95df6504306f86a4807b8dfdbe259f216bb56b2c30cbc9493424516e219d5"
 
 [[files]]
+file = "resourcepacks/Mugsmp_title/assets/ftblibrary/textures/faces/artifacts/mimic.json"
+hash = "8dbf2b3c35a4faa12bd22e50b86f7c7312c54d681e596b5ce43f34eb87afc054"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/ftblibrary/textures/faces/undergarden/gwibling.json"
+hash = "11dfd4fafccdff4dd25b442ccf28e9adb46a5f015feb3e91c8ef503653a1569f"
+
+[[files]]
 file = "resourcepacks/Mugsmp_title/assets/minecraft/texts/splashes.txt"
 hash = "5a68b1732a078f25b8ef0d2b175b66839d5203c07d9afc28695e500caf6f25fe"
 
@@ -4464,7 +4500,7 @@ hash = "e16936e7a53032767ce0a2aa41b18027ae1453389b9c391beb1a353fb0970820"
 
 [[files]]
 file = "resourcepacks/Mugsmp_title/pack.mcmeta"
-hash = "4f981c5f3acacfcc4f001a91cdcdbbe3e815c6c6ca72516ba649079f99a76ebe"
+hash = "837fd4336c194d8e2caa3602b405d7af475abcbd8baece8024556f20b1a63dcd"
 
 [[files]]
 file = "resourcepacks/Mugsmp_title/pack.png"

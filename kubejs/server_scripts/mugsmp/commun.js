@@ -140,6 +140,7 @@ function mugsmpComPoche(joueur) {
 
 // Prend l'argent dans les poches, puis à la banque. Faux si le joueur n'a pas assez.
 function mugsmpComPayer(joueur, somme) {
+  if (!Number.isSafeInteger(somme) || somme <= 0) return false
   let poche = mugsmpComPoche(joueur)
   let compte = poche < somme ? mugsmpComCompte(joueur) : null
   let banque = compte ? compte.getBalance() : 0

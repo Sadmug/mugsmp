@@ -256,13 +256,16 @@ function mugsmpResume(etat) {
 // Recettes : tout ce qui appartient à un palier fermé est retiré, et les yeux
 // ne se fabriquent jamais.
 ServerEvents.recipes(event => {
-  event.remove({ output: /^endrem:.*_eye$/ })
+  // KubeJS combine les filtres de la liste par un OU. Un seul parcours
+  // évite de relancer une recherche pour chaque objet du palier.
+  let filtres = [{ output: /^endrem:.*_eye$/ }]
   let palier = mugsmpEtat().palier
   Object.keys(MUGSMP_RECETTES).forEach(cle => {
     if (palier < Number(cle)) {
-      MUGSMP_RECETTES[cle].forEach(filtre => event.remove(filtre))
+      filtres = filtres.concat(MUGSMP_RECETTES[cle])
     }
   })
+  event.remove(filtres)
 })
 
 // Butin : les objets d'un palier fermé sont retirés des coffres.
@@ -351,7 +354,7 @@ EntityEvents.spawned(event => {
 })
 
 // Lunes : tant que le palier n'est pas ouvert, toute lune spéciale est
-// remplacée par une lune normale, vérifié toutes les cinq secondes la nuit.
+// remplacée par une lune normale, vérifiée toutes les secondes la nuit.
 ServerEvents.tick(event => {
   let serveur = event.server
   if (serveur.tickCount % 20 !== 0) return

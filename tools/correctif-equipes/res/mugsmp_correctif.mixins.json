@@ -4,12 +4,19 @@
 	"package": "fr.mugsmp.correctif.mixin",
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
+		"RecettesCreateMixin",
+		"SmallShipsConfigMixin",
 		"DistributeurSansArgentMixin",
 		"BanqueSacPleinMixin",
 		"PrixPositifMixin",
 		"InfusionsMixin"
 	],
 	"client": [
+		"GeckoLectureMixin",
+		"PaladinRessourcesMixin",
+		"GarnishedJeiMixin",
+		"UndergardenJeiMixin",
+		"YuushyaGuideMixin",
 		"EquipesHorsLigneMixin",
 		"TitreMixin",
 		"JeiTeinturesMixin",

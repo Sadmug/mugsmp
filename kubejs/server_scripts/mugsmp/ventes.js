@@ -65,7 +65,7 @@ const MUGSMP_VENTES_PLATS = {
 
 function mugsmpVentesLire() {
   let jour = mugsmpComTemps().jour
-  let etat = mugsmpComLire(MUGSMP_VENTES_ETAT, { jour: jour, vendu: {} })
+  let etat = mugsmpComLire(MUGSMP_VENTES_ETAT, { jour: jour, vendu: {}, arrondis: {} })
   let nuits = jour - etat.jour
   if (nuits > 0) {
     Object.keys(etat.vendu).forEach(id => {
@@ -132,12 +132,18 @@ function mugsmpVentesVendre(joueur) {
   let nombre = pile.getCount()
   let avant = etat.vendu[id] || 0
   let fois = mugsmpTravauxVente() * (id === mugsmpVentesPlat() ? MUGSMP_VENTES_PLAT_FOIS : 1)
-  let somme = Math.round(mugsmpVentesSomme(avant, avant + nombre * fiche.prix) * fois)
+  // Reporter la fraction par joueur. Au prix plancher, 13 pierres taillées
+  // valent 0,52 dinar : arrondir chaque lot permettait de doubler le gain.
+  let cle = String(joueur.getUuid())
+  let valeur = mugsmpVentesSomme(avant, avant + nombre * fiche.prix) * fois
+  let total = valeur + (etat.arrondis[cle] || 0)
+  let somme = Math.round(total + 1e-9)
   if (somme <= 0) {
     joueur.tell('§6[Vente]§r Il en faut plus que ça pour faire un dinar.')
     return 0
   }
   pile.shrink(nombre)
+  etat.arrondis[cle] = total - somme
   // Au-delà du prix minimum, le surplus ne compte pas : le prix remonte dès la nuit suivante.
   etat.vendu[id] = Math.min(avant + nombre * fiche.prix, MUGSMP_VENTES_MOITIE * (1 / MUGSMP_VENTES_MINIMUM - 1))
   mugsmpComEcrire(MUGSMP_VENTES_ETAT, etat)
