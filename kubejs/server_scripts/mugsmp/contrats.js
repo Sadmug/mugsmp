@@ -16,6 +16,9 @@ const MUGSMP_CONTRATS_PAYE = { 1: 8, 2: 16, 3: 24, 4: 32 }
 // Part de l'objectif à donner pour être payé (0.02 = 2 %).
 const MUGSMP_CONTRATS_PART = 0.02
 
+// Part du prix de base payée pour chaque objet donné, en plus de la prime.
+const MUGSMP_CONTRATS_VALEUR = 0.4
+
 // Un contrat n'est proposé qu'à partir de son palier.
 const MUGSMP_CONTRATS = [
   { palier: 1, objet: 'minecraft:bread', nom: 'pains', total: 512 },
@@ -28,37 +31,30 @@ const MUGSMP_CONTRATS = [
   { palier: 1, objet: 'farmersdelight:vegetable_soup', nom: 'soupes de légumes', total: 128 },
   { palier: 2, objet: 'create:brass_ingot', nom: 'lingots de laiton', total: 1000 },
   { palier: 2, objet: 'tfmg:steel_ingot', nom: 'lingots d\'acier', total: 600 },
-  { palier: 2, objet: 'create:electron_tube', nom: 'tubes électroniques', total: 256 },
-  { palier: 2, objet: 'minecraft:quartz', nom: 'quartz du Nether', total: 1500 },
+  { palier: 2, objet: 'create:electron_tube', nom: 'tubes électroniques', total: 256, prix: 90 },
+  { palier: 2, objet: 'minecraft:quartz', nom: 'quartz du Nether', total: 1500, prix: 20 },
   { palier: 2, objet: 'create:sweet_roll', nom: 'roulés sucrés', total: 256 },
   { palier: 2, objet: 'create:precision_mechanism', nom: 'mécanismes de précision', total: 48 },
-  { palier: 3, objet: 'tfmg:aluminum_ingot', nom: 'lingots d\'aluminium', total: 800 },
-  { palier: 3, objet: 'tfmg:plastic_sheet', nom: 'plaques de plastique', total: 500 },
-  { palier: 3, objet: 'createbigcannons:cast_iron_ingot', nom: 'lingots de fonte', total: 800 },
-  { palier: 3, objet: 'create:sturdy_sheet', nom: 'tôles robustes', total: 256 },
-  { palier: 4, objet: 'aether:ambrosium_shard', nom: 'éclats d\'ambrosium', total: 1000 },
-  { palier: 4, objet: 'minecraft:shulker_shell', nom: 'carapaces de shulker', total: 64 }
+  { palier: 3, objet: 'tfmg:aluminum_ingot', nom: 'lingots d\'aluminium', total: 800, prix: 110 },
+  { palier: 3, objet: 'tfmg:plastic_sheet', nom: 'plaques de plastique', total: 500, prix: 90 },
+  { palier: 3, objet: 'tfmg:cast_iron_ingot', nom: 'lingots de fonte', total: 800, prix: 100 },
+  { palier: 3, objet: 'create:sturdy_sheet', nom: 'tôles robustes', total: 256, prix: 200 },
+  { palier: 4, objet: 'aether:ambrosium_shard', nom: 'éclats d\'ambrosium', total: 1000, prix: 30 },
+  { palier: 4, objet: 'minecraft:shulker_shell', nom: 'carapaces de shulker', total: 64, prix: 400 }
 ]
 
 // Numéro de la semaine, qui change le lundi (le 1er janvier 1970 était un jeudi).
 function mugsmpContratSemaine() {
-  return Math.floor((Math.floor(Date.now() / 86400000) + 3) / 7)
+  return mugsmpComTemps().semaine
 }
 
 function mugsmpContratLire() {
   let vide = { semaine: 0, objet: '', donne: 0, fini: false, parts: {}, dus: {}, faits: [] }
-  let lu = null
-  try {
-    lu = JsonIO.read(MUGSMP_CONTRATS_ETAT)
-  } catch (erreur) {
-    lu = null
-  }
-  // L'état est rangé en texte : les noms des joueurs restent ainsi lisibles.
-  return lu && lu.donnees ? JSON.parse(String(lu.donnees)) : vide
+  return mugsmpComLire(MUGSMP_CONTRATS_ETAT, vide)
 }
 
 function mugsmpContratEcrire(etat) {
-  JsonIO.write(MUGSMP_CONTRATS_ETAT, { donnees: JSON.stringify(etat) })
+  mugsmpComEcrire(MUGSMP_CONTRATS_ETAT, etat)
 }
 
 function mugsmpContratFiche(etat) {
@@ -79,10 +75,22 @@ function mugsmpContratLignes(etat) {
   ]
 }
 
+// Ce que valent les objets donnés, en pièces de 64 dinars.
+function mugsmpContratValeur(fiche, nombre) {
+  return Math.floor(nombre * (fiche.prix || (MUGSMP_VENTES[fiche.objet] || { prix: 0 }).prix) * MUGSMP_CONTRATS_VALEUR / 64)
+}
+
 // Choisit un contrat pas encore fait, au palier actuel d'abord.
 function mugsmpContratNouveau(etat) {
-  let lu = JsonIO.read('kubejs/config/mugsmp-etat.json')
-  let palier = lu && lu.palier ? Number(lu.palier) : 1
+  // Contrat pas fini : les dons sont payés quand même, sans la prime.
+  let ancien = mugsmpContratFiche(etat)
+  if (ancien && !etat.fini) {
+    Object.keys(etat.parts).forEach(nom => {
+      let valeur = mugsmpContratValeur(ancien, etat.parts[nom])
+      if (valeur > 0) etat.dus[nom] = (etat.dus[nom] || 0) + valeur
+    })
+  }
+  let palier = mugsmpComPalier()
   let ouverts = MUGSMP_CONTRATS.filter(contrat => contrat.palier <= palier)
   let neufs = ouverts.filter(contrat => etat.faits.indexOf(contrat.objet) < 0)
   if (neufs.length === 0) {
@@ -103,9 +111,9 @@ function mugsmpContratNouveau(etat) {
 function mugsmpContratPayer(joueur, etat) {
   let nom = String(joueur.username)
   let du = etat.dus[nom] || 0
-  if (du <= 0) return false
+  if (du <= 0 || !joueur.isAlive()) return false
   delete etat.dus[nom]
-  joueur.give(Item.of('numismatics:cog', du))
+  mugsmpComVerser(joueur, du * 64)
   joueur.tell('§6[Contrat]§r Tu reçois ' + du * 64 + ' dinars pour ta participation.')
   return true
 }
@@ -139,7 +147,8 @@ function mugsmpContratDonner(joueur) {
     etat.fini = true
     let paye = MUGSMP_CONTRATS_PAYE[fiche.palier]
     Object.keys(etat.parts).forEach(participant => {
-      if (etat.parts[participant] >= mugsmpContratMinimum(fiche)) etat.dus[participant] = (etat.dus[participant] || 0) + paye
+      let prime = etat.parts[participant] >= mugsmpContratMinimum(fiche) ? paye : 0
+      etat.dus[participant] = (etat.dus[participant] || 0) + prime + mugsmpContratValeur(fiche, etat.parts[participant])
     })
     joueur.server.tell('§6[Contrat]§r Contrat rempli : ' + fiche.total + ' ' + fiche.nom + ' livrés ! Les participants sont payés.')
     mugsmpJournalNoter('contrats', fiche.total + ' ' + fiche.nom + ' livrés')
@@ -153,6 +162,7 @@ function mugsmpContratRenouveler(serveur, forcer) {
   let etat = mugsmpContratLire()
   if (!forcer && etat.semaine === mugsmpContratSemaine()) return
   mugsmpContratNouveau(etat)
+  serveur.players.forEach(present => mugsmpContratPayer(present, etat))
   mugsmpContratEcrire(etat)
   serveur.tell('§6[Contrat]§r Nouveau contrat de la semaine !')
   mugsmpContratLignes(etat).forEach(ligne => serveur.tell(ligne))
@@ -168,6 +178,12 @@ PlayerEvents.loggedIn(event => {
   let etat = mugsmpContratLire()
   if (mugsmpContratPayer(event.player, etat)) mugsmpContratEcrire(etat)
   if (etat.objet && !etat.fini) mugsmpContratLignes(etat).forEach(ligne => event.player.tell(ligne))
+})
+
+// Mort pendant la paye : il est payé en réapparaissant.
+PlayerEvents.respawned(event => {
+  let etat = mugsmpContratLire()
+  if (mugsmpContratPayer(event.player, etat)) mugsmpContratEcrire(etat)
 })
 
 // /contrat, /contrat donner, et /contrat suivant pour les administrateurs.

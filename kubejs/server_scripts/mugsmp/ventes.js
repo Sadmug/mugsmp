@@ -37,7 +37,9 @@ const MUGSMP_VENTES = {
 // son prix est divisé par deux. Chaque nuit, la moitié des ventes est oubliée et
 // le prix remonte. Il ne descend jamais sous la part minimum.
 const MUGSMP_VENTES_MOITIE = 20000
-const MUGSMP_VENTES_MINIMUM = 0.2
+const MUGSMP_VENTES_MINIMUM = 0.02
+// Une très grosse vente ne pèse pas plus que ça le lendemain.
+const MUGSMP_VENTES_REPORT = 60000
 const MUGSMP_VENTES_ETAT = 'kubejs/config/mugsmp-ventes.json'
 
 // Plat du jour : un de ces plats, racheté trois fois son prix. Ne pas y mettre
@@ -67,7 +69,7 @@ function mugsmpVentesLire() {
   let nuits = jour - etat.jour
   if (nuits > 0) {
     Object.keys(etat.vendu).forEach(id => {
-      etat.vendu[id] = Math.floor(etat.vendu[id] * Math.pow(0.5, nuits))
+      etat.vendu[id] = Math.floor(Math.min(etat.vendu[id], MUGSMP_VENTES_REPORT) * Math.pow(0.5, nuits))
       if (etat.vendu[id] <= 0) delete etat.vendu[id]
     })
   }
@@ -86,6 +88,14 @@ function mugsmpVentesPrix(id, etat) {
   if (!fiche) return 0
   let part = Math.max(MUGSMP_VENTES_MINIMUM, 1 / (1 + (etat.vendu[id] || 0) / MUGSMP_VENTES_MOITIE))
   return fiche.prix * part * mugsmpTravauxVente() * (id === mugsmpVentesPlat() ? MUGSMP_VENTES_PLAT_FOIS : 1)
+}
+
+// Somme payée quand le total vendu passe de avant à après : le prix baisse au fil
+// de la pile, comme si les objets étaient vendus un par un.
+function mugsmpVentesSomme(avant, apres) {
+  let seuil = MUGSMP_VENTES_MOITIE * (1 / MUGSMP_VENTES_MINIMUM - 1)
+  let aire = v => MUGSMP_VENTES_MOITIE * Math.log(1 + Math.min(v, seuil) / MUGSMP_VENTES_MOITIE) + Math.max(0, v - seuil) * MUGSMP_VENTES_MINIMUM
+  return aire(apres) - aire(avant)
 }
 
 function mugsmpVentesTexte(prix) {
@@ -120,13 +130,16 @@ function mugsmpVentesVendre(joueur) {
   }
   let etat = mugsmpVentesLire()
   let nombre = pile.getCount()
-  let somme = Math.floor(nombre * mugsmpVentesPrix(id, etat))
+  let avant = etat.vendu[id] || 0
+  let fois = mugsmpTravauxVente() * (id === mugsmpVentesPlat() ? MUGSMP_VENTES_PLAT_FOIS : 1)
+  let somme = Math.round(mugsmpVentesSomme(avant, avant + nombre * fiche.prix) * fois)
   if (somme <= 0) {
     joueur.tell('§6[Vente]§r Il en faut plus que ça pour faire un dinar.')
     return 0
   }
   pile.shrink(nombre)
-  etat.vendu[id] = (etat.vendu[id] || 0) + nombre * fiche.prix
+  // Au-delà du prix minimum, le surplus ne compte pas : le prix remonte dès la nuit suivante.
+  etat.vendu[id] = Math.min(avant + nombre * fiche.prix, MUGSMP_VENTES_MOITIE * (1 / MUGSMP_VENTES_MINIMUM - 1))
   mugsmpComEcrire(MUGSMP_VENTES_ETAT, etat)
   mugsmpComVerser(joueur, somme)
   joueur.tell('§6[Vente]§r ' + nombre + ' x ' + fiche.nom + ' : +' + somme + ' dinars.')

@@ -1,0 +1,9 @@
+enabled = true
+backupType = "FULL_BACKUPS"
+saveAll = false
+timer = 120
+backupsToKeep = 6
+maxDiskSize = "500 MB"
+
+[to_ignore]
+	ignored_files_regex = "(.*/)?(region|entities|poi)/[^/]*"

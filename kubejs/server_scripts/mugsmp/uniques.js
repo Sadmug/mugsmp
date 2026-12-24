@@ -79,7 +79,7 @@ const MUGSMP_UNIQUES = [
 ]
 
 function mugsmpUniquesSorties() {
-  let lu = JsonIO.read(MUGSMP_UNIQUES_ETAT)
+  let lu = mugsmpComOuvrir(MUGSMP_UNIQUES_ETAT)
   let sorties = {}
   if (lu && lu.sorties) {
     MUGSMP_UNIQUES.forEach(id => {
@@ -107,7 +107,7 @@ EntityEvents.death(event => {
   if (restantes.length === 0) return
   let arme = restantes[Math.floor(Math.random() * restantes.length)]
   sorties[arme] = boss
-  JsonIO.write(MUGSMP_UNIQUES_ETAT, { sorties: sorties })
+  mugsmpComGarder(MUGSMP_UNIQUES_ETAT, { sorties: sorties })
   let objet = event.level.createEntity('minecraft:item')
   objet.item = Item.of(arme)
   objet.setPosition(event.entity.x, event.entity.y + 0.5, event.entity.z)

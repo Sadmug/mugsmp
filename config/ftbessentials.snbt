@@ -36,6 +36,7 @@
 		}
 		rtp: {
 			cooldown: 60
+			dimension_whitelist: ["minecraft:overworld"]
 			enabled: true
 			max_distance: 5000
 			min_distance: 500

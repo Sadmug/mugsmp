@@ -149,7 +149,7 @@ concentré refroidi plus glace au mélangeur, le meilleur liquide refroidissant 
 
 
 [nu_plomb_brut]
-# tâche : obtenir createnuclear:raw_lead x8
+# tâche : obtenir tfmg:raw_lead x8
 # après : nu_uranium
 # note : Minerai de plomb : Overworld, entre Y -16 et Y 60. Aucune dépendance avec l'uranium.
 titre: Plomb brut
@@ -158,7 +158,7 @@ minerai de plomb entre y -16 et 60, indispensable pour pas finir irradié
 
 
 [nu_plomb]
-# tâche : obtenir createnuclear:lead_ingot x16
+# tâche : obtenir tfmg:lead_ingot x16
 # après : nu_plomb_brut
 # note : Plomb brut cuit au four ou au haut fourneau. Des pépites de plomb tombent aussi du broyage du cuivre brut (15 %), du zinc brut (25 %) et du calcaire (40 %).
 titre: Lingots de plomb
@@ -185,7 +185,7 @@ passe du charbon aux roues de broyage pour avoir de la poussière une fois sur d
 
 
 [nu_acier]
-# tâche : obtenir createnuclear:steel_ingot x8
+# tâche : obtenir tfmg:steel_ingot x8
 # après : nu_charbon
 # note : Mélangeur, sans chauffage : 1 poussière de charbon + 1 lingot de fer donnent 1 lingot d'acier. Les recettes du mod acceptent tout lingot du tag c:ingots/steel.
 titre: Acier

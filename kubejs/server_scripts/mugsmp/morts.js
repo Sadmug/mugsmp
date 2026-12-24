@@ -41,6 +41,8 @@ const MUGSMP_MORTS_CAUSES = {
 
 ServerEvents.loaded(event => {
   event.server.runCommandSilent('gamerule showDeathMessages false')
+  // La nuit passe dès qu'un tiers des joueurs dort.
+  event.server.runCommandSilent('gamerule playersSleepingPercentage 33')
 })
 
 EntityEvents.death(event => {

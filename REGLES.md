@@ -41,7 +41,7 @@ Leurs objets d'entrée ne se fabriquent plus et n'apparaissent pas dans JEI. On 
 ## Règles de serveur
 
 - **Téléportation** (validé) : `/tpa` autorisé. `/home` autorisé avec un seul point par joueur et un temps de recharge. `/spawn` et `/rtp` autorisés toutes les minutes ; `/rtp` envoie entre 500 et 5 000 blocs du centre du monde (coordonnées 0, 0). `/back` est désactivé.
-- **Mort** (validé) : une tombe GraveStone garde l'inventaire.
+- **Mort** (validé) : une tombe GraveStone garde l'inventaire. Seul son propriétaire peut l'ouvrir.
 - **Create Nuclear** (validé) : verrouillé au palier 4.
 - **Armes légendaires (proposition)** : jamais fabricables, seulement sur des boss ou en donjon.
 - **PvP** (validé) : activé partout et entre tous les joueurs, sans choix par équipe.
@@ -142,10 +142,11 @@ L'état du serveur est écrit dans `kubejs/config/mugsmp-etat.json`, qui n'est p
 Script : `kubejs/server_scripts/mugsmp/combat.js`. Il s'applique aux 17 boss suivis par les paliers, et tous les chiffres se règlent en tête du script.
 
 - **Groupe** : la vie d'un boss grandit de 50 % de sa vie de base par joueur présent au-delà du premier, dans un rayon de 64 blocs, jusqu'à 12 joueurs (vie multipliée par 6,5). Le groupe retenu est le plus grand vu pendant le combat et ne redescend pas. Les joueurs en créatif ou en spectateur ne comptent pas.
-- **Plafond par coup** : un coup ne retire jamais plus de 6 % de la vie de base du boss, quel que soit l'équipement. Seul, il faut donc au moins 17 coups ; à douze, au moins 109. Cataclysm applique déjà un plafond du même ordre à ses propres boss. `/kill` n'est pas plafonné.
+- **Aucun plafond de dégâts** (décision du 23 décembre 2026) : ni par coup, ni par seconde. Le nôtre est retiré, ceux des mods de boss aussi (`config/cataclysm-common.toml`, `config/legendary_monsters-common.toml` et les réglages des autres mods à boss). Cataclysm limitait ses boss à une vingtaine de dégâts par coup et 13 par seconde environ, tous joueurs confondus : c'est ce qui rendait les combats de groupe interminables.
+- **Armes** : les coups au corps à corps, les flèches et les tridents des joueurs font 25 % de dégâts en plus sur tout ce qui n'est pas un joueur. Le PvP et les sorts ne changent pas. Le bonus ne s'affiche pas dans l'infobulle. Réglage : `MUGSMP_COMBAT_ARMES`.
 - **Retard** : un boss affronté après le palier où il est prévu inflige 25 % de dégâts en plus par palier de retard. Paliers prévus : 1 pour les boss du monde de base (Wroughtnaut, Frostmaw, Elder Guardian, Invoker, Night Lich, Void Blossom, Dead King, Leviathan, Ancient Remnant, Harbinger), 2 pour ceux du Nether et de Twilight Forest (Ignis, Netherite Monstrosity, Wither, Nether Gauntlet, Hydra), 3 pour le Forgotten Guardian et l'Ender Dragon.
 
-Conséquence à connaître : les explosions de lits contre l'Ender Dragon sont plafonnées comme le reste.
+Conséquence à connaître : les explosions de lits contre l'Ender Dragon font de nouveau leurs dégâts complets, comme en vanilla.
 
 ## Apotheosis et élytre (écrit le 21 décembre 2026, logique testée hors jeu, pas encore en jeu)
 
@@ -198,9 +199,33 @@ Script : `kubejs/server_scripts/mugsmp/uniques.js`. Config : `config/simplysword
 - `/uniques` liste les armes déjà sorties. L'état est gardé dans `kubejs/config/mugsmp-uniques.json`.
 - Les armes propres à chaque boss (Cataclysm, Mowzie's Mobs, etc.) ne sont pas concernées.
 
-## Créatures ordinaires (écrit le 22 décembre 2026, logique testée hors jeu, pas encore en jeu)
+**Évolution avec les paliers** (`armes.js`, écrit le 23 décembre 2026, pas encore en jeu). Une arme légendaire se renforce toute seule dans l'inventaire de son porteur, dans les cinq secondes qui suivent l'ouverture d'un palier. Une ligne dorée sur l'arme indique son palier.
 
-Script : `kubejs/server_scripts/mugsmp/creatures.js`. Par palier ouvert au-delà du premier, les monstres qui apparaissent ont 15 % de vie en plus et infligent 10 % de dégâts en plus aux joueurs. Au palier 4 : +45 % de vie, +30 % de dégâts. Les créatures de 150 points de vie de base ou plus sont considérées comme des boss et ne changent pas. Apotheosis ajoute déjà de l'armure aux monstres selon le niveau de monde du joueur.
+| | Palier 1 | Palier 2 | Palier 3 | Palier 4 |
+|---|---|---|---|---|
+| Simply Swords, niveau d'éveil sur 8 | 4 | 6 | 8 | 8 |
+| Simply Swords, dégâts ajoutés | +1 | +2 | +3 | +6 |
+| Arsenal, puissance | -40 % | -20 % | normale | +25 % |
+
+- L'effet unique des armes de Simply Swords est actif dès le palier 1. Avant ce réglage, elles tombaient déjà au maximum.
+- La Runic Forge marche toujours pour les gemmes et les tablettes, mais une arme ne dépasse pas le niveau de son palier : les tablettes en trop sont perdues.
+- Une arme rangée dans un coffre se met à jour quand un joueur la reprend. Les boucliers d'Arsenal ne changent pas.
+
+## Difficulté des créatures (revu le 23 décembre 2026, logique testée hors jeu, pas encore en jeu)
+
+Script : `kubejs/server_scripts/mugsmp/creatures.js`. Deux bonus s'ajoutent :
+
+- **Rang** du monstre, de 1 à 4 : le plus haut entre celui de son mod et celui de la dimension où il apparaît. Chaque rang au-dessus du premier donne 25 % de vie et 15 % de dégâts en plus. Rang 1 : vanilla et mods d'ambiance de l'Overworld. Rang 2 : mods de donjons et de boss, Nether, Twilight Forest, Bumblezone. Rang 3 : Undergarden, Otherside, End. Rang 4 : Aether, Eternal Starlight. La liste est en tête du script.
+- **Palier** du serveur : chaque palier ouvert donne à tous les monstres 20 % de vie et 12 % de dégâts en plus.
+
+| Monstre | Palier 1 | Palier 2 | Palier 3 | Palier 4 |
+|---|---|---|---|---|
+| Rang 1 (vie / dégâts) | x1 / x1 | x1,2 / x1,12 | x1,4 / x1,24 | x1,6 / x1,36 |
+| Rang 2 | x1,25 / x1,15 | x1,45 / x1,27 | x1,65 / x1,39 | x1,85 / x1,51 |
+| Rang 3 | | | x1,9 / x1,54 | x2,1 / x1,66 |
+| Rang 4 | | | | x2,35 / x1,81 |
+
+Les boss sont concernés, et leur vie de groupe s'applique par-dessus. Pour les 17 boss suivis, les dégâts prennent le rang et le bonus de retard, pas le bonus de palier. Le boss du samedi garde ses propres réglages. Le jeu refuse plus de 1 024 points de vie : au-delà, les coups reçus sont réduits d'autant. Apotheosis ajoute encore de l'armure selon le niveau de monde du joueur.
 
 ## Arbres de compétences (écrit le 22 décembre 2026, pas encore ouvert en jeu)
 
@@ -211,22 +236,31 @@ Les arbres « classes » et « armes » viennent du mod Skill Tree. Cinq arbres 
 ## Accueil (écrit le 22 décembre 2026, pas encore vu en jeu)
 
 - Message de bienvenue à la première connexion : `accueil.js`.
-- Kit de départ : épée en bois, bouclier, bottes, livre de quêtes, nourriture (8 pains, 4 steaks, 4 pommes, 8 cookies) et un Tome akashique avec 12 guides. Réglage : `config/serilum/starterkit/kits/Default.txt`. Donné à la première connexion ; pour un joueur déjà venu : `/sk give <joueur>`. Create n'a pas de livre : ses explications sont dans le jeu (Ponder). Pas dans le tome : le guide de Silent Gear (vide) et celui de Yuushya (en chinois, et il ne charge pas). Le guide des golems ne chargeait pas non plus : les pages sur des mods absents sont masquées dans `kubejs/assets/modulargolems/`.
+- Kit de départ : un seul objet, un Tome akashique avec 14 livres (livre de quêtes, matériaux de Silent Gear et 12 guides). Ni nourriture, ni épée, ni bouclier, ni bottes. Les livres que les mods donnaient à part (Silent Gear, Tide, familiers, Aether) ne sont plus donnés en double. Le colis de plans de Silent Gear reste, une quête s'en sert. Réglage : `config/serilum/starterkit/kits/Default.txt`. Donné à la première connexion ; pour un joueur déjà venu : `/sk give <joueur>`. Create n'a pas de livre : ses explications sont dans le jeu (Ponder). Pas dans le tome : le guide de Silent Gear (vide) et celui de Yuushya (en chinois, et il ne charge pas). Le guide des golems ne chargeait pas non plus : les pages sur des mods absents sont masquées dans `kubejs/assets/modulargolems/`.
+- La touche L ouvre le Tome akashique au lieu des succès, tant qu'il est dans l'inventaire. Cliquer un livre l'ouvre sans rien changer en main (`client_scripts/mugsmp/tome.js` et `server_scripts/mugsmp/tome.js`). Les succès restent dans le menu Échap.
+- `/tome` redonne un tome perdu, une fois toutes les 30 minutes, et seulement si le joueur n'en a pas sur lui. La liste des livres est dans `server_scripts/mugsmp/tome.js` : la garder identique à celle du kit de départ.
+- Boutons en haut à gauche de l'inventaire : le mode de jeu, le jour, la nuit, la pluie et les deux réglages ne s'affichent que pour les opérateurs. Les joueurs gardent équipe, quêtes, carte, claims et poubelle.
 - Astuces de chargement en français : `kubejs/assets/mugsmp/tips/`.
-- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, O les compétences, P le marqueur (ping), H le menu de construction, C la roulade, F6 les emotes, F7 le vocal, F8 coupe le micro, G pour parler si le micro est en appui continu. Les doublons les plus gênants sont retirés. Un joueur qui a déjà lancé le pack garde peut-être ses anciennes touches.
+- **Brouillard** (`config/bclib/client.json`) : le brouillard de BCLib est coupé. Il s'appliquait par erreur à l'Overworld, dès 25 % de la distance de vue, et bloquait le réglage de Sodium Extra. Chaque joueur règle donc le sien dans les options vidéo.
+- **Accessoires** : un seul menu et un seul bouton, en haut à gauche du personnage (touche I pour les nouvelles installations). Accessories fait tourner le menu parce que l'Aether l'exige, et Accessories Compatibility Layer y branche tous les mods faits pour Curios. Curios reste installé, six mods ne démarrent pas sans lui, mais son menu n'est plus utilisé.
+- **Boutons de l'inventaire** : retirés, les onglets au-dessus de l'inventaire, le bouton de Curios, celui de l'Aether, le bouton SOL (la liste des plats goûtés est dans le tome) et le petit bouton en double de l'armure cosmétique. Restent les attributs, les accessoires, l'armure cosmétique et le tri.
+- **Montée automatique** (`config/accessible-step.json`) : on monte les blocs d'un cran sans sauter, sauf accroupi. Chaque joueur peut la couper dans les options d'accessibilité.
+- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, O les compétences, P le marqueur (ping), H le menu de construction, C la roulade, F6 les emotes, F7 le vocal, F8 coupe le micro, G pour parler si le micro est en appui continu. Les guides n'ont plus de touche : tout passe par le tome (L). Les réglages de mods et les outils de debug n'en ont plus non plus. Les capacités rares (armures de boss, jetpack, sac d'Occultism, carquois, radio) sont sur Alt + une lettre, pour ne plus se déclencher en même temps que le reste. Un joueur qui a déjà lancé le pack garde ses anciennes touches : Options, Contrôles, Touches, puis « Réinitialiser » lui met celles du pack.
+- **Roulade** (touche C) : pendant la roulade, la caméra suit la souris et les touches de déplacement la font tourner, le mod bloquait les deux. Distance, invincibilité et recharge sont celles du mod. Réglage du virage : `MUGSMP_ROULADE_VIRAGE` dans `client_scripts/mugsmp/roulade.js`.
+- **LuckPerms** (serveur seulement) : garder la version 5.4.150 (prévue pour la 1.21.4) : la 5.4.140, prévue pour la 1.21.1, empêche tout le monde d'entrer (« Invalid player data »). rien ne change tant qu'aucun droit n'est donné, les opérateurs gardent les leurs. Depuis la console du serveur : `lp creategroup modo`, `lp group modo permission set command.<commande> true`, puis `lp user <joueur> parent add modo`. FTB Ranks reste maître des délais de `/spawn` et `/rtp`.
 
 ## Vie du serveur (écrit le 22 décembre 2026, logique testée hors jeu, pas encore en jeu)
 
 - **Argent des quêtes** : 1 dinar pour 2 points d'expérience, en plus de l'expérience. Les quêtes à simple case à cocher n'en donnent pas. Finir tout le livre rapporte environ 70 000 dinars par joueur. Réglage : `DINARS_PAR_XP` dans `tools/build_quests.py`.
 - **Monnaie** : le dinar. Les pièces de Create: Numismatics s'appellent « Pièce de 1, 8, 16, 64, 512 ou 4 096 dinars » ; seul l'affichage change, les identifiants restent `numismatics:spur`, etc. Textes écrits par `tools/build_monnaie.py`.
-- **Contrat de la semaine** (`contrats.js`) : un objectif commun, renouvelé le lundi, choisi parmi 20 selon le palier. `/contrat` l'affiche, `/contrat donner` livre les objets portés, `/contrat suivant` (administrateur) en tire un autre. Chaque joueur qui a donné au moins 2 % de l'objectif reçoit 512, 1 024, 1 536 ou 2 048 dinars selon le palier du contrat.
+- **Contrat de la semaine** (`contrats.js`) : un objectif commun, renouvelé le lundi, choisi parmi 20 selon le palier. `/contrat` l'affiche, `/contrat donner` livre les objets portés, `/contrat suivant` (administrateur) en tire un autre. Chaque joueur qui a donné au moins 2 % de l'objectif reçoit 512, 1 024, 1 536 ou 2 048 dinars selon le palier du contrat, plus 40 % de la valeur de ses dons, payés même si le contrat n'est pas fini.
 - **Premières du serveur** (`exploits.js`) : 31 étapes et boss, annoncés une seule fois. `/exploits` donne la liste avec les noms.
 - **Pistes des boss** (`pistes.js`) : des avis de recherche dans les coffres ordinaires (donjons, mines, avant-postes, villages, épaves). 12 % par coffre pour les boss du prochain palier, 5 % pour les autres boss accessibles.
 - **Musiques de palier** : interludes 2, 3 et 4, jouées à l'ouverture. `/palier musique 2` les essaie sans rien ouvrir. Déposer les trois morceaux de DM DOKURO dans `dist/musiques/`, puis lancer `tools/build_musiques.py` : il les met dans `kubejs/assets/mugsmp/`. Dépôt privé obligatoire avant de les pousser (droits réservés).
 - **Échange entre joueurs** : Secure Trade, `/trade pseudo`, objets et expérience, à toute distance.
 - **Marché public** : Numismatics Treasury. L'hôtel des ventes est commun à tout le serveur (vente directe ou enchère, 5 % de commission par défaut). Le « Shop joueur » vend un objet. Le « Shop serveur » n'a pas de recette : les administrateurs le posent au spawn, il achète ou vend sans limite. `/pay pseudo montant` envoie de l'argent. L'hôtel et le shop joueur demandent du laiton, donc le palier 2 : poser un hôtel des ventes au spawn dès l'ouverture.
 
-- **Prix qui bougent** (`ventes.js`) : quand le serveur a vendu pour 20 000 dinars d'un même objet, son prix est divisé par deux. Il ne descend jamais sous 20 %. Chaque nuit, la moitié des ventes est oubliée.
+- **Prix qui bougent** (`ventes.js`) : quand le serveur a vendu pour 20 000 dinars d'un même objet, son prix est divisé par deux. Il ne descend jamais sous 2 %. Chaque nuit, la moitié des ventes est oubliée.
 - **Plat du jour** : un plat parmi 15, racheté trois fois son prix jusqu'à minuit.
 - **Primes** (`primes.js`) : `/prime pseudo montant`, à partir de 100 dinars, sur un joueur connecté. Celui qui le tue touche tout. `/prime` donne la liste.
 - **Grands travaux** (`travaux.js`) : `/travaux` et `/travaux donner montant`. Quatre chantiers de 30 000 à 75 000 dinars ; chacun donne trois jours de bonus au serveur, puis le suivant ouvre. Chaque tour complet coûte 25 % de plus.
@@ -282,4 +316,4 @@ Repère : 1 dinar en jeu = 1 dinar algérien. SNMG 2026 : 24 000 DA par mois, so
 
 ## Serveur hors ligne et équipes
 
-Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.1.0.jar` corrige ça (et agrandit le titre du menu) ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.
+Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.2.0.jar` corrige ça (et agrandit le titre du menu) ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.

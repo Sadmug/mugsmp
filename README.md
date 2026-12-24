@@ -39,7 +39,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 
 ## Mods & Credits
 
-392 projects: 368 on both sides, 20 client-only, 4 server-only.
+397 projects: 371 on both sides, 22 client-only, 4 server-only.
 
 ### Client and server
 
@@ -49,6 +49,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | [Let's Do] Foundation | 1.1.2-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/lets-do-foundation) / [Source](https://github.com/Let-s-Do-Collection/Foundation) |
 | [Let's Do] Meadow | 1.4.12 | LicenseRef-custom | [Modrinth](https://modrinth.com/mod/lets-do-meadow) / [Source](https://github.com/Let-s-Do-Collection/Meadow) |
 | [Let's Do] Vinery | 1.5.6 | LicenseRef-custom | [Modrinth](https://modrinth.com/mod/lets-do-vinery) / [Source](https://github.com/Let-s-Do-Collection/vinery) |
+| Accessories | 1.1.0-beta.54+1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/accessories) / [Source](https://github.com/wisp-forest/accessories/) |
+| Accessories Compatibility Layer | 0.1.13 | MIT | [Modrinth](https://modrinth.com/mod/accessories-compat-layer) / [Source](https://github.com/wisp-forest/accessories-compat-layer) |
 | Ace's Spell Utils | 1.2.7.5-1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/aces-spell-utils) / [Source](https://github.com/AceTheEldritchKing/Aces_Spell_Utils) |
 | Aether Addon: Treasure Reforging | 1.21.1-1.0.1-neoforge | LicenseRef-Custom | [Modrinth](https://modrinth.com/mod/aether-treasure-reforging) / [Source](https://github.com/The-Aether-Team/Treasure-Reforging) |
 | Aether Villages | 1.0.8 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/aether-villages) |
@@ -273,7 +275,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Armor Trims | 1.5.4.1-1.21.1 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/more-armor-trims) / [Source](https://github.com/masik16u/More-Armor-Trims-Fabric) |
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
-| MugSMP Correctif | 1.1.0 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.1.0.jar`, source in `tools/correctif-equipes/`) |
+| MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
+| MugSMP Correctif | 1.1.0 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.0.jar`, source in `tools/correctif-equipes/`) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
 | My Nether's Delight | 1.10.4.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/my-nethers-delight) / [Source](https://github.com/SoyTutta/MyNethersDelight) |
@@ -420,6 +423,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 |---|---|---|---|
 | [EMF] Entity Model Features | 3.3.17-neoforge-1.21 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/entity-model-features) / [Source](https://github.com/Traben-0/Entity_Model_Features) |
 | [ETF] Entity Texture Features | 7.2.11-neoforge-1.21 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/entitytexturefeatures) / [Source](https://github.com/Traben-0/Entity_Texture_Features) |
+| Accessible Step | v2.4.0+1.21.1-neoforge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/accessible-step) / [Source](https://github.com/SecretOnline/accessible-step) |
+| Arid's Dimensional Resprites | 1.0 | All Rights Reserved | [Modrinth](https://modrinth.com/resourcepack/arids-dimensional-resprites) |
 | BadOptimizations | 3.0.1 | ISC | [Modrinth](https://modrinth.com/mod/badoptimizations) / [Source](https://github.com/imthosea/BadOptimizations/) |
 | Better Advancements | 0.4.3.21 | LicenseRef-Dont-Be-a-Jerk | [Modrinth](https://modrinth.com/mod/better-advancements) / [Source](https://github.com/way2muchnoise/BetterAdvancements) |
 | Chat Heads | 0.15.7 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/chat-heads) / [Source](https://github.com/dzwdz/chat_heads) |
@@ -444,6 +449,6 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Mod | Version | License | Link |
 |---|---|---|---|
 | GriefLogger | 9.1.0 | Apache-2.0 | [Modrinth](https://modrinth.com/mod/grieflogger) / [Source](https://github.com/DAQEM/GriefLogger) |
+| LuckPerms | v5.4.150-neoforge | MIT | [Modrinth](https://modrinth.com/mod/luckperms) / [Source](https://github.com/lucko/LuckPerms) |
 | ServerCore | 1.5.19+1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/servercore) / [Source](https://github.com/Wesley1808/ServerCore) |
 | Simple Discord Link | 3.4.5 | MIT | [Modrinth](https://modrinth.com/mod/sdlink) / [Source](https://github.com/hypherionmc/sdlink) |
-| Skin Restorer | 2.11.1 | MIT | [Modrinth](https://modrinth.com/mod/skinrestorer) / [Source](https://github.com/Suiranoil/SkinRestorer) |

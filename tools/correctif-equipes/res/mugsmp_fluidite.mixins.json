@@ -1,0 +1,23 @@
+{
+	"required": false,
+	"minVersion": "0.8",
+	"package": "fr.mugsmp.correctif.mixin.fluidite",
+	"compatibilityLevel": "JAVA_21",
+	"client": [
+		"AetherCapeMixin",
+		"NclAncresMixin",
+		"NclCopieSkinMixin",
+		"EntiteMixin",
+		"CuriosRechercheMixin",
+		"CuriosCleMixin",
+		"SsrdEntiteMixin",
+		"GrappinMixin",
+		"MahouEntitesMixin",
+		"WightBrouillardMixin",
+		"KubeSurligneurMixin",
+		"NuagesBrouillardMixin"
+	],
+	"injectors": {
+		"defaultRequire": 0
+	}
+}

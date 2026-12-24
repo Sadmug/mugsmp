@@ -68,6 +68,8 @@ const MUGSMP_RECETTES = {
     { output: 'tfmg:coke_oven' },
     { output: 'tfmg:blast_furnace_output' },
     { output: 'tfmg:blast_stove' },
+    // Create : le brûleur vide capture aussi un blaze sur un générateur de surface
+    { output: 'create:empty_blaze_burner' },
     // Crafts & Additions : électricité
     { output: 'createaddition:alternator' },
     { output: 'createaddition:electric_motor' },
@@ -158,6 +160,8 @@ const MUGSMP_RECETTES = {
     // L'élytre de Silent Gear se fabrique sans élytre : son plan est verrouillé
     { output: 'silentgear:elytra_blueprint' },
     { output: 'silentgear:elytra_template' },
+    // Occultism : ce rituel donne des carapaces de shulker sans passer par l'End
+    { id: 'occultism:ritual/possess_weak_shulker' },
     // Silent's Gems : téléporteurs (gemmes, redstone, ancre et lieur). Avant ce
     // palier, trains et bateaux restent le moyen de voyager.
     { output: /^silentgems:(.+_)?teleporter(_anchor|_linker)?$/ }
@@ -171,7 +175,7 @@ const MUGSMP_LUNES_PALIER = 2
 // Butin retiré des coffres tant que le palier n'est pas ouvert. Le Nether est
 // fermé au palier 1, mais des coffres de surface contiennent du netherite.
 const MUGSMP_BUTIN = {
-  2: ['minecraft:netherite_scrap', 'minecraft:netherite_ingot', 'minecraft:ancient_debris', 'minecraft:blaze_rod']
+  2: [/^minecraft:netherite_/, 'minecraft:ancient_debris', 'minecraft:blaze_rod', 'minecraft:blaze_powder']
 }
 
 // Aucune élytre ne se porte avant ce palier, celles des mods comprises (tout
@@ -190,12 +194,7 @@ function mugsmpEstUnOeil(idObjet) {
 
 function mugsmpEtat() {
   let etat = { palier: 1, boss: {} }
-  let lu = null
-  try {
-    lu = JsonIO.read(MUGSMP_ETAT)
-  } catch (erreur) {
-    lu = null
-  }
+  let lu = mugsmpComOuvrir(MUGSMP_ETAT)
   if (lu) {
     if (lu.palier) etat.palier = Math.max(1, Math.min(MUGSMP_PALIER_MAX, Math.floor(Number(lu.palier))))
     if (lu.boss) {
@@ -208,7 +207,7 @@ function mugsmpEtat() {
 }
 
 function mugsmpEcrire(etat) {
-  JsonIO.write(MUGSMP_ETAT, { palier: etat.palier, boss: etat.boss })
+  mugsmpComGarder(MUGSMP_ETAT, { palier: etat.palier, boss: etat.boss })
 }
 
 // Liste des boss qu'il reste à vaincre pour ouvrir le palier.
@@ -270,6 +269,8 @@ LootJS.modifiers(event => {
       MUGSMP_BUTIN[cle].forEach(objet => coffres.removeLoot(objet))
     }
   })
+  // Des bâtiments de surface sont décorés de blocs de netherite.
+  if (palier < 2) event.addBlockModifier(['minecraft:netherite_block', 'minecraft:ancient_debris']).removeLoot('*')
 })
 
 // Boss : à la première victoire, on note le boss et son œil tombe sur place.
@@ -330,14 +331,17 @@ PlayerEvents.loggedIn(event => {
   mugsmpQuetes(event.server, event.player.username)
 })
 
-// Blazes : sans blaze, pas de brûleur ni de laiton. Des structures de surface
-// en font apparaître (Fonderie de When Dungeons Arise, sanctuaires de combat de
-// Dungeons and Taverns), donc aucun blaze n'apparaît avant ce palier.
-const MUGSMP_BLAZES_PALIER = 2
+// Créatures qui n'apparaissent pas avant leur palier.
+// Blaze : sans lui, pas de brûleur ni de laiton, et des structures de surface en
+// font apparaître. Pégase : c'est une monture qui vole.
+const MUGSMP_CREATURES_PALIER = {
+  'minecraft:blaze': 2,
+  'mobs_of_mythology:pegasus': 4
+}
 
 EntityEvents.spawned(event => {
-  if (String(event.entity.type) !== 'minecraft:blaze') return
-  if (mugsmpEtat().palier >= MUGSMP_BLAZES_PALIER) return
+  let requis = MUGSMP_CREATURES_PALIER[String(event.entity.type)]
+  if (!requis || mugsmpEtat().palier >= requis) return
   event.cancel()
 })
 
@@ -382,19 +386,44 @@ ServerEvents.tags('item', event => {
   event.remove('curios:back', 'silentgear:elytra')
 })
 
+// Tout le reste de ce qui vole avant ce palier : plastron « Ailé » d'Apotheosis,
+// sort des ailes d'ange, pégase, et grande abeille hors de la Bumblezone.
+const MUGSMP_MONTURES_VOLANTES = ['mobs_of_mythology:pegasus', 'the_bumblezone:beehemoth']
+
+function mugsmpGardeVol(joueur) {
+  let plane = joueur.isFallFlying()
+  let monture = joueur.getVehicle()
+  let volante = monture ? MUGSMP_MONTURES_VOLANTES.indexOf(String(monture.type)) >= 0 : false
+  if (!plane && !volante) return
+  if (joueur.isCreative() || joueur.isSpectator()) return
+  if (mugsmpEtat().palier >= MUGSMP_ELYTRE_PALIER) return
+  if (volante && String(joueur.level.dimension).indexOf('the_bumblezone:the_bumblezone') >= 0) return
+  if (plane) joueur.stopFallFlying()
+  if (volante) joueur.stopRiding()
+  joueur.potionEffects.add('minecraft:slow_falling', 200, 0, false, false)
+  joueur.tell('[MugSMP] On ne vole qu\'à partir du palier ' + MUGSMP_ELYTRE_PALIER + '.')
+}
+
 PlayerEvents.tick(event => {
   let joueur = event.player
+  if (event.server.tickCount % 10 === 0) mugsmpGardeVol(joueur)
   if (event.server.tickCount % 40 !== 0) return
   mugsmpElytre(joueur)
   mugsmpPotionVol(event.server, joueur)
   let dimension = String(joueur.level.dimension)
   let requis = 0
+  let ici = ''
   Object.keys(MUGSMP_DIMENSIONS).forEach(cle => {
-    if (dimension === cle || dimension.endsWith(' ' + cle + ']')) requis = MUGSMP_DIMENSIONS[cle]
+    if (dimension !== cle && !dimension.endsWith(' ' + cle + ']')) return
+    requis = MUGSMP_DIMENSIONS[cle]
+    ici = cle
   })
   if (!requis) return
   if (joueur.isCreative() || joueur.isSpectator()) return
-  if (mugsmpEtat().palier >= requis) return
+  if (mugsmpEtat().palier >= requis) {
+    mugsmpExploitEntree(joueur, ici)
+    return
+  }
   let spawn = event.server.overworld().getSharedSpawnPos()
   event.server.runCommandSilent(
     'execute in minecraft:overworld run tp ' + joueur.username + ' ' + spawn.getX() + ' ' + spawn.getY() + ' ' + spawn.getZ()
@@ -457,6 +486,10 @@ ServerEvents.commandRegistry(event => {
     if (!objet) return
     oeil.then(
       Commands.literal(objet.replace('endrem:', '')).executes(contexte => {
+        if (!contexte.source.isPlayer()) {
+          contexte.source.sendSystemMessage(Text.of('Depuis la console, tape : give <pseudo> ' + objet))
+          return 0
+        }
         contexte.source.server.runCommandSilent('give ' + contexte.source.getTextName() + ' ' + objet)
         contexte.source.sendSystemMessage(Text.of('Œil redonné : ' + objet + ' (' + MUGSMP_SUIVIS[id].nom + ').'))
         return 1

@@ -18,25 +18,72 @@ function mugsmpComTemps() {
 }
 
 function mugsmpComPalier() {
-  let etat = JsonIO.read('kubejs/config/mugsmp-etat.json')
+  let etat = mugsmpComOuvrir('kubejs/config/mugsmp-etat.json')
   return etat && etat.palier ? Number(etat.palier) : 1
 }
 
-function mugsmpComLire(chemin, defaut) {
+// Chaque état est écrit deux fois, la copie d'abord : si une panne coupe un
+// fichier en deux, l'autre est encore bon.
+function mugsmpComCopie(chemin) {
+  return chemin.replace('.json', '-copie.json')
+}
+
+function mugsmpComOuvrir(chemin) {
   let lu = null
   try {
     lu = JsonIO.read(chemin)
   } catch (erreur) {
     lu = null
   }
-  return lu && lu.donnees ? JSON.parse(String(lu.donnees)) : defaut
+  if (lu) return lu
+  try {
+    lu = JsonIO.read(mugsmpComCopie(chemin))
+  } catch (erreur) {
+    lu = null
+  }
+  if (lu) console.warn('MugSMP : ' + chemin + ' est abîmé ou absent, la copie est utilisée.')
+  return lu
+}
+
+function mugsmpComGarder(chemin, objet) {
+  JsonIO.write(mugsmpComCopie(chemin), objet)
+  JsonIO.write(chemin, objet)
+}
+
+// Un état écrit par une version plus ancienne reçoit les champs qui lui manquent.
+function mugsmpComLire(chemin, defaut) {
+  let lu = mugsmpComOuvrir(chemin)
+  if (!lu || !lu.donnees) return defaut
+  let etat = JSON.parse(String(lu.donnees))
+  if (!defaut || Array.isArray(etat)) return etat
+  Object.keys(defaut).forEach(cle => {
+    if (etat[cle] === undefined) etat[cle] = defaut[cle]
+  })
+  return etat
 }
 
 function mugsmpComEcrire(chemin, etat) {
-  JsonIO.write(chemin, { donnees: JSON.stringify(etat) })
+  mugsmpComGarder(chemin, { donnees: JSON.stringify(etat) })
 }
 
+// Un mort perdrait l'argent avec son inventaire : il le touche en réapparaissant.
+// Sac presque plein : l'argent va à la banque au lieu de tomber par terre.
 function mugsmpComVerser(joueur, somme) {
+  if (somme <= 0) return
+  let libres = 0
+  for (let i = 0; i < 36; i++) if (joueur.inventory.getItem(i).isEmpty()) libres++
+  if (!joueur.isAlive()) {
+    mugsmpComDevoir(String(joueur.username), somme)
+    return
+  }
+  if (joueur.isFake() || libres < Math.ceil(somme / 262144) + 5) {
+    let compte = mugsmpComCompte(joueur)
+    if (compte) {
+      compte.deposit(somme)
+      joueur.tell('§6[Argent]§r ' + somme + ' dinars posés sur ton compte en banque.')
+      return
+    }
+  }
   let reste = somme
   MUGSMP_COM_PIECES.forEach(piece => {
     let nombre = Math.floor(reste / piece[1])
@@ -59,6 +106,10 @@ function mugsmpComVerserNom(serveur, nom, somme) {
     mugsmpComVerser(present, somme)
     return
   }
+  mugsmpComDevoir(nom, somme)
+}
+
+function mugsmpComDevoir(nom, somme) {
   let dus = mugsmpComLire(MUGSMP_COM_DUS, {})
   dus[nom] = (dus[nom] || 0) + somme
   mugsmpComEcrire(MUGSMP_COM_DUS, dus)
@@ -66,8 +117,10 @@ function mugsmpComVerserNom(serveur, nom, somme) {
 
 function mugsmpComCompte(joueur) {
   try {
-    return Java.loadClass('dev.ithundxr.createnumismatics.Numismatics').BANK.getAccount(joueur)
+    // Par identifiant : avec le joueur lui-même, deux méthodes conviennent et KubeJS refuse de choisir.
+    return Java.loadClass('dev.ithundxr.createnumismatics.Numismatics').BANK.getAccount(joueur.getUuid())
   } catch (erreur) {
+    console.error('[MugSMP] banque illisible : ' + erreur)
     return null
   }
 }
@@ -106,16 +159,20 @@ function mugsmpComPayer(joueur, somme) {
   return true
 }
 
-PlayerEvents.loggedIn(event => {
-  let nom = String(event.player.username)
+function mugsmpComRegler(joueur) {
+  if (!joueur.isAlive()) return
+  let nom = String(joueur.username)
   let dus = mugsmpComLire(MUGSMP_COM_DUS, {})
-  if (!dus[nom]) return
-  let somme = dus[nom]
+  let somme = dus[nom] || 0
+  if (somme <= 0) return
   delete dus[nom]
   mugsmpComEcrire(MUGSMP_COM_DUS, dus)
-  mugsmpComVerser(event.player, somme)
-  event.player.tell('§6[Argent]§r Tu as reçu ' + somme + ' dinars pendant ton absence.')
-})
+  mugsmpComVerser(joueur, somme)
+  joueur.tell('§6[Argent]§r Tu as reçu ' + somme + ' dinars pendant ton absence.')
+}
+
+PlayerEvents.loggedIn(event => mugsmpComRegler(event.player))
+PlayerEvents.respawned(event => mugsmpComRegler(event.player))
 
 // Classement : poches et banque, relevées chaque minute et au départ.
 function mugsmpComRelever(joueurs) {

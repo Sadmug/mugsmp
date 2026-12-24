@@ -19,6 +19,8 @@ const MUGSMP_APOTH_MAX = {
 
 let mugsmpApothClasse = null
 let mugsmpApothPanne = false
+// Dernier niveau vu pour chaque joueur, pour annoncer les changements.
+let mugsmpApothVus = {}
 
 // Rang du niveau de monde du joueur (0 = haven), ou -1 si illisible.
 function mugsmpApothRang(joueur) {
@@ -36,10 +38,16 @@ function mugsmpApothRang(joueur) {
 PlayerEvents.tick(event => {
   let joueur = event.player
   if (event.server.tickCount % 100 !== 0) return
-  let etat = JsonIO.read('kubejs/config/mugsmp-etat.json')
-  let palier = etat && etat.palier ? Number(etat.palier) : 1
+  let palier = mugsmpComPalier()
   let permis = MUGSMP_APOTH_NIVEAUX.indexOf(MUGSMP_APOTH_MAX[Math.min(palier, 4)])
   let rang = mugsmpApothRang(joueur)
+  // Un monstre garde le niveau du joueur le plus proche : on prévient tout le monde.
+  let pseudo = String(joueur.username)
+  let vu = mugsmpApothVus[pseudo]
+  mugsmpApothVus[pseudo] = Math.min(rang, permis)
+  if (vu !== undefined && rang > vu && rang <= permis) {
+    event.server.tell(pseudo + ' passe en « ' + MUGSMP_APOTH_NIVEAUX[rang] + ' » : les monstres qui apparaissent près de lui sont plus forts pour tout le groupe.')
+  }
   if (rang <= permis) return
   let nom = MUGSMP_APOTH_NIVEAUX[permis]
   event.server.runCommandSilent('apoth set_world_tier ' + joueur.username + ' ' + nom)

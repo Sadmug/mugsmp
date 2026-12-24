@@ -11,7 +11,12 @@ function mugsmpJournalVide() {
 }
 
 function mugsmpJournalLire() {
-  return mugsmpComLire(MUGSMP_JOURNAL_ETAT, { semaine: 0, numero: 0, courant: mugsmpJournalVide(), publie: [], lus: {} })
+  let etat = mugsmpComLire(MUGSMP_JOURNAL_ETAT, { semaine: 0, numero: 0, courant: mugsmpJournalVide(), publie: [], lus: {} })
+  let vide = mugsmpJournalVide()
+  Object.keys(vide).forEach(rubrique => {
+    if (etat.courant[rubrique] === undefined) etat.courant[rubrique] = vide[rubrique]
+  })
+  return etat
 }
 
 // Ajoute une phrase à une rubrique (les 30 dernières sont gardées).

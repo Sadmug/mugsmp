@@ -31,6 +31,8 @@ function mugsmpPrimesMettre(joueur, cible, montant) {
 EntityEvents.death(event => {
   if (!event.entity.isPlayer()) return
   let auteur = event.source ? event.source.getActual() : null
+  // Mort par le feu, le poison ou une chute : le jeu retient cinq secondes le dernier joueur qui l'a frappé.
+  if (!auteur || !auteur.isPlayer()) auteur = event.entity.getKillCredit()
   if (!auteur || !auteur.isPlayer()) return
   let victime = String(event.entity.username)
   let tueur = String(auteur.username)
@@ -40,7 +42,7 @@ EntityEvents.death(event => {
   let somme = primes[victime]
   delete primes[victime]
   mugsmpComEcrire(MUGSMP_PRIMES_ETAT, primes)
-  mugsmpComVerser(auteur, somme)
+  mugsmpComVerserNom(event.server, tueur, somme)
   event.server.tell('§c[Prime]§r ' + tueur + ' a eu ' + victime + ' et empoche ' + somme + ' dinars !')
   mugsmpJournalNoter('primes', tueur + ' a eu ' + victime + ' pour ' + somme + ' dinars')
 })
@@ -58,6 +60,25 @@ ServerEvents.commandRegistry(event => {
         noms.forEach(nom => contexte.source.sendSystemMessage(Text.of('- ' + nom + ' : §e' + primes[nom] + '§r dinars')))
         return 1
       })
+      .then(
+        Commands.literal('retirer')
+          .requires(source => source.hasPermission(2))
+          .then(
+            Commands.argument('nom', Arguments.WORD.create(event)).executes(contexte => {
+              let nom = String(Arguments.WORD.getResult(contexte, 'nom'))
+              let primes = mugsmpComLire(MUGSMP_PRIMES_ETAT, {})
+              if (!primes[nom]) {
+                contexte.source.sendSystemMessage(Text.of('Aucune prime sur ' + nom + '.'))
+                return 0
+              }
+              let somme = primes[nom]
+              delete primes[nom]
+              mugsmpComEcrire(MUGSMP_PRIMES_ETAT, primes)
+              contexte.source.sendSystemMessage(Text.of('Prime de ' + somme + ' dinars sur ' + nom + ' retirée. À rendre à la main.'))
+              return 1
+            })
+          )
+      )
       .then(
         Commands.argument('joueur', Arguments.PLAYER.create(event)).then(
           Commands.argument('montant', Arguments.INTEGER.create(event)).executes(contexte => {

@@ -8,7 +8,6 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 - Wallet (et son pack de ressources) : remplacé par Create: Numismatics.
 - Open Parties and Claims : remplacé par FTB Chunks (une seule notion d'équipe).
-- LuckPerms : remplacé par FTB Ranks.
 - Veinminer (et sa bibliothèque Kotlin) : remplacé par FTB Ultimine.
 - Metal Bundles : doublon avec Sophisticated Backpacks.
 - Variants&Ventures : doublon avec Rotten Creatures.
@@ -98,6 +97,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 **Outils de serveur**
 - Simple Backups, Packet Fixer, Crash Assistant
+- LuckPerms (serveur seulement) : les droits sur les commandes. FTB Ranks reste pour les titres de chat et les délais de `/spawn` et `/rtp`
 - Ping Wheel, FTB Ranks (dépôt FTB), Emojiful, Easy NPC, Starter Kit, No Chat Reports
 - Confort : Leaves Be Gone, TrashSlot, Get It Together, Drops!
 - GriefLogger
@@ -143,9 +143,12 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - authmug : portage NeoForge du mod d'authentification personnel du serveur, ajouté le 21 décembre 2026. Il n'est pas sur Modrinth : son jar est livré directement dans `mods/`, seule exception à la règle « pas de jar dans le dépôt ».
 - Simple Discord Rich Presence, ajouté le 23 décembre 2026 : Discord affiche « MugSMP S3 », le palier et la dimension (voir `tools/discord/LISEZMOI.md`).
 - 14 tableaux de l'équipe, phrases du menu et réglages par défaut (`config/defaultoptions/options.txt`), ajoutés par Sadmug le 23 décembre 2026.
-- NCL Skins, ajouté le 23 décembre 2026, galerie de skins en jeu (version bêta 1.4.0, celle du serveur). Le serveur étant hors ligne, un skin choisi localement n'est pas envoyé aux autres joueurs.
+- NCL Skins, ajouté le 23 décembre 2026, galerie de skins en jeu (version bêta 1.4.0, celle du serveur). MugCL Skin + envoie le skin choisi aux autres joueurs.
 - Customizable Player Models, Pehkui (taille des modèles) et Minecraft SQLite JDBC (pour NCL Skins), d'abord mis à la main sur le serveur, gardés et ajoutés au pack le 23 décembre 2026.
-- Skin Restorer, ajouté le 23 décembre 2026, côté serveur : `/skin set mojang <pseudo>` ou `/skin set web classic|slim "<lien>"`, visible par tout le monde. À la première connexion, le serveur prend le skin du compte Minecraft qui porte le même pseudo.
+- Pack de textures Arid's Dimensional Resprites, ajouté le 23 décembre 2026 et activé par défaut.
+- Accessories et Accessories Compatibility Layer, ajoutés le 23 décembre 2026 : un seul menu d'accessoires pour tout le pack. Accessories était déjà là, caché dans l'Aether.
+- Accessible Step, ajouté le 23 décembre 2026, côté joueur : monte les blocs d'un cran sans sauter.
+- MugCL Skin +, ajouté le 24 décembre 2026, remplace Skin Restorer. C'est un complément de NCL Skins, qu'il exige côté joueur : le skin et la cape choisis dans NCL Skins sont envoyés au serveur et visibles par tout le monde, même hors ligne. `/mclskin fetch <joueur>` recharge chez soi le skin d’un joueur connecté, `/mclskin refresh` redemande au serveur son propre skin de compte Minecraft (pour un autre joueur : opérateurs seulement). Il n'est pas sur Modrinth : son jar est livré dans `mods/`.
 
 ## Refusé
 

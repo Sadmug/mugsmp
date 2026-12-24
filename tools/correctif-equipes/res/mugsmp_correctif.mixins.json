@@ -3,9 +3,19 @@
 	"minVersion": "0.8",
 	"package": "fr.mugsmp.correctif.mixin",
 	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"DistributeurSansArgentMixin",
+		"BanqueSacPleinMixin",
+		"PrixPositifMixin",
+		"InfusionsMixin"
+	],
 	"client": [
 		"EquipesHorsLigneMixin",
-		"TitreMixin"
+		"TitreMixin",
+		"JeiTeinturesMixin",
+		"JeiEnclumeMixin",
+		"CouteauFermierMixin",
+		"JeiInfobullesMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

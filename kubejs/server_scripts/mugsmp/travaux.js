@@ -7,6 +7,8 @@
 const MUGSMP_TRAVAUX_ETAT = 'kubejs/config/mugsmp-travaux.json'
 const MUGSMP_TRAVAUX_DUREE = 3 * 24 * 60
 const MUGSMP_TRAVAUX_HAUSSE = 0.25
+// Un chantier coûte au moins cette part de tout l'argent du serveur (relevé de /riches).
+const MUGSMP_TRAVAUX_FORTUNE = 0.15
 
 const MUGSMP_TRAVAUX = [
   { nom: 'Refaire les routes', cout: 30000, effet: 'minecraft:speed', bonus: 'tout le monde court plus vite' },
@@ -21,7 +23,8 @@ function mugsmpTravauxLire() {
 
 function mugsmpTravauxCout(etat) {
   let chantier = MUGSMP_TRAVAUX[etat.numero % MUGSMP_TRAVAUX.length]
-  return Math.round(chantier.cout * (1 + MUGSMP_TRAVAUX_HAUSSE * Math.floor(etat.numero / MUGSMP_TRAVAUX.length)))
+  let normal = Math.round(chantier.cout * (1 + MUGSMP_TRAVAUX_HAUSSE * Math.floor(etat.numero / MUGSMP_TRAVAUX.length)))
+  return Math.min(4 * normal, Math.max(normal, etat.cout || 0))
 }
 
 function mugsmpTravauxMinute() {
@@ -63,6 +66,9 @@ function mugsmpTravauxDonner(joueur, montant) {
     etat.actif = etat.numero % MUGSMP_TRAVAUX.length
     etat.fin = mugsmpTravauxMinute() + MUGSMP_TRAVAUX_DUREE
     etat.numero++
+    let riches = mugsmpComLire(MUGSMP_COM_RICHES, {})
+    let masse = Object.keys(riches).reduce((somme, joueurRiche) => somme + riches[joueurRiche], 0)
+    etat.cout = Math.round(masse * MUGSMP_TRAVAUX_FORTUNE / 1000) * 1000
     etat.verse = 0
     etat.dons = {}
   }

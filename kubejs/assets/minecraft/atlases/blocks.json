@@ -1,0 +1,32 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^yuushya$",
+        "path": "^0extra_building_material/(preview/glowworm_high/.*|glowworm_high/(glowworm51_2_hilight|glowworm51_3_hilight|glowworm51_hilight|glowworm52_2_hilight|glowworm52_3|glowworm52_3_hilight|glowworm52_hilight))$"
+      }
+    },
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^simplyswords$",
+        "path": "^item/.*_e$"
+      }
+    },
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^simplehats$",
+        "path": "^item/hats/.*_e$"
+      }
+    },
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^block_factorys_bosses$",
+        "path": "^block/underworld_arena_door_(locked|unlocked|unlocking)$"
+      }
+    }
+  ]
+}

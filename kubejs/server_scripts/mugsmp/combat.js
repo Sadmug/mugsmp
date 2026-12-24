@@ -1,9 +1,9 @@
-// MugSMP - équilibrage des boss suivis par les paliers.
+// MugSMP - équilibrage des armes et des boss suivis par les paliers.
 //
 // Trois réglages, tous modifiables ici :
 // 1. Groupe : la vie d'un boss grandit avec le nombre de joueurs présents.
-// 2. Plafond : un coup ne retire jamais plus qu'une part fixe de la vie de base,
-//    pour qu'un équipement avancé ne tue pas un boss en trois coups.
+// 2. Armes : les coups et les tirs des joueurs font plus mal à tout ce qui n'est
+//    pas un joueur. Le PvP ne change pas. Aucun plafond de dégâts sur les boss.
 // 3. Retard : un boss affronté après son palier prévu frappe plus fort.
 
 // Rayon dans lequel un joueur compte comme participant au combat.
@@ -12,8 +12,10 @@ const MUGSMP_COMBAT_RAYON = 64
 const MUGSMP_COMBAT_VIE_PAR_JOUEUR = 0.5
 // Nombre de joueurs au-delà duquel la vie ne grandit plus.
 const MUGSMP_COMBAT_JOUEURS_MAX = 12
-// Part de la vie de base qu'un seul coup peut retirer au maximum.
-const MUGSMP_COMBAT_PLAFOND = 0.06
+// Dégâts des armes des joueurs hors PvP (1.25 = +25 %).
+const MUGSMP_COMBAT_ARMES = 1.25
+// Ce qui compte comme une arme : coup au corps à corps, flèche, trident.
+const MUGSMP_COMBAT_GENRES = ['player', 'arrow', 'trident']
 // Dégâts ajoutés par palier de retard (0.25 = +25 % par palier).
 const MUGSMP_COMBAT_DEGATS_PAR_PALIER = 0.25
 
@@ -28,7 +30,7 @@ const MUGSMP_COMBAT_BOSS = {
   'irons_spellbooks:dead_king': 1,
   'cataclysm:the_leviathan': 1,
   'cataclysm:ancient_remnant': 1,
-  'cataclysm:the_harbinger': 1,
+  'cataclysm:the_harbinger': 2,
   'cataclysm:ignis': 2,
   'cataclysm:netherite_monstrosity': 2,
   'minecraft:wither': 2,
@@ -38,12 +40,37 @@ const MUGSMP_COMBAT_BOSS = {
   'minecraft:ender_dragon': 3
 }
 
+// Boss hors paliers qui ont aussi une vie de groupe (sans bonus de retard).
+const MUGSMP_COMBAT_GROUPE_AUSSI = [
+  'twilightforest:naga', 'twilightforest:lich', 'twilightforest:minoshroom', 'twilightforest:knight_phantom',
+  'twilightforest:ur_ghast', 'twilightforest:alpha_yeti', 'twilightforest:snow_queen',
+  'aether:valkyrie_queen', 'aether:slider', 'aether:sun_spirit',
+  'mowziesmobs:umvuthi', 'eternal_starlight:lunar_monstrosity', 'eternal_starlight:permafrost',
+  'legendary_monsters:cloud_golem', 'legendary_monsters:overgrown_colossus', 'legendary_monsters:ancient_guardian',
+  'legendary_monsters:posessed_paladin', 'legendary_monsters:annihilation_pursuer',
+  'eternal_starlight:the_gatekeeper', 'eternal_starlight:starlight_golem', 'eternal_starlight:solar_creeper'
+]
+// Vie ajoutee par joueur quand 0.5 ne convient pas. Le Wroughtnaut n'encaisse qu'un
+// coup ou deux par ouverture ; les autres ont si peu de vie qu'un groupe les tue
+// en moins d'une minute.
+const MUGSMP_COMBAT_VIE_PAR_JOUEUR_BOSS = {
+  'mowziesmobs:ferrous_wroughtnaut': 0.1,
+  'minecraft:elder_guardian': 2,
+  'mowziesmobs:frostmaw': 1, 'mowziesmobs:umvuthi': 1,
+  'bosses_of_mass_destruction:lich': 1, 'undergarden:forgotten_guardian': 1,
+  'twilightforest:naga': 1, 'twilightforest:lich': 1, 'twilightforest:minoshroom': 1,
+  'twilightforest:alpha_yeti': 1, 'twilightforest:snow_queen': 1,
+  'legendary_monsters:overgrown_colossus': 1, 'legendary_monsters:ancient_guardian': 1,
+  'legendary_monsters:posessed_paladin': 1
+}
+
 const MUGSMP_COMBAT_VIE = 'minecraft:generic.max_health'
-const MUGSMP_COMBAT_CLE = 'mugsmp:groupe'
+// Vie la plus haute que le jeu accepte. Au-delà, les coups reçus sont réduits
+// d'autant, ce qui revient au même pour la durée du combat.
+const MUGSMP_COMBAT_VIE_LIMITE = 1024
 
 function mugsmpCombatPalier() {
-  let etat = JsonIO.read('kubejs/config/mugsmp-etat.json')
-  return etat && etat.palier ? Number(etat.palier) : 1
+  return mugsmpComPalier()
 }
 
 // Joueurs en survie ou aventure dans le rayon du boss.
@@ -61,44 +88,91 @@ function mugsmpCombatJoueurs(boss) {
   return Math.min(total, MUGSMP_COMBAT_JOUEURS_MAX)
 }
 
+function mugsmpCombatEstSamedi(entite) {
+  return entite.getTags().contains('mugsmp_samedi')
+}
+
+function mugsmpCombatEstBoss(entite, id) {
+  return MUGSMP_COMBAT_BOSS[id] !== undefined || MUGSMP_COMBAT_GROUPE_AUSSI.indexOf(id) >= 0 || mugsmpCombatEstSamedi(entite)
+}
+
 // Ajuste la vie du boss au plus grand groupe vu pendant le combat. Le groupe
-// retenu ne redescend jamais, pour qu'on ne puisse pas faire fondre la vie en
-// s'éloignant.
+// retenu ne redescend pas tant que le boss est entame. A pleine vie, c'est un
+// nouveau combat : on repart des joueurs presents. La vie est ecrite dans la
+// valeur de base, qui survit au dechargement du chunk et au redemarrage.
+// Renvoie la vie voulue, meme au-dessus de la limite du jeu.
 function mugsmpCombatGroupe(boss) {
   let donnees = boss.persistentData
-  let retenu = donnees.getInt('mugsmpJoueurs')
-  let presents = mugsmpCombatJoueurs(boss)
-  let groupe = Math.max(retenu, presents, 1)
-  let base = boss.getAttributeBaseValue(MUGSMP_COMBAT_VIE)
-  let voulu = base * (1 + MUGSMP_COMBAT_VIE_PAR_JOUEUR * (groupe - 1))
-  let avant = boss.getMaxHealth()
-  if (groupe === retenu && avant >= voulu * 0.99) return
-  boss.modifyAttribute(MUGSMP_COMBAT_VIE, MUGSMP_COMBAT_CLE, MUGSMP_COMBAT_VIE_PAR_JOUEUR * (groupe - 1), 'add_multiplied_base')
-  donnees.putInt('mugsmpJoueurs', groupe)
-  let apres = boss.getMaxHealth()
-  // La vie restante garde la même proportion quand le groupe grandit.
-  if (groupe > retenu && avant > 0 && apres > avant) {
-    boss.setHealth(Math.min(apres, boss.getHealth() * apres / avant))
+  let base = donnees.getDouble('mugsmpVieBase')
+  if (base <= 0) {
+    base = boss.getAttributeBaseValue(MUGSMP_COMBAT_VIE)
+    donnees.putDouble('mugsmpVieBase', base)
   }
+  let avant = boss.getMaxHealth()
+  let retenu = boss.getHealth() >= avant * 0.99 ? 0 : donnees.getInt('mugsmpJoueurs')
+  let groupe = Math.max(retenu, mugsmpCombatJoueurs(boss), 1)
+  let part = mugsmpCombatEstSamedi(boss) ? 1 : MUGSMP_COMBAT_VIE_PAR_JOUEUR_BOSS[String(boss.type)] || MUGSMP_COMBAT_VIE_PAR_JOUEUR
+  let voulu = base * (1 + part * (groupe - 1))
+  donnees.putInt('mugsmpJoueurs', groupe)
+  if (boss.getAttributeBaseValue(MUGSMP_COMBAT_VIE) === voulu) return voulu
+  let proportion = boss.getHealth() / avant
+  boss.setAttributeBaseValue(MUGSMP_COMBAT_VIE, voulu)
+  boss.setHealth(boss.getMaxHealth() * proportion)
+  return voulu
 }
+
+// Apres un coup, le jeu ignore pendant une demi-seconde tout coup plus faible.
+// Better Combat leve ce delai pour les armes de melee, mais ni pour les fleches
+// et les sorts d'Iron's Spells, ni pour les tetes du dragon et de l'hydre.
+const MUGSMP_COMBAT_PARTIES = ['minecraft:ender_dragon', 'twilightforest:hydra']
+const mugsmpCombatDerniers = {}
+let mugsmpCombatArret = false
+NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', event => {
+  if (mugsmpCombatArret) return
+  try {
+    let cible = event.entity
+    if (cible.isPlayer()) return
+    let id = String(cible.type)
+    if (!mugsmpCombatEstBoss(cible, id)) return
+    let auteur = event.source.getActual()
+    if (!auteur || !auteur.isPlayer()) return
+    let genre = String(event.source.getType())
+    let tir = genre === 'arrow' || genre === 'trident' || genre.slice(-6) === '_magic'
+    let partie = genre === 'player' && MUGSMP_COMBAT_PARTIES.indexOf(id) >= 0
+    if (!tir && !partie) return
+    let cle = cible.getStringUuid() + ' ' + auteur.username + ' ' + genre
+    let tick = cible.server.tickCount
+    let dernier = mugsmpCombatDerniers[cle]
+    if (dernier !== undefined && tick >= dernier && tick - dernier < (partie ? 1 : 10)) return
+    mugsmpCombatDerniers[cle] = tick
+    cible.invulnerableTime = 0
+  } catch (erreur) {
+    mugsmpCombatArret = true
+    console.error('MugSMP : delai des boss desactive. ' + erreur)
+  }
+})
 
 EntityEvents.beforeHurt(event => {
   let cible = event.entity
   let id = String(cible.type)
 
-  // Coups reçus par un boss : vie de groupe, puis plafond par coup.
-  if (MUGSMP_COMBAT_BOSS[id] !== undefined) {
+  let auteur = event.source.getActual()
+
+  // Coups reçus par une créature : vie de groupe des boss, puis bonus des armes.
+  if (!cible.isPlayer()) {
+    if (!cible.isLiving()) return
     let genre = String(event.source.getType())
     if (genre === 'genericKill' || genre === 'outOfWorld') return
-    mugsmpCombatGroupe(cible)
-    let plafond = cible.getAttributeBaseValue(MUGSMP_COMBAT_VIE) * MUGSMP_COMBAT_PLAFOND
-    if (event.damage > plafond) event.setDamage(plafond)
+    let voulu = mugsmpCombatEstBoss(cible, id) ? mugsmpCombatGroupe(cible) : cible.getAttributeBaseValue(MUGSMP_COMBAT_VIE)
+    let facteur = voulu > MUGSMP_COMBAT_VIE_LIMITE ? Math.min(1, cible.getMaxHealth() / voulu) : 1
+    if (auteur && auteur.isPlayer() && MUGSMP_COMBAT_GENRES.indexOf(genre) >= 0) {
+      facteur *= MUGSMP_COMBAT_ARMES
+    }
+    if (facteur !== 1) event.setDamage(event.damage * facteur)
     return
   }
 
   // Coups donnés par un boss à un joueur : plus forts s'il est affronté en retard.
-  if (!cible.isPlayer()) return
-  let auteur = event.source.getActual()
   if (!auteur) return
   let prevu = MUGSMP_COMBAT_BOSS[String(auteur.type)]
   if (prevu === undefined) return

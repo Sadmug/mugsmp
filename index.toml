@@ -69,6 +69,22 @@ file = "config/EndRemastered-NeoForge/endrem.json"
 hash = "2d08df06cdd92f63b0f2507de20c3ebf6ac67100f411675198d176d25f39e8a2"
 
 [[files]]
+file = "config/accessible-step.json"
+hash = "fa306b6b5ec63e52e49b1432329d6f3bc515cc2737e1b3caacabb23d6cc3532d"
+
+[[files]]
+file = "config/accessories.json5"
+hash = "d1a18a7b6fa2cb5bda8e6dfb6b99a3fe3a4409dfbeefe55c17a8471fa3502ab9"
+
+[[files]]
+file = "config/aether-client.toml"
+hash = "592f43cbd4c66ab06a33d9ce843b46c5aeac50e654e7a2958c2b3dc212356649"
+
+[[files]]
+file = "config/aether-common.toml"
+hash = "751dc89ced88cbeab5cf2869362673d1b7e3325833fb8c6105455e7e37360c43"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "94a5a487e8c3bf8fc1a46b9ba5cfdb325c4f92b71f3dc4730d8ba5eb09d92777"
 
@@ -86,11 +102,23 @@ hash = "5b17584469dc29a5a2dd92297b1ad28cf0168cb3130bba88a5eb48254d7784e5"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "789bf511d21b6b4c7e5404351eac903a1ffc428ee2d0edfbf37e5b3c4d7c60b3"
+hash = "7aef61cd458687305232d5a0a7982577c1fefef4a0bf4cd4b676c77c263791ed"
 
 [[files]]
 file = "config/appleskin.json5"
 hash = "65edc28ca2bf6bd3e3684ae545fb74bcc0ec935a40d6ac60cb68c00c152e34fb"
+
+[[files]]
+file = "config/bclib/client.json"
+hash = "c984c70ba147cd3c61af13c2ba29afaae17c01cde831febccd12f061a14e424f"
+
+[[files]]
+file = "config/betterstrongholds-neoforge-1_21.toml"
+hash = "dd21198105022c1129f512c17b1b7c45206d389cff72c7ab80f4b01d049149cd"
+
+[[files]]
+file = "config/cataclysm-common.toml"
+hash = "41e4768cdb831407816f7cc1384b2c24bf5d0455e3dd35d30ec6aa9cf5465d18"
 
 [[files]]
 file = "config/chat_heads.json5"
@@ -101,24 +129,40 @@ file = "config/chunky/config.json"
 hash = "c7384a22595488f79f3125b22cc175eb729267267807a084479419349797abc8"
 
 [[files]]
+file = "config/comforts-server.toml"
+hash = "1c7bd9c6ebba9a0a269583bb2602fe80404710f48bf9aa302664e96aa5cfddb2"
+
+[[files]]
 file = "config/connectivity.json"
 hash = "d58c7a4eeb228553b2465471e5e2e112061f8c3322f533b78a0790be266ea4b2"
+
+[[files]]
+file = "config/cosmeticarmorreworked-client.toml"
+hash = "63afedeffa2edabe145c6f00a63cd921a9c4fd79193b4dd54657d0994f2fb380"
 
 [[files]]
 file = "config/craftingtweaks-common.toml"
 hash = "cebed140650a7fff97df318baa5954d499f3662ca0fad03032827ed8ce2132db"
 
 [[files]]
+file = "config/curios-client.toml"
+hash = "178cc8bc0ee785c4c7a651c9be91a086361dc09d5db4c67cbcc2b29cbe509003"
+
+[[files]]
 file = "config/defaultoptions/keybindings.txt"
-hash = "00b6a65113f1a50345b56b6c3f2878e81f9defb46942b0ca78d738062e801305"
+hash = "5fba0808e029fa3aa17c609910217ca7e3b0bf351a1b2094b51720465307518c"
 
 [[files]]
 file = "config/defaultoptions/options.txt"
-hash = "51245e328c97d281901c0198d7fa87be01bc048bcef55f785406c253c018c263"
+hash = "b5ad8aa7925872e6753c92027df3e4a466568edcd2ba7e7dba3cd70481f3b0f6"
 
 [[files]]
 file = "config/dimdoors-config.json5"
 hash = "14a34b1b358d7ebf3b2ad6e9f9969e858aa6d1e62ab2eb8e97cad1f8a5a6fbd7"
+
+[[files]]
+file = "config/doggytalents-talents.toml"
+hash = "ef18fc6e86e029cd3e35955cf7a154a205e00c2f8e480291d91923ee51b09859"
 
 [[files]]
 file = "config/entity_model_features.json"
@@ -146,7 +190,7 @@ hash = "4409852feff621b96db46f27334fd467b34666c0841242c4cb8feea41d4ff304"
 
 [[files]]
 file = "config/ftbessentials.snbt"
-hash = "e453cb557599c34dd57245779442ab2770859bd2304984af697c690bfce8a3a4"
+hash = "e3fec202bfd307f5efc9e869cfc40d628d438022a5a99d45a2a9919f1375f6b5"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -174,7 +218,7 @@ hash = "9f7229b1828d0e05f54a092bf608db18e4f4b70f4682369a6e4b7fedb1ea87fe"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/canons.snbt"
-hash = "e0ce07785314a3255a0ea84a4ed823cb7eac36b740e7010e1c55dd55bf124dcf"
+hash = "d1cc879b8600e5c7cab776b6d09ae25e3b9ff9fe892bc23ea9df931cf464b13a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/classes.snbt"
@@ -198,7 +242,7 @@ hash = "7029fe0f71b04f701d949c4534b17f68c8cb4a0aee9f324d5d6ef78cbddb3a22"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cuisine.snbt"
-hash = "196bd297c477808a2b46b1f0e1374a1f4abc5fbe68ccca4519cea5ecc80eb700"
+hash = "4c66a1d57707adab1dc295fb30766f08782273934cc752a11d24a051a757a831"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deco.snbt"
@@ -258,15 +302,15 @@ hash = "f1cddfa9759fecd57816155a4dab8ffe310c5c31e61c9363408d2894097447de"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
-hash = "b0c1c284226c727945b5016b3f37af14c66b319d945cafed541a68dc93fb0084"
+hash = "b7130a04fe66b7d8b85ffddae73d9173f12b7f650fde8359000996db433f6583"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nucleaire.snbt"
-hash = "07c138cdf0c675870731c631149eb941212564729b7b5d123f257ec870f86a7c"
+hash = "a38116e6c615560292c2406637c2b16e6523b472f6d639e042e457e846b6fb80"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "48273996dceabd338412d61d996f2778f2a0b576f62168d0851a3caead672f8c"
+hash = "71c957731be0ce124a2b67409579a646ea5b18570303f4f54e4ff332b76ad0af"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ordinateurs.snbt"
@@ -298,7 +342,7 @@ hash = "4f62dcb70e2461895cfc1ec71d21c3c2b8a0d3447dd943cfc1a610441bac7861"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfmg.snbt"
-hash = "ee3cb01d6c16155af712ccce1e68fc6b3492ecf60153286063a049f802ede367"
+hash = "a107619f0eb558d781f146101d23c3f55b1dc79d3077b8a296b8985ae0c2db57"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
@@ -331,6 +375,18 @@ hash = "aa9d1cc1c36e1ce6f8319ffe36c19e18bb66332c749593da0f49db74c317a604"
 [[files]]
 file = "config/ftbultimine-server.snbt"
 hash = "8d5a5d8f807e3069f79f324d198fab289a7c9375e3bc77f2a1a93063c93b9443"
+
+[[files]]
+file = "config/goety/goety-attributes.toml"
+hash = "3c4681483cddd749f45fe961323c8262b12222cbab95197ac51a5d16e38bb337"
+
+[[files]]
+file = "config/goety/goety-mobs.toml"
+hash = "c8c1752376a5845b0b1e531777dd035fdb2fa54e28920f4e74e92246cc55edc0"
+
+[[files]]
+file = "config/gravestone-server.toml"
+hash = "a56e80108a134c04b3ac9ad382ac6af38af02bf286039ab35967a1ecda9e4264"
 
 [[files]]
 file = "config/immediatelyfast.json"
@@ -386,7 +442,7 @@ hash = "b4174dc6e985aa90be5002c14e94b956d8d586683c44b7b6710c44d08fb13648"
 
 [[files]]
 file = "config/jei/client/default/jei-client.ini"
-hash = "7cb870f1a435e7683d151c62caf62b962dd1d444d41412fa46f48d619d1c5bf1"
+hash = "d1057ef46cdb26ff84a75179863b935e7c64c2f650b529c0ecaddd1f4c9e4267"
 
 [[files]]
 file = "config/jei/client/default/jei-colors.ini"
@@ -417,6 +473,14 @@ file = "config/jei/server/world/default/jei-server.ini"
 hash = "729cd9f0817c7870e5c22d77b4db4b5f98d78c86c6f3214dcb777f5e720ee703"
 
 [[files]]
+file = "config/l2configs/l2tabs-client.toml"
+hash = "2547a142fa1cb7f1a13d76a402505893b2df4f3ab7b08a7c13fcbf973f4e0273"
+
+[[files]]
+file = "config/legendary_monsters-common.toml"
+hash = "b0145a7fd70a70c5ac66b65b26a5c29f3eff7e14fd84e4c1d046f17d52dcd749"
+
+[[files]]
 file = "config/lithium.properties"
 hash = "6cf6f83720071fd1657c8e79b357caf68d40f410ae123e5f922483eb1d1d25be"
 
@@ -431,6 +495,14 @@ hash = "1ea4410cacf1baa6ee372daf59d4c5989ad944c0eaf26f043d702f13bad204b1"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "2edc99fb4d821b63397017c72c498af09ec7ac5cf71e559ffc651bab2e5b819d"
+
+[[files]]
+file = "config/mowziesmobs-common.toml"
+hash = "6d88bed22a53d86549e0c201f0e1e043937fef207423db2936d1582f5b9435ae"
+
+[[files]]
+file = "config/naturalist-server.toml"
+hash = "6dd782fd373f48b8ff315831264e974e8b5b28dbfca78bad666f6601ceebf49f"
 
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
@@ -541,6 +613,10 @@ file = "config/puffish_skills/config.json"
 hash = "bb607348f9c8cc3f15ead366c5c378e485b44501e194f7e1229bddb1f88c6715"
 
 [[files]]
+file = "config/sable-common.toml"
+hash = "48db803fcbdf1a5d9c03fa137f706ec6f4b44e16c5ffeac6a9f85fefbd413f24"
+
+[[files]]
 file = "config/sdrp-common.json5"
 hash = "0af4c6d781e0f58b12bb5643ea223a7b4de2e86d479b0657140b6f95da297828"
 
@@ -550,15 +626,19 @@ hash = "b16ced23b6ab4df6b6438b695022f450954f3db43b01fd198668d18e3822677c"
 
 [[files]]
 file = "config/serilum/starterkit/kits/Default.txt"
-hash = "9baf14835aeb32201dc1a03d6266039114b0acb62e5bcfadb46e07eefaa9ad0f"
+hash = "1726dcd718ed39799b8e14dd9c8c2857ebc3c3e9350a42b673c3ccc7b30a631a"
+
+[[files]]
+file = "config/silentgear-common.toml"
+hash = "d673ab670e5ad6c065066638d467d268424c761de6b0a4824544ebf7242a74bd"
+
+[[files]]
+file = "config/simplebackups-common.toml"
+hash = "4456bd7db93ac46460b95891d71d970781f67e5576934311b3a1c6dfd53f01e2"
 
 [[files]]
 file = "config/simplyswords/loot.toml"
 hash = "c8bcab00543b2d9f201c12c32c2247b25558617927a8bbb7e1505250423ad057"
-
-[[files]]
-file = "config/skinrestorer/config.json"
-hash = "01b23e422ad11ada9b1c9e80b6c39dba01ef1e7dd2e9d674a09600ec58e120ba"
 
 [[files]]
 file = "config/sodium-extra-options.json"
@@ -577,12 +657,24 @@ file = "config/sodium-options.json"
 hash = "816f18a367a083556cb0156532b2ffeac2b1df3f570a8d1462ba48c7d5fd70e5"
 
 [[files]]
+file = "config/solonion-client.json"
+hash = "fc1e15276c85b6714eca7d84cbd3b79d175d687426ce0b51b0dec49894b5af91"
+
+[[files]]
 file = "config/sparsestructures.json5"
 hash = "5b25a9877c9a3cb05535cbfea8312bba874419d105814f05b3037982be260591"
 
 [[files]]
 file = "config/structurify.json"
 hash = "cc735da1ac56049e15b792252acf70ff647ff76ff9df613d87ec88f4538d6e67"
+
+[[files]]
+file = "config/tide/tide_server.json"
+hash = "a252e14f324d11c51d9463bcf823026c47708f995d9bc6ee72f9a055fa14b223"
+
+[[files]]
+file = "config/tipsmod.json"
+hash = "f4b7538baa391900f259af7f27f89ea6fa9347d428a4459eda228e96ef3ea613"
 
 [[files]]
 file = "config/transition.json"
@@ -606,7 +698,7 @@ hash = "fe485cc8f16f0baa3099d6f6cb60d180b4628d8cf19d1a9250d6d1c793024380"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
-hash = "9b91514d05b49af4903e0f50ab6a5d4258403256a7bb9768fb22b07639839637"
+hash = "e0d12d8776912564d6e01d81da8bd09584726efbbe4e2dfaa41129f03750091b"
 
 [[files]]
 file = "config/waystones-common.toml"
@@ -619,6 +711,26 @@ hash = "6d8d06e7fce456a93d0dd0c34848569a37033deee78c38c755c9ab3bb11852e3"
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_server.json"
 hash = "260f30d3164ea009cae34c560aa50bcdb6592ee9d97b9eed1944fa744e305e63"
+
+[[files]]
+file = "kubejs/assets/ftblibrary/sidebar_buttons/config.json"
+hash = "0f95da839a80d775a4787b7e807c9bdb7eaf6f5d6c08d742b45699fd5f5083f9"
+
+[[files]]
+file = "kubejs/assets/ftbultimine/sidebar_buttons/config.json"
+hash = "f6dfccac8a14b93d38c4d1db80656a01481547549bb3fcebbeb402238875189c"
+
+[[files]]
+file = "kubejs/assets/minecraft/atlases/blocks.json"
+hash = "6ff31f05f6502b50b3112d778a578a9b42a2195c9665998214e3536e48705c90"
+
+[[files]]
+file = "kubejs/assets/minecraft/lang/en_us.json"
+hash = "aff4ec1528cbe9676ad0b843da210082f2420ef68fe4f242a231bc91552b9178"
+
+[[files]]
+file = "kubejs/assets/minecraft/lang/fr_fr.json"
+hash = "aff4ec1528cbe9676ad0b843da210082f2420ef68fe4f242a231bc91552b9178"
 
 [[files]]
 file = "kubejs/assets/modulargolems/patchouli_books/golem_guide/en_us/entries/materials/ac_candy.json"
@@ -798,7 +910,7 @@ hash = "91414d88091c9692f993be75e3779de3a9bd117fe656b83160f4af1ba8c5e135"
 
 [[files]]
 file = "kubejs/assets/mugsmp/tips/competences.json"
-hash = "1345d0384d7ced37eededb3ea28cc86871f579354b9674f087c27241f6e9d5ea"
+hash = "2feae0d131a79b363f4ae73311525754b15f1e84f1a2369076fe80452aba38f6"
 
 [[files]]
 file = "kubejs/assets/mugsmp/tips/contrat.json"
@@ -810,7 +922,7 @@ hash = "e4f4dc8752331e6d467b11d4d28d3dc3a7376e8af8dd8d169c9dfbc5d0a336cd"
 
 [[files]]
 file = "kubejs/assets/mugsmp/tips/filon.json"
-hash = "37c7dbcce4eac71eaa7a097e6d8d28afaaab9346105ed46e6550888bb378464e"
+hash = "1ab76b391380f5495d27001ecab555a396dc587493936644c9545c9791288d0c"
 
 [[files]]
 file = "kubejs/assets/mugsmp/tips/livre.json"
@@ -901,12 +1013,56 @@ file = "kubejs/client_scripts/mugsmp/discord.js"
 hash = "ab672d0f74088bc534eb13a601c53052fd40e6f357cb7bab042462dd88967974"
 
 [[files]]
+file = "kubejs/client_scripts/mugsmp/roulade.js"
+hash = "815aa142478116ec1fd8fade56ad4292a6a7d789e0a9ed970ee3937010216734"
+
+[[files]]
 file = "kubejs/client_scripts/mugsmp/secrets.js"
 hash = "0587bff3025d5b681530a1c7d9a2db5ba0079e06af1e9da964e6b6b495220bef"
 
 [[files]]
+file = "kubejs/client_scripts/mugsmp/tome.js"
+hash = "3bdc2245dbb192c5664797351d22ed0f0c78aae31a3ef1737898b994f16b613d"
+
+[[files]]
 file = "kubejs/config/packicon.png"
 hash = "fca23179a2bcfc08f969933246b5f6ca9da2c829b00e92549cd48b3a7f679e21"
+
+[[files]]
+file = "kubejs/config/web_server.json"
+hash = "3875b81e90b636147cc5bce5f247b71ad25877c165f4773c98d5c2ad61db515e"
+
+[[files]]
+file = "kubejs/data/aether/loot_table/advancements/enter_aether.json"
+hash = "0b4ce5f519c70706757c8c8075b65577368074aa3638e1961f7a91a6c74eafb2"
+
+[[files]]
+file = "kubejs/data/apotheosis/advancement/progression/pinnacle.json"
+hash = "e079599f4f39bdee6bce5bbbd026c558ef109112e612dc76c536c010a24e9c67"
+
+[[files]]
+file = "kubejs/data/apotheosis/advancement/progression/summit.json"
+hash = "77979fbfa047153ee1f64a394b4ef2f729278d2261a6e0044c1207a1d5cf279d"
+
+[[files]]
+file = "kubejs/data/apotheosis/affixes/armor/attribute/winged.json"
+hash = "dc461379a9a7be282d75d94fc2228672ee788c19ad5f833cdb2b8609d633f509"
+
+[[files]]
+file = "kubejs/data/apotheosis/wanderer_trades/beacon.json"
+hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
+
+[[files]]
+file = "kubejs/data/apotheosis/wanderer_trades/blaze_powder.json"
+hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
+
+[[files]]
+file = "kubejs/data/apotheosis/wanderer_trades/wither_skeleton_skull.json"
+hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
+
+[[files]]
+file = "kubejs/data/cataclysm_spellbooks/irons_spellbooks/upgrade_orb_type/technomancy_power.json"
+hash = "57ece7e19e4126867b04bb8afdabbc3e6494be316894745d65ddfbd74df1b959"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/painting_variant/placeable.json"
@@ -970,11 +1126,15 @@ hash = "a8f765fbc14a6688cc914bc6056ef2722224a9025732191553c1d6c3db71cb52"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/accueil.js"
-hash = "8dc79e7b006ffc59ea78621f2890a06cd2ec3784bcd2a499d80e8775c4a02c48"
+hash = "10d389b7781e68dd623a5149a3f2ac6236930205d6e2c9a17431aecb12f5a6a8"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/apotheosis.js"
-hash = "da4408fa7defbe982c5ffb07e6556bb96abbb35196301bfe17c357397ee00566"
+hash = "353168830f9a564646f392c411f1fb18d90a981a22f8410a877eacd5f9b6d1c4"
+
+[[files]]
+file = "kubejs/server_scripts/mugsmp/armes.js"
+hash = "bf9d48292fd52b11c77ee272277c95191ab05ac1b3f382a34533aed2116b5365"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/boussole.js"
@@ -982,11 +1142,11 @@ hash = "6a9c4a0be3a91965751dedd1d977d870c407abd20b113438313fe4bff43c5f32"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/combat.js"
-hash = "06fd43c4ab6310b52ff0ff1b8becd8673238d16c8cedaafc8567005ab70367e4"
+hash = "c2ad2db6921a96b7d667e180ca2009023d1d6fb20c1f54ca68293c532f754fb8"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/commun.js"
-hash = "067b426000b7f6b69c0fc4ee36c319d2d6b6334b9945ad34ae2eef0cbd544e7e"
+hash = "d53f6a5a658d35af5fd68cc222212c0e216efc5c30833015f33b98273a09c1d3"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/competences.js"
@@ -994,11 +1154,11 @@ hash = "12a2813d10afdd2333c414e54a8121049cff569107baf86eb7513a9dc1fc1d6b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/contrats.js"
-hash = "801ca4953ae4b0f1914afa1d94c9598d82a036de000b84dfdcc0ab85a748645a"
+hash = "afd648631d4e62b61d12d794d5f56e76f4ff560cb9f256602a56b01c4a28e59d"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/creatures.js"
-hash = "873725801a703f1ce3f6588cf2c22b2660908ea1b39fd3c83c1d4f1229e23489"
+hash = "40878bc8b928337f9d7fc4683605219429a8cc8100553136dbb941905544c1ea"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/discord.js"
@@ -1006,7 +1166,7 @@ hash = "4ba947ee4ea7e3966ff6249f0e61e1359fd90df824630164c33df4126cbd2759"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/exploits.js"
-hash = "6dd41032bf28ca0c9643abe0b22c7d7ff4c3300ee74867beb25995e6f64d8fcc"
+hash = "63b9da478f88e710f282e58dad403005fe03886ee645b9c2c55d60e2176e6a40"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/indices.js"
@@ -1014,51 +1174,74 @@ hash = "38f07262d977dc90197a3a7cca507f216ad04ffa0f127b1c92d76eb82acc38cf"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/journal.js"
-hash = "3f588c5b9260ee998948b7fafe7786a67cdd471036c9765da1399de1632676e4"
+hash = "61a50468a7889339d21514e8a2c5d64d8a67ccd0c40240ccf0f4ac91d516d8e8"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/morts.js"
-hash = "c2090ef68916e5695a94f55fe646e9bfd6b96d7322a1e7e6ee99199c380a62fd"
+hash = "31c43bdf077c639f2d35ac09d0c22a08c6628a4388ecd90feef6f78391db1c98"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/palier4.js"
-hash = "5e31314e01033675544d60c64ad4b2d2f61380819a2d719bc6c432e9d1713e76"
+hash = "913ad5e8a6cd75d145bfd43f284f0a7368791ba086d13968deca6589d4caf70b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/paliers.js"
-hash = "aa8d1e8bf6a01cab8a0deff66b07e2c3439bbc08832545448cd9927c285cc9fd"
+hash = "3f2830b0c7a7663d4e3a071017236a33e73f24cf20acc860e0d483670ec385d3"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/pistes.js"
-hash = "543f5fe232a701666d98d154f56f4994803586d868854f889dc747fa6cc33ed0"
+hash = "d9c199b30d6657a8c074089dce9738aea49fc045440bfa8e58e627a41b598eb0"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/primes.js"
-hash = "510fbd1f17d08bc7b389c01941f6a875b055c38a5eacb36274cfe0505c6f66be"
+hash = "3acb3ade1f9c8a5446a434e1390ba2653b3bdbc1ac9248579cdfd86cb019ebe5"
+
+[[files]]
+file = "kubejs/server_scripts/mugsmp/roulade.js"
+hash = "30968cf5280f7734fdee456849a430f56756582ef92bb00a7db90674c6b3486f"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/samedi.js"
-hash = "8c61ca71641ceabf57a06fdcc5ec73fa98a065e6e9b91c648ee4857ab5217b65"
+hash = "54ea418e9e3d8d4a230c71265bc6c173f22220f492a52e6a6551c108b87e2ca2"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/secrets.js"
 hash = "1912fbf7bc532b017cc299195b8a51206a0f9760b74179c7951197125a67dac1"
 
 [[files]]
+file = "kubejs/server_scripts/mugsmp/tome.js"
+hash = "424289edc78b28eadfe639f7536f93a022ef6b2e0d72c15217f65ff53be8ccb9"
+
+[[files]]
 file = "kubejs/server_scripts/mugsmp/travaux.js"
-hash = "760d0395ef7651556a194937caa3d9d031312ec96a5cd84191ac9f99b676e423"
+hash = "68debb33ba0f59722f611f5be2a7c9c848f10b0fd22ded1021e17c3a1933f42d"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/uniques.js"
-hash = "5b6ae82f6dfc95dc34ce097f801b53ddad52fd8ee833fc8674db6295dd10920f"
+hash = "6e772c5436131748314308c5e7baea556e9f921c77da42a7be2c67012afa1ab4"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/ventes.js"
-hash = "5c648fc16913f54716ed9f7eff790d9cfabe4f45ad72fcc5cf75784efc06d6eb"
+hash = "e2649132b93df520620a50a1e379b0cd8601fed5b671693e95f85cb374a5953e"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/waystones.js"
 hash = "bf456fb788efbe71cd65e8a80a5b42c60dd6a7eff4eb8508228fcc01c18ca33c"
+
+[[files]]
+file = "mods/accessible-step.pw.toml"
+hash = "ef697204574c7fb659ac607fdfa70745c0c6c5f115fb27ab53ccd2e469cd4354"
+metafile = true
+
+[[files]]
+file = "mods/accessories-compat-layer.pw.toml"
+hash = "b77da93300cfb9a239aa33ad731f9672ae3c74d3218aa149df89449962cb8594"
+metafile = true
+
+[[files]]
+file = "mods/accessories.pw.toml"
+hash = "2017362c793d95887d38b3353abb7c77f212175e82ed848296575ea0e466b7d7"
+metafile = true
 
 [[files]]
 file = "mods/aces-spell-utils.pw.toml"
@@ -2130,6 +2313,11 @@ hash = "3007a93d57ed086b0b9edb4e486afd00f35113cb06fda44fea6724afc6074b8c"
 metafile = true
 
 [[files]]
+file = "mods/luckperms.pw.toml"
+hash = "039bf6dad6f4669b586b65a9ca91bd5626c28ca9e9e369031607d93f055c6b37"
+metafile = true
+
+[[files]]
 file = "mods/lukis-crazy-chambers.pw.toml"
 hash = "d9259ff846ac2b9755893a29fa1e6bf120cce7a4c90836011e65c22fe1e4ddb3"
 metafile = true
@@ -2285,8 +2473,12 @@ hash = "02aa4dcb8fa24cffcd2182c66683c2a476a95abf53002373f953a49737a587e3"
 metafile = true
 
 [[files]]
-file = "mods/mugsmp-correctif-1.1.0.jar"
-hash = "b167b5dbfcc166c59384e700b1a7bb4811e8595cddefe70b2f7173b07dd72dbc"
+file = "mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar"
+hash = "6b263047b60c8afb987db734f3f18d24a3171de90f021e8dc8151dbdcb5579d6"
+
+[[files]]
+file = "mods/mugsmp-correctif-1.2.0.jar"
+hash = "e2a76a4369515df1a2cdf6b955da5b489d85ca72a6573ad03935bb57887f467c"
 
 [[files]]
 file = "mods/mutant-monsters.pw.toml"
@@ -2606,11 +2798,6 @@ metafile = true
 [[files]]
 file = "mods/skills.pw.toml"
 hash = "77e3c81c00c0a4c61aedea5e57760dac58f181788d670012e66f60614365def3"
-metafile = true
-
-[[files]]
-file = "mods/skinrestorer.pw.toml"
-hash = "e6c590903ab9902bcacfc92da2510cc289f1ccd93e27e997cabc12f9d1c4e550"
 metafile = true
 
 [[files]]
@@ -3041,3 +3228,8 @@ hash = "4f981c5f3acacfcc4f001a91cdcdbbe3e815c6c6ca72516ba649079f99a76ebe"
 [[files]]
 file = "resourcepacks/Mugsmp_title/pack.png"
 hash = "88d7c5c8d06864efac07283f7fb2891b956defe21183ef563d4a374302f69e32"
+
+[[files]]
+file = "resourcepacks/arids-dimensional-resprites.pw.toml"
+hash = "6034496bfff1a89e2e6b09672c7560c4e7f8688a64443fbf5920081fbd9e167b"
+metafile = true
