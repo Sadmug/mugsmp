@@ -1,3 +1,16 @@
 [Servants]
 	stayingServantChunkLoad = false
 	guardingServantChunkLoad = false
+
+[Spawning]
+	[Spawning.Frayed]
+		frayedSpawnWeight = 15
+
+	[Spawning.Rattled]
+		rattledSpawnWeight = 15
+
+	[Spawning."Web Spider"]
+		webSpiderSpawnWeight = 10
+
+	[Spawning."Icy Spider"]
+		icySpiderSpawnWeight = 10

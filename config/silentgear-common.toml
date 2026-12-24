@@ -1,3 +1,6 @@
 # MugSMP : le livre des matériaux est déjà dans le Tome akashique. Le colis de plans reste donné, une quête l'utilise.
 [item.material_book]
 spawn_with_material_book = false
+
+[salvager.part_loss_rate]
+min = 0.5

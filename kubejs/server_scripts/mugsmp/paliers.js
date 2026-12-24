@@ -119,6 +119,11 @@ const MUGSMP_RECETTES = {
     { output: 'createoreexcavation:drilling_machine' },
     { output: 'createoreexcavation:extractor' },
     { output: 'createoreexcavation:sample_drill' },
+    // Mechanical Extruder : pierres metalliques infinies reservees au palier 3
+    { id: 'create_mechanical_extruder:extruding/ochrum' },
+    { id: 'create_mechanical_extruder:extruding/crimsite' },
+    { id: 'create_mechanical_extruder:extruding/asurine' },
+    { id: 'create_mechanical_extruder:extruding/veridium' },
     // Psi : CAD supérieurs
     { output: 'psi:cad_assembly_ebony_psimetal' },
     { output: 'psi:cad_assembly_ivory_psimetal' },
@@ -349,13 +354,13 @@ EntityEvents.spawned(event => {
 // remplacée par une lune normale, vérifié toutes les cinq secondes la nuit.
 ServerEvents.tick(event => {
   let serveur = event.server
-  if (serveur.tickCount % 100 !== 0) return
+  if (serveur.tickCount % 20 !== 0) return
   if (mugsmpEtat().palier >= MUGSMP_LUNES_PALIER) return
   // getDayTime() et pas dayTime : sans parenthèses, KubeJS rend la fonction et
   // non l'heure. En pleine nuit seulement : de jour, setLunarEvent met l'heure
   // à 13000, et le jour ne se lèverait jamais.
   let heure = Number(serveur.overworld().getDayTime()) % 24000
-  if (!(heure >= 13000 && heure <= 23000)) return
+  if (!(heure >= 12550 && heure <= 23000)) return
   serveur.runCommandSilent('execute in minecraft:overworld run enhancedcelestials setLunarEvent enhancedcelestials:default')
 })
 

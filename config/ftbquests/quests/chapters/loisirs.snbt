@@ -187,7 +187,7 @@
 			x: 12.5d
 			y: 0.0d
 			icon: {
-				id: "numismatics:blaze_banker"
+				id: "numismatics:banking_guide"
 				count: 1
 			}
 			shape: "octagon"
@@ -198,11 +198,7 @@
 			tasks: [
 				{
 					id: "4C91F5AC734EF1A5"
-					type: "item"
-					item: {
-						id: "numismatics:blaze_banker"
-						count: 1
-					}
+					type: "checkmark"
 				}
 			]
 			rewards: [
@@ -210,24 +206,6 @@
 					id: "08D7F6F1B1847F01"
 					type: "xp"
 					xp: 80
-				}
-				{
-					id: "345E7C070BB49D46"
-					type: "item"
-					count: 2
-					item: {
-						id: "numismatics:sprocket"
-						count: 1
-					}
-				}
-				{
-					id: "2520A13012A03CD9"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
 				}
 			]
 		}

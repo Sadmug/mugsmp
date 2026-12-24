@@ -1,0 +1,33 @@
+dynamic:
+  enabled: true
+  target-mspt: 35
+  default-values:
+    CHUNK_TICK_DISTANCE: 5
+    MOBCAP_PERCENTAGE: 100
+  dynamic-settings:
+    - {setting: MOBCAP_PERCENTAGE, max: 100, min: 50, increment: 10, interval: 15}
+    - {setting: CHUNK_TICK_DISTANCE, max: 5, min: 3, increment: 1, interval: 15}
+    - {setting: SIMULATION_DISTANCE, max: 5, min: 3, increment: 1, interval: 30}
+    - {setting: VIEW_DISTANCE, max: 8, min: 5, increment: 1, interval: 150}
+activation-range:
+  enabled: false
+mob-spawning:
+  categories:
+    - {category: MONSTER, mobcap: 55, spawn-interval: 1, despawn-distance: 128}
+    - {category: AXOLOTLS, mobcap: 5, spawn-interval: 7, despawn-distance: 128}
+    - {category: WATER_AMBIENT, mobcap: 20, spawn-interval: 17, despawn-distance: 64}
+    - {category: WATER_CREATURE, mobcap: 5, spawn-interval: 19, despawn-distance: 128}
+    - {category: UNDERGROUND_WATER_CREATURE, mobcap: 5, spawn-interval: 23, despawn-distance: 128}
+    - {category: HYBRID_AQUATIC_FISH, mobcap: 10, spawn-interval: 13, despawn-distance: 64}
+    - {category: HYBRID_AQUATIC_RIVER_FISH, mobcap: 6, spawn-interval: 17, despawn-distance: 64}
+    - {category: HYBRID_AQUATIC_CEPHALOPOD, mobcap: 4, spawn-interval: 23, despawn-distance: 64}
+    - {category: HYBRID_AQUATIC_JELLY, mobcap: 4, spawn-interval: 29, despawn-distance: 64}
+    - {category: HYBRID_AQUATIC_CRUSTACEAN, mobcap: 4, spawn-interval: 31, despawn-distance: 64}
+    - {category: HYBRID_AQUATIC_CRITTER, mobcap: 4, spawn-interval: 37, despawn-distance: 64}
+    - {category: HYBRID_AQUATIC_MAMMAL, mobcap: 2, spawn-interval: 41, despawn-distance: 128}
+    - {category: AETHER_AETHER_SURFACE_MONSTER, mobcap: 15, spawn-interval: 7, despawn-distance: 128}
+    - {category: AETHER_AETHER_DARKNESS_MONSTER, mobcap: 5, spawn-interval: 11, despawn-distance: 128}
+    - {category: AETHER_AETHER_SKY_MONSTER, mobcap: 4, spawn-interval: 13, despawn-distance: 128}
+    - {category: AETHER_AETHER_AERWHALE, mobcap: 1, spawn-interval: 11, despawn-distance: 128}
+    - {category: FRIENDSANDFOES_GLARES, mobcap: 15, spawn-interval: 5, despawn-distance: 128}
+    - {category: FRIENDSANDFOES_RASCALS, mobcap: 1, spawn-interval: 5, despawn-distance: 128}

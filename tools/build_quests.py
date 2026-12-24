@@ -472,7 +472,7 @@ def main():
         "default_autoclaim_rewards": "disabled", "default_quest_shape": "circle",
         "default_quest_disable_jei": False, "emergency_items_cooldown": 300,
         "drop_loot_crates": False, "disable_gui": False, "grid_scale": (0.5, "d"),
-        "pause_game": False, "lock_message": "", "progression_mode": "linear",
+        "pause_game": False, "lock_message": "", "progression_mode": "flexible",
         "detection_delay": 20, "drop_book_on_death": False, "show_lock_icons": True,
     }
     for nom, contenu in (("data.snbt", donnees),

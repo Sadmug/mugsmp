@@ -1,0 +1,10 @@
+# Recommended server.properties overrides for 7 GB dedicated RAM
+view-distance=8
+simulation-distance=5
+entity-broadcast-range-percentage=75
+max-tick-time=180000
+allow-flight=true
+difficulty=normal
+spawn-protection=0
+sync-chunk-writes=true
+region-file-compression=deflate

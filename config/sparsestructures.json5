@@ -4,10 +4,13 @@
   "spreadFactor": 3,
   "idBasedSalt": true,
 
-  // MugSMP: the structures that hold an eye-bearing boss keep their original spacing (factor 1),
-  // so the server can actually find them.
+  // MugSMP: boss/progression structures keep original spacing (factor 1), villages use factor 2.
   "customSpreadFactors": [
-    { "structure": "minecraft:mansion", "factor": 3 },
+    { "structure": "minecraft:mansion", "factor": 1 },
+    { "structure": "betterstrongholds:stronghold", "factor": 1 },
+    { "structure": "betteroceanmonuments:ocean_monument", "factor": 1 },
+    { "structure": "betterfortresses:fortress", "factor": 1 },
+    { "structure": "undergarden:catacombs", "factor": 1 },
     { "structure": "mowziesmobs:wrought_chamber", "factor": 1 },
     { "structure": "mowziesmobs:frostmaw_spawn", "factor": 1 },
     { "structure": "cataclysm:burning_arena", "factor": 1 },
@@ -19,6 +22,19 @@
     { "structure": "bosses_of_mass_destruction:void_blossom", "factor": 1 },
     { "structure": "bosses_of_mass_destruction:gauntlet_arena", "factor": 1 },
     { "structure": "illagerinvasion:illager_fort", "factor": 1 },
-    { "structure": "irons_spellbooks:catacombs", "factor": 1 }
+    { "structure": "irons_spellbooks:catacombs", "factor": 1 },
+    { "structure": "legendary_monsters:mossy_temple", "factor": 1 },
+    { "structure": "legendary_monsters:frostbitten_temple", "factor": 1 },
+    { "structure": "legendary_monsters:ruined_pyramid", "factor": 1 },
+    { "structure": "legendary_monsters:cloudy_temple", "factor": 1 },
+    { "structure": "legendary_monsters:collapsed_kingdom", "factor": 1 },
+    { "structure": "legendary_monsters:ancient_stronghold", "factor": 1 },
+    { "structure": "graveyard:lich_prison", "factor": 1 },
+    { "structure": "minecraft:villages", "factor": 2 },
+    { "structure": "towns_and_towers:towns", "factor": 2 },
+    { "structure": "terralith:rare_village", "factor": 2 },
+    { "structure": "nova_structures:villages_birch", "factor": 2 },
+    { "structure": "nova_structures:villages_jungle", "factor": 2 },
+    { "structure": "nova_structures:villages_swamp", "factor": 2 }
   ]
 }

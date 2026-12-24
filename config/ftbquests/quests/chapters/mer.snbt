@@ -3866,9 +3866,9 @@
 			tasks: [
 				{
 					id: "38A65A33FE251B88"
-					type: "kill"
-					entity: "aquamirae:shipbreaker"
-					value: 1L
+					type: "advancement"
+					advancement: "aquamirae:adventure/encounter_the_shipbreaker"
+					criterion: ""
 				}
 			]
 			rewards: [

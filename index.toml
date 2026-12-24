@@ -102,7 +102,7 @@ hash = "5b17584469dc29a5a2dd92297b1ad28cf0168cb3130bba88a5eb48254d7784e5"
 
 [[files]]
 file = "config/almostunified/unification/materials.json"
-hash = "7aef61cd458687305232d5a0a7982577c1fefef4a0bf4cd4b676c77c263791ed"
+hash = "1b383a5844490a63cf806dd1b67e816bfa9d08e73db3f78c3048dfe696518653"
 
 [[files]]
 file = "config/appleskin.json5"
@@ -115,6 +115,10 @@ hash = "c984c70ba147cd3c61af13c2ba29afaae17c01cde831febccd12f061a14e424f"
 [[files]]
 file = "config/betterstrongholds-neoforge-1_21.toml"
 hash = "dd21198105022c1129f512c17b1b7c45206d389cff72c7ab80f4b01d049149cd"
+
+[[files]]
+file = "config/bosses_of_mass_destruction.json5"
+hash = "86c4ab4820fd7693ac95cc3b245e7a2e22b7618bbb829f112d64a7da5cf428ea"
 
 [[files]]
 file = "config/cataclysm-common.toml"
@@ -147,6 +151,30 @@ hash = "cebed140650a7fff97df318baa5954d499f3662ca0fad03032827ed8ce2132db"
 [[files]]
 file = "config/curios-client.toml"
 hash = "178cc8bc0ee785c4c7a651c9be91a086361dc09d5db4c67cbcc2b29cbe509003"
+
+[[files]]
+file = "config/defaultoptions/extra/config/cpm.json"
+hash = "d45abac95c25f2a780f8210e6580083d0f8e6211b934f9905b3a36d796915377"
+
+[[files]]
+file = "config/defaultoptions/extra/config/iris.properties"
+hash = "6038b6c0cc63acc277ac53db767705f82ba741ac7fdf2303e21cb80fe9ade258"
+
+[[files]]
+file = "config/defaultoptions/extra/config/sodium-extra-options.json"
+hash = "b81b9a22b98cd46bb7db60d089499709797158939cb7149c2829f30298b8e41f"
+
+[[files]]
+file = "config/defaultoptions/extra/config/sodium-options.json"
+hash = "816f18a367a083556cb0156532b2ffeac2b1df3f570a8d1462ba48c7d5fd70e5"
+
+[[files]]
+file = "config/defaultoptions/extra/config/voicechat/category-volumes.properties"
+hash = "3747c48bcb3a60834f88f056ee9b3a025153b11f6ca88652b4bddebb77cea009"
+
+[[files]]
+file = "config/defaultoptions/extra/config/voicechat/voicechat-client.properties"
+hash = "fe485cc8f16f0baa3099d6f6cb60d180b4628d8cf19d1a9250d6d1c793024380"
 
 [[files]]
 file = "config/defaultoptions/keybindings.txt"
@@ -191,6 +219,10 @@ hash = "4409852feff621b96db46f27334fd467b34666c0841242c4cb8feea41d4ff304"
 [[files]]
 file = "config/ftbessentials.snbt"
 hash = "e3fec202bfd307f5efc9e869cfc40d628d438022a5a99d45a2a9919f1375f6b5"
+
+[[files]]
+file = "config/ftbquests-client.snbt"
+hash = "74a56b1f8859f9ed68a130e584f25aa5f7fe55e032a98efd02a711ca6ed95c3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
@@ -254,7 +286,7 @@ hash = "961f3a2a9dc013e8d62672de598b287e14ebf36656de786d73c9b8e6bdc0da86"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricite.snbt"
-hash = "4d782ca2a9d9e6c1ba811244790093c1b0b0af0cd47b7ef4735e5539bf25bd64"
+hash = "9512b32b558c91d010183e841a372bbb1e29f2c044a6de2a2b2924a3ed09bc41"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/end.snbt"
@@ -270,7 +302,7 @@ hash = "32c521852de61915019f60cde2593286bb5dba134474041358ea931340da6cda"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ferme.snbt"
-hash = "f6c5e8fc7c07cd6ab69de4187b4f2972cb6c01337c52418ac6a2f715654462b4"
+hash = "73be2856559f313bc1261473a7c0cf3eb3ebff49c8e6a229c9b6f3dace403a4e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forage.snbt"
@@ -282,11 +314,11 @@ hash = "b32898595f8dd1cc929b223ad138259513a21b6ec3d3033cf9b92dbef5b7cf89"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "0d411bbca3f6dee0c699b7d669f2a28ee62e50842b005411e39d375f0806fb80"
+hash = "82599131d7cd529cf04527df113257b58435a6de0d9e8efd78b6529207e112e7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/loisirs.snbt"
-hash = "0750aa6873860dfa9030e56956ee20a3b2e1810cdeb2f01c1b74626c54dd2ad9"
+hash = "1da54d5fbfc3866fb6353413cd5f34220dbeedb8acd5a2882666fbf9dc7170e5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
@@ -294,7 +326,7 @@ hash = "cbacd89880a6b899e8b3196db474fd63c598fab70f75b80ad31b5d3a42ce8496"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mer.snbt"
-hash = "39e0281467fb1c499a1fd115d8c802cffdeffefb8bb3e978051ce58565d76f5a"
+hash = "e9d4fcfdd0ea918862d079ca73fc2ecc9a3a42b46eabeec98e40ddf46ee7cb16"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/natures_aura.snbt"
@@ -366,11 +398,11 @@ hash = "46f20d89936000e1dbbd3bf32353d03e68948c383502f090c191ecee79c113a3"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "7baaa9ee158d6bfdc5688a08126fcfe6b6ed37a8eec097adfcc7b2d4865bd4cb"
+hash = "fac0c3a30e0c128db857b87e51811957ff7652083a06f7e01f1ef29b01e94e78"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "aa9d1cc1c36e1ce6f8319ffe36c19e18bb66332c749593da0f49db74c317a604"
+hash = "a8626f1d04b1b7d7ec5fb9018931d802ad713e3fd2ed8bda1a4ac0eb6fa4c4af"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -382,23 +414,27 @@ hash = "3c4681483cddd749f45fe961323c8262b12222cbab95197ac51a5d16e38bb337"
 
 [[files]]
 file = "config/goety/goety-mobs.toml"
-hash = "c8c1752376a5845b0b1e531777dd035fdb2fa54e28920f4e74e92246cc55edc0"
+hash = "5fae390d345d6f0979fa78550c1f57c4d390e65e89c1cab3231385b50605a37a"
 
 [[files]]
 file = "config/gravestone-server.toml"
 hash = "a56e80108a134c04b3ac9ad382ac6af38af02bf286039ab35967a1ecda9e4264"
 
 [[files]]
+file = "config/graveyard/graveyard.json5"
+hash = "1aef0599e87baebe720eea8d9230023298bda730343eb81d9a88c4d0ac8c9a8b"
+
+[[files]]
 file = "config/immediatelyfast.json"
 hash = "671c439b0f2930638a6558cff571a00af34a9de32f126378befbdca67be28649"
 
 [[files]]
-file = "config/iris-excluded.json"
-hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
+file = "config/immersive_paintings/common_config.toml"
+hash = "728bf46811c4eb5d310abe75af589214c2653bf0a78cfe687cc782317b15bd0f"
 
 [[files]]
-file = "config/iris.properties"
-hash = "6038b6c0cc63acc277ac53db767705f82ba741ac7fdf2303e21cb80fe9ade258"
+file = "config/iris-excluded.json"
+hash = "4d3264b58c502afaeca3f44e8d2db0843c54b8ba957afd21a2d450fe10dafefb"
 
 [[files]]
 file = "config/jade/hide-blocks.json"
@@ -507,6 +543,10 @@ hash = "6dd782fd373f48b8ff315831264e974e8b5b28dbfca78bad666f6601ceebf49f"
 [[files]]
 file = "config/obscuria/aquamirae-early.json"
 hash = "95a6ce1a5c2bfdfc3c2842a171b34ddbbd69536c54521edce3086db3b4b4134c"
+
+[[files]]
+file = "config/pehkui-common.toml"
+hash = "8c580e17d649582fcb472b162ce62e8d3ff0bc76e1b79fb36f7b8ca7f06e7af6"
 
 [[files]]
 file = "config/puffish_skills/categories/artisan/category.json"
@@ -629,8 +669,12 @@ file = "config/serilum/starterkit/kits/Default.txt"
 hash = "1726dcd718ed39799b8e14dd9c8c2857ebc3c3e9350a42b673c3ccc7b30a631a"
 
 [[files]]
+file = "config/servercore/config.yml"
+hash = "3628c1c3bc7a8cabb1cc795345e50e456cee0bf0a25670d536a13ad2d29e6ad6"
+
+[[files]]
 file = "config/silentgear-common.toml"
-hash = "d673ab670e5ad6c065066638d467d268424c761de6b0a4824544ebf7242a74bd"
+hash = "c4ee13dc1b1d322ede9f1ca0817c4feb39d10a4e65642b6ba1348a69bc4921fc"
 
 [[files]]
 file = "config/simplebackups-common.toml"
@@ -641,10 +685,6 @@ file = "config/simplyswords/loot.toml"
 hash = "c8bcab00543b2d9f201c12c32c2247b25558617927a8bbb7e1505250423ad057"
 
 [[files]]
-file = "config/sodium-extra-options.json"
-hash = "b81b9a22b98cd46bb7db60d089499709797158939cb7149c2829f30298b8e41f"
-
-[[files]]
 file = "config/sodium-extra.properties"
 hash = "a2f1b47c1eaa119ab34727f1d43c2506cb3d7f17ba8fb4efb49e20c8e0b58e70"
 
@@ -653,16 +693,12 @@ file = "config/sodium-mixins.properties"
 hash = "b627c4456e6fa0bc4b5f85e2f1cd949faedae3cb9afdaf2a5f52e6f3b6ae1f01"
 
 [[files]]
-file = "config/sodium-options.json"
-hash = "816f18a367a083556cb0156532b2ffeac2b1df3f570a8d1462ba48c7d5fd70e5"
-
-[[files]]
 file = "config/solonion-client.json"
 hash = "fc1e15276c85b6714eca7d84cbd3b79d175d687426ce0b51b0dec49894b5af91"
 
 [[files]]
 file = "config/sparsestructures.json5"
-hash = "5b25a9877c9a3cb05535cbfea8312bba874419d105814f05b3037982be260591"
+hash = "b35c3698f0e0cf667bc763823ef8dbecda1a00780a1b5740d9b6e7ad9979463c"
 
 [[files]]
 file = "config/structurify.json"
@@ -685,16 +721,8 @@ file = "config/trender.json"
 hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 
 [[files]]
-file = "config/voicechat/category-volumes.properties"
-hash = "3747c48bcb3a60834f88f056ee9b3a025153b11f6ca88652b4bddebb77cea009"
-
-[[files]]
 file = "config/voicechat/translations.properties"
 hash = "b258a94a5ed60fbf93b66c452c3d6e36b044f630741f90e5b13852a4805b235e"
-
-[[files]]
-file = "config/voicechat/voicechat-client.properties"
-hash = "fe485cc8f16f0baa3099d6f6cb60d180b4628d8cf19d1a9250d6d1c793024380"
 
 [[files]]
 file = "config/voicechat/voicechat-server.properties"
@@ -722,7 +750,7 @@ hash = "f6dfccac8a14b93d38c4d1db80656a01481547549bb3fcebbeb402238875189c"
 
 [[files]]
 file = "kubejs/assets/minecraft/atlases/blocks.json"
-hash = "6ff31f05f6502b50b3112d778a578a9b42a2195c9665998214e3536e48705c90"
+hash = "b2e7cd498bc10002ae4bc8895a7fa88debe44d2a9fe43836db20753baf904d98"
 
 [[files]]
 file = "kubejs/assets/minecraft/lang/en_us.json"
@@ -1025,6 +1053,10 @@ file = "kubejs/client_scripts/mugsmp/tome.js"
 hash = "3bdc2245dbb192c5664797351d22ed0f0c78aae31a3ef1737898b994f16b613d"
 
 [[files]]
+file = "kubejs/config/common.json"
+hash = "d0cb6ff08283dbfd9c5ba400b1e9b540ef3b3af55d562d78766d7c0bf0381975"
+
+[[files]]
 file = "kubejs/config/packicon.png"
 hash = "fca23179a2bcfc08f969933246b5f6ca9da2c829b00e92549cd48b3a7f679e21"
 
@@ -1061,8 +1093,1184 @@ file = "kubejs/data/apotheosis/wanderer_trades/wither_skeleton_skull.json"
 hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
 
 [[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
+hash = "60b0620ea563f6f90390eaa2779d84d353062396040fe5259460fb9acdb8dad4"
+
+[[files]]
+file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/cursed_pyramid_biomes.json"
+hash = "4028cf197b02a9a92486ac6b51ad45f5b2f4d286670c5834563722a443118e2d"
+
+[[files]]
 file = "kubejs/data/cataclysm_spellbooks/irons_spellbooks/upgrade_orb_type/technomancy_power.json"
 hash = "57ece7e19e4126867b04bb8afdabbc3e6494be316894745d65ddfbd74df1b959"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/armor_piercing_cartridge.json"
+hash = "f80e6c62c9c32f3a4bb45aeb836b5a7b1e284f4a1b88e91d7da52b0531a7f1ec"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/armor_piercing_caseless.json"
+hash = "109c1f456fa2ba3d0c33efc0d61dc0485417338f492a7aed1301653fa0575e17"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/armor_piercing_shell_cartridge.json"
+hash = "ad8c1fb0f02f5cd6c99ac60f97f8b4cf4cca9775560662f331c48240550e55db"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/armor_piercing_shell_caseless.json"
+hash = "39f0241da00985dcde3d668f215459a994a3a57de5fc41bd1216743f8b84af05"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/autocannon_muzzle_brake_mould.json"
+hash = "7b8a1076e474c97bdf741f9259db66db149059a19a62cf4406673fa18482a16d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/autocannon_silencer_mould.json"
+hash = "6d521e2d86bcc4b4db400f86d5b83dd5e9ffd77ebd72c5280cb4e8f27a2476d0"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_autocannon_muzzle_brake.json"
+hash = "5c23ff7a738484a63c52fdca3e7f26fa752af3c86d01bb054da11a21da956f07"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_autocannon_silencer.json"
+hash = "fc9c2e55e13083e70b83e200bee8790c857cac82f5997585fff4944b0d37ae73"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_fume_extractor.json"
+hash = "bf73e0f5934139a3d95293ff5257a4499bc74e667f8097beefb179339a6779cb"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_heavy_autocannon_barrel.json"
+hash = "294aea194be97fdf505361bd471776f9fdd1e4475c626615bf6beee4cdbbd068"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_heavy_autocannon_breech.json"
+hash = "05edaba47655bbb6f5ee060d19a14ce2e5385d1e0c5263cb62ed41ccb809375e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_heavy_autocannon_muzzle_brake.json"
+hash = "e070b1215cd4b275cc63486ca11cf45f979a3941a0bf38775d3ebe10e3584b9e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_heavy_autocannon_qfbreech.json"
+hash = "0441edb73c2cbb72fd3608201715fa7e6c9b8189201ea18d3cb2038472fc3ec9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_heavy_autocannon_recoil_spring.json"
+hash = "f7845247f5a9f76207716d9a662f5ee55242ce8aa4b4703d21da4d23f2d7398b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_heavy_autocannon_silencer.json"
+hash = "211be9ac5876f18f7dd0ff721bb4c90a266439477c68978a460918220eb43611"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_muzzle_brake.json"
+hash = "75eda03f5cbeb266f6a1077b6165a038cdcb1c7ffda9298536c6f3bcc71781b3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_rifled_barrel.json"
+hash = "a0acc1196922d4e2e26ca2d508f93c97cdc4b0bccd87b6b5b0dae7baf458a976"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_rocket_breech_rail.json"
+hash = "233801ffa436358f54eae2d8d6c961e20bd38d49db65ad797c56a0155f7949ea"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_rocket_pod_rail.json"
+hash = "432537f0cd4b61af8798fa674cf3b8df118641ecd42db8ade4d1700b963bbcd1"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_silencer.json"
+hash = "5c69b9d781d2602af7434bbecd4b590f7eb6276fbbeca28a501b63326dc456c3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_twin_autocannon_barrel.json"
+hash = "8844e094ac441a3c20c542f824e1bb02590accd71cb6f3f9cf4be6b378155242"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_twin_autocannon_breech.json"
+hash = "530fe0b59f7bbf9ef068dd30182555b216a6766621ad60f43512d45d64448cd1"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_twin_autocannon_muzzle_brake.json"
+hash = "1046a3ba312531868bfe4e398bf356f5b6aaa0c2bfcadd43269692fd133ce0e4"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_twin_autocannon_recoil_spring.json"
+hash = "3242186a67099533a2715a76d0d7f66e6f41c74f3acf9e53f09a0696cc42becf"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_twin_autocannon_silencer.json"
+hash = "1198da261dd48722564b7d5ec50abc548cc0c8873e974c8d393234ea865414b9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_vert_twin_autocannon_barrel.json"
+hash = "987f118e629eb5228fc47d5f84a52ba9dc4a9c50c47e5df9a8ba92d1edf01f40"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_vert_twin_autocannon_breech.json"
+hash = "a4268eb48ed3d5c2dc91eb8d2ff528c17c5ef7065e43591b4a753be6468434e6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_vert_twin_autocannon_muzzle_brake.json"
+hash = "1b5b9d3f042a0d06ba59f9c7eed1384243d8d0348919ea3a0aa1579b104f8948"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_vert_twin_autocannon_recoil_spring.json"
+hash = "b700c71ba696c0b205fbd511210a60d365a0a5d0310289408507e154caa3b570"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/bronze_vert_twin_autocannon_silencer.json"
+hash = "e74dce1a899e07da7db1c9bf722ea282de1595fe7cc099ade9f752b55d4a3348"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/built_up_nethersteel_rifled_barrel.json"
+hash = "b2c54c7212839470391d4393307ff25170f4781a6499b5e0b380901033fc50e3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/built_up_nethersteel_silencer.json"
+hash = "b2c54c7212839470391d4393307ff25170f4781a6499b5e0b380901033fc50e3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/built_up_steel_rifled_barrel.json"
+hash = "cb3de3101e1ec31512845afef45c78ea07b6e048fd4809a6a87dbc8d1e9a8e7e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/built_up_steel_silencer.json"
+hash = "72b5225058f5d044dfdeec98523199bc5212fd240ba7fda567cf1dee666bb2ee"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_autocannon_muzzle_brake.json"
+hash = "8b16732b1930460724e4890b0ce040e0746a7028a010947c21264a74570dc812"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_autocannon_silencer.json"
+hash = "3f4d1e88c9455ef9a21ebbc5db98548ea05731ec83ac48e197e8510c0755d60a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_fume_extractor.json"
+hash = "222b42d057d4b5d60eff002ded4c395133243df25ad8e9c30160b1b53a34acdb"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_heavy_autocannon_barrel.json"
+hash = "e49addaead385bd24c9b67e3866d65f1d8064cb23675f536463f00b5f82172bb"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_heavy_autocannon_breech.json"
+hash = "aefb900af1f36a9f9d9db580179f353f600783af0208e6dbe4d2ae2b553e1534"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_heavy_autocannon_muzzle_brake.json"
+hash = "d898aee654e8e87dd1903a7f35560520af1ecde8694b60410b994e03e523c21b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_heavy_autocannon_qfbreech.json"
+hash = "47d299ef21484ad4e6648afa714634a3f9aab068b9672d036f50b9a269637b28"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_heavy_autocannon_recoil_spring.json"
+hash = "252a45b63aeab3f2d4c49d0f89bdae15c22536766e8aeb5d861b61c13a4fb749"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_heavy_autocannon_silencer.json"
+hash = "f986108da446373b20602c357ceca961d8446bbdf5da8639222ddf0779dd5c3a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_muzzle_brake.json"
+hash = "84b5588827c75b1964ad48ba51ab23d726be3278e00c42b6d44c4fb06a8c16c0"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_rifled_barrel.json"
+hash = "e66662c8e596934dc54616407d4202b5928575fa2cac1f61472f5fe30257b835"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_rocket_pod_breech.json"
+hash = "32189b152826d4d0105650eb7cb680cbd738ed6d584d3a22d719f6cd525f5af8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_rocket_pod_rail.json"
+hash = "6bd1f6e4b985b4065c2af05d89f3bf951aaefaa22b8c4781cfa2d1db95481924"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_silencer.json"
+hash = "54e355d9b9d898fd97e4e62a65429644f5c5ffaf5a50f423f0654fa3b5d87bed"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_twin_autocannon_barrel.json"
+hash = "4ecf2f75f1a32f92e2d7edff615b1383fe6c89a7853d22a3ff94f5a17dbdea7b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_twin_autocannon_breech.json"
+hash = "892b903c586264252c9d43bc80b1ec9509b97567204432aee5399d3e3ad0f1ac"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_twin_autocannon_muzzle_brake.json"
+hash = "0e0153d56365051f362737b2ba930d2cd99276801aa62b25107425e71f36a271"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_twin_autocannon_recoil_spring.json"
+hash = "7d00232be41edb39d1a409a60925674406dcebf734d496c2ded5bd2fa2e65cef"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_twin_autocannon_silencer.json"
+hash = "a39f268be2bfecf800e72d36eb7a40e28bb7836febd6a0dacd0a02ad8f9a44f7"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_vert_twin_autocannon_barrel.json"
+hash = "c6c30dc2fe8f8e08f0dbbafae9fb21a1549a4cb94ae2b109921430b1677394c9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_vert_twin_autocannon_breech.json"
+hash = "ebf4779e20600f38e57e8f7f30a719aed2188c800bb662d27615993a57c50818"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_vert_twin_autocannon_muzzle_brake.json"
+hash = "c6c91e105356adba61c5f33c20e7a0fe198cd702da9694c07fe7299d9c97b768"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_vert_twin_autocannon_recoil_spring.json"
+hash = "4f0dac84e189ab717903e8c008e7e83f34ac3fcc6668a1ddb9c19521f7d99b92"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cast_iron_vert_twin_autocannon_silencer.json"
+hash = "19f9e7f7431ff30f53a3fc67285e77820c4cbf9f52e4664a501890b64b589a65"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cluster.json"
+hash = "119e3fdc13435267bf9f9aaaec8f46514c0a8932ae485d8528330d60cefdb81a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cluster_cartridge.json"
+hash = "d6a58bb828ea5b522710aedbdfee54e89fa7ee1d4d176fd92220af08cd886e80"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/cluster_caseless.json"
+hash = "e2099c7cc26d44f8e15d0cd014a833fcddee42b7a0d1f1e46f43b81a762382c8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/creative_heavy_autocannon_ammo_box.json"
+hash = "bd524480c0d17f8fa5e5bc8115b896cb99c8bb173c16d498bc7580f7273ea58e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/fluid_shell_cartridge.json"
+hash = "af89752b667c08ecfdfe0a22d06d58f6e6901174796caa84e218f4c0f4773892"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/fluid_shell_caseless.json"
+hash = "c3061aa56cbcd7fa23fb4837c751e435f2cf3570cf24616ca92e8a0b38e96f9b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/fume_extractor_cast_mould.json"
+hash = "52273c2dff4f2d4f7e537a76326fbeed49a3237a0ba9e258fd49736843c19b65"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/grapeshot_cartridge.json"
+hash = "b32cd269ad5c234c1f89cfc3bcc29f2b7ef2b804337b1c33f0d809b69940c4e6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/grapeshot_caseless.json"
+hash = "986f120eb30b7e48e942ed8dd8f385040fa567a53b2513233f91af6072f838a1"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/heavy_autocannon_ammo_box.json"
+hash = "cf244bf5e077e74a30b4155d14caaf4274143842e6a330ba6100107fb7f50463"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/heavy_autocannon_barrel_cast_mould.json"
+hash = "d0c1928f064a6b49407d1e89b0f315860831fcfa69b6a06f08a3ace6d0a88239"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/heavy_autocannon_breech_cast_mould.json"
+hash = "4e51f18060f20f00290d9f0384871ea2a9d10bdb9df7ee5d1320494c9ff81fa5"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/heavy_autocannon_recoil_spring_cast_mould.json"
+hash = "81d676792b439702bbbccd7a691db18979382f344d12ed9a75f0ed5296c5b5d6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/high_explosive_cartridge.json"
+hash = "c4871b427ddb9466f69500c54b6daa9f6fdc49fa1d353117b4b1d8225f1d4c56"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/high_explosive_caseless.json"
+hash = "f3eab7c0084e3f0e3de992bf4b237c7a944f5006f68225eb1cc13cf7c81f929d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/muzzle_brake_cast_mould.json"
+hash = "812d968b4e42e0314046d73f768708633160efe2b3bea663b871d3a139e46bfe"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/nethersteel_fume_extractor.json"
+hash = "31d76addb43c8d264e3bac685899f6eb89cefeed084cd8a3706052ebe7abe20a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/nethersteel_muzzle_brake.json"
+hash = "31d76addb43c8d264e3bac685899f6eb89cefeed084cd8a3706052ebe7abe20a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/nethersteel_rifled_barrel.json"
+hash = "31d76addb43c8d264e3bac685899f6eb89cefeed084cd8a3706052ebe7abe20a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/nethersteel_silencer.json"
+hash = "31d76addb43c8d264e3bac685899f6eb89cefeed084cd8a3706052ebe7abe20a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/rifled_barrel_cast_mould.json"
+hash = "b48e13ba867c5cda7b7fb6cf7f576fabb10c111d15e609d9fc9ad7fc05179a67"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/rocket_pod_breech_mould.json"
+hash = "c58a54227db90ffc31e9fb5d28a8dd7d7097815c19c571628bf312ba0bbce010"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/rocket_pod_rail_mould.json"
+hash = "4fe4b681b53503af2b891744e1d65b35e93c2aeab4be0010d8261f21356e8f73"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/shrapnel_cartridge.json"
+hash = "c0d299def2ee14081d036eca76573872c96b208e5e29a075486416951b004fb6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/shrapnel_caseless.json"
+hash = "c75def8ed9f46ec24891c719297c283068e79c972203cb77b61138fb9b0718da"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/silencer_cast_mould.json"
+hash = "30a6b24c00c681477d0d1fa75d470f798235add8d5441774212b6847e8b8e4aa"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/smoke_cartridge.json"
+hash = "54de5178ede677a5ebcaf9240e9eaefcc6d16141ed2c3a827ac0aff410d0794e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/smoke_caseless.json"
+hash = "8320f992f16fe4c0ead8506b1c6f241f6c9f6855068b75019319889995fc2482"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/solid_cartridge.json"
+hash = "b5b23526d0df3796c0ba5a1a32f0db69468c4beffd8a6867148148075157d111"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/solid_caseless.json"
+hash = "37f0facd083eb3b5b32dc4226b03aab7b15d0542df60e37bd1272fe14c759f79"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_autocannon_muzzle_brake.json"
+hash = "da92126b40f6ff633bf32534146b773f697f40f31682573168dc3d4d67964525"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_autocannon_silencer.json"
+hash = "705617e42a7969747375c1cf2e32a67bdb279d5784e8825d4ff422c31d365c92"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_fume_extractor.json"
+hash = "a226577ed09e20cf40f6a0c7286c7fa58f6e90c9cf0349b5174d21db5b022e03"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_heavy_autocannon_barrel.json"
+hash = "f396d0e5f98ffb189eee32f987cf0b9b9ac31aaac00940cf03721ea4f07eb7ff"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_heavy_autocannon_breech.json"
+hash = "a6b62396aef2aa3f7be35d8193ec5130844ebf620dcde4d560f76e0715a83c62"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_heavy_autocannon_muzzle_brake.json"
+hash = "0bfa0e48050d5bbcf21350874adb916b3a61d52efc6946c8a45894da93a0c86f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_heavy_autocannon_qfbreech.json"
+hash = "23dcb807fea27469d728b2c847eb50e1051948968fd308b23e670b79c1172054"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_heavy_autocannon_recoil_spring.json"
+hash = "b5813ddc651ba8cd14f674dbb22699b2852d1e168e2caee1c2e14126b5e0e273"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_heavy_autocannon_silencer.json"
+hash = "67c739945e02b2925a102a578861d818190fa4912079289959971ae8637d9d4b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_muzzle_brake.json"
+hash = "ec67cea6c439cbb8f414ce22f0c3628699d9d80e5189f988da8eeb88145fb095"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_rifled_barrel.json"
+hash = "6c17dee1fd8fdd143f2f867ab36690995529d671f8f9ebbf6d50361c8e0e2f93"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_rocket_pod_breech.json"
+hash = "00f64f3f0c0e97d8da018f0ce7b1da344641d61ebf878f9b4fab4888371ee374"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_rocket_pod_rail.json"
+hash = "abb943b5f65e38f5ad3ecf3b5755686d4eee9f52b1f7241157d3b001df75fb6b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_silencer.json"
+hash = "bb10b655556f550118d394ff79e7277a80d093ac6f329dffdd0ea62448f23bdc"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_twin_autocannon_barrel.json"
+hash = "fd26971824d1493567a16c049f2fa37ca5667217733b5dcab92f95477d5ac774"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_twin_autocannon_breech.json"
+hash = "c3ca7d2889706cd0811e229e70aac5017b7f5c3040b30d3a817faa0fbdea108c"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_twin_autocannon_muzzle_brake.json"
+hash = "da8ccbeddc6bf087266fafb60f5e601cd5e684014068ae1e62a0d8efa84de881"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_twin_autocannon_recoil_spring.json"
+hash = "cb8b263e6fa28dc06699b3166a9bcf2c83696adf2e3fa5eaead9c339bed586aa"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_twin_autocannon_silencer.json"
+hash = "a1b3f9d8eed7d8f7e79c468d43698070e2ea51d8e7302f4fa69e4dbd29bc3896"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_vert_twin_autocannon_barrel.json"
+hash = "445873749c9f0050232bc20c3b603629b47120df5b44f9469d796c20450eccaa"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_vert_twin_autocannon_breech.json"
+hash = "8784ec3cde382acd66ff3f4f5570eaeaaa91a96787c64565caa4d480f27bf143"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_vert_twin_autocannon_muzzle_brake.json"
+hash = "c6bfef77186d0200785028c1caf13f8cb65b32febc165f4d12e2c047198a78a3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_vert_twin_autocannon_recoil_spring.json"
+hash = "ec48370dfc4c9dc16ec13aa059297f5a0be5f819ce82b7b2f7772306eb722eb0"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/steel_vert_twin_autocannon_silencer.json"
+hash = "fbffffce0fb7d32467291b73c5ab7fccc5e216049eb5327be876ac0b187bdd93"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/twin_autocannon_barrel_mould.json"
+hash = "2381da5b63fdfdadbe0beec4c973b7f43bc6f6b1787cdb15378fe2bc01683a06"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/twin_autocannon_breech_mould.json"
+hash = "285641030f4366dcb1cb59f37784c9fc4e9a1d7df3ec9a643219c5b2d40c7417"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/twin_autocannon_muzzle_brake_mould.json"
+hash = "8ce65e0a293ccd6828b992e003fdfa9226f7a5cf64c9a943ec80d2ff3092e328"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/twin_autocannon_recoil_spring_mould.json"
+hash = "32a900794cf25de8e6bcba62862237938edec630e6c88b5ea7e76e2e4e178dff"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/twin_autocannon_silencer_mould.json"
+hash = "9a6742e6c82aaa42358efaeae8619ef59118e6fd620e22bad6986cbf3ec96748"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_autocannon_muzzle_brake.json"
+hash = "622ac71bc5010578b0bbf9d88ad6c69fab385758e8630e8720be13945cc12042"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_autocannon_silencer.json"
+hash = "d201308eab3d18c4314a34b842c1760ffd583ade779556cc5608a4081c8e2671"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_fume_extractor.json"
+hash = "aab5ad99d10efca2550e037e3cec11e57fd556564a63f63b0ad4d626576a5baf"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_heavy_autocannon_barrel.json"
+hash = "9fdc2c8f5520c49edc363ef89f719e6c6609e8c65acdc8d5c5f03d7cf5af9a87"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_heavy_autocannon_breech.json"
+hash = "856737e5c13ca44fd20562469c89ecb28f76c636be1d1418dff2459a9ef35ee5"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_heavy_autocannon_muzzle_brake.json"
+hash = "d4aec5a3d319c431e66c93f59c6a989100fc667b7571fdbc0a4ce255c0e56c1c"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_heavy_autocannon_qfbreech.json"
+hash = "ea681933eb77c764000f41cadc6243f5e4845c99efed1eab1c93b4d51d777a41"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_heavy_autocannon_recoil_spring.json"
+hash = "1287206d0c1b315a5155ec43ae370d1841a026f2a09d6f2ea0d199ad9cfb475a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_heavy_autocannon_silencer.json"
+hash = "89f8e4729a8b5de184d1ff65c5efc335c618f89ff47644a2af8429f2cfdc03e3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_muzzle_brake.json"
+hash = "dad36a811dd67fc834bcec2459e14683d4fde3daaec6895e266a450c583857bb"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_rifled_barrel.json"
+hash = "65017ee9a2c17563935231dbbc7a06cce628ee3157ac36f894356f15dc70083d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_rocket_pod_breech.json"
+hash = "f4dc101c6ddc33dfc0b7e491ccbd5e23830ef5d8a3cf173775327e052e9bbb70"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_rocket_pod_rail.json"
+hash = "244a3c90067447e0e5f7b4fa708b3c02b67728bbd52c0524fb43701ae4d3d96e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_silencer.json"
+hash = "e6e7f44455266efd1fcbe45a85f84d2eed5827cee5e9334aae80fbe8fda5df17"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_twin_autocannon_barrel.json"
+hash = "2fb55e3bf4d68d4e35d545eae38077b29979829881457f742482fcb4ed812a0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_twin_autocannon_breech.json"
+hash = "6e5773e2d610fca489329d7327c833336652b7783f1de2b54027320e8b76176b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_twin_autocannon_muzzle_brake.json"
+hash = "d91df25778cfa4b6a4317c7458d9193c1d55d72dd2b4a0e48249ac1e1637b579"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_twin_autocannon_recoil_spring.json"
+hash = "98e7fe5297e55c9e9335a226e8ebc0affc5d5ea94fd804cc3a5d35e324112366"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_twin_autocannon_silencer.json"
+hash = "4020f459e0c028f9d95b1026a65485b0d3d3ce47cfb39cf77221c33a8eac1393"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_vert_twin_autocannon_barrel.json"
+hash = "2e9acb5fb63d285016f795cedcf5344d27d1be92c04e297645a63703ba74c007"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_vert_twin_autocannon_breech.json"
+hash = "c5041332097ea03264d440f34aed051d2ea4158400683f096dbb1f1936762f13"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_vert_twin_autocannon_muzzle_brake.json"
+hash = "a82450892209ab5bbb65d11de89f9e1c8428614c149797586a2e4caf2ad91f8c"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_vert_twin_autocannon_recoil_spring.json"
+hash = "b24b6bf0c23902ec8362563a38da45f3eb3931de3421db1560048d3266ffc29f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_bronze_vert_twin_autocannon_silencer.json"
+hash = "bff0dfa87651e6a1ad2c3db80bbc3813dd56c8143efe684194818fd399876770"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_autocannon_muzzle_brake.json"
+hash = "ee5f376bf59fa24560d71188bde537f7a339a12c12c546ebade22606d854243a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_autocannon_silencer.json"
+hash = "6078b01fe69f523ca5a4ea3823ab1797c3cc9cdca531e1b53b027bb0bce3a9d8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_fume_extractor.json"
+hash = "7c38deb492a85420dadb7986731d3e3f715962bcee622852dc2702897e458586"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_heavy_autocannon_barrel.json"
+hash = "8d26dfad05ea89d105c4a9ce351b770aaa8b23b5e2847a4a103be5d8c9fdab11"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_heavy_autocannon_breech.json"
+hash = "119e459ad7071f471e5b42a3738e6d2ae9c7e0900da19f4804ac1aede4c6a461"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_heavy_autocannon_muzzle_brake.json"
+hash = "78268ae9fd43c3579ce4501340e0876fc40b07662fe6307ee9eb969e8afeb99d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_heavy_autocannon_qfbreech.json"
+hash = "12df7ff838f360e7233c3950a5e562077d529502613a3d5b07411ee1387b6fd3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_heavy_autocannon_recoil_spring.json"
+hash = "d21b5cafaba3cad9cc0b1648ce71d3f734ca712c44f225148c8daf0ab0f168f0"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_heavy_autocannon_silencer.json"
+hash = "7fc9d12f94f7396fc4119354eeed17cb74d3312cf9596cf4b8cb493ff321f37f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_muzzle_brake.json"
+hash = "8ee2659892d189254ab95701d6300db639957b073f602dca27a6dabc7f465ae5"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_rifled_barrel.json"
+hash = "22ca602f22f44e3dec51b3cd18fec383d795bf806adf7da9182412a5bb97eeca"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_rocket_pod_breech.json"
+hash = "ae664c24e56aecf7864e39fffcdfb902d0fcf5bfe8acb754d3435184b23fa204"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_rocket_pod_rail.json"
+hash = "50e03bcc9c71d25f8b8d414473290d3bcad0c8a7cd74e89ce59ebfc14f08f4ab"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_silencer.json"
+hash = "83a7e513b423d941f6af55d6d048ae3b873789e0435923f39c0caacb8623e4aa"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_twin_autocannon_barrel.json"
+hash = "2515a9d0728ece82ecad2c872f6fb9269acfc87f0a1ac0d1e8db56b10107f37b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_twin_autocannon_breech.json"
+hash = "535062d58ff12b81ba3194f105c566d85d045a6e507d4de2e9d3177195e0b59c"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_twin_autocannon_muzzle_brake.json"
+hash = "7a07a0b982c9cd566338415dfa70d61dbc8e7512bff1a9e487af24bfcd724652"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_twin_autocannon_recoil_spring.json"
+hash = "a1f2c624302d1a0d55efe72c8841f993fdc98d0708cf883715a77d5b307185a4"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_twin_autocannon_silencer.json"
+hash = "46f1939b762e7c6fde78248883d0bbdf19b995eda88d9f6aecd6133e384d2529"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_vert_twin_autocannon_barrel.json"
+hash = "d62fb56139fd48a5361aa8db8d0946cb2c6d6b3b1e8c3200bee47a25d0478f0a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_vert_twin_autocannon_breech.json"
+hash = "a1469770d668de3eb490fb082084eac74c44c4d32c991cb9dcab6f46c05f4a93"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_vert_twin_autocannon_muzzle_brake.json"
+hash = "db965988e05b21d92f8cde8d176b3ad8cf63367cd0abd94acdd12a1eacef3327"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_vert_twin_autocannon_recoil_spring.json"
+hash = "c1b3d2127bcbea99e690d1a4a106a1ea3fb04f2d174871b5780d49bfdb93bee2"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_cast_iron_vert_twin_autocannon_silencer.json"
+hash = "85f396609e6a29e1592541533b3dec1708b4af7b3b80621e85d9e065b3621b0d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_nethersteel_fume_extractor.json"
+hash = "4a7801622ceffabaae49a39a10615b1562c6680c8cc86e3b9ed3bbf6c3e02e32"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_nethersteel_muzzle_brake.json"
+hash = "4a7801622ceffabaae49a39a10615b1562c6680c8cc86e3b9ed3bbf6c3e02e32"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_nethersteel_rifled_barrel.json"
+hash = "4a7801622ceffabaae49a39a10615b1562c6680c8cc86e3b9ed3bbf6c3e02e32"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_nethersteel_silencer.json"
+hash = "4a7801622ceffabaae49a39a10615b1562c6680c8cc86e3b9ed3bbf6c3e02e32"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_autocannon_muzzle_brake.json"
+hash = "aa97c039e92ac2e676c527a88a0ee6649c321bc833b441d156a638104c75d5f7"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_autocannon_silencer.json"
+hash = "afced26853e10ec4ab2a12fce79a0c86474007d1549ae024232e41f91ace0bc4"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_fume_extractor.json"
+hash = "628b6402fbbe1ad015734d3b1d55b553c8a0e7a9d55138641ae40b7d420e1109"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_heavy_autocannon_barrel.json"
+hash = "d6c59518d50c5640dd110ae94ca284aa47c44d00206fd5a9706b488dd835f77f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_heavy_autocannon_breech.json"
+hash = "705a3a3e869a2d44330906ab97f569543d6e7e358b0addf51bd9a2df1a6849c9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_heavy_autocannon_muzzle_brake.json"
+hash = "28d3912d8a0bd7224c0e161339f306d1bf263b54bfad3978b7f3454782ba8e72"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_heavy_autocannon_qfbreech.json"
+hash = "29c9b28deb89e35c4d753494c48fa4410bdc6bccfdba83ad2752bb07fde66c53"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_heavy_autocannon_recoil_spring.json"
+hash = "a0e3546aff83baabaecfb88aacdc7a433e9314121d9af1ac60fa7ada4abf4b99"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_heavy_autocannon_silencer.json"
+hash = "58ec4b239e33a4eb2b1b25b145641b4df66ebed118d5376f098fa080e473f308"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_muzzle_brake.json"
+hash = "8097bf61c47a3bf85966f99d8069f4c457006580597385daa64220d5c959fd85"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_rifled_barrel.json"
+hash = "9638b77982ea903b5f33b208709760cdf7778c34bd65a5e8b72a6351d8614d56"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_rocket_pod_breech.json"
+hash = "9216d6cbe1fb69f7b42b695d4163b466f979438b79ecebe1fe5afe23eef8fba4"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_rocket_pod_rail.json"
+hash = "651448d44523b7be46f691da2d1befd4aa907504a14d7c834d1c92f36d327869"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_silencer.json"
+hash = "9ca6b890fb09e4d83623aca585897a8f248c408ec9a2c24138be806b9a1c4254"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_twin_autocannon_barrel.json"
+hash = "f8024b5e00eaaed6dbc291eeaa997193ec077d1df54b39194ee3c915e5546738"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_twin_autocannon_breech.json"
+hash = "c60957ecede454510542680d9b00d030b87710c660ed5478965cae04efd052af"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_twin_autocannon_muzzle_brake.json"
+hash = "66a3a6e33187adb315432cd550586bb997ce0a9a38a833ca7e6b0a1406f68438"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_twin_autocannon_recoil_spring.json"
+hash = "740a3c69dbf6bbe3314f9579f32105ab697aaa8417d6535c5084044b5c186744"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_twin_autocannon_silencer.json"
+hash = "e61129ceb61bbc13470ba8e49405a3a01484441edeba0d3662af80924de48ca9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_vert_twin_autocannon_barrel.json"
+hash = "9f45d5f50c4fc113d69259a39acd9e0bad726455308ecea28d17d494e928045b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_vert_twin_autocannon_breech.json"
+hash = "021d837f336578ed460003f3f9c47d5d7f0581648124c68767027c73aca02bad"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_vert_twin_autocannon_muzzle_brake.json"
+hash = "128c4d470b10eec897ef2e66b532e38da4a417b68cf94f175a85f5d5ed6a35f3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_vert_twin_autocannon_recoil_spring.json"
+hash = "87dfb46387d2eb99095b485bf0c28c307758d6e2d49c280ff8b6ed3dd15840c3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/unbored_steel_vert_twin_autocannon_silencer.json"
+hash = "c24cd4aefedf97937066996955a296b1821205b331d52991bb5c1803f1cbb07a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/vert_twin_autocannon_barrel_mould.json"
+hash = "c645e768f7f1f449bd3d1457642edead707de5e8bb29170cf02024d8164e490e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/vert_twin_autocannon_breech_mould.json"
+hash = "08422b996a2642a91f01146cf5f31440854f9af0c06b32ccdb3ce62a9392fff3"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/vert_twin_autocannon_muzzle_brake_mould.json"
+hash = "1c77f8d095f30bfc9a36da0f4415e0aef98c3e93b9e25394915e06829a2d9116"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/vert_twin_autocannon_recoil_spring_mould.json"
+hash = "186438b046d4e4b8f01007482e5e37897b9a3ec890fa69c0f7cd43d3731c33a2"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/vert_twin_autocannon_silencer_mould.json"
+hash = "9c02088d32a911748268285343a0eb8d195928e94e09b1f771d683c802769a75"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/wrought_iron_medium_rocket_rail.json"
+hash = "bbeb0501ca26fefe6c76a84976df0656fb6f03f1838c53627f33a4daf4caa5b2"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/blocks/wrought_iron_medium_rocket_rail_breech.json"
+hash = "1fbe60402f25ab0b4f5ba750b82009645de0e6f094c523780cf624a3aaffa30d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/autocannon/unbored_bronze_autocannon_muzzle_brake.json"
+hash = "5b5409ce8889d46a657aaddc79fe923134418bc96e57cd806b61a675fb035e2e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/autocannon/unbored_bronze_autocannon_silencer.json"
+hash = "4f23b3899f0c22da39afaf65785be57d68d3a6da7f72657423c44d162f9d156a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/autocannon/unbored_cast_iron_autocannon_muzzle_brake.json"
+hash = "3c9fd8b34142fc1c5137d7acada84cf7904d98e2e7eb844a6b3dca3d7750cd93"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/autocannon/unbored_cast_iron_autocannon_silencer.json"
+hash = "9b87799e6f255e24f01dd61eb412d958c1499ec08f2dd321f792bcce35414fd9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/autocannon/unbored_steel_autocannon_muzzle_brake.json"
+hash = "74a2a142d1c8f5a8cd599a8252e792340f31742abaa5ea7761ae2dd635d43f4b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/autocannon/unbored_steel_autocannon_silencer.json"
+hash = "32f9280d816ee36baa72e1f21db8a14c17b27e2e1dc330e6d18bd6fbbd031970"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_bronze_fume_extractor.json"
+hash = "ea57e1a8aa4bbc1f722f67daed10cf36c438ace3c262afd4542fb9324a39d310"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_bronze_muzzle_brake.json"
+hash = "df5594947a0d53f8b5dd9032885ebf831884b5c9bd1a8e050bf05a77ee95e0d9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_bronze_rifled_barrel.json"
+hash = "aca3912e34904ff7a9906f5e6b0ae099b3fbf5f8e900f4b7a6a7496b3e4ec23c"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_bronze_silencer.json"
+hash = "d5dd2a53cb72c0cd94e34fe530ddfd8616012cb156e86c14095ea8206dc40c14"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_cast_iron_fume_extractor.json"
+hash = "8a75b054dce355d380ef5c15d797c6b42c40e50f0582dacd8375fe96ea939f2d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_cast_iron_muzzle_brake.json"
+hash = "d49fbcc706d9dd25b371a59aebd65cb7346ff83b8104227a790238bf0259856d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_cast_iron_rifled_barrel.json"
+hash = "a740bb07e3a1521f84d5786d9666330cfa2bd4385c17c4c68ee94e72dc713ce4"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_cast_iron_silencer.json"
+hash = "5b5f374bb06b368e6552e0fce07bcf83b5d6aae66f2df5db775f5d3774c812a8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_nethersteel_fume_extractor.json"
+hash = "b87403d619b9fb73578bad0102eaea02901b9029b9b26275b55b01285241abcc"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_nethersteel_muzzle_brake.json"
+hash = "72de6e85112860f771e813abff9edda79576c44bc03de82d3e277104a5d0d1a8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_nethersteel_rifled_barrel.json"
+hash = "63754c1b8e9fe729514f59da000a288ce7573801637befd47cd78407d6803eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_nethersteel_silencer.json"
+hash = "15fbcf3f12a9f7ca45dc5ae9b7844000387db40ba26d4064aa57c22a44ec5d37"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_steel_fume_extractor.json"
+hash = "0df3663a53d861dccc0f6a1b99658fd4dabf007c2e19af6b81fe0f3894fcd467"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_steel_muzzle_brake.json"
+hash = "4cca67b2d22ce21d929105c1ba7576098fc9f5264a1a9079ff6a68ca95f2b672"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_steel_rifled_barrel.json"
+hash = "32001f3f75c599287799768852f6f2394f96bc812449735e17a2231891796b85"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/big_cannon/unbored_steel_silencer.json"
+hash = "871a32055064322cd2e2c9bebbff49896126ba51e1759c1555bc68ac88edbdd7"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_bronze_heavy_autocannon_barrel.json"
+hash = "864fd51973744c554943d0257a818b749802a15867b502647576adf6b8d5449f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_bronze_heavy_autocannon_breech.json"
+hash = "864fd51973744c554943d0257a818b749802a15867b502647576adf6b8d5449f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_bronze_heavy_autocannon_muzzle_brake.json"
+hash = "864fd51973744c554943d0257a818b749802a15867b502647576adf6b8d5449f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_bronze_heavy_autocannon_qfbreech.json"
+hash = "864fd51973744c554943d0257a818b749802a15867b502647576adf6b8d5449f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_bronze_heavy_autocannon_recoil_spring.json"
+hash = "864fd51973744c554943d0257a818b749802a15867b502647576adf6b8d5449f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_bronze_heavy_autocannon_silencer.json"
+hash = "864fd51973744c554943d0257a818b749802a15867b502647576adf6b8d5449f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_cast_iron_heavy_autocannon_barrel.json"
+hash = "bac702dd650a718cd3b9861fcaaf467e94eccf130fc8d1f4870df1d4f6309eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_cast_iron_heavy_autocannon_breech.json"
+hash = "bac702dd650a718cd3b9861fcaaf467e94eccf130fc8d1f4870df1d4f6309eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_cast_iron_heavy_autocannon_muzzle_brake.json"
+hash = "bac702dd650a718cd3b9861fcaaf467e94eccf130fc8d1f4870df1d4f6309eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_cast_iron_heavy_autocannon_qfbreech.json"
+hash = "bac702dd650a718cd3b9861fcaaf467e94eccf130fc8d1f4870df1d4f6309eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_cast_iron_heavy_autocannon_recoil_spring.json"
+hash = "bac702dd650a718cd3b9861fcaaf467e94eccf130fc8d1f4870df1d4f6309eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_cast_iron_heavy_autocannon_silencer.json"
+hash = "bac702dd650a718cd3b9861fcaaf467e94eccf130fc8d1f4870df1d4f6309eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_steel_heavy_autocannon_barrel.json"
+hash = "71e24dd2db9b8b7cc2f4dff0d7b1029e5038376ce4105cffe0fb95cb66caec0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_steel_heavy_autocannon_breech.json"
+hash = "71e24dd2db9b8b7cc2f4dff0d7b1029e5038376ce4105cffe0fb95cb66caec0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_steel_heavy_autocannon_muzzle_brake.json"
+hash = "71e24dd2db9b8b7cc2f4dff0d7b1029e5038376ce4105cffe0fb95cb66caec0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_steel_heavy_autocannon_qfbreech.json"
+hash = "71e24dd2db9b8b7cc2f4dff0d7b1029e5038376ce4105cffe0fb95cb66caec0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_steel_heavy_autocannon_recoil_spring.json"
+hash = "71e24dd2db9b8b7cc2f4dff0d7b1029e5038376ce4105cffe0fb95cb66caec0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/heavy_autocannon/unbored_steel_heavy_autocannon_silencer.json"
+hash = "71e24dd2db9b8b7cc2f4dff0d7b1029e5038376ce4105cffe0fb95cb66caec0e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_autocannon_muzzle_brake.json"
+hash = "5b5409ce8889d46a657aaddc79fe923134418bc96e57cd806b61a675fb035e2e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_autocannon_silencer.json"
+hash = "4f23b3899f0c22da39afaf65785be57d68d3a6da7f72657423c44d162f9d156a"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_twin_autocannon_barrel.json"
+hash = "951047f0e441fd74bf8858ea2f588865789e9da38eef43e70a7e7fd58a934dd6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_twin_autocannon_breech.json"
+hash = "69a76ef3f3b013bb81b55a0993112b120c4f41e43224f72c6766b1d489683b6e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_twin_autocannon_muzzle_brake.json"
+hash = "951047f0e441fd74bf8858ea2f588865789e9da38eef43e70a7e7fd58a934dd6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_twin_autocannon_recoil_spring.json"
+hash = "9c0e8f3cf4cb1d6134192e3a99fc50f89f8c8ec06ac4cf91f84e7a3d6b5ca0df"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_twin_autocannon_silencer.json"
+hash = "9c0e8f3cf4cb1d6134192e3a99fc50f89f8c8ec06ac4cf91f84e7a3d6b5ca0df"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_vert_twin_autocannon_barrel.json"
+hash = "951047f0e441fd74bf8858ea2f588865789e9da38eef43e70a7e7fd58a934dd6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_vert_twin_autocannon_breech.json"
+hash = "69a76ef3f3b013bb81b55a0993112b120c4f41e43224f72c6766b1d489683b6e"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_vert_twin_autocannon_muzzle_brake.json"
+hash = "951047f0e441fd74bf8858ea2f588865789e9da38eef43e70a7e7fd58a934dd6"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_vert_twin_autocannon_recoil_spring.json"
+hash = "9c0e8f3cf4cb1d6134192e3a99fc50f89f8c8ec06ac4cf91f84e7a3d6b5ca0df"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_bronze_vert_twin_autocannon_silencer.json"
+hash = "9c0e8f3cf4cb1d6134192e3a99fc50f89f8c8ec06ac4cf91f84e7a3d6b5ca0df"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_autocannon_muzzle_brake.json"
+hash = "3c9fd8b34142fc1c5137d7acada84cf7904d98e2e7eb844a6b3dca3d7750cd93"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_autocannon_silencer.json"
+hash = "9b87799e6f255e24f01dd61eb412d958c1499ec08f2dd321f792bcce35414fd9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_twin_autocannon_barrel.json"
+hash = "b5ffa21e8e5f7f7f764de0ceb8102dc03eda58469232a82cc3c1237312510509"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_twin_autocannon_breech.json"
+hash = "82d33c05af38742ffe90bb8dd31f478197b42dc596e17415cceab8ccb173f53f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_twin_autocannon_muzzle_brake.json"
+hash = "b5ffa21e8e5f7f7f764de0ceb8102dc03eda58469232a82cc3c1237312510509"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_twin_autocannon_recoil_spring.json"
+hash = "e655f35349812a715c60e6fb7bebd82cec00990c31d64acef51ebbb5297b5b52"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_twin_autocannon_silencer.json"
+hash = "e655f35349812a715c60e6fb7bebd82cec00990c31d64acef51ebbb5297b5b52"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_vert_twin_autocannon_barrel.json"
+hash = "b5ffa21e8e5f7f7f764de0ceb8102dc03eda58469232a82cc3c1237312510509"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_vert_twin_autocannon_breech.json"
+hash = "82d33c05af38742ffe90bb8dd31f478197b42dc596e17415cceab8ccb173f53f"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_vert_twin_autocannon_muzzle_brake.json"
+hash = "b5ffa21e8e5f7f7f764de0ceb8102dc03eda58469232a82cc3c1237312510509"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_vert_twin_autocannon_recoil_spring.json"
+hash = "e655f35349812a715c60e6fb7bebd82cec00990c31d64acef51ebbb5297b5b52"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_cast_iron_vert_twin_autocannon_silencer.json"
+hash = "e655f35349812a715c60e6fb7bebd82cec00990c31d64acef51ebbb5297b5b52"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_autocannon_muzzle_brake.json"
+hash = "74a2a142d1c8f5a8cd599a8252e792340f31742abaa5ea7761ae2dd635d43f4b"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_autocannon_silencer.json"
+hash = "32f9280d816ee36baa72e1f21db8a14c17b27e2e1dc330e6d18bd6fbbd031970"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_twin_autocannon_barrel.json"
+hash = "a5b76f06bdedb09bb6246e499218e6fea40c4fd5196d6085859f13f8a2b37a12"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_twin_autocannon_breech.json"
+hash = "2b21ccf75f3e358e2f23675c12de62915976afe4c5aa4b1d0a7db44c5fb8ede7"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_twin_autocannon_muzzle_brake.json"
+hash = "a5b76f06bdedb09bb6246e499218e6fea40c4fd5196d6085859f13f8a2b37a12"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_twin_autocannon_recoil_spring.json"
+hash = "3ec69e605347ae9e6a8d6c3984ee44c0f000eaca12522c6e4f0bc4ca4a50f639"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_twin_autocannon_silencer.json"
+hash = "3ec69e605347ae9e6a8d6c3984ee44c0f000eaca12522c6e4f0bc4ca4a50f639"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_vert_twin_autocannon_barrel.json"
+hash = "a5b76f06bdedb09bb6246e499218e6fea40c4fd5196d6085859f13f8a2b37a12"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_vert_twin_autocannon_breech.json"
+hash = "2b21ccf75f3e358e2f23675c12de62915976afe4c5aa4b1d0a7db44c5fb8ede7"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_vert_twin_autocannon_muzzle_brake.json"
+hash = "a5b76f06bdedb09bb6246e499218e6fea40c4fd5196d6085859f13f8a2b37a12"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_vert_twin_autocannon_recoil_spring.json"
+hash = "3ec69e605347ae9e6a8d6c3984ee44c0f000eaca12522c6e4f0bc4ca4a50f639"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/twin_autocannon/unbored_steel_vert_twin_autocannon_silencer.json"
+hash = "3ec69e605347ae9e6a8d6c3984ee44c0f000eaca12522c6e4f0bc4ca4a50f639"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_bronze_fume_extractor.json"
+hash = "ea57e1a8aa4bbc1f722f67daed10cf36c438ace3c262afd4542fb9324a39d310"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_bronze_muzzle_brake.json"
+hash = "df5594947a0d53f8b5dd9032885ebf831884b5c9bd1a8e050bf05a77ee95e0d9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_bronze_rifled_barrel.json"
+hash = "aca3912e34904ff7a9906f5e6b0ae099b3fbf5f8e900f4b7a6a7496b3e4ec23c"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_bronze_silencer.json"
+hash = "d5dd2a53cb72c0cd94e34fe530ddfd8616012cb156e86c14095ea8206dc40c14"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_cast_iron_fume_extractor.json"
+hash = "8a75b054dce355d380ef5c15d797c6b42c40e50f0582dacd8375fe96ea939f2d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_cast_iron_muzzle_brake.json"
+hash = "d49fbcc706d9dd25b371a59aebd65cb7346ff83b8104227a790238bf0259856d"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_cast_iron_rifled_barrel.json"
+hash = "a740bb07e3a1521f84d5786d9666330cfa2bd4385c17c4c68ee94e72dc713ce4"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_cast_iron_silencer.json"
+hash = "5b5f374bb06b368e6552e0fce07bcf83b5d6aae66f2df5db775f5d3774c812a8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_nethersteel_fume_extractor.json"
+hash = "b87403d619b9fb73578bad0102eaea02901b9029b9b26275b55b01285241abcc"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_nethersteel_muzzle_brake.json"
+hash = "72de6e85112860f771e813abff9edda79576c44bc03de82d3e277104a5d0d1a8"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_nethersteel_rifled_barrel.json"
+hash = "63754c1b8e9fe729514f59da000a288ce7573801637befd47cd78407d6803eb9"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_nethersteel_silencer.json"
+hash = "15fbcf3f12a9f7ca45dc5ae9b7844000387db40ba26d4064aa57c22a44ec5d37"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_steel_fume_extractor.json"
+hash = "0df3663a53d861dccc0f6a1b99658fd4dabf007c2e19af6b81fe0f3894fcd467"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_steel_muzzle_brake.json"
+hash = "4cca67b2d22ce21d929105c1ba7576098fc9f5264a1a9079ff6a68ca95f2b672"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_steel_rifled_barrel.json"
+hash = "32001f3f75c599287799768852f6f2394f96bc812449735e17a2231891796b85"
+
+[[files]]
+file = "kubejs/data/cbc_at/loot_table/boring_scrap/unbored_steel_silencer.json"
+hash = "871a32055064322cd2e2c9bebbff49896126ba51e1759c1555bc68ac88edbdd7"
 
 [[files]]
 file = "kubejs/data/minecraft/tags/painting_variant/placeable.json"
@@ -1125,6 +2333,10 @@ file = "kubejs/data/mugsmp/painting_variant/p_4x4.json"
 hash = "a8f765fbc14a6688cc914bc6056ef2722224a9025732191553c1d6c3db71cb52"
 
 [[files]]
+file = "kubejs/data/sable/tags/block/silent_assembly_removal.json"
+hash = "c625a6d92af959585a994d4d4b7b6d5f65fcc48962774a216c99dd7889786416"
+
+[[files]]
 file = "kubejs/server_scripts/mugsmp/accueil.js"
 hash = "10d389b7781e68dd623a5149a3f2ac6236930205d6e2c9a17431aecb12f5a6a8"
 
@@ -1157,6 +2369,10 @@ file = "kubejs/server_scripts/mugsmp/contrats.js"
 hash = "afd648631d4e62b61d12d794d5f56e76f4ff560cb9f256602a56b01c4a28e59d"
 
 [[files]]
+file = "kubejs/server_scripts/mugsmp/correctifs_recettes.js"
+hash = "9910333a9a9eca99846d4e44fe1ead89c4c615890decb65cf9869ab3e9d7831e"
+
+[[files]]
 file = "kubejs/server_scripts/mugsmp/creatures.js"
 hash = "40878bc8b928337f9d7fc4683605219429a8cc8100553136dbb941905544c1ea"
 
@@ -1186,7 +2402,7 @@ hash = "913ad5e8a6cd75d145bfd43f284f0a7368791ba086d13968deca6589d4caf70b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/paliers.js"
-hash = "3f2830b0c7a7663d4e3a071017236a33e73f24cf20acc860e0d483670ec385d3"
+hash = "e2ed47c36127cf1aac55e89715bbb13bd7fcdd57b5fd8b460b7515604dd0ca55"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/pistes.js"
@@ -1838,6 +3054,11 @@ hash = "91044869b5c597936f6841e23975c4a5082a6f7f7faf0d151a5b1a491d4ffc5f"
 metafile = true
 
 [[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "ae6fd52d8bdcbeca5bbe6db840f22f92c1928fe0fda22017b19612b9b00a245a"
+metafile = true
+
+[[files]]
 file = "mods/easy-npc-config-ui.pw.toml"
 hash = "8179c59863e65157aa2e58f74bbb649f6bd1d6e60fd462bfd24a61ae8cca388e"
 metafile = true
@@ -1903,8 +3124,18 @@ hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
 metafile = true
 
 [[files]]
-file = "mods/enhanced-celestials.pw.toml"
-hash = "e50f87650e3a5becf3cd1772e8053a8bc04c48859a6fa814e75e6c71eaa87e6c"
+file = "mods/enhanced-celestials-2-core.pw.toml"
+hash = "d8f6c0e0e7c3477ce3f193f7e6cf6e1512b1bb3239c119b3cc0866f18ac6a16c"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-default-lunar-events.pw.toml"
+hash = "631b478954b07af5f974eac7a56bb7fb9cea2454fda79a1d3b8cfff0f5db27cf"
+metafile = true
+
+[[files]]
+file = "mods/enhanced-celestials-2-shader-support.pw.toml"
+hash = "b1cf7e45691a1ea4f5b176949acd598e6879e2bfa51fb05eaee5fe7ea74a9c30"
 metafile = true
 
 [[files]]
@@ -2324,11 +3555,7 @@ metafile = true
 
 [[files]]
 file = "mods/luckperms.pw.toml"
-<<<<<<< HEAD
 hash = "039bf6dad6f4669b586b65a9ca91bd5626c28ca9e9e369031607d93f055c6b37"
-=======
-hash = "91e6a0e562023e927ca1c56bdfd5df673609cac23528f768a83afe3674cdd0c0"
->>>>>>> 4ae070c1168c9325c24ecc0ffadd538f7937dab6
 metafile = true
 
 [[files]]

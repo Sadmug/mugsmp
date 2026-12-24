@@ -213,9 +213,7 @@
 			tasks: [
 				{
 					id: "390590FC3E3A936E"
-					type: "advancement"
-					advancement: "irons_spellbooks:irons_spellbooks/spell_book_equip"
-					criterion: ""
+					type: "checkmark"
 				}
 			]
 			rewards: [
@@ -223,24 +221,6 @@
 					id: "14D6553AEC39B80D"
 					type: "xp"
 					xp: 20
-				}
-				{
-					id: "3893B1654AE84D78"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "2ECA873920AA37DF"
-					type: "item"
-					count: 2
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
 				}
 			]
 		}

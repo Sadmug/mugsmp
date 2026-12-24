@@ -20,7 +20,10 @@
     "betternether",
     "malum",
     "twilightforest",
-    "mobs_of_mythology"
+    "mobs_of_mythology",
+    "corn_delight",
+    "rusticdelight",
+    "culturaldelights"
   ],
   "priority_overrides": {},
   "stone_variants": [
@@ -45,7 +48,11 @@
     "c:storage_blocks/raw_{material}",
     "c:storage_blocks/{material}",
     "c:wires/{material}",
-    "c:foods/dough/wheat"
+    "c:foods/dough/wheat",
+    "c:crops/corn",
+    "c:seeds/corn",
+    "c:foods/popcorn",
+    "c:cooking_oil"
   ],
   "ignored_tags": [
     "c:rods/wooden",
@@ -56,7 +63,14 @@
     "c:ores/iron",
     "c:ores/redstone"
   ],
-  "ignored_items": [],
+  "ignored_items": [
+    "betternether:nether_ruby.*",
+    "silentgems:(nether|end)_.*_ore",
+    "deeperdarker:.*_ore",
+    "eternal_starlight:.*_saltpeter_ore",
+    "goety:magic_emerald",
+    "goety:awakened_emerald_block"
+  ],
   "ignored_recipe_types": [
     "cucumber:shaped_tag"
   ],
