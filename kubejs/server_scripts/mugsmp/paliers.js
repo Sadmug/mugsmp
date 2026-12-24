@@ -361,7 +361,7 @@ ServerEvents.tick(event => {
   // à 13000, et le jour ne se lèverait jamais.
   let heure = Number(serveur.overworld().getDayTime()) % 24000
   if (!(heure >= 12550 && heure <= 23000)) return
-  serveur.runCommandSilent('execute in minecraft:overworld run enhancedcelestials setLunarEvent enhancedcelestials:default')
+  serveur.runCommandSilent('execute in minecraft:overworld run enhancedcelestials2core setLunarEvent enhancedcelestials2core:default')
 })
 
 // Élytre : retirée du torse et rendue dans l'inventaire tant que le palier
