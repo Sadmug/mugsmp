@@ -8,7 +8,7 @@ Original configs, scripts, datapacks, and custom assets authored for this server
 
 ## Installing
 
-**Auto-updating instance (recommended).** In Prism Launcher, create a 1.21.1 NeoForge instance, put [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases) in its `.minecraft` folder, and set this pre-launch command in *Settings → Custom commands*:
+**Auto-updating instance (recommended).** Run `python tools/build_prism_instance.py` and import `dist/MugSMP-S3-Prism.zip` in Prism Launcher (*Add Instance → Import*): it is already set up. By hand: create a 1.21.1 NeoForge instance, put [`packwiz-installer-bootstrap.jar`](https://github.com/packwiz/packwiz-installer-bootstrap/releases) in its `.minecraft` folder, and set this pre-launch command in *Settings → Custom commands*:
 
 ```
 "$INST_JAVA" -jar packwiz-installer-bootstrap.jar https://raw.githubusercontent.com/Sadmug/mugsmp/main/pack.toml
@@ -41,9 +41,11 @@ Install packwiz, then from the repository root:
 ```
 packwiz modrinth add <mod-slug>   # add a mod
 packwiz remove <mod-slug>         # remove a mod
-packwiz update --all              # update everything
+packwiz update <mod-slug>         # update one mod (avoid --all: some versions are held back on purpose)
 packwiz refresh                   # after editing configs by hand
 ```
+
+To release, run `python tools/publier.py`: it runs the tests, builds the archives, warns the players, updates the server (DatHost, or exaroton with `--exaroton`), then pushes to GitHub only if the server update worked. `--verifier` stops before anything is sent. `tools/Gestion du serveur.bat` opens a window that does all this and manages the DatHost server (console, players, settings, logs, world copy).
 
 Sodium is pinned to the version that Iris requires; update the two together.
 

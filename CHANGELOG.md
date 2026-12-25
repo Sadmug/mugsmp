@@ -12,6 +12,8 @@
 - Connexion : un nouveau joueur ne reçoit que l'accueil, et le contrat tient en une ligne pour les autres.
 - La Mère du labyrinthe et Dead Beard apparaissent dix fois plus souvent : leurs quêtes ne dépendent plus d'une chance infime.
 - Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
+- Arbres de compétences (O) : mineur, bâtisseur, artisan, aventurier et mage s'affichent enfin.
+- Tome (L) : cliquer dans un autre écran après l'avoir refermé ne fait plus planter le jeu.
 - Table d'enchantement : les bibliothèques les plus fortes s'ouvrent aux paliers 2, 3 et 4.
 - Exploration : six boss se font dans l'ordre que l'on veut.
 - Carry On 2.2.8 : les créatures portées ne sont plus doublées. Les blocs des engins volants ne se portent plus.

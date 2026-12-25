@@ -55,7 +55,7 @@ def var(*operations):
 
 
 def bloc(motif, etat=None):
-    return var(("get_broken_block_state", None), ("test", {"block": motif, **({"state": etat} if etat else {})}))
+    return var(("get_broken_block_state", None), ("puffish_skills:test", {"block": motif, **({"state": etat} if etat else {})}))
 
 
 def source(genre, variables, experience, **plus):
@@ -99,11 +99,11 @@ ARBRES = {
         "titre": "Artisan", "icone": "minecraft:bread", "fond": "minecraft:textures/block/hay_block_side.png",
         "gagne": "Récolte, cuisine, mange et pêche.",
         "sources": [
-            source("break_block", {"mur7": var(("get_broken_block_state", None), ("test", {"block": "#minecraft:crops", "state": {"age": "7"}})),
+            source("break_block", {"mur7": var(("get_broken_block_state", None), ("puffish_skills:test", {"block": "#minecraft:crops", "state": {"age": "7"}})),
                                    "mur3": bloc("minecraft:beetroots", {"age": "3"})}, "mur7 + mur3"),
             source("eat_food", {"faim": var(("get_eaten_item_stack", None), ("get_item", None), ("get_nutrition", None))}, "faim"),
-            source("craft_item", {"plat": var(("get_crafted_item_stack", None), ("test", {"item": "#c:foods"}))}, "plat * 2"),
-            source("smelt_item", {"plat": var(("get_smelted_item_stack", None), ("test", {"item": "#c:foods"}))}, "plat"),
+            source("craft_item", {"plat": var(("get_crafted_item_stack", None), ("puffish_skills:test", {"item": "#c:foods"}))}, "plat * 2"),
+            source("smelt_item", {"plat": var(("get_smelted_item_stack", None), ("puffish_skills:test", {"item": "#c:foods"}))}, "plat"),
             source("fish_item", {"prise": var(("get_fished_item_stack", None), ("get_count", None))}, "prise * 8")],
         "racine": ("Tablier propre", "minecraft:wheat", [("soin", .03)]),
         "branches": [
@@ -135,7 +135,7 @@ ARBRES = {
         "titre": "Mage", "icone": "irons_spellbooks:arcane_essence", "fond": "minecraft:textures/block/amethyst_block.png",
         "gagne": "Blesse des créatures avec de la magie et réussis les succès des mods de magie.",
         "sources": [source("deal_damage", {
-            "degats": var(("get_dealt_damage", None)), "magie": var(("get_damage_source", None), ("is_magic", None))},
+            "degats": var(("get_dealt_damage", None)), "magie": var(("get_damage_source", None), ("puffish_skills:is_magic", None))},
             "min(degats, 60) * magie * 0.25", anti_farming_per_entity={"limit_per_entity": 200, "reset_after_seconds": 300})],
         "racine": ("Première étincelle", "minecraft:amethyst_shard", [("mana", 10)]),
         "branches": [

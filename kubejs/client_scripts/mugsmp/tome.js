@@ -10,9 +10,8 @@ const MUGSMP_TOME_FORMES = Java.loadClass('vazkii.akashictome.MorphingHandler')
 const MUGSMP_TOME_DONNEES = Java.loadClass('vazkii.akashictome.Registries')
 const MUGSMP_TOME_MAIN = Java.loadClass('net.minecraft.world.InteractionHand').MAIN_HAND
 
-// L'écran ouvert par la touche, et les livres qu'il montre. Un tome ouvert d'un
-// clic droit garde le fonctionnement du mod.
-let mugsmpTomeEcran = null
+// Les livres montrés par l'écran que la touche a ouvert, ou null. Un tome ouvert
+// d'un clic droit garde le fonctionnement du mod.
 let mugsmpTomeLivres = null
 
 // Le tome du joueur, ramené à sa forme fermée, ou null. Même recherche que dans
@@ -28,6 +27,8 @@ function mugsmpTomeChercher(joueur) {
 }
 
 NativeEvents.onEvent('highest', 'net.neoforged.neoforge.client.event.ScreenEvent$Opening', event => {
+  // Tout nouvel écran oublie le tome précédent, même refermé sans choisir.
+  mugsmpTomeLivres = null
   // Écran en cours : on vient du menu Échap, qui montre bien les succès.
   if (event.getCurrentScreen() || !(event.getNewScreen() instanceof MUGSMP_TOME_SUCCES)) return
   let joueur = Client.player
@@ -41,12 +42,11 @@ NativeEvents.onEvent('highest', 'net.neoforged.neoforge.client.event.ScreenEvent
     }
     let ecran = new MUGSMP_TOME_ECRAN(tome)
     let contenu = tome.get(MUGSMP_TOME_DONNEES.TOOL_CONTENT.get())
-    mugsmpTomeLivres = contenu ? contenu.getItems() : null
-    mugsmpTomeEcran = ecran
     // Annuler, et non remplacer l'écran : Better Advancements regarde l'écran
     // demandé au départ et ouvrirait quand même les succès par-dessus.
     event.setCanceled(true)
     Client.setScreen(ecran)
+    mugsmpTomeLivres = contenu ? contenu.getItems() : null
   } catch (erreur) {
     console.error('MugSMP : la touche du tome ouvre les succès. ' + erreur)
   }
@@ -66,25 +66,30 @@ function mugsmpTomeRang(largeur, hauteur, x, y, nombre) {
 }
 
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent$MouseButtonPressed$Pre', event => {
+  if (!mugsmpTomeLivres || event.getButton() !== 0) return
   let ecran = event.getScreen()
-  if (!mugsmpTomeEcran || !mugsmpTomeLivres || !ecran.equals(mugsmpTomeEcran) || event.getButton() !== 0) return
-  let rang = mugsmpTomeRang(ecran.width, ecran.height, event.getMouseX(), event.getMouseY(), mugsmpTomeLivres.size())
-  if (rang < 0) return
-  event.setCanceled(true)
-  let livre = mugsmpTomeLivres.get(rang).copy()
-  mugsmpTomeEcran = null
-  mugsmpTomeLivres = null
-  Client.setScreen(null)
-  let joueur = Client.player
-  // Certains livres s'ouvrent depuis le serveur, d'autres depuis le client.
-  joueur.sendData('mugsmp_tome', { rang: rang })
-  let sac = joueur.inventory
-  let place = joueur.selectedSlot
-  let tenu = sac.getItem(place)
-  sac.setItem(place, livre)
+  if (!(ecran instanceof MUGSMP_TOME_ECRAN)) return
+  // Une erreur dans un clic ferme le jeu : on la note au lieu de la laisser passer.
   try {
-    livre.use(joueur.level, joueur, MUGSMP_TOME_MAIN)
-  } finally {
-    sac.setItem(place, tenu)
+    let rang = mugsmpTomeRang(ecran.width, ecran.height, event.getMouseX(), event.getMouseY(), mugsmpTomeLivres.size())
+    if (rang < 0) return
+    event.setCanceled(true)
+    let livre = mugsmpTomeLivres.get(rang).copy()
+    mugsmpTomeLivres = null
+    Client.setScreen(null)
+    let joueur = Client.player
+    // Certains livres s'ouvrent depuis le serveur, d'autres depuis le client.
+    joueur.sendData('mugsmp_tome', { rang: rang })
+    let sac = joueur.inventory
+    let place = joueur.selectedSlot
+    let tenu = sac.getItem(place)
+    sac.setItem(place, livre)
+    try {
+      livre.use(joueur.level, joueur, MUGSMP_TOME_MAIN)
+    } finally {
+      sac.setItem(place, tenu)
+    }
+  } catch (erreur) {
+    console.error('MugSMP : le livre du tome ne s’est pas ouvert. ' + erreur)
   }
 })
