@@ -17,6 +17,7 @@
 - `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.7, qui remplace le 1.2.5).
 - Sophisticated Sorter : le bouton des réglages d'un inventaire ou d'un coffre ne déconnecte plus.
 - Quark : nouveaux blocs, animaux, biomes et petites améliorations. Son tri, sa table d'enchantement et son totem de mort sont coupés, nos mods s'en chargent déjà.
+- DeepNull Reforged (la suite de /dank/null) : un objet qui range des piles énormes et pose les blocs directement. Une fois plein, il détruit le surplus ramassé. Le niveau émeraude s'ouvre au palier 3, le partage à distance au palier 4.
 - Publication : l'outil vérifie qu'aucun mod n'en casse un autre avant d'envoyer la mise à jour.
 - Disques (Etched) : les liens SoundCloud marchent de nouveau, et la table de gravure accepte les liens YouTube et YouTube Music. Le son vient de SoundCloud : si le morceau n'y est pas en entier, la table le dit (MugSMP Musique 1.0.0).
 - Table d'enchantement : les bibliothèques les plus fortes s'ouvrent aux paliers 2, 3 et 4.

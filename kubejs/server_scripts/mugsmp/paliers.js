@@ -165,7 +165,9 @@ const MUGSMP_RECETTES = {
     // (le corps seulement : le gabarit sert à tous les golems et aux établis)
     { output: 'modulargolems:metal_golem_body' },
     // Charms : tous les charmes de niveau 2
-    { output: /^charms:.+_2_charm$/ }
+    { output: /^charms:.+_2_charm$/ },
+    // DeepNull émeraude : stockage presque infini. Son panneau sert à toutes ses recettes.
+    { output: 'deepnullreforged:deep_null_panel_5' }
   ],
   4: [
     // Table d'enchantement : le palier 3 s'arrête à la puissance 80
@@ -193,7 +195,9 @@ const MUGSMP_RECETTES = {
     // palier, trains et bateaux restent le moyen de voyager.
     { output: /^silentgems:(.+_)?teleporter(_anchor|_linker)?$/ },
     // Charms : la lévitation fait voler. Le charme de chute lente demande une élytre.
-    { output: 'charms:levitation_charm' }
+    { output: 'charms:levitation_charm' },
+    // DeepNull : cette amélioration partage le contenu à distance, comme le stockage sans fil d'Occultism
+    { output: 'deepnullreforged:ender_upgrade' }
   ]
 }
 

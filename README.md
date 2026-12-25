@@ -171,6 +171,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Datapatched | 2.2.2-neoforge-21.1 | MIT | [Modrinth](https://modrinth.com/mod/datapatched) / [Source](https://github.com/Apollounknowndev/datapatched) |
 | Deep Aether | 1.21.1-1.1.5.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/deep-aether) / [Source](https://github.com/RazorDevs/Deep-Aether) |
 | Deeper and Darker | 1.4.1-neoforge-1.21.1 | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/deeperdarker) / [Source](https://github.com/KyaniteMods/DeeperAndDarker) |
+| DeepNull Reforged | 4.3.0 | MIT | [Modrinth](https://modrinth.com/mod/deepnull-reforged) / [Source](https://github.com/DeepDaddyTTV/DeepNull-Reforged) |
 | Delight Lib | 26.05.18-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/delight-lib) / [Source](https://github.com/axperty/delightlib) |
 | Dimensional Doors | 6.2.2 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/dimensionaldoors) / [Source](https://github.com/DimensionalDevelopment/DimDoors) |
 | Distracting Trims | 21.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/distracting-trims) / [Source](https://github.com/Darkhax-Minecraft/Distracting-Trims) |
