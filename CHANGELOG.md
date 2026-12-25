@@ -16,6 +16,8 @@
 - Exploration : six boss se font dans l'ordre que l'on veut.
 - Carry On 2.2.8 : les créatures portées ne sont plus doublées. Les blocs des engins volants ne se portent plus.
 - Carry On : la radio s'éteint de nouveau en cliquant accroupi. Même chose pour les autres blocs et créatures qui utilisent ce geste (tonneau de vin, micro, sac à dos posé, sablier, bateau-coffre...). Les boutiques et les coffres à butin ne se portent plus.
+- Accessoires : l'écran ne se vide plus quand un sac à dos est équipé (correctif 1.2.5, qui remplace le 1.2.4).
+- Maj sur un objet n'affiche plus la liste des tags, même avec les infos avancées (F3 + H).
 - Correctif 1.2.4 : le réempaqueteur de Create ne crée plus d'objets quand il manque des ingrédients. Remplace la version 1.2.2, n'en garder qu'une.
 - Charms : des charmes à porter comme accessoires (vitesse, saut, vision de nuit...). La base se trouve dans les coffres de mineshaft, de donjon et de manoir. Force et résistance au palier 2, charmes de niveau 2 au palier 3, lévitation au palier 4. Le bouclier d'absorption revient une fois par minute. Le charme du vent ne se fabrique pas : il ne marche pas sur un serveur.
 - JEED : chaque effet de potion est expliqué dans JEI, avec les objets qui le donnent.
