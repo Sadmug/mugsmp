@@ -217,6 +217,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | FTB Ranks | 2101.1.5 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | FTB Teams | 2101.1.12 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | FTB Ultimine | 2101.1.16 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
+| FTB XMod Compat | 21.1.15 | All Rights Reserved | [FTB](https://www.feed-the-beast.com/mods) |
 | Fusion (Connected Textures) | 1.3.18-neoforge-mc1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fusion-connected-textures) / [Source](https://github.com/SuperMartijn642/Fusion) |
 | Fzzy Config | 0.7.7+fix1+1.21+neoforge | LicenseRef-TDL-M | [Modrinth](https://modrinth.com/mod/fzzy-config) / [Source](https://github.com/fzzyhmstrs/fconfig) |
 | Gazebos (RPG Series) | 2.2.0+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/gazebos) / [Source](https://github.com/ZsoltMolnarrr/Gazebo) |
