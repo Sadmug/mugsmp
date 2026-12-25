@@ -163,7 +163,9 @@ ServerEvents.tick(event => {
   mugsmpVentesJour = jour
 })
 
-PlayerEvents.loggedIn(event => event.player.tell(mugsmpVentesAnnonce()))
+PlayerEvents.loggedIn(event => {
+  if (!mugsmpComNouveau(event.player)) event.player.tell(mugsmpVentesAnnonce())
+})
 
 // /vendre : la liste des prix. /vendre main : vend la pile tenue.
 ServerEvents.commandRegistry(event => {

@@ -20,7 +20,17 @@ The pack then updates itself on every launch.
 
 ## Memory
 
-Allocate **8 GB** to the game if the PC has 16 GB or more. On an 8 GB PC, allocate **5 GB** (`-Xmx5G`), close the browser, and keep render distance at 8 or below; more than 5 GB leaves too little for Windows and makes things worse.
+The pack is made for PCs with **16 GB** or more. In Prism: *Settings → Java* of the instance.
+
+| PC memory | Maximum | Minimum | Java arguments |
+| --- | --- | --- | --- |
+| 32 GB | 8192 MB | 2048 MB | none |
+| 16 GB | 7168 MB | 2048 MB | `-XX:-G1UseAdaptiveIHOP -XX:InitiatingHeapOccupancyPercent=75` |
+| 8 GB | 5120 MB | 512 MB | none (playable but choppy) |
+
+More does not help: it only takes memory away from Windows. On 16 GB or less, close the browser, and restart the game after two or three reconnections, since each one keeps some memory.
+
+**Weak PC?** In the video settings: render distance 6, entity distance 75 %, clouds off, fast graphics, minimal particles, menu blur 0, 60 FPS limit, and full screen in 1280 x 720.
 
 The pack ships ModernFix with on-demand model loading enabled (`config/modernfix-mixins.properties`) to cut memory use.
 
@@ -91,11 +101,12 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Bundle API | 1.1.0-neoforge | MIT | [Modrinth](https://modrinth.com/mod/bundle-api) / [Source](https://github.com/TheRedBrain/bundle-api) |
 | Bygone Nether | 1.4.0 | MIT | [Modrinth](https://modrinth.com/mod/bygone-nether) / [Source](https://github.com/izofar/bygone-nether) |
 | Caelus API | 7.0.1+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/caelus) / [Source](https://github.com/TheIllusiveC4/Caelus) |
-| Carry On | 2.2.6 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/carry-on) / [Source](https://github.com/Tschipp/CarryOn) |
+| Carry On | 2.2.8 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/carry-on) / [Source](https://github.com/Tschipp/CarryOn) |
 | Cataclysm: Spellbooks | 1.1.11-1.21 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/cataclysm-spellbooks) / [Source](https://github.com/AceTheEldritchKing/Cataclysm_Spellbooks) |
 | CC: Tweaked | 1.122.0 | LicenseRef-CCPL | [Modrinth](https://modrinth.com/mod/cc-tweaked) / [Source](https://github.com/cc-tweaked/CC-Tweaked/) |
 | CERBON's API | 1.3.0 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cerbons-api) / [Source](https://github.com/CERBON-MODS/CERBONs-API) |
 | Chalk | 2.0.6 | MIT | [Modrinth](https://modrinth.com/mod/chalk-mod) / [Source](https://github.com/mortuusars/Chalk) |
+| Charms | 1.1 | MIT (code), All Rights Reserved (assets) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/charms) / [Source](https://github.com/YaBoiChips/NewCharms) |
 | Chipped | 4.0.2 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/chipped) / [Source](https://github.com/terrarium-earth/Chipped) |
 | Chunky | 1.4.23 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/chunky) / [Source](https://github.com/pop4959/Chunky) |
 | Cloth Config API | 15.0.166+neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) / [Source](https://github.com/shedaniel/ClothConfig/) |
@@ -176,7 +187,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | End's Delight | 2.6.1+neoforge.1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/ends-delight) / [Source](https://github.com/FoggyHillside/End-s-Delight) |
 | Ender Dragon Fight Remastered | 5.0.2+mod | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/edf-remastered) / [Source](https://github.com/MrGenie151/Ender-Dragon-Fight-Remastered) |
 | Enderman Overhaul | 2.0.3 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enderman-overhaul) / [Source](https://github.com/bonsaistudi0s/Enderman-Overhaul) |
-| Enhanced Celestials | 6.0.2.6-neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/enhanced-celestials) / [Source](https://github.com/CorgiTaco/Enhanced-Celestials) |
+| Enhanced Celestials 2: Core | 2.0.3.4 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enhanced-celestials-2-core) / [Source](https://github.com/CorgiTaco-MC/Enhanced-Celestials-2) |
+| Enhanced Celestials 2: Default Lunar Events | 2.0.1.4 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enhanced-celestials-2-default-lunar-events) / [Source](https://github.com/CorgiTaco-MC/Enhanced-Celestials-2) |
 | Etched | 5.1.0 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/etched) / [Source](https://github.com/jacksonhardaway/etched) |
 | Eternal Starlight | 0.9.2-hotfix+1.21.1-neoforge | MIT | [Modrinth](https://modrinth.com/mod/eternal-starlight) / [Source](https://github.com/LeoMinecraftModding/eternal-starlight/) |
 | Explore Ruins: The Aether - Dungeons & Structures | 1.0.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/explore-ruins-aether) |
@@ -189,6 +201,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Farming for Blockheads | 21.1.14+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/farming-for-blockheads) / [Source](https://github.com/TwelveIterations/FarmingForBlockheads) |
 | FastSuite | 1.21.1-6.0.7 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fastsuite) / [Source](https://github.com/Shadows-of-Fire/FastSuite) |
 | FastWorkbench | 1.21.1-9.1.3 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fastworkbench) / [Source](https://github.com/Shadows-of-Fire/FastWorkbench) |
+| Female Gender Mod | 3.2.2 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/female-gender) / [Source](https://github.com/WildfireRomeo/WildfireFemaleGenderMod) |
 | FerriteCore | 7.0.3-neoforge | MIT | [Modrinth](https://modrinth.com/mod/ferrite-core) / [Source](https://github.com/malte0811/FerriteCore) |
 | Fish of Thieves | 21.1.3.2-neoforge | MIT | [Modrinth](https://modrinth.com/mod/fish-of-thieves) / [Source](https://github.com/SteveKunG/FishOfThieves) |
 | Fragmentum | 5.6.0 | LicenseRef-Obscuria-Ecosystem | [Modrinth](https://modrinth.com/mod/fragmentum) / [Source](https://github.com/ObscuriaLithium/Fragmentum) |
@@ -229,6 +242,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | JamLib | 1.3.6+1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/jamlib) / [Source](https://github.com/JamCoreModding/jam-lib) |
 | Jewelry (RPG Series) | 2.5.1+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/jewelry) / [Source](https://github.com/ZsoltMolnarrr/Jewelry) |
 | Joy of Painting | 1.21.1-3.0.0 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/joy-of-painting) / [Source](https://github.com/ercanserteli/xercamods) |
+| Just Enough Effect Descriptions (JEED) | 1.21-2.3.6 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/just-enough-effect-descriptions-jeed) / [Source](https://github.com/MehVahdJukaar/JustEnoughEffectDescriptions) |
 | Just Enough Items (JEI) | 19.76.1.484 | MIT | [Modrinth](https://modrinth.com/mod/jei) / [Source](https://github.com/mezz/JustEnoughItems) |
 | Knot | 9.2.0 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/knot) / [Source](https://github.com/DAQEM/Knot) |
 | Kotlin for Forge | 5.13.0 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/kotlin-for-forge) / [Source](https://github.com/thedarkcolour/KotlinForForge) |
@@ -269,14 +283,14 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Mobs of Mythology | 3.1.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/mobs-of-mythology) / [Source](https://github.com/thrasosc/mobs-of-mythology-mod) |
 | ModernFix | 5.28.0+mc1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/modernfix) / [Source](https://github.com/embeddedt/ModernFix) |
 | Modonomicon | 1.21.1-1.123.4 | MIT AND CC-BY-4.0 | [Modrinth](https://modrinth.com/mod/modonomicon) / [Source](https://github.com/klikli-dev/modonomicon) |
-| Modular Golems | 3.2.2 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/modular-golems) / [Source](https://github.com/Minecraft-LightLand/ModularGolems) |
+| Modular Golems | 3.2.4 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/modular-golems) / [Source](https://github.com/Minecraft-LightLand/ModularGolems) |
 | Moog's Structure Lib (moogs_structures) | 4.1.1-neoforge-1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/moogs-structure-lib) / [Source](https://github.com/FinnSetchell/MoogsStructureLib/) |
 | Moonlight Lib | 1.21.1-3.9.6 | LicenseRef-LGPL-with-additional-dependency-clause | [Modrinth](https://modrinth.com/mod/moonlight) / [Source](https://github.com/MehVahdJukaar/Moonlight/tree/multi-loader) |
 | More Armor Trims | 1.5.4.1-1.21.1 | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/more-armor-trims) / [Source](https://github.com/masik16u/More-Armor-Trims-Fabric) |
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.1.0 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.0.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.4 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.4.jar`, source in `tools/correctif-equipes/`) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
 | My Nether's Delight | 1.10.4.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/my-nethers-delight) / [Source](https://github.com/SoyTutta/MyNethersDelight) |
@@ -346,7 +360,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Sophisticated Core | 1.21.1-1.5.52.2544 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-core) / [Source](https://github.com/P3pp3rF1y/SophisticatedCore) |
 | Sophisticated Inventory Interactions | 1.21.1-0.1.17.241 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-inventory-interactions) / [Source](https://github.com/P3pp3rF1y/SophisticatedInventoryInteractions) |
 | Sophisticated Item Actions | 1.21.1-0.5.20.451 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-item-actions) / [Source](https://github.com/P3pp3rF1y/SophisticatedItemActions/) |
-| Sophisticated JEI Index | 1.2.4 | MIT | [Modrinth](https://modrinth.com/mod/sophisticated-jei-index) / [Source](https://github.com/AmicBeam/Sophisticated-JEI-Index) |
+| Sophisticated JEI Index | 1.2.5 | MIT | [Modrinth](https://modrinth.com/mod/sophisticated-jei-index) / [Source](https://github.com/AmicBeam/Sophisticated-JEI-Index) |
 | Sophisticated Sorter | 1.1.1 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/sophisticated-sorter) / [Source](https://github.com/Tower-of-Sighs/SophisticatedSorter) |
 | Sophisticated Storage | 1.21.1-1.6.31.2284 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-storage) / [Source](https://github.com/P3pp3rF1y/SophisticatedStorage) |
 | Sophisticated Storage Create Integration | 1.21.1-0.1.25.260 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/sophisticated-storage-create-integration) / [Source](https://github.com/P3pp3rF1y/SophisticatedStorageCreateIntegration) |
@@ -425,15 +439,22 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | [ETF] Entity Texture Features | 7.2.11-neoforge-1.21 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/entitytexturefeatures) / [Source](https://github.com/Traben-0/Entity_Texture_Features) |
 | Accessible Step | v2.4.0+1.21.1-neoforge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/accessible-step) / [Source](https://github.com/SecretOnline/accessible-step) |
 | Arid's Dimensional Resprites | 1.0 | All Rights Reserved | [Modrinth](https://modrinth.com/resourcepack/arids-dimensional-resprites) |
+| Silent Updated | 1.0 | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/resourcepack/silent-updated) |
 | BadOptimizations | 3.0.1 | ISC | [Modrinth](https://modrinth.com/mod/badoptimizations) / [Source](https://github.com/imthosea/BadOptimizations/) |
 | Better Advancements | 0.4.3.21 | LicenseRef-Dont-Be-a-Jerk | [Modrinth](https://modrinth.com/mod/better-advancements) / [Source](https://github.com/way2muchnoise/BetterAdvancements) |
+| Better Ping Display | 1.1 | MIT | [Modrinth](https://modrinth.com/mod/better-ping-display) / [Source](https://github.com/Quintinity/better-ping-display) |
+| Colorful Hearts | 10.5.9 | MIT | [Modrinth](https://modrinth.com/mod/colorful-hearts) / [Source](https://github.com/Terrails/colorful-hearts) |
 | Chat Heads | 0.15.7 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/chat-heads) / [Source](https://github.com/dzwdz/chat_heads) |
 | Controlling | 19.0.7 | MIT | [Modrinth](https://modrinth.com/mod/controlling) / [Source](https://github.com/jaredlll08/Controlling) |
 | Crash Assistant | 1.11.12 | LicenseRef-LicenseRef-KostromDan-MML-1.1.3 | [Modrinth](https://modrinth.com/mod/crash-assistant) / [Source](https://github.com/KostromDan/Crash-Assistant) |
 | CreateBetterFps | 1.1.6 | MIT | [Modrinth](https://modrinth.com/mod/createbetterfps) / [Source](https://github.com/MoePus/CreateBetterFPS) |
 | Default Options | 21.1.8+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/default-options) / [Source](https://github.com/TwelveIterations/DefaultOptions) |
 | Durability Tooltip | 1.2.0-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/durability-tooltip) / [Source](https://github.com/SuperMartijn642/DurabilityTooltip) |
+| Dynamic FPS | 3.11.4 | MIT | [Modrinth](https://modrinth.com/mod/dynamic-fps) / [Source](https://github.com/juliand665/Dynamic-FPS) |
+| Enhanced Celestials 2: Shader Support | 2.0.0.4 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enhanced-celestials-2-shader-support) / [Source](https://github.com/CorgiTaco-MC/Enhanced-Celestials-2) |
 | Entity Culling | 1.12.3 | LicenseRef-tr7zw-Protective-License | [Modrinth](https://modrinth.com/mod/entityculling) / [Source](https://github.com/tr7zw/EntityCulling) |
+| Equipment Compare | 1.3.13 | CC-BY-NC-ND-4.0 | [Modrinth](https://modrinth.com/mod/equipment-compare) / [Source](https://github.com/AHilyard/EquipmentCompare/) |
+| Iceberg | 1.3.3 | CC-BY-NC-ND-4.0 | [Modrinth](https://modrinth.com/mod/iceberg) / [Source](https://github.com/AHilyard/Iceberg/) |
 | ImmediatelyFast | 1.6.15+1.21.1-neoforge | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/immediatelyfast) / [Source](https://github.com/RaphiMC/ImmediatelyFast) |
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/iris) / [Source](https://github.com/IrisShaders/Iris) |
 | Just Enough Breeding (JEBr) | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/justenoughbreeding) / [Source](https://github.com/Christofmeg/JustEnoughBreeding) |
@@ -443,6 +464,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Sodium | mc1.21.1-0.8.15-neoforge | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [Source](https://github.com/CaffeineMC/sodium) |
 | Sodium Extra | mc1.21.1-0.9.7+neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/sodium-extra) / [Source](https://github.com/FlashyReese/sodium-extra-fabric) |
 | Spyglass Improvements | 1.5.7+mc1.21+neoforge | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/spyglass-improvements) / [Source](https://github.com/juancarloscp52/spyglass-improvements) |
+| Stylish Effects | v21.1.3-1.21.1-NeoForge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/stylish-effects) / [Source](https://github.com/Fuzss/stylisheffects) |
 
 ### Server-only
 

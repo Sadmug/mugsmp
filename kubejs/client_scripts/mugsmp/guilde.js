@@ -1,0 +1,12 @@
+// MugSMP - l'écran de la guilde (fr.mugsmp.correctif.client.EcranGuilde).
+//
+// Le serveur envoie les affiches, l'écran renvoie le boss cliqué. Les règles
+// sont toutes dans server_scripts/mugsmp/guilde.js.
+
+NetworkEvents.dataReceived('mugsmp_guilde', event => {
+  Java.loadClass('fr.mugsmp.correctif.client.EcranGuilde').recevoir(
+    event.data.getString('json'),
+    event.data.getBoolean('ouvrir'),
+    id => Client.player.sendData('mugsmp_guilde', { id: String(id) })
+  )
+})

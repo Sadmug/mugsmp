@@ -1,5 +1,52 @@
 # MugSMP Saison 3
 
+## 25 décembre 2026 — Duels et fluidité
+
+- Guilde au spawn : un mur d'affiches et une réceptionniste ouvrent un écran avec les boss en 3D (lieu, conseil, prime). On prend la mission, on bat le boss, on revient valider. `/guilde` rappelle la mission en cours.
+- Boss moins longs seul ou à deux : 35 % de vie en moins seul, environ 20 % à deux, presque rien à dix.
+- Après un boss : durée du combat, nombre de joueurs et plus gros frappeur dans le chat. Un conseil s'affiche au premier coup.
+- `/duel pseudo montant` : le gagnant prend les deux mises et personne ne perd ses affaires.
+- Serveur : les états sont gardés en mémoire au lieu d'être relus sur le disque plusieurs fois par seconde, et les vérifications des joueurs sont étalées.
+- Jeu : la roulade ne calcule plus rien quand personne ne roule, les barres de vie sont suivies à 32 blocs, et Dynamic FPS ralentit moins le jeu en arrière-plan.
+- La zone de boss révélée par un contrat est cherchée au démarrage : plus de risque de gel en pleine partie.
+- Connexion : un nouveau joueur ne reçoit que l'accueil, et le contrat tient en une ligne pour les autres.
+- La Mère du labyrinthe et Dead Beard apparaissent dix fois plus souvent : leurs quêtes ne dépendent plus d'une chance infime.
+- Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
+- Table d'enchantement : les bibliothèques les plus fortes s'ouvrent aux paliers 2, 3 et 4.
+- Exploration : six boss se font dans l'ordre que l'on veut.
+- Carry On 2.2.8 : les créatures portées ne sont plus doublées. Les blocs des engins volants ne se portent plus.
+- Carry On : la radio s'éteint de nouveau en cliquant accroupi. Même chose pour les autres blocs et créatures qui utilisent ce geste (tonneau de vin, micro, sac à dos posé, sablier, bateau-coffre...). Les boutiques et les coffres à butin ne se portent plus.
+- Correctif 1.2.4 : le réempaqueteur de Create ne crée plus d'objets quand il manque des ingrédients. Remplace la version 1.2.2, n'en garder qu'une.
+- Charms : des charmes à porter comme accessoires (vitesse, saut, vision de nuit...). La base se trouve dans les coffres de mineshaft, de donjon et de manoir. Force et résistance au palier 2, charmes de niveau 2 au palier 3, lévitation au palier 4. Le bouclier d'absorption revient une fois par minute. Le charme du vent ne se fabrique pas : il ne marche pas sur un serveur.
+- JEED : chaque effet de potion est expliqué dans JEI, avec les objets qui le donnent.
+- Equipment Compare : maintiens Maj sur un objet pour le comparer à celui que tu portes.
+- Stylish Effects : les effets de potion sont plus compacts et visibles dans tous les menus.
+- Plantages évités : les canons ajoutés à Create Big Cannons (tir, impact et obus explosifs), l'Infuser de Create: Enchantment Industry, sa démonstration de recyclage, et le sort des vents du désert.
+- Sophisticated JEI Index 1.2.5 : ne plante plus avec la version actuelle des sacs à dos.
+- Modular Golems 3.2.4 : les golems améliorés avec Cataclysm ralentissent moins le serveur.
+- Colorful Hearts : au-delà de dix cœurs, une seule rangée qui change de couleur au lieu de plusieurs rangées.
+- Pack de textures Silent Updated, activé par défaut : outils, lingots et gemmes de Silent Gear et de Silent's Gems redessinés.
+- Maïs : un seul épi, une seule graine et un seul pop-corn pour Corn Delight et Cultural Delights.
+- README : mémoire à donner au jeu selon le PC, et réglages pour les PC faibles.
+- À valider en jeu.
+
+## 25 décembre 2026 — Vie du serveur
+
+- `/ouverture` : 45 minutes de jour pour la première soirée.
+- Boss du samedi : six géants à tour de rôle, avec un pouvoir chacun, annoncés dès le vendredi.
+- Contrats : 14 de plus (cuisine, pêche, construction). Un contrat rempli révèle la zone d'un boss.
+- Premières du serveur : 15 de plus pour les cuisiniers, les pêcheurs et les bâtisseurs.
+- `/geants` : sept boss à battre ensemble après le dragon.
+- À valider en jeu.
+
+## 25 décembre 2026 — Boss et paliers
+
+- La victoire sur un boss fait avancer la quête de tous les joueurs à moins de 100 blocs (45 boss). Les six Knight Phantoms de Twilight Forest se comptent toujours un par un, pour l'équipe qui les tue.
+- La quête du Gatekeeper se valide par le succès du mod, donné à la fin du duel.
+- `/palier` dit où chercher chaque boss manquant, et `/palier yeux` fait de même pour les boss à œil accessibles.
+- README, REGLES et AJOUTS décrivent les mods ajoutés le 24 décembre.
+- À valider en jeu.
+
 ## 24 décembre 2026 — Phase 1, correctif 1.2.2
 
 Minecraft 1.21.1 · NeoForge 21.1.268 · pack 2.0.0

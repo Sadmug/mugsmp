@@ -9,7 +9,7 @@ const MUGSMP_ACCUEIL = [
   'Commandes utiles : §e/palier§r, §e/sethome§r, §e/home§r, §e/tpa§r, §e/spawn§r, §e/rtp§r.',
   'Pour échanger avec un joueur : §e/trade pseudo§r. §e/contrat§r montre l’objectif de la semaine, §e/exploits§r les premières du serveur.',
   'Besoin d’argent ? Les quêtes en donnent, et au spawn §e/vendre§r rachète tes ressources et tes plats.',
-  'La vie du serveur : §e/travaux§r, §e/prime§r, §e/riches§r, §e/samedi§r et §e/journal§r.',
+  'La vie du serveur : §e/guilde§r, §e/travaux§r, §e/prime§r, §e/duel§r, §e/riches§r, §e/samedi§r et §e/journal§r.',
   'Si tu meurs, une tombe garde tes affaires. Pas de stress.'
 ]
 

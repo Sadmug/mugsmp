@@ -8,18 +8,20 @@ for (const name of fs.readdirSync(root, {recursive: true}).filter(s => s.endsWit
 }
 
 let recipes
+let bloques = null
 const noop = () => {}
 const hooks = new Proxy({}, {get: () => noop})
 const files = new Map()
 const scope = vm.createContext({
   console, PlayerEvents: hooks, EntityEvents: hooks, LootJS: hooks,
-  ServerEvents: {recipes: f => { recipes = f }, commandRegistry: noop, tick: noop, tags: noop},
+  ServerEvents: {recipes: f => { recipes = f }, commandRegistry: noop, tick: noop, tags: noop, loaded: noop},
+  Java: {loadClass: () => ({bloquer: liste => { bloques = liste.split(' ').filter(Boolean) }})},
   JsonIO: {
     read: k => structuredClone(files.get(k)),
     write: (k, v) => files.set(k, structuredClone(v))
   }
 })
-for (const name of ['commun', 'ventes', 'paliers']) {
+for (const name of ['commun', 'ventes', 'paliers', 'pistes']) {
   vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + name + '.js', 'utf8'), scope)
 }
 const rules = vm.runInContext('MUGSMP_RECETTES', scope)
@@ -34,7 +36,12 @@ for (let tier = 1; tier <= 4; tier++) {
     console.log('Palier', tier, filters.length, 'filtres en une passe')
   }})
   assert.equal(calls, 1)
+  // Apparitions : seuls les monstres des paliers encore fermés sont bloqués.
+  const monstres = vm.runInContext('MUGSMP_APPARITIONS', scope)
+  assert.deepEqual(bloques, Object.keys(monstres).filter(k => Number(k) > tier).flatMap(k => [...monstres[k]]))
+  assert(!bloques.some(m => m.startsWith('minecraft:')), 'le jeu de base reste libre')
 }
+assert.deepEqual(bloques, [], 'tout apparaît au palier 4')
 files.delete('kubejs/config/mugsmp-etat.json')
 assert.equal(scope.mugsmpEtat().palier, 4)
 
@@ -74,3 +81,158 @@ let sold = 13
 for (let i = 0; i < 1000; i++) sold += sell(13 + i % 52)
 assert.equal(paid, Math.round(sold * 0.04))
 console.log('Ventes au plancher :', sold, 'objets,', paid, 'dinars. Tests OK.')
+
+// /palier : chaque boss suivi a une piste, et les lignes s'affichent.
+const pistes = vm.runInContext('Object.keys(MUGSMP_SUIVIS).map(id => [MUGSMP_SUIVIS[id].nom, mugsmpPisteTexte(MUGSMP_SUIVIS[id].nom)])', scope)
+for (const [nom, texte] of pistes) assert(texte, 'pas de piste pour ' + nom)
+const resume = (palier, boss) => [...scope.mugsmpResume({palier, boss})].join('\n')
+assert.match(resume(1, {}), /Ferrous Wroughtnaut§r : .*\n.*Frostmaw§r : /)
+assert.doesNotMatch(resume(1, {'mowziesmobs:frostmaw': true}), /Frostmaw§r/)
+assert.match(resume(3, {}), /Ender Dragon§r : /)
+assert.doesNotMatch(resume(4, {}), /§r : /)
+assert.doesNotMatch([...scope.mugsmpPistesYeux({palier: 1, boss: {}})].join(), /Hydra|Wither/)
+assert.match([...scope.mugsmpPistesYeux({palier: 2, boss: {}})].join(), /Hydra.*Wither/)
+
+// Quêtes de boss : numéros à jour, et seuls les joueurs proches comptent.
+let mort
+const groupe = vm.createContext({EntityEvents: {death: f => { mort = f }}})
+vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/quetes_boss.js', 'utf8'), groupe)
+const table = vm.runInContext('MUGSMP_QUETES_BOSS', groupe)
+const livre = {}
+const chapitres = root + '/../config/ftbquests/quests/chapters/'
+for (const nom of fs.readdirSync(chapitres)) {
+  for (const [, tache] of fs.readFileSync(chapitres + nom, 'utf8').matchAll(/\{([^{}]*type: "kill"[^{}]*)\}/g)) {
+    const entite = tache.match(/entity: "([^"]+)"/)[1]
+    ;(livre[entite] ||= []).push(tache.match(/id: "(\w+)"/)[1])
+    if (table[entite]) assert.match(tache, /value: 1L/)
+  }
+}
+for (const boss of Object.keys(table)) assert.deepEqual([...table[boss]].sort(), (livre[boss] || []).sort(), boss)
+const commandes = []
+const joueur = (username, x, dimension = 'nether', mode = '') => ({
+  username, x, y: 0, z: 0, level: {dimension}, isCreative: () => mode === 'creatif', isSpectator: () => mode === 'spectateur'
+})
+const tuer = type => mort({
+  entity: {type, x: 0, y: 0, z: 0, level: {dimension: 'nether'}},
+  server: {
+    players: [joueur('a', 5), joueur('b', 99), joueur('loin', 101), joueur('ailleurs', 5, 'end'), joueur('admin', 5, 'nether', 'creatif'), joueur('mort', 5, 'nether', 'spectateur')],
+    runCommandSilent: c => commandes.push(c)
+  }
+})
+tuer('minecraft:zombie')
+assert.equal(commandes.length, 0)
+tuer('irons_spellbooks:dead_king')
+assert.deepEqual(commandes.map(c => c.split(' ')[2]), ['a', 'a', 'b', 'b'])
+console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.length, 'pistes. Tests OK.')
+
+// Vie du serveur : géants, repaires, boss du samedi, contrats et ouverture.
+{
+  const heures = {t: Date.UTC(2026, 11, 25, 12)}
+  const fichiers = {}
+  const suivi = {EntityEvents: [], ServerEvents: [], PlayerEvents: [], BlockEvents: []}
+  let fichier = ''
+  const capteur = nom => new Proxy({}, {get: (_, k) => f => suivi[nom].push([k, f, fichier])})
+  const dits = []
+  const lances = []
+  const monde = vm.createContext({
+    console, Date: class extends Date { static now() { return heures.t } },
+    JsonIO: {read: p => fichiers[p] ? JSON.parse(fichiers[p]) : null, write: (p, o) => { fichiers[p] = JSON.stringify(o) }},
+    LootJS: {modifiers: () => {}}, Item: {of: x => x}, Text: {of: x => x}, Java: {loadClass: () => { throw Error('pas de jeu ici') }},
+    EntityEvents: capteur('EntityEvents'), ServerEvents: capteur('ServerEvents'), PlayerEvents: capteur('PlayerEvents'), BlockEvents: capteur('BlockEvents')
+  })
+  for (const nom of ['commun', 'ventes', 'paliers', 'pistes', 'journal', 'quetes_boss', 'geants', 'repaires', 'contrats', 'samedi', 'ouverture', 'exploits']) {
+    fichier = nom
+    vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + nom + '.js', 'utf8'), monde, {filename: nom})
+  }
+  const lire = code => vm.runInContext(code, monde)
+  monde.MUGSMP_COMBAT_TEST = fs.readFileSync(root + '/server_scripts/mugsmp/combat.js', 'utf8')
+  // Chaque repaire a son étiquette, un nom et un lieu.
+  for (const [id, fiche] of Object.entries(lire('MUGSMP_REPAIRES'))) {
+    assert(JSON.parse(fs.readFileSync(root + '/data/mugsmp/tags/worldgen/structure/repaire/' + fiche.repaire + '.json')).values.length, id)
+    assert(monde.mugsmpRepaireNom(id) && lire('MUGSMP_REPAIRES_LIEUX')[fiche.dimension], id)
+  }
+  for (const id of Object.keys(lire('MUGSMP_GEANTS'))) assert(lire('MUGSMP_COMBAT_TEST').includes("'" + id + "'"), 'vie de groupe ' + id)
+  for (const contrat of lire('MUGSMP_CONTRATS')) assert(contrat.prix || lire('MUGSMP_VENTES')[contrat.objet], 'prix ' + contrat.objet)
+  // Les boss du prochain palier sont révélés d'abord ; sans carte, on donne la piste.
+  const serveur = {tickCount: 0, players: [], tell: x => dits.push(x), runCommandSilent: x => lances.push(x), getPlayerCount: () => 1, getAllLevels: () => { throw Error('pas de carte') }}
+  const erreurs = console.error
+  console.error = () => {}
+  assert.match(monde.mugsmpRepaireReveler(serveur, []).texte, /Ferrous Wroughtnaut§r : /)
+  assert.equal(monde.mugsmpRepaireReveler(serveur, ['mowziesmobs:ferrous_wroughtnaut']).id, 'mowziesmobs:frostmaw')
+  console.error = erreurs
+  // Ouverture : le jour se débloque après 45 minutes, une seule fois.
+  const battre = () => { serveur.tickCount += 200; for (const [k, f, d] of suivi.ServerEvents) if (k === 'tick' && (d === 'ouverture' || d === 'samedi')) f({server: serveur}) }
+  monde.mugsmpOuvertureLancer(serveur)
+  heures.t += 44 * 60000; battre()
+  assert(!lances.includes('gamerule doDaylightCycle true'))
+  heures.t += 2 * 60000; battre(); battre()
+  assert.equal(lances.filter(x => x === 'gamerule doDaylightCycle true').length, 1)
+  // Samedi : annoncé une fois le vendredi, pouvoir valable pour chaque boss.
+  monde.mugsmpComEcrire(lire('MUGSMP_SAMEDI_ETAT'), {arene: {x: 0, y: 64, z: 0}, semaine: 0, annonce: 0, actif: false, fin: 0, tour: 0})
+  battre(); battre()
+  assert.equal(dits.filter(x => /Demain à 21 h : §cLe Taureau/.test(x)).length, 1)
+  for (const boss of lire('MUGSMP_SAMEDI_BOSS')) assert.match(boss.effet, /^(boss|joueurs) minecraft:\w+ \d+ \d$/)
+  console.log('Vie du serveur : tests OK.')
+}
+
+// Guilde : chaque affiche a un nom, un lieu, un conseil et une place.
+{
+  const capteur = new Proxy({}, {get: () => noop})
+  const monde = vm.createContext({console, JsonIO: {read: () => null, write: noop}, LootJS: {modifiers: noop}, Item: {of: x => x}, Text: {of: x => x}, ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, BlockEvents: capteur, NetworkEvents: capteur, NativeEvents: {onEvent: noop}, Java: {loadClass: () => { throw Error('pas de jeu ici') }}})
+  for (const nom of ['commun', 'paliers', 'pistes', 'quetes_boss', 'geants', 'guilde']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + nom + '.js', 'utf8'), monde, {filename: nom})
+  const lire = code => vm.runInContext(code, monde)
+  const ids = Object.keys(lire('MUGSMP_GUILDE_BOSS'))
+  assert.deepEqual([...ids].sort(), [...Object.keys(lire('MUGSMP_SUIVIS')), ...Object.keys(lire('MUGSMP_GEANTS'))].sort())
+  assert.equal(monde.mugsmpGuildeDonnees('ana').affiches.length, ids.length)
+  for (const id of ids) {
+    const fiche = monde.mugsmpGuildeFiche(id)
+    assert(fiche.nom && fiche.conseil && fiche.icone && fiche.lignes.length && fiche.prime > 0, id)
+    // Une affiche scellée ne dit pas quel boss elle cache.
+    const vue = monde.mugsmpGuildeAffiche({joueurs: {}}, 'ana', id, 1)
+    assert.deepEqual(Object.keys(vue).includes('nom'), fiche.palier <= 1, id)
+  }
+  console.log('Guilde :', ids.length, 'affiches,', ids.reduce((s, id) => s + monde.mugsmpGuildePrime(monde.mugsmpGuildeFiche(id), true), 0), 'dinars au plus par joueur. Tests OK.')
+}
+
+// Duels : le coup fatal est arrêté, le gagnant prend tout, une panne rend les mises.
+{
+  const fichiers = {'kubejs/config/mugsmp-duels.json': JSON.stringify({donnees: JSON.stringify([{a: 'ana', b: 'bob', mise: 40}])})}
+  const suivi = {}
+  const capteur = new Proxy({}, {get: (_, k) => f => (suivi[k] = suivi[k] || []).push(f)})
+  let degats = null
+  const monde = vm.createContext({
+    console, JsonIO: {read: p => fichiers[p] ? JSON.parse(fichiers[p]) : null, write: (p, o) => { fichiers[p] = JSON.stringify(o) }},
+    ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, NativeEvents: {onEvent: (rang, nom, f) => { degats = f }}, mugsmpJournalNoter: noop
+  })
+  for (const nom of ['commun', 'duels']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + nom + '.js', 'utf8'), monde, {filename: nom})
+  const bourse = {ana: 100, bob: 100}
+  monde.mugsmpComPayer = (j, n) => bourse[j.username] >= n && ((bourse[j.username] -= n), true)
+  monde.mugsmpComVerserNom = (_, nom, n) => { bourse[nom] += n }
+  suivi.loaded.forEach(f => f({}))
+  assert.deepEqual(JSON.parse(JSON.parse(fichiers['kubejs/config/mugsmp-dus.json']).donnees), {ana: 40, bob: 40})
+  const serveur = {tickCount: 0, players: [], tell: noop, runCommandSilent: noop}
+  const creer = nom => ({
+    username: nom, x: 0, y: 0, z: 0, vie: 6, level: {dimension: 'sol'}, server: serveur, tell: noop, isPlayer: () => true, isCreative: () => false, isSpectator: () => false,
+    isAlive: () => true, getHealth() { return this.vie }, setHealth(v) { this.vie = v }, getMaxHealth: () => 20, getAbsorptionAmount: () => 0, clearFire: noop, getKillCredit: () => null
+  })
+  const [ana, bob] = [creer('ana'), creer('bob')]
+  serveur.players = [ana, bob]
+  const frapper = n => { const coup = {n, getEntity: () => bob, getSource: () => ({getType: () => 'player', getActual: () => ana}), getNewDamage: () => coup.n, setNewDamage: v => { coup.n = v }}; degats(coup); return coup.n }
+  assert.equal(monde.mugsmpDuelsProposer(ana, bob, 60), 1)
+  assert.equal(monde.mugsmpDuelsRepondre(bob, true), 1)
+  assert.equal(frapper(3), 0)
+  serveur.tickCount = 200
+  assert.equal(frapper(3), 3)
+  assert.equal(frapper(9), 0)
+  assert.equal(bob.vie, 20)
+  assert.deepEqual(bourse, {ana: 160, bob: 40})
+  assert.equal(frapper(9), 9)
+  // Douze joueurs : jamais deux vérifications au même instant, une par joueur toutes les cinq secondes.
+  const instants = []
+  for (let j = 0; j < 12; j++) for (let t = 1; t <= 100; t++) if (monde.mugsmpComMoment({tickCount: t}, {username: 'j' + j}, 100)) instants.push(t)
+  assert.equal(instants.length, 12)
+  assert.equal(new Set(instants).size, 12)
+  // Dans le moteur de KubeJS, charCodeAt ne rend pas un nombre.
+  for (const nom of fs.readdirSync(root + '/server_scripts/mugsmp')) assert(!fs.readFileSync(root + '/server_scripts/mugsmp/' + nom, 'utf8').includes('charCodeAt'), nom)
+  console.log('Duels et étalement : tests OK.')
+}

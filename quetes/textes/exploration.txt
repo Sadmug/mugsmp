@@ -205,7 +205,7 @@ ambiance nocturne au cimetière, laisse pas les tombes ouvertes derrière toi
 
 [ex_goule]
 # tâche : vaincre graveyard:ghoul x5
-# après : ex_cimetiere
+# après : ex_cimetiere, p_palier2
 # note : les créatures de The Graveyard lâchent graveyard:corruption
 titre: Les goules
 sous-titre:
@@ -233,7 +233,7 @@ le colosse de mousse en jungle, un peu dur mais son cristal vaut le coup
 
 [ex_lm_givre]
 # tâche : vaincre legendary_monsters:frostbitten_golem x1
-# après : ex_lm_mousse
+# après : ex_boussole
 # note : structure frostbitten_temple (plaines enneigées, taïga enneigée, pics de glace) ; lâche legendary_monsters:frozen_rune
 titre: Le Frostbitten Golem
 sous-titre:
@@ -242,7 +242,7 @@ golem de givre dans son temple enneigé, mets un pull avant d'y aller
 
 [ex_lm_pyramide]
 # tâche : vaincre legendary_monsters:dune_sentinel x1
-# après : ex_lm_givre
+# après : ex_boussole
 # note : structure ruined_pyramid (désert), gardée par des bombers ; lâche legendary_monsters:crystal_of_sandstorm
 titre: La Dune Sentinel
 sous-titre:
@@ -251,7 +251,7 @@ sentinelle des dunes cachée en pyramide, fais gaffe aux bombers à l'entrée
 
 [ex_lm_nuage]
 # tâche : vaincre legendary_monsters:cloud_golem x1
-# après : ex_lm_pyramide
+# après : ex_boussole
 # note : structure cloudy_temple (bosquets, prairies d'altitude, pics) ; lâche air_rune et atmospheric_boots
 titre: Le Cloud Golem
 sous-titre:
@@ -260,7 +260,7 @@ monte tout en haut des pics pour défier le golem des nuages
 
 [ex_lm_royaume]
 # tâche : vaincre legendary_monsters:posessed_paladin x1
-# après : ex_lm_nuage
+# après : ex_boussole
 # note : structure collapsed_kingdom (forêt, forêt de bouleaux, plaines), peuplée de haunted_knight, haunted_guard, fractured ; lâche soul_great_sword et corrupted_soul
 titre: Le Posessed Paladin
 sous-titre:
@@ -269,7 +269,7 @@ le paladin possédé garde son royaume en ruines, ramène du soin
 
 [ex_lm_bastion]
 # tâche : vaincre legendary_monsters:ancient_guardian x1
-# après : ex_lm_royaume
+# après : ex_boussole
 # note : structure ancient_stronghold (forêt sombre, taïga), avec ambushers et spiky_bugs ; lâche legendary_monsters:anchor_handle
 titre: L'Ancient Guardian
 sous-titre:
@@ -323,7 +323,7 @@ nuit bleue qui te file de la chance, profites-en pour ouvrir tes coffres
 
 [ex_foliaath]
 # tâche : vaincre mowziesmobs:foliaath x3
-# après : ex_debut
+# après : ex_debut, p_palier2
 # note : lâche mowziesmobs:foliaath_seed
 titre: Les Foliaaths
 sous-titre:
@@ -350,7 +350,7 @@ le crabe en diamant des grottes, utilise fortune ou silk touch si t'es malin
 
 [ex_naga]
 # tâche : vaincre mowziesmobs:naga x1
-# après : ex_grottol
+# après : ex_grottol, p_palier3
 # note : lâche mowziesmobs:naga_fang
 titre: Un Naga
 sous-titre:
@@ -414,7 +414,7 @@ chaque biome a son enderman spécial, attention aux yeux dans la grotte
 
 [ex_mutant_zombie]
 # tâche : vaincre mutantmonsters:mutant_zombie x1
-# après : ex_debut
+# après : ex_debut, p_palier3
 # note : table de butin : mutantmonsters:hulk_hammer
 titre: Le Mutant Zombie
 sous-titre:
@@ -453,7 +453,7 @@ explose deux fois pire qu'un normal, prie pour pas être à côté
 
 [ex_mutant_enderman]
 # tâche : vaincre mutantmonsters:mutant_enderman x1
-# après : ex_mutant_creeper
+# après : ex_mutant_creeper, p_palier4
 # note : objet lié : mutantmonsters:endersoul_hand
 titre: Le Mutant Enderman
 sous-titre:
@@ -507,7 +507,7 @@ avec l'essence de l'invoker, cette table booste tes enchantements au-delà des l
 
 [ex_momie]
 # tâche : vaincre rottencreatures:mummy x3
-# après : ex_debut
+# après : ex_debut, p_palier2
 # note : Rotten Creatures : mummy, frostbitten, burned, swampy, undead_miner, glacial_hunter, zap, immortal
 titre: Les morts des biomes
 sous-titre:
@@ -525,7 +525,7 @@ des mineurs morts-vivants qui gardent du fer, de l'or ou du diamant
 
 [ex_dead_beard]
 # tâche : vaincre rottencreatures:dead_beard x1
-# après : ex_mineur
+# après : ex_mineur, p_palier3
 # note : table treasure_chest : diamants, émeraudes, lingots d'or et de fer, totem d'immortalité
 titre: Dead Beard
 sous-titre:

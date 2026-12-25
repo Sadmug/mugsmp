@@ -18,10 +18,15 @@ const MUGSMP_SAMEDI_PAYE = 1000
 // Part des dégâts à faire pour être payé.
 const MUGSMP_SAMEDI_PART = 0.02
 
+// Un boss par semaine, dans l'ordre. "pouvoir" s'affiche toutes les vingt secondes et
+// "effet" s'applique au boss ou aux joueurs de l'arène : cible, effet, secondes, force.
 const MUGSMP_SAMEDI_BOSS = [
-  { nom: 'Le Taureau du samedi', type: 'minecraft:ravager', taille: 1.8, plus: '' },
-  { nom: 'Le Grand Squelette', type: 'minecraft:wither_skeleton', taille: 2.5, plus: ',HandItems:[{id:"minecraft:netherite_axe",count:1},{}],HandDropChances:[0f,0f]' },
-  { nom: 'Le Videur du bastion', type: 'minecraft:piglin_brute', taille: 2.5, plus: ',IsImmuneToZombification:1b,HandItems:[{id:"minecraft:golden_axe",count:1},{}],HandDropChances:[0f,0f]' }
+  { nom: 'Le Taureau du samedi', type: 'minecraft:ravager', taille: 1.8, plus: '', pouvoir: 'il charge', effet: 'boss minecraft:speed 5 2' },
+  { nom: 'Le Grand Squelette', type: 'minecraft:wither_skeleton', taille: 2.5, plus: ',HandItems:[{id:"minecraft:netherite_axe",count:1},{}],HandDropChances:[0f,0f]', pouvoir: 'il éteint la lumière', effet: 'joueurs minecraft:darkness 5 0' },
+  { nom: 'Le Videur du bastion', type: 'minecraft:piglin_brute', taille: 2.5, plus: ',IsImmuneToZombification:1b,HandItems:[{id:"minecraft:golden_axe",count:1},{}],HandDropChances:[0f,0f]', pouvoir: 'il s\'énerve', effet: 'boss minecraft:strength 5 0' },
+  { nom: 'Le Vieux Pharaon', type: 'minecraft:husk', taille: 3, plus: '', pouvoir: 'ses jambes de plomb', effet: 'joueurs minecraft:slowness 5 1' },
+  { nom: 'Le Bûcheron fou', type: 'minecraft:vindicator', taille: 2.2, plus: ',HandItems:[{id:"minecraft:iron_axe",count:1},{}],HandDropChances:[0f,0f]', pouvoir: 'il accélère', effet: 'boss minecraft:speed 5 1' },
+  { nom: 'Le Sanglier maudit', type: 'minecraft:zoglin', taille: 2, plus: '', pouvoir: 'il fait voler tout le monde', effet: 'joueurs minecraft:levitation 1 2' }
 ]
 
 // Dégâts par joueur pendant le combat en cours.
@@ -31,12 +36,28 @@ function mugsmpSamediLire() {
   return mugsmpComLire(MUGSMP_SAMEDI_ETAT, { arene: null, semaine: 0, annonce: 0, actif: false, fin: 0, tour: 0 })
 }
 
+function mugsmpSamediProchain(etat) {
+  return MUGSMP_SAMEDI_BOSS[Math.floor(etat.tour) % MUGSMP_SAMEDI_BOSS.length]
+}
+
+// Le pouvoir du boss en cours. Le tour a déjà avancé d'un quand il est apparu.
+function mugsmpSamediPouvoir(serveur, etat) {
+  let boss = MUGSMP_SAMEDI_BOSS[(Math.floor(etat.tour) - 1) % MUGSMP_SAMEDI_BOSS.length]
+  let a = etat.arene
+  let parts = boss.effet.split(' ')
+  let ici = 'execute in minecraft:overworld positioned ' + a.x + ' ' + a.y + ' ' + a.z + ' if entity @e[tag=mugsmp_samedi,distance=..24] run '
+  let joueurs = '@a[distance=..24,gamemode=!creative,gamemode=!spectator]'
+  let cible = parts[0] === 'boss' ? '@e[tag=mugsmp_samedi,distance=..24]' : joueurs
+  serveur.runCommandSilent(ici + 'effect give ' + cible + ' ' + parts.slice(1).join(' '))
+  serveur.runCommandSilent(ici + 'title ' + joueurs + ' actionbar ' + JSON.stringify({ text: boss.nom + ' : ' + boss.pouvoir + ' !', color: 'red' }))
+}
+
 function mugsmpSamediEst(entite) {
   return entite.getTags().contains('mugsmp_samedi')
 }
 
 function mugsmpSamediLancer(serveur, etat) {
-  let boss = MUGSMP_SAMEDI_BOSS[etat.tour % MUGSMP_SAMEDI_BOSS.length]
+  let boss = mugsmpSamediProchain(etat)
   let palier = mugsmpComPalier()
   // Vie pour un joueur seul. combat.js ajoute la vie de groupe (+100 % par joueur present).
   let vie = 600
@@ -55,6 +76,18 @@ function mugsmpSamediLancer(serveur, etat) {
   serveur.tell('§4[Boss du samedi]§r ' + boss.nom + ' est dans l\'arène ! ' + mugsmpSamediOu(etat))
   serveur.runCommandSilent('execute as @a at @s run playsound minecraft:event.raid.horn master @s ~ ~ ~ 60 1')
 }
+
+function mugsmpSamediAnnonce(etat, temps) {
+  return '§4[Boss du samedi]§r ' + (temps.jourSemaine === 5 ? 'Demain' : 'Ce soir') + ' à ' + MUGSMP_SAMEDI_HEURE + ' h : §c' + mugsmpSamediProchain(etat).nom + '§r. ' + mugsmpSamediOu(etat)
+}
+
+// Du vendredi au samedi soir, chaque joueur qui se connecte est prévenu.
+PlayerEvents.loggedIn(event => {
+  let etat = mugsmpSamediLire()
+  let temps = mugsmpComTemps()
+  if (mugsmpComNouveau(event.player) || !etat.arene || etat.actif || etat.semaine === temps.semaine) return
+  if (temps.jourSemaine === 5 || (temps.jourSemaine === 6 && temps.minute < MUGSMP_SAMEDI_HEURE * 60)) event.player.tell(mugsmpSamediAnnonce(etat, temps))
+})
 
 function mugsmpSamediOu(etat) {
   return etat.arene ? 'Arène : ' + etat.arene.x + ' ' + etat.arene.y + ' ' + etat.arene.z + '.' : 'L\'arène n\'est pas encore placée.'
@@ -80,6 +113,7 @@ ServerEvents.tick(event => {
         etat.coups = mugsmpSamediCoups
         mugsmpComEcrire(MUGSMP_SAMEDI_ETAT, etat)
       }
+      if (serveur.tickCount % 400 === 0) mugsmpSamediPouvoir(serveur, etat)
       return
     }
     mugsmpSamediFinir(serveur, etat)
@@ -89,6 +123,13 @@ ServerEvents.tick(event => {
     return
   }
   let temps = mugsmpComTemps()
+  // La veille, une annonce générale. Ceux qui arrivent plus tard la voient en entrant.
+  if (temps.jourSemaine === 5 && etat.annonce < temps.semaine * 10 && serveur.getPlayerCount() > 0) {
+    etat.annonce = temps.semaine * 10
+    mugsmpComEcrire(MUGSMP_SAMEDI_ETAT, etat)
+    serveur.tell(mugsmpSamediAnnonce(etat, temps))
+    return
+  }
   if (temps.jourSemaine !== 6 || etat.semaine === temps.semaine) return
   let avant = MUGSMP_SAMEDI_HEURE * 60 - temps.minute
   if (avant > 60 || avant <= -MUGSMP_SAMEDI_RETARD) return
@@ -128,7 +169,7 @@ EntityEvents.beforeHurt(event => {
   if (genre === 'genericKill' || genre === 'outOfWorld') return
   let auteur = event.source.getActual()
   if (!auteur || !auteur.isPlayer() || auteur.isCreative()) return
-  // Les trois géants frappent de près et pas plus haut que leur tête : un joueur
+  // Les géants frappent de près et pas plus haut que leur tête : un joueur
   // perché au-dessus ne risque rien, ses coups ne comptent pas.
   if (auteur.y - event.entity.y > event.entity.getBbHeight()) {
     event.setDamage(0)
@@ -165,7 +206,7 @@ ServerEvents.commandRegistry(event => {
   event.register(
     Commands.literal('samedi')
       .executes(contexte => {
-        contexte.source.sendSystemMessage(Text.of('§4[Boss du samedi]§r Tous les samedis à ' + MUGSMP_SAMEDI_HEURE + ' h, heure d\'Alger. ' + mugsmpSamediOu(mugsmpSamediLire())))
+        contexte.source.sendSystemMessage(Text.of('§4[Boss du samedi]§r Tous les samedis à ' + MUGSMP_SAMEDI_HEURE + ' h, heure d\'Alger. Prochain : §c' + mugsmpSamediProchain(mugsmpSamediLire()).nom + '§r. ' + mugsmpSamediOu(mugsmpSamediLire())))
         return 1
       })
       .then(

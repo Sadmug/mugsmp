@@ -13,6 +13,10 @@ ServerEvents.recipes(event => {
   // Faille or infini via dalles Garnished au tailleur de pierre
   event.remove({ id: 'garnished:crushing/zultanite/gold_from_zultanite' })
   event.remove({ id: 'garnished:crushing/materials_from_unstable_stone' })
+
+  // Charme du vent : il lit le clavier du joueur, ce qu'un serveur ne peut pas faire.
+  // Notre correctif l'empêche de planter le serveur, mais il ne sert à rien.
+  event.remove({ output: 'charms:wind_charm' })
 })
 
 ServerEvents.tags('item', event => {

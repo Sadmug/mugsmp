@@ -9,7 +9,15 @@
 		"DistributeurSansArgentMixin",
 		"BanqueSacPleinMixin",
 		"PrixPositifMixin",
-		"InfusionsMixin"
+		"InfusionsMixin",
+		"ReempaqueteurMixin",
+		"CharmesMixin",
+		"CharmeVentMixin",
+		"TempetesSableMixin",
+		"CanonsReculMixin",
+		"CanonsBlocsMixin",
+		"CanonsExplosionMixin",
+		"InfuseurMixin"
 	],
 	"client": [
 		"GeckoLectureMixin",
@@ -22,7 +30,9 @@
 		"JeiTeinturesMixin",
 		"JeiEnclumeMixin",
 		"CouteauFermierMixin",
-		"JeiInfobullesMixin"
+		"JeiInfobullesMixin",
+		"SecretsEffetsMixin",
+		"PonderRecyclageMixin"
 	],
 	"injectors": {
 		"defaultRequire": 1

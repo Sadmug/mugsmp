@@ -28,7 +28,16 @@ function mugsmpComCopie(chemin) {
   return chemin.replace('.json', '-copie.json')
 }
 
+// Le disque n'est lu qu'une fois par fichier : ensuite, tout vient de la mémoire.
+// Modifier un de ces fichiers à la main demande donc que le serveur soit arrêté.
+let mugsmpComMemoire = {}
+
 function mugsmpComOuvrir(chemin) {
+  if (mugsmpComMemoire[chemin] === undefined) mugsmpComMemoire[chemin] = mugsmpComDisque(chemin) || null
+  return mugsmpComMemoire[chemin]
+}
+
+function mugsmpComDisque(chemin) {
   let lu = null
   try {
     lu = JsonIO.read(chemin)
@@ -46,6 +55,7 @@ function mugsmpComOuvrir(chemin) {
 }
 
 function mugsmpComGarder(chemin, objet) {
+  mugsmpComMemoire[chemin] = JSON.parse(JSON.stringify(objet))
   JsonIO.write(mugsmpComCopie(chemin), objet)
   JsonIO.write(chemin, objet)
 }
@@ -64,6 +74,24 @@ function mugsmpComLire(chemin, defaut) {
 
 function mugsmpComEcrire(chemin, etat) {
   mugsmpComGarder(chemin, { donnees: JSON.stringify(etat) })
+}
+
+// Vrai pour un joueur qui n'a pas encore lu l'accueil : on lui épargne le reste.
+function mugsmpComNouveau(joueur) {
+  return !joueur.persistentData.getBoolean('mugsmpAccueil')
+}
+
+// Travail régulier par joueur, étalé pour que douze joueurs ne tombent pas tous
+// sur le même instant. Vrai une fois toutes les "periode" (multiple de 5) ticks.
+let mugsmpComDecalages = {}
+
+function mugsmpComMoment(serveur, joueur, periode) {
+  let tick = serveur.tickCount
+  if (tick % 5 !== 0) return false
+  let nom = String(joueur.username)
+  // 35 : les vingt premiers joueurs tombent tous sur un instant différent.
+  if (mugsmpComDecalages[nom] === undefined) mugsmpComDecalages[nom] = Object.keys(mugsmpComDecalages).length * 35
+  return (tick + mugsmpComDecalages[nom]) % periode === 0
 }
 
 // Un mort perdrait l'argent avec son inventaire : il le touche en réapparaissant.

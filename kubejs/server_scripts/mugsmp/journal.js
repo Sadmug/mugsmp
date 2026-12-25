@@ -7,7 +7,7 @@
 const MUGSMP_JOURNAL_ETAT = 'kubejs/config/mugsmp-journal.json'
 
 function mugsmpJournalVide() {
-  return { premieres: [], contrats: [], primes: [], travaux: [], samedi: [], betises: [], ventes: {}, morts: {} }
+  return { premieres: [], contrats: [], primes: [], travaux: [], samedi: [], geants: [], duels: [], betises: [], ventes: {}, morts: {} }
 }
 
 function mugsmpJournalLire() {
@@ -39,9 +39,11 @@ function mugsmpJournalRediger(numero, courant) {
   let premier = total => Object.keys(total).sort((a, b) => total[b] - total[a])[0]
   if (courant.premieres.length) lignes.push('§dPremières§r : ' + courant.premieres.slice(0, 6).join(', ') + (courant.premieres.length > 6 ? ' et ' + (courant.premieres.length - 6) + ' autres' : ''))
   if (courant.samedi.length) lignes.push('§4Samedi§r : ' + courant.samedi[courant.samedi.length - 1])
+  if (courant.geants.length) lignes.push('§5Géants§r : ' + courant.geants.join(', '))
   lignes.push('§6Contrat§r : ' + (courant.contrats.length ? courant.contrats.join(', ') : 'pas rempli, on dort ou quoi'))
   if (courant.travaux.length) lignes.push('§bTravaux§r : ' + courant.travaux.join(', '))
   if (courant.primes.length) lignes.push('§cPrimes§r : ' + courant.primes.slice(-3).join(', '))
+  if (courant.duels.length) lignes.push('§cDuels§r : ' + courant.duels.slice(-3).join(', '))
   let vendeur = premier(courant.ventes)
   if (vendeur) lignes.push('§eCommerçant de la semaine§r : ' + vendeur + ', ' + courant.ventes[vendeur] + ' dinars de ventes')
   let mort = premier(courant.morts)
@@ -73,7 +75,7 @@ ServerEvents.tick(event => {
 
 PlayerEvents.loggedIn(event => {
   let etat = mugsmpJournalLire()
-  if (etat.numero === 0 || etat.lus[String(event.player.username)] === etat.numero) return
+  if (mugsmpComNouveau(event.player) || etat.numero === 0 || etat.lus[String(event.player.username)] === etat.numero) return
   mugsmpJournalMontrer(event.player, etat)
   mugsmpComEcrire(MUGSMP_JOURNAL_ETAT, etat)
 })

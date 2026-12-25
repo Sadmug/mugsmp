@@ -10,6 +10,9 @@
 const MUGSMP_COMBAT_RAYON = 64
 // Vie ajoutée par joueur au-delà du premier (0.5 = +50 % de la vie de base).
 const MUGSMP_COMBAT_VIE_PAR_JOUEUR = 0.5
+// Part de la vie gardée pour le premier joueur : un boss affronté seul ou à deux
+// durait trop longtemps (essai de décembre 2026). Presque sans effet à dix.
+const MUGSMP_COMBAT_VIE_SEUL = 0.65
 // Nombre de joueurs au-delà duquel la vie ne grandit plus.
 const MUGSMP_COMBAT_JOUEURS_MAX = 12
 // Dégâts des armes des joueurs hors PvP (1.25 = +25 %).
@@ -48,7 +51,8 @@ const MUGSMP_COMBAT_GROUPE_AUSSI = [
   'mowziesmobs:umvuthi', 'eternal_starlight:lunar_monstrosity', 'eternal_starlight:permafrost',
   'legendary_monsters:cloud_golem', 'legendary_monsters:overgrown_colossus', 'legendary_monsters:ancient_guardian',
   'legendary_monsters:posessed_paladin', 'legendary_monsters:annihilation_pursuer',
-  'eternal_starlight:the_gatekeeper', 'eternal_starlight:starlight_golem', 'eternal_starlight:solar_creeper'
+  'eternal_starlight:the_gatekeeper', 'eternal_starlight:starlight_golem', 'eternal_starlight:solar_creeper',
+  'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian', 'bosses_of_mass_destruction:obsidilith'
 ]
 // Vie ajoutee par joueur quand 0.5 ne convient pas. Le Wroughtnaut n'encaisse qu'un
 // coup ou deux par ouverture ; les autres ont si peu de vie qu'un groupe les tue
@@ -112,7 +116,8 @@ function mugsmpCombatGroupe(boss) {
   let retenu = boss.getHealth() >= avant * 0.99 ? 0 : donnees.getInt('mugsmpJoueurs')
   let groupe = Math.max(retenu, mugsmpCombatJoueurs(boss), 1)
   let part = mugsmpCombatEstSamedi(boss) ? 1 : MUGSMP_COMBAT_VIE_PAR_JOUEUR_BOSS[String(boss.type)] || MUGSMP_COMBAT_VIE_PAR_JOUEUR
-  let voulu = base * (1 + part * (groupe - 1))
+  let seul = mugsmpCombatEstSamedi(boss) ? 1 : MUGSMP_COMBAT_VIE_SEUL
+  let voulu = base * (seul + part * (groupe - 1))
   donnees.putInt('mugsmpJoueurs', groupe)
   if (boss.getAttributeBaseValue(MUGSMP_COMBAT_VIE) === voulu) return voulu
   let proportion = boss.getHealth() / avant
@@ -125,7 +130,8 @@ function mugsmpCombatGroupe(boss) {
 // Better Combat leve ce delai pour les armes de melee, mais ni pour les fleches
 // et les sorts d'Iron's Spells, ni pour les tetes du dragon et de l'hydre.
 const MUGSMP_COMBAT_PARTIES = ['minecraft:ender_dragon', 'twilightforest:hydra']
-const mugsmpCombatDerniers = {}
+let mugsmpCombatDerniers = {}
+let mugsmpCombatMenage = 0
 let mugsmpCombatArret = false
 NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingDamageEvent', event => {
   if (mugsmpCombatArret) return
@@ -142,6 +148,11 @@ NativeEvents.onEvent('net.neoforged.neoforge.event.entity.living.LivingIncomingD
     if (!tir && !partie) return
     let cle = cible.getStringUuid() + ' ' + auteur.username + ' ' + genre
     let tick = cible.server.tickCount
+    // Les vieux combats sont oubliés chaque minute, sinon la liste grossit sans fin.
+    if (tick < mugsmpCombatMenage || tick - mugsmpCombatMenage > 1200) {
+      mugsmpCombatDerniers = {}
+      mugsmpCombatMenage = tick
+    }
     let dernier = mugsmpCombatDerniers[cle]
     if (dernier !== undefined && tick >= dernier && tick - dernier < (partie ? 1 : 10)) return
     mugsmpCombatDerniers[cle] = tick
@@ -168,7 +179,10 @@ EntityEvents.beforeHurt(event => {
     if (auteur && auteur.isPlayer() && MUGSMP_COMBAT_GENRES.indexOf(genre) >= 0) {
       facteur *= MUGSMP_COMBAT_ARMES
     }
-    if (facteur !== 1) event.setDamage(event.damage * facteur)
+    let degats = event.damage * facteur
+    if (facteur !== 1) event.setDamage(degats)
+    // En dernier : un souci dans le bilan ne doit pas toucher au combat.
+    if (auteur && auteur.isPlayer() && mugsmpCombatEstBoss(cible, id)) mugsmpGuildeCoup(cible, auteur, degats)
     return
   }
 

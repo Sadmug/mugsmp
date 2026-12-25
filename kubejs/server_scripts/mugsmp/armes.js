@@ -89,7 +89,7 @@ function mugsmpArmesRegler(joueur, rang, palier) {
 
 // Toutes les cinq secondes : barre, sac et seconde main.
 PlayerEvents.tick(event => {
-  if (mugsmpArmesPanne || event.server.tickCount % 100 !== 0) return
+  if (mugsmpArmesPanne || !mugsmpComMoment(event.server, event.player, 100)) return
   let palier = Math.max(1, Math.min(4, mugsmpComPalier()))
   try {
     for (let rang = 0; rang < 36; rang++) mugsmpArmesRegler(event.player, rang, palier)

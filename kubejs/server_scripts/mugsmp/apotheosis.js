@@ -37,7 +37,7 @@ function mugsmpApothRang(joueur) {
 
 PlayerEvents.tick(event => {
   let joueur = event.player
-  if (event.server.tickCount % 100 !== 0) return
+  if (!mugsmpComMoment(event.server, joueur, 100)) return
   let palier = mugsmpComPalier()
   let permis = MUGSMP_APOTH_NIVEAUX.indexOf(MUGSMP_APOTH_MAX[Math.min(palier, 4)])
   let rang = mugsmpApothRang(joueur)

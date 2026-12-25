@@ -12,6 +12,8 @@ const MUGSMP_ROULADE_VIRAGE = 15
 
 let mugsmpRouladeSouris = null
 let mugsmpRouladePanne = false
+// Vrai pendant une roulade, vu à chaque tick : le reste du temps, rien n'est calculé par image.
+let mugsmpRouladeTourne = false
 
 function mugsmpRouladeEnCours() {
   let joueur = Client.player
@@ -21,6 +23,7 @@ function mugsmpRouladeEnCours() {
 // Une seule erreur dans le journal, puis la roulade redevient celle du mod.
 function mugsmpRouladeErreur(erreur) {
   mugsmpRouladePanne = true
+  mugsmpRouladeTourne = false
   console.error('MugSMP : la roulade garde le comportement du mod. ' + erreur)
 }
 
@@ -42,7 +45,8 @@ function mugsmpRouladeTourner(x, z, gauche, avant, regard) {
 ClientEvents.tick(() => {
   try {
     let joueur = mugsmpRouladeEnCours()
-    if (!joueur) return
+    mugsmpRouladeTourne = joueur !== null
+    if (!mugsmpRouladeTourne) return
     let elan = joueur.getDeltaMovement()
     let suite = mugsmpRouladeTourner(elan.x(), elan.z(), joueur.input.leftImpulse, joueur.input.forwardImpulse, joueur.getYaw())
     if (suite) joueur.setMotion(suite[0], elan.y(), suite[1])
@@ -53,6 +57,10 @@ ClientEvents.tick(() => {
 
 // À chaque image, pour que la caméra reste fluide.
 NativeEvents.onEvent('net.neoforged.neoforge.client.event.RenderFrameEvent$Pre', () => {
+  if (!mugsmpRouladeTourne) {
+    mugsmpRouladeSouris = null
+    return
+  }
   try {
     let joueur = mugsmpRouladeEnCours()
     let souris = Client.mouseHandler

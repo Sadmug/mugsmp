@@ -64,6 +64,13 @@ const MUGSMP_DIMENSIONS = {
 // ou { id: 'create:crafting/kinetics/steam_engine' }.
 const MUGSMP_RECETTES = {
   2: [
+    // Table d'enchantement : le palier 1 s'arrête à la puissance 45
+    { id: 'apothic_enchanting:infusion/infused_seashelf' },
+    { id: 'apothic_enchanting:crystal_seashelf' },
+    { id: 'apothic_enchanting:heart_seashelf' },
+    { id: 'apothic_enchanting:infusion/infused_hellshelf' },
+    { id: 'apothic_enchanting:blazing_hellshelf' },
+    { id: 'apothic_enchanting:glowing_hellshelf' },
     // The Factory Must Grow : acier
     { output: 'tfmg:coke_oven' },
     { output: 'tfmg:blast_furnace_output' },
@@ -89,9 +96,18 @@ const MUGSMP_RECETTES = {
     { id: 'occultism:spirit_fire/chalk_purple' },
     // Apotheosis : reforge et taille des gemmes
     { output: 'apotheosis:reforging_table' },
-    { output: 'apotheosis:gem_cutting_table' }
+    { output: 'apotheosis:gem_cutting_table' },
+    // Charms : la résistance et la force, portées en permanence
+    { output: 'charms:resistance_charm' },
+    { output: 'charms:strength_charm' }
   ],
   3: [
+    // Table d'enchantement : le palier 2 s'arrête à la puissance 65
+    { id: 'apothic_enchanting:infusion/deepshelf' },
+    { id: 'apothic_enchanting:echoing_deepshelf' },
+    { id: 'apothic_enchanting:soul_touched_deepshelf' },
+    { id: 'apothic_enchanting:echoing_sculkshelf' },
+    { id: 'apothic_enchanting:soul_touched_sculkshelf' },
     // Diesel Generators
     { output: 'createdieselgenerators:diesel_engine' },
     { output: 'createdieselgenerators:large_diesel_engine' },
@@ -147,9 +163,15 @@ const MUGSMP_RECETTES = {
     { output: 'apotheosis:sigil_of_enhancement' },
     // Modular Golems : grand golem de métal
     // (le corps seulement : le gabarit sert à tous les golems et aux établis)
-    { output: 'modulargolems:metal_golem_body' }
+    { output: 'modulargolems:metal_golem_body' },
+    // Charms : tous les charmes de niveau 2
+    { output: /^charms:.+_2_charm$/ }
   ],
   4: [
+    // Table d'enchantement : le palier 3 s'arrête à la puissance 80
+    { id: 'apothic_enchanting:endshelf' },
+    { id: 'apothic_enchanting:pearl_endshelf' },
+    { id: 'apothic_enchanting:draconic_endshelf' },
     // Create Aeronautics : tout ce qui fait décoller. L'assembleur physique et
     // les véhicules terrestres restent libres.
     { output: 'aeronautics:propeller_bearing' },
@@ -169,7 +191,9 @@ const MUGSMP_RECETTES = {
     { id: 'occultism:ritual/possess_weak_shulker' },
     // Silent's Gems : téléporteurs (gemmes, redstone, ancre et lieur). Avant ce
     // palier, trains et bateaux restent le moyen de voyager.
-    { output: /^silentgems:(.+_)?teleporter(_anchor|_linker)?$/ }
+    { output: /^silentgems:(.+_)?teleporter(_anchor|_linker)?$/ },
+    // Charms : la lévitation fait voler. Le charme de chute lente demande une élytre.
+    { output: 'charms:levitation_charm' }
   ]
 }
 
@@ -213,6 +237,7 @@ function mugsmpEtat() {
 
 function mugsmpEcrire(etat) {
   mugsmpComGarder(MUGSMP_ETAT, { palier: etat.palier, boss: etat.boss })
+  mugsmpApparitions(etat.palier)
 }
 
 // Liste des boss qu'il reste à vaincre pour ouvrir le palier.
@@ -241,16 +266,33 @@ function mugsmpResume(etat) {
   lignes.push('Yeux de l\'End obtenus : ' + yeux.obtenus + ' sur ' + yeux.total + ' (le portail en demande 12)')
   if (yeux.restants.length > 0) {
     lignes.push('Boss qui portent encore un œil : ' + yeux.restants.map(mugsmpNom).join(', '))
+    lignes.push('Pour savoir où les trouver : §e/palier yeux')
   }
-  if (etat.palier >= MUGSMP_PALIER_MAX) return lignes
+  if (etat.palier >= MUGSMP_PALIER_MAX) {
+    lignes.push('La suite : la chasse aux géants, §e/geants')
+    return lignes
+  }
   let suivant = etat.palier + 1
   let manquants = mugsmpBossManquants(suivant, etat)
   if (manquants.length > 0) {
     lignes.push('Pour ouvrir le palier ' + suivant + ', il reste à vaincre : ' + manquants.join(' ; '))
+    let regle = MUGSMP_BOSS[suivant]
+    regle.tous.concat(regle.un).filter(id => !etat.boss[id]).forEach(id => {
+      let piste = mugsmpPisteTexte(mugsmpNom(id))
+      if (piste) lignes.push(piste)
+    })
   } else {
     lignes.push('Le palier ' + suivant + ' peut être ouvert par un administrateur.')
   }
   return lignes
+}
+
+// Où trouver les boss qui portent encore un œil, parmi ceux du palier actuel.
+function mugsmpPistesYeux(etat) {
+  let noms = mugsmpYeux(etat).restants.map(mugsmpNom)
+  let ouverts = MUGSMP_PISTES.filter(piste => piste.palier <= etat.palier && noms.indexOf(piste.nom) >= 0)
+  if (ouverts.length === 0) return ['Aucun boss à œil ne reste à trouver pour l\'instant.']
+  return ['Boss à œil accessibles maintenant :'].concat(ouverts.map(piste => mugsmpPisteTexte(piste.nom)))
 }
 
 // Recettes : tout ce qui appartient à un palier fermé est retiré, et les yeux
@@ -346,6 +388,55 @@ const MUGSMP_CREATURES_PALIER = {
   'minecraft:blaze': 2,
   'mobs_of_mythology:pegasus': 4
 }
+
+// Monstres qui se mettent à apparaître tout seuls à chaque palier. Le palier 1
+// ressemble au jeu de base ; ce qui n'est cité nulle part apparaît dès le début.
+// Seules les apparitions naturelles, les patrouilles et les hordes sont
+// concernées : donjons, générateurs, rituels et boss ne changent pas.
+// Le tri est fait par mugsmp-correctif (Apparitions.java), sans coût ici.
+const MUGSMP_APPARITIONS = {
+  // Variantes de zombies et de squelettes, premières bêtes des mods
+  2: [
+    'rottencreatures:frostbitten', 'rottencreatures:swampy', 'rottencreatures:mummy', 'rottencreatures:undead_miner',
+    'rottencreatures:burned', 'rottencreatures:glacial_hunter',
+    'graveyard:ghoul', 'graveyard:revenant', 'graveyard:skeleton_creeper', 'graveyard:acolyte',
+    'graveyard:corrupted_pillager', 'graveyard:corrupted_vindicator',
+    'goety:frayed', 'goety:rattled', 'goety:web_spider', 'goety:icy_spider',
+    'goety:warlock', 'goety:heretic', 'goety:maverick', 'goety:reprobate',
+    'species:ghoul', 'species:wicked', 'species:leaf_hanger',
+    'mobs_of_mythology:kobold', 'mobs_of_mythology:kobold_warrior', 'mobs_of_mythology:sporeling',
+    'mobs_of_mythology:chupacabra', 'mowziesmobs:foliaath', 'legendary_monsters:bomber', 'yungscavebiomes:ice_cube'
+  ],
+  // Gros monstres, dangereux même en diamant
+  3: [
+    'mutantmonsters:mutant_zombie', 'mutantmonsters:mutant_skeleton', 'mutantmonsters:mutant_creeper',
+    'graveyard:nightmare', 'goety:wraith', 'goety:muck_wraith',
+    'species:quake', 'species:bewereager', 'species:droul', 'species:cliff_hanger',
+    'mobs_of_mythology:basilisk', 'mowziesmobs:naga', 'mowziesmobs:umvuthana_raptor', 'mowziesmobs:elokosa_howler',
+    'rottencreatures:dead_beard', 'rottencreatures:immortal'
+  ],
+  // Les pires
+  4: [
+    'mutantmonsters:mutant_enderman', 'graveyard:reaper', 'goety:reaper', 'goety:necromancer', 'mobs_of_mythology:drake'
+  ]
+}
+
+// Donne au mod la liste des monstres encore bloqués. Rappelé à chaque changement de palier.
+function mugsmpApparitions(palier) {
+  let bloques = []
+  Object.keys(MUGSMP_APPARITIONS).forEach(cle => {
+    if (Number(cle) > palier) bloques = bloques.concat(MUGSMP_APPARITIONS[cle])
+  })
+  try {
+    Java.loadClass('fr.mugsmp.correctif.Apparitions').bloquer(String(bloques.join(' ')))
+  } catch (erreur) {
+    console.error('MugSMP : apparitions par palier indisponibles, tous les monstres apparaissent. ' + erreur)
+  }
+}
+
+ServerEvents.loaded(event => {
+  mugsmpApparitions(mugsmpEtat().palier)
+})
 
 EntityEvents.spawned(event => {
   let requis = MUGSMP_CREATURES_PALIER[String(event.entity.type)]
@@ -475,6 +566,7 @@ ServerEvents.commandRegistry(event => {
     mugsmpEcrire(etat)
     let serveur = contexte.source.server
     serveur.tell('[MugSMP] Le palier ' + suivant + ' est ouvert pour tout le serveur !')
+    serveur.tell('[MugSMP] De nouveaux monstres, plus dangereux, apparaissent maintenant.')
     serveur.runCommandSilent('title @a title {"text":"Palier ' + suivant + '","color":"gold"}')
     mugsmpQuetes(serveur, '@a')
     mugsmpMusique(serveur, suivant)
@@ -545,6 +637,12 @@ ServerEvents.commandRegistry(event => {
   event.register(
     Commands.literal('palier')
       .executes(afficher)
+      .then(
+        Commands.literal('yeux').executes(contexte => {
+          mugsmpPistesYeux(mugsmpEtat()).forEach(ligne => contexte.source.sendSystemMessage(Text.of(ligne)))
+          return 1
+        })
+      )
       .then(
         Commands.literal('ouvrir')
           .requires(source => source.hasPermission(2))

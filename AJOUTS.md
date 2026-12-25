@@ -146,7 +146,13 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - NCL Skins, ajouté le 23 décembre 2026, galerie de skins en jeu (version bêta 1.4.0, celle du serveur). MugCL Skin + envoie le skin choisi aux autres joueurs.
 - Customizable Player Models, Pehkui (taille des modèles) et Minecraft SQLite JDBC (pour NCL Skins), d'abord mis à la main sur le serveur, gardés et ajoutés au pack le 23 décembre 2026.
 - Pack de textures Arid's Dimensional Resprites, ajouté le 23 décembre 2026 et activé par défaut.
+- Charms (CurseForge) et le pack de textures Silent Updated, ajoutés le 25 décembre 2026.
+- Colorful Hearts, ajouté le 25 décembre 2026, côté joueur : une seule rangée de cœurs colorés au lieu de plusieurs.
+- Just Enough Effect Descriptions (joueur et serveur), Equipment Compare avec sa bibliothèque Iceberg, et Stylish Effects (côté joueur), ajoutés le 25 décembre 2026.
 - Accessories et Accessories Compatibility Layer, ajoutés le 23 décembre 2026 : un seul menu d'accessoires pour tout le pack. Accessories était déjà là, caché dans l'Aether.
+- Better Ping Display et Dynamic FPS, côté joueur : la latence en chiffres, et le jeu ralenti quand la fenêtre est en arrière-plan.
+- Female Gender Mod, côté joueur et serveur : réglage de la silhouette du personnage.
+- Enhanced Celestials 2 (Core, Default Lunar Events, et Shader Support côté joueur) remplace Enhanced Celestials.
 - Accessible Step, ajouté le 23 décembre 2026, côté joueur : monte les blocs d'un cran sans sauter.
 - MugCL Skin +, ajouté le 24 décembre 2026, remplace Skin Restorer. C'est un complément de NCL Skins, qu'il exige côté joueur : le skin et la cape choisis dans NCL Skins sont envoyés au serveur et visibles par tout le monde, même hors ligne. `/mclskin fetch <joueur>` recharge chez soi le skin d’un joueur connecté, `/mclskin refresh` redemande au serveur son propre skin de compte Minecraft (pour un autre joueur : opérateurs seulement). Il n'est pas sur Modrinth : son jar est livré dans `mods/`.
 

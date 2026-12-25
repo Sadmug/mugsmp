@@ -93,7 +93,6 @@
 				id: "eternal_starlight:the_gatekeeper_spawn_egg"
 				count: 1
 			}
-			shape: "hexagon"
 			size: 1.5d
 			dependencies: [
 				"399EAAA0C67F1C5A"
@@ -101,9 +100,9 @@
 			tasks: [
 				{
 					id: "3FC76DBE4DA7C217"
-					type: "kill"
-					entity: "eternal_starlight:the_gatekeeper"
-					value: 1L
+					type: "advancement"
+					advancement: "eternal_starlight:challenge_gatekeeper"
+					criterion: ""
 				}
 			]
 			rewards: [

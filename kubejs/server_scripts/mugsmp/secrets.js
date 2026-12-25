@@ -47,3 +47,9 @@ LootJS.modifiers(event => {
     secret.lot.forEach(objet => modificateur.addLoot(objet))
   })
 })
+
+// JEED explique les effets de potion dans JEI : ceux des mods secrets restent cachés.
+// Leurs objets et leurs potions sont retirés par notre correctif (SecretsEffetsMixin).
+ServerEvents.tags('mob_effect', event => {
+  event.add('jeed:hidden', [/^mahoutsukai:/, /^dimdoors:/, /^goety:/])
+})

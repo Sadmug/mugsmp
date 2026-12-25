@@ -36,7 +36,7 @@ EntityEvents.death(event => {
   if (!auteur || !auteur.isPlayer()) return
   let victime = String(event.entity.username)
   let tueur = String(auteur.username)
-  if (victime === tueur) return
+  if (victime === tueur || mugsmpDuelsSuite(event.server, victime, tueur)) return
   let primes = mugsmpComLire(MUGSMP_PRIMES_ETAT, {})
   if (!primes[victime]) return
   let somme = primes[victime]
