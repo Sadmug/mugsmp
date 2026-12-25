@@ -447,6 +447,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | [ETF] Entity Texture Features | 7.2.11-neoforge-1.21 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/entitytexturefeatures) / [Source](https://github.com/Traben-0/Entity_Texture_Features) |
 | Accessible Step | v2.4.0+1.21.1-neoforge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/accessible-step) / [Source](https://github.com/SecretOnline/accessible-step) |
 | Arid's Dimensional Resprites | 1.0 | All Rights Reserved | [Modrinth](https://modrinth.com/resourcepack/arids-dimensional-resprites) |
+| Mahou Resprite | 1.0 | Apache-2.0 | [Modrinth](https://modrinth.com/resourcepack/mahou-resprite) |
 | Silent Updated | 1.0 | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/resourcepack/silent-updated) |
 | BadOptimizations | 3.0.1 | ISC | [Modrinth](https://modrinth.com/mod/badoptimizations) / [Source](https://github.com/imthosea/BadOptimizations/) |
 | Better Advancements | 0.4.3.21 | LicenseRef-Dont-Be-a-Jerk | [Modrinth](https://modrinth.com/mod/better-advancements) / [Source](https://github.com/way2muchnoise/BetterAdvancements) |
