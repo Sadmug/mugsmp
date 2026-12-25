@@ -2,7 +2,7 @@
 
 Dans l'ordre :
   1. verifie la branche main et recalcule l'index avec packwiz
-  2. lance les tests et refait les archives (.mrpack et serveur)
+  2. lance les tests, verifie qu'aucun mod n'en casse un autre et refait les archives
   3. montre les changements et demande le message du commit
   4. previent les joueurs, puis eteint le serveur
   5. envoie au serveur ce qui a change
@@ -210,6 +210,7 @@ def publier(o, h=None):
     tester()
     titre("Archives (environ une minute)")
     completer_cache(o.instance)
+    lancer([("mods entre eux", [sys.executable, "tools/verifier_mods.py", "--instance", o.instance])])
     archives(o.instance)
     if o.verifier:
         changements()

@@ -405,7 +405,8 @@ const MUGSMP_APPARITIONS = {
     'goety:warlock', 'goety:heretic', 'goety:maverick', 'goety:reprobate',
     'species:ghoul', 'species:wicked', 'species:leaf_hanger',
     'mobs_of_mythology:kobold', 'mobs_of_mythology:kobold_warrior', 'mobs_of_mythology:sporeling',
-    'mobs_of_mythology:chupacabra', 'mowziesmobs:foliaath', 'legendary_monsters:bomber', 'yungscavebiomes:ice_cube'
+    'mobs_of_mythology:chupacabra', 'mowziesmobs:foliaath', 'legendary_monsters:bomber', 'yungscavebiomes:ice_cube',
+    'quark:forgotten', 'quark:wraith'
   ],
   // Gros monstres, dangereux même en diamant
   3: [

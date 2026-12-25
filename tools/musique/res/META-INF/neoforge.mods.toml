@@ -1,0 +1,20 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="mugsmp_musique"
+version="1.0.0"
+displayName="MugSMP Musique"
+description='''Répare les disques SoundCloud d'Etched et accepte les liens YouTube (le son vient de SoundCloud).
+Contient le décodeur AAC de lavaplayer 2.2.7 (Apache-2.0).'''
+
+[[mixins]]
+config="mugsmp_musique.mixins.json"
+
+[[dependencies.mugsmp_musique]]
+modId="etched"
+type="required"
+versionRange="[5.1.0,)"
+ordering="AFTER"
+side="BOTH"

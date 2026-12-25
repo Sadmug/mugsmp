@@ -1,0 +1,9 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "fr.mugsmp.musique.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": ["IdentifiantMixin"],
+	"client": ["LectureMixin"],
+	"injectors": { "defaultRequire": 1 }
+}

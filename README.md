@@ -45,7 +45,7 @@ packwiz update <mod-slug>         # update one mod (avoid --all: some versions a
 packwiz refresh                   # after editing configs by hand
 ```
 
-To release, run `python tools/publier.py`: it runs the tests, builds the archives, warns the players, updates the server (DatHost, or exaroton with `--exaroton`), then pushes to GitHub only if the server update worked. `--verifier` stops before anything is sent. `tools/Gestion du serveur.bat` opens a window that does all this and manages the DatHost server (console, players, settings, logs, world copy).
+To release, run `python tools/publier.py`: it runs the tests, checks that no mod breaks another one (`tools/verifier_mods.py`), builds the archives, warns the players, updates the server (DatHost, or exaroton with `--exaroton`), then pushes to GitHub only if the server update worked. `--verifier` stops before anything is sent. `tools/Gestion du serveur.bat` opens a window that does all this and manages the DatHost server (console, players, settings, logs, world copy).
 
 Sodium is pinned to the version that Iris requires; update the two together.
 
@@ -294,7 +294,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.5 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.5.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.7 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.7.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
 | My Nether's Delight | 1.10.4.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/my-nethers-delight) / [Source](https://github.com/SoyTutta/MyNethersDelight) |
@@ -326,6 +327,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Psi | 1.21.1-110-neoforge | LicenseRef-Psi-License | [Modrinth](https://modrinth.com/mod/psi) / [Source](https://github.com/VazkiiMods/Psi/) |
 | Pufferfish's Skills | 0.19.2 | LicenseRef-Custom | [Modrinth](https://modrinth.com/mod/skills) / [Source](https://github.com/pufmat/skillsmod) |
 | Puzzles Lib | 21.1.66 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/puzzles-lib) / [Source](https://github.com/Fuzss/puzzleslib) |
+| Quark | 4.1-491 | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/quark) / [Source](https://github.com/VazkiiMods/Quark) |
 | Raided | 0.1.6 | MIT | [Modrinth](https://modrinth.com/mod/raided) / [Source](https://github.com/Mrbysco/Raided) |
 | Ranged Weapon API | 3.0.0+1.21.1-neoforge | MIT | [Modrinth](https://modrinth.com/mod/ranged-weapon-api) / [Source](https://github.com/FabricExtras/RangedWeaponAPI) |
 | Rechiseled | 1.3.0-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/rechiseled) / [Source](https://github.com/SuperMartijn642/Rechiseled) |
@@ -434,6 +436,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | YUNG's Cave Biomes | 1.21.1-NeoForge-3.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/yungs-cave-biomes) / [Source](https://github.com/YUNG-GANG/YUNGs-Mods) |
 | YUNG's Extras | 1.21.1-NeoForge-5.1.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/yungs-extras) / [Source](https://github.com/YUNG-GANG/YUNGs-Mods) |
 | Yuushya Townscape | 2.2.3 | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/mod/yuushya-townscape) / [Source](https://github.com/XiLaiTL/Yuushya-Townscape/) |
+| Zeta | 1.1-41 | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/zeta) / [Source](https://github.com/VazkiiMods/Zeta) |
 
 ### Client-only
 

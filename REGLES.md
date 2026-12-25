@@ -345,4 +345,4 @@ Repère : 1 dinar en jeu = 1 dinar algérien. SNMG 2026 : 24 000 DA par mois, so
 
 ## Serveur hors ligne et équipes
 
-Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.2.4.jar` corrige ça (et agrandit le titre du menu) ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.
+Le serveur est en mode hors ligne, car tous les joueurs n'ont pas de compte payant. FTB Teams ne reconnaissait pas ceux qui en ont un. `mods/mugsmp-correctif-1.2.7.jar` corrige ça (et agrandit le titre du menu) ; sa source est dans `tools/correctif-equipes/`. Ne pas passer le serveur en mode en ligne en cours de saison : les identifiants des joueurs changeraient et leur progression serait perdue.

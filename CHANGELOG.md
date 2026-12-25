@@ -14,13 +14,18 @@
 - Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
 - Arbres de compétences (O) : mineur, bâtisseur, artisan, aventurier et mage s'affichent enfin.
 - Tome (L) : cliquer dans un autre écran après l'avoir refermé ne fait plus planter le jeu.
+- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.7, qui remplace le 1.2.5).
+- Sophisticated Sorter : le bouton des réglages d'un inventaire ou d'un coffre ne déconnecte plus.
+- Quark : nouveaux blocs, animaux, biomes et petites améliorations. Son tri, sa table d'enchantement et son totem de mort sont coupés, nos mods s'en chargent déjà.
+- Publication : l'outil vérifie qu'aucun mod n'en casse un autre avant d'envoyer la mise à jour.
+- Disques (Etched) : les liens SoundCloud marchent de nouveau, et la table de gravure accepte les liens YouTube et YouTube Music. Le son vient de SoundCloud : si le morceau n'y est pas en entier, la table le dit (MugSMP Musique 1.0.0).
 - Table d'enchantement : les bibliothèques les plus fortes s'ouvrent aux paliers 2, 3 et 4.
 - Exploration : six boss se font dans l'ordre que l'on veut.
 - Carry On 2.2.8 : les créatures portées ne sont plus doublées. Les blocs des engins volants ne se portent plus.
 - Carry On : la radio s'éteint de nouveau en cliquant accroupi. Même chose pour les autres blocs et créatures qui utilisent ce geste (tonneau de vin, micro, sac à dos posé, sablier, bateau-coffre...). Les boutiques et les coffres à butin ne se portent plus.
 - Cherifify : deux disques de musique du serveur.
 - Quêtes : un clic sur l'objet demandé ouvre sa recette (FTB XMod Compat).
-- Accessoires : l'écran ne se vide plus quand un sac à dos est équipé (correctif 1.2.5, qui remplace le 1.2.4).
+- Accessoires : l'écran ne se vide plus quand un sac à dos est équipé (correctif 1.2.5).
 - Maj sur un objet n'affiche plus la liste des tags, même avec les infos avancées (F3 + H).
 - Correctif 1.2.4 : le réempaqueteur de Create ne crée plus d'objets quand il manque des ingrédients. Remplace la version 1.2.2, n'en garder qu'une.
 - Charms : des charmes à porter comme accessoires (vitesse, saut, vision de nuit...). La base se trouve dans les coffres de mineshaft, de donjon et de manoir. Force et résistance au palier 2, charmes de niveau 2 au palier 3, lévitation au palier 4. Le bouclier d'absorption revient une fois par minute. Le charme du vent ne se fabrique pas : il ne marche pas sur un serveur.
