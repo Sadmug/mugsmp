@@ -107,6 +107,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | CERBON's API | 1.3.0 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cerbons-api) / [Source](https://github.com/CERBON-MODS/CERBONs-API) |
 | Chalk | 2.0.6 | MIT | [Modrinth](https://modrinth.com/mod/chalk-mod) / [Source](https://github.com/mortuusars/Chalk) |
 | Charms | 1.1 | MIT (code), All Rights Reserved (assets) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/charms) / [Source](https://github.com/YaBoiChips/NewCharms) |
+| Cherifify | 1.0.0 | All Rights Reserved (MugSMP Staff Only) | Bundled in this repository (`mods/cherifify-1.0.0.jar`) |
 | Chipped | 4.0.2 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/chipped) / [Source](https://github.com/terrarium-earth/Chipped) |
 | Chunky | 1.4.23 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/chunky) / [Source](https://github.com/pop4959/Chunky) |
 | Cloth Config API | 15.0.166+neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) / [Source](https://github.com/shedaniel/ClothConfig/) |
