@@ -148,7 +148,7 @@ function mugsmpGuildeMur(nom) {
   let palier = mugsmpComPalier()
   let affiches = Object.keys(MUGSMP_GUILDE_BOSS).map(id => mugsmpGuildeAffiche(etat, nom, id, palier))
     .filter(affiche => ordre.indexOf(affiche.etat) >= 0)
-    .map(affiche => ({ id: affiche.id, nom: affiche.nom, icone: affiche.icone, prime: affiche.prime, etat: affiche.etat }))
+    .map(affiche => ({ id: affiche.id, nom: affiche.nom, icone: affiche.icone, prime: affiche.prime, requis: affiche.requis, etat: affiche.etat }))
   return { murs: etat.murs, affiches: affiches.sort((a, b) => ordre.indexOf(a.etat) - ordre.indexOf(b.etat)) }
 }
 
