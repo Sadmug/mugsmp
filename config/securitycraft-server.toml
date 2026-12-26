@@ -1,0 +1,6 @@
+enable_team_ownership = true
+team_ownership_precedence = ["FTB_TEAMS", "VANILLA"]
+vanilla_tool_block_breaking = true
+allow_breaking_non_owned_blocks = true
+non_owned_breaking_slowdown = 20.0
+owned_breaking_slowdown = 1.0

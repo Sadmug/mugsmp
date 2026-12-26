@@ -693,6 +693,10 @@ file = "config/sdrp-common.json5"
 hash = "0af4c6d781e0f58b12bb5643ea223a7b4de2e86d479b0657140b6f95da297828"
 
 [[files]]
+file = "config/securitycraft-server.toml"
+hash = "fb47447929f1d1a82f2aaef0f9053127c74107433d404115e9a0ca79769cfbfe"
+
+[[files]]
 file = "config/serilum/starterkit/descriptions/Default.txt"
 hash = "b16ced23b6ab4df6b6438b695022f450954f3db43b01fd198668d18e3822677c"
 
@@ -4010,8 +4014,8 @@ file = "mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar"
 hash = "6b263047b60c8afb987db734f3f18d24a3171de90f021e8dc8151dbdcb5579d6"
 
 [[files]]
-file = "mods/mugsmp-correctif-1.2.15.jar"
-hash = "3d07053a6edab95e2db14e4f277ffae8c9155ac86cd65028284868ab4fc6d208"
+file = "mods/mugsmp-correctif-1.2.16.jar"
+hash = "80aaba1c5ceacda1ae90ddb2a94f3b88e6121f8b8fdc123c96ee19cd98de97d8"
 
 [[files]]
 file = "mods/mugsmp-musique-1.0.0.jar"
@@ -4268,8 +4272,18 @@ hash = "ce9ddada6ffd55a512149cc474c6a453281a997a5fdf1b7b4a2cc73f875e704a"
 metafile = true
 
 [[files]]
+file = "mods/secret-rooms-unofficial.pw.toml"
+hash = "519399dd8b542e7ddf952dd914f8e5235ec5ff693a3c8a748c5456e559dc06ad"
+metafile = true
+
+[[files]]
 file = "mods/secure-trade.pw.toml"
 hash = "60eeab9e6635bd53060684ef1b6a43300e68af615b09c3e783cbff771bd3ea4c"
+metafile = true
+
+[[files]]
+file = "mods/security-craft.pw.toml"
+hash = "98ac007465eca5728fdcfda196966022ea8ca288e631b631861b5208b9a94562"
 metafile = true
 
 [[files]]

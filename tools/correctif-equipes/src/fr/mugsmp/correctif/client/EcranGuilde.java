@@ -247,7 +247,7 @@ public final class EcranGuilde extends Screen {
         if (visee) g.fill(z.x() + 3, z.y() + 3, z.x() + z.l() - 3, z.y() + z.h() - 3, 0x30FFFFFF);
         centrer(g, "RECHERCHÉ", milieu, z.y() + 7, z.l() - 14, 1F, ROUGE);
         Zone cadre = new Zone(z.x() + 7, z.y() + 17, z.l() - 14, z.h() - 43);
-        g.fill(cadre.x(), cadre.y(), cadre.x() + cadre.l(), cadre.y() + cadre.h(), 0x28000000);
+        decor(g, a, cadre);
         boss(g, a, cadre, visee ? this.temps * 3 + partiel * 3 + 25 : 25, partiel);
         centrer(g, a.nom, milieu, z.y() + z.h() - 23, z.l() - 12, 1F, ENCRE);
         centrer(g, a.prime + " dinars", milieu, z.y() + z.h() - 13, z.l() - 14, 0.8F, ENCRE_PALE);
@@ -291,7 +291,8 @@ public final class EcranGuilde extends Screen {
         Zone p = PlacesGuilde.portrait(cadre);
         parchemin(g, p);
         Zone vue = new Zone(p.x() + 9, p.y() + 9, p.l() - 18, p.h() - 18);
-        g.fillGradient(vue.x(), vue.y(), vue.x() + vue.l(), vue.y() + vue.h(), 0x50201008, 0x90201008);
+        decor(g, a, vue);
+        g.fillGradient(vue.x(), vue.y(), vue.x() + vue.l(), vue.y() + vue.h(), 0x00201008, 0x70201008);
         boss(g, a, vue, (this.temps + partiel) * 1.5F + 25F, partiel);
         tampon(g, a, p.x() + p.l() / 2, p.y() + p.h() - 26, p.l() - 24);
 
@@ -332,6 +333,14 @@ public final class EcranGuilde extends Screen {
         g.pose().scale(echelle, echelle, 1F);
         g.drawString(this.font, texte, -l / 2, 0, couleur, false);
         g.pose().popPose();
+    }
+
+    /** Le décor derrière le boss et son liseré, comme sur les feuilles du mur. */
+    private static void decor(GuiGraphics g, Affiche a, Zone z) {
+        g.fill(z.x() - 1, z.y() - 1, z.x() + z.l() + 1, z.y() + z.h() + 1, ENCRE);
+        g.setColor(Fonds.TEINTE, Fonds.TEINTE, Fonds.TEINTE, 1F);
+        g.blit(Fonds.de(a.id), z.x(), z.y(), 0F, 0F, z.l(), z.h(), Fonds.BLOC, Fonds.BLOC);
+        g.setColor(1F, 1F, 1F, 1F);
     }
 
     private static void carreler(GuiGraphics g, ResourceLocation image, int x, int y, int l, int h) {

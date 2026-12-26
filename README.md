@@ -300,7 +300,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.15 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.15.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.16 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.16.jar`, source in `tools/correctif-equipes/`) |
 | MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
@@ -352,7 +352,9 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Runes | 1.3.2+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/runes) / [Source](https://github.com/ZsoltMolnarrr/Runes) |
 | Rustic Delight | 1.7.1 | MIT | [Modrinth](https://modrinth.com/mod/rustic-delight) / [Source](https://github.com/PhantomWing/RusticDelight) |
 | Sable | 2.0.7+mc1.21.1 | LicenseRef-PolyForm-Shield-License-1.0.0 | [Modrinth](https://modrinth.com/mod/sable) / [Source](https://github.com/ryanhcode/sable) |
+| SecretRooms-Unofficial | 1.21.1.20260702 | GPL-2.0-only | [Modrinth](https://modrinth.com/mod/secret-rooms-unofficial) |
 | Secure Trade | 1.4.0 | MIT | [Modrinth](https://modrinth.com/mod/secure-trade) / [Source](https://github.com/Navielon/SecureTrade) |
+| SecurityCraft | 1.10.2.1 | MIT | [Modrinth](https://modrinth.com/mod/security-craft) / [Source](https://github.com/Geforce132/SecurityCraft) |
 | Separate Sable Render Distance (Create Aeronautics Addon) | 2.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/ssrd) / [Source](https://github.com/RanoldStranold/SSRD/tree/main/src/main/java/net/ranold) |
 | Shield API | 2.2.0-neoforge | MIT | [Modrinth](https://modrinth.com/mod/shield-api) / [Source](https://github.com/FabricExtras/ShieldAPI) |
 | Shulker Box Tooltip | 5.1.9+1.21.1-neoforge | MIT | [Modrinth](https://modrinth.com/mod/shulkerboxtooltip) / [Source](https://github.com/MisterPeModder/ShulkerBoxTooltip) |

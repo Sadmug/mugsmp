@@ -25,6 +25,7 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.core.Direction;
 import net.minecraft.core.registries.BuiltInRegistries;
 import net.minecraft.resources.ResourceLocation;
+import net.minecraft.util.FastColor;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.AABB;
@@ -453,10 +454,21 @@ public final class MurGuilde {
         v.addVertex(m, x, y + pointe * (1F - Math.abs(x) / DEMI_LARGEUR), 0F).setColor(couleur).setUv(u, w).setLight(p.lumiere());
     }
 
-    /** La case ombrée derrière le boss, comme sur les affiches de l'écran. */
+    /** Le décor derrière le boss et son liseré, comme sur les affiches de l'écran. */
     private static void vitrine(PoseStack pile, Place p, MultiBufferSource encre) {
-        pile.translate(0F, -4.5F, 0.003F);
-        rectangle(pile, 26F, 21.5F, 0x28000000, p, encre);
+        pile.translate(0F, -4.5F, 0.002F);
+        rectangle(pile, 27F, 22.5F, ENCRE, p, encre);
+        pile.translate(0F, 0F, 0.002F);
+        float x = 26F, y = 21.5F;
+        float u = x / Fonds.BLOC, w = y / Fonds.BLOC;
+        int teinte = FastColor.ARGB32.colorFromFloat(1F, Fonds.TEINTE, Fonds.TEINTE, Fonds.TEINTE);
+        VertexConsumer v = encre.getBuffer(RenderType.text(Fonds.de(p.feuille().id)));
+        Matrix4f m = pile.last().pose();
+        // La texture se répète autour du milieu de la case.
+        v.addVertex(m, -x, y, 0F).setColor(teinte).setUv(-u, w).setLight(p.lumiere());
+        v.addVertex(m, x, y, 0F).setColor(teinte).setUv(u, w).setLight(p.lumiere());
+        v.addVertex(m, x, -y, 0F).setColor(teinte).setUv(u, -w).setLight(p.lumiere());
+        v.addVertex(m, -x, -y, 0F).setColor(teinte).setUv(-u, -w).setLight(p.lumiere());
     }
 
     private static void image(PoseStack pile, MultiBufferSource encre, Image i, Place p) {
@@ -470,7 +482,7 @@ public final class MurGuilde {
 
     /** Le boss imprimé, ou son objet aplati tant qu'il n'a pas de photo. */
     private static void objet(PoseStack pile, Place p, MultiBufferSource encre, Minecraft jeu) {
-        pile.translate(0F, -4.5F, 0.006F);
+        pile.translate(0F, -4.5F, 0.007F);
         Image image = images.getOrDefault(p.feuille().id, SANS_IMAGE);
         if (image.texture() != null) {
             image(pile, encre, image, p);
