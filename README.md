@@ -68,6 +68,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Aether Villages | 1.0.8 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/aether-villages) |
 | Akashic Tome | 1.21.1-1.8-30 | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/akashic-tome) / [Source](https://github.com/VazkiiMods/AkashicTome) |
 | Almost Unified | 1.21.1-1.5.0+neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/almostunified) / [Source](https://github.com/AlmostReliable/almostunified) |
+| Alpha Below | 1.0.4-neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/alpha-below) |
 | Alshanex's Familiars | 1.21.1_v5.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/alshanexs-familiars) |
 | Alternate Current | neoforge-mc1.21-1.9.0 | MIT | [Modrinth](https://modrinth.com/mod/alternate-current) / [Source](https://github.com/SpaceWalkerRS/alternate-current) |
 | Amendments | 1.21-2.3.7 | LicenseRef-Supplementaries-Team-License-1.1 | [Modrinth](https://modrinth.com/mod/amendments) |
@@ -208,6 +209,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Female Gender Mod | 3.2.2 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/female-gender) / [Source](https://github.com/WildfireRomeo/WildfireFemaleGenderMod) |
 | FerriteCore | 7.0.3-neoforge | MIT | [Modrinth](https://modrinth.com/mod/ferrite-core) / [Source](https://github.com/malte0811/FerriteCore) |
 | Fish of Thieves | 21.1.3.2-neoforge | MIT | [Modrinth](https://modrinth.com/mod/fish-of-thieves) / [Source](https://github.com/SteveKunG/FishOfThieves) |
+| Forgiving Void | 21.1.7+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/forgiving-void) / [Source](https://github.com/TwelveIterations/ForgivingVoid) |
 | Fragmentum | 5.6.0 | LicenseRef-Obscuria-Ecosystem | [Modrinth](https://modrinth.com/mod/fragmentum) / [Source](https://github.com/ObscuriaLithium/Fragmentum) |
 | FramedBlocks | 10.6.3 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/framedblocks) / [Source](https://github.com/XFactHD/FramedBlocks) |
 | Friends&Foes (Forge/NeoForge) | neoforge-5.0.9+mc1.21.1 | CC-BY-NC-ND-4.0 | [Modrinth](https://modrinth.com/mod/friends-and-foes-forge) / [Source](https://github.com/Faboslav/friends-and-foes) |
@@ -295,7 +297,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.7 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.7.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.8 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.8.jar`, source in `tools/correctif-equipes/`) |
 | MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
@@ -315,6 +317,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | oωo (owo-lib) | 0.12.15.6-beta.1+1.21 | MIT | [Modrinth](https://modrinth.com/mod/owo-lib) / [Source](https://github.com/glisco03/owo-lib) |
 | Packet Fixer | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/packet-fixer) / [Source](https://github.com/TonimatasDEV/PacketFixer) |
 | Paladins & Priests (RPG Series) | 3.1.3+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/paladins-and-priests) / [Source](https://github.com/ZsoltMolnarrr/Paladins) |
+| Particle Core | 0.3.3+1.21+neoforge | MIT | [Modrinth](https://modrinth.com/mod/particle-core) / [Source](https://github.com/fzzyhmstrs/pc) |
 | Patchouli | 1.21.1-93-neoforge | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/patchouli) / [Source](https://github.com/VazkiiMods/Patchouli/) |
 | Pehkui | 3.8.3 | MIT | [Modrinth](https://modrinth.com/mod/pehkui) / [Source](https://github.com/Virtuoel/Pehkui) |
 | Pet Cemetery | 3.0.1 | LicenseRef-Abnormals-License | [Modrinth](https://modrinth.com/mod/pet-cemetery) / [Source](https://github.com/team-abnormals/pet-cemetery) |

@@ -90,6 +90,7 @@ appel absent | dev/kostromdan/mods/crash_assistant/app/gui/modlist/SectionPanel 
 appel absent | dev/kostromdan/mods/crash_assistant/app/gui/modlist/history/ModListHistoryDialog -> dev/kostromdan/mods/crash_assistant/app/gui/modlist/history/ModListHistoryDialog$ModListHistoryTable.addMouseListener(Ljava/awt/event/MouseListener;)V
 appel absent | dev/kostromdan/mods/crash_assistant/app/gui/modlist/history/ModListHistoryDialog -> dev/kostromdan/mods/crash_assistant/app/gui/modlist/history/ModListHistoryDialog$ModListHistoryTable.getSelectionModel()Ljavax/swing/ListSelectionModel;
 appel absent | dev/latvian/mods/kubejs/command/InformationCommands -> net/minecraft/core/NonNullList.subList(II)Ljava/util/List;
+appel absent | dev/multision/alphabelow/horror/ReactiveHorrorManager -> net/minecraft/server/network/ServerGamePacketListenerImpl.sendPacket(Lnet/minecraft/network/protocol/Packet;)V
 appel absent | dev/tr7zw/lib/sentry/transport/AsyncHttpTransport -> dev/tr7zw/lib/sentry/transport/QueuedThreadPoolExecutor.shutdownNow()Ljava/util/List;
 appel absent | dev/xkmc/cataclysm_mux_0316/CataInterfaceImpl_0316 -> com/github/L_Ender/cataclysm/client/particle/Options/CircleLightningParticleOptions.<init>(III)V
 appel absent | dev/xkmc/cataclysm_mux_0316/CataInterfaceImpl_0316 -> com/github/L_Ender/cataclysm/entity/projectile/Lightning_Spear_Entity.<init>(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/Level;F)V

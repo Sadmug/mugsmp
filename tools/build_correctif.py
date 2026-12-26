@@ -15,7 +15,8 @@ RES = PROJECT / "res"
 LIBS = Path(os.environ["APPDATA"]) / "PrismLauncher/libraries"
 # Se limiter aux bibliothèques du client 1.21.1 (authlib 7, par exemple,
 # retire GameProfile.getId() dont FTB Teams a besoin).
-PREFIXES = ("lwjgl-3.3.3.jar", 
+PREFIXES = (
+    "lwjgl-3.3.3.jar", "lwjgl-glfw-3.3.3.jar",
     "neoforge-21.1.268-client", "neoforge-21.1.268-universal", "loader-4.0.45",
     "client-1.21.1-20240808.144430-srg", "sponge-mixin-0.16", "gson-2.10.1",
     "guava-", "bus-8", "slf4j-api", "log4j-api", "brigadier-", "datafixerupper-8",

@@ -388,7 +388,7 @@ class App(tk.Tk):
                        "Tests, archives, annonce aux joueurs, envoi au serveur, puis GitHub. GitHub ne change que si l'envoi a réussi.")
         self.bouton(l, "Publier la mise à jour", self.publier, fort=True)
         self.bouton(l, "Vérifier sans rien envoyer", self.verifier)
-        self.bouton(l, "Récupérer le travail de l'autre (GitHub)", lambda: self.lancer("Récupération depuis GitHub", lambda: print(pub.git("pull", "--ff-only", "origin", "main"))))
+        self.bouton(l, "Récupérer le travail de l'autre (GitHub)", lambda: self.lancer("Récupération depuis GitHub", pub.recuperer))
         l = self.carte(p, "Serveur seulement", "Pour la première installation ou pour réparer. Les joueurs, eux, ne reçoivent rien.")
         self.bouton(l, "Comparer avec le serveur", lambda: self.lancer("Comparaison", lambda: self.h.envoyer(comparer=True)))
         self.bouton(l, "Envoyer le pack", lambda: self.envoyer(False))

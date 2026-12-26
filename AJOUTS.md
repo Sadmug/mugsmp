@@ -147,6 +147,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Customizable Player Models, Pehkui (taille des modèles) et Minecraft SQLite JDBC (pour NCL Skins), d'abord mis à la main sur le serveur, gardés et ajoutés au pack le 23 décembre 2026.
 - Pack de textures Arid's Dimensional Resprites, ajouté le 23 décembre 2026 et activé par défaut.
 - Charms (CurseForge) et le pack de textures Silent Updated, ajoutés le 25 décembre 2026.
+- Alpha Below (joueur et serveur : le vieux Minecraft caché sous la bedrock), Forgiving Void (joueur et serveur : tomber dans le vide ramène en haut) et Particle Core (joueur : les particules hors de la vue ne sont plus dessinées), ajoutés le 26 décembre 2026.
 - Pack de textures Mahou Resprite, ajouté le 26 décembre 2026 et activé par défaut.
 - Colorful Hearts, ajouté le 25 décembre 2026, côté joueur : une seule rangée de cœurs colorés au lieu de plusieurs.
 - Just Enough Effect Descriptions (joueur et serveur), Equipment Compare avec sa bibliothèque Iceberg, et Stylish Effects (côté joueur), ajoutés le 25 décembre 2026.

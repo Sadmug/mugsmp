@@ -14,7 +14,15 @@
 - Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
 - Arbres de compétences (O) : mineur, bâtisseur, artisan, aventurier et mage s'affichent enfin.
 - Tome (L) : cliquer dans un autre écran après l'avoir refermé ne fait plus planter le jeu.
-- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.7, qui remplace le 1.2.5).
+- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.8, qui remplace le 1.2.5).
+- Coffres de Quark dans les menus : le jeu ne refabrique plus leur dessin à chaque image.
+- Bord de mer : les étoiles de mer, oursins et bouteilles posés au sol ne se dessinent plus au-delà de 24 blocs, et le terrain avec de l'eau se prépare plus vite.
+- Particle Core : les particules hors de la vue ne sont plus dessinées.
+- Forgiving Void : dans l'End, tomber dans le vide ramène au-dessus du dernier sol touché au lieu de tuer. La chute laisse au moins un demi-cœur.
+- Alpha Below : un vieux monde se cache sous la bedrock, à qui trouvera l'entrée.
+- Menu créatif : la recherche ne ferme plus le jeu quand la touche Maj de Create n'est attribuée à rien.
+- Lancement : réduire la fenêtre pendant le chargement ne ferme plus le jeu.
+- Livre de recettes : une infobulle en erreur ne ferme plus le jeu pendant une recherche.
 - Sophisticated Sorter : le bouton des réglages d'un inventaire ou d'un coffre ne déconnecte plus.
 - Quark : nouveaux blocs, animaux, biomes et petites améliorations. Son tri, sa table d'enchantement et son totem de mort sont coupés, nos mods s'en chargent déjà.
 - DeepNull Reforged (la suite de /dank/null) : un objet qui range des piles énormes et pose les blocs directement. Une fois plein, il détruit le surplus ramassé. Le niveau émeraude s'ouvre au palier 3, le partage à distance au palier 4.

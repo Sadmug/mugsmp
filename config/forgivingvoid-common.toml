@@ -1,0 +1,8 @@
+#Tomber dans le vide ne tue jamais : il reste au moins un demi-coeur.
+preventDeath = true
+triggerInOverworld = true
+#Dans le Nether, on retomberait sur le toit de bedrock.
+triggerInNether = false
+triggerInEnd = true
+#Dimensions qui gerent elles-memes leur vide, ou fermees par un plafond.
+dimensionDenyList = ["alpha_below:alpha_world", "dimdoors:limbo", "dimdoors:personal_pockets", "dimdoors:public_pockets", "dimdoors:dungeon_pockets", "undergarden:undergarden", "deeperdarker:otherside", "irons_spellbooks:pocket_dimension", "the_bumblezone:the_bumblezone", "mahoutsukai:reality_marble"]

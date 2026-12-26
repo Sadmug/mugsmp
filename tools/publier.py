@@ -17,6 +17,7 @@ Usage :  python tools/publier.py [--verifier] [--delai MINUTES] [--instance NOM]
   --delai      minutes d'attente avant l'arret (10 par defaut, 0 si personne ne joue)
   --instance   instance Prism ou trouver les mods (MugSMP-S3-test par defaut)
   --exaroton   vise le serveur exaroton au lieu de DatHost
+  --recuperer  prend les changements de GitHub sans toucher aux tiens, puis s'arrete
 """
 import argparse, hashlib, os, shutil, subprocess, sys, time, tomllib, urllib.request
 from pathlib import Path
@@ -26,6 +27,7 @@ import envoyer_serveur as srv
 
 ROOT = Path(__file__).resolve().parent.parent
 MRPACK = "MugSMP-S3-test.mrpack"
+RECREES = (MRPACK, "index.toml", "pack.toml")  # fichiers que l'outil sait refaire
 PACK_URL = "https://raw.githubusercontent.com/Sadmug/mugsmp/main/pack.toml"
 SANS_FENETRE = 0  # mis par l'application, pour ne pas ouvrir de console
 RAPPELS = (30, 20, 10, 5, 2, 1)  # minutes restantes auxquelles on previent
@@ -67,7 +69,72 @@ def verifier_depot():
         sys.exit("Il faut etre sur la branche main.")
     git("fetch", "origin", "main")
     if git("rev-list", "--count", "HEAD..origin/main") != "0":
-        sys.exit("GitHub a des changements que tu n'as pas. Fais d'abord : git pull")
+        sys.exit("GitHub a des changements que tu n'as pas. "
+                 "Clique d'abord sur « Récupérer le travail de l'autre », ou lance : python tools/publier.py --recuperer")
+
+
+def sans_empreinte(texte):
+    """pack.toml sans l'empreinte de l'index, qui change a chaque fois."""
+    return [ligne for ligne in texte.splitlines() if not ligne.startswith("hash = ")]
+
+
+def recuperer(instance="MugSMP-S3-test"):
+    """Prend les commits de GitHub sans perdre les changements locaux, ni rien committer.
+
+    Les fichiers de RECREES changent des deux cotes a chaque fois : ils sont refaits.
+    Un autre fichier modifie des deux cotes arrete tout avant la moindre ecriture.
+    """
+    if git("branch", "--show-current") != "main":
+        sys.exit("Il faut etre sur la branche main.")
+    git("fetch", "origin", "main")
+    if git("rev-list", "--count", "HEAD..origin/main") == "0":
+        print("Rien de nouveau sur GitHub.")
+        return
+    if git("rev-list", "--count", "origin/main..HEAD") != "0":
+        sys.exit("Tu as un commit pas encore envoye, et GitHub en a d'autres. Rien n'a ete touche : il faut les fusionner a la main.")
+
+    def noms(*args):
+        return {n for n in git(*args, "-z").split("\0") if n}
+
+    ici = noms("diff", "--name-only", "--no-renames", "HEAD") | noms("ls-files", "--others", "--exclude-standard")
+    github = noms("diff", "--name-only", "--no-renames", "HEAD", "origin/main")
+    minuscules = {n.lower() for n in github}
+    communs = sorted(n for n in ici if n.lower() in minuscules and n not in RECREES)
+    mien = (ROOT / "pack.toml").read_text(encoding="utf-8") if (ROOT / "pack.toml").is_file() else ""
+    avant, autre = git("show", "HEAD:pack.toml"), git("show", "origin/main:pack.toml")
+    pack_change = sans_empreinte(mien) != sans_empreinte(avant)
+    if pack_change and sans_empreinte(autre) != sans_empreinte(avant) and sans_empreinte(autre) != sans_empreinte(mien):
+        communs.append("pack.toml (version du pack, du jeu ou de NeoForge)")
+    if communs:
+        sys.exit("Vous avez modifie tous les deux :\n  " + "\n  ".join(communs[:15])
+                 + ("\n  ..." if len(communs) > 15 else "")
+                 + "\n\nRien n'a ete touche. Mettez-vous d'accord sur la version a garder.")
+
+    print("Nouveau sur GitHub :\n" + git("log", "--format=  %an : %s", "HEAD..origin/main"))
+    a_moi = [n for n in RECREES if n in ici]
+    copies = {n: (ROOT / n).read_bytes() for n in a_moi if (ROOT / n).is_file()}
+    try:
+        if a_moi:
+            git("restore", "--staged", "--worktree", "--source=HEAD", "--", *a_moi)
+        git("merge", "--ff-only", "origin/main")
+    except BaseException:
+        for nom, contenu in copies.items():
+            (ROOT / nom).write_bytes(contenu)
+        print("Tes fichiers ont ete remis comme avant.")
+        raise
+    if pack_change:
+        (ROOT / "pack.toml").write_bytes(copies["pack.toml"])
+    if not ici:
+        print("Recupere. Tu n'avais aucun changement de ton cote.")
+        return
+    try:
+        refaire_index()
+        completer_cache(instance)
+        lancer([("archive des joueurs", [sys.executable, "tools/build_client_pack.py", instance])])
+    except (SystemExit, OSError) as e:
+        sys.exit(f"{e}\nLe travail de l'autre est bien recupere et le tien est garde, "
+                 "mais l'index ou le .mrpack n'a pas pu etre refait. « Vérifier sans rien envoyer » les refera.")
+    print("Recupere. Tes changements sont toujours la, et rien n'est commit.")
 
 
 def refaire_index():
@@ -194,7 +261,11 @@ def main():
     options.add_argument("--delai", type=int, default=10)
     options.add_argument("--instance", default="MugSMP-S3-test")
     options.add_argument("--exaroton", action="store_true")
+    options.add_argument("--recuperer", action="store_true")
     o = options.parse_args()
+    if o.recuperer:
+        recuperer(o.instance)
+        return
     if not 0 <= o.delai <= 60:
         sys.exit("Le delai doit etre entre 0 et 60 minutes.")
     publier(o)
