@@ -3,7 +3,7 @@
 ## 25 décembre 2026 — Duels et fluidité
 
 - Guilde au spawn : un mur d'affiches et une réceptionniste ouvrent un écran avec les boss en 3D (lieu, conseil, prime). On prend la mission, on bat le boss, on revient valider. `/guilde` rappelle la mission en cours.
-- Guilde : les affiches disponibles sont accrochées sur les blocs du mur, avec le portrait du boss et la prime, éparpillées comme sur un vrai tableau. Un fanion annonce un boss qui ouvre un palier. Chacun voit les siennes : une demande validée disparaît, un nouveau palier en ajoute.
+- Guilde : les affiches disponibles sont accrochées au mur, éparpillées au hasard sans se toucher, avec le portrait du boss. Plus la prime est haute, plus l'affiche est grande ; un fanion annonce un boss qui ouvre un palier. Un clic droit sur le devant du mur ouvre la guilde. Chacun voit les siennes : une demande validée disparaît, un nouveau palier en ajoute.
 - Boss moins longs seul ou à deux : 35 % de vie en moins seul, environ 20 % à deux, presque rien à dix.
 - Après un boss : durée du combat, nombre de joueurs et plus gros frappeur dans le chat. Un conseil s'affiche au premier coup.
 - `/duel pseudo montant` : le gagnant prend les deux mises et personne ne perd ses affaires.
@@ -15,7 +15,7 @@
 - Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
 - Arbres de compétences (O) : mineur, bâtisseur, artisan, aventurier et mage s'affichent enfin.
 - Tome (L) : cliquer dans un autre écran après l'avoir refermé ne fait plus planter le jeu.
-- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.12, qui remplace le 1.2.5).
+- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.14, qui remplace le 1.2.5).
 - Coffres de Quark dans les menus : le jeu ne refabrique plus leur dessin à chaque image.
 - Bord de mer : les étoiles de mer, oursins et bouteilles posés au sol ne se dessinent plus au-delà de 24 blocs, et le terrain avec de l'eau se prépare plus vite.
 - Particle Core : les particules hors de la vue ne sont plus dessinées.

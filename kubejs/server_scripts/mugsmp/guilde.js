@@ -4,7 +4,7 @@
 //   /guilde placer   puis clique sur un bloc ou sur un personnage ;
 //   /guilde mur      puis clique sur deux coins opposés : tout le mur compte ;
 //   /guilde retirer  puis clique sur ce qu'il faut enlever.
-// Un clic droit ouvre alors l'écran des affiches (EcranGuilde, dans notre mod),
+// Casser un bloc du mur le retire aussi. Un clic droit sur la face des feuilles ouvre alors l'écran des affiches (EcranGuilde, dans notre mod),
 // avec le lieu, un conseil et la prime. Une affiche par boss et par joueur :
 //   1. on la prend (facultatif : la prime monte de moitié),
 //   2. on bat le boss, seul ou à plusieurs,
@@ -12,7 +12,8 @@
 // Tous les joueurs proches du boss à sa mort peuvent valider.
 //
 // Les affiches de chaque joueur sont aussi accrochées sur les blocs eux-mêmes
-// (MurGuilde, dans notre mod), du côté où l'administrateur a cliqué. Une demande
+// (MurGuilde, dans notre mod), du côté où l'administrateur a cliqué. Des murs
+// voisins ne font qu'un seul panneau, avec une feuille par boss. Une demande
 // validée disparaît du mur, un nouveau palier en ajoute.
 //
 // En créatif et accroupi, le clic garde son effet normal : pour remplir un
@@ -71,7 +72,8 @@ let mugsmpGuildeCombats = {}
 let mugsmpGuildeConseils = {}
 let mugsmpGuildePanne = false
 // Murs et personnages, gardés en mémoire : le fichier n'est pas relu à chaque
-// clic de chaque joueur. Un mur : 'dimension x1 y1 z1 x2 y2 z2 face'.
+// clic de chaque joueur. Un mur : 'dimension x1 y1 z1 x2 y2 z2 face', puis les
+// blocs qui n'en font plus partie, 'x,y,z' chacun. Un bloc n'est que dans un mur.
 let mugsmpGuildeLieux = null
 // Dernières feuilles envoyées à chaque joueur : rien ne part sans changement.
 let mugsmpGuildeFeuilles = {}
@@ -163,7 +165,9 @@ function mugsmpGuildeAccrocher(serveur) {
 }
 
 ServerEvents.tick(event => {
-  if (event.server.tickCount % 60 === 0) mugsmpGuildeAccrocher(event.server)
+  if (event.server.tickCount % 60 !== 0) return
+  mugsmpGuildeVerifier(event.server)
+  mugsmpGuildeAccrocher(event.server)
 })
 
 PlayerEvents.loggedIn(event => {
@@ -273,8 +277,87 @@ function mugsmpGuildeEnregistrer(changer) {
 function mugsmpGuildeDansMur(mur, dimension, x, y, z) {
   let m = mur.split(' ')
   return m[0] === dimension && x >= Number(m[1]) && y >= Number(m[2]) && z >= Number(m[3]) &&
-    x <= Number(m[4]) && y <= Number(m[5]) && z <= Number(m[6])
+    x <= Number(m[4]) && y <= Number(m[5]) && z <= Number(m[6]) && m.indexOf(x + ',' + y + ',' + z) < 0
 }
+
+// Le mur sans les blocs que "retire" désigne, ou null s'il n'en reste aucun.
+function mugsmpGuildeTrouer(mur, retire) {
+  let m = mur.split(' ')
+  let trous = {}
+  m.slice(8).forEach(trou => { trous[trou] = true })
+  let reste = false
+  for (let x = Number(m[1]); x <= Number(m[4]); x++) {
+    for (let y = Number(m[2]); y <= Number(m[5]); y++) {
+      for (let z = Number(m[3]); z <= Number(m[6]); z++) {
+        let cle = x + ',' + y + ',' + z
+        if (trous[cle]) continue
+        if (retire(x, y, z)) m.push(cle)
+        else reste = true
+      }
+    }
+  }
+  return reste ? m.join(' ') : null
+}
+
+// Retire des blocs de tous les murs d'une dimension. Vrai si quelque chose a changé.
+function mugsmpGuildeRetirer(dimension, retire) {
+  let avant = mugsmpGuildeLieux.murs
+  let apres = avant.map(mur => mur.split(' ')[0] === dimension && mur.split(' ').length > 7 ? mugsmpGuildeTrouer(mur, retire) : mur).filter(mur => mur !== null)
+  if (apres.join(';') === avant.join(';')) return false
+  mugsmpGuildeEnregistrer(etat => { etat.murs = apres })
+  return true
+}
+
+// Les blocs partis autrement qu'à la main (explosion, piston, commande), et les
+// murs d'avant : sans côté, ou posés l'un sur l'autre. Seulement près d'un joueur.
+let mugsmpGuildeVerifPanne = false
+function mugsmpGuildeVerifier(serveur) {
+  if (mugsmpGuildeVerifPanne || mugsmpGuildePanne) return
+  try {
+    if (mugsmpGuildeLieux === null) mugsmpGuildeEnregistrer(() => {})
+    let avant = mugsmpGuildeLieux.murs
+    if (avant.length === 0) return
+    let apres = avant.map((mur, rang) => {
+      let m = mur.split(' ')
+      let bas = [Number(m[1]), Number(m[2]), Number(m[3])]
+      let haut = [Number(m[4]), Number(m[5]), Number(m[6])]
+      let proche = null
+      serveur.players.forEach(joueur => {
+        if (proche || String(joueur.level.dimension) !== m[0]) return
+        let ou = [joueur.x, joueur.y, joueur.z]
+        if (ou.every((v, i) => v > bas[i] - 32 && v < haut[i] + 33)) proche = joueur
+      })
+      if (!proche) return mur
+      if (m.length < 8) mur += ' ' + mugsmpGuildeCote(proche, bas, haut, '')
+      let dessus = avant.slice(rang + 1).filter(autre => {
+        let a = autre.split(' ')
+        return a[0] === m[0] && [0, 1, 2].every(i => Number(a[i + 1]) <= haut[i] && Number(a[i + 4]) >= bas[i])
+      })
+      let niveau = proche.level
+      return mugsmpGuildeTrouer(mur, (x, y, z) => dessus.some(autre => mugsmpGuildeDansMur(autre, m[0], x, y, z)) || niveau.getBlock(x, y, z).blockState.isAir())
+    }).filter(mur => mur !== null)
+    if (apres.join(';') !== avant.join(';')) mugsmpGuildeEnregistrer(etat => { etat.murs = apres })
+  } catch (erreur) {
+    mugsmpGuildeVerifPanne = true
+    console.error('MugSMP : vérification des murs de la guilde coupée. ' + erreur)
+  }
+}
+
+// En dernier : un bloc protégé que personne n'a pu casser reste sur le panneau.
+NativeEvents.onEvent('lowest', 'net.neoforged.neoforge.event.level.BlockEvent$BreakEvent', event => {
+  if (mugsmpGuildePanne || mugsmpGuildeLieux === null || mugsmpGuildeLieux.murs.length === 0 || event.isCanceled()) return
+  try {
+    let joueur = event.getPlayer()
+    let bloc = event.getPos()
+    let ici = [Number(bloc.getX()), Number(bloc.getY()), Number(bloc.getZ())]
+    let dimension = String(joueur.level.dimension)
+    if (!mugsmpGuildeLieux.murs.some(mur => mugsmpGuildeDansMur(mur, dimension, ici[0], ici[1], ici[2]))) return
+    if (mugsmpGuildeRetirer(dimension, (x, y, z) => x === ici[0] && y === ici[1] && z === ici[2])) mugsmpGuildeAccrocher(joueur.server)
+  } catch (erreur) {
+    // La vérification régulière rattrapera ce bloc.
+    console.error('MugSMP : bloc de la guilde cassé. ' + erreur)
+  }
+})
 
 // Côté du mur qui porte les feuilles : la face cliquée. Cliqué par-dessus, par-dessous
 // ou sur la tranche d'un mur, c'est le grand côté tourné vers le joueur.
@@ -315,8 +398,13 @@ function mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z, face) {
     return
   }
   let mur = [dimension].concat(bas).concat(haut).join(' ')
-  // Le même mur refait : seul le côté des feuilles change.
-  mugsmpGuildeEnregistrer(etat => { etat.murs = etat.murs.filter(autre => autre !== mur && autre.indexOf(mur + ' ') !== 0).concat([mur + ' ' + mugsmpGuildeCote(joueur, bas, haut, face)]) })
+  mur += ' ' + mugsmpGuildeCote(joueur, bas, haut, face)
+  // Le nouveau mur prend ses blocs aux anciens : jamais deux couches de feuilles.
+  mugsmpGuildeEnregistrer(etat => {
+    etat.murs = etat.murs.map(autre => autre.split(' ').length > 7 ? autre : autre + ' ' + mugsmpGuildeCote(joueur, bas, haut, ''))
+      .map(autre => mugsmpGuildeTrouer(autre, (a, b, c) => mugsmpGuildeDansMur(mur, autre.split(' ')[0], a, b, c)))
+      .filter(autre => autre !== null).concat([mur])
+  })
   mugsmpGuildeAccrocher(joueur.server)
   joueur.tell('§d[Guilde]§r ' + (taille > 1 ? 'Mur de ' + taille + ' blocs enregistré.' : 'Ce bloc est maintenant un panneau de la guilde.'))
 }
@@ -374,8 +462,26 @@ mugsmpGuildeEcouter('RightClickBlock', event => {
   let y = Number(bloc.getY())
   let z = Number(bloc.getZ())
   let face = String(event.getFace())
-  mugsmpGuildeClic(event, mugsmpGuildeLieux.murs.some(mur => mugsmpGuildeDansMur(mur, dimension, x, y, z)), (joueur, attente) =>
-    mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z, face))
+  // Lire les affiches passe par le clic sur la face des feuilles, plus bas. Ici, seulement
+  // l'administrateur qui choisit des blocs.
+  mugsmpGuildeClic(event, false, (joueur, attente) => mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z, face))
+})
+
+// Clic sur la face des feuilles, trouvé par le jeu du joueur (MurGuilde) : 'x y z face'.
+NetworkEvents.dataReceived('mugsmp_guilde_mur', event => {
+  let joueur = event.player
+  let m = String(event.data.getString('bloc')).split(' ')
+  let ici = m.slice(0, 3).map(Number)
+  if (mugsmpGuildePanne || mugsmpGuildeLieux === null || m.length !== 4 || ici.some(isNaN) || !joueur.isAlive() || joueur.isSpectator()) return
+  let dx = joueur.x - ici[0]
+  let dy = joueur.y - ici[1]
+  let dz = joueur.z - ici[2]
+  if (dx * dx + dy * dy + dz * dz > MUGSMP_GUILDE_PORTEE * MUGSMP_GUILDE_PORTEE) return
+  let dimension = String(joueur.level.dimension)
+  if (!mugsmpGuildeLieux.murs.some(mur => mugsmpGuildeDansMur(mur, dimension, ici[0], ici[1], ici[2]))) return
+  let attente = mugsmpGuildeAttente[String(joueur.username)]
+  if (attente) mugsmpGuildePoserBloc(joueur, attente, dimension, ici[0], ici[1], ici[2], m[3])
+  else mugsmpGuildeOuvrir(joueur)
 })
 
 // Le jeu envoie deux événements par clic sur un personnage, presque ensemble.
@@ -472,6 +578,7 @@ ServerEvents.commandRegistry(event => {
     }
     // Après une erreur, la commande relance la guilde sans redémarrer.
     mugsmpGuildePanne = false
+    mugsmpGuildeVerifPanne = false
     mugsmpGuildeAttente[String(contexte.source.getPlayer().username)] = { geste: geste, coin: null }
     contexte.source.sendSystemMessage(Text.of(phrase))
     return 1

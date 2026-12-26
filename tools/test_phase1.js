@@ -178,7 +178,8 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
 // Guilde : chaque affiche a un nom, un lieu, un conseil et une place.
 {
   const capteur = new Proxy({}, {get: () => noop})
-  const monde = vm.createContext({global: Object.freeze({}), console, JsonIO: {read: () => null, write: noop}, LootJS: {modifiers: noop}, Item: {of: x => x}, Text: {of: x => x}, ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, BlockEvents: capteur, NetworkEvents: capteur, NativeEvents: {onEvent: noop}, Java: {loadClass: () => { throw Error('pas de jeu ici') }}})
+  const clics = {}
+  const monde = vm.createContext({global: Object.freeze({}), console, JsonIO: {read: () => null, write: noop}, LootJS: {modifiers: noop}, Item: {of: x => x}, Text: {of: x => x}, ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, BlockEvents: capteur, NetworkEvents: {dataReceived: (canal, f) => { clics[canal] = f }}, NativeEvents: {onEvent: noop}, Java: {loadClass: () => { throw Error('pas de jeu ici') }}})
   for (const nom of ['commun', 'paliers', 'pistes', 'quetes_boss', 'geants', 'guilde']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + nom + '.js', 'utf8'), monde, {filename: nom})
   const lire = code => vm.runInContext(code, monde)
   const ids = Object.keys(lire('MUGSMP_GUILDE_BOSS'))
@@ -218,6 +219,31 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
     assert.equal(recus.at(-1).murs.join(), etat.murs.join())
   }
   assert(monde.mugsmpGuildeDansMur(etat.murs[0], 'minecraft:overworld', 2, 65, 0))
+  // Un bloc cassé quitte le panneau ; le dernier emporte le mur.
+  monde.mugsmpGuildeEnregistrer(noop)
+  assert(monde.mugsmpGuildeRetirer('minecraft:overworld', (x, y, z) => x === 2 && y === 65 && z === 0))
+  assert(!monde.mugsmpGuildeRetirer('minecraft:overworld', (x, y, z) => x === 2 && y === 65 && z === 0))
+  assert.equal(etat.murs[0], 'minecraft:overworld 0 64 0 4 66 0 north 2,65,0')
+  assert(!monde.mugsmpGuildeDansMur(etat.murs[0], 'minecraft:overworld', 2, 65, 0))
+  assert(monde.mugsmpGuildeDansMur(etat.murs[0], 'minecraft:overworld', 3, 65, 0))
+  // Un mur posé en partie sur un autre lui prend ses blocs, dans la même dimension seulement.
+  etat.murs = ['minecraft:the_nether 0 64 0 4 66 0 north', 'minecraft:overworld 0 64 0 1 64 0 north']
+  monde.mugsmpGuildePoserBloc(ana, {geste: 'placer', coin: null}, 'minecraft:overworld', 1, 64, 0, 'south')
+  assert.equal(etat.murs.join(';'), 'minecraft:the_nether 0 64 0 4 66 0 north;minecraft:overworld 0 64 0 1 64 0 north 1,64,0;minecraft:overworld 1 64 0 1 64 0 south')
+  // Vérification : côté donné, doublons et air retirés, rien loin des joueurs.
+  const place = {...ana, x: 0, y: 64, z: 5, level: {dimension: 'minecraft:overworld', getBlock: x => ({blockState: {isAir: () => x === 3}})}}
+  etat.murs = ['minecraft:overworld 0 64 0 3 64 0', 'minecraft:overworld 0 64 0 0 64 0 north', 'minecraft:overworld 500 64 0 503 64 0']
+  monde.mugsmpGuildeEnregistrer(noop)
+  monde.mugsmpGuildeVerifier({players: [place]})
+  assert.equal(etat.murs.join(';'), 'minecraft:overworld 0 64 0 3 64 0 south 0,64,0 3,64,0;minecraft:overworld 0 64 0 0 64 0 north;minecraft:overworld 500 64 0 503 64 0')
+  assert.equal(lire('mugsmpGuildeVerifPanne'), false)
+  // Clic sur une feuille : ouvre de près, sur un bloc du panneau, et rien d'autre.
+  const ouverts = []
+  monde.mugsmpGuildeOuvrir = () => ouverts.push(1)
+  const clic = bloc => clics.mugsmp_guilde_mur({player: {...place, isAlive: () => true, isSpectator: () => false}, data: {getString: () => bloc}})
+  for (const bloc of ['1 64 0 south', '0 64 0 north', '3 64 0 south', '500 64 0 south', 'x 64 0 south', '']) clic(bloc)
+  assert.equal(ouverts.length, 2)
+  etat.murs = ['minecraft:overworld 0 64 0 4 66 0 north']
   // Dessus, dessous ou tranche : le grand côté, face au joueur, même s'il est loin sur le côté.
   for (const [x, z, bas, haut, face, attendu] of [
     [9, 2, [0, 64, 0], [4, 66, 0], 'up', 'south'], [9, -2, [0, 64, 0], [4, 66, 0], 'east', 'north'],

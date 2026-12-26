@@ -7,8 +7,12 @@ import com.mojang.math.Axis;
 import java.util.ArrayList;
 import java.util.Arrays;
 import java.util.HashMap;
+import java.util.HashSet;
+import java.util.LinkedHashMap;
 import java.util.List;
 import java.util.Map;
+import java.util.Set;
+import java.util.function.Consumer;
 import net.minecraft.client.Minecraft;
 import net.minecraft.client.gui.Font;
 import net.minecraft.client.multiplayer.ClientLevel;
@@ -24,12 +28,14 @@ import net.minecraft.resources.ResourceLocation;
 import net.minecraft.world.item.ItemDisplayContext;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.phys.AABB;
+import net.minecraft.world.phys.BlockHitResult;
 import net.minecraft.world.phys.Vec3;
 import net.minecraft.world.phys.shapes.VoxelShape;
 import net.neoforged.api.distmarker.Dist;
 import net.neoforged.bus.api.SubscribeEvent;
 import net.neoforged.fml.common.EventBusSubscriber;
 import net.neoforged.neoforge.client.event.ClientPlayerNetworkEvent;
+import net.neoforged.neoforge.client.event.InputEvent;
 import net.neoforged.neoforge.client.event.RenderFrameEvent;
 import net.neoforged.neoforge.client.event.RenderLevelStageEvent;
 import org.joml.Matrix4f;
@@ -39,7 +45,8 @@ import org.slf4j.LoggerFactory;
 /**
  * Les feuilles accrochées sur les blocs de la guilde. guilde.js (serveur)
  * envoie les murs et les affiches de ce joueur ; elles sont dessinées par-dessus
- * les blocs, qui ne changent pas. Les textures viennent du jeu. Chaque boss est
+ * les blocs, qui ne changent pas. Les murs voisins ne font qu'un seul panneau, et
+ * seul un clic sur la face des feuilles ouvre la guilde. Les textures viennent du jeu. Chaque boss est
  * photographié une seule fois : le mur ne dessine pas des dizaines de modèles.
  */
 @EventBusSubscriber(modid = "mugsmp_correctif", value = Dist.CLIENT)
@@ -53,23 +60,21 @@ public final class MurGuilde {
     private static final double LOIN = 64;
     private static final double LISIBLE = 24;
     /** Une feuille mesure 66 x 86 unités, et un bloc 100. */
-    private static final float DEMI_LARGEUR = 33F;
-    private static final float DEMI_HAUTEUR = 43F;
-    /** Longueur de la pointe d'un fanion. */
-    private static final float POINTE = 14F;
-    /** Place à garder pour une feuille, en blocs : elle peut être penchée ou en fanion. */
-    private static final float PLACE_LARGEUR = 0.74F;
-    private static final float PLACE_HAUTEUR = 1.02F;
-    private static final float TAILLE_MAX = 1.35F;
-    /** Au plus 3 x 3 feuilles par bloc, sinon plus rien n'est lisible. */
-    private static final int SERRE = 3;
+    private static final float DEMI_LARGEUR = Eparpillage.DEMI_LARGEUR;
+    private static final float DEMI_HAUTEUR = Eparpillage.DEMI_HAUTEUR;
+    private static final float POINTE = Eparpillage.POINTE;
+    /** Taille de la feuille la moins payée et de la mieux payée. */
+    private static final float MAL_PAYEE = 0.72F;
+    private static final float BIEN_PAYEE = 1.3F;
+    /** Des murs plus proches que ça se partagent les feuilles : pas deux fois le même boss. */
+    private static final double VOISINS = 16;
 
     static final class Feuille {
         String id;
         String nom;
         String icone;
         int prime;
-        /** Boss qui ouvre un palier : sa feuille est un fanion, plus grande que les autres. */
+        /** Boss qui ouvre un palier : sa feuille est un fanion. */
         boolean requis;
         /** libre, prise ou vaincue. */
         String etat;
@@ -86,21 +91,21 @@ public final class MurGuilde {
         Feuille[] affiches;
     }
 
-    private record Mur(String dimension, BlockPos bas, BlockPos haut, List<Direction> faces, AABB boite) {
-        /** "dimension x1 y1 z1 x2 y2 z2 face" ; les murs d'avant n'ont pas de face. */
+    /** "dimension x1 y1 z1 x2 y2 z2 face" puis les blocs retirés, "x,y,z" chacun. */
+    private record Mur(String dimension, BlockPos bas, BlockPos haut, Direction face, Set<BlockPos> trous, AABB boite) {
         static Mur lire(String texte) {
             String[] m = texte.split(" ");
             BlockPos bas = new BlockPos(Integer.parseInt(m[1]), Integer.parseInt(m[2]), Integer.parseInt(m[3]));
             BlockPos haut = new BlockPos(Integer.parseInt(m[4]), Integer.parseInt(m[5]), Integer.parseInt(m[6]));
             Direction face = m.length > 7 ? Direction.byName(m[7]) : null;
-            boolean platX = bas.getX() == haut.getX();
-            boolean platZ = bas.getZ() == haut.getZ();
-            List<Direction> faces;
-            if (face != null && face.getAxis().isHorizontal()) faces = List.of(face);
-            else if (platZ && !platX) faces = List.of(Direction.NORTH, Direction.SOUTH);
-            else if (platX && !platZ) faces = List.of(Direction.EAST, Direction.WEST);
-            else faces = List.of(Direction.NORTH, Direction.SOUTH, Direction.EAST, Direction.WEST);
-            return new Mur(m[0], bas, haut, faces, AABB.encapsulatingFullBlocks(bas, haut).inflate(0.5));
+            // Le serveur donne vite un côté aux murs d'avant, qui n'en ont pas.
+            if (face == null || face.getAxis().isVertical()) face = bas.getX() == haut.getX() && bas.getZ() != haut.getZ() ? Direction.WEST : Direction.NORTH;
+            Set<BlockPos> trous = new HashSet<>();
+            for (int i = 8; i < m.length; i++) {
+                String[] p = m[i].split(",");
+                trous.add(new BlockPos(Integer.parseInt(p[0]), Integer.parseInt(p[1]), Integer.parseInt(p[2])));
+            }
+            return new Mur(m[0], bas, haut, face, trous, AABB.encapsulatingFullBlocks(bas, haut));
         }
 
         boolean contient(BlockPos p) {
@@ -113,9 +118,16 @@ public final class MurGuilde {
     private record Place(Feuille feuille, Vec3 centre, Direction face, float fond, float angle, float echelle, int lumiere) {
     }
 
+    /** Tous les blocs voisins d'un même plan, et les feuilles posées dessus. */
+    private record Panneau(AABB boite, List<Place> places) {
+    }
+
     private static List<Mur> murs = List.of();
     private static Feuille[] feuilles = {};
-    private static List<List<Place>> places = List.of();
+    private static List<Panneau> panneaux = List.of();
+    /** Places déjà tirées au sort : elles ne changent que si le panneau ou les feuilles changent. */
+    private static Map<String, List<Eparpillage.Pose>> tirages = Map.of();
+    private static Consumer<String> envoyer = clic -> { };
     private static ClientLevel monde;
     private static long prochain;
     private static boolean panne;
@@ -135,12 +147,13 @@ public final class MurGuilde {
     }
 
     /** Appelé par le script client à chaque changement. */
-    public static void recevoir(String json) {
+    public static void recevoir(String json, Consumer<String> clic) {
         Minecraft.getInstance().execute(() -> {
             try {
                 Donnees recues = new Gson().fromJson(json, Donnees.class);
                 murs = Arrays.stream(recues.murs).map(Mur::lire).toList();
                 feuilles = recues.affiches;
+                envoyer = clic;
                 prochain = 0;
             } catch (RuntimeException erreur) {
                 couper(erreur);
@@ -152,7 +165,8 @@ public final class MurGuilde {
     static void deconnexion(ClientPlayerNetworkEvent.LoggingOut event) {
         murs = List.of();
         feuilles = new Feuille[0];
-        places = List.of();
+        panneaux = List.of();
+        tirages = Map.of();
         monde = null;
         for (Image image : images.values()) {
             if (image.texture() != null) Minecraft.getInstance().getTextureManager().release(image.texture());
@@ -164,12 +178,12 @@ public final class MurGuilde {
     @SubscribeEvent
     static void photographier(RenderFrameEvent.Pre event) {
         Minecraft jeu = Minecraft.getInstance();
-        if (panne || places.isEmpty() || jeu.level == null || jeu.level != monde || jeu.player == null) return;
+        if (panne || panneaux.isEmpty() || jeu.level == null || jeu.level != monde || jeu.player == null) return;
         long temps = System.nanoTime() / 1_000_000L;
         if (temps < prochainePhoto) return;
-        for (int i = 0; i < places.size(); i++) {
-            if (places.get(i).isEmpty() || murs.get(i).boite().distanceToSqr(jeu.player.position()) > LISIBLE * LISIBLE) continue;
-            for (Place p : places.get(i)) {
+        for (Panneau panneau : panneaux) {
+            if (panneau.boite().distanceToSqr(jeu.player.position()) > LISIBLE * LISIBLE) continue;
+            for (Place p : panneau.places()) {
                 String id = p.feuille().id;
                 if (images.containsKey(id)) continue;
                 images.put(id, SANS_IMAGE);
@@ -216,11 +230,11 @@ public final class MurGuilde {
             }
             MultiBufferSource.BufferSource encre = jeu.renderBuffers().bufferSource();
             boolean dessine = false;
-            for (int i = 0; i < places.size(); i++) {
-                List<Place> liste = places.get(i);
-                if (liste.isEmpty() || !event.getFrustum().isVisible(murs.get(i).boite())) continue;
+            for (Panneau panneau : panneaux) {
+                List<Place> liste = panneau.places();
+                if (liste.isEmpty() || !event.getFrustum().isVisible(panneau.boite())) continue;
                 dessine = true;
-                boolean lisible = murs.get(i).boite().distanceToSqr(oeil) < LISIBLE * LISIBLE;
+                boolean lisible = panneau.boite().distanceToSqr(oeil) < LISIBLE * LISIBLE;
                 // Par couche et pas par feuille : bien moins de changements de texture.
                 couche(liste, oeil, (pile, p) -> ombre(pile, p, encre));
                 couche(liste, oeil, (pile, p) -> papier(pile, p, encre, -1));
@@ -236,37 +250,143 @@ public final class MurGuilde {
         }
     }
 
+    // --- Clic : sur la face des feuilles, entre elles aussi. Le dos et les côtés
+    // restent ceux d'un bloc normal.
+
+    @SubscribeEvent
+    static void cliquer(InputEvent.InteractionKeyMappingTriggered event) {
+        Minecraft jeu = Minecraft.getInstance();
+        if (!event.isUseItem() || jeu.player == null || jeu.level == null || jeu.player.isSpectator()) return;
+        if (jeu.player.isCreative() && jeu.player.isShiftKeyDown()) return;
+        if (!(jeu.hitResult instanceof BlockHitResult vise) || vise.getType() != BlockHitResult.Type.BLOCK) return;
+        BlockPos bloc = vise.getBlockPos();
+        if (!surPanneau(jeu.level, bloc, vise.getDirection())) return;
+        event.setSwingHand(true);
+        event.setCanceled(true);
+        envoyer.accept(bloc.getX() + " " + bloc.getY() + " " + bloc.getZ() + " " + vise.getDirection().getName());
+    }
+
+    private static boolean surPanneau(ClientLevel level, BlockPos bloc, Direction face) {
+        String dimension = level.dimension().location().toString();
+        for (Mur mur : murs) {
+            if (mur.face() == face && mur.dimension().equals(dimension) && mur.contient(bloc) && !mur.trous().contains(bloc)) return true;
+        }
+        return false;
+    }
+
     // --- Où va chaque feuille
 
     private static void placer(ClientLevel level, Vec3 oeil) {
         String dimension = level.dimension().location().toString();
-        List<List<Place>> tout = new ArrayList<>();
-        for (Mur mur : murs) {
-            List<Place> liste = new ArrayList<>();
-            if (mur.dimension().equals(dimension) && mur.boite().distanceToSqr(oeil) < LOIN * LOIN) {
-                for (Direction face : mur.faces()) accrocher(level, mur, face, liste);
+        List<Mur> reste = new ArrayList<>(murs.stream().filter(mur -> mur.dimension().equals(dimension)).toList());
+        List<Panneau> tout = new ArrayList<>();
+        Map<String, List<Eparpillage.Pose>> tires = new HashMap<>();
+        while (!reste.isEmpty()) {
+            List<Mur> groupe = new ArrayList<>(List.of(reste.removeFirst()));
+            for (int i = 0; i < groupe.size(); i++) {
+                AABB autour = groupe.get(i).boite().inflate(VOISINS);
+                for (Mur autre : List.copyOf(reste)) {
+                    if (!autour.intersects(autre.boite())) continue;
+                    reste.remove(autre);
+                    groupe.add(autre);
+                }
             }
-            tout.add(liste);
+            if (groupe.stream().anyMatch(mur -> mur.boite().distanceToSqr(oeil) < LOIN * LOIN)) accrocher(level, groupe, tout, tires);
         }
-        places = tout;
+        panneaux = tout;
+        tirages = tires;
     }
 
-    private static void accrocher(ClientLevel level, Mur mur, Direction face, List<Place> liste) {
-        List<BlockPos> blocs = new ArrayList<>();
-        for (BlockPos p : BlockPos.betweenClosed(mur.bas(), mur.haut())) {
-            BlockPos devant = p.relative(face);
-            if (mur.contient(devant) || level.getBlockState(p).getShape(level, p).isEmpty()) continue;
-            if (level.getBlockState(devant).isFaceSturdy(level, devant, face.getOpposite())) continue;
-            blocs.add(p.immutable());
+    /** Un plan du monde : une face et sa profondeur. */
+    private record Plan(Direction face, int profondeur) {
+    }
+
+    private static int gauche(Direction droite, BlockPos p) {
+        return p.getX() * droite.getStepX() + p.getZ() * droite.getStepZ();
+    }
+
+    private static void accrocher(ClientLevel level, List<Mur> groupe, List<Panneau> tout, Map<String, List<Eparpillage.Pose>> tires) {
+        // Les blocs voisins du même plan fusionnent, quel que soit le mur d'où ils viennent.
+        Map<Plan, Set<BlockPos>> plans = new LinkedHashMap<>();
+        for (Mur mur : groupe) {
+            Direction face = mur.face();
+            for (BlockPos p : BlockPos.betweenClosed(mur.bas(), mur.haut())) {
+                BlockPos devant = p.relative(face);
+                if (mur.trous().contains(p) || mur.contient(devant) || level.getBlockState(p).getShape(level, p).isEmpty()) continue;
+                if (level.getBlockState(devant).isFaceSturdy(level, devant, face.getOpposite())) continue;
+                plans.computeIfAbsent(new Plan(face, face.getAxis() == Direction.Axis.X ? p.getX() : p.getZ()), plan -> new HashSet<>()).add(p.immutable());
+            }
         }
-        if (blocs.isEmpty()) return;
-        // Mur plein : les feuilles s'éparpillent sur toute sa surface. Mur à trous,
-        // en partie couvert ou irrégulier : elles restent chacune sur un bloc.
+        List<Plan> faces = List.copyOf(plans.keySet());
+        List<Eparpillage.Surface> surfaces = new ArrayList<>();
+        List<BlockPos> coins = new ArrayList<>();
+        StringBuilder cle = new StringBuilder();
+        for (Plan plan : faces) {
+            Direction droite = plan.face().getCounterClockWise();
+            Set<BlockPos> blocs = plans.get(plan);
+            int u1 = Integer.MAX_VALUE, u2 = Integer.MIN_VALUE, y1 = Integer.MAX_VALUE, y2 = Integer.MIN_VALUE;
+            for (BlockPos p : blocs) {
+                u1 = Math.min(u1, gauche(droite, p));
+                u2 = Math.max(u2, gauche(droite, p));
+                y1 = Math.min(y1, p.getY());
+                y2 = Math.max(y2, p.getY());
+            }
+            int large = u2 - u1 + 1;
+            boolean[] libre = new boolean[large * (y2 - y1 + 1)];
+            for (BlockPos p : blocs) libre[(p.getY() - y1) * large + gauche(droite, p) - u1] = true;
+            surfaces.add(new Eparpillage.Surface(large, y2 - y1 + 1, libre));
+            boolean enX = plan.face().getAxis() == Direction.Axis.X;
+            coins.add(new BlockPos(enX ? plan.profondeur() : u1 * droite.getStepX(), y1, enX ? u1 * droite.getStepZ() : plan.profondeur()));
+            cle.append(plan).append(coins.getLast()).append(large).append(Arrays.toString(libre));
+        }
+        int graine = cle.toString().hashCode();
+        int moins = Arrays.stream(feuilles).mapToInt(f -> f.prime).min().orElse(0);
+        int plus = Arrays.stream(feuilles).mapToInt(f -> f.prime).max().orElse(0);
+        List<Eparpillage.Demande> demandes = new ArrayList<>();
+        for (Feuille f : feuilles) {
+            float paie = plus == moins ? 0.5F : (float) Math.sqrt((f.prime - moins) / (double) (plus - moins));
+            demandes.add(new Eparpillage.Demande(f.id, MAL_PAYEE + (BIEN_PAYEE - MAL_PAYEE) * paie, f.requis));
+        }
+        String signature = cle.append(demandes).toString();
+        List<Eparpillage.Pose> poses = tirages.get(signature);
+        if (poses == null) poses = Eparpillage.placer(surfaces, demandes, graine);
+        tires.put(signature, poses);
+
+        List<List<Place>> listes = new ArrayList<>();
+        for (Plan plan : faces) listes.add(new ArrayList<>());
+        for (Eparpillage.Pose pose : poses) {
+            Plan plan = faces.get(pose.surface());
+            listes.get(pose.surface()).add(poser(level, plan, coins.get(pose.surface()), plans.get(plan), feuilles[pose.demande()], pose));
+        }
+        for (int i = 0; i < listes.size(); i++) {
+            List<BlockPos> blocs = List.copyOf(plans.get(faces.get(i)));
+            AABB boite = new AABB(blocs.getFirst());
+            for (BlockPos p : blocs) boite = boite.minmax(new AABB(p));
+            tout.add(new Panneau(boite.inflate(0.5), listes.get(i)));
+        }
+    }
+
+    private static Place poser(ClientLevel level, Plan plan, BlockPos coin, Set<BlockPos> blocs, Feuille f, Eparpillage.Pose pose) {
+        Direction face = plan.face();
         Direction droite = face.getCounterClockWise();
-        int large = 1 + (droite.getAxis() == Direction.Axis.X ? mur.haut().getX() - mur.bas().getX() : mur.haut().getZ() - mur.bas().getZ());
-        int haut = 1 + mur.haut().getY() - mur.bas().getY();
-        if (blocs.size() == large * haut) eparpiller(level, blocs, face, droite, large, haut, liste);
-        else parBloc(level, blocs, face, liste);
+        // Milieu du bloc en bas à gauche, puis le chemin jusqu'au centre de la feuille.
+        Vec3 centre = Vec3.atCenterOf(coin).add(droite.getStepX() * (pose.x() - 0.5), pose.y() - 0.5, droite.getStepZ() * (pose.x() - 0.5));
+        // Elle peut couvrir plusieurs blocs : elle passe devant le plus épais.
+        double bord = 0;
+        float[] forme = Eparpillage.forme(pose, f.requis);
+        for (BlockPos p : blocs) {
+            int x = gauche(droite, p) - gauche(droite, coin);
+            int y = p.getY() - coin.getY();
+            boolean droiteDe = false, gaucheDe = false, dessus = false, dessous = false;
+            for (int i = 0; i < forme.length; i += 2) {
+                gaucheDe |= forme[i] < x + 1;
+                droiteDe |= forme[i] > x;
+                dessous |= forme[i + 1] < y + 1;
+                dessus |= forme[i + 1] > y;
+            }
+            if (gaucheDe && droiteDe && dessous && dessus) bord = Math.max(bord, bord(level, p, face));
+        }
+        return new Place(f, centre, face, (float) bord - 0.5F, pose.angle(), pose.echelle(), lumiere(level, BlockPos.containing(centre), face, bord));
     }
 
     private static double bord(ClientLevel level, BlockPos bloc, Direction face) {
@@ -276,83 +396,6 @@ public final class MurGuilde {
 
     private static int lumiere(ClientLevel level, BlockPos bloc, Direction face, double bord) {
         return LevelRenderer.getLightColor(level, bord < 0.99 ? bloc : bloc.relative(face));
-    }
-
-    private static void eparpiller(ClientLevel level, List<BlockPos> blocs, Direction face, Direction droite, int large, int haut, List<Place> liste) {
-        // Des cases en réserve : quand une feuille s'en va, les autres ne bougent pas.
-        int cases = (feuilles.length + 3) / 4 * 4;
-        float l = large - 0.1F;
-        float h = haut - 0.1F;
-        int rangs = 1;
-        float taille = 0;
-        for (int r = 1; r <= cases; r++) {
-            float t = Math.min(l / ((cases + r - 1) / r) / PLACE_LARGEUR, h / r / PLACE_HAUTEUR);
-            if (t > taille) {
-                taille = t;
-                rangs = r;
-            }
-        }
-        taille = Math.min(taille, TAILLE_MAX);
-        int colonnes = (cases + rangs - 1) / rangs;
-        float caseL = l / colonnes;
-        float caseH = h / rangs;
-        double bord = 0;
-        double milieuX = 0;
-        double milieuY = 0;
-        double milieuZ = 0;
-        for (BlockPos b : blocs) {
-            bord = Math.max(bord, bord(level, b, face));
-            milieuX += (b.getX() + 0.5) / blocs.size();
-            milieuY += (b.getY() + 0.5) / blocs.size();
-            milieuZ += (b.getZ() + 0.5) / blocs.size();
-        }
-        boolean[] pris = new boolean[colonnes * rangs];
-        for (Feuille f : feuilles) {
-            int hasard = melanger(f.id.hashCode());
-            int place = Math.floorMod(hasard, pris.length);
-            while (pris[place]) place = (place + 1) % pris.length;
-            pris[place] = true;
-            float t = taille * (f.requis ? 1F : 0.76F + 0.2F * part(hasard, 4));
-            float x = (place % colonnes + 0.5F) * caseL - l / 2 + (caseL - PLACE_LARGEUR * t) * (part(hasard, 8) - 0.5F);
-            float y = (place / colonnes + 0.5F) * caseH - h / 2 + (caseH - PLACE_HAUTEUR * t) * (part(hasard, 12) - 0.5F);
-            Vec3 centre = new Vec3(milieuX + droite.getStepX() * x, milieuY + y, milieuZ + droite.getStepZ() * x);
-            // Le bloc du mur derrière la feuille donne sa lumière.
-            liste.add(new Place(f, centre, face, (float) bord - 0.5F, (part(hasard, 16) - 0.5F) * 7F, 0.01F * t,
-                lumiere(level, BlockPos.containing(centre), face, bord)));
-        }
-    }
-
-    private static void parBloc(ClientLevel level, List<BlockPos> blocs, Direction face, List<Place> liste) {
-        Direction droite = face.getCounterClockWise();
-        int serre = 1;
-        while (serre < SERRE && blocs.size() * serre * serre < feuilles.length) serre++;
-        int parBloc = serre * serre;
-        boolean[] pris = new boolean[blocs.size() * parBloc];
-        for (int i = 0; i < Math.min(feuilles.length, pris.length); i++) {
-            Feuille f = feuilles[i];
-            int hasard = melanger(f.id.hashCode());
-            int place = Math.floorMod(hasard, pris.length);
-            while (pris[place]) place = (place + 1) % pris.length;
-            pris[place] = true;
-            BlockPos bloc = blocs.get(place / parBloc);
-            float x = (place % parBloc % serre + 0.5F) / serre - 0.5F;
-            float y = (place % parBloc / serre + 0.5F) / serre - 0.5F;
-            double bord = bord(level, bloc, face);
-            Vec3 centre = Vec3.atCenterOf(bloc).add(droite.getStepX() * x, y, droite.getStepZ() * x);
-            liste.add(new Place(f, centre, face, (float) bord - 0.5F, (part(hasard, 16) - 0.5F) * 7F, 0.0098F / serre,
-                lumiere(level, bloc, face, bord)));
-        }
-    }
-
-    /** Un nombre de 0 à 1 tiré de quatre bits du hasard : le même pour la même feuille. */
-    private static float part(int hasard, int bits) {
-        return ((hasard >>> bits) & 15) / 15F;
-    }
-
-    private static int melanger(int h) {
-        h = (h ^ (h >>> 16)) * 0x45D9F3B;
-        h = (h ^ (h >>> 16)) * 0x45D9F3B;
-        return h ^ (h >>> 16);
     }
 
     // --- Dessin : x vers la droite, y vers le bas, z vers le joueur, comme un panneau.
@@ -378,7 +421,7 @@ public final class MurGuilde {
     }
 
     private static void ombre(PoseStack pile, Place p, MultiBufferSource encre) {
-        pile.translate(3F, 3F, -0.005F);
+        pile.translate(Eparpillage.OMBRE, Eparpillage.OMBRE, -0.005F);
         papier(pile, p, encre, 0x70000000);
     }
 

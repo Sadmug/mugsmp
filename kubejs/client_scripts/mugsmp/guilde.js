@@ -11,7 +11,11 @@ NetworkEvents.dataReceived('mugsmp_guilde', event => {
   )
 })
 
-// Les feuilles accrochées sur les blocs de la guilde.
+// Les feuilles accrochées sur les blocs de la guilde. Un clic sur leur
+// face du mur renvoie le bloc touché : 'x y z face'.
 NetworkEvents.dataReceived('mugsmp_guilde_mur', event => {
-  Java.loadClass('fr.mugsmp.correctif.client.MurGuilde').recevoir(event.data.getString('json'))
+  Java.loadClass('fr.mugsmp.correctif.client.MurGuilde').recevoir(
+    event.data.getString('json'),
+    bloc => Client.player.sendData('mugsmp_guilde_mur', { bloc: String(bloc) })
+  )
 })
