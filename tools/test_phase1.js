@@ -191,6 +191,42 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
     const vue = monde.mugsmpGuildeAffiche({joueurs: {}}, 'ana', id, 1)
     assert.deepEqual(Object.keys(vue).includes('nom'), fiche.palier <= 1, id)
   }
+  // Feuilles du mur : ni scellées ni validées, celles à valider d'abord, renvoyées seulement si elles changent.
+  const petits = ids.filter(id => monde.mugsmpGuildeFiche(id).palier <= 1)
+  const etat = {murs: ['minecraft:overworld 0 64 0 4 66 0'], personnages: [], joueurs: {ana: {mission: petits[1], faits: {[petits[0]]: {valide: true}, [petits[2]]: {valide: false}}}}}
+  let palier = 1
+  monde.mugsmpGuildeLire = () => etat
+  monde.mugsmpComPalier = () => palier
+  monde.mugsmpComEcrire = noop
+  const feuilles = monde.mugsmpGuildeMur('ana').affiches
+  assert.equal(feuilles.length, petits.length - 1)
+  assert.deepEqual([feuilles[0].id, feuilles[0].etat, feuilles[1].id, feuilles[1].etat], [petits[2], 'vaincue', petits[1], 'prise'])
+  assert.equal(monde.mugsmpGuildeMur('bob').affiches.length, petits.length)
+  const recus = []
+  const ana = {username: 'ana', tell: noop, sendData: (canal, data) => recus.push(JSON.parse(data.json))}
+  const serveur = {players: [ana]}
+  ana.server = serveur
+  monde.mugsmpGuildeAccrocher(serveur); monde.mugsmpGuildeAccrocher(serveur)
+  assert.equal(recus.length, 1)
+  palier = 4
+  monde.mugsmpGuildeAccrocher(serveur)
+  assert.equal(recus[1].affiches.length, ids.length - 1)
+  // Refaire le même mur, même enregistré avant les feuilles, ne change que son côté.
+  for (const face of ['south', 'north']) {
+    monde.mugsmpGuildePoserBloc(ana, {geste: 'mur', coin: {dimension: 'minecraft:overworld', x: 4, y: 66, z: 0}}, 'minecraft:overworld', 0, 64, 0, face)
+    assert.equal(etat.murs.join(), 'minecraft:overworld 0 64 0 4 66 0 ' + face)
+    assert.equal(recus.at(-1).murs.join(), etat.murs.join())
+  }
+  assert(monde.mugsmpGuildeDansMur(etat.murs[0], 'minecraft:overworld', 2, 65, 0))
+  // Dessus, dessous ou tranche : le grand côté, face au joueur, même s'il est loin sur le côté.
+  for (const [x, z, bas, haut, face, attendu] of [
+    [9, 2, [0, 64, 0], [4, 66, 0], 'up', 'south'], [9, -2, [0, 64, 0], [4, 66, 0], 'east', 'north'],
+    [-3, 9, [0, 64, 0], [0, 66, 4], 'down', 'west'], [3, 9, [0, 64, 0], [0, 66, 4], 'south', 'east'],
+    [3, 0.5, [0, 64, 0], [0, 64, 0], 'up', 'east'], [0, 0, [0, 64, 0], [0, 66, 0], 'west', 'west']
+  ]) assert.equal(monde.mugsmpGuildeCote({x, z}, bas, haut, face), attendu)
+  monde.mugsmpGuildeEnregistrer(noop)
+  monde.mugsmpGuildePoserBloc(ana, {geste: 'retirer'}, 'minecraft:overworld', 2, 65, 0, 'south')
+  assert.deepEqual([...recus.at(-1).affiches], [])
   console.log('Guilde :', ids.length, 'affiches,', ids.reduce((s, id) => s + monde.mugsmpGuildePrime(monde.mugsmpGuildeFiche(id), true), 0), 'dinars au plus par joueur. Tests OK.')
 }
 

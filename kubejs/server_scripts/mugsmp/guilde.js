@@ -11,6 +11,10 @@
 //   3. on revient la valider et toucher la prime.
 // Tous les joueurs proches du boss à sa mort peuvent valider.
 //
+// Les affiches de chaque joueur sont aussi accrochées sur les blocs eux-mêmes
+// (MurGuilde, dans notre mod), du côté où l'administrateur a cliqué. Une demande
+// validée disparaît du mur, un nouveau palier en ajoute.
+//
 // En créatif et accroupi, le clic garde son effet normal : pour remplir un
 // tableau d'affichage ou régler le personnage.
 //
@@ -67,8 +71,10 @@ let mugsmpGuildeCombats = {}
 let mugsmpGuildeConseils = {}
 let mugsmpGuildePanne = false
 // Murs et personnages, gardés en mémoire : le fichier n'est pas relu à chaque
-// clic de chaque joueur. Un mur : 'dimension x1 y1 z1 x2 y2 z2'.
+// clic de chaque joueur. Un mur : 'dimension x1 y1 z1 x2 y2 z2 face'.
 let mugsmpGuildeLieux = null
+// Dernières feuilles envoyées à chaque joueur : rien ne part sans changement.
+let mugsmpGuildeFeuilles = {}
 
 function mugsmpGuildeLire() {
   return mugsmpComLire(MUGSMP_GUILDE_ETAT, { murs: [], personnages: [], joueurs: {} })
@@ -133,6 +139,37 @@ function mugsmpGuildeEnvoyer(joueur, ouvrir) {
   joueur.sendData('mugsmp_guilde', { json: JSON.stringify(mugsmpGuildeDonnees(String(joueur.username))), ouvrir: ouvrir })
 }
 
+// Feuilles accrochées au mur pour ce joueur : ni scellées, ni déjà validées.
+// Celles à valider d'abord : sur un petit panneau, toutes ne tiennent pas.
+function mugsmpGuildeMur(nom) {
+  let etat = mugsmpGuildeLire()
+  if (etat.murs.length === 0) return { murs: [], affiches: [] }
+  let ordre = ['vaincue', 'prise', 'libre']
+  let palier = mugsmpComPalier()
+  let affiches = Object.keys(MUGSMP_GUILDE_BOSS).map(id => mugsmpGuildeAffiche(etat, nom, id, palier))
+    .filter(affiche => ordre.indexOf(affiche.etat) >= 0)
+    .map(affiche => ({ id: affiche.id, nom: affiche.nom, icone: affiche.icone, prime: affiche.prime, etat: affiche.etat }))
+  return { murs: etat.murs, affiches: affiches.sort((a, b) => ordre.indexOf(a.etat) - ordre.indexOf(b.etat)) }
+}
+
+function mugsmpGuildeAccrocher(serveur) {
+  serveur.players.forEach(joueur => {
+    let nom = String(joueur.username)
+    let json = JSON.stringify(mugsmpGuildeMur(nom))
+    if (mugsmpGuildeFeuilles[nom] === json) return
+    mugsmpGuildeFeuilles[nom] = json
+    joueur.sendData('mugsmp_guilde_mur', { json: json })
+  })
+}
+
+ServerEvents.tick(event => {
+  if (event.server.tickCount % 60 === 0) mugsmpGuildeAccrocher(event.server)
+})
+
+PlayerEvents.loggedIn(event => {
+  delete mugsmpGuildeFeuilles[String(event.player.username)]
+})
+
 function mugsmpGuildeOuvrir(joueur) {
   mugsmpGuildeOuverts[String(joueur.username)] = { dimension: String(joueur.level.dimension), x: joueur.x, y: joueur.y, z: joueur.z, tick: 0 }
   mugsmpGuildeEnvoyer(joueur, true)
@@ -159,6 +196,7 @@ NetworkEvents.dataReceived('mugsmp_guilde', event => {
     joueur.tell('§d[Guilde]§r Reviens devant le panneau.')
   } else {
     mugsmpGuildeCliquer(joueur, id)
+    mugsmpGuildeAccrocher(joueur.server)
   }
   mugsmpGuildeEnvoyer(joueur, false)
 })
@@ -238,13 +276,26 @@ function mugsmpGuildeDansMur(mur, dimension, x, y, z) {
     x <= Number(m[4]) && y <= Number(m[5]) && z <= Number(m[6])
 }
 
+// Côté du mur qui porte les feuilles : la face cliquée. Cliqué par-dessus, par-dessous
+// ou sur la tranche d'un mur, c'est le grand côté tourné vers le joueur.
+function mugsmpGuildeCote(joueur, bas, haut, face) {
+  let nordSud = haut[0] - bas[0] - (haut[2] - bas[2])
+  let grand = nordSud > 0 ? ['north', 'south'] : nordSud < 0 ? ['west', 'east'] : ['north', 'south', 'west', 'east']
+  if (grand.indexOf(face) >= 0) return face
+  let dx = joueur.x - (bas[0] + haut[0] + 1) / 2
+  let dz = joueur.z - (bas[2] + haut[2] + 1) / 2
+  if (nordSud > 0 || nordSud === 0 && Math.abs(dz) >= Math.abs(dx)) return dz < 0 ? 'north' : 'south'
+  return dx < 0 ? 'west' : 'east'
+}
+
 // Clic d'un administrateur après /guilde placer, mur ou retirer.
-function mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z) {
+function mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z, face) {
   let nom = String(joueur.username)
   if (attente.geste === 'retirer') {
     delete mugsmpGuildeAttente[nom]
     let avant = mugsmpGuildeLieux.murs.length
     mugsmpGuildeEnregistrer(etat => { etat.murs = etat.murs.filter(mur => !mugsmpGuildeDansMur(mur, dimension, x, y, z)) })
+    mugsmpGuildeAccrocher(joueur.server)
     joueur.tell(mugsmpGuildeLieux.murs.length < avant ? '§d[Guilde]§r Panneau retiré.' : '§d[Guilde]§r Ce bloc n\'était pas un panneau.')
     return
   }
@@ -264,7 +315,9 @@ function mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z) {
     return
   }
   let mur = [dimension].concat(bas).concat(haut).join(' ')
-  mugsmpGuildeEnregistrer(etat => { if (etat.murs.indexOf(mur) < 0) etat.murs.push(mur) })
+  // Le même mur refait : seul le côté des feuilles change.
+  mugsmpGuildeEnregistrer(etat => { etat.murs = etat.murs.filter(autre => autre !== mur && autre.indexOf(mur + ' ') !== 0).concat([mur + ' ' + mugsmpGuildeCote(joueur, bas, haut, face)]) })
+  mugsmpGuildeAccrocher(joueur.server)
   joueur.tell('§d[Guilde]§r ' + (taille > 1 ? 'Mur de ' + taille + ' blocs enregistré.' : 'Ce bloc est maintenant un panneau de la guilde.'))
 }
 
@@ -320,8 +373,9 @@ mugsmpGuildeEcouter('RightClickBlock', event => {
   let x = Number(bloc.getX())
   let y = Number(bloc.getY())
   let z = Number(bloc.getZ())
+  let face = String(event.getFace())
   mugsmpGuildeClic(event, mugsmpGuildeLieux.murs.some(mur => mugsmpGuildeDansMur(mur, dimension, x, y, z)), (joueur, attente) =>
-    mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z))
+    mugsmpGuildePoserBloc(joueur, attente, dimension, x, y, z, face))
 })
 
 // Le jeu envoie deux événements par clic sur un personnage, presque ensemble.
@@ -416,6 +470,8 @@ ServerEvents.commandRegistry(event => {
       contexte.source.sendSystemMessage(Text.of('À taper en jeu.'))
       return 0
     }
+    // Après une erreur, la commande relance la guilde sans redémarrer.
+    mugsmpGuildePanne = false
     mugsmpGuildeAttente[String(contexte.source.getPlayer().username)] = { geste: geste, coin: null }
     contexte.source.sendSystemMessage(Text.of(phrase))
     return 1

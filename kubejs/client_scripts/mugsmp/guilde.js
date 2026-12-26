@@ -10,3 +10,8 @@ NetworkEvents.dataReceived('mugsmp_guilde', event => {
     id => Client.player.sendData('mugsmp_guilde', { id: String(id) })
   )
 })
+
+// Les feuilles accrochées sur les blocs de la guilde.
+NetworkEvents.dataReceived('mugsmp_guilde_mur', event => {
+  Java.loadClass('fr.mugsmp.correctif.client.MurGuilde').recevoir(event.data.getString('json'))
+})
