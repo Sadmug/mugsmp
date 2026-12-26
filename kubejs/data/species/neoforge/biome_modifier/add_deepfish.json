@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#minecraft:is_overworld",
+  "spawners": { "type": "species:deepfish", "weight": 20, "minCount": 2, "maxCount": 4 }
+}

@@ -157,6 +157,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Create: Mobile Packages | 1.21.1-0.7.8 | MIT | [Modrinth](https://modrinth.com/mod/create-mobile-packages) / [Source](https://github.com/timplay33/Create-Mobile-Packages) |
 | Create: New Age | 1.2.0+mc1.21.1 | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/create-new-age) / [Source](https://gitlab.com/antarcticgardens/create-new-age) |
 | Create: Numismatics | 1.1.0+neoforge-mc1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/numismatics) / [Source](https://github.com/Layers-of-Railways/CreateNumismatics) |
+| Create: Radars | 5.1.3-1.21.1 | LicenseRef-Arsenalists-of-Create-Source-Available-License | [Modrinth](https://modrinth.com/mod/create-radars) / [Source](https://github.com/Arsenalists-of-Create/Create-Radar) |
 | Create: The Factory Must Grow | 1.2.0 | LicenseRef-MIT-NON-AI-License | [Modrinth](https://modrinth.com/mod/create-tfmg) / [Source](https://github.com/DrMango14/Create-The_Factory_Must_Grow) |
 | Create: Vibrant Vaults | 0.3.2 | MIT | [Modrinth](https://modrinth.com/mod/create-vibrant-vaults) / [Source](https://github.com/ZLT9/create-vibrant-vaults) |
 | CreativeCore | 2.13.59 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/creativecore) / [Source](https://github.com/CreativeMD/CreativeCore) |
@@ -164,6 +165,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Cristel Lib | neoforge-1.21.1-3.1.7 | CC-BY-NC-ND-4.0 | [Modrinth](https://modrinth.com/mod/cristel-lib) / [Source](https://github.com/Cristelknight999/Cristel-Lib) |
 | Critical Strike | 1.0.4+1.21.1-neoforge | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/critical-strike) / [Source](https://github.com/ZsoltMolnarrr/Critical-Strike) |
 | Critters and Companions | 2.7.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/critters-and-companions) / [Source](https://github.com/bonsaistudi0s/CrittersAndCompanions) |
+| Cuisine Delight | 1.2.11 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/cuisine-delight) / [Source](https://github.com/Minecraft-LightLand/Cuisine-Delight) |
 | Cultural Delights | 0.19.9-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/cultural-delights) / [Source](https://github.com/Baisylia/Cultural-Delights-1.19.2) |
 | Cupboard | 1.21.1-4.4 | See project page | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/cupboard) |
 | Curios API | 9.6.1+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/curios) / [Source](https://github.com/TheIllusiveC4/Curios) |
@@ -230,6 +232,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Get It Together, Drops! | v1.4 | MIT | [Modrinth](https://modrinth.com/mod/get-it-together-drops) / [Source](https://github.com/bl4ckscor3/GetItTogetherDrops) |
 | Goety - The Dark Arts | 3.2.4 | MIT | [Modrinth](https://modrinth.com/mod/goety) / [Source](https://github.com/Polarice3/Goety-2) |
 | Goety Cataclysm | 1.21.1-1.9.3 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/goety-cataclysm) / [Source](https://github.com/Polarice3/Goety_Cataclysm) |
+| Grappling Hook Mod: Skybound | 1.1+1.21.1-neoforge | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/grapplemod-skybound) / [Source](https://github.com/weaversworkshop/grapplemod-skybound) |
 | GraveStone Mod | neoforge-1.21.1-1.0.40 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/gravestone-mod) / [Source](https://github.com/henkelmax/gravestone) |
 | Handcrafted | 4.0.3 | LicenseRef-Terrarium-Licence | [Modrinth](https://modrinth.com/mod/handcrafted) / [Source](https://github.com/terrarium-earth/Handcrafted) |
 | Horse Expert | v21.1.0-1.21.1-NeoForge | MPL-2.0 | [Modrinth](https://modrinth.com/mod/horse-expert) / [Source](https://github.com/Fuzss/horseexpert) |

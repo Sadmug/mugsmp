@@ -20,9 +20,13 @@
 - Particle Core : les particules hors de la vue ne sont plus dessinées.
 - Forgiving Void : dans l'End, tomber dans le vide ramène au-dessus du dernier sol touché au lieu de tuer. La chute laisse au moins un demi-cœur.
 - Alpha Below : un vieux monde se cache sous la bedrock, à qui trouvera l'entrée.
+- Grappling Hook Mod: Skybound : un grappin pour se balancer et grimper, qui s'accroche aussi aux machines de Create et aux vaisseaux d'Aeronautics. Clic droit pour le lancer, saut pour se décrocher.
+- Create: Radars : des radars et des écrans pour repérer les vaisseaux et les intrus, et diriger les canons de Create.
+- Cuisine Delight : une poêle pour cuisiner avec les ingrédients de son choix, en remuant pour ne rien brûler.
 - Menu créatif : la recherche ne ferme plus le jeu quand la touche Maj de Create n'est attribuée à rien.
 - Fermeture : quitter un monde ou arrêter le serveur pendant que du terrain se génère ne reste plus bloqué sur « Saving world ». La sauvegarde finale se fait bien.
 - Saccades : quand le serveur est chargé, il ne change plus la distance d'affichage. Chaque changement faisait redessiner tout le terrain chez tout le monde.
+- Créatures : moins de monstres en même temps autour de chaque joueur, et des groupes de taille normale pour les flamants, harengs, palourdes et poissons des profondeurs. Aucune espèce n'est retirée.
 - Lancement : réduire la fenêtre pendant le chargement ne ferme plus le jeu.
 - Livre de recettes : une infobulle en erreur ne ferme plus le jeu pendant une recherche.
 - Sophisticated Sorter : le bouton des réglages d'un inventaire ou d'un coffre ne déconnecte plus.

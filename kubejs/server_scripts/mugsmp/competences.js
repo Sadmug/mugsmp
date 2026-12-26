@@ -12,9 +12,9 @@ const MUGSMP_COMP_SUCCES = 40
 // Arbre qui reçoit l'expérience d'un succès, selon le mod. Les succès de tous
 // les autres mods, et ceux du jeu de base, vont à l'aventurier.
 const MUGSMP_COMP_MODS = {
-  batisseur: ['create', 'tfmg', 'createaddition', 'create_new_age', 'createdieselgenerators', 'createbigcannons', 'createoreexcavation', 'createnuclear', 'create_sa', 'create_enchantment_industry', 'aeronautics', 'simulated', 'offroad', 'computercraft', 'sophisticatedstorage'],
+  batisseur: ['create', 'tfmg', 'createaddition', 'create_new_age', 'createdieselgenerators', 'createbigcannons', 'create_radar', 'createoreexcavation', 'createnuclear', 'create_sa', 'create_enchantment_industry', 'aeronautics', 'simulated', 'offroad', 'computercraft', 'sophisticatedstorage'],
   mage: ['irons_spellbooks', 'occultism', 'malum', 'psi', 'naturesaura', 'wizards'],
-  artisan: ['farmersdelight', 'vinery', 'meadow', 'brewinandchewin', 'cookingforblockheads', 'corn_delight', 'culturaldelights', 'fruitsdelight', 'mynethersdelight', 'oceansdelight', 'rusticdelight', 'tide', 'fishofthieves', 'solonion']
+  artisan: ['farmersdelight', 'cuisinedelight', 'vinery', 'meadow', 'brewinandchewin', 'cookingforblockheads', 'corn_delight', 'culturaldelights', 'fruitsdelight', 'mynethersdelight', 'oceansdelight', 'rusticdelight', 'tide', 'fishofthieves', 'solonion']
 }
 
 let mugsmpCompPoses = {}

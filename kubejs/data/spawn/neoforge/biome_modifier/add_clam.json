@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#spawn:mob_spawns/clam_spawns",
+  "spawners": [{ "type": "spawn:clam", "weight": 20, "minCount": 1, "maxCount": 4 }]
+}

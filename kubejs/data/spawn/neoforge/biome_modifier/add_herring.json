@@ -1,0 +1,5 @@
+{
+  "type": "neoforge:add_spawns",
+  "biomes": "#spawn:mob_spawns/herring_spawns",
+  "spawners": [{ "type": "spawn:herring", "weight": 15, "minCount": 5, "maxCount": 10 }]
+}
