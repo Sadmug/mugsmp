@@ -28,7 +28,8 @@ def verify(z):
     wanted = {}
     for entry in entries:
         path = Path(entry["file"])
-        if path.parts[0] not in ("config", "mods", "kubejs", "resourcepacks", "defaultconfigs"):
+        if (path.parts[0] not in ("config", "mods", "kubejs", "resourcepacks", "defaultconfigs")
+                and entry["file"] != "packwiz-installer-bootstrap.jar"):
             raise ValueError(path)
         if entry.get("metafile"):
             meta = tomllib.loads((ROOT / path).read_text(encoding="utf-8"))

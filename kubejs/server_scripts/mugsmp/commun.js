@@ -30,10 +30,23 @@ function mugsmpComCopie(chemin) {
 
 // Le disque n'est lu qu'une fois par fichier : ensuite, tout vient de la mémoire.
 // Modifier un de ces fichiers à la main demande donc que le serveur soit arrêté.
+//
+// Quand on crée un monde solo, KubeJS garde deux copies des scripts : une pour
+// les commandes, une pour le reste. Un numéro commun, créé dans
+// startup_scripts, leur dit quand l'autre a écrit ; le fichier est alors relu.
 let mugsmpComMemoire = {}
+let mugsmpComVues = {}
+
+function mugsmpComNumero(chemin) {
+  return global.mugsmpEcrits ? Number(global.mugsmpEcrits[chemin] || 0) : 0
+}
 
 function mugsmpComOuvrir(chemin) {
-  if (mugsmpComMemoire[chemin] === undefined) mugsmpComMemoire[chemin] = mugsmpComDisque(chemin) || null
+  let numero = mugsmpComNumero(chemin)
+  if (mugsmpComMemoire[chemin] === undefined || mugsmpComVues[chemin] !== numero) {
+    mugsmpComMemoire[chemin] = mugsmpComDisque(chemin) || null
+    mugsmpComVues[chemin] = numero
+  }
   return mugsmpComMemoire[chemin]
 }
 
@@ -58,6 +71,8 @@ function mugsmpComGarder(chemin, objet) {
   mugsmpComMemoire[chemin] = JSON.parse(JSON.stringify(objet))
   JsonIO.write(mugsmpComCopie(chemin), objet)
   JsonIO.write(chemin, objet)
+  if (global.mugsmpEcrits) global.mugsmpEcrits[chemin] = mugsmpComNumero(chemin) + 1
+  mugsmpComVues[chemin] = mugsmpComNumero(chemin)
 }
 
 // Un état écrit par une version plus ancienne reçoit les champs qui lui manquent.

@@ -13,7 +13,7 @@ const noop = () => {}
 const hooks = new Proxy({}, {get: () => noop})
 const files = new Map()
 const scope = vm.createContext({
-  console, PlayerEvents: hooks, EntityEvents: hooks, LootJS: hooks,
+  global: Object.freeze({}), console, PlayerEvents: hooks, EntityEvents: hooks, LootJS: hooks,
   ServerEvents: {recipes: f => { recipes = f }, commandRegistry: noop, tick: noop, tags: noop, loaded: noop},
   Java: {loadClass: () => ({bloquer: liste => { bloques = liste.split(' ').filter(Boolean) }})},
   JsonIO: {
@@ -135,7 +135,7 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
   const dits = []
   const lances = []
   const monde = vm.createContext({
-    console, Date: class extends Date { static now() { return heures.t } },
+    global: Object.freeze({}), console, Date: class extends Date { static now() { return heures.t } },
     JsonIO: {read: p => fichiers[p] ? JSON.parse(fichiers[p]) : null, write: (p, o) => { fichiers[p] = JSON.stringify(o) }},
     LootJS: {modifiers: () => {}}, Item: {of: x => x}, Text: {of: x => x}, Java: {loadClass: () => { throw Error('pas de jeu ici') }},
     EntityEvents: capteur('EntityEvents'), ServerEvents: capteur('ServerEvents'), PlayerEvents: capteur('PlayerEvents'), BlockEvents: capteur('BlockEvents')
@@ -178,7 +178,7 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
 // Guilde : chaque affiche a un nom, un lieu, un conseil et une place.
 {
   const capteur = new Proxy({}, {get: () => noop})
-  const monde = vm.createContext({console, JsonIO: {read: () => null, write: noop}, LootJS: {modifiers: noop}, Item: {of: x => x}, Text: {of: x => x}, ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, BlockEvents: capteur, NetworkEvents: capteur, NativeEvents: {onEvent: noop}, Java: {loadClass: () => { throw Error('pas de jeu ici') }}})
+  const monde = vm.createContext({global: Object.freeze({}), console, JsonIO: {read: () => null, write: noop}, LootJS: {modifiers: noop}, Item: {of: x => x}, Text: {of: x => x}, ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, BlockEvents: capteur, NetworkEvents: capteur, NativeEvents: {onEvent: noop}, Java: {loadClass: () => { throw Error('pas de jeu ici') }}})
   for (const nom of ['commun', 'paliers', 'pistes', 'quetes_boss', 'geants', 'guilde']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + nom + '.js', 'utf8'), monde, {filename: nom})
   const lire = code => vm.runInContext(code, monde)
   const ids = Object.keys(lire('MUGSMP_GUILDE_BOSS'))
@@ -201,7 +201,7 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
   const capteur = new Proxy({}, {get: (_, k) => f => (suivi[k] = suivi[k] || []).push(f)})
   let degats = null
   const monde = vm.createContext({
-    console, JsonIO: {read: p => fichiers[p] ? JSON.parse(fichiers[p]) : null, write: (p, o) => { fichiers[p] = JSON.stringify(o) }},
+    global: Object.freeze({}), console, JsonIO: {read: p => fichiers[p] ? JSON.parse(fichiers[p]) : null, write: (p, o) => { fichiers[p] = JSON.stringify(o) }},
     ServerEvents: capteur, PlayerEvents: capteur, EntityEvents: capteur, NativeEvents: {onEvent: (rang, nom, f) => { degats = f }}, mugsmpJournalNoter: noop
   })
   for (const nom of ['commun', 'duels']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + nom + '.js', 'utf8'), monde, {filename: nom})
@@ -235,4 +235,29 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
   // Dans le moteur de KubeJS, charCodeAt ne rend pas un nombre.
   for (const nom of fs.readdirSync(root + '/server_scripts/mugsmp')) assert(!fs.readFileSync(root + '/server_scripts/mugsmp/' + nom, 'utf8').includes('charCodeAt'), nom)
   console.log('Duels et étalement : tests OK.')
+}
+
+{
+  // Création d'un monde solo : deux copies des scripts vivent en même temps.
+  // Ce que l'une écrit doit être vu par l'autre.
+  const brut = {}
+  vm.runInNewContext(fs.readFileSync(root + '/startup_scripts/mugsmp_commun.js', 'utf8'), {global: brut})
+  // Comme dans KubeJS : un script serveur ne peut rien ajouter à global.
+  const commun = new Proxy(brut, {set() { throw Error("'global' cannot be assigned to") }})
+  const disque = {}
+  const copie = () => {
+    const c = vm.createContext({global: commun, console, PlayerEvents: hooks, ServerEvents: hooks, EntityEvents: hooks, JsonIO: {read: p => disque[p] ? JSON.parse(disque[p]) : null, write: (p, o) => { disque[p] = JSON.stringify(o) }}})
+    vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/commun.js', 'utf8'), c)
+    return c
+  }
+  const chemin = 'kubejs/config/mugsmp-etat.json'
+  const commandes = copie()
+  const jeu = copie()
+  commandes.mugsmpComGarder(chemin, {palier: 2, boss: {}})
+  assert.equal(jeu.mugsmpComPalier(), 2)
+  commandes.mugsmpComGarder(chemin, {palier: 4, boss: {}})
+  assert.equal(jeu.mugsmpComPalier(), 4)
+  jeu.mugsmpComGarder(chemin, {palier: 3, boss: {}})
+  assert.equal(commandes.mugsmpComPalier(), 3)
+  console.log('Deux copies des scripts : tests OK.')
 }

@@ -8,7 +8,7 @@ dynamic:
     - {setting: MOBCAP_PERCENTAGE, max: 100, min: 50, increment: 10, interval: 15}
     - {setting: CHUNK_TICK_DISTANCE, max: 5, min: 3, increment: 1, interval: 15}
     - {setting: SIMULATION_DISTANCE, max: 5, min: 3, increment: 1, interval: 30}
-    - {setting: VIEW_DISTANCE, max: 8, min: 5, increment: 1, interval: 150}
+    # VIEW_DISTANCE reste fixe : chaque changement fait redessiner tout le terrain chez tous les joueurs.
 activation-range:
   enabled: false
 mob-spawning:
