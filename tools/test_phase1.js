@@ -192,7 +192,7 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
     const vue = monde.mugsmpGuildeAffiche({joueurs: {}}, 'ana', id, 1)
     assert.deepEqual(Object.keys(vue).includes('nom'), fiche.palier <= 1, id)
   }
-  // Feuilles du mur : ni scellées ni validées, celles à valider d'abord, renvoyées seulement si elles changent.
+  // Feuilles du mur : ni scellées ni validées, toujours dans le même ordre, renvoyées seulement si elles changent.
   const petits = ids.filter(id => monde.mugsmpGuildeFiche(id).palier <= 1)
   const etat = {murs: ['minecraft:overworld 0 64 0 4 66 0'], personnages: [], joueurs: {ana: {mission: petits[1], faits: {[petits[0]]: {valide: true}, [petits[2]]: {valide: false}}}}}
   let palier = 1
@@ -201,7 +201,14 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
   monde.mugsmpComEcrire = noop
   const feuilles = monde.mugsmpGuildeMur('ana').affiches
   assert.equal(feuilles.length, petits.length - 1)
-  assert.deepEqual([feuilles[0].id, feuilles[0].etat, feuilles[1].id, feuilles[1].etat], [petits[2], 'vaincue', petits[1], 'prise'])
+  assert.deepEqual([feuilles[0].id, feuilles[0].etat, feuilles[1].id, feuilles[1].etat], [petits[1], 'prise', petits[2], 'vaincue'])
+  // Prendre une mission, même la dernière, ne change ni l'ordre ni la prime de base : les feuilles ne bougent pas.
+  const places = nom => monde.mugsmpGuildeMur(nom).affiches.map(f => [f.id, f.base])
+  const avantMission = places('bob')
+  etat.joueurs.bob = {mission: petits.at(-1), faits: {}}
+  assert.deepEqual(places('bob'), avantMission)
+  assert(monde.mugsmpGuildeMur('bob').affiches.at(-1).prime > avantMission.at(-1)[1])
+  delete etat.joueurs.bob
   assert.equal(monde.mugsmpGuildeMur('bob').affiches.length, petits.length)
   const recus = []
   const ana = {username: 'ana', tell: noop, sendData: (canal, data) => recus.push(JSON.parse(data.json))}

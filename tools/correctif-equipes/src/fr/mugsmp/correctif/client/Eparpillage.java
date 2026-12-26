@@ -2,7 +2,9 @@ package fr.mugsmp.correctif.client;
 
 import java.util.ArrayList;
 import java.util.Comparator;
+import java.util.HashMap;
 import java.util.List;
+import java.util.Map;
 import java.util.SplittableRandom;
 
 /**
@@ -36,6 +38,32 @@ final class Eparpillage {
 
     /** x et y en blocs depuis le coin en bas à gauche du mur ; echelle en blocs par unité. */
     record Pose(int demande, int surface, float x, float y, float angle, float echelle) {
+    }
+
+    /** Un tirage déjà affiché, à garder tant que le mur ne change pas. */
+    record Tirage(List<Demande> demandes, List<Pose> poses) {
+    }
+
+    /**
+     * Le même tirage pour la nouvelle liste : chaque feuille reste où elle est, celles
+     * qui ne sont plus demandées partent. Renvoie null s'il faut retirer au sort : une
+     * nouvelle feuille arrive, ou une place se libère alors que tout ne tenait pas.
+     */
+    static Tirage garder(Tirage ancien, List<Demande> demandes) {
+        if (ancien == null) return null;
+        if (ancien.demandes().equals(demandes)) return ancien;
+        if (ancien.poses().size() < ancien.demandes().size() && demandes.size() != ancien.demandes().size()) return null;
+        Map<String, Integer> rangs = new HashMap<>();
+        for (int i = 0; i < demandes.size(); i++) rangs.put(demandes.get(i).id(), i);
+        int connues = 0;
+        for (Demande d : ancien.demandes()) if (rangs.containsKey(d.id())) connues++;
+        if (connues != demandes.size()) return null;
+        List<Pose> poses = new ArrayList<>();
+        for (Pose p : ancien.poses()) {
+            Integer rang = rangs.get(ancien.demandes().get(p.demande()).id());
+            if (rang != null) poses.add(new Pose(rang, p.surface(), p.x(), p.y(), p.angle(), p.echelle()));
+        }
+        return new Tirage(demandes, poses);
     }
 
     static List<Pose> placer(List<Surface> murs, List<Demande> demandes, int graine) {

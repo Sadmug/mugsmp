@@ -74,6 +74,8 @@ public final class MurGuilde {
         String nom;
         String icone;
         int prime;
+        /** Prime sans le bonus de mission : la taille de la feuille ne change pas quand on la prend. */
+        int base;
         /** Boss qui ouvre un palier : sa feuille est un fanion. */
         boolean requis;
         /** libre, prise ou vaincue. */
@@ -83,6 +85,10 @@ public final class MurGuilde {
         ItemStack pile() {
             if (this.pile == null) this.pile = new ItemStack(BuiltInRegistries.ITEM.get(ResourceLocation.parse(this.icone)));
             return this.pile;
+        }
+
+        int paie() {
+            return this.base > 0 ? this.base : this.prime;
         }
     }
 
@@ -125,8 +131,8 @@ public final class MurGuilde {
     private static List<Mur> murs = List.of();
     private static Feuille[] feuilles = {};
     private static List<Panneau> panneaux = List.of();
-    /** Places déjà tirées au sort : elles ne changent que si le panneau ou les feuilles changent. */
-    private static Map<String, List<Eparpillage.Pose>> tirages = Map.of();
+    /** Places déjà tirées au sort : elles ne changent que si le panneau change ou si une feuille arrive. */
+    private static Map<String, Eparpillage.Tirage> tirages = Map.of();
     private static Consumer<String> envoyer = clic -> { };
     private static ClientLevel monde;
     private static long prochain;
@@ -280,7 +286,7 @@ public final class MurGuilde {
         String dimension = level.dimension().location().toString();
         List<Mur> reste = new ArrayList<>(murs.stream().filter(mur -> mur.dimension().equals(dimension)).toList());
         List<Panneau> tout = new ArrayList<>();
-        Map<String, List<Eparpillage.Pose>> tires = new HashMap<>();
+        Map<String, Eparpillage.Tirage> tires = new HashMap<>();
         while (!reste.isEmpty()) {
             List<Mur> groupe = new ArrayList<>(List.of(reste.removeFirst()));
             for (int i = 0; i < groupe.size(); i++) {
@@ -305,7 +311,7 @@ public final class MurGuilde {
         return p.getX() * droite.getStepX() + p.getZ() * droite.getStepZ();
     }
 
-    private static void accrocher(ClientLevel level, List<Mur> groupe, List<Panneau> tout, Map<String, List<Eparpillage.Pose>> tires) {
+    private static void accrocher(ClientLevel level, List<Mur> groupe, List<Panneau> tout, Map<String, Eparpillage.Tirage> tires) {
         // Les blocs voisins du même plan fusionnent, quel que soit le mur d'où ils viennent.
         Map<Plan, Set<BlockPos>> plans = new LinkedHashMap<>();
         for (Mur mur : groupe) {
@@ -340,21 +346,20 @@ public final class MurGuilde {
             cle.append(plan).append(coins.getLast()).append(large).append(Arrays.toString(libre));
         }
         int graine = cle.toString().hashCode();
-        int moins = Arrays.stream(feuilles).mapToInt(f -> f.prime).min().orElse(0);
-        int plus = Arrays.stream(feuilles).mapToInt(f -> f.prime).max().orElse(0);
+        int moins = Arrays.stream(feuilles).mapToInt(Feuille::paie).min().orElse(0);
+        int plus = Arrays.stream(feuilles).mapToInt(Feuille::paie).max().orElse(0);
         List<Eparpillage.Demande> demandes = new ArrayList<>();
         for (Feuille f : feuilles) {
-            float paie = plus == moins ? 0.5F : (float) Math.sqrt((f.prime - moins) / (double) (plus - moins));
+            float paie = plus == moins ? 0.5F : (float) Math.sqrt((f.paie() - moins) / (double) (plus - moins));
             demandes.add(new Eparpillage.Demande(f.id, MAL_PAYEE + (BIEN_PAYEE - MAL_PAYEE) * paie, f.requis));
         }
-        String signature = cle.append(demandes).toString();
-        List<Eparpillage.Pose> poses = tirages.get(signature);
-        if (poses == null) poses = Eparpillage.placer(surfaces, demandes, graine);
-        tires.put(signature, poses);
+        Eparpillage.Tirage tirage = Eparpillage.garder(tirages.get(cle.toString()), demandes);
+        if (tirage == null) tirage = new Eparpillage.Tirage(demandes, Eparpillage.placer(surfaces, demandes, graine));
+        tires.put(cle.toString(), tirage);
 
         List<List<Place>> listes = new ArrayList<>();
         for (Plan plan : faces) listes.add(new ArrayList<>());
-        for (Eparpillage.Pose pose : poses) {
+        for (Eparpillage.Pose pose : tirage.poses()) {
             Plan plan = faces.get(pose.surface());
             listes.get(pose.surface()).add(poser(level, plan, coins.get(pose.surface()), plans.get(plan), feuilles[pose.demande()], pose));
         }

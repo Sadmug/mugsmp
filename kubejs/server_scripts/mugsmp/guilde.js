@@ -142,16 +142,16 @@ function mugsmpGuildeEnvoyer(joueur, ouvrir) {
 }
 
 // Feuilles accrochées au mur pour ce joueur : ni scellées, ni déjà validées.
-// Celles à valider d'abord : sur un petit panneau, toutes ne tiennent pas.
+// Toujours dans le même ordre, avec la prime de base : prendre une mission ne
+// déplace et n'agrandit aucune feuille.
 function mugsmpGuildeMur(nom) {
   let etat = mugsmpGuildeLire()
   if (etat.murs.length === 0) return { murs: [], affiches: [] }
-  let ordre = ['vaincue', 'prise', 'libre']
   let palier = mugsmpComPalier()
   let affiches = Object.keys(MUGSMP_GUILDE_BOSS).map(id => mugsmpGuildeAffiche(etat, nom, id, palier))
-    .filter(affiche => ordre.indexOf(affiche.etat) >= 0)
-    .map(affiche => ({ id: affiche.id, nom: affiche.nom, icone: affiche.icone, prime: affiche.prime, requis: affiche.requis, etat: affiche.etat }))
-  return { murs: etat.murs, affiches: affiches.sort((a, b) => ordre.indexOf(a.etat) - ordre.indexOf(b.etat)) }
+    .filter(affiche => affiche.etat !== 'scellee' && affiche.etat !== 'validee')
+    .map(affiche => ({ id: affiche.id, nom: affiche.nom, icone: affiche.icone, prime: affiche.prime, base: Math.round(mugsmpGuildeFiche(affiche.id).prime), requis: affiche.requis, etat: affiche.etat }))
+  return { murs: etat.murs, affiches: affiches }
 }
 
 function mugsmpGuildeAccrocher(serveur) {
