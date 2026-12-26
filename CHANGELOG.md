@@ -15,7 +15,7 @@
 - Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
 - Arbres de compétences (O) : mineur, bâtisseur, artisan, aventurier et mage s'affichent enfin.
 - Tome (L) : cliquer dans un autre écran après l'avoir refermé ne fait plus planter le jeu.
-- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.16, qui remplace le 1.2.5).
+- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.17, qui remplace le 1.2.5).
 - Coffres de Quark dans les menus : le jeu ne refabrique plus leur dessin à chaque image.
 - Bord de mer : les étoiles de mer, oursins et bouteilles posés au sol ne se dessinent plus au-delà de 24 blocs, et le terrain avec de l'eau se prépare plus vite.
 - Particle Core : les particules hors de la vue ne sont plus dessinées.
@@ -25,7 +25,7 @@
 - Create: Radars : des radars et des écrans pour repérer les vaisseaux et les intrus, et diriger les canons de Create.
 - Cuisine Delight : une poêle pour cuisiner avec les ingrédients de son choix, en remuant pour ne rien brûler.
 - Secret Rooms : des portes, coffres, leviers et passages qui prennent l'apparence des blocs autour, pour cacher une salle.
-- SecurityCraft : portes à code, caméras, alarmes, lasers et blocs renforcés pour protéger sa base. L'équipe partage l'accès ; les autres peuvent casser ces blocs, mais vingt fois plus lentement.
+- SecurityCraft : portes à code, caméras, alarmes, lasers et blocs renforcés pour protéger sa base. L'équipe partage l'accès ; les autres peuvent casser ces blocs, mais vingt fois plus lentement. Son bateau blindé ne bloque plus le chargement du jeu.
 - Menu créatif : la recherche ne ferme plus le jeu quand la touche Maj de Create n'est attribuée à rien.
 - Fermeture : quitter un monde ou arrêter le serveur pendant que du terrain se génère ne reste plus bloqué sur « Saving world ». La sauvegarde finale se fait bien.
 - Saccades : quand le serveur est chargé, il ne change plus la distance d'affichage. Chaque changement faisait redessiner tout le terrain chez tout le monde.
