@@ -196,6 +196,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4E714BF17F1FE0CB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -328,6 +334,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7C7218D8D52FC363"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -459,6 +471,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "67C8C5D9B3763EA4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -541,6 +559,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "57E55700E904C018"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -960,6 +984,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "614250638938A333"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1007,6 +1037,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "639C2C0D3EE23AFB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1240,6 +1276,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "138687EFEE52CB85"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1298,6 +1340,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "52D72A6653E6DFFC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
 			]
 		}
 	]
@@ -1319,6 +1367,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "mcwpaintings:textures/painting/mystery_cave.png"
+			x: 4.0d
+			y: -4.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/earth.png"
+			x: 12.0d
+			y: 7.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/mountain.png"
+			x: 20.25d
+			y: -6.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "715E39F6E4DBA8F3"
 }

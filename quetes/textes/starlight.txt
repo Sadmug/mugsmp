@@ -23,7 +23,7 @@ coupe du bois lunaire dès ton arrivée, bienvenue sous les étoiles éternelles
 
 
 [es_ruines]
-# tâche : case à cocher
+# tâche : Entrer dans les ruines d'un portail (validée en y entrant)
 # après : p_palier4
 # note : structures de l'Overworld portal_ruins_common, _forest, _desert, _jungle, _cold : cadre en chiseled_voidstone et bloc the_gatekeeper_spawner
 titre: Les ruines du portail
@@ -247,7 +247,7 @@ monte la dent sur un bâton, cette dague a toujours faim de baston
 
 
 [es_meteores]
-# tâche : case à cocher
+# tâche : Voir une pluie de météores (validée par le succès eternal_starlight:witness_meteor_shower)
 # après : es_debut
 # note : avancement witness_meteor_shower (météo meteor_shower), parent de kill_creteor et obtain_aethersent_ingot
 titre: Une pluie de météores
@@ -302,7 +302,7 @@ fabrique ou loot des yeux chercheurs, ils te mènent droit vers la forge du gole
 
 
 [es_forge]
-# tâche : case à cocher
+# tâche : Entrer dans la forge du golem (validée en y entrant)
 # après : es_oeil
 # note : structure souterraine eternal_starlight:golem_forge (blocs starlight_golem_spawner et permafrost_spawner, créatures freeze) ; avancement enter_golem_forge
 titre: La forge du golem
@@ -347,7 +347,7 @@ récupère le four à alliage du golem pour fusionner les métaux les plus rares
 
 
 [es_jardin]
-# tâche : case à cocher
+# tâche : Entrer dans le jardin maudit (validée en y entrant)
 # après : es_golem
 # note : structure eternal_starlight:cursed_garden ; créatures tangled (soul_dew), tangled_skull ; avancement ignite_lunar_monstrosity, enfant de kill_golem
 titre: Le jardin maudit
@@ -383,4 +383,1002 @@ mets deepsilver, acier de golem, magic stone et soul dew dans le four à alliage
 titre: L'armure d'unrealium
 sous-titre:
 armure complète en unrealium, t'as officiellement fini starlight en mode chikor
+
+
+[es_masque_ambre]
+# tâche : obtenir eternal_starlight:amaramber_mask x1
+# tâche : obtenir eternal_starlight:amaramber_chestplate x1
+# après : es_lingot_ambre
+# note : masque et plastron seulement, en lingots d'amaramber
+titre: L'armure d'amaramber
+sous-titre:
+masque et plastron en lingots d'amaramber, y'a pas de bas donc garde ton pantalon merci
+
+
+[es_candlash]
+# tâche : obtenir eternal_starlight:candlash x1
+# après : es_masque_ambre
+# note : lingots d'amaramber et bâtons
+titre: Le Candlash
+sous-titre:
+un fouet en amaramber, indiana jones à la bougie
+
+
+[es_faux]
+# tâche : obtenir eternal_starlight:thermal_springstone_scythe x1
+# après : es_armure_thermal
+# note : lingots de springstone et bâtons
+titre: La faux de springstone
+sous-titre:
+une faux toute chaude en springstone, la faucheuse passe au four
+
+
+[es_pioche_diamant]
+# tâche : obtenir eternal_starlight:starlit_diamond_pickaxe x1
+# après : es_diamant
+titre: La pioche en diamant étoilé
+sous-titre:
+la pioche en diamant mais avec des étoiles dedans, elle fait le même travail en plus jolie
+
+
+[es_armure_diamant]
+# tâche : obtenir eternal_starlight:starlit_diamond_helmet x1
+# tâche : obtenir eternal_starlight:starlit_diamond_chestplate x1
+# tâche : obtenir eternal_starlight:starlit_diamond_leggings x1
+# tâche : obtenir eternal_starlight:starlit_diamond_boots x1
+# après : es_pioche_diamant
+titre: L'armure en diamant étoilé
+sous-titre:
+la full diamant version cosmos, quatre pièces à sortir, compte tes diamants avant
+
+
+[es_oeil_etheric]
+# tâche : obtenir eternal_starlight:etheric_eye x1
+# après : es_armure_diamant
+# note : œil chercheur et éclats de thioquartz
+titre: L'œil éthérique
+sous-titre:
+un oeil chercheur et des éclats de thioquartz, utilise-le et t'es remonté direct à la surface, fini de creuser vers le haut
+
+
+[es_gabarit_flow]
+# tâche : obtenir eternal_starlight:flowglaze_upgrade_smithing_template x1
+# après : es_flowglaze
+# note : coffres de la forge du golem et du jardin maudit ; se copie avec glacite et glace éternelle
+titre: Le gabarit flowglaze
+sous-titre:
+dans les coffres de la forge du golem et du jardin maudit, copie-le avec glacite et glace éternelle avant de l'utiliser
+
+
+[es_pioche_flow]
+# tâche : obtenir eternal_starlight:flowglaze_pickaxe x1
+# après : es_gabarit_flow
+# note : table de forgeron : pioche en glacite + flowglaze + gabarit
+titre: La pioche en flowglaze
+sous-titre:
+pioche en glacite, flowglaze et gabarit à la table de forgeron, si tu mines un bloc assez longtemps il pète d'un coup
+
+
+[es_bouclier_flow]
+# tâche : obtenir eternal_starlight:flowglaze_shield x1
+# après : es_gabarit_flow
+# note : table de forgeron : bouclier en glacite + flowglaze + gabarit
+titre: Le bouclier en flowglaze
+sous-titre:
+même recette avec le bouclier en glacite, il renvoie les projectiles à celui qui les tire, bien fait
+
+
+[es_catalyseur]
+# tâche : obtenir eternal_starlight:crystalborn_catalyst x1
+# après : es_dague
+# note : briques de cendre, dents de la faim et redstone ; machine à cristaux qui marche à la redstone
+titre: Le catalyseur cristallin
+sous-titre:
+briques de cendre, dents de la faim et redstone, tu lui envoies un signal et il fait pousser des cristaux
+
+
+[es_papillon]
+# tâche : Apprivoiser un papillon cristallisé (validée par le succès eternal_starlight:tame_crystallized_moth)
+# après : es_cristal
+# note : s'apprivoise avec de la viande ; vit dans le désert cristallisé
+titre: Le papillon cristallisé
+sous-titre:
+donne-lui de la viande dans le désert cristallisé, oui un papillon carnivore, bienvenue ici
+
+
+[es_orbe]
+# tâche : obtenir eternal_starlight:orb_of_prophecy x1
+# après : es_cristal
+# note : éclats de cristal bleu et verre ; ouvre un portail vers Eternal Starlight
+titre: L'orbe de prophétie
+sous-titre:
+cristal bleu et verre, elle ouvre un portail vers eternal starlight, la voyante te rembourse si ça marche pas
+
+
+[es_carquois]
+# tâche : obtenir eternal_starlight:galactic_quiver x1
+# après : es_capuche
+# note : peaux de creteor
+titre: Le carquois galactique
+sous-titre:
+des peaux de creteor cousues ensemble pour ranger tes flèches, le légolas de l'espace
+
+
+[es_fusee]
+# tâche : obtenir eternal_starlight:aetherstrike_rocket x1
+# après : es_carquois
+# note : peau de creteor, starcore et papier ; déclenche une pluie de météores
+titre: La fusée d'aetherstrike
+sous-titre:
+peau de creteor, starcore et papier, elle fait tomber une pluie de météores donc mets un casque chef
+
+
+[es_rage]
+# tâche : obtenir eternal_starlight:rage_of_stars x1
+# après : es_fusee
+# note : lingots d'aethersent et bâtons
+titre: La Rage des étoiles
+sous-titre:
+aethersent et bâtons, le nom fait peur et l'arme aussi
+
+
+[es_golem_aether]
+# tâche : Fabriquer un golem d'aethersent (validée par le succès eternal_starlight:summon_aethersent_golem)
+# après : es_rage
+# note : un fruit de cactus lunaris sculpté posé sur un bloc d'aethersent
+titre: Le golem d'aethersent
+sous-titre:
+pose un fruit de cactus lunaris sculpté sur un bloc d'aethersent et il se réveille, garde du corps livré
+
+
+[es_coldsnap]
+# tâche : obtenir eternal_starlight:coldsnap x1
+# après : es_permafrost
+# note : lâché par Permafrost
+titre: Coldsnap
+sous-titre:
+permafrost lâche ça en tombant, garde les gants ça colle aux doigts
+
+
+[es_epee_energie]
+# tâche : obtenir eternal_starlight:energy_sword x1
+# après : es_golem
+# note : lâchée par le Starlight Golem
+titre: L'épée d'énergie
+sous-titre:
+le starlight golem la laisse derrière lui, un sabre laser mais on dit pas le mot
+
+
+[es_greatsword]
+# tâche : obtenir eternal_starlight:golem_steel_greatsword x1
+# après : es_acier
+# note : lingots d'acier de golem et bâtons
+titre: Le grand glaive en acier de golem
+sous-titre:
+acier de golem et bâtons, t'as besoin des deux mains et d'un bon dos
+
+
+[es_boomerang]
+# tâche : obtenir eternal_starlight:energy_boomerang x1
+# après : es_greatsword
+# note : lingots d'acier de golem
+titre: Le boomerang d'énergie
+sous-titre:
+que de l'acier de golem, tu le lances il revient, contrairement à ton ex
+
+
+[es_underminer]
+# tâche : obtenir eternal_starlight:underminer x1
+# après : es_boomerang
+# note : lingots d'acier de golem et bâtons
+titre: L'Underminer
+sous-titre:
+acier de golem et bâtons, plus t'es profond plus elle mine vite, donc descends
+
+
+[es_arbalete_meca]
+# tâche : obtenir eternal_starlight:mechanical_crossbow x1
+# après : es_greatsword
+# note : acier de golem, bâton, ficelles et crochet
+titre: L'arbalète mécanique
+sous-titre:
+acier de golem, ficelles et un crochet, fini de tendre la corde à la main
+
+
+[es_glaive_cristal]
+# tâche : obtenir eternal_starlight:crystal_greatsword x1
+# après : es_arbalete_meca
+# note : acier de golem, cristaux rouges et bleus, gelée frissonnante (papillon cristallisé)
+titre: Le grand glaive de cristal
+sous-titre:
+acier de golem, cristaux rouges et bleus et de la gelée de papillon cristallisé, la recette fait peur mais ça brille
+
+
+[es_arbalete_cristal]
+# tâche : obtenir eternal_starlight:crystal_crossbow x1
+# après : es_arbalete_meca
+# note : acier de golem, cristaux rouges et bleus, ficelles, crochet
+titre: L'arbalète de cristal
+sous-titre:
+la même base que la mécanique mais en cristal, plus fragile à regarder, pas à recevoir
+
+
+[es_petale]
+# tâche : obtenir eternal_starlight:tenacious_petal x1
+# après : es_monstre
+# note : lâchés par la Lunar Monstrosity, avec les lianes tenaces
+titre: Les pétales tenaces
+sous-titre:
+la lunar monstrosity en lâche avec des lianes tenaces, sans doute le bouquet le plus cher du jeu
+
+
+[es_faux_petale]
+# tâche : obtenir eternal_starlight:petal_scythe x1
+# après : es_petale
+# note : pétales et lianes tenaces
+titre: La faux de pétales
+sous-titre:
+pétales et lianes tenaces, la faux qui sent la rose
+
+
+[es_lance_croissant]
+# tâche : obtenir eternal_starlight:crescent_spear x1
+# après : es_petale
+# note : pétales et lianes tenaces, deepsilver
+titre: La lance du croissant
+sous-titre:
+pétales, lianes et deepsilver, une lance en forme de lune pour les romantiques
+
+
+[es_chaine]
+# tâche : obtenir eternal_starlight:chain_of_souls x1
+# après : es_petale
+# note : pétales et lianes tenaces, rosée d'âme, pépites
+titre: La chaîne d'âmes
+sous-titre:
+pétales, lianes, rosée d'âme et pépites, attrape les gens avec et demande pas leur avis
+
+
+[es_moonring]
+# tâche : obtenir eternal_starlight:moonring_greatsword x1
+# après : es_petale
+# note : pétales et lianes tenaces, rosée d'âme
+titre: Le glaive Moonring
+sous-titre:
+pétales, lianes et rosée d'âme, un glaive qui a l'air sorti d'un film
+
+
+[es_teleport]
+# tâche : obtenir eternal_starlight:wand_of_teleportation x1
+# après : es_monstre
+# note : lâchée par la Lunar Monstrosity
+titre: La baguette de téléportation
+sous-titre:
+la baguette que la lunar monstrosity lâche, plus jamais en retard, enfin si mais sans excuse
+
+
+[es_pioche_unrealium]
+# tâche : obtenir eternal_starlight:unrealium_pickaxe x1
+# après : es_armure_unrealium
+titre: La pioche en unrealium
+sous-titre:
+une pioche en unrealium, c'est écrit dessus, c'est irréel
+
+
+[es_arbalete_unrealium]
+# tâche : obtenir eternal_starlight:unrealium_crossbow x1
+# après : es_pioche_unrealium
+titre: L'arbalète en unrealium
+sous-titre:
+l'arbalète en unrealium, elle tire vraiment par contre
+
+
+[es_malarite]
+# tâche : obtenir eternal_starlight:malarite x4
+# après : es_debut
+# note : minerai de grimstone, voidstone et boue ; aussi lâchée par les stranghouls
+titre: La malarite
+sous-titre:
+cherche dans la grimstone, la voidstone ou la boue, les stranghouls en lâchent aussi
+
+
+[es_pioche_malarite]
+# tâche : obtenir eternal_starlight:malarite_pickaxe x1
+# après : es_malarite
+titre: La pioche en malarite
+sous-titre:
+la pioche en malarite, elle vient des marais ça se sent
+
+
+[es_lance_malarite]
+# tâche : obtenir eternal_starlight:malarite_spear x1
+# après : es_pioche_malarite
+titre: La lance en malarite
+sous-titre:
+garde cette lance, elle s'améliore plus tard avec du fruit piquant
+
+
+[es_piquant]
+# tâche : obtenir eternal_starlight:pungency_fruit x4
+# après : es_lance_malarite
+# note : lianes à fruits piquants, stranghouls et troc avec eux
+titre: Le fruit piquant
+sous-titre:
+un fruit sur les lianes des marais, ça pique la bouche et les stranghouls en raffolent
+
+
+[es_ragout]
+# tâche : obtenir eternal_starlight:pungency_stew x1
+# après : es_piquant
+# note : fruit piquant, chair putréfiée et bol
+titre: Le ragoût piquant
+sous-titre:
+fruit piquant et viande pourrie, mange pas ça toi, c'est pour les stranghouls
+
+
+[es_stranghoul]
+# tâche : Embaucher un stranghoul (validée par le succès eternal_starlight:hire_stranghoul)
+# après : es_ragout
+# note : lui donner un ragoût piquant l'engage pour une journée
+titre: Embaucher un stranghoul
+sous-titre:
+donne-lui un ragoût piquant et il bosse pour toi une journée entière, le smic local
+
+
+[es_piquant_argent]
+# tâche : obtenir eternal_starlight:silver_pungency_fruit x1
+# après : es_stranghoul
+# note : fruit piquant entouré de deepsilver ; donne l'engourdissement, qui absorbe des dégâts
+titre: Le fruit piquant argenté
+sous-titre:
+le fruit entouré de deepsilver, tu sens presque plus les coups, mais tout ce qu'il a retenu te retombe dessus à la fin
+
+
+[es_bombe_larmes]
+# tâche : obtenir eternal_starlight:tear_bomb x1
+# après : es_piquant_argent
+# note : malarite, poudre à canon et fruit piquant
+titre: La bombe à larmes
+sous-titre:
+malarite, poudre à canon et fruit piquant, la lacrymo maison
+
+
+[es_gabarit_piquant]
+# tâche : obtenir eternal_starlight:pungency_fruit_upgrade_smithing_template x1
+# après : es_bombe_larmes
+# note : par troc avec les stranghouls
+titre: Le gabarit du fruit piquant
+sous-titre:
+les stranghouls l'échangent, amène-leur ce qu'ils aiment et négocie
+
+
+[es_lance_piquant]
+# tâche : obtenir eternal_starlight:pungency_fruit_spear x1
+# après : es_gabarit_piquant, es_lance_malarite
+# note : table de forgeron : lance en malarite + fruit piquant + gabarit
+titre: La lance piquante
+sous-titre:
+lance en malarite, fruit piquant et gabarit à la table de forgeron, qui s'y frotte s'y pique
+
+
+[es_baies]
+# tâche : obtenir eternal_starlight:lunar_berries x8
+# après : es_debut
+titre: Les baies lunaires
+sous-titre:
+les baies lunaires, le goûter du randonneur de l'espace
+
+
+[es_crinoa]
+# tâche : obtenir eternal_starlight:crinoa_seeds x4
+# après : es_baies
+# note : en cassant l'herbe d'amethysia
+titre: Le crinoa
+sous-titre:
+casse l'herbe d'amethysia pour avoir des graines, c'est le blé d'ici
+
+
+[es_porridge]
+# tâche : obtenir eternal_starlight:crinoa_porridge x1
+# après : es_crinoa
+# note : crinoa et bol
+titre: Le porridge de crinoa
+sous-titre:
+du crinoa et un bol, le petit déj des champions fauchés
+
+
+[es_boule_crinoa]
+# tâche : obtenir eternal_starlight:crinoa_ball x1
+# après : es_porridge
+# note : crinoa et baies lunaires
+titre: La boule de crinoa
+sous-titre:
+crinoa et baies lunaires roulés en boule, l'energy ball à 6 euros mais gratuite
+
+
+[es_millet]
+# tâche : obtenir eternal_starlight:nocturnal_millet x4
+# après : es_boule_crinoa
+titre: Le millet nocturne
+sous-titre:
+du millet qui pousse la nuit, ça tombe bien ici il fait toujours nuit
+
+
+[es_popcorn]
+# tâche : obtenir eternal_starlight:popped_nocturnal_millet_bucket x1
+# après : es_millet
+# note : millet nocturne, starcore et seau
+titre: Le millet soufflé
+sous-titre:
+millet, starcore et un seau, popcorn prêt, il manque plus que le film
+
+
+[es_grimpe]
+# tâche : obtenir eternal_starlight:bouldershroom_stew x1
+# après : es_popcorn
+# note : bouldershroom, champignon lumineux et bol ; permet de grimper partout
+titre: Le ragoût de bouldershroom
+sous-titre:
+un ragoût de champignons et tu grimpes partout comme spiderman, pose pas de question sur la recette
+
+
+[es_sandwich]
+# tâche : obtenir eternal_starlight:jinglestem_sandwich x1
+# après : es_grimpe
+# note : chips de jinglestem et algaleaves
+titre: Le sandwich jinglestem
+sous-titre:
+chips de jinglestem et algues, un sandwich végé croustillant
+
+
+[es_escargot]
+# tâche : obtenir eternal_starlight:shadow_escargot x1
+# après : es_sandwich
+# note : viande cuite et coquille d'escargot de l'ombre, boule de velvetumoss
+titre: L'escargot de l'ombre
+sous-titre:
+viande d'escargot cuite dans sa coquille avec de la mousse, la bourgogne en pls
+
+
+[es_tourte]
+# tâche : obtenir eternal_starlight:shadow_snail_pie x1
+# après : es_escargot
+# note : viande cuite d'escargot de l'ombre, crinoa et amaramber brut
+titre: La tourte à l'escargot
+sous-titre:
+l'escargot version tourte, avec du crinoa et de l'amaramber, mamie approuve
+
+
+[es_starcore]
+# tâche : obtenir eternal_starlight:starcore x8
+# après : es_debut
+# note : minerai du sous-sol
+titre: Le starcore
+sous-titre:
+mine-en un max dans le sous-sol, y'en a dans une recette sur deux ici
+
+
+[es_cendre]
+# tâche : obtenir eternal_starlight:cinder_brick x8
+# après : es_starcore
+# note : seau de lave, starcore et gravier ; remplacent la pierre dans beaucoup de recettes de redstone
+titre: Les briques de cendre
+sous-titre:
+seau de lave, starcore et gravier, ça remplace la pierre dans plein de recettes de redstone ici
+
+
+[es_salpetre]
+# tâche : obtenir eternal_starlight:saltpeter_powder x8
+# après : es_cendre
+# note : minerai de salpêtre ; sert au four à alliage
+titre: Le salpêtre
+sous-titre:
+le salpêtre, garde-le pour ton four à alliage
+
+
+[es_bombe_gel]
+# tâche : obtenir eternal_starlight:frozen_bomb x1
+# après : es_salpetre
+# note : glacite, starcore et boule de neige de cendre
+titre: La bombe givrée
+sous-titre:
+glacite, starcore et boule de neige de cendre, lance et tout le monde se calme
+
+
+[es_nid]
+# tâche : Mettre des graines dans un nid (validée par le succès eternal_starlight:put_seeds_into_starfire_bird_nest)
+# après : es_bombe_gel
+# note : des graines dans leur nid les aident à se reproduire ; ils offrent du starfire
+titre: Nourrir les oiseaux de feu
+sous-titre:
+mets des graines dans leur nid, les oiseaux font des petits et te laissent du starfire, tout le monde gagne
+
+
+[es_gabarit_feu]
+# tâche : obtenir eternal_starlight:starfire_upgrade_smithing_template x1
+# après : es_nid
+# note : coffres de la forge du golem et du jardin maudit ; se copie avec springstone et bloc de starcore
+titre: Le gabarit starfire
+sous-titre:
+dans les mêmes coffres que l'autre gabarit, la forge du golem et le jardin maudit, copie-le avec springstone et bloc de starcore
+
+
+[es_pioche_feu]
+# tâche : obtenir eternal_starlight:starfire_pickaxe x1
+# après : es_gabarit_feu
+# note : table de forgeron : pioche de springstone + starfire + gabarit
+titre: La pioche starfire
+sous-titre:
+pioche de springstone, starfire et gabarit à la table de forgeron, attention c'est chaud
+
+
+[es_marteau_feu]
+# tâche : obtenir eternal_starlight:starfire_hammer x1
+# après : es_pioche_feu
+# note : table de forgeron : marteau de springstone + starfire + gabarit
+titre: Le marteau starfire
+sous-titre:
+marteau de springstone, starfire et gabarit, thor en version barbecue
+
+
+[es_critique]
+# tâche : Déclencher l'attaque spéciale du marteau (validée par le succès eternal_starlight:hammer_critical_hit)
+# après : es_marteau_feu
+# note : coup critique à pleine charge avec un marteau
+titre: Le coup du marteau
+sous-titre:
+charge ton coup à fond, saute et tape en retombant avec un marteau, boum
+
+
+[es_stellagmite]
+# tâche : obtenir eternal_starlight:stellagmite x8
+# après : es_critique
+# note : dans le sous-sol ; la lave la fait fondre
+titre: La stellagmite
+sous-titre:
+une stalagmite avec des étoiles, si t'approches de la lave elle fond donc fais gaffe
+
+
+[es_eclat_mer]
+# tâche : obtenir eternal_starlight:dusted_shard x4
+# après : es_debut
+# note : en cassant le gravier poussiéreux du fond de la mer
+titre: Les éclats poussiéreux
+sous-titre:
+casse le gravier poussiéreux au fond de la mer, des fois t'as des éclats, des fois du gravier
+
+
+[es_rookfish]
+# tâche : obtenir eternal_starlight:rookfish x2
+# après : es_eclat_mer
+# note : rivières et mers d'Eternal Starlight ; se pêche aussi
+titre: Le rookfish
+sous-titre:
+le poisson du coin, à la canne ou à l'épée selon ta patience
+
+
+[es_brochette]
+# tâche : obtenir eternal_starlight:rookfish_skewer x1
+# après : es_rookfish
+# note : rookfish cuit et bâton
+titre: La brochette de rookfish
+sous-titre:
+un rookfish cuit et un bâton, soirée plage validée
+
+
+[es_masque_air]
+# tâche : obtenir eternal_starlight:air_sac_mask x1
+# après : es_brochette, es_masque_ambre
+# note : masque d'amaramber, poches d'air de rookfish, bois de jinglestem, boules de velvetumoss
+titre: Le masque à air
+sous-titre:
+masque d'amaramber, poches d'air de rookfish, jinglestem et mousse, tu respires sous l'eau avec un poisson sur le nez
+
+
+[es_spirale]
+# tâche : obtenir eternal_starlight:spiral_arrow x4
+# après : es_brochette
+# note : coquille de coniceras, poche d'air et bâton
+titre: Les flèches spirales
+sous-titre:
+coquille de coniceras, poche d'air et bâton, des flèches qui tournent
+
+
+[es_abysse]
+# tâche : obtenir eternal_starlight:abyssal_fruit x4
+# après : es_spirale
+# note : sur le varech des abysses
+titre: Le fruit des abysses
+sous-titre:
+ça pousse sur le varech des abysses, donc oui faut descendre tout en bas
+
+
+[es_luminofish]
+# tâche : obtenir eternal_starlight:luminofish x1
+# après : es_abysse
+# note : dans les Abysses
+titre: Le luminofish
+sous-titre:
+un poisson lampe dans les abysses, suis la lumière enfin celle-là seulement
+
+
+[es_collier]
+# tâche : obtenir eternal_starlight:pearl_necklace x1
+# après : es_luminofish
+# note : en pêchant au-dessus des Abysses
+titre: Le collier de perles
+sous-titre:
+pêche au-dessus des abysses, le collier te rend tout ton air dès que tu sors la tête de l'eau
+
+
+[es_ether]
+# tâche : Se tenir dans l'éther (validée par le succès eternal_starlight:in_ether_fluid)
+# après : es_collier
+# note : jeter un accessoire dans l'éther peut le changer en amulette à ailes de papillon
+titre: Dans l'éther
+sous-titre:
+mets les pieds dans l'éther, et essaie d'y jeter un accessoire, il peut ressortir en amulette à ailes de papillon
+
+
+[es_bois_cerf]
+# tâche : obtenir eternal_starlight:aurora_deer_antler x1
+# après : es_ether
+# note : énerver le cerf pour qu'il percute un bloc dur : ses bois tombent sans le tuer
+titre: Les bois du cerf de l'aurore
+sous-titre:
+énerve un cerf de l'aurore et mets-toi devant un mur, il se cogne et perd ses bois, zéro cerf blessé
+
+
+[es_b_starlight_forest]
+# tâche : Entrer dans : La forêt étoilée (validée en y entrant)
+# après : es_debut
+titre: La forêt étoilée
+sous-titre:
+la forêt de base, celle où t'arrives souvent, profite c'est la plus calme
+
+
+[es_b_starlight_dense_forest]
+# tâche : Entrer dans : La forêt étoilée dense (validée en y entrant)
+# après : es_debut
+titre: La forêt étoilée dense
+sous-titre:
+la même en plus serrée, garde ta boussole
+
+
+[es_b_torreya_forest]
+# tâche : Entrer dans : La forêt de torreyas (validée en y entrant)
+# après : es_debut
+titre: La forêt de torreyas
+sous-titre:
+des torreyas partout, un bois qu'on trouve que dans cette forêt donc prends ta hache
+
+
+[es_b_scarlet_forest]
+# tâche : Entrer dans : La forêt écarlate (validée en y entrant)
+# après : es_debut
+titre: La forêt écarlate
+sous-titre:
+tout est rouge, l'automne toute l'année
+
+
+[es_b_starlight_taiga]
+# tâche : Entrer dans : La taïga étoilée (validée en y entrant)
+# après : es_debut
+titre: La taïga étoilée
+sous-titre:
+la taïga version ciel étoilé, prends un pull
+
+
+[es_b_starlight_permafrost_forest]
+# tâche : Entrer dans : La forêt de permafrost (validée en y entrant)
+# après : es_debut
+titre: La forêt de permafrost
+sous-titre:
+sapins, glace et permafrost, creuse un peu y'a toute une couche de neige de cendre en dessous
+
+
+[es_b_permafrost_peaks]
+# tâche : Entrer dans : Les pics de permafrost (validée en y entrant)
+# après : es_debut
+titre: Les pics de permafrost
+sous-titre:
+les montagnes gelées, la vue vaut le coup, la chute non
+
+
+[es_b_icy_sea]
+# tâche : Entrer dans : La mer glacée (validée en y entrant)
+# après : es_debut
+titre: La mer glacée
+sous-titre:
+une mer gelée, idéale pour glisser en bateau
+
+
+[es_b_starlit_sea]
+# tâche : Entrer dans : La mer étoilée (validée en y entrant)
+# après : es_debut
+titre: La mer étoilée
+sous-titre:
+la grande mer étoilée, on sait plus où est le ciel
+
+
+[es_b_spiral_kelp_forest]
+# tâche : Entrer dans : La forêt de varech spirale (validée en y entrant)
+# après : es_debut
+titre: La forêt de varech spirale
+sous-titre:
+une forêt sous l'eau avec du varech qui tourne, amène de quoi respirer
+
+
+[es_b_lush_shallow_sea]
+# tâche : Entrer dans : La mer peu profonde (validée en y entrant)
+# après : es_debut
+titre: La mer peu profonde
+sous-titre:
+une mer où t'as presque pied, pleine de vie, parfait pour débuter la plongée
+
+
+[es_b_the_abyss]
+# tâche : Entrer dans : Les Abysses (validée en y entrant)
+# après : es_debut
+titre: Les Abysses
+sous-titre:
+le noir total et des trucs qui te regardent, retiens ta respiration dans tous les sens du terme
+
+
+[es_b_warm_shore]
+# tâche : Entrer dans : Le rivage chaud (validée en y entrant)
+# après : es_debut
+titre: Le rivage chaud
+sous-titre:
+une plage tiède, enfin des vacances
+
+
+[es_b_grim_shore]
+# tâche : Entrer dans : Le rivage sombre (validée en y entrant)
+# après : es_debut
+titre: Le rivage sombre
+sous-titre:
+une plage aussi mais personne pose sa serviette ici
+
+
+[es_b_shimmer_river]
+# tâche : Entrer dans : La rivière scintillante (validée en y entrant)
+# après : es_debut
+titre: La rivière scintillante
+sous-titre:
+une rivière qui brille, suis-la elle mène toujours quelque part
+
+
+[es_b_ether_river]
+# tâche : Entrer dans : La rivière d'éther (validée en y entrant)
+# après : es_debut
+titre: La rivière d'éther
+sous-titre:
+là c'est de l'éther et pas de l'eau, trempe-toi pas trop longtemps
+
+
+[es_b_dark_swamp]
+# tâche : Entrer dans : Le marais sombre (validée en y entrant)
+# après : es_debut
+titre: Le marais sombre
+sous-titre:
+le marais des stranghouls, amène du ragoût pour être bien reçu
+
+
+[es_b_umbral_plains]
+# tâche : Entrer dans : Les plaines d'ombre (validée en y entrant)
+# après : es_debut
+titre: Les plaines d'ombre
+sous-titre:
+des plaines toutes sombres, mets des torches si tu tiens à ton lit
+
+
+[es_b_glimmer_scrubland]
+# tâche : Entrer dans : La brousse scintillante (validée en y entrant)
+# après : es_debut
+titre: La brousse scintillante
+sous-titre:
+une brousse qui scintille, on dirait que quelqu'un a renversé des paillettes
+
+
+[es_b_crystallized_desert]
+# tâche : Entrer dans : Le désert cristallisé (validée en y entrant)
+# après : es_debut
+titre: Le désert cristallisé
+sous-titre:
+un désert plein de cristaux et de bestioles qui ont soif, amène de l'eau et une épée
+
+
+[es_b_lucent_mycelium_isle]
+# tâche : Entrer dans : L'île du mycélium luisant (validée en y entrant)
+# après : es_debut
+titre: L'île du mycélium luisant
+sous-titre:
+une île aux champignons fluorescents, non on les mange pas tous
+
+
+[es_b_solaris_isles]
+# tâche : Entrer dans : Les îles Solaris (validée en y entrant)
+# après : es_debut
+titre: Les îles Solaris
+sous-titre:
+des îles trkl perdues au milieu des étoiles, pose ta serviette
+
+
+[es_biomes]
+# tâche : Visiter tous les biomes (validée par le succès eternal_starlight:all_starlight_biomes)
+# après : es_b_starlight_forest, es_b_starlight_dense_forest, es_b_torreya_forest, es_b_scarlet_forest, es_b_starlight_taiga, es_b_starlight_permafrost_forest, es_b_permafrost_peaks, es_b_icy_sea, es_b_starlit_sea, es_b_spiral_kelp_forest, es_b_lush_shallow_sea, es_b_the_abyss, es_b_warm_shore, es_b_grim_shore, es_b_shimmer_river, es_b_ether_river, es_b_dark_swamp, es_b_umbral_plains, es_b_glimmer_scrubland, es_b_crystallized_desert, es_b_lucent_mycelium_isle, es_b_solaris_isles
+# note : succès eternal_starlight:all_starlight_biomes, 22 biomes
+titre: Tous les biomes
+sous-titre:
+22 biomes sur 22, même google maps a pas fait mieux
+
+
+[es_bestiaire]
+# tâche : obtenir eternal_starlight:seeking_eye x8
+# après : es_m_seeker, es_m_nightfall_spider, es_m_lonestar_skeleton, es_m_ectostone, es_m_ent, es_m_ratlin, es_m_zombified_ratlin, es_m_thirst_walker, es_m_gleech, es_m_twilight_gaze, es_m_freeze, es_m_tangled
+# note : douze créatures ; les yeux chercheurs tombent des seekers, thirst walkers et twilight gazes
+titre: Le bestiaire étoilé
+sous-titre:
+douze créatures à croiser, garde les yeux chercheurs des seekers, thirst walkers et twilight gazes
+
+
+[es_m_seeker]
+# tâche : vaincre eternal_starlight:seeker x1
+# après : es_debut
+# note : biomes : presque partout
+titre: Le Seeker
+sous-titre:
+un oeil avec des tentacules, il est à peu près partout et il t'a déjà vu
+
+
+[es_mo_seeker_tentacle]
+# tâche : obtenir eternal_starlight:tentacle_spike x1
+# après : es_m_seeker
+# note : tentacule de seeker et bâton
+titre: Le piège à tentacules
+sous-titre:
+tentacule et bâton, un piège à poser devant chez toi pour les visiteurs surprises
+
+
+[es_m_nightfall_spider]
+# tâche : vaincre eternal_starlight:nightfall_spider x1
+# après : es_debut
+# note : biomes : presque partout
+titre: L'araignée du crépuscule
+sous-titre:
+l'araignée locale, elle est partout et comme il fait toujours nuit elle est jamais de bonne humeur
+
+
+[es_mo_nightfall_spider_eye]
+# tâche : obtenir eternal_starlight:nightfall_spider_eye x1
+# après : es_m_nightfall_spider
+# note : remplace le quartz dans les comparateurs et observateurs
+titre: L'œil d'araignée du crépuscule
+sous-titre:
+son oeil remplace le quartz dans les comparateurs et observateurs, la redstone gore
+
+
+[es_m_lonestar_skeleton]
+# tâche : vaincre eternal_starlight:lonestar_skeleton x1
+# après : es_debut
+# note : biomes : presque partout
+titre: Le squelette Lonestar
+sous-titre:
+un squelette qui te balance des lames, zigzague
+
+
+[es_m_ectostone]
+# tâche : vaincre eternal_starlight:ectostone x1
+# après : es_debut
+# note : biomes : presque partout
+titre: L'Ectostone
+sous-titre:
+une pierre qui dort, enfin qui dormait avant que t'arrives, elle tire et elle s'écrase par terre
+
+
+[es_mo_magic]
+# tâche : obtenir eternal_starlight:magic_stone x1
+# après : es_m_ectostone
+# note : lâchée par l'Ectostone ; sert au four à alliage
+titre: La pierre magique
+sous-titre:
+l'ectostone en laisse tomber, elle sert dans le four à alliage
+
+
+[es_m_ent]
+# tâche : vaincre eternal_starlight:ent x1
+# après : es_debut
+# note : biomes : forêts, plaines et îles
+titre: L'Ent
+sous-titre:
+un arbre qui marche, forêts, plaines ou îles, fais gaffe à ce que tu coupes
+
+
+[es_m_ratlin]
+# tâche : vaincre eternal_starlight:ratlin x1
+# après : es_debut
+# note : biomes : forêts, plaines et îles
+titre: Le Ratlin
+sous-titre:
+une petite bête des forêts qui t'a rien fait, sa viande se cuit, voilà t'as la conscience tranquille ou pas
+
+
+[es_m_zombified_ratlin]
+# tâche : vaincre eternal_starlight:zombified_ratlin x1
+# après : es_debut
+# note : biomes : marais sombre
+titre: Le Ratlin zombifié
+sous-titre:
+le même mais mort, il traîne dans le marais sombre
+
+
+[es_m_thirst_walker]
+# tâche : vaincre eternal_starlight:thirst_walker x1
+# après : es_debut
+# note : biomes : désert cristallisé
+titre: Le Thirst Walker
+sous-titre:
+dans le désert cristallisé, il a très soif et t'es plein de liquide
+
+
+[es_m_gleech]
+# tâche : vaincre eternal_starlight:gleech x1
+# après : es_debut
+# note : biomes : désert cristallisé
+titre: Le Gleech
+sous-titre:
+une grosse sangsue du désert cristallisé, laisse pas ça se coller à toi
+
+
+[es_mo_gleech_egg]
+# tâche : obtenir eternal_starlight:gleech_egg x1
+# après : es_m_gleech
+# note : se lance sur une créature
+titre: L'œuf de Gleech
+sous-titre:
+lance l'oeuf sur une créature, elle va passer une mauvaise journée
+
+
+[es_m_twilight_gaze]
+# tâche : vaincre eternal_starlight:twilight_gaze x1
+# après : es_debut
+# note : biomes : les Abysses
+titre: Le Twilight Gaze
+sous-titre:
+tout au fond des abysses, il t'attaque pas si tu le tapes pas en premier, mais bon la quête c'est de le taper
+
+
+[es_m_freeze]
+# tâche : vaincre eternal_starlight:freeze x1
+# après : es_debut
+titre: Le Freeze
+sous-titre:
+un glaçon volant avec un mauvais caractère, il te tire dessus de loin donc colle-le
+
+
+[es_mo_tube]
+# tâche : obtenir eternal_starlight:frozen_tube x1
+# après : es_m_freeze
+# note : lancé sur le Starlight Golem, il le force à se recharger plus tôt
+titre: Le tube gelé
+sous-titre:
+garde-le pour le starlight golem, lancé sur lui ça le force à se recharger plus tôt et là tu tapes
+
+
+[es_m_tangled]
+# tâche : vaincre eternal_starlight:tangled x1
+# après : es_debut
+titre: Le Tangled
+sous-titre:
+un tas de lianes et un crâne qui ont décidé de vivre ensemble, coupe-leur l'envie
+
+
+[es_mo_rosee]
+# tâche : obtenir eternal_starlight:soul_dew x1
+# après : es_m_tangled
+# note : lâchée par le Tangled et la Lunar Monstrosity
+titre: La rosée d'âme
+sous-titre:
+le tangled et la lunar monstrosity en donnent, tu vas en avoir besoin pour les armes de pétales
 

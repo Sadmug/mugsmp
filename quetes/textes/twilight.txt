@@ -261,15 +261,6 @@ sous-titre:
 avec la carte du labyrinthe tu vas enfin arrêter de tourner en boucle
 
 
-[tw_detable]
-# tâche : obtenir twilightforest:uncrafting_table x1
-# après : tw_focus_laby
-# note : focus de labyrinthe entouré de 8 établis
-titre: La table de défabrication
-sous-titre:
-la table qui démonte ton loot en ingrédients, les vrais malins savent
-
-
 [tw_minoshroom]
 # tâche : vaincre twilightforest:minoshroom x1
 # après : tw_labyrinthe
@@ -351,7 +342,7 @@ plastron ardent, quiconque te touche finit en brochette bien cuite
 
 
 [tw_piedestal]
-# tâche : case à cocher
+# tâche : Poser un trophée sur le piédestal (validée par le succès twilightforest:progress_trophy_pedestal)
 # après : tw_liche
 # note : avancement progress_trophy_pedestal : poser un trophée sur le piédestal, après la Liche
 titre: Le piédestal à trophée
@@ -548,10 +539,19 @@ casse le coffre géant dans la grotte des trolls et prends la lampe de braises
 
 
 [tw_plateau]
-# tâche : case à cocher
+# tâche : Atteindre le plateau final (validée par le succès twilightforest:progression_end)
 # après : tw_lampe
 # note : avancement progression_end : entrer dans le biome final_plateau après avoir obtenu la lampe
 titre: Le plateau final
 sous-titre:
 brûle les ronces du plateau final avec la lampe et admire la fin du voyage
+
+
+#======================================================================
+#==== Sections dont la quête n'existe plus (texte gardé, à reprendre ou supprimer)
+
+[tw_detable]
+titre: La table de défabrication
+sous-titre:
+la table qui démonte ton loot en ingrédients, les vrais malins savent
 

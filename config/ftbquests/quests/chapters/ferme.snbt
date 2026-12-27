@@ -1217,6 +1217,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7744AA982858177B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -1267,6 +1273,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "4F37047ED528827A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
 				}
 			]
 		}
@@ -2237,7 +2249,8 @@
 			tasks: [
 				{
 					id: "6E112AF6A039CA35"
-					type: "checkmark"
+					type: "structure"
+					structure: "ribbits:ribbit_village"
 				}
 			]
 			rewards: [
@@ -2245,6 +2258,24 @@
 					id: "1578E0EEE20A6DA5"
 					type: "xp"
 					xp: 20
+				}
+				{
+					id: "121D44536DD32A7D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "64FCCF2F3429DC35"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2394,6 +2425,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "mcwpaintings:textures/painting/farm_friends.png"
+			x: -7.25d
+			y: -9.25d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/pumpkin.png"
+			x: 0.0d
+			y: 8.5d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/chicken.png"
+			x: 7.25d
+			y: -12.5d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "287732DFA12EAF4D"
 }

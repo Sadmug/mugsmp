@@ -371,7 +371,7 @@ fusionne tous tes instruments en un seul détecteur, infos de peche en direct
 
 
 [me_village]
-# tâche : case à cocher
+# tâche : Entrer dans un village sur l'eau (validée en y entrant)
 # après : me_debut
 # note : Tidal Towns : structure joshie:village_ocean, un village bâti sur l'océan
 titre: Village sur l'eau
@@ -380,7 +380,7 @@ trouve un village bati direct sur l'océan, les villageois ont le pied marin
 
 
 [me_monument]
-# tâche : case à cocher
+# tâche : Entrer dans un monument océanique (validée en y entrant)
 # après : me_debut
 # note : YUNG's Better Ocean Monuments refait le monument ; pêcher dans son enceinte donne la table tide:gameplay/fishing/ocean_monument (éclats et cristaux de prismarine, éponge mouillée, modèle d'ornement Tide)
 titre: Monument océanique
@@ -625,7 +625,7 @@ boulets et poudre fine, sans munitions ton canon fait juste déco
 
 
 [me_mer_gelee]
-# tâche : case à cocher
+# tâche : Entrer dans une mer gelée (validée en y entrant)
 # après : me_chantier
 # note : Aquamirae : le Labyrinthe de glace occupe les biomes deep_frozen_ocean et deep_cold_ocean (config ice_maze_biomes) ; épaves, navires pirates, avant-postes et abris pirates s'y trouvent
 titre: La mer gelée
@@ -748,4 +748,94 @@ modèle abyssal sur armure en diamant, le haut du panier d'aquamirae
 titre: Le Brise-navires
 sous-titre:
 invoque le brise-navires avec un disque felé et survis a ce monstre
+
+
+[me_navire_maudit]
+# tâche : Entrer dans le navire du Kraken (validée en y entrant)
+# après : me_munitions
+# note : structure block_factorys_bosses:kraken_ship, dans les océans profonds (froid, normal, tiède)
+titre: Le navire du Kraken
+sous-titre:
+un bateau posé dans l'océan profond, l'équipage est plus là et y'a une raison
+
+
+[me_kraken]
+# tâche : vaincre block_factorys_bosses:kraken x1
+# après : me_navire_maudit
+# note : lâche des dents de Kraken
+titre: Nerakyss, le Kraken
+sous-titre:
+nerakyss le kraken, ramène de quoi respirer et compte les bras, y'en a trop
+
+
+[me_trident_kraken]
+# tâche : obtenir block_factorys_bosses:kraken_trident x1
+# après : me_kraken
+# note : 3 dents de Kraken et 2 bâtons ; à l'impact il attire les créatures proches
+titre: Le trident du Kraken
+sous-titre:
+trois dents et deux bâtons, là où il tape il attire tout le monde autour
+
+
+[me_tentacule]
+# tâche : obtenir block_factorys_bosses:undying_tentacle x1
+# après : me_trident_kraken
+# note : se fabrique uniquement avec des dents de Kraken
+titre: Le tentacule immortel
+sous-titre:
+que des dents de kraken dans la recette, un bout de tentacule qui veut pas mourir, dégueu mais efficace
+
+
+[me_oeil_tempete]
+# tâche : obtenir cataclysm:storm_eye x1
+# après : p_palier2
+# note : œil de l'Ender, 2 diamants, 2 éclats et 2 cristaux de prismarine, paratonnerre, seau d'eau ; lancé, il mène à l'acropole
+titre: L'œil de la tempête
+sous-titre:
+prismarine, diamants, paratonnerre et un seau d'eau autour d'un oeil de l'ender, il te mène à l'acropole
+
+
+[me_acropole]
+# tâche : Entrer dans l'acropole (validée en y entrant)
+# après : me_oeil_tempete
+# note : structure cataclysm:acropolis, dans les océans chauds
+titre: L'acropole
+sous-titre:
+la grèce antique mais au milieu des océans chauds, les vacances vont pas durer
+
+
+[me_scylla]
+# tâche : vaincre cataclysm:scylla x1
+# après : me_acropole
+# note : lâche l'essence de la tempête et de la lacrima
+titre: Scylla
+sous-titre:
+la patronne de l'acropole, elle commande la tempête donc attends pas qu'il fasse beau, trkl mais équipé
+
+
+[me_essence]
+# tâche : obtenir cataclysm:essence_of_the_storm x1
+# après : me_scylla
+# note : lâchée par Scylla, avec la lacrima
+titre: L'essence de la tempête
+sous-titre:
+scylla lâche ça avec de la lacrima, c'est de la tempête en bouteille
+
+
+[me_ceraunus]
+# tâche : obtenir cataclysm:ceraunus x1
+# après : me_essence
+# note : 2 essences de la tempête et 3 lacrimas
+titre: Ceraunus
+sous-titre:
+deux essences de la tempête et trois lacrimas, l'ancre qui met tout le monde d'accord
+
+
+[me_astrape]
+# tâche : obtenir cataclysm:astrape x1
+# après : me_essence
+# note : essence de la tempête et lacrima
+titre: Astrape
+sous-titre:
+l'arme de l'orage, à base d'essence de tempête et de lacrima, zeus veut la récupérer
 

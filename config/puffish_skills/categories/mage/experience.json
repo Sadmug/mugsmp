@@ -27,9 +27,25 @@
         "type": "puffish_skills:is_magic"
        }
       ]
+     },
+     "mannequin": {
+      "operations": [
+       {
+        "type": "get_damaged_living_entity"
+       },
+       {
+        "type": "get_type"
+       },
+       {
+        "type": "puffish_skills:test",
+        "data": {
+         "entity_type": "dummmmmmy:target_dummy"
+        }
+       }
+      ]
      }
     },
-    "experience": "min(degats, 60) * magie * 0.25",
+    "experience": "min(degats, 60) * magie * (1 - mannequin) * 0.25",
     "anti_farming_per_entity": {
      "limit_per_entity": 200,
      "reset_after_seconds": 300

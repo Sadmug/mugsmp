@@ -568,7 +568,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "aether:incubate_moa",
+     "Faire éclore un œuf de moa"
     ]
    ],
    "xp": 80,
@@ -728,7 +730,25 @@
    ],
    "taches": [
     [
-     "check"
+     "parmi",
+     [
+      "aether:hammer_of_kingbdogz",
+      "aether:valkyrie_lance",
+      "aether:sentry_boots",
+      "aether:phoenix_bow",
+      "aether:flaming_sword",
+      "aether:lightning_knife",
+      "aether:cloud_staff",
+      "aether:agility_cape",
+      "aether:shield_of_repulsion",
+      "aether:neptune_helmet",
+      "aether:neptune_chestplate",
+      "aether:neptune_leggings",
+      "aether:neptune_boots",
+      "aether:neptune_gloves"
+     ],
+     1,
+     "Un objet du trésor de bronze"
     ]
    ],
    "xp": 100,
@@ -790,7 +810,21 @@
    ],
    "taches": [
     [
-     "check"
+     "parmi",
+     [
+      "aether:holy_sword",
+      "aether:lightning_sword",
+      "aether:invisibility_cloak",
+      "aether:regeneration_stone",
+      "aether:valkyrie_helmet",
+      "aether:valkyrie_chestplate",
+      "aether:valkyrie_leggings",
+      "aether:valkyrie_boots",
+      "aether:valkyrie_gloves",
+      "aether:valkyrie_cape"
+     ],
+     1,
+     "Un objet du trésor d'argent"
     ]
    ],
    "xp": 100,
@@ -827,7 +861,20 @@
    ],
    "taches": [
     [
-     "check"
+     "parmi",
+     [
+      "aether:phoenix_helmet",
+      "aether:phoenix_chestplate",
+      "aether:phoenix_leggings",
+      "aether:phoenix_boots",
+      "aether:phoenix_gloves",
+      "aether:life_shard",
+      "aether:vampire_blade",
+      "aether:pig_slayer",
+      "aether:iron_bubble"
+     ],
+     1,
+     "Un objet du trésor d'or"
     ]
    ],
    "xp": 150,
@@ -1092,7 +1139,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/citadelle_aether",
+     "Entrer dans un lieu ajouté à l'Aether"
     ]
    ],
    "xp": 50,
@@ -1105,6 +1154,26 @@
    "quete": "p_aether",
    "x": -3,
    "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "aether:textures/gui/title/aether.png",
+   "x": 1.0,
+   "y": -6.6,
+   "h": 2.2
+  },
+  {
+   "image": "aether:textures/gui/title/panorama/panorama_0.png",
+   "x": 9.25,
+   "y": 18.0,
+   "h": 4.5
+  },
+  {
+   "image": "aether:textures/gui/title/panorama/panorama_3.png",
+   "x": 17.5,
+   "y": -7.25,
+   "h": 4.5
   }
  ]
 }

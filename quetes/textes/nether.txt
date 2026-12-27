@@ -172,7 +172,7 @@ va faire le ménage au manoir piglin, leurs chasseurs plaisantent zéro
 
 
 [ne_prisonnier]
-# tâche : case à cocher
+# tâche : Délivrer un piglin prisonnier (validée par le succès bygonenether:rescue_piglin_prisoner)
 # après : ne_manoir
 # facultative
 # note : Bygone Nether, avancement rescue_piglin_prisoner : sonner une cloche de netherite délivre un piglin prisonnier
@@ -687,4 +687,58 @@ la cellule de lave pour apprivoiser la mini monstruosité, trop mignonne
 titre: L'effigie de netherite
 sous-titre:
 invoque ta propre mini monstruosité avec l'effigie et adopte-la à la lave
+
+
+[ne_arene]
+# tâche : Entrer dans l'arène des Enfers (validée en y entrant)
+# après : ne_debris
+# note : structure block_factorys_bosses:underworld_arena, sous les terres du Nether et la vallée des âmes
+titre: L'arène des Enfers
+sous-titre:
+l'arène des enfers, cherche sous les terres du nether ou la vallée des âmes, entre pas les mains vides
+
+
+[ne_cle_epreuve]
+# tâche : obtenir block_factorys_bosses:ancient_trial_key x1
+# après : ne_arene
+# note : lâchée par les squelettes et chevaliers de l'arène et par ses générateurs ; ouvre les coffres-forts de l'arène
+titre: La clé d'épreuve ancienne
+sous-titre:
+tape les squelettes, les chevaliers et leurs générateurs, la clé ouvre les coffres-forts de l'arène
+
+
+[ne_cle_arene]
+# tâche : obtenir block_factorys_bosses:underworld_arena_key x1
+# après : ne_cle_epreuve
+# note : coffres-forts, coffres rares, générateurs et squelettes de l'arène ; ouvre la porte du boss
+titre: La clé de l'arène
+sous-titre:
+la clé pour la porte du boss, elle tombe dans les coffres-forts ou sur les squelettes, vérifie ta vie avant d'ouvrir
+
+
+[ne_helvar]
+# tâche : vaincre block_factorys_bosses:underworld_knight x1
+# après : ne_cle_arene
+# note : derrière la porte de l'arène ; lâche son épée
+titre: Helvar, le chevalier des Enfers
+sous-titre:
+helvar le chevalier, derrière la grande porte, respecte-le un peu ça fait mille ans qu'il attend quelqu'un
+
+
+[ne_epee_helvar]
+# tâche : obtenir block_factorys_bosses:knight_sword x1
+# après : ne_helvar
+# note : lâchée par Helvar
+titre: L'épée de Helvar
+sous-titre:
+il est mort, prends son épée, c'est la tradition
+
+
+[ne_armure_chevalier]
+# tâche : obtenir block_factorys_bosses:knight_chestplate x1
+# après : ne_cle_epreuve
+# note : coffres rares de l'arène, coffres de la tour du dragon ; aucune recette
+titre: L'armure de chevalier
+sous-titre:
+elle se craft pas du tout, fouille les coffres rares de l'arène ou ceux de la tour du dragon
 

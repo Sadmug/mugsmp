@@ -617,6 +617,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4CB49E6108FBE126"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1098,6 +1104,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3F9B32C367E81202"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1144,6 +1156,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "042815CDDD670967"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1219,6 +1237,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "07BF448A3EA9EDF0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
 				}
 			]
 		}
@@ -1333,6 +1357,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "2BA5E1F5D06B613B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1396,6 +1426,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7E1F94600E1382F0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1614,6 +1650,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "6ECDB983E443078B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1672,6 +1714,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "08AE9CD3BD0DC5BB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
 			]
 		}
 		{
@@ -1727,6 +1775,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "4AF9AFAC0BAF7459"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1786,6 +1840,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "48EE03805D423588"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1948,6 +2008,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0ACF7D7A745534C9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -2476,6 +2542,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4B93664A88FD7DF4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
 			]
 		}
 		{
@@ -2711,6 +2783,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0A9E0FD381CAE09F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
 			]
 		}
 		{
@@ -2842,6 +2920,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "12CAFE3EAAEA7ABD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -2908,6 +2992,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "037D7F8B8AAA778F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -2957,6 +3047,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5450CF45C15C59A6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 	]
@@ -2970,6 +3066,23 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "supplementaries:textures/painting/bombs.png"
+			x: 8.25d
+			y: -6.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/match.png"
+			x: 25.5d
+			y: 10.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "69B769A3DD051938"
 }

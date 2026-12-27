@@ -545,25 +545,6 @@
    "note": "focus de labyrinthe entouré de 8 papiers"
   },
   {
-   "cle": "tw_detable",
-   "repere": "La table de défabrication",
-   "icone": "twilightforest:uncrafting_table",
-   "x": 7,
-   "y": -5,
-   "apres": [
-    "tw_focus_laby"
-   ],
-   "taches": [
-    [
-     "item",
-     "twilightforest:uncrafting_table",
-     1
-    ]
-   ],
-   "xp": 60,
-   "note": "focus de labyrinthe entouré de 8 établis"
-  },
-  {
    "cle": "tw_minoshroom",
    "repere": "Le Minoshroom",
    "icone": "twilightforest:minoshroom_spawn_egg",
@@ -749,7 +730,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "twilightforest:progress_trophy_pedestal",
+     "Poser un trophée sur le piédestal"
     ]
    ],
    "xp": 40,
@@ -1190,7 +1173,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "twilightforest:progression_end",
+     "Atteindre le plateau final"
     ]
    ],
    "xp": 200,
@@ -1209,6 +1194,26 @@
    "quete": "y_hydra",
    "x": 15,
    "y": -3
+  }
+ ],
+ "images": [
+  {
+   "image": "mcwpaintings:textures/painting/forest_sunset.png",
+   "x": -0.75,
+   "y": -9.5,
+   "h": 3.5
+  },
+  {
+   "image": "mcwpaintings:textures/painting/fox_view.png",
+   "x": 12.0,
+   "y": 10.75,
+   "h": 3.5
+  },
+  {
+   "image": "minecraft:textures/painting/lowmist.png",
+   "x": 24.0,
+   "y": -7.5,
+   "h": 3
   }
  ]
 }

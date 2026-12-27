@@ -93,6 +93,8 @@ appel absent | dev/kostromdan/mods/crash_assistant/app/gui/modlist/history/ModLi
 appel absent | dev/latvian/mods/kubejs/command/InformationCommands -> net/minecraft/core/NonNullList.subList(II)Ljava/util/List;
 appel absent | dev/multision/alphabelow/horror/ReactiveHorrorManager -> net/minecraft/server/network/ServerGamePacketListenerImpl.sendPacket(Lnet/minecraft/network/protocol/Packet;)V
 appel absent | dev/tr7zw/lib/sentry/transport/AsyncHttpTransport -> dev/tr7zw/lib/sentry/transport/QueuedThreadPoolExecutor.shutdownNow()Ljava/util/List;
+appel absent | dev/uncandango/alltheleaks/mixin/core/main/RecipeComponentBuilderMixin -> dev/latvian/mods/kubejs/recipe/component/RecipeComponent.wrap(Ldev/latvian/mods/rhino/Context;Ldev/latvian/mods/kubejs/recipe/KubeRecipe;Ljava/lang/Object;)Ljava/lang/Object;
+appel absent | dev/uncandango/alltheleaks/mixin/core/main/RecipeComponentBuilderMixin -> dev/latvian/mods/kubejs/recipe/component/RecipeComponentBuilder.mapCodec()Lcom/mojang/serialization/MapCodec;
 appel absent | dev/xkmc/cataclysm_mux_0316/CataInterfaceImpl_0316 -> com/github/L_Ender/cataclysm/client/particle/Options/CircleLightningParticleOptions.<init>(III)V
 appel absent | dev/xkmc/cataclysm_mux_0316/CataInterfaceImpl_0316 -> com/github/L_Ender/cataclysm/entity/projectile/Lightning_Spear_Entity.<init>(Lnet/minecraft/world/entity/LivingEntity;Lnet/minecraft/world/phys/Vec3;Lnet/minecraft/world/level/Level;F)V
 appel absent | dev/xkmc/cataclysm_mux_0316/CataInterfaceImpl_0316 -> com/github/L_Ender/cataclysm/entity/projectile/Sandstorm_Projectile.<init>(Lnet/minecraft/world/entity/LivingEntity;DDDLnet/minecraft/world/level/Level;F)V
@@ -387,6 +389,13 @@ classe absente | dev/ftb/mods/ftbxmodcompat/generic/currency/FTBEconomyProvider 
 classe absente | dev/ftb/mods/ftbxmodcompat/generic/currency/FTBEconomyProvider -> dev/ftb/mods/ftbeconomy/api/resource/TradeResource
 classe absente | dev/ftb/mods/ftbxmodcompat/generic/currency/FTBEconomyProvider -> dev/ftb/mods/ftbeconomy/api/resource/TradeResources
 classe absente | dev/kostromdan/mods/crash_assistant/common_config/utils/ProcessHelper -> net/minecraftforge/fml/crash_assistant/ExitVMBypass
+classe absente | dev/uncandango/alltheleaks/leaks/common/mods/kubejs/UntrackedIssue001 -> dev/latvian/mods/kubejs/bindings/event/ServerEvents
+classe absente | dev/uncandango/alltheleaks/leaks/common/mods/supplementaries/UntrackedIssue001 -> net/mehvahdjukaar/supplementaries/common/misc/map_data/ColoredMapHandler
+classe absente | dev/uncandango/alltheleaks/leaks/common/mods/supplementaries/UntrackedIssue003 -> net/mehvahdjukaar/supplementaries/common/worldgen/WaySignStructure
+classe absente | dev/uncandango/alltheleaks/mixin/core/main/DeathWrapperEventsImplMixin -> top/theillusivec4/curios/compat/CuriosWrappingUtils
+classe absente | dev/uncandango/alltheleaks/mixin/core/main/IngredientValueDeduplicatorMixin -> org/embeddedt/modernfix/neoforge/mixin/perf/ingredient_item_deduplication/PatchedDataComponentMapAccessor
+classe absente | dev/uncandango/alltheleaks/mixin/core/main/RecipeComponentBuilderMixin -> dev/latvian/mods/kubejs/recipe/component/RecipeComponentBuilder$Value
+classe absente | dev/uncandango/alltheleaks/mixin/core/main/RecipeComponentBuilderMixin$MapCodecMixin -> dev/latvian/mods/kubejs/recipe/component/RecipeComponentBuilder$Value
 classe absente | dev/xkmc/cataclysm_mux_0316/CataInterfaceImpl_0316 -> com/github/L_Ender/cataclysm/config/CMConfig
 classe absente | dev/xkmc/fruitsdelight/compat/create/CreateRecipeGen -> com/simibubi/create/content/processing/recipe/ProcessingRecipeSerializer
 classe absente | dev/xkmc/fruitsdelight/compat/create/CreateRecipeGen -> com/simibubi/create/foundation/fluid/FluidIngredient
@@ -450,3 +459,5 @@ classe absente | thedarkcolour/kotlinforforge/forge/CapabilityUtilKt -> net/mine
 classe absente | thedarkcolour/kotlinforforge/forge/CapabilityUtilKt -> net/minecraftforge/common/util/LazyOptional
 classe absente | thedarkcolour/kotlinforforge/forge/ForgeKt -> net/minecraftforge/common/MinecraftForge
 modification sans cible | com/naocraftlab/skins/compat/cpm/mixin/CpmProjectTemplateMixin.nclskins$projectTemplate -> com/tom/cpm/shared/editor/template/EditorTemplate : fonction load(Lcom/tom/cpm/shared/editor/Editor;Lcom/tom/cpm/shared/editor/project/JsonMap;)Lcom/tom/cpm/shared/editor/template/EditorTemplate;
+modification sans cible | dev/djefrey/colorwheel/mixin/flw/v10000/MeshEmitterMixin.bufferBuilder -> dev/engine_room/flywheel/lib/model/baked/MeshEmitter.bufferBuilderLcom/mojang/blaze3d/vertex/BufferBuilder;
+modification sans cible | dev/uncandango/alltheleaks/mixin/core/main/LootrMixin.COMMAND_LOOTR -> noobanidus/mods/lootr/neoforge/Lootr.COMMAND_LOOTRLnoobanidus/mods/lootr/common/command/CommandLootr;

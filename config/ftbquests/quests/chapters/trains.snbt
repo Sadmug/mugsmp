@@ -863,6 +863,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "481878035B8B3A32"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -3628,6 +3634,31 @@
 			y: 6.5d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "mcwpaintings:textures/painting/choo_choo.png"
+			x: -1.0d
+			y: -7.75d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/mountain.png"
+			x: 9.75d
+			y: 13.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/savanna_large.png"
+			x: 21.12d
+			y: -6.75d
+			width: 5.25d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "770276B3CC9ABD27"
 }

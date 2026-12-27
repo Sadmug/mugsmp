@@ -1,0 +1,1044 @@
+{
+ "nom": "chasse",
+ "repere": "La chasse aux variantes",
+ "icone": "creeperoverhaul:jungle_creeper_spawn_egg",
+ "groupe": "aventure",
+ "ordre": 6,
+ "quetes": [
+  {
+   "cle": "ch_debut",
+   "repere": "La chasse aux variantes",
+   "icone": "minecraft:spyglass",
+   "x": 0.0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Creeper Overhaul et Enderman Overhaul : chaque biome a son creeper et son enderman, le modèle vanilla n'y apparaît plus"
+  },
+  {
+   "cle": "ch_creepers",
+   "repere": "Seize creepers",
+   "icone": "minecraft:creeper_head",
+   "x": 0.0,
+   "y": 9.5,
+   "apres": [
+    "ch_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:cave_creeper",
+     1
+    ]
+   ],
+   "xp": 30,
+   "taille": 2,
+   "note": "premier creeper à trouver : celui des cavernes, il vit sous presque tous les biomes"
+  },
+  {
+   "cle": "ch_c_foret",
+   "repere": "Le creeper des bouleaux",
+   "icone": "creeperoverhaul:birch_creeper_spawn_egg",
+   "x": 1.12,
+   "y": 3.86,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:birch_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "forêts de bouleaux ; lâche bûches de bouleau"
+  },
+  {
+   "cle": "ch_c_sombre",
+   "repere": "Le creeper des chênes noirs",
+   "icone": "creeperoverhaul:dark_oak_creeper_spawn_egg",
+   "x": 3.19,
+   "y": 4.72,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:dark_oak_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "forêts sombres ; lâche toiles et bûches de chêne noir"
+  },
+  {
+   "cle": "ch_c_sapin",
+   "repere": "Le creeper des sapins",
+   "icone": "creeperoverhaul:spruce_creeper_spawn_egg",
+   "x": 4.78,
+   "y": 6.31,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:spruce_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "taïgas ; lâche bûches de sapin"
+  },
+  {
+   "cle": "ch_c_neige",
+   "repere": "Le creeper des neiges",
+   "icone": "creeperoverhaul:snowy_creeper_spawn_egg",
+   "x": 5.64,
+   "y": 8.38,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:snowy_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "biomes enneigés ; lâche laine blanche"
+  },
+  {
+   "cle": "ch_c_colline",
+   "repere": "Le creeper des collines",
+   "icone": "creeperoverhaul:hills_creeper_spawn_egg",
+   "x": 5.64,
+   "y": 10.62,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:hills_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "collines ; lâche poudre à canon"
+  },
+  {
+   "cle": "ch_c_caverne",
+   "repere": "Le creeper des cavernes",
+   "icone": "creeperoverhaul:cave_creeper_spawn_egg",
+   "x": 4.78,
+   "y": 12.69,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:cave_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "sous terre, presque partout ; lâche minerais bruts, parfois émeraude ou diamant"
+  },
+  {
+   "cle": "ch_c_goutte",
+   "repere": "Le creeper de spéléothème",
+   "icone": "creeperoverhaul:dripstone_creeper_spawn_egg",
+   "x": 3.19,
+   "y": 14.28,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:dripstone_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "grottes ; lâche spéléothèmes pointus"
+  },
+  {
+   "cle": "ch_c_champignon",
+   "repere": "Le creeper champignon",
+   "icone": "creeperoverhaul:mushroom_creeper_spawn_egg",
+   "x": 1.12,
+   "y": 15.14,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:mushroom_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "îles aux champignons, rare ; lâche poudre à canon"
+  },
+  {
+   "cle": "ch_c_ocean",
+   "repere": "Le creeper de l'océan",
+   "icone": "creeperoverhaul:ocean_creeper_spawn_egg",
+   "x": -1.12,
+   "y": 15.14,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:ocean_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "océans chauds et tièdes, très rare ; lâche poissons"
+  },
+  {
+   "cle": "ch_c_plage",
+   "repere": "Le creeper des plages",
+   "icone": "creeperoverhaul:beach_creeper_spawn_egg",
+   "x": -3.19,
+   "y": 14.28,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:beach_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "plages ; lâche coquille de nautile, éclat de prismarine"
+  },
+  {
+   "cle": "ch_c_marais",
+   "repere": "Le creeper des marais",
+   "icone": "creeperoverhaul:swamp_creeper_spawn_egg",
+   "x": -4.78,
+   "y": 12.69,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:swamp_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "marais ; lâche os"
+  },
+  {
+   "cle": "ch_c_jungle",
+   "repere": "Le creeper de la jungle",
+   "icone": "creeperoverhaul:jungle_creeper_spawn_egg",
+   "x": -5.64,
+   "y": 10.62,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:jungle_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "jungles ; lâche poudre à canon"
+  },
+  {
+   "cle": "ch_c_bambou",
+   "repere": "Le creeper des bambous",
+   "icone": "creeperoverhaul:bamboo_creeper_spawn_egg",
+   "x": -5.64,
+   "y": 8.38,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:bamboo_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "jungles ; lâche bambou"
+  },
+  {
+   "cle": "ch_c_savane",
+   "repere": "Le creeper de la savane",
+   "icone": "creeperoverhaul:savannah_creeper_spawn_egg",
+   "x": -4.78,
+   "y": 6.31,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:savannah_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "savanes ; lâche bûches d'acacia"
+  },
+  {
+   "cle": "ch_c_desert",
+   "repere": "Le creeper du désert",
+   "icone": "creeperoverhaul:desert_creeper_spawn_egg",
+   "x": -3.19,
+   "y": 4.72,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:desert_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "déserts ; lâche cactus"
+  },
+  {
+   "cle": "ch_c_badlands",
+   "repere": "Le creeper des badlands",
+   "icone": "creeperoverhaul:badlands_creeper_spawn_egg",
+   "x": -1.12,
+   "y": 3.86,
+   "apres": [
+    "ch_creepers"
+   ],
+   "taches": [
+    [
+     "kill",
+     "creeperoverhaul:badlands_creeper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "badlands ; lâche pépites d'or"
+  },
+  {
+   "cle": "ch_endermen",
+   "repere": "Dix-huit endermen",
+   "icone": "minecraft:ender_pearl",
+   "x": 20.0,
+   "y": 9.5,
+   "apres": [
+    "ch_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:cave_enderman",
+     1
+    ]
+   ],
+   "xp": 40,
+   "taille": 2,
+   "note": "premier enderman à trouver : celui des cavernes"
+  },
+  {
+   "cle": "ch_e_neige",
+   "repere": "L'enderman des neiges",
+   "icone": "endermanoverhaul:snowy_enderman_spawn_egg",
+   "x": 20.0,
+   "y": 4.75,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:snowy_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "biomes enneigés"
+  },
+  {
+   "cle": "ch_o_snowy_hood",
+   "repere": "La capuche des neiges",
+   "icone": "endermanoverhaul:snowy_hood",
+   "x": 20.0,
+   "y": 2.5,
+   "apres": [
+    "ch_e_neige"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:snowy_hood",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâché par l'enderman des neiges"
+  },
+  {
+   "cle": "ch_e_pics",
+   "repere": "L'enderman des pics de glace",
+   "icone": "endermanoverhaul:ice_spikes_enderman_spawn_egg",
+   "x": 22.38,
+   "y": 5.39,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:ice_spikes_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "pics de glace"
+  },
+  {
+   "cle": "ch_o_icy_pearl",
+   "repere": "La perle glacée",
+   "icone": "endermanoverhaul:icy_pearl",
+   "x": 23.5,
+   "y": 3.44,
+   "apres": [
+    "ch_e_pics"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:icy_pearl",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâché par l'enderman des pics de glace, aussi par celui des neiges"
+  },
+  {
+   "cle": "ch_e_collines",
+   "repere": "L'enderman des hauteurs",
+   "icone": "endermanoverhaul:windswept_hills_enderman_spawn_egg",
+   "x": 24.11,
+   "y": 7.12,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:windswept_hills_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "collines battues par le vent"
+  },
+  {
+   "cle": "ch_e_sombre",
+   "repere": "L'enderman des forêts sombres",
+   "icone": "endermanoverhaul:dark_oak_enderman_spawn_egg",
+   "x": 24.75,
+   "y": 9.5,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:dark_oak_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "forêts sombres"
+  },
+  {
+   "cle": "ch_e_caverne",
+   "repere": "L'enderman des cavernes",
+   "icone": "endermanoverhaul:cave_enderman_spawn_egg",
+   "x": 24.11,
+   "y": 11.88,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:cave_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "sous terre"
+  },
+  {
+   "cle": "ch_e_champignon",
+   "repere": "L'enderman champignon",
+   "icone": "endermanoverhaul:mushroom_fields_enderman_spawn_egg",
+   "x": 22.38,
+   "y": 13.61,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:mushroom_fields_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "îles aux champignons"
+  },
+  {
+   "cle": "ch_e_fleurs",
+   "repere": "L'enderman des fleurs",
+   "icone": "endermanoverhaul:flower_fields_enderman_spawn_egg",
+   "x": 20.0,
+   "y": 14.25,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:flower_fields_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "plaines de tournesols, prairies, cerisaies, forêts fleuries"
+  },
+  {
+   "cle": "ch_e_corail",
+   "repere": "L'enderman du corail",
+   "icone": "endermanoverhaul:coral_enderman_spawn_egg",
+   "x": 17.62,
+   "y": 13.61,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:coral_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "océans chauds"
+  },
+  {
+   "cle": "ch_o_bubble_pearl",
+   "repere": "La perle à bulles",
+   "icone": "endermanoverhaul:bubble_pearl",
+   "x": 16.5,
+   "y": 15.56,
+   "apres": [
+    "ch_e_corail"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:bubble_pearl",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâché par l'enderman du corail"
+  },
+  {
+   "cle": "ch_e_marais",
+   "repere": "L'enderman des marais",
+   "icone": "endermanoverhaul:swamp_enderman_spawn_egg",
+   "x": 15.89,
+   "y": 11.88,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:swamp_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "marais"
+  },
+  {
+   "cle": "ch_o_summoner_pearl",
+   "repere": "La perle invocatrice",
+   "icone": "endermanoverhaul:summoner_pearl",
+   "x": 13.94,
+   "y": 13.0,
+   "apres": [
+    "ch_e_marais"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:summoner_pearl",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâché par l'enderman des marais, aussi par celui des hauteurs"
+  },
+  {
+   "cle": "ch_e_desert",
+   "repere": "L'enderman du désert",
+   "icone": "endermanoverhaul:desert_enderman_spawn_egg",
+   "x": 15.25,
+   "y": 9.5,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:desert_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "déserts"
+  },
+  {
+   "cle": "ch_e_savane",
+   "repere": "L'enderman de la savane",
+   "icone": "endermanoverhaul:savanna_enderman_spawn_egg",
+   "x": 15.89,
+   "y": 7.12,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:savanna_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "savanes"
+  },
+  {
+   "cle": "ch_o_savanna_hood",
+   "repere": "La capuche de la savane",
+   "icone": "endermanoverhaul:savanna_hood",
+   "x": 13.94,
+   "y": 6.0,
+   "apres": [
+    "ch_e_savane"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:savanna_hood",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâché par l'enderman de la savane"
+  },
+  {
+   "cle": "ch_e_badlands",
+   "repere": "L'enderman des badlands",
+   "icone": "endermanoverhaul:badlands_enderman_spawn_egg",
+   "x": 17.62,
+   "y": 5.39,
+   "apres": [
+    "ch_endermen"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:badlands_enderman",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "badlands"
+  },
+  {
+   "cle": "ch_o_badlands_hood",
+   "repere": "La capuche des badlands",
+   "icone": "endermanoverhaul:badlands_hood",
+   "x": 16.5,
+   "y": 3.44,
+   "apres": [
+    "ch_e_badlands"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:badlands_hood",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâché par l'enderman des badlands"
+  },
+  {
+   "cle": "ch_n_carmin",
+   "repere": "L'enderman carmin",
+   "icone": "endermanoverhaul:crimson_forest_enderman_spawn_egg",
+   "x": 34.0,
+   "y": 2.0,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:crimson_forest_enderman",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "forêt carmin, dans le Nether"
+  },
+  {
+   "cle": "ch_o_crimson_pearl",
+   "repere": "La perle carmin",
+   "icone": "endermanoverhaul:crimson_pearl",
+   "x": 36.5,
+   "y": 2.0,
+   "apres": [
+    "ch_n_carmin"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:crimson_pearl",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lâchée par l'enderman carmin"
+  },
+  {
+   "cle": "ch_n_biscornu",
+   "repere": "L'enderman biscornu",
+   "icone": "endermanoverhaul:warped_forest_enderman_spawn_egg",
+   "x": 34.0,
+   "y": 4.25,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:warped_forest_enderman",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "forêt biscornue, dans le Nether"
+  },
+  {
+   "cle": "ch_o_warped_pearl",
+   "repere": "La perle biscornue",
+   "icone": "endermanoverhaul:warped_pearl",
+   "x": 36.5,
+   "y": 4.25,
+   "apres": [
+    "ch_n_biscornu"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:warped_pearl",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lâchée par l'enderman biscornu"
+  },
+  {
+   "cle": "ch_n_ames",
+   "repere": "L'enderman des âmes",
+   "icone": "endermanoverhaul:soulsand_valley_enderman_spawn_egg",
+   "x": 34.0,
+   "y": 6.5,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:soulsand_valley_enderman",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "vallée des âmes, dans le Nether"
+  },
+  {
+   "cle": "ch_o_soul_pearl",
+   "repere": "La perle d'âme",
+   "icone": "endermanoverhaul:soul_pearl",
+   "x": 36.5,
+   "y": 6.5,
+   "apres": [
+    "ch_n_ames"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:soul_pearl",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lâchée par l'enderman des âmes"
+  },
+  {
+   "cle": "ch_n_terres",
+   "repere": "L'enderman des terres du Nether",
+   "icone": "endermanoverhaul:nether_wastes_enderman_spawn_egg",
+   "x": 34.0,
+   "y": 8.75,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:nether_wastes_enderman",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "terres désolées du Nether, dans le Nether"
+  },
+  {
+   "cle": "ch_f_end",
+   "repere": "L'enderman de l'End",
+   "icone": "endermanoverhaul:end_enderman_spawn_egg",
+   "x": 34.0,
+   "y": 13.0,
+   "apres": [
+    "p_end"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:end_enderman",
+     1
+    ]
+   ],
+   "xp": 70,
+   "note": "partout dans l'End ; il peut téléporter le joueur qu'il frappe"
+  },
+  {
+   "cle": "ch_o_corrupted_pearl",
+   "repere": "La perle corrompue",
+   "icone": "endermanoverhaul:corrupted_pearl",
+   "x": 36.5,
+   "y": 13.0,
+   "apres": [
+    "ch_f_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:corrupted_pearl",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lâchée par l'enderman de l'End"
+  },
+  {
+   "cle": "ch_f_iles",
+   "repere": "L'enderman des îles de l'End",
+   "icone": "endermanoverhaul:end_islands_enderman_spawn_egg",
+   "x": 34.0,
+   "y": 15.5,
+   "apres": [
+    "p_end"
+   ],
+   "taches": [
+    [
+     "kill",
+     "endermanoverhaul:end_islands_enderman",
+     1
+    ]
+   ],
+   "xp": 70,
+   "note": "îles extérieures de l'End"
+  },
+  {
+   "cle": "ch_o_ancient_pearl",
+   "repere": "La perle ancienne",
+   "icone": "endermanoverhaul:ancient_pearl",
+   "x": 36.5,
+   "y": 15.5,
+   "apres": [
+    "ch_f_iles"
+   ],
+   "taches": [
+    [
+     "item",
+     "endermanoverhaul:ancient_pearl",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lâchée par l'enderman des îles de l'End"
+  },
+  {
+   "cle": "ch_t_creepers",
+   "repere": "Le chasseur de creepers",
+   "icone": "minecraft:tnt",
+   "x": 0.0,
+   "y": 18.5,
+   "apres": [
+    "ch_c_foret",
+    "ch_c_sombre",
+    "ch_c_sapin",
+    "ch_c_neige",
+    "ch_c_colline",
+    "ch_c_caverne",
+    "ch_c_goutte",
+    "ch_c_champignon",
+    "ch_c_ocean",
+    "ch_c_plage",
+    "ch_c_marais",
+    "ch_c_jungle",
+    "ch_c_bambou",
+    "ch_c_savane",
+    "ch_c_desert",
+    "ch_c_badlands"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:gunpowder",
+     64
+    ]
+   ],
+   "xp": 300,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "demande les seize creepers"
+  },
+  {
+   "cle": "ch_t_endermen",
+   "repere": "Le chasseur d'endermen",
+   "icone": "minecraft:ender_eye",
+   "x": 20.0,
+   "y": 18.5,
+   "apres": [
+    "ch_e_neige",
+    "ch_e_pics",
+    "ch_e_collines",
+    "ch_e_sombre",
+    "ch_e_caverne",
+    "ch_e_champignon",
+    "ch_e_fleurs",
+    "ch_e_corail",
+    "ch_e_marais",
+    "ch_e_desert",
+    "ch_e_savane",
+    "ch_e_badlands"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:ender_pearl",
+     16
+    ]
+   ],
+   "xp": 300,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "demande les douze endermen de la surface et des cavernes"
+  },
+  {
+   "cle": "ch_t_final",
+   "repere": "Le grand veneur",
+   "icone": "minecraft:enchanted_golden_apple",
+   "x": 29.0,
+   "y": 20.5,
+   "apres": [
+    "ch_t_creepers",
+    "ch_t_endermen",
+    "ch_n_carmin",
+    "ch_n_biscornu",
+    "ch_n_ames",
+    "ch_n_terres",
+    "ch_f_end",
+    "ch_f_iles"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 500,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "boss",
+   "note": "les trente-quatre variantes"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_nether",
+   "x": 31,
+   "y": 5.25
+  },
+  {
+   "quete": "p_end",
+   "x": 31,
+   "y": 14.25
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/creebet.png",
+   "x": 4.61,
+   "y": -1.0,
+   "h": 3
+  },
+  {
+   "image": "eternal_starlight:textures/painting/monstrosity_hunter.png",
+   "x": 25.61,
+   "y": 21.5,
+   "h": 3.5
+  }
+ ]
+}

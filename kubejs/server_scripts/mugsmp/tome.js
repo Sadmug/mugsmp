@@ -63,7 +63,9 @@ const MUGSMP_TOME_LIVRES = [
   ['modernfoundry_2', 'modernfoundry:mighty_smelting'],
   ['modernfoundry_3', 'modernfoundry:tinkers_gadgetry'],
   ['modernfoundry_4', 'modernfoundry:fantastic_foundry'],
-  ['modernfoundry_5', 'modernfoundry:encyclopedia']
+  ['modernfoundry_5', 'modernfoundry:encyclopedia'],
+  ['botania', 'botania:lexicon'],
+  ['alexsmobs', 'alexsmobs:animal_dictionary']
 ]
 
 function mugsmpTomeContenu() {

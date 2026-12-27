@@ -58,7 +58,7 @@ le gps des donjons, trouve n'importe quelle structure en deux clics
 
 
 [ex_terralith]
-# tâche : case à cocher
+# tâche : Entrer dans un biome de Terralith (validée en y entrant)
 # après : ex_nature
 # note : Terralith refait les biomes de l'Overworld ; à chercher par nom dans la Nature's Compass
 titre: Un biome de Terralith
@@ -67,7 +67,7 @@ terralith refait tout l'overworld, cherche ses biomes fous à la nature's compas
 
 
 [ex_ru]
-# tâche : case à cocher
+# tâche : Entrer dans un biome de Regions Unexplored (validée en y entrant)
 # après : ex_terralith
 # note : Regions Unexplored ajoute ses propres bois (baobab, blackwood, cypress, cobalt…) : identifiants regions_unexplored:*_log
 titre: Un biome de Regions Unexplored
@@ -76,7 +76,7 @@ regions unexplored rajoute ses propres forêts et bois rares, va voir ça
 
 
 [ex_grotte]
-# tâche : case à cocher
+# tâche : Entrer dans une grotte de YUNG (validée en y entrant)
 # après : ex_ru
 # note : YUNG's Cave Biomes : blocs icicle, rare_ice, ancient_sand ; créatures yungscavebiomes:ice_cube et sand_snapper
 titre: Les grottes de YUNG
@@ -85,7 +85,7 @@ descends sous terre voir les grottes gelées ou sableuses de yung
 
 
 [ex_village]
-# tâche : case à cocher
+# tâche : Entrer dans un village (validée en y entrant)
 # après : ex_boussole
 # note : Towns and Towers (t_and_t) ajoute des villages et des avant-postes par biome (village_swamp, village_jungle, village_ocean…) ; Tidal Towns ajoute tidal-towns:village_ocean
 titre: Trouver un village
@@ -94,7 +94,7 @@ nouveaux villages adaptés à chaque biome, va taxer leurs bottes de foin
 
 
 [ex_taverne]
-# tâche : case à cocher
+# tâche : Entrer dans une taverne (validée en y entrant)
 # après : ex_village
 # note : structures : dungeons-and-taverns « taverns », explorify « tavern », When Dungeons Arise « greenwood_pub » ; Village Taverns en ajoute aux villages
 titre: Une taverne
@@ -103,7 +103,7 @@ une pause à la taverne du coin, mais commande pas de soda ici
 
 
 [ex_ribbit]
-# tâche : case à cocher
+# tâche : Entrer dans un village de Ribbits (validée en y entrant)
 # après : ex_taverne
 # facultative
 # note : structure ribbits:ribbit_village
@@ -131,7 +131,7 @@ survis à un raid et prends ton totem, les nouveaux illageois blaguent pas
 
 
 [ex_bastille]
-# tâche : case à cocher
+# tâche : Entrer dans la Bastille (validée en y entrant)
 # après : ex_raid
 # facultative
 # note : It Takes a Pillage : structures takesapillage:bastille et pillager_camp ; le ravageur lâche takesapillage:ravager_horn
@@ -141,7 +141,7 @@ la forteresse des pillards, le ravageur lâche même sa corne si t'assures
 
 
 [ex_donjon]
-# tâche : case à cocher
+# tâche : Entrer dans un donjon (validée en y entrant)
 # après : ex_boussole
 # note : YUNG's Better Dungeons remplace les donjons vanilla
 titre: Un donjon de YUNG
@@ -150,7 +150,7 @@ les vieux spawners carrés sont morts, place aux vrais donjons de yung
 
 
 [ex_mine]
-# tâche : case à cocher
+# tâche : Entrer dans une mine abandonnée (validée en y entrant)
 # après : ex_donjon
 # note : YUNG's Better Mineshafts
 titre: Une mine abandonnée
@@ -159,7 +159,7 @@ mineshafts refaits en grand, prends des torches sinon tu sors jamais
 
 
 [ex_temple]
-# tâche : case à cocher
+# tâche : Entrer dans un temple (validée en y entrant)
 # après : ex_mine
 # note : YUNG's Better Desert Temples, Better Jungle Temples, Better Witch Huts, Better Ocean Monuments
 titre: Un temple
@@ -168,7 +168,7 @@ pyramides, temples de jungle et monuments refaits, regarde où tu marches
 
 
 [ex_wda]
-# tâche : case à cocher
+# tâche : Entrer dans un lieu de When Dungeons Arise (validée en y entrant)
 # après : ex_temple
 # note : structures dungeons_arise : bandit_towers, illager_fort, keep_kayra, monastery, mining_complex, plague_asylum, shiraz_palace, thornborn_towers, foundry, heavenly_challenger… ; douze ont une carte d'explorateur (tag explorer_maps). Seven Seas ajoute cinq navires (pirate_junk, victory_frigate…)
 titre: When Dungeons Arise
@@ -177,7 +177,7 @@ des châteaux et bateaux géants partout, vérifie ton stuff avant d'entrer
 
 
 [ex_dnt]
-# tâche : case à cocher
+# tâche : Entrer dans un lieu de Dungeons and Taverns (validée en y entrant)
 # après : ex_boussole
 # note : structures de surface : firewatch_tower, illager_hideout, illager_manor, undead_crypt, creeping_crypt, lone_citadel, stray_fort, toxic_lair, witch_villa, ruin_town, badlands_miner_outpost, hamlet
 titre: Dungeons and Taverns
@@ -186,7 +186,7 @@ cryptes, manoirs et tours de guet, chaque colline cache un combat
 
 
 [ex_explorify]
-# tâche : case à cocher
+# tâche : Entrer dans un lieu d'Explorify (validée en y entrant)
 # après : ex_dnt
 # note : Explorify : campsite, farmstead, guide_post, mausoleum, ruins, supply_cache, watchtower, badlands_pyramid, black_spiral ; Moog's Voyager Structures ajoute de petits décors
 titre: Les petites trouvailles
@@ -195,7 +195,7 @@ des campements et ruines sur la route pour gratter du loot facile
 
 
 [ex_cimetiere]
-# tâche : case à cocher
+# tâche : Entrer dans un cimetière (validée en y entrant)
 # après : ex_explorify
 # note : The Graveyard : small/medium/large_graveyard, crypt, haunted_house, ruins, altar, lich_prison, villages envahis (overrun_*_village)
 titre: Un cimetière
@@ -533,7 +533,7 @@ le capitaine pirate mort-vivant qui droppe un vrai coffre au trésor
 
 
 [ex_labyrinthe]
-# tâche : case à cocher
+# tâche : Trouver le labyrinthe de glace (validée par le succès aquamirae:adventure/find_ice_maze)
 # après : ex_debut
 # note : Aquamirae, avancement find_ice_maze ; structures pirate_outpost, pirate_shelter, pirate_ship, shipwreck
 titre: Le labyrinthe de glace
@@ -575,4 +575,140 @@ sonne la conque et règle son compte au fantôme de captain cornelia
 titre: Le coffre gelé
 sous-titre:
 utilise la clé gelée de cornelia sur le coffre, enfin le butin
+
+
+[ex_tour_dragon]
+# tâche : Entrer dans la tour du dragon (validée en y entrant)
+# après : ex_boussole
+# note : structure block_factorys_bosses:dragon_tower ; biomes : plaines, jungles, marais, savane, collines et forêts battues par le vent
+titre: La tour du dragon
+sous-titre:
+une grande tour avec un dragon dedans, y'a pas de princesse j'ai vérifié
+
+
+[ex_ashlord]
+# tâche : vaincre block_factorys_bosses:infernal_dragon x1
+# après : ex_tour_dragon
+# note : boss de la tour ; lâche 8 à 19 os de dragon et son crâne
+titre: Ashlord, le dragon infernal
+sous-titre:
+le dragon infernal de la tour, prends de quoi résister au feu, il lâche plein d'os et son crâne
+
+
+[ex_os_dragon]
+# tâche : obtenir block_factorys_bosses:dragon_bones_chestplate x1
+# après : ex_ashlord
+# note : plastron, jambières et bottes en dragon_bone, motifs habituels ; pas de casque
+titre: L'armure en os de dragon
+sous-titre:
+plastron, jambières et bottes en os de dragon, pas de casque faudra garder l'ancien
+
+
+[ex_nid_ver]
+# tâche : Entrer dans le nid du ver des sables (validée en y entrant)
+# après : ex_boussole
+# note : structure block_factorys_bosses:sandworm_nest, dans les déserts
+titre: Le nid du ver des sables
+sous-titre:
+un trou louche au milieu du désert, évidemment qu'on va descendre dedans
+
+
+[ex_sirok]
+# tâche : vaincre block_factorys_bosses:sandworm x1
+# après : ex_nid_ver
+# note : lâche le gant de Sirok
+titre: Sirok, le ver des sables
+sous-titre:
+le ver des sables, regarde le sol bouger et dégage de là avant qu'il sorte
+
+
+[ex_gant_ver]
+# tâche : obtenir block_factorys_bosses:sandworm_gauntlet x1
+# après : ex_sirok
+# note : clic droit maintenu : tire du poison
+titre: Le gant de Sirok
+sous-titre:
+maintiens clic droit et tu craches du poison, à éviter à table
+
+
+[ex_repaire_yeti]
+# tâche : Entrer dans le repaire du yéti (validée en y entrant)
+# après : ex_boussole
+# note : structure block_factorys_bosses:yeti_hideout, dans les plaines enneigées
+titre: Le repaire du yéti
+sous-titre:
+cherche une grotte dans les plaines enneigées, y'a quelqu'un de très poilu à la maison
+
+
+[ex_skor]
+# tâche : vaincre block_factorys_bosses:yeti x1
+# après : ex_repaire_yeti
+# note : lâche le gant de Skor
+titre: Skor, le yéti
+sous-titre:
+skor le yéti, gros, blanc et pas du tout ravi de te voir, il lâche son gant
+
+
+[ex_gant_glace]
+# tâche : obtenir block_factorys_bosses:ice_gauntlet x1
+# après : ex_skor
+# note : lâché par Skor
+titre: Le gant de Skor
+sous-titre:
+le gant de skor, pour mettre des vents glacés au sens propre
+
+
+[ex_oeil_maudit]
+# tâche : obtenir cataclysm:cursed_eye x1
+# après : p_palier2
+# note : œil de l'Ender au centre, 4 lingots d'or aux coins, 2 membranes de phantom, 1 os, 1 chair putréfiée ; lancé, il mène à la prison gelée
+titre: L'œil de la malédiction
+sous-titre:
+oeil de l'ender, or, membranes de phantom, un os et de la viande pourrie, lance-le et il te mène à la prison gelée
+
+
+[ex_prison]
+# tâche : Entrer dans la prison gelée (validée en y entrant)
+# après : ex_oeil_maudit
+# note : structure cataclysm:frosted_prison, dans les plaines enneigées ; la pierre tombale maudite qui appelle le boss est tout en bas
+titre: La prison gelée
+sous-titre:
+la prison gelée dans la neige, descends tout en bas pour trouver la pierre tombale maudite
+
+
+[ex_maledictus]
+# tâche : vaincre cataclysm:maledictus x1
+# après : ex_prison
+# note : clic droit sur la pierre tombale maudite ; si elle répond « Its power is still weak », elle n'est pas prête ; lâche des lingots de cursium
+titre: Maledictus
+sous-titre:
+clic droit sur la pierre tombale maudite et il se lève du mauvais pied
+si elle te répond « Its power is still weak » elle est pas encore prête, reviens plus tard
+
+
+[ex_cursium]
+# tâche : obtenir cataclysm:cursium_ingot x1
+# après : ex_maledictus
+# note : lâché par Maledictus ; 9 lingots = 1 bloc
+titre: Le cursium
+sous-titre:
+maledictus en lâche quand il tombe, 9 lingots font un bloc si tu veux frimer
+
+
+[ex_cursium_armure]
+# tâche : obtenir cataclysm:cursium_chestplate x1
+# après : ex_cursium
+# note : table de forgeron : pièce en netherite + lingot de cursium + gabarit de cursium (6 lingots d'or, 2 d'acier noir, gabarit de netherite)
+titre: L'armure de cursium
+sous-titre:
+ta pièce en netherite, un lingot de cursium et le gabarit de cursium, direction la table de forgeron
+
+
+[ex_cursium_arme]
+# tâche : obtenir cataclysm:soul_render x1
+# après : ex_cursium
+# note : 3 lingots de cursium et 2 d'acier noir ; autres armes : cursed_bow, the_annihilator
+titre: Le Soul Render
+sous-titre:
+trois cursium et deux aciers noirs pour une hallebarde qui a clairement un passé
 

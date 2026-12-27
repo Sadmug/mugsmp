@@ -1,0 +1,7490 @@
+{
+	id: "488CBF7C23DFF736"
+	filename: "botania"
+	group: "55B8BF2D5CA32A40"
+	order_index: 4
+	icon: {
+		id: "botania:lexicon"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "68841F4FB6347176"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "botania:lexicon"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "7BD8CC7FF3DB8F77"
+					type: "item"
+					item: {
+						id: "botania:lexicon"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "11579F47ED858EE2"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3BB3027D94A707A2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55E3240B62A0328D"
+			x: 2.75d
+			y: 0.0d
+			icon: {
+				id: "botania:pink_mystical_flower"
+				count: 1
+			}
+			dependencies: [
+				"68841F4FB6347176"
+			]
+			tasks: [
+				{
+					id: "12D5BA6BF1CD298C"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(botania:white_mystical_flower|botania:orange_mystical_flower|botania:magenta_mystical_flower|botania:light_blue_mystical_flower|botania:yellow_mystical_flower|botania:lime_mystical_flower|botania:pink_mystical_flower|botania:gray_mystical_flower|botania:light_gray_mystical_flower|botania:cyan_mystical_flower|botania:purple_mystical_flower|botania:blue_mystical_flower|botania:brown_mystical_flower|botania:green_mystical_flower|botania:red_mystical_flower|botania:black_mystical_flower)$/)"
+						}
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "401A7CB2E8A6A70E"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7D8FF0F809091F4D"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0C3FD4980A6AFA44"
+			x: 2.75d
+			y: -2.0d
+			icon: {
+				id: "botania:fertilizer"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"68841F4FB6347176"
+			]
+			tasks: [
+				{
+					id: "7A5830DFB78525AA"
+					type: "item"
+					item: {
+						id: "botania:fertilizer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A799BA1ECCEBB77"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6AC696F708A87329"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "145726852344708B"
+			x: 4.75d
+			y: 0.0d
+			icon: {
+				id: "botania:pink_petal"
+				count: 1
+			}
+			dependencies: [
+				"55E3240B62A0328D"
+			]
+			tasks: [
+				{
+					id: "27F0CA77BBF2FE9E"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(botania:white_petal|botania:orange_petal|botania:magenta_petal|botania:light_blue_petal|botania:yellow_petal|botania:lime_petal|botania:pink_petal|botania:gray_petal|botania:light_gray_petal|botania:cyan_petal|botania:purple_petal|botania:blue_petal|botania:brown_petal|botania:green_petal|botania:red_petal|botania:black_petal)$/)"
+						}
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "558CE0544E230852"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7D8DF686B3C46E3E"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C129E7488223CBD"
+			x: 4.75d
+			y: -2.0d
+			icon: {
+				id: "botania:flower_bag"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"145726852344708B"
+			]
+			tasks: [
+				{
+					id: "7E519315DF19D159"
+					type: "item"
+					item: {
+						id: "botania:flower_bag"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0255ADB2FE07F9B9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "620EC71BA6045133"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "28E83B8B9B0BDAFD"
+			x: 7.0d
+			y: 0.0d
+			icon: {
+				id: "botania:apothecary_default"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"145726852344708B"
+			]
+			tasks: [
+				{
+					id: "036DF422109AE26A"
+					type: "item"
+					item: {
+						id: "botania:apothecary_default"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C3262063BF808FD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5EF55F85B221BAC2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "23832D1A26009E73"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5367C05391783336"
+			x: 9.25d
+			y: 0.0d
+			icon: {
+				id: "botania:pure_daisy"
+				count: 1
+			}
+			dependencies: [
+				"28E83B8B9B0BDAFD"
+			]
+			tasks: [
+				{
+					id: "38A0812575833F96"
+					type: "item"
+					item: {
+						id: "botania:pure_daisy"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E67F26090C802D6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "16C4BFAE52F740CC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "52629E109453360C"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1AC29F0E2692AFF2"
+			x: 11.25d
+			y: -1.0d
+			icon: {
+				id: "botania:livingwood_log"
+				count: 1
+			}
+			dependencies: [
+				"5367C05391783336"
+			]
+			tasks: [
+				{
+					id: "041E473A51654EDC"
+					type: "item"
+					item: {
+						id: "botania:livingwood_log"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "3DB6F9EDB0EBD8E2"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "74FB3D1D1B48572F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "685E3BC4B94CBB64"
+			x: 11.25d
+			y: 1.0d
+			icon: {
+				id: "botania:livingrock"
+				count: 1
+			}
+			dependencies: [
+				"5367C05391783336"
+			]
+			tasks: [
+				{
+					id: "564D9057FB7CA4DB"
+					type: "item"
+					item: {
+						id: "botania:livingrock"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "76A58A871899A4AA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "07597A6222D5A440"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6EAAC07D7A2858D7"
+			x: 13.25d
+			y: -1.0d
+			icon: {
+				id: "botania:twig_wand"
+				count: 1
+			}
+			dependencies: [
+				"1AC29F0E2692AFF2"
+			]
+			tasks: [
+				{
+					id: "04A59EFD8151DFB6"
+					type: "item"
+					item: {
+						id: "botania:twig_wand"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "015B4B2994FE6518"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "64CA88B039140EF9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2F67871A763B6BCA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "02F2F0F834E4A1D5"
+			x: 15.75d
+			y: 0.0d
+			icon: {
+				id: "botania:mana_spreader"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"6EAAC07D7A2858D7"
+				"685E3BC4B94CBB64"
+			]
+			tasks: [
+				{
+					id: "64EB9765A1B59606"
+					type: "item"
+					item: {
+						id: "botania:mana_spreader"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "28D5852A858D374B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "425E19EEDF44CC36"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7C026E1C63057693"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6DAC65805B8108C8"
+			x: 15.75d
+			y: 2.5d
+			icon: {
+				id: "botania:endoflame"
+				count: 1
+			}
+			dependencies: [
+				"02F2F0F834E4A1D5"
+			]
+			tasks: [
+				{
+					id: "5A2101D41E277E3D"
+					type: "item"
+					item: {
+						id: "botania:endoflame"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32AA42395A64B304"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3DB9A0EE4E64DA5A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1E713DD11F83F682"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6ADDE3EED359E49E"
+			x: 13.75d
+			y: 2.5d
+			icon: {
+				id: "botania:hydroangeas"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"02F2F0F834E4A1D5"
+			]
+			tasks: [
+				{
+					id: "14C1633D7F34BA53"
+					type: "item"
+					item: {
+						id: "botania:hydroangeas"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "59B925CD28462228"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6C5C8A9A8ECAD630"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "00FA0CF129D5D8A8"
+			x: 18.25d
+			y: 0.0d
+			icon: {
+				id: "botania:mana_pool"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"02F2F0F834E4A1D5"
+				"685E3BC4B94CBB64"
+			]
+			dep_line_visibility: {
+				685E3BC4B94CBB64: false
+			}
+			tasks: [
+				{
+					id: "28FE59E5208ED783"
+					type: "item"
+					item: {
+						id: "botania:mana_pool"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5CD1425B687A08DA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "023F135188E2B3F7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2CE3AD125B34EFC2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1B9A80CD5B5C94FB"
+			x: 18.25d
+			y: 2.5d
+			icon: {
+				id: "botania:spark"
+				count: 1
+			}
+			dependencies: [
+				"00FA0CF129D5D8A8"
+				"6DAC65805B8108C8"
+			]
+			tasks: [
+				{
+					id: "352824E49E77FC6C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "4B9101B25065781D"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "763B67F20F9D2C57"
+			x: 16.5d
+			y: -2.25d
+			icon: {
+				id: "botania:diluted_pool"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"00FA0CF129D5D8A8"
+			]
+			tasks: [
+				{
+					id: "5442B1CC20D33917"
+					type: "item"
+					item: {
+						id: "botania:diluted_pool"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C56D11D906F5803"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "525A736E7A59854B"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7DCE647869BC190D"
+			x: 18.5d
+			y: -2.25d
+			icon: {
+				id: "botania:monocle"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"591B339BE345F4C9"
+				"5FD8C6261D784D26"
+			]
+			tasks: [
+				{
+					id: "645666D37F8DCB17"
+					type: "item"
+					item: {
+						id: "botania:monocle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DB9DB69E24CDC3B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "00A6FE89BF56DBB6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "591B339BE345F4C9"
+			x: 21.0d
+			y: 0.0d
+			icon: {
+				id: "botania:manasteel_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			tasks: [
+				{
+					id: "04BCF7520340572E"
+					type: "item"
+					item: {
+						id: "botania:manasteel_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "157B86A7085B23FC"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6AF17884169D2035"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3DBFF796975140EA"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6E4551051C6073E0"
+			x: 21.0d
+			y: 2.5d
+			icon: {
+				id: "botania:mana_powder"
+				count: 1
+			}
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			tasks: [
+				{
+					id: "77FBCD0C433353B4"
+					type: "item"
+					item: {
+						id: "botania:mana_powder"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "458A2FEA77B3E1EA"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "0DFDAB8BDD3ABF39"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "339FB0E780415395"
+			x: 23.0d
+			y: 2.5d
+			icon: {
+				id: "botania:mana_string"
+				count: 1
+			}
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			tasks: [
+				{
+					id: "7D971EC02A3DE31A"
+					type: "item"
+					item: {
+						id: "botania:mana_string"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "135C70149124CA96"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "369CDA7C59A077C2"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4B23B16DC5D62225"
+			x: 25.0d
+			y: 2.5d
+			icon: {
+				id: "botania:mana_pearl"
+				count: 1
+			}
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			dep_line_visibility: {
+				1B9A80CD5B5C94FB: false
+			}
+			tasks: [
+				{
+					id: "7923CF22CDCA3A6B"
+					type: "item"
+					item: {
+						id: "botania:mana_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0AAFA71BE94156BD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "15348131B79ED0FB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6686380449CAE9C7"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C30EA5E1C4722C6"
+			x: 27.0d
+			y: 2.5d
+			icon: {
+				id: "botania:mana_diamond"
+				count: 1
+			}
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			dep_line_visibility: {
+				1B9A80CD5B5C94FB: false
+			}
+			tasks: [
+				{
+					id: "74043F1A8141BCA9"
+					type: "item"
+					item: {
+						id: "botania:mana_diamond"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "66ED9671383B6146"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0D4C10FD9A6DDF2D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6997326BD4A6CAE0"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5FD8C6261D784D26"
+			x: 20.5d
+			y: -2.25d
+			icon: {
+				id: "botania:mana_glass"
+				count: 1
+			}
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			tasks: [
+				{
+					id: "2E72B1A123716911"
+					type: "item"
+					item: {
+						id: "botania:mana_glass"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3744C3A45A3779B5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4B4BEF71C6C6FA75"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "03EECBB8254C8A73"
+			x: 23.5d
+			y: 0.0d
+			icon: {
+				id: "botania:mana_tablet"
+				count: 1
+			}
+			dependencies: [
+				"4B23B16DC5D62225"
+				"591B339BE345F4C9"
+			]
+			tasks: [
+				{
+					id: "77E600FF36D37C1E"
+					type: "item"
+					item: {
+						id: "botania:mana_tablet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2C40CF5746411667"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5754E35D8B31733C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "554CF21203A1AAD5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "00017E10BEBF065B"
+			x: 25.5d
+			y: 0.0d
+			icon: {
+				id: "botania:mana_ring"
+				count: 1
+			}
+			dependencies: [
+				"03EECBB8254C8A73"
+			]
+			tasks: [
+				{
+					id: "63A663FC5AEB12E8"
+					type: "item"
+					item: {
+						id: "botania:mana_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D732E13B99FAB5B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5A6547B4C78B3C06"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "487D6C0A2E663BE5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C4B1433CEC88020"
+			x: 22.5d
+			y: -2.25d
+			icon: {
+				id: "botania:manasteel_pick"
+				count: 1
+			}
+			dependencies: [
+				"591B339BE345F4C9"
+				"6EAAC07D7A2858D7"
+			]
+			dep_line_visibility: {
+				6EAAC07D7A2858D7: false
+			}
+			tasks: [
+				{
+					id: "1B0FF5B7F4644D0D"
+					type: "item"
+					item: {
+						id: "botania:manasteel_pick"
+						count: 1
+					}
+				}
+				{
+					id: "45A5287EC12DF6F4"
+					type: "item"
+					item: {
+						id: "botania:manasteel_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7B55C7D0D7B6BE6C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4BEB4C7B50C5F3F9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "470E6E94CC39B21B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "34A8F3C824E5CEC6"
+			x: 24.5d
+			y: -2.25d
+			icon: {
+				id: "botania:manasteel_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"5C4B1433CEC88020"
+			]
+			tasks: [
+				{
+					id: "12F428A08A58696E"
+					type: "item"
+					item: {
+						id: "botania:manasteel_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "2B71D73F758EA0E5"
+					type: "item"
+					item: {
+						id: "botania:manasteel_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "5B3482AC4F1EA417"
+					type: "item"
+					item: {
+						id: "botania:manasteel_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "15CBCF05D12A03F9"
+					type: "item"
+					item: {
+						id: "botania:manasteel_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2B67B58C8C697721"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2BF8DFC27C75539F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "150412BB6AF410A8"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "11F54101E5577C80"
+			x: 26.5d
+			y: -2.25d
+			icon: {
+				id: "botania:manaweave_cloth"
+				count: 1
+			}
+			dependencies: [
+				"339FB0E780415395"
+			]
+			tasks: [
+				{
+					id: "1A12CB813F5ACFD4"
+					type: "item"
+					item: {
+						id: "botania:manaweave_cloth"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1C81A71833C062C1"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "168E8BC79A082A4C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "20F45EE0E2CBBC2E"
+			x: 28.5d
+			y: -2.25d
+			icon: {
+				id: "botania:manaweave_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"11F54101E5577C80"
+			]
+			tasks: [
+				{
+					id: "4EED3E2552B6F34C"
+					type: "item"
+					item: {
+						id: "botania:manaweave_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "71B615E3F0448730"
+					type: "item"
+					item: {
+						id: "botania:manaweave_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "07987BE4C5F0E6BF"
+					type: "item"
+					item: {
+						id: "botania:manaweave_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "1824A83C67D0476E"
+					type: "item"
+					item: {
+						id: "botania:manaweave_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7794D3627F18AFB8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "04761582C06ABD37"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4DD101296452ABC8"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "202EAF2391313C45"
+			x: 21.5d
+			y: -4.25d
+			icon: {
+				id: "botania:mana_cookie"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			dep_line_visibility: {
+				1B9A80CD5B5C94FB: false
+			}
+			tasks: [
+				{
+					id: "5A3D7B7A89BB53A4"
+					type: "item"
+					item: {
+						id: "botania:mana_cookie"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "72B67A550E5F1A70"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4A7D75A8CB68307A"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "43454F97C78C251D"
+			x: 23.5d
+			y: -4.25d
+			icon: {
+				id: "botania:tiny_potato"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			dep_line_visibility: {
+				1B9A80CD5B5C94FB: false
+			}
+			tasks: [
+				{
+					id: "7A766A5E01801B02"
+					type: "item"
+					item: {
+						id: "botania:tiny_potato"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7E9D15FAA69A0BE0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "40DB86251342A482"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "45600FEE562A8F9F"
+			x: 25.5d
+			y: -4.25d
+			icon: {
+				id: "botania:magnet_ring"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"3DB31E324D0ECEA4"
+			]
+			dep_line_visibility: {
+				3DB31E324D0ECEA4: false
+			}
+			tasks: [
+				{
+					id: "4CD1D856D41860A1"
+					type: "item"
+					item: {
+						id: "botania:magnet_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0EB661CDB3DA1B49"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "24401294D2F86266"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6CEA121653F2B444"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "64E3C5FB9C29929B"
+			x: 27.5d
+			y: -4.25d
+			icon: {
+				id: "botania:crafting_halo"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"591B339BE345F4C9"
+				"4B23B16DC5D62225"
+			]
+			dep_line_visibility: {
+				591B339BE345F4C9: false
+				4B23B16DC5D62225: false
+			}
+			tasks: [
+				{
+					id: "7486546178659C80"
+					type: "item"
+					item: {
+						id: "botania:crafting_halo"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35A842D173C21FF3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1B8F9A02E576E383"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "41DFBD664A9E9187"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3DB31E324D0ECEA4"
+			x: 21.0d
+			y: 5.0d
+			icon: {
+				id: "botania:lens_normal"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"591B339BE345F4C9"
+			]
+			tasks: [
+				{
+					id: "70622720A0C36760"
+					type: "item"
+					item: {
+						id: "botania:lens_normal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4898F07A5117F02E"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "3B2D6062CDC7E372"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2956E0E88FE4A63A"
+			x: 23.0d
+			y: 5.0d
+			icon: {
+				id: "botania:lens_mine"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"3DB31E324D0ECEA4"
+			]
+			tasks: [
+				{
+					id: "65B428D5AAB3F580"
+					type: "item"
+					item: {
+						id: "botania:lens_mine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "22372583CDD9E8C0"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "28D771F31937EEEB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2B71F98405944E79"
+			x: 19.0d
+			y: 5.0d
+			icon: {
+				id: "botania:redstone_spreader"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"02F2F0F834E4A1D5"
+			]
+			tasks: [
+				{
+					id: "3007A24A693B59A1"
+					type: "item"
+					item: {
+						id: "botania:redstone_spreader"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "453799FD1A5EBED3"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "03EF8506B1C59ECF"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "27398458F085731D"
+			x: 17.0d
+			y: 5.0d
+			icon: {
+				id: "botania:mana_distributor"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"591B339BE345F4C9"
+			]
+			tasks: [
+				{
+					id: "7B59AF739F1089EE"
+					type: "item"
+					item: {
+						id: "botania:mana_distributor"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "45E9CCFC06823479"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2346728E257B07C0"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "53A6CC6BE1A0E71C"
+			x: 15.0d
+			y: 5.0d
+			icon: {
+				id: "botania:open_crate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1AC29F0E2692AFF2"
+			]
+			dep_line_visibility: {
+				1AC29F0E2692AFF2: false
+			}
+			tasks: [
+				{
+					id: "5435D8969E4B6141"
+					type: "item"
+					item: {
+						id: "botania:open_crate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CE79CE49A234F5B"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6485A2F80E92FFAE"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "314D97CA8041A0FD"
+			x: 25.0d
+			y: 5.0d
+			icon: {
+				id: "botania:redstone_root"
+				count: 1
+			}
+			dependencies: [
+				"1B9A80CD5B5C94FB"
+			]
+			tasks: [
+				{
+					id: "1188A45D4C6393A6"
+					type: "item"
+					item: {
+						id: "botania:redstone_root"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "4A6E222FF640AF61"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6B703DD06555CC86"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0AC10768708AE988"
+			x: 27.25d
+			y: 5.0d
+			icon: {
+				id: "botania:bellethorn"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"314D97CA8041A0FD"
+			]
+			tasks: [
+				{
+					id: "7392A9A9D6B46DB2"
+					type: "advancement"
+					advancement: "botania:main/functional_flower"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3A461762B5FE8062"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "22E1CD3E1361F466"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5BF3A187F6525E12"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4EBB784E038080D0"
+			x: 27.25d
+			y: 7.25d
+			icon: {
+				id: "botania:dreadthorn"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0AC10768708AE988"
+			]
+			tasks: [
+				{
+					id: "5AA6DA4F4922F58C"
+					type: "item"
+					item: {
+						id: "botania:dreadthorn"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "358ABF4413D54F5D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "271942195995881A"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6AEEAEDEEE30152B"
+			x: 25.25d
+			y: 7.25d
+			icon: {
+				id: "botania:bergamute"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0AC10768708AE988"
+			]
+			tasks: [
+				{
+					id: "6CCBF6B7CFB510F1"
+					type: "item"
+					item: {
+						id: "botania:bergamute"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39F15E25B1552C41"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "34166D7BCAE73A3F"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "269EDCF2D8C8CDA6"
+			x: 23.25d
+			y: 7.25d
+			icon: {
+				id: "botania:solegnolia"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0AC10768708AE988"
+			]
+			tasks: [
+				{
+					id: "46D4D22A790BC9AE"
+					type: "item"
+					item: {
+						id: "botania:solegnolia"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5EC3CAEF09F2D92C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4EE9BF7980E5C02D"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6B715C81C32C1A0B"
+			x: 31.0d
+			y: 0.0d
+			icon: {
+				id: "botania:runic_altar"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"00017E10BEBF065B"
+				"4B23B16DC5D62225"
+			]
+			dep_line_visibility: {
+				4B23B16DC5D62225: false
+			}
+			tasks: [
+				{
+					id: "32AB5DAE486B756B"
+					type: "item"
+					item: {
+						id: "botania:runic_altar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "45D5149DD3DF6B6E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7CD352D0B40EA709"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3CFA5587FAFD5EF3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5E64EF5F7BA304CF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5FAAEE9E6CD53A76"
+			x: 33.5d
+			y: -2.0d
+			icon: {
+				id: "botania:rune_water"
+				count: 1
+			}
+			dependencies: [
+				"6B715C81C32C1A0B"
+			]
+			tasks: [
+				{
+					id: "422FD6CED9625C80"
+					type: "item"
+					item: {
+						id: "botania:rune_water"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4870A1FE6BDC389B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2D47325BF4135FF2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "416D4F418E365202"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6BB35B84204B1A6C"
+			x: 33.5d
+			y: 0.0d
+			icon: {
+				id: "botania:rune_earth"
+				count: 1
+			}
+			dependencies: [
+				"6B715C81C32C1A0B"
+			]
+			tasks: [
+				{
+					id: "4F152F824437ABE1"
+					type: "item"
+					item: {
+						id: "botania:rune_earth"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1655862D3EB64EAE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4ABB1F470603B489"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7859690DCC15FC4B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "50134A113A5B62BC"
+			x: 33.5d
+			y: 2.0d
+			icon: {
+				id: "botania:rune_air"
+				count: 1
+			}
+			dependencies: [
+				"6B715C81C32C1A0B"
+			]
+			tasks: [
+				{
+					id: "780C199A3F3FDFD3"
+					type: "item"
+					item: {
+						id: "botania:rune_air"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7CAF31DFF444BD58"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5E859A8ABE1EE9FA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0052CABCA21655AC"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "37E34EE3EED6DC19"
+			x: 31.0d
+			y: -2.5d
+			icon: {
+				id: "botania:rune_mana"
+				count: 1
+			}
+			dependencies: [
+				"6B715C81C32C1A0B"
+			]
+			tasks: [
+				{
+					id: "58C5F4B594B2DB14"
+					type: "item"
+					item: {
+						id: "botania:rune_mana"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "07F8F493254E2A07"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "03759832EC4F85E4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2184AC377E2DAA0B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "39648005FE8BB6AB"
+			x: 35.5d
+			y: 1.0d
+			icon: {
+				id: "botania:rune_summer"
+				count: 1
+			}
+			dependencies: [
+				"6BB35B84204B1A6C"
+				"50134A113A5B62BC"
+			]
+			tasks: [
+				{
+					id: "295BFD59F33DDB9D"
+					type: "item"
+					item: {
+						id: "botania:rune_summer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "387CF33D914AEEF6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "77DF440FF0A86E3B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "71162A314A8CDAEB"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "10AD89AC2D83C41C"
+			x: 35.5d
+			y: -1.0d
+			icon: {
+				id: "botania:rune_winter"
+				count: 1
+			}
+			dependencies: [
+				"5FAAEE9E6CD53A76"
+				"6BB35B84204B1A6C"
+			]
+			tasks: [
+				{
+					id: "35008282DA063E5A"
+					type: "item"
+					item: {
+						id: "botania:rune_winter"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5E43893CB9F20045"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "791C2866FD077B6A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "08391B624BD040A0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "236E363435CD350E"
+			x: 29.0d
+			y: -4.25d
+			icon: {
+				id: "botania:aura_ring"
+				count: 1
+			}
+			dependencies: [
+				"37E34EE3EED6DC19"
+			]
+			tasks: [
+				{
+					id: "516402F33581E1E7"
+					type: "item"
+					item: {
+						id: "botania:aura_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "268E503FBD1B2884"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7E2D0079BC39DF8D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "22C0E6FBEFBB336E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "605C2A8F841B6703"
+			x: 31.0d
+			y: -5.0d
+			icon: {
+				id: "botania:travel_belt"
+				count: 1
+			}
+			dependencies: [
+				"6BB35B84204B1A6C"
+				"50134A113A5B62BC"
+			]
+			dep_line_visibility: {
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "083618C41EC42C30"
+					type: "item"
+					item: {
+						id: "botania:travel_belt"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BE5C25D441C6F23"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0A79FDDB0DE4DC74"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "72464C5788EF47EA"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "70801CB8DAEF6F08"
+			x: 33.0d
+			y: -5.0d
+			icon: {
+				id: "botania:mining_ring"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6BB35B84204B1A6C"
+			]
+			dep_line_visibility: {
+				6BB35B84204B1A6C: false
+			}
+			tasks: [
+				{
+					id: "4DFDB6B2FC20C382"
+					type: "item"
+					item: {
+						id: "botania:mining_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "259E8DA1ADC71A2A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0E0282379C97FFE4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "36F79AC846A7E409"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3951CD40D8E1BF9A"
+			x: 35.0d
+			y: -5.0d
+			icon: {
+				id: "botania:dodge_ring"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"50134A113A5B62BC"
+			]
+			dep_line_visibility: {
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "5DB2D881D4596F51"
+					type: "item"
+					item: {
+						id: "botania:dodge_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "099777718669C95C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "330C23F1F2D492CB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "26C46AB298B2804E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0BF1A81D976F5F1C"
+			x: 37.0d
+			y: -5.0d
+			icon: {
+				id: "botania:ice_pendant"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5FAAEE9E6CD53A76"
+				"10AD89AC2D83C41C"
+				"339FB0E780415395"
+			]
+			dep_line_visibility: {
+				339FB0E780415395: false
+			}
+			tasks: [
+				{
+					id: "202A4E32A4405E0F"
+					type: "item"
+					item: {
+						id: "botania:ice_pendant"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5E7D2C6976A2DE33"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2FF7E33D1CDD716F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7FDCF9810D8E3D6F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "194B67D8D88C2B77"
+			x: 31.0d
+			y: 4.5d
+			icon: {
+				id: "botania:dirt_rod"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6BB35B84204B1A6C"
+			]
+			tasks: [
+				{
+					id: "30EF074B22DC636E"
+					type: "item"
+					item: {
+						id: "botania:dirt_rod"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "02D7979EFF4E055B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0C11FB4A0346477B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0309D59CC50FEECE"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4A0364AA3EEEACEC"
+			x: 33.0d
+			y: 4.5d
+			icon: {
+				id: "botania:water_rod"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5FAAEE9E6CD53A76"
+			]
+			dep_line_visibility: {
+				5FAAEE9E6CD53A76: false
+			}
+			tasks: [
+				{
+					id: "645664536E4E6087"
+					type: "item"
+					item: {
+						id: "botania:water_rod"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "129D46AB7AE448C7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2FEA0FD2C0EDDBDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "53FEDAF0E94073C8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6FACFB255F1FCE10"
+			x: 35.0d
+			y: 4.5d
+			icon: {
+				id: "botania:tornado_rod"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"50134A113A5B62BC"
+			]
+			tasks: [
+				{
+					id: "7ECE7E7791647C64"
+					type: "item"
+					item: {
+						id: "botania:tornado_rod"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4CBBFB8818E2AEDB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "47E7009876BEA8CF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2002C50B4D1F00EA"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7FF7FAC75A70E1A8"
+			x: 31.0d
+			y: 6.75d
+			icon: {
+				id: "botania:hopperhock"
+				count: 1
+			}
+			dependencies: [
+				"50134A113A5B62BC"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "0B96D981C79C3E83"
+					type: "item"
+					item: {
+						id: "botania:hopperhock"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6DF986EE0BA91DCD"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0CE02474BF7BFE35"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3A35C179E1D9148F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3FC06670CF8D2E06"
+			x: 33.0d
+			y: 6.75d
+			icon: {
+				id: "botania:rannuncarpus"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6BB35B84204B1A6C"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				6BB35B84204B1A6C: false
+			}
+			tasks: [
+				{
+					id: "4DFC637066C35A1C"
+					type: "item"
+					item: {
+						id: "botania:rannuncarpus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "50E2BAFE2B85F227"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "36AB7BA8F74F69B6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "52DB906BD83BD78C"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6DEFC6C4BF125F87"
+			x: 35.0d
+			y: 6.75d
+			icon: {
+				id: "botania:clayconia"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6BB35B84204B1A6C"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				6BB35B84204B1A6C: false
+				0AC10768708AE988: false
+			}
+			tasks: [
+				{
+					id: "1FC3A0F252AAE08B"
+					type: "item"
+					item: {
+						id: "botania:clayconia"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "70C44A1BB06A92AA"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "27178F2997D6EAD7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "189374C6D3919062"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1DB3200893FC593B"
+			x: 37.0d
+			y: 6.75d
+			icon: {
+				id: "botania:jiyuulia"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5FAAEE9E6CD53A76"
+				"50134A113A5B62BC"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				5FAAEE9E6CD53A76: false
+				50134A113A5B62BC: false
+				0AC10768708AE988: false
+			}
+			tasks: [
+				{
+					id: "169504A5947B6E1F"
+					type: "item"
+					item: {
+						id: "botania:jiyuulia"
+						count: 1
+					}
+				}
+				{
+					id: "78A3F216C2FC5A2A"
+					type: "item"
+					item: {
+						id: "botania:tangleberrie"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4E6B0F73F53F489C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7B24B4FCB740345C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "284B399A2CCAAE7F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3D815F825EA65199"
+			x: 39.0d
+			y: 6.75d
+			icon: {
+				id: "botania:narslimmus"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"39648005FE8BB6AB"
+				"5FAAEE9E6CD53A76"
+			]
+			dep_line_visibility: {
+				5FAAEE9E6CD53A76: false
+			}
+			tasks: [
+				{
+					id: "4B1C3AC8CEA3FCC8"
+					type: "item"
+					item: {
+						id: "botania:narslimmus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E0C43980E21D4B0"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0F1F14284EE8F295"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2E8D86F67D8A8AC8"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "14852B2B0DA806C9"
+			x: 37.0d
+			y: 4.5d
+			icon: {
+				id: "botania:rosa_arcana"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"37E34EE3EED6DC19"
+			]
+			dep_line_visibility: {
+				37E34EE3EED6DC19: false
+			}
+			tasks: [
+				{
+					id: "39AF789C661BB49E"
+					type: "item"
+					item: {
+						id: "botania:rosa_arcana"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "250460D3B2FC6C79"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7578B3EE31D670FF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C107FCF01FDBF7D"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "766E165D28654FFB"
+			x: 39.0d
+			y: -5.0d
+			icon: {
+				id: "botania:mana_pylon"
+				count: 1
+			}
+			dependencies: [
+				"5C30EA5E1C4722C6"
+				"591B339BE345F4C9"
+			]
+			dep_line_visibility: {
+				5C30EA5E1C4722C6: false
+				591B339BE345F4C9: false
+			}
+			tasks: [
+				{
+					id: "4AB872C3E704C149"
+					type: "item"
+					item: {
+						id: "botania:mana_pylon"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "05A0F82641D44B9D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "01196C8F1DB743FC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "58E64A6F38509285"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5D94F54EDD69E966"
+			x: 41.0d
+			y: -5.0d
+			icon: {
+				id: "botania:enchanter"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"766E165D28654FFB"
+			]
+			tasks: [
+				{
+					id: "435F58BD0E0F362F"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "200696B7173316AD"
+					type: "xp"
+					xp: 60
+				}
+			]
+		}
+		{
+			id: "6A9C4A9610650BD1"
+			x: 41.0d
+			y: 0.0d
+			icon: {
+				id: "botania:rune_fire"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"6B715C81C32C1A0B"
+			]
+			dep_line_visibility: {
+				6B715C81C32C1A0B: false
+			}
+			tasks: [
+				{
+					id: "29625443A90ADF14"
+					type: "item"
+					item: {
+						id: "botania:rune_fire"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "79DFCB53676E9910"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "64046B47D0FD5517"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "47C579A1AF6B377E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6FE5C6C4BFD5B495"
+			x: 43.25d
+			y: -1.0d
+			icon: {
+				id: "botania:rune_spring"
+				count: 1
+			}
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"5FAAEE9E6CD53A76"
+			]
+			dep_line_visibility: {
+				5FAAEE9E6CD53A76: false
+			}
+			tasks: [
+				{
+					id: "100B90F5450801C6"
+					type: "item"
+					item: {
+						id: "botania:rune_spring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "32D6E7A6E908A782"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7EA9F28CE1302D9A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "244D99DDDB3810A5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "117865F52D8D30F0"
+			x: 43.25d
+			y: 1.0d
+			icon: {
+				id: "botania:rune_autumn"
+				count: 1
+			}
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"50134A113A5B62BC"
+			]
+			dep_line_visibility: {
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "0417BFD0CD0FCEC9"
+					type: "item"
+					item: {
+						id: "botania:rune_autumn"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0AF4D7D022736AA4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "706E0DC552B0916C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7345BA5A3235EB62"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3594076A51774378"
+			x: 41.0d
+			y: 2.5d
+			icon: {
+				id: "botania:quartz_mana"
+				count: 1
+			}
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"1B9A80CD5B5C94FB"
+			]
+			dep_line_visibility: {
+				1B9A80CD5B5C94FB: false
+			}
+			tasks: [
+				{
+					id: "2B225A76145888DF"
+					type: "item"
+					item: {
+						id: "botania:quartz_mana"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5FB4688D2B971FD4"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "74516CCB1A5F411E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "423469AFF71A5B5B"
+			x: 45.5d
+			y: -3.0d
+			icon: {
+				id: "botania:rune_envy"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"10AD89AC2D83C41C"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				10AD89AC2D83C41C: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "311C53569665DDC2"
+					type: "item"
+					item: {
+						id: "botania:rune_envy"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "54A92512EBA0732D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "39AB09D105776435"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "41DACB16C667527B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "74B27C6B72495F5C"
+			x: 47.5d
+			y: -3.0d
+			icon: {
+				id: "botania:rune_gluttony"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"10AD89AC2D83C41C"
+				"6A9C4A9610650BD1"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				10AD89AC2D83C41C: false
+				6A9C4A9610650BD1: false
+				3594076A51774378: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "28034731E64BE41F"
+					type: "item"
+					item: {
+						id: "botania:rune_gluttony"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "388DC9983B7F333F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "680B23F53F2B6E0C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "67B60F899E46EB52"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C4FE64D99EAD023"
+			x: 49.5d
+			y: -3.0d
+			icon: {
+				id: "botania:rune_greed"
+				count: 1
+			}
+			dependencies: [
+				"6FE5C6C4BFD5B495"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				3594076A51774378: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "6EF6427A67194AEC"
+					type: "item"
+					item: {
+						id: "botania:rune_greed"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "778B912B8A89A39A"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "24CFBE4E68749117"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "65AB6B726FDD58BD"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "56498AE0E5C65318"
+			x: 51.5d
+			y: -3.0d
+			icon: {
+				id: "botania:rune_lust"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"39648005FE8BB6AB"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				39648005FE8BB6AB: false
+				3594076A51774378: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "0965DD4C0AC79926"
+					type: "item"
+					item: {
+						id: "botania:rune_lust"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2AC0C13F0F2E1E72"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "41E40EDCBE1B6559"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0A94437121967A0D"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7B163E90D396B3EE"
+			x: 45.5d
+			y: -5.0d
+			icon: {
+				id: "botania:rune_pride"
+				count: 1
+			}
+			dependencies: [
+				"39648005FE8BB6AB"
+				"6A9C4A9610650BD1"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				39648005FE8BB6AB: false
+				3594076A51774378: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "2A7A033DB124222C"
+					type: "item"
+					item: {
+						id: "botania:rune_pride"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "137C6D92D5B7C371"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4ECBC0C88A086466"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "31B9E159D4906423"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1A7116BE24CC209D"
+			x: 47.5d
+			y: -5.0d
+			icon: {
+				id: "botania:rune_sloth"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"117865F52D8D30F0"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				3594076A51774378: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "75C12E91BF3451E5"
+					type: "item"
+					item: {
+						id: "botania:rune_sloth"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "70BA420899DC86B3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "33284DF40A9462B2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0295514E529F4063"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "72CA6637F845653B"
+			x: 49.5d
+			y: -5.0d
+			icon: {
+				id: "botania:rune_wrath"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"10AD89AC2D83C41C"
+				"3594076A51774378"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				10AD89AC2D83C41C: false
+				3594076A51774378: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "31F24BEEAAE78B0C"
+					type: "item"
+					item: {
+						id: "botania:rune_wrath"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7F9B0FBDBB83D5C9"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7FEF02A21C97195F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "02AA569CBB3372B9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0BE954F889A0C5AE"
+			x: 51.5d
+			y: -5.0d
+			icon: {
+				id: "botania:rune_light"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"37E34EE3EED6DC19"
+				"5FAAEE9E6CD53A76"
+				"50134A113A5B62BC"
+			]
+			dep_line_visibility: {
+				37E34EE3EED6DC19: false
+				5FAAEE9E6CD53A76: false
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "528AA064A8DCAEE6"
+					type: "item"
+					item: {
+						id: "botania:rune_light"
+						count: 1
+					}
+				}
+				{
+					id: "4EFE589F305F22BA"
+					type: "item"
+					item: {
+						id: "botania:rune_shadow"
+						count: 1
+					}
+				}
+				{
+					id: "6ED9783817FED6DC"
+					type: "item"
+					item: {
+						id: "botania:rune_storm"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51A4F3951D98F4D7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6C82C847A9924E1F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "675F560F3978D8E5"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7BE61F1FC9A9517C"
+			x: 43.25d
+			y: 3.25d
+			icon: {
+				id: "botania:spark"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"00FA0CF129D5D8A8"
+			]
+			dep_line_visibility: {
+				00FA0CF129D5D8A8: false
+			}
+			tasks: [
+				{
+					id: "50EB9C8744CFA90D"
+					type: "item"
+					item: {
+						id: "botania:spark"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "41FF1D2ECA01014C"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5989AE6D49029049"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7299854BAE83E361"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "22CB7EB0DCEB1723"
+			x: 46.0d
+			y: 0.0d
+			icon: {
+				id: "botania:terra_plate"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"5FAAEE9E6CD53A76"
+				"6BB35B84204B1A6C"
+				"50134A113A5B62BC"
+				"37E34EE3EED6DC19"
+				"3594076A51774378"
+			]
+			dep_line_visibility: {
+				5FAAEE9E6CD53A76: false
+				6BB35B84204B1A6C: false
+				50134A113A5B62BC: false
+				37E34EE3EED6DC19: false
+				3594076A51774378: false
+			}
+			tasks: [
+				{
+					id: "5F58989B223AD4E4"
+					type: "item"
+					item: {
+						id: "botania:terra_plate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "40F2DD18671FB0C1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3299FA1C4C569A93"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0FAF4840BAD966FE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4A1D70D76A319AFB"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "27F47BF7FC4EA23B"
+			x: 49.0d
+			y: 0.0d
+			icon: {
+				id: "botania:terrasteel_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"22CB7EB0DCEB1723"
+				"7BE61F1FC9A9517C"
+				"4B23B16DC5D62225"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				7BE61F1FC9A9517C: false
+				4B23B16DC5D62225: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "183819560DC92D20"
+					type: "item"
+					item: {
+						id: "botania:terrasteel_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27310EDE7BDE0966"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7CD031D0B2C780B4"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "46AD56F32A7592BB"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "463A4C27FD0819BC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
+			]
+		}
+		{
+			id: "452C67F4684291A9"
+			x: 51.5d
+			y: -1.0d
+			icon: {
+				id: "botania:terra_sword"
+				count: 1
+			}
+			dependencies: [
+				"27F47BF7FC4EA23B"
+			]
+			tasks: [
+				{
+					id: "3943E5340F5DC029"
+					type: "item"
+					item: {
+						id: "botania:terra_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "206D483148EF10EE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "19DE4A12B21C9FE4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "73FA3B251813FB6F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "43F969AF45F1F2C8"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1FE50C4DBCCC0C81"
+			x: 53.5d
+			y: -1.0d
+			icon: {
+				id: "botania:terra_pick"
+				count: 1
+			}
+			dependencies: [
+				"27F47BF7FC4EA23B"
+				"03EECBB8254C8A73"
+			]
+			dep_line_visibility: {
+				27F47BF7FC4EA23B: false
+				03EECBB8254C8A73: false
+			}
+			tasks: [
+				{
+					id: "286DE6AD200AD375"
+					type: "item"
+					item: {
+						id: "botania:terra_pick"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "55E128DDE60285DF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2355CAC1B0A9AE9C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "09293E915C906643"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4A081569191F91FC"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "221F3464F508A808"
+			x: 55.5d
+			y: -1.0d
+			icon: {
+				id: "botania:terra_axe"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"27F47BF7FC4EA23B"
+			]
+			dep_line_visibility: {
+				27F47BF7FC4EA23B: false
+			}
+			tasks: [
+				{
+					id: "0767F7250C950A15"
+					type: "item"
+					item: {
+						id: "botania:terra_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75DD8A60D88085F2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "11692953B78D4867"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0B09516FE7114FC1"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "782BD3CAB02A09D2"
+			x: 51.5d
+			y: 1.0d
+			icon: {
+				id: "botania:terrasteel_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"27F47BF7FC4EA23B"
+				"34A8F3C824E5CEC6"
+				"6FE5C6C4BFD5B495"
+				"39648005FE8BB6AB"
+				"117865F52D8D30F0"
+				"10AD89AC2D83C41C"
+			]
+			dep_line_visibility: {
+				34A8F3C824E5CEC6: false
+				6FE5C6C4BFD5B495: false
+				39648005FE8BB6AB: false
+				117865F52D8D30F0: false
+				10AD89AC2D83C41C: false
+			}
+			tasks: [
+				{
+					id: "224782BF88FA0984"
+					type: "item"
+					item: {
+						id: "botania:terrasteel_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "0D92AFEB97A71732"
+					type: "item"
+					item: {
+						id: "botania:terrasteel_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "2EEC5E42F090CC3A"
+					type: "item"
+					item: {
+						id: "botania:terrasteel_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "37E9CF719B945A4C"
+					type: "item"
+					item: {
+						id: "botania:terrasteel_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CD6EE63ED9E9DA9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2630E0929FC1B7BB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "326B233DD18D9BF8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "748F523832962A65"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "4A72C094DE83D6FC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
+			]
+		}
+		{
+			id: "546CC7E739F72872"
+			x: 53.5d
+			y: 1.0d
+			icon: {
+				id: "botania:mana_ring_greater"
+				count: 1
+			}
+			dependencies: [
+				"27F47BF7FC4EA23B"
+				"00017E10BEBF065B"
+			]
+			dep_line_visibility: {
+				27F47BF7FC4EA23B: false
+				00017E10BEBF065B: false
+			}
+			tasks: [
+				{
+					id: "0BECFB27F72EBF10"
+					type: "item"
+					item: {
+						id: "botania:mana_ring_greater"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AFDA1C9DE359BFD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4E98A95BAF2E495F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5D9DFB24F646AA5E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C4C3BC638E440B6"
+			x: 55.5d
+			y: 1.0d
+			icon: {
+				id: "botania:mana_mirror"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"27F47BF7FC4EA23B"
+				"03EECBB8254C8A73"
+			]
+			dep_line_visibility: {
+				27F47BF7FC4EA23B: false
+				03EECBB8254C8A73: false
+			}
+			tasks: [
+				{
+					id: "4E2D94C470AAEAC0"
+					type: "item"
+					item: {
+						id: "botania:mana_mirror"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2F096861D9F34248"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2D26D4D41FD35BBF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "54581EE5E25D78E2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0DDCBE0FC51B4AE5"
+			x: 45.25d
+			y: 3.25d
+			icon: {
+				id: "botania:gourmaryllis"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"39648005FE8BB6AB"
+				"0BE954F889A0C5AE"
+			]
+			dep_line_visibility: {
+				39648005FE8BB6AB: false
+				0BE954F889A0C5AE: false
+			}
+			tasks: [
+				{
+					id: "345399283AAF0370"
+					type: "item"
+					item: {
+						id: "botania:gourmaryllis"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "451C2B64271C13C3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "712D6AAA7DBBDFFE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3C57C8230A0ABD5F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3E90DA4011CF2CDC"
+			x: 47.25d
+			y: 3.25d
+			icon: {
+				id: "botania:thermalily"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"6BB35B84204B1A6C"
+				"0BE954F889A0C5AE"
+			]
+			dep_line_visibility: {
+				6A9C4A9610650BD1: false
+				6BB35B84204B1A6C: false
+				0BE954F889A0C5AE: false
+			}
+			tasks: [
+				{
+					id: "561495F02EA196CB"
+					type: "item"
+					item: {
+						id: "botania:thermalily"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7521B0DA20BB2E27"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "2D1DF0E682B38131"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3B3DE12FF80FAF0B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "139434064CEF16C4"
+			x: 49.25d
+			y: 3.25d
+			icon: {
+				id: "botania:entropinnyum"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"72CA6637F845653B"
+			]
+			dep_line_visibility: {
+				6A9C4A9610650BD1: false
+				72CA6637F845653B: false
+			}
+			tasks: [
+				{
+					id: "7BA5F987AD06EF7F"
+					type: "item"
+					item: {
+						id: "botania:entropinnyum"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "65F62A94E170A989"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3035C53BCA018CD8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5AD13354B5141E4E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0F97F5C3885B12D3"
+			x: 51.25d
+			y: 3.25d
+			icon: {
+				id: "botania:exoflame"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"39648005FE8BB6AB"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				6A9C4A9610650BD1: false
+				39648005FE8BB6AB: false
+				0AC10768708AE988: false
+			}
+			tasks: [
+				{
+					id: "48456AD900AC88BC"
+					type: "item"
+					item: {
+						id: "botania:exoflame"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "374256F736CCD631"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6875D7685A41A311"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5120EB93366249F9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "798F9A5EEC94844B"
+			x: 53.25d
+			y: 3.25d
+			icon: {
+				id: "botania:agricarnation"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6FE5C6C4BFD5B495"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				6FE5C6C4BFD5B495: false
+				0AC10768708AE988: false
+			}
+			tasks: [
+				{
+					id: "427002CCCF428EA4"
+					type: "item"
+					item: {
+						id: "botania:agricarnation"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75090727DCE66F18"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7CBFBFC0AE37D574"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5048CC4CF583DDD8"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3966C75A400776BE"
+			x: 55.25d
+			y: 3.25d
+			icon: {
+				id: "botania:smelt_rod"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6A9C4A9610650BD1"
+			]
+			dep_line_visibility: {
+				6A9C4A9610650BD1: false
+			}
+			tasks: [
+				{
+					id: "3556527D877E098F"
+					type: "item"
+					item: {
+						id: "botania:smelt_rod"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "09A88B8F07EE2867"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "372B20AD9AF4A351"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6E467B5CEC41A98A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6EE701C436D18673"
+			x: 47.25d
+			y: 5.25d
+			icon: {
+				id: "botania:lava_pendant"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6A9C4A9610650BD1"
+				"39648005FE8BB6AB"
+				"339FB0E780415395"
+			]
+			dep_line_visibility: {
+				6A9C4A9610650BD1: false
+				39648005FE8BB6AB: false
+				339FB0E780415395: false
+			}
+			tasks: [
+				{
+					id: "7795577818712601"
+					type: "item"
+					item: {
+						id: "botania:lava_pendant"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "109AE111294DF19F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4095B45D40F2145A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3B6B920596184839"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3609D163A685E2C2"
+			x: 49.25d
+			y: 5.25d
+			icon: {
+				id: "botania:cloud_pendant"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"117865F52D8D30F0"
+				"339FB0E780415395"
+			]
+			dep_line_visibility: {
+				339FB0E780415395: false
+			}
+			tasks: [
+				{
+					id: "0AEFBF6D8231B5F2"
+					type: "item"
+					item: {
+						id: "botania:cloud_pendant"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6E1A7CEE2BF9A865"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1AC8385721414D78"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "643BB3093000532F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5617FCB4ABA8DCC9"
+			x: 51.25d
+			y: 5.25d
+			icon: {
+				id: "botania:blood_pendant"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"5C30EA5E1C4722C6"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+				5C30EA5E1C4722C6: false
+			}
+			tasks: [
+				{
+					id: "141A653481D095AE"
+					type: "item"
+					item: {
+						id: "botania:blood_pendant"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "502505079D7A381D"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "102A106688A5FB91"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "75BCDB81A4E35C1B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "45BC08C39465FA28"
+			x: 43.25d
+			y: 5.25d
+			icon: {
+				id: "botania:brewery"
+				count: 1
+			}
+			dependencies: [
+				"27F0BF55EDA5B218"
+				"37E34EE3EED6DC19"
+				"5FD8C6261D784D26"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+				37E34EE3EED6DC19: false
+				5FD8C6261D784D26: false
+			}
+			tasks: [
+				{
+					id: "7885945DEC60559C"
+					type: "item"
+					item: {
+						id: "botania:brewery"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "563FECA33D714C5E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "129092060166905A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "119CCE2E4D5E17B4"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "10A6858AFE89C8EF"
+			x: 45.25d
+			y: 5.25d
+			icon: {
+				id: "botania:vial"
+				count: 1
+			}
+			dependencies: [
+				"45BC08C39465FA28"
+			]
+			tasks: [
+				{
+					id: "24BAB81FBDFF7F0E"
+					type: "advancement"
+					advancement: "botania:main/brew_pickup"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "23D349A9C7F12B93"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1BD0CDD848E39AAF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6E9ECACF9CEF5CEC"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "67770E371E8BCDBD"
+			x: 61.0d
+			y: -2.0d
+			icon: {
+				id: "botania:natura_pylon"
+				count: 1
+			}
+			dependencies: [
+				"45C594487A04A220"
+				"766E165D28654FFB"
+				"27F47BF7FC4EA23B"
+			]
+			dep_line_visibility: {
+				766E165D28654FFB: false
+				27F47BF7FC4EA23B: false
+			}
+			tasks: [
+				{
+					id: "627687E99DCE341E"
+					type: "item"
+					item: {
+						id: "botania:natura_pylon"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "3B13F586A9DD1938"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "54BD28847EF1A49F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "39F18E21B30B482F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "04D93E45B5C3F405"
+			x: 61.0d
+			y: 0.0d
+			icon: {
+				id: "botania:alfheim_portal"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"45C594487A04A220"
+				"27F47BF7FC4EA23B"
+				"1AC29F0E2692AFF2"
+			]
+			dep_line_visibility: {
+				27F47BF7FC4EA23B: false
+				1AC29F0E2692AFF2: false
+			}
+			tasks: [
+				{
+					id: "5095C31FB818A7E5"
+					type: "item"
+					item: {
+						id: "botania:alfheim_portal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "184F1E7236B27B05"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5EA9A52270AE0A40"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4FEBAAEA5BC86B59"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "337C8D6E169C733C"
+			x: 63.75d
+			y: 0.0d
+			icon: {
+				id: "botania:glimmering_livingwood_log"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"67770E371E8BCDBD"
+				"04D93E45B5C3F405"
+				"6EAAC07D7A2858D7"
+			]
+			dep_line_visibility: {
+				6EAAC07D7A2858D7: false
+			}
+			tasks: [
+				{
+					id: "640971D08A6CDB9F"
+					type: "advancement"
+					advancement: "botania:main/elf_portal_open"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "17139EB662BBFA48"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "359E0A12FC3DFEC6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3C8D31FE7FF47727"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "52716AF204DEF42A"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "78F109DDBBE7DB5B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "06622DECD666BD3C"
+			x: 63.75d
+			y: -2.75d
+			icon: {
+				id: "botania:lexicon"
+				count: 1
+			}
+			dependencies: [
+				"337C8D6E169C733C"
+			]
+			tasks: [
+				{
+					id: "0E1E9AE56E837212"
+					type: "advancement"
+					advancement: "botania:main/elf_lexicon_pickup"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4241C1075CD1EFB3"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4C2CF10310EEDF1E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "74A9D9226BA1ECE2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3590B60481F31A50"
+			x: 66.25d
+			y: 0.0d
+			icon: {
+				id: "botania:elementium_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"337C8D6E169C733C"
+			]
+			tasks: [
+				{
+					id: "4FD4F6C3E9A64D7A"
+					type: "item"
+					item: {
+						id: "botania:elementium_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0E656B67C59D5B76"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2DB1F2DC52C232E2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3BDD1C8E0DFA018F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "152115F70C13ABA0"
+			x: 66.25d
+			y: 2.0d
+			icon: {
+				id: "botania:pixie_dust"
+				count: 1
+			}
+			dependencies: [
+				"337C8D6E169C733C"
+			]
+			tasks: [
+				{
+					id: "718CE2B24306CF3D"
+					type: "item"
+					item: {
+						id: "botania:pixie_dust"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "61EA7D92C72948F5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "17336FC6C46A665B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1FA9B5F2015C6CEA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "698E1BB9EF51FFFE"
+			x: 66.25d
+			y: -2.0d
+			icon: {
+				id: "botania:dragonstone"
+				count: 1
+			}
+			dependencies: [
+				"337C8D6E169C733C"
+			]
+			tasks: [
+				{
+					id: "274133CD06858E12"
+					type: "item"
+					item: {
+						id: "botania:dragonstone"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1BF39AF4E3E8349F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "76AEF8E167D91683"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3DD5B577421E8CA4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "402DC8739DE4F83B"
+			x: 64.25d
+			y: 2.5d
+			icon: {
+				id: "botania:dreamwood_log"
+				count: 1
+			}
+			dependencies: [
+				"337C8D6E169C733C"
+			]
+			tasks: [
+				{
+					id: "18025B119D0EF0E8"
+					type: "item"
+					item: {
+						id: "botania:dreamwood_log"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1FEA98D7EC1928E9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "1B19EA98A035C9F7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6819C6582D697BA4"
+			x: 68.5d
+			y: -1.0d
+			icon: {
+				id: "botania:elementium_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"3590B60481F31A50"
+				"402DC8739DE4F83B"
+			]
+			dep_line_visibility: {
+				402DC8739DE4F83B: false
+			}
+			tasks: [
+				{
+					id: "281A90403BFCA5F6"
+					type: "item"
+					item: {
+						id: "botania:elementium_pickaxe"
+						count: 1
+					}
+				}
+				{
+					id: "1A4AEE7F8B98E538"
+					type: "item"
+					item: {
+						id: "botania:elementium_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1DC8CDE355DAECFA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "69FCE802CE118F47"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "78BEAAA276CAA6A5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "42C67C2B15167141"
+			x: 70.5d
+			y: -1.0d
+			icon: {
+				id: "botania:elementium_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"3590B60481F31A50"
+			]
+			tasks: [
+				{
+					id: "71D88F735CDB344D"
+					type: "item"
+					item: {
+						id: "botania:elementium_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "0A6BFD4179F5DF4B"
+					type: "item"
+					item: {
+						id: "botania:elementium_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "1B6BB3E12635DF37"
+					type: "item"
+					item: {
+						id: "botania:elementium_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "5A30D4EEE333FE00"
+					type: "item"
+					item: {
+						id: "botania:elementium_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "548170553F9EE244"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "400EAF80B9E6B6BD"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5F8A35EC182C756F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "404816C749E839FB"
+			x: 68.5d
+			y: 1.0d
+			icon: {
+				id: "botania:elven_spreader"
+				count: 1
+			}
+			dependencies: [
+				"3590B60481F31A50"
+				"402DC8739DE4F83B"
+			]
+			dep_line_visibility: {
+				402DC8739DE4F83B: false
+			}
+			tasks: [
+				{
+					id: "72CE088585296EDD"
+					type: "item"
+					item: {
+						id: "botania:elven_spreader"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "000861D3BC50DE99"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0F9CE9DA41915E2E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "59CFF8D714948ABF"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "56968BCF5A135C2C"
+			x: 70.5d
+			y: 1.0d
+			icon: {
+				id: "botania:elementium_spreader"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"404816C749E839FB"
+				"152115F70C13ABA0"
+			]
+			tasks: [
+				{
+					id: "7B771F8DF4B7F092"
+					type: "item"
+					item: {
+						id: "botania:elementium_spreader"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "013359CABEEDAB2E"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "301D2AC3E767A94A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "783167297C3C2FCD"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6394E41633C36E26"
+			x: 72.5d
+			y: 1.0d
+			icon: {
+				id: "botania:spark_upgrade_dominant"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"152115F70C13ABA0"
+				"7BE61F1FC9A9517C"
+			]
+			dep_line_visibility: {
+				152115F70C13ABA0: false
+				7BE61F1FC9A9517C: false
+			}
+			tasks: [
+				{
+					id: "1A1077D4697BD8D5"
+					type: "item"
+					item: {
+						id: "botania:spark_upgrade_dominant"
+						count: 1
+					}
+				}
+				{
+					id: "4D92B433BB3F84E0"
+					type: "item"
+					item: {
+						id: "botania:spark_upgrade_recessive"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "661A8B6CF32FFC62"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "59E4F2C5F8FCEC52"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2D53C68BE7F4A961"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2FE3F0226075E0E3"
+			x: 66.25d
+			y: 4.25d
+			icon: {
+				id: "botania:orechid"
+				count: 1
+			}
+			dependencies: [
+				"152115F70C13ABA0"
+				"7B163E90D396B3EE"
+				"5C4FE64D99EAD023"
+				"0AC10768708AE988"
+			]
+			dep_line_visibility: {
+				7B163E90D396B3EE: false
+				5C4FE64D99EAD023: false
+				0AC10768708AE988: false
+			}
+			tasks: [
+				{
+					id: "486755613087AA08"
+					type: "item"
+					item: {
+						id: "botania:orechid"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0D37292B48F77668"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "59A675FDC42C0DDB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2F3311F4A36E22E8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "15DACDE2E432C660"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "39137266260F0D7D"
+			x: 68.25d
+			y: 4.25d
+			icon: {
+				id: "botania:rafflowsia"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"152115F70C13ABA0"
+				"7B163E90D396B3EE"
+				"6BB35B84204B1A6C"
+			]
+			dep_line_visibility: {
+				7B163E90D396B3EE: false
+				6BB35B84204B1A6C: false
+			}
+			tasks: [
+				{
+					id: "60CD988E510D4077"
+					type: "item"
+					item: {
+						id: "botania:rafflowsia"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2DCD00E42FDDB5BF"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4FEE348ED4AC20BD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1216F99531EC2969"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55C23C400434D1A0"
+			x: 70.25d
+			y: 4.25d
+			icon: {
+				id: "botania:kekimurus"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"152115F70C13ABA0"
+				"74B27C6B72495F5C"
+			]
+			dep_line_visibility: {
+				74B27C6B72495F5C: false
+			}
+			tasks: [
+				{
+					id: "778873C1D50DFFF9"
+					type: "item"
+					item: {
+						id: "botania:kekimurus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19A3134B34BCF689"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4E0C1320A93B0A63"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1CA747185BCFF54C"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "28E47AE8D8D6BC3C"
+			x: 72.25d
+			y: 4.25d
+			icon: {
+				id: "botania:spectrolus"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"152115F70C13ABA0"
+				"10AD89AC2D83C41C"
+				"50134A113A5B62BC"
+			]
+			dep_line_visibility: {
+				10AD89AC2D83C41C: false
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "0ABF0004A8872907"
+					type: "item"
+					item: {
+						id: "botania:spectrolus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "43DF092423633B7D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "67E75822C32285CA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "14917F6BD6F30303"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4D244342C3461D2F"
+			x: 74.25d
+			y: 4.25d
+			icon: {
+				id: "botania:loonium"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"152115F70C13ABA0"
+				"1A7116BE24CC209D"
+				"74B27C6B72495F5C"
+				"423469AFF71A5B5B"
+			]
+			dep_line_visibility: {
+				1A7116BE24CC209D: false
+				74B27C6B72495F5C: false
+				423469AFF71A5B5B: false
+			}
+			tasks: [
+				{
+					id: "7121E65F1C812781"
+					type: "item"
+					item: {
+						id: "botania:loonium"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36AF9D7F7350FD8B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7A92D986F63C66CE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1FEE538273899D24"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3D8869E09861FC70"
+			x: 72.5d
+			y: -1.0d
+			icon: {
+				id: "botania:crystal_bow"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"698E1BB9EF51FFFE"
+				"339FB0E780415395"
+			]
+			dep_line_visibility: {
+				698E1BB9EF51FFFE: false
+				339FB0E780415395: false
+			}
+			tasks: [
+				{
+					id: "53F5935DC6E67C47"
+					type: "item"
+					item: {
+						id: "botania:crystal_bow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "25A0D4874653E15A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "29E20ACCD4477513"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7B7E389E86743AB6"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "193F7F854CB6DDCB"
+			x: 59.75d
+			y: 6.5d
+			icon: {
+				id: "botania:ender_dagger"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"591B339BE345F4C9"
+				"4B23B16DC5D62225"
+				"6EAAC07D7A2858D7"
+			]
+			dep_line_visibility: {
+				591B339BE345F4C9: false
+				4B23B16DC5D62225: false
+				6EAAC07D7A2858D7: false
+			}
+			tasks: [
+				{
+					id: "67E60F7CAD628672"
+					type: "item"
+					item: {
+						id: "botania:ender_dagger"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05268ACEEB4A739A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3E42211B74F4ED29"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "625E0E3358668CEA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0AC757364122B2E4"
+			x: 62.25d
+			y: 6.5d
+			icon: {
+				id: "botania:ender_air_bottle"
+				count: 1
+			}
+			dependencies: [
+				"45C594487A04A220"
+			]
+			tasks: [
+				{
+					id: "661B5DF15F856733"
+					type: "item"
+					item: {
+						id: "botania:ender_air_bottle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "270D9079F6E0A2CB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "67B59A01B4D218E4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7CE5EC08770413A1"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6B1004E73DA21C8B"
+			x: 64.25d
+			y: 6.5d
+			icon: {
+				id: "botania:corporea_spark"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"0AC757364122B2E4"
+				"7BE61F1FC9A9517C"
+				"152115F70C13ABA0"
+			]
+			dep_line_visibility: {
+				7BE61F1FC9A9517C: false
+			}
+			tasks: [
+				{
+					id: "0E43DBAF7EA6F6CC"
+					type: "item"
+					item: {
+						id: "botania:corporea_spark"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2D39FE13164703E4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3453471BC495746C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2D032554825514B8"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "25823DC5CA9C941F"
+			x: 66.5d
+			y: 6.5d
+			icon: {
+				id: "botania:corporea_spark_master"
+				count: 1
+			}
+			dependencies: [
+				"6B1004E73DA21C8B"
+				"698E1BB9EF51FFFE"
+			]
+			dep_line_visibility: {
+				698E1BB9EF51FFFE: false
+			}
+			tasks: [
+				{
+					id: "368E005F973E31E1"
+					type: "item"
+					item: {
+						id: "botania:corporea_spark_master"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "43F96A27AC26251E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "613959F12A0D6705"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "69FA29FEE2AA077D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "35C7BBB8603D29AE"
+			x: 68.5d
+			y: 6.5d
+			icon: {
+				id: "botania:corporea_index"
+				count: 1
+			}
+			dependencies: [
+				"25823DC5CA9C941F"
+			]
+			tasks: [
+				{
+					id: "5E1BA27F9F692864"
+					type: "item"
+					item: {
+						id: "botania:corporea_index"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C6B7529F75F58AD"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "031A7FD56B1A3FF9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "61892214A6316A57"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1D6B84EDB78DABB7"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B14C1C9B995330D"
+			x: 70.5d
+			y: 6.5d
+			icon: {
+				id: "botania:corporea_crystal_cube"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"25823DC5CA9C941F"
+			]
+			tasks: [
+				{
+					id: "075043093D19EDBB"
+					type: "item"
+					item: {
+						id: "botania:corporea_crystal_cube"
+						count: 1
+					}
+				}
+				{
+					id: "59AC7D0415A42933"
+					type: "item"
+					item: {
+						id: "botania:corporea_funnel"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A5F751B2FC8F398"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "27A4D2CB39A49913"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7EB53485DF6EF6B0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "40230A71AC04F030"
+			x: 64.25d
+			y: 8.5d
+			icon: {
+				id: "botania:red_string"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0AC757364122B2E4"
+				"152115F70C13ABA0"
+			]
+			dep_line_visibility: {
+				152115F70C13ABA0: false
+			}
+			tasks: [
+				{
+					id: "2A1A69C08767A4B1"
+					type: "item"
+					item: {
+						id: "botania:red_string"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C71AD97A675630B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2AFBA244D405EEB6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3D2A81926B0D80DC"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1DB2FC0D857C1270"
+			x: 66.25d
+			y: 8.5d
+			icon: {
+				id: "botania:light_relay"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"40230A71AC04F030"
+				"698E1BB9EF51FFFE"
+			]
+			dep_line_visibility: {
+				698E1BB9EF51FFFE: false
+			}
+			tasks: [
+				{
+					id: "6617DF2EB4D4357A"
+					type: "item"
+					item: {
+						id: "botania:light_relay"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "5C75C44B8E3613AB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3B11FF86F7F0A095"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4380FBD462FC83B2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6073B0F10A9E19CB"
+			x: 75.5d
+			y: 0.0d
+			icon: {
+				id: "botania:gaia_pylon"
+				count: 1
+			}
+			dependencies: [
+				"3590B60481F31A50"
+				"152115F70C13ABA0"
+				"766E165D28654FFB"
+			]
+			dep_line_visibility: {
+				152115F70C13ABA0: false
+				766E165D28654FFB: false
+			}
+			tasks: [
+				{
+					id: "17AD40DA2A5C2FEF"
+					type: "item"
+					item: {
+						id: "botania:gaia_pylon"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5A602E074645FC1D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B24C7588D2B2358"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3AF99468BD403E22"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6EF9412420AF50A1"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1291D4C8F02FE036"
+			x: 78.0d
+			y: 0.0d
+			icon: {
+				id: "botania:life_essence"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"6073B0F10A9E19CB"
+				"27F47BF7FC4EA23B"
+			]
+			dep_line_visibility: {
+				27F47BF7FC4EA23B: false
+			}
+			tasks: [
+				{
+					id: "7AC65B62E9E6B437"
+					type: "advancement"
+					advancement: "botania:main/gaia_guardian_kill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "22D7394383CA1C6B"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "00DE2006F637EEB5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "5B5A260BAB867F46"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7881C8AD873E7E34"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "139304607641E219"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8145589571546677475L
+				}
+			]
+		}
+		{
+			id: "397F548D987D8115"
+			x: 80.5d
+			y: 0.0d
+			icon: {
+				id: "botania:life_essence"
+				count: 1
+			}
+			dependencies: [
+				"1291D4C8F02FE036"
+			]
+			tasks: [
+				{
+					id: "3D5B19A0BD4E38BC"
+					type: "item"
+					item: {
+						id: "botania:life_essence"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "58E15A78BCA876AA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0830311559BE2595"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "190611F73AA54028"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "74C6425D7773E78D"
+			x: 82.5d
+			y: -2.0d
+			icon: {
+				id: "botania:spawner_mover"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"397F548D987D8115"
+				"0AC757364122B2E4"
+				"698E1BB9EF51FFFE"
+			]
+			dep_line_visibility: {
+				0AC757364122B2E4: false
+				698E1BB9EF51FFFE: false
+			}
+			tasks: [
+				{
+					id: "30B75E3E4E6E570A"
+					type: "item"
+					item: {
+						id: "botania:spawner_mover"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5C389139535E4454"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "10CAC994D3B443E4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "79552BA3412C9AFA"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7FDFF777C370EDB3"
+			x: 82.5d
+			y: 2.0d
+			icon: {
+				id: "botania:black_hole_talisman"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"397F548D987D8115"
+				"0AC757364122B2E4"
+				"3590B60481F31A50"
+			]
+			dep_line_visibility: {
+				0AC757364122B2E4: false
+				3590B60481F31A50: false
+			}
+			tasks: [
+				{
+					id: "4C324250E3095D6A"
+					type: "item"
+					item: {
+						id: "botania:black_hole_talisman"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "118EE78835809AAE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6463DC86A7A3BA73"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4AE7B50C1AFE5E63"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "34CCFEA40F48488A"
+			x: 80.5d
+			y: 2.0d
+			icon: {
+				id: "botania:holy_cloak"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"397F548D987D8115"
+			]
+			tasks: [
+				{
+					id: "4706EA859C2ADC77"
+					type: "item"
+					item: {
+						id: "botania:holy_cloak"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "437E88A90FFDFFE6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "03F4AD95889F4108"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3BDE18BFB8C5B6CA"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4FF2D1DE817084E7"
+			x: 80.5d
+			y: -2.0d
+			icon: {
+				id: "botania:super_travel_belt"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"397F548D987D8115"
+				"605C2A8F841B6703"
+				"3590B60481F31A50"
+			]
+			dep_line_visibility: {
+				605C2A8F841B6703: false
+				3590B60481F31A50: false
+			}
+			tasks: [
+				{
+					id: "15230023CCE27A21"
+					type: "item"
+					item: {
+						id: "botania:super_travel_belt"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "04ED5E82785C71D3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0ACDD1D9273078D4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6EF5EA9A890C2ABD"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0F526C4720145082"
+			x: 78.0d
+			y: 2.75d
+			icon: {
+				id: "botania:gaia_spreader"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"397F548D987D8115"
+				"404816C749E839FB"
+				"698E1BB9EF51FFFE"
+			]
+			dep_line_visibility: {
+				404816C749E839FB: false
+				698E1BB9EF51FFFE: false
+			}
+			tasks: [
+				{
+					id: "22F0A88C0BCEE960"
+					type: "item"
+					item: {
+						id: "botania:gaia_spreader"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CA0E11DE698F7C9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7610910A53CF1CBD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "53C96EE3A669A1FF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "722F7FAD9131C429"
+			x: 78.0d
+			y: -2.75d
+			icon: {
+				id: "botania:dandelifeon"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"397F548D987D8115"
+				"6A9C4A9610650BD1"
+				"5FAAEE9E6CD53A76"
+				"6BB35B84204B1A6C"
+				"50134A113A5B62BC"
+			]
+			dep_line_visibility: {
+				6A9C4A9610650BD1: false
+				5FAAEE9E6CD53A76: false
+				6BB35B84204B1A6C: false
+				50134A113A5B62BC: false
+			}
+			tasks: [
+				{
+					id: "4AA8C35E890D0906"
+					type: "item"
+					item: {
+						id: "botania:dandelifeon"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C37B7D139BC01F3"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2ABF87E5C7667F7C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3C41CAE5F1AB1DB9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "66FA0354D9711F88"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55198925C0D88AD0"
+			x: 88.0d
+			y: -2.0d
+			icon: {
+				id: "botania:flight_tiara"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"1EDE0DFD03C10132"
+				"397F548D987D8115"
+				"0AC757364122B2E4"
+				"3590B60481F31A50"
+			]
+			dep_line_visibility: {
+				397F548D987D8115: false
+				0AC757364122B2E4: false
+				3590B60481F31A50: false
+			}
+			tasks: [
+				{
+					id: "4747C8B626A21A1E"
+					type: "item"
+					item: {
+						id: "botania:flight_tiara"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27B778876E71AD79"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0A266029E4E1361E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "50751FB7576A1587"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "061AAF385CD21275"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1BB233A9DEC528E7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6604372139009044906L
+				}
+			]
+		}
+		{
+			id: "00AB9AFC822D1FEA"
+			x: 88.0d
+			y: 0.0d
+			icon: {
+				id: "botania:gaia_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"1EDE0DFD03C10132"
+				"397F548D987D8115"
+				"27F47BF7FC4EA23B"
+			]
+			dep_line_visibility: {
+				397F548D987D8115: false
+				27F47BF7FC4EA23B: false
+			}
+			tasks: [
+				{
+					id: "16FCFF3C1E89D66C"
+					type: "item"
+					item: {
+						id: "botania:gaia_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "125D68CDF17F68BA"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "2A12181DB67320A3"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6F73812CEEEB0F1B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C6342F902A6164D"
+			x: 90.5d
+			y: 0.0d
+			icon: {
+				id: "botania:gaia_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"00AB9AFC822D1FEA"
+			]
+			tasks: [
+				{
+					id: "6AE76D2E22B2B470"
+					type: "advancement"
+					advancement: "botania:challenge/gaia_guardian_hardmode"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5D7B80D792637C2F"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "45692DE5483D436F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "623DEC09D1DB1A71"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "74D27B03DC44F18C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "115735C6524F0B76"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "3B7AEBB917394E23"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7089602185148956785L
+				}
+			]
+		}
+		{
+			id: "5B4282D44CA8FBD3"
+			x: 93.0d
+			y: 0.0d
+			icon: {
+				id: "botania:dice"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"2C6342F902A6164D"
+			]
+			tasks: [
+				{
+					id: "30C4B6A19ACDA2C3"
+					type: "item"
+					item: {
+						id: "botania:dice"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6E4E9BCDAD07C8BA"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4C671886CFAF9918"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "270A84792E73E13F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "19F597A4685A542B"
+			x: 95.25d
+			y: -2.0d
+			icon: {
+				id: "botania:infinite_fruit"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B4282D44CA8FBD3"
+			]
+			tasks: [
+				{
+					id: "34C1AD79A32781F1"
+					type: "advancement"
+					advancement: "botania:challenge/infinite_fruit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0DBDE26A26D37CA4"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0027E22791778389"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0A0134AB08A4456F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "626B9F734F23357C"
+			x: 97.25d
+			y: -2.0d
+			icon: {
+				id: "botania:king_key"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B4282D44CA8FBD3"
+			]
+			tasks: [
+				{
+					id: "6E3A31171B5F41E8"
+					type: "advancement"
+					advancement: "botania:challenge/king_key"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "129318D61CDB8DF0"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3CBE37611832378D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4E8F03EAE555E242"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5EC24DB4591B2868"
+			x: 99.25d
+			y: -2.0d
+			icon: {
+				id: "botania:flugel_eye"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B4282D44CA8FBD3"
+			]
+			tasks: [
+				{
+					id: "453245AA470D6A94"
+					type: "advancement"
+					advancement: "botania:challenge/flugel_eye"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0E31FDB7C530A768"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0C2129ECA1E70DF8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2B701106B3627E8D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0BE2E9EA1C6C0753"
+			x: 95.25d
+			y: 2.0d
+			icon: {
+				id: "botania:thor_ring"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B4282D44CA8FBD3"
+			]
+			tasks: [
+				{
+					id: "0CD07A3A9BBA5454"
+					type: "advancement"
+					advancement: "botania:challenge/thor_ring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4D95E57801B01AC0"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "65E43677BAEF03AA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2DB6E70EC0548C67"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7FC681A69F0A53DF"
+			x: 97.25d
+			y: 2.0d
+			icon: {
+				id: "botania:odin_ring"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B4282D44CA8FBD3"
+			]
+			tasks: [
+				{
+					id: "03D72D312690CBAA"
+					type: "advancement"
+					advancement: "botania:challenge/odin_ring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7678C31507E0715B"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "12FEC1620F2F8756"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7BE56B12368100EA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6E4B3A9C41934CF9"
+			x: 99.25d
+			y: 2.0d
+			icon: {
+				id: "botania:loki_ring"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B4282D44CA8FBD3"
+			]
+			tasks: [
+				{
+					id: "28DFD23361168CEE"
+					type: "advancement"
+					advancement: "botania:challenge/loki_ring"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "40E62984558CB997"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "03025DA6C6F570B0"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "522B060D29090C34"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "610DFC56ED3599EA"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 38.25d
+			y: 0.0d
+		}
+		{
+			id: "4FEF18B5A022BBF2"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 58.5d
+			y: 0.0d
+		}
+		{
+			id: "491A124931035799"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 85.25d
+			y: 0.0d
+		}
+	]
+	images: [
+		{
+			image: "botania:textures/gui/entries/flowers.png"
+			x: 7.75d
+			y: -4.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "botania:textures/gui/entries/apothecary.png"
+			x: 24.75d
+			y: 10.25d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "botania:textures/gui/entries/pure_daisy.png"
+			x: 41.25d
+			y: -8.25d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "botania:textures/gui/entries/spreader.png"
+			x: 58.0d
+			y: 9.5d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "botania:textures/gui/entries/elven_garde.png"
+			x: 74.75d
+			y: -5.0d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+		{
+			image: "botania:textures/gui/entries/baubles.png"
+			x: 91.0d
+			y: 3.5d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+	]
+	autofocus_id: "68841F4FB6347176"
+}

@@ -1307,6 +1307,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "34F1A62DDA4A601A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
 			]
 		}
 		{
@@ -1358,6 +1364,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3E9832D9BF469BD3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -1419,6 +1431,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "71BCF195756618BC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -1467,6 +1485,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "082EFB073BEDE12F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
 				}
 			]
 		}
@@ -1568,6 +1592,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "469CA567636ABE79"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -1665,6 +1695,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3E15BA7891BA572D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2903339368591508055L
 				}
 			]
 		}
@@ -1989,7 +2025,8 @@
 			tasks: [
 				{
 					id: "1B1915CC6FF38CDE"
-					type: "checkmark"
+					type: "structure"
+					structure: "joshie:village_ocean"
 				}
 			]
 			rewards: [
@@ -1997,6 +2034,24 @@
 					id: "391C9ED9D134DDA0"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "1D4D0196A937CB02"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0B65739F045213E0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2014,7 +2069,8 @@
 			tasks: [
 				{
 					id: "1CBEB6E645D96F6D"
-					type: "checkmark"
+					type: "structure"
+					structure: "#mugsmp:quetes/monument"
 				}
 			]
 			rewards: [
@@ -2022,6 +2078,33 @@
 					id: "368C4151B986BB5A"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "0C0CBC2E64CB5A65"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1A833225DEC3008A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "07C64F7B04496051"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2071,6 +2154,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3CE01640A02C7113"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -2481,6 +2570,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "72E26F8C7188B9D1"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -3185,7 +3280,8 @@
 			tasks: [
 				{
 					id: "47C7E99ECC09AFD2"
-					type: "checkmark"
+					type: "biome"
+					biome: "#mugsmp:quetes/mer_gelee"
 				}
 			]
 			rewards: [
@@ -3193,6 +3289,33 @@
 					id: "02B026D2EB9B13A1"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "64E60EB8DDB92A5D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1C74267F46AF220F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "625A55D55B804188"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -3488,6 +3611,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "387EDF957AEABB9E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
 			]
 		}
 		{
@@ -3553,6 +3682,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5D80AEB67121B477"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -3666,6 +3801,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "466D1C949AE71DD5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
+				}
 			]
 		}
 		{
@@ -3720,6 +3861,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "088325FECCE4F3B9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -3779,6 +3926,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "32F8F23F72732941"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
 				}
 			]
 		}
@@ -3845,6 +3998,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "74DE0CBE529A5362"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3538627723445999595L
+				}
 			]
 		}
 		{
@@ -3895,6 +4054,560 @@
 						count: 1
 					}
 				}
+				{
+					id: "1C979873D9B760FF"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3538627723445999595L
+				}
+			]
+		}
+		{
+			id: "5AE8F38D3FAE4885"
+			x: 8.8d
+			y: 8.0d
+			icon: {
+				id: "block_factorys_bosses:crate"
+				count: 1
+			}
+			dependencies: [
+				"468470D94CB72ECA"
+			]
+			tasks: [
+				{
+					id: "105B0ACA38D44439"
+					type: "structure"
+					structure: "block_factorys_bosses:kraken_ship"
+				}
+			]
+			rewards: [
+				{
+					id: "40C2936DDD3DB708"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "61F906AD338DCEF2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0E8A1E58AEDFADDC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "189F84B8E0C92C73"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1CD12BBC0F8F1635"
+			x: 11.0d
+			y: 8.0d
+			icon: {
+				id: "block_factorys_bosses:kraken_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5AE8F38D3FAE4885"
+			]
+			tasks: [
+				{
+					id: "28E73A2DE5FB7BC0"
+					type: "kill"
+					entity: "block_factorys_bosses:kraken"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2A3DCCFD0AA4BF68"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "47FACA9D7CCCD039"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "69C1CFD135CF4287"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5DB04D9F353DBB8C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7A71901190F6E985"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "208E1D8C6747B191"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
+				}
+			]
+		}
+		{
+			id: "2A5A894F8B3A5DB4"
+			x: 13.2d
+			y: 8.0d
+			icon: {
+				id: "block_factorys_bosses:kraken_trident"
+				count: 1
+			}
+			dependencies: [
+				"1CD12BBC0F8F1635"
+			]
+			tasks: [
+				{
+					id: "6C7736B4FF0420BE"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:kraken_trident"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3988FAB2A222D15A"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5B9E298365FC30E1"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "239F9BCDF2D77CE8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "13FFE0A6BA105EEC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
+			]
+		}
+		{
+			id: "3B7BAC3516259ABB"
+			x: 15.2d
+			y: 8.0d
+			icon: {
+				id: "block_factorys_bosses:undying_tentacle"
+				count: 1
+			}
+			dependencies: [
+				"2A5A894F8B3A5DB4"
+			]
+			tasks: [
+				{
+					id: "4E5F8FD700FDC2E9"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:undying_tentacle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "77CD0CA5073B560C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "352A529514D88A63"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0AB3CB4672D50291"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "002F62E04E9EF0E9"
+			x: 14.0d
+			y: -9.5d
+			icon: {
+				id: "cataclysm:storm_eye"
+				count: 1
+			}
+			dependencies: [
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "59940E2C210B7987"
+					type: "item"
+					item: {
+						id: "cataclysm:storm_eye"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "619A5715103A335D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3D8978B185E04C3C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "12DDF71BD17A060B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "764766E3104FB7BA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6BF3597FA90C1974"
+			x: 16.0d
+			y: -9.5d
+			icon: {
+				id: "cataclysm:azure_seastone"
+				count: 1
+			}
+			dependencies: [
+				"002F62E04E9EF0E9"
+			]
+			tasks: [
+				{
+					id: "0BF8DE8B45C4D833"
+					type: "structure"
+					structure: "cataclysm:acropolis"
+				}
+			]
+			rewards: [
+				{
+					id: "2269093F11722FAD"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7478B40518406C98"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3C24B87C33679629"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1C063CCE0778AE3E"
+			x: 18.2d
+			y: -9.5d
+			icon: {
+				id: "minecraft:lightning_rod"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6BF3597FA90C1974"
+			]
+			tasks: [
+				{
+					id: "72588329D30181F0"
+					type: "kill"
+					entity: "cataclysm:scylla"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3D9C68DEF1058AC6"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "559516CE224CE6D6"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "64D802756C42DEFF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1A48009BA6B630DC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
+			]
+		}
+		{
+			id: "40077A41F527D7D2"
+			x: 20.4d
+			y: -9.5d
+			icon: {
+				id: "cataclysm:essence_of_the_storm"
+				count: 1
+			}
+			dependencies: [
+				"1C063CCE0778AE3E"
+			]
+			tasks: [
+				{
+					id: "7DF1A5546A7C118B"
+					type: "item"
+					item: {
+						id: "cataclysm:essence_of_the_storm"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05249ADE9C406F2F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6E359D69A25159B8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7AAA13D7613F13B8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5BC36192F9A88D9B"
+			x: 22.4d
+			y: -9.5d
+			icon: {
+				id: "cataclysm:ceraunus"
+				count: 1
+			}
+			dependencies: [
+				"40077A41F527D7D2"
+			]
+			tasks: [
+				{
+					id: "0147FED093D6FE81"
+					type: "item"
+					item: {
+						id: "cataclysm:ceraunus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "31E8883B04F7E16D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "7258ABAAD3ED0529"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "6825437329334DD8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0F5C455F6C75D821"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "62A55C1B049C8361"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5771628530580190335L
+				}
+			]
+		}
+		{
+			id: "012781E5D2100814"
+			x: 22.4d
+			y: -7.5d
+			icon: {
+				id: "cataclysm:astrape"
+				count: 1
+			}
+			dependencies: [
+				"40077A41F527D7D2"
+			]
+			tasks: [
+				{
+					id: "14C8BC1C58D4A330"
+					type: "item"
+					item: {
+						id: "cataclysm:astrape"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "30EED0133D731A40"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "07BC2A4F9AC9E6B2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "05980BF997192F8E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "03FBE05FFFCB7F2F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "182145FA0C9B5E0A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5771628530580190335L
+				}
 			]
 		}
 	]
@@ -3924,6 +4637,47 @@
 			y: -4.5d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "aquamirae:textures/gui/title/logo.png"
+			x: -8.08d
+			y: -6.85d
+			width: 9.167d
+			height: 2.2d
+			rotation: 0.0d
+		}
+		{
+			image: "hybrid_aquatic:textures/painting/mooncatcher.png"
+			x: -1.25d
+			y: 17.0d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+		{
+			image: "aquamirae:textures/gui/title/panorama_1.png"
+			x: 5.5d
+			y: -10.25d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+		{
+			image: "hybrid_aquatic:textures/painting/majestic_behemoth.png"
+			x: 12.25d
+			y: 18.75d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "hybrid_aquatic:textures/painting/suntide.png"
+			x: 19.0d
+			y: -12.25d
+			width: 6.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "1ACF27B4CF83D4D3"
 }

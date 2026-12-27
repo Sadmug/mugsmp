@@ -1,0 +1,2710 @@
+{
+	id: "07FF3408C63CF634"
+	filename: "chasse"
+	group: "3573318901C42FF5"
+	order_index: 1
+	icon: {
+		id: "creeperoverhaul:jungle_creeper_spawn_egg"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "292C19B97C015508"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "minecraft:spyglass"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "71AAAE16C86FDD43"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "43D33B78263C6F83"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "7303A3591FDF03AF"
+			x: 0.0d
+			y: 9.5d
+			icon: {
+				id: "minecraft:creeper_head"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 2.0d
+			dependencies: [
+				"292C19B97C015508"
+			]
+			tasks: [
+				{
+					id: "18EA40BE392B2FE0"
+					type: "kill"
+					entity: "creeperoverhaul:cave_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0048ED09604E947C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7A6DE24960439076"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5CB322DE8B864492"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1743ADED861BA879"
+			x: 1.12d
+			y: 3.86d
+			icon: {
+				id: "creeperoverhaul:birch_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "30313FC3DEA9984E"
+					type: "kill"
+					entity: "creeperoverhaul:birch_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "15276EDB239CFA64"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6F6B31EC032FCCE0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1FA2E422081B69F5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31238DABF7DACD65"
+			x: 3.19d
+			y: 4.72d
+			icon: {
+				id: "creeperoverhaul:dark_oak_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "03F1F9298F233CB9"
+					type: "kill"
+					entity: "creeperoverhaul:dark_oak_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "66360A22703E5133"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4444EC8B328E192A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "66ECEE6BC8BE1486"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1B008320A7C7B91A"
+			x: 4.78d
+			y: 6.31d
+			icon: {
+				id: "creeperoverhaul:spruce_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "49D17AB49E38A7CF"
+					type: "kill"
+					entity: "creeperoverhaul:spruce_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "50684376D6971D40"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "58E69E3E74D05D04"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3A1739EDCD479A0C"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5F50C987A4813E26"
+			x: 5.64d
+			y: 8.38d
+			icon: {
+				id: "creeperoverhaul:snowy_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "787F7A5138AC9E8A"
+					type: "kill"
+					entity: "creeperoverhaul:snowy_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7D9B1E399F847568"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4FC4F6C37D74D97E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5F7BAB79D59911D3"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29B428F30ACF373B"
+			x: 5.64d
+			y: 10.62d
+			icon: {
+				id: "creeperoverhaul:hills_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "1D0A931F484C4D3A"
+					type: "kill"
+					entity: "creeperoverhaul:hills_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "2707A2984C8D8CB0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7EBBA4ECEA56ECD0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3976F14DE6226395"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "196C3BA361478827"
+			x: 4.78d
+			y: 12.69d
+			icon: {
+				id: "creeperoverhaul:cave_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "6B05C835C17AF719"
+					type: "kill"
+					entity: "creeperoverhaul:cave_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0B0EDA36338C2089"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5AFC767832946C88"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "27A06A5A08F6184C"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3510773A1E076C20"
+			x: 3.19d
+			y: 14.28d
+			icon: {
+				id: "creeperoverhaul:dripstone_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "110B746FEB9BE9F3"
+					type: "kill"
+					entity: "creeperoverhaul:dripstone_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "79E58A8A219500DC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7851EFBBD232F9C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7A44404E05038F2C"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "649301D3BE8DFE90"
+			x: 1.12d
+			y: 15.14d
+			icon: {
+				id: "creeperoverhaul:mushroom_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "5B52104EA13C6A5E"
+					type: "kill"
+					entity: "creeperoverhaul:mushroom_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5FEFEDD4E4CB4BE6"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "691D4E3820EB30EB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1E9275D0FE1EBDC4"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "359DF8F14500FCA7"
+			x: -1.12d
+			y: 15.14d
+			icon: {
+				id: "creeperoverhaul:ocean_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "7DB0097CB8EACEE3"
+					type: "kill"
+					entity: "creeperoverhaul:ocean_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "22919AF7495BD48B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5C2AB44FC4ED625B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "00F2E8B9AC2214BF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "19EDFF683C99B707"
+			x: -3.19d
+			y: 14.28d
+			icon: {
+				id: "creeperoverhaul:beach_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "27F77982A5D1E47B"
+					type: "kill"
+					entity: "creeperoverhaul:beach_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "07C6991B2E2BF5D2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "003286FB4E4B1D41"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "337E31E5B0A9A135"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "47B280E0B5EC54EC"
+			x: -4.78d
+			y: 12.69d
+			icon: {
+				id: "creeperoverhaul:swamp_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "0E7A1733B3823CBD"
+					type: "kill"
+					entity: "creeperoverhaul:swamp_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "535E78A1E87CF3BB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "03CB328D536932DE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6B209B9DE419BE49"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B875F62003CD8C8"
+			x: -5.64d
+			y: 10.62d
+			icon: {
+				id: "creeperoverhaul:jungle_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "2B7F0B82D03D9029"
+					type: "kill"
+					entity: "creeperoverhaul:jungle_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "179E10EDC058FBEE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "55701EA4EE95580D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7EA5471C82A4290B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3D8076D87A3FB1FF"
+			x: -5.64d
+			y: 8.38d
+			icon: {
+				id: "creeperoverhaul:bamboo_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "1783EE9CC1493D58"
+					type: "kill"
+					entity: "creeperoverhaul:bamboo_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "161859B78B03017B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "63266EF7847DD56B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5BDFF5C96743D72A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2EDF7F14204E2B91"
+			x: -4.78d
+			y: 6.31d
+			icon: {
+				id: "creeperoverhaul:savannah_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "112CC5CEDA4ECF09"
+					type: "kill"
+					entity: "creeperoverhaul:savannah_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0A984C0C4E170AF1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6016FCB1B02C1DBC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "089F21B1438635BE"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "204A57D645B60473"
+			x: -3.19d
+			y: 4.72d
+			icon: {
+				id: "creeperoverhaul:desert_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "77082D141E9D1C8E"
+					type: "kill"
+					entity: "creeperoverhaul:desert_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "351A1E93F7AB7B14"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "319D8DA955A56669"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4E8C57FB8A3D73C9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C39285C4E1CCF4B"
+			x: -1.12d
+			y: 3.86d
+			icon: {
+				id: "creeperoverhaul:badlands_creeper_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7303A3591FDF03AF"
+			]
+			tasks: [
+				{
+					id: "74821F8ECE37DAD1"
+					type: "kill"
+					entity: "creeperoverhaul:badlands_creeper"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "41F086F9A8FB95B3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "35B2574A8386CDAD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "663F9927D14762F0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "682E353F0E68B6D8"
+			x: 20.0d
+			y: 9.5d
+			icon: {
+				id: "minecraft:ender_pearl"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 2.0d
+			dependencies: [
+				"292C19B97C015508"
+			]
+			dep_line_visibility: {
+				292C19B97C015508: false
+			}
+			tasks: [
+				{
+					id: "224B957E1EEC524E"
+					type: "kill"
+					entity: "endermanoverhaul:cave_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "603AFEB7651162A4"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5F5D98C84D142D16"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "586D7A9A3690DDE2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5F99251AA44ADFF3"
+			x: 20.0d
+			y: 4.75d
+			icon: {
+				id: "endermanoverhaul:snowy_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "6BF2495869C57F71"
+					type: "kill"
+					entity: "endermanoverhaul:snowy_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5B2669BB0CAAAB82"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0BEAF31A40A19D35"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2442A9771FE529BA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "675DCD664036859E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3FA88116800422A7"
+			x: 20.0d
+			y: 2.5d
+			icon: {
+				id: "endermanoverhaul:snowy_hood"
+				count: 1
+			}
+			dependencies: [
+				"5F99251AA44ADFF3"
+			]
+			tasks: [
+				{
+					id: "2AEA07EE6F2E89A2"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:snowy_hood"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27BA2894032C29F9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0B571517151FDB02"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "01F7293B5C8759F6"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7E440591DAA4F786"
+			x: 22.38d
+			y: 5.39d
+			icon: {
+				id: "endermanoverhaul:ice_spikes_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "517980F3B7F4715F"
+					type: "kill"
+					entity: "endermanoverhaul:ice_spikes_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5E2F9F954AF4B3EB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2D02BE7F7419BC13"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2121260C10659F82"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4014E5587BCF6A08"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3C660CA30BAC77BA"
+			x: 23.5d
+			y: 3.44d
+			icon: {
+				id: "endermanoverhaul:icy_pearl"
+				count: 1
+			}
+			dependencies: [
+				"7E440591DAA4F786"
+			]
+			tasks: [
+				{
+					id: "2FAB9EC182F53D52"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:icy_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33CDF95ABEECE9BF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "26D061A1F6C72D8D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7EBA32D580B10B21"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "01B170F790F5F64D"
+			x: 24.11d
+			y: 7.12d
+			icon: {
+				id: "endermanoverhaul:windswept_hills_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "0AAF50E1CB8897EE"
+					type: "kill"
+					entity: "endermanoverhaul:windswept_hills_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4116111E3C9C2E3F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "59E562ECBA48D69D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2A9376B5A1762040"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "409352AE84749B60"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "16AA104903001633"
+			x: 24.75d
+			y: 9.5d
+			icon: {
+				id: "endermanoverhaul:dark_oak_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "2B599E7B0A74AFBB"
+					type: "kill"
+					entity: "endermanoverhaul:dark_oak_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4C5B435E80C49301"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0BC4A055CD763644"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "478CD95A501354AD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "32763A2FFAE5B04A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29C408A5C5CEBDF3"
+			x: 24.11d
+			y: 11.88d
+			icon: {
+				id: "endermanoverhaul:cave_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "4CB9A881914C2C26"
+					type: "kill"
+					entity: "endermanoverhaul:cave_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7E4930706B4D3907"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1858633974B717AE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4A6C1DFFBAE87AE9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "02EFC5CD84553F85"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "45AA3BC201873FD5"
+			x: 22.38d
+			y: 13.61d
+			icon: {
+				id: "endermanoverhaul:mushroom_fields_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "4B1F65EC865EFB66"
+					type: "kill"
+					entity: "endermanoverhaul:mushroom_fields_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4901C8A1EBF511DA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12FE86AE6141E378"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "43E27FFB9258B16F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "55ADAE07856861E9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "21228E90274C019E"
+			x: 20.0d
+			y: 14.25d
+			icon: {
+				id: "endermanoverhaul:flower_fields_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "4078E5B8E8A032E5"
+					type: "kill"
+					entity: "endermanoverhaul:flower_fields_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7133B150E41C1BD2"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "534F71EF85FC1FC9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "13C9C7545C433C11"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "38961AF5A9F48C80"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0C7CBB25ADB7A838"
+			x: 17.62d
+			y: 13.61d
+			icon: {
+				id: "endermanoverhaul:coral_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "21EDA20AC7FA7538"
+					type: "kill"
+					entity: "endermanoverhaul:coral_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5C19892481DB721F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7E78ED346B33AAB9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "39C3F00530D3E3AE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4C84D35B1661EEF4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2847F49ED67672E3"
+			x: 16.5d
+			y: 15.56d
+			icon: {
+				id: "endermanoverhaul:bubble_pearl"
+				count: 1
+			}
+			dependencies: [
+				"0C7CBB25ADB7A838"
+			]
+			tasks: [
+				{
+					id: "009397CFF1E2EBC7"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:bubble_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19790267D1202D9B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "358FA8725388AC35"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4CD884AD6753D030"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5CE85B3DF57C1485"
+			x: 15.89d
+			y: 11.88d
+			icon: {
+				id: "endermanoverhaul:swamp_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "11BF8D37E5E5D80F"
+					type: "kill"
+					entity: "endermanoverhaul:swamp_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0216991613A0C31A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "401B2F7DC190A9DD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "382BC16DD7E093EA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4529A38B60B0BC3D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "62831A25DC7F7269"
+			x: 13.94d
+			y: 13.0d
+			icon: {
+				id: "endermanoverhaul:summoner_pearl"
+				count: 1
+			}
+			dependencies: [
+				"5CE85B3DF57C1485"
+			]
+			tasks: [
+				{
+					id: "33C00AB95538F544"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:summoner_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "556A7FD4700A422A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2A9C11DA1C784D7E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "32E06CA14B4D6E6B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5F96DD2B08D430F5"
+			x: 15.25d
+			y: 9.5d
+			icon: {
+				id: "endermanoverhaul:desert_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "648AE6C63DE0CF50"
+					type: "kill"
+					entity: "endermanoverhaul:desert_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1712DD9496E3694A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1D53B365F9CF895D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "15AB7AA981D15B7C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "54F7B74DE88F9F2C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "798F368BF50D9E35"
+			x: 15.89d
+			y: 7.12d
+			icon: {
+				id: "endermanoverhaul:savanna_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "6E17E4D1A27866AC"
+					type: "kill"
+					entity: "endermanoverhaul:savanna_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4C2E51949BF7E8A6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "11132F517FB4F0B9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5931132BB5BBF200"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "345434FE27FA3605"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "74504A9E26C788A1"
+			x: 13.94d
+			y: 6.0d
+			icon: {
+				id: "endermanoverhaul:savanna_hood"
+				count: 1
+			}
+			dependencies: [
+				"798F368BF50D9E35"
+			]
+			tasks: [
+				{
+					id: "5CFFE7CB602CD430"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:savanna_hood"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5FC85AC1BA4C1462"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "362D913DB2974E98"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7205B9681C00ED38"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5227C89F2051CE87"
+			x: 17.62d
+			y: 5.39d
+			icon: {
+				id: "endermanoverhaul:badlands_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"682E353F0E68B6D8"
+			]
+			tasks: [
+				{
+					id: "4B60C6354A3DF382"
+					type: "kill"
+					entity: "endermanoverhaul:badlands_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "41937DB354D417DC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7C99610B9222FCDB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3BAF2232367CCC14"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1690BF574209C1E1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "633DEB50B3E9E9CC"
+			x: 16.5d
+			y: 3.44d
+			icon: {
+				id: "endermanoverhaul:badlands_hood"
+				count: 1
+			}
+			dependencies: [
+				"5227C89F2051CE87"
+			]
+			tasks: [
+				{
+					id: "500420BDDEC61CDC"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:badlands_hood"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "030AAA9B7CF1B51B"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6835C3D78386B6DC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "57CF0C43FF9901B6"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6D1F117F685C3BC5"
+			x: 34.0d
+			y: 2.0d
+			icon: {
+				id: "endermanoverhaul:crimson_forest_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5C38384CD1ADA52D"
+			]
+			tasks: [
+				{
+					id: "44383D7A56C84D59"
+					type: "kill"
+					entity: "endermanoverhaul:crimson_forest_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0DD49F6278260D62"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0BBF83C93B560A7D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "700E10F2191DA391"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5CB78C62C1B57792"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29267A3906AFD890"
+			x: 36.5d
+			y: 2.0d
+			icon: {
+				id: "endermanoverhaul:crimson_pearl"
+				count: 1
+			}
+			dependencies: [
+				"6D1F117F685C3BC5"
+			]
+			tasks: [
+				{
+					id: "0088DFDD13AEBD4D"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:crimson_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19C482BED5B20E93"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "30C8AB9F2DF4F820"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5E532637ECDD05E6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2E4FE22FB39C737E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6BA63372F8EA6C6B"
+			x: 34.0d
+			y: 4.25d
+			icon: {
+				id: "endermanoverhaul:warped_forest_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5C38384CD1ADA52D"
+			]
+			tasks: [
+				{
+					id: "0CB4D4CD12372052"
+					type: "kill"
+					entity: "endermanoverhaul:warped_forest_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "25D487AE80CA265B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "191F60E2A4DC41B4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2E6210F8560AFEB9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "03DE7D665EAA1579"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "50B5ECA306A13981"
+			x: 36.5d
+			y: 4.25d
+			icon: {
+				id: "endermanoverhaul:warped_pearl"
+				count: 1
+			}
+			dependencies: [
+				"6BA63372F8EA6C6B"
+			]
+			tasks: [
+				{
+					id: "6FA9444FCDB4FC76"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:warped_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A3B1B9805C2F6C4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3B154E4DDD0769EC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "178419FC4621B14F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "11E6691E7B533EED"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5A51A8273B81177E"
+			x: 34.0d
+			y: 6.5d
+			icon: {
+				id: "endermanoverhaul:soulsand_valley_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5C38384CD1ADA52D"
+			]
+			tasks: [
+				{
+					id: "0E3026CB25C64CD4"
+					type: "kill"
+					entity: "endermanoverhaul:soulsand_valley_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "598A04B231AF2B55"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0804011D039E5328"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1B3823ECCC6B725F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "263F06DC4FD56B83"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "32A5076686E8E887"
+			x: 36.5d
+			y: 6.5d
+			icon: {
+				id: "endermanoverhaul:soul_pearl"
+				count: 1
+			}
+			dependencies: [
+				"5A51A8273B81177E"
+			]
+			tasks: [
+				{
+					id: "149B5848F4701ABC"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:soul_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1DE146192FAC8A5E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0F2C5345D003DFFD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7F8D901952894C7A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4AEFB6BDDD6506CC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "704C53DD9FAC7E73"
+			x: 34.0d
+			y: 8.75d
+			icon: {
+				id: "endermanoverhaul:nether_wastes_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"5C38384CD1ADA52D"
+			]
+			tasks: [
+				{
+					id: "7F7A8904AB8C714C"
+					type: "kill"
+					entity: "endermanoverhaul:nether_wastes_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5D842E21051A0C79"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3BC435C473F4305B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1D2D30D279DA8DC1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "58D170CEA60F7564"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0542264122681FC1"
+			x: 34.0d
+			y: 13.0d
+			icon: {
+				id: "endermanoverhaul:end_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"365856802C775971"
+			]
+			tasks: [
+				{
+					id: "6091F34F35436D79"
+					type: "kill"
+					entity: "endermanoverhaul:end_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "757B28AB15E8AD2C"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "78BA3BADEBCA487B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2067771ECA74B79C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "66627A10271B5F59"
+			x: 36.5d
+			y: 13.0d
+			icon: {
+				id: "endermanoverhaul:corrupted_pearl"
+				count: 1
+			}
+			dependencies: [
+				"0542264122681FC1"
+			]
+			tasks: [
+				{
+					id: "3AA6C388FBBDF812"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:corrupted_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "758AD54299EA1819"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7169B865EF88A92B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6990243F3A3C0E9D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "73C0CA98F9DC650D"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "42CB209B7D80A45E"
+			x: 34.0d
+			y: 15.5d
+			icon: {
+				id: "endermanoverhaul:end_islands_enderman_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"365856802C775971"
+			]
+			tasks: [
+				{
+					id: "1445AFD79000034F"
+					type: "kill"
+					entity: "endermanoverhaul:end_islands_enderman"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "3F1313E33868197B"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "697EF9776A78459A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3C16050F198D855B"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "45E1449986011429"
+			x: 36.5d
+			y: 15.5d
+			icon: {
+				id: "endermanoverhaul:ancient_pearl"
+				count: 1
+			}
+			dependencies: [
+				"42CB209B7D80A45E"
+			]
+			tasks: [
+				{
+					id: "4C15CBEDE7951A4D"
+					type: "item"
+					item: {
+						id: "endermanoverhaul:ancient_pearl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "700EF198FC434DCB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0CD562AC52D766C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2EF92B138D21E6E0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3A0F91D75216D413"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "54393DEFADB99F06"
+			x: 0.0d
+			y: 18.5d
+			icon: {
+				id: "minecraft:tnt"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"1743ADED861BA879"
+				"31238DABF7DACD65"
+				"1B008320A7C7B91A"
+				"5F50C987A4813E26"
+				"29B428F30ACF373B"
+				"196C3BA361478827"
+				"3510773A1E076C20"
+				"649301D3BE8DFE90"
+				"359DF8F14500FCA7"
+				"19EDFF683C99B707"
+				"47B280E0B5EC54EC"
+				"0B875F62003CD8C8"
+				"3D8076D87A3FB1FF"
+				"2EDF7F14204E2B91"
+				"204A57D645B60473"
+				"2C39285C4E1CCF4B"
+			]
+			dep_line_visibility: {
+				1743ADED861BA879: false
+				31238DABF7DACD65: false
+				1B008320A7C7B91A: false
+				5F50C987A4813E26: false
+				29B428F30ACF373B: false
+				196C3BA361478827: false
+				3510773A1E076C20: false
+				19EDFF683C99B707: false
+				47B280E0B5EC54EC: false
+				0B875F62003CD8C8: false
+				3D8076D87A3FB1FF: false
+				2EDF7F14204E2B91: false
+				204A57D645B60473: false
+				2C39285C4E1CCF4B: false
+			}
+			tasks: [
+				{
+					id: "1F11B47810B2F89C"
+					type: "item"
+					item: {
+						id: "minecraft:gunpowder"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "19B3A8BC4B2367B3"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "4910D59E83DDFBBA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "4189715709AE1E3A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "544B599C8618B3A5"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "4B12CE255DC94DE3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6472543396574560441L
+				}
+			]
+		}
+		{
+			id: "1247A4939C334B15"
+			x: 20.0d
+			y: 18.5d
+			icon: {
+				id: "minecraft:ender_eye"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"5F99251AA44ADFF3"
+				"7E440591DAA4F786"
+				"01B170F790F5F64D"
+				"16AA104903001633"
+				"29C408A5C5CEBDF3"
+				"45AA3BC201873FD5"
+				"21228E90274C019E"
+				"0C7CBB25ADB7A838"
+				"5CE85B3DF57C1485"
+				"5F96DD2B08D430F5"
+				"798F368BF50D9E35"
+				"5227C89F2051CE87"
+			]
+			dep_line_visibility: {
+				5F99251AA44ADFF3: false
+				7E440591DAA4F786: false
+				01B170F790F5F64D: false
+				16AA104903001633: false
+				29C408A5C5CEBDF3: false
+				45AA3BC201873FD5: false
+				0C7CBB25ADB7A838: false
+				5CE85B3DF57C1485: false
+				5F96DD2B08D430F5: false
+				798F368BF50D9E35: false
+				5227C89F2051CE87: false
+			}
+			tasks: [
+				{
+					id: "18980A21BF094913"
+					type: "item"
+					item: {
+						id: "minecraft:ender_pearl"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "37908EE58D945B8E"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "346AC1D4507C4C86"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "7B8730AA3ADE2276"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5EAA81E1813B1B34"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "19B3FB6FEADF1B89"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6472543396574560441L
+				}
+			]
+		}
+		{
+			id: "7AB9E2B8662937C2"
+			x: 29.0d
+			y: 20.5d
+			icon: {
+				id: "minecraft:enchanted_golden_apple"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"54393DEFADB99F06"
+				"1247A4939C334B15"
+				"6D1F117F685C3BC5"
+				"6BA63372F8EA6C6B"
+				"5A51A8273B81177E"
+				"704C53DD9FAC7E73"
+				"0542264122681FC1"
+				"42CB209B7D80A45E"
+			]
+			dep_line_visibility: {
+				54393DEFADB99F06: false
+				1247A4939C334B15: false
+				6D1F117F685C3BC5: false
+				6BA63372F8EA6C6B: false
+				5A51A8273B81177E: false
+				704C53DD9FAC7E73: false
+				0542264122681FC1: false
+			}
+			tasks: [
+				{
+					id: "4CFF03438041ED23"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "61813F207DA83F20"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "57796BD33C31B392"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "3B0E024D456D92E1"
+			linked_quest: "5C38384CD1ADA52D"
+			shape: "diamond"
+			size: 1.5d
+			x: 31.0d
+			y: 5.25d
+		}
+		{
+			id: "7F38CBB6E84895BF"
+			linked_quest: "365856802C775971"
+			shape: "diamond"
+			size: 1.5d
+			x: 31.0d
+			y: 14.25d
+		}
+	]
+	images: [
+		{
+			image: "minecraft:textures/painting/creebet.png"
+			x: 4.61d
+			y: -1.0d
+			width: 6.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/monstrosity_hunter.png"
+			x: 25.61d
+			y: 21.5d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
+	autofocus_id: "292C19B97C015508"
+}

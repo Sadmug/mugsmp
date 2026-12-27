@@ -105,7 +105,16 @@ const MUGSMP_RECETTES = {
     { id: 'modernfoundry:smeltery/alloys/molten_brass' },
     { id: 'modernfoundry:compat/create/alloys/brass' },
     { id: /^modernfoundry:tools\/materials\/(casting\/)?cobalt(\/|$)/ },
-    { id: /^mugsmp:tinkers\/palier_2\// }
+    { id: /^mugsmp:tinkers\/palier_2\// },
+    // Botania : la plaque ouvre le terracier. Le champ de mana-flux donne de l'électricité
+    // et le moteur à mana remplace ceux de Create.
+    { output: 'botania:terra_plate' },
+    { output: 'botania:mana_fluxfield' },
+    { output: 'botania:mana_motor' },
+    // Hostile Neural Networks : la simulation. Entraîner un modèle à la main reste libre.
+    { output: 'hostilenetworks:sim_chamber' },
+    // Alex's Caves : la foreuse magnétique mine toute seule, comme celles de Create
+    { output: 'alexscaves:quarry' }
   ],
   3: [
     // Table d'enchantement : le palier 2 s'arrête à la puissance 65
@@ -178,7 +187,20 @@ const MUGSMP_RECETTES = {
     { id: 'modernfoundry:smeltery/casting/scorched/foundry_controller' },
     { id: /^modernfoundry:smeltery\/alloys\/molten_(manyullyn|hepatizon|queens_slime)$/ },
     { id: /^modernfoundry:tools\/materials\/(casting\/)?(manyullyn|hepatizon|queens_slime)(\/|$)/ },
-    { id: /^mugsmp:tinkers\/palier_3\// }
+    { id: /^mugsmp:tinkers\/palier_3\// },
+    // Botania : le portail d'Alfheim, et avec lui l'élémentium et le gardien de Gaïa
+    { output: 'botania:alfheim_portal' },
+    // Hostile Neural Networks : le butin sans combat, et les matières de l'End
+    { output: 'hostilenetworks:loot_fabricator' },
+    { id: 'hostilenetworks:living_matter/nether_to_ender' },
+    { id: 'hostilenetworks:living_matter/extraterrestrial/end_stone' },
+    { id: 'hostilenetworks:living_matter/extraterrestrial/chorus_fruit' },
+    // Alex's Caves : les armes les plus fortes, l'appel du Luxtructosaurus et le four nucléaire
+    { output: 'alexscaves:raygun' },
+    { output: 'alexscaves:extinction_spear' },
+    { output: 'alexscaves:dreadbow' },
+    { output: 'alexscaves:ominous_catalyst' },
+    { output: 'alexscaves:nuclear_furnace_component' }
   ],
   4: [
     // Table d'enchantement : le palier 3 s'arrête à la puissance 80
@@ -214,7 +236,19 @@ const MUGSMP_RECETTES = {
     { id: 'modernfoundry:tools/building/elytra_copying' },
     { id: 'modernfoundry:tools/modifiers/ability/wings' },
     { id: 'modernfoundry:tools/modifiers/ability/unbreakable' },
-    { id: /^mugsmp:tinkers\/palier_4\// }
+    { id: /^mugsmp:tinkers\/palier_4\// },
+    // Botania : la tiare fait voler. Le lingot de Gaïa ouvre le second combat et les reliques.
+    { output: 'botania:flight_tiara' },
+    { output: 'botania:gaia_ingot' },
+    // Hostile Neural Networks : vingt-cinq simulations à la fois
+    { output: 'hostilenetworks:data_center' },
+    // Alex's Caves : la cape fait voler dix secondes, la bombe creuse 48 blocs à la ronde,
+    // et l'œuf donne un Tremorzilla qui obéit
+    { output: 'alexscaves:cloak_of_darkness' },
+    { output: 'alexscaves:nuclear_bomb' },
+    { output: 'alexscaves:tremorzilla_egg' },
+    // Alex's Mobs : la table échange un objet contre un autre
+    { output: 'alexsmobs:transmutation_table' }
   ]
 }
 
@@ -443,7 +477,8 @@ const MUGSMP_APPARITIONS = {
     'species:ghoul', 'species:wicked', 'species:leaf_hanger',
     'mobs_of_mythology:kobold', 'mobs_of_mythology:kobold_warrior', 'mobs_of_mythology:sporeling',
     'mobs_of_mythology:chupacabra', 'mowziesmobs:foliaath', 'legendary_monsters:bomber', 'yungscavebiomes:ice_cube',
-    'quark:forgotten', 'quark:wraith'
+    'quark:forgotten', 'quark:wraith',
+    'alexsmobs:centipede_head', 'alexsmobs:murmur', 'alexsmobs:guster', 'alexsmobs:skreecher'
   ],
   // Gros monstres, dangereux même en diamant
   3: [
@@ -524,8 +559,10 @@ ServerEvents.tags('item', event => {
 })
 
 // Tout le reste de ce qui vole avant ce palier : plastron « Ailé » d'Apotheosis,
-// sort des ailes d'ange, pégase, et grande abeille hors de la Bumblezone.
-const MUGSMP_MONTURES_VOLANTES = ['mobs_of_mythology:pegasus', 'the_bumblezone:beehemoth']
+// sort des ailes d'ange, pégase, subterranodon, endergrade, et grande abeille hors de la Bumblezone.
+const MUGSMP_MONTURES_VOLANTES = [
+  'mobs_of_mythology:pegasus', 'the_bumblezone:beehemoth', 'alexscaves:subterranodon', 'alexsmobs:endergrade'
+]
 
 function mugsmpGardeVol(joueur) {
   let plane = joueur.isFallFlying()

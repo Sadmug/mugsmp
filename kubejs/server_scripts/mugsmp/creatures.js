@@ -19,7 +19,8 @@ const MUGSMP_CREA_DEGATS = 0.12
 
 // Rang des mods. Un mod absent de cette liste est de rang 1.
 const MUGSMP_CREA_MODS = {
-  // Donjons et boss de l'Overworld, Nether, Twilight Forest, Bumblezone
+  // Donjons, grottes et boss de l'Overworld, Nether, Twilight Forest, Bumblezone
+  alexscaves: 2,
   aquamirae: 2,
   artifacts: 2,
   betternether: 2,

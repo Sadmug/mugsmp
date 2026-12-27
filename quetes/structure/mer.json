@@ -808,7 +808,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "joshie:village_ocean",
+     "Entrer dans un village sur l'eau"
     ]
    ],
    "xp": 30,
@@ -825,7 +827,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/monument",
+     "Entrer dans un monument océanique"
     ]
    ],
    "xp": 50,
@@ -1352,7 +1356,9 @@
    ],
    "taches": [
     [
-     "check"
+     "biome",
+     "#mugsmp:quetes/mer_gelee",
+     "Entrer dans une mer gelée"
     ]
    ],
    "xp": 50,
@@ -1637,6 +1643,198 @@
    "forme": "hexagon",
    "taille": 1.5,
    "note": "invoqué par le disque fêlé (aquamirae:cracked_record), qui se trouve dans les bourses de trésor"
+  },
+  {
+   "cle": "me_navire_maudit",
+   "repere": "Le navire du Kraken",
+   "icone": "block_factorys_bosses:crate",
+   "x": 8.8,
+   "y": 8,
+   "apres": [
+    "me_munitions"
+   ],
+   "taches": [
+    [
+     "structure",
+     "block_factorys_bosses:kraken_ship",
+     "Entrer dans le navire du Kraken"
+    ]
+   ],
+   "xp": 50,
+   "note": "structure block_factorys_bosses:kraken_ship, dans les océans profonds (froid, normal, tiède)"
+  },
+  {
+   "cle": "me_kraken",
+   "repere": "Nerakyss, le Kraken",
+   "icone": "block_factorys_bosses:kraken_spawn_egg",
+   "x": 11,
+   "y": 8,
+   "apres": [
+    "me_navire_maudit"
+   ],
+   "taches": [
+    [
+     "kill",
+     "block_factorys_bosses:kraken",
+     1
+    ]
+   ],
+   "xp": 350,
+   "taille": 1.5,
+   "note": "lâche des dents de Kraken"
+  },
+  {
+   "cle": "me_trident_kraken",
+   "repere": "Le trident du Kraken",
+   "icone": "block_factorys_bosses:kraken_trident",
+   "x": 13.2,
+   "y": 8,
+   "apres": [
+    "me_kraken"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:kraken_trident",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 dents de Kraken et 2 bâtons ; à l'impact il attire les créatures proches"
+  },
+  {
+   "cle": "me_tentacule",
+   "repere": "Le tentacule immortel",
+   "icone": "block_factorys_bosses:undying_tentacle",
+   "x": 15.2,
+   "y": 8,
+   "apres": [
+    "me_trident_kraken"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:undying_tentacle",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "se fabrique uniquement avec des dents de Kraken"
+  },
+  {
+   "cle": "me_oeil_tempete",
+   "repere": "L'œil de la tempête",
+   "icone": "cataclysm:storm_eye",
+   "x": 14,
+   "y": -9.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:storm_eye",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "œil de l'Ender, 2 diamants, 2 éclats et 2 cristaux de prismarine, paratonnerre, seau d'eau ; lancé, il mène à l'acropole"
+  },
+  {
+   "cle": "me_acropole",
+   "repere": "L'acropole",
+   "icone": "cataclysm:azure_seastone",
+   "x": 16,
+   "y": -9.5,
+   "apres": [
+    "me_oeil_tempete"
+   ],
+   "taches": [
+    [
+     "structure",
+     "cataclysm:acropolis",
+     "Entrer dans l'acropole"
+    ]
+   ],
+   "xp": 80,
+   "note": "structure cataclysm:acropolis, dans les océans chauds"
+  },
+  {
+   "cle": "me_scylla",
+   "repere": "Scylla",
+   "icone": "minecraft:lightning_rod",
+   "x": 18.2,
+   "y": -9.5,
+   "apres": [
+    "me_acropole"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:scylla",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 1.5,
+   "note": "lâche l'essence de la tempête et de la lacrima"
+  },
+  {
+   "cle": "me_essence",
+   "repere": "L'essence de la tempête",
+   "icone": "cataclysm:essence_of_the_storm",
+   "x": 20.4,
+   "y": -9.5,
+   "apres": [
+    "me_scylla"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:essence_of_the_storm",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lâchée par Scylla, avec la lacrima"
+  },
+  {
+   "cle": "me_ceraunus",
+   "repere": "Ceraunus",
+   "icone": "cataclysm:ceraunus",
+   "x": 22.4,
+   "y": -9.5,
+   "apres": [
+    "me_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:ceraunus",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "2 essences de la tempête et 3 lacrimas"
+  },
+  {
+   "cle": "me_astrape",
+   "repere": "Astrape",
+   "icone": "cataclysm:astrape",
+   "x": 22.4,
+   "y": -7.5,
+   "apres": [
+    "me_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:astrape",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "essence de la tempête et lacrima"
   }
  ],
  "rappels": [
@@ -1654,6 +1852,38 @@
    "quete": "y_guardian",
    "x": -7.5,
    "y": -4.5
+  }
+ ],
+ "images": [
+  {
+   "image": "aquamirae:textures/gui/title/logo.png",
+   "x": -8.08,
+   "y": -6.85,
+   "h": 2.2
+  },
+  {
+   "image": "hybrid_aquatic:textures/painting/mooncatcher.png",
+   "x": -1.25,
+   "y": 17.0,
+   "h": 4.5
+  },
+  {
+   "image": "aquamirae:textures/gui/title/panorama_1.png",
+   "x": 5.5,
+   "y": -10.25,
+   "h": 4.5
+  },
+  {
+   "image": "hybrid_aquatic:textures/painting/majestic_behemoth.png",
+   "x": 12.25,
+   "y": 18.75,
+   "h": 4
+  },
+  {
+   "image": "hybrid_aquatic:textures/painting/suntide.png",
+   "x": 19.0,
+   "y": -12.25,
+   "h": 3
   }
  ]
 }

@@ -37,7 +37,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#eternal_starlight:portal_ruins",
+     "Entrer dans les ruines d'un portail"
     ]
    ],
    "xp": 30,
@@ -546,7 +548,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "eternal_starlight:witness_meteor_shower",
+     "Voir une pluie de météores"
     ]
    ],
    "xp": 30,
@@ -664,7 +668,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "eternal_starlight:golem_forge",
+     "Entrer dans la forge du golem"
     ]
    ],
    "xp": 80,
@@ -759,7 +765,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "eternal_starlight:cursed_garden",
+     "Entrer dans le jardin maudit"
     ]
    ],
    "xp": 80,
@@ -841,6 +849,2234 @@
    ],
    "xp": 400,
    "note": "avancement full_unrealium_armor"
+  },
+  {
+   "cle": "es_masque_ambre",
+   "repere": "L'armure d'amaramber",
+   "icone": "eternal_starlight:amaramber_chestplate",
+   "x": 9,
+   "y": -2,
+   "apres": [
+    "es_lingot_ambre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:amaramber_mask",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:amaramber_chestplate",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "masque et plastron seulement, en lingots d'amaramber"
+  },
+  {
+   "cle": "es_candlash",
+   "repere": "Le Candlash",
+   "icone": "eternal_starlight:candlash",
+   "x": 11,
+   "y": -2,
+   "apres": [
+    "es_masque_ambre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:candlash",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lingots d'amaramber et bâtons"
+  },
+  {
+   "cle": "es_faux",
+   "repere": "La faux de springstone",
+   "icone": "eternal_starlight:thermal_springstone_scythe",
+   "x": 11,
+   "y": -4,
+   "apres": [
+    "es_armure_thermal"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:thermal_springstone_scythe",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lingots de springstone et bâtons"
+  },
+  {
+   "cle": "es_pioche_diamant",
+   "repere": "La pioche en diamant étoilé",
+   "icone": "eternal_starlight:starlit_diamond_pickaxe",
+   "x": 9,
+   "y": -6,
+   "apres": [
+    "es_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starlit_diamond_pickaxe",
+     1
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "es_armure_diamant",
+   "repere": "L'armure en diamant étoilé",
+   "icone": "eternal_starlight:starlit_diamond_chestplate",
+   "x": 11,
+   "y": -6,
+   "apres": [
+    "es_pioche_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starlit_diamond_helmet",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:starlit_diamond_chestplate",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:starlit_diamond_leggings",
+     1
+    ],
+    [
+     "item",
+     "eternal_starlight:starlit_diamond_boots",
+     1
+    ]
+   ],
+   "xp": 150
+  },
+  {
+   "cle": "es_oeil_etheric",
+   "repere": "L'œil éthérique",
+   "icone": "eternal_starlight:etheric_eye",
+   "x": 13,
+   "y": -6,
+   "apres": [
+    "es_armure_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:etheric_eye",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "œil chercheur et éclats de thioquartz"
+  },
+  {
+   "cle": "es_gabarit_flow",
+   "repere": "Le gabarit flowglaze",
+   "icone": "eternal_starlight:flowglaze_upgrade_smithing_template",
+   "x": 13,
+   "y": 2,
+   "apres": [
+    "es_flowglaze"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:flowglaze_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres de la forge du golem et du jardin maudit ; se copie avec glacite et glace éternelle"
+  },
+  {
+   "cle": "es_pioche_flow",
+   "repere": "La pioche en flowglaze",
+   "icone": "eternal_starlight:flowglaze_pickaxe",
+   "x": 15,
+   "y": 2,
+   "apres": [
+    "es_gabarit_flow"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:flowglaze_pickaxe",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : pioche en glacite + flowglaze + gabarit"
+  },
+  {
+   "cle": "es_bouclier_flow",
+   "repere": "Le bouclier en flowglaze",
+   "icone": "eternal_starlight:flowglaze_shield",
+   "x": 15,
+   "y": 4,
+   "apres": [
+    "es_gabarit_flow"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:flowglaze_shield",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : bouclier en glacite + flowglaze + gabarit"
+  },
+  {
+   "cle": "es_catalyseur",
+   "repere": "Le catalyseur cristallin",
+   "icone": "eternal_starlight:crystalborn_catalyst",
+   "x": 9,
+   "y": 4,
+   "apres": [
+    "es_dague"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crystalborn_catalyst",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "briques de cendre, dents de la faim et redstone ; machine à cristaux qui marche à la redstone"
+  },
+  {
+   "cle": "es_papillon",
+   "repere": "Le papillon cristallisé",
+   "icone": "eternal_starlight:crystallized_moth_spawn_egg",
+   "x": 11,
+   "y": 4,
+   "apres": [
+    "es_cristal"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:tame_crystallized_moth",
+     "Apprivoiser un papillon cristallisé"
+    ]
+   ],
+   "xp": 80,
+   "note": "s'apprivoise avec de la viande ; vit dans le désert cristallisé"
+  },
+  {
+   "cle": "es_orbe",
+   "repere": "L'orbe de prophétie",
+   "icone": "eternal_starlight:orb_of_prophecy",
+   "x": 13,
+   "y": 4,
+   "apres": [
+    "es_cristal"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:orb_of_prophecy",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "éclats de cristal bleu et verre ; ouvre un portail vers Eternal Starlight"
+  },
+  {
+   "cle": "es_carquois",
+   "repere": "Le carquois galactique",
+   "icone": "eternal_starlight:galactic_quiver",
+   "x": 13,
+   "y": 6,
+   "apres": [
+    "es_capuche"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:galactic_quiver",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "peaux de creteor"
+  },
+  {
+   "cle": "es_fusee",
+   "repere": "La fusée d'aetherstrike",
+   "icone": "eternal_starlight:aetherstrike_rocket",
+   "x": 15,
+   "y": 6,
+   "apres": [
+    "es_carquois"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:aetherstrike_rocket",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "peau de creteor, starcore et papier ; déclenche une pluie de météores"
+  },
+  {
+   "cle": "es_rage",
+   "repere": "La Rage des étoiles",
+   "icone": "eternal_starlight:rage_of_stars",
+   "x": 17,
+   "y": 6,
+   "apres": [
+    "es_fusee"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:rage_of_stars",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "lingots d'aethersent et bâtons"
+  },
+  {
+   "cle": "es_golem_aether",
+   "repere": "Le golem d'aethersent",
+   "icone": "eternal_starlight:aethersent_block",
+   "x": 19,
+   "y": 6,
+   "apres": [
+    "es_rage"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:summon_aethersent_golem",
+     "Fabriquer un golem d'aethersent"
+    ]
+   ],
+   "xp": 100,
+   "note": "un fruit de cactus lunaris sculpté posé sur un bloc d'aethersent"
+  },
+  {
+   "cle": "es_coldsnap",
+   "repere": "Coldsnap",
+   "icone": "eternal_starlight:coldsnap",
+   "x": 14.5,
+   "y": -4.75,
+   "apres": [
+    "es_permafrost"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:coldsnap",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "lâché par Permafrost"
+  },
+  {
+   "cle": "es_epee_energie",
+   "repere": "L'épée d'énergie",
+   "icone": "eternal_starlight:energy_sword",
+   "x": 17,
+   "y": 2.75,
+   "apres": [
+    "es_golem"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:energy_sword",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "lâchée par le Starlight Golem"
+  },
+  {
+   "cle": "es_greatsword",
+   "repere": "Le grand glaive en acier de golem",
+   "icone": "eternal_starlight:golem_steel_greatsword",
+   "x": 19.5,
+   "y": -2.5,
+   "apres": [
+    "es_acier"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:golem_steel_greatsword",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "lingots d'acier de golem et bâtons"
+  },
+  {
+   "cle": "es_boomerang",
+   "repere": "Le boomerang d'énergie",
+   "icone": "eternal_starlight:energy_boomerang",
+   "x": 21.5,
+   "y": -2.5,
+   "apres": [
+    "es_greatsword"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:energy_boomerang",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "lingots d'acier de golem"
+  },
+  {
+   "cle": "es_underminer",
+   "repere": "L'Underminer",
+   "icone": "eternal_starlight:underminer",
+   "x": 23.5,
+   "y": -2.5,
+   "apres": [
+    "es_boomerang"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:underminer",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "lingots d'acier de golem et bâtons"
+  },
+  {
+   "cle": "es_arbalete_meca",
+   "repere": "L'arbalète mécanique",
+   "icone": "eternal_starlight:mechanical_crossbow",
+   "x": 19.5,
+   "y": -4.5,
+   "apres": [
+    "es_greatsword"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:mechanical_crossbow",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "acier de golem, bâton, ficelles et crochet"
+  },
+  {
+   "cle": "es_glaive_cristal",
+   "repere": "Le grand glaive de cristal",
+   "icone": "eternal_starlight:crystal_greatsword",
+   "x": 21.5,
+   "y": -4.5,
+   "apres": [
+    "es_arbalete_meca"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crystal_greatsword",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "acier de golem, cristaux rouges et bleus, gelée frissonnante (papillon cristallisé)"
+  },
+  {
+   "cle": "es_arbalete_cristal",
+   "repere": "L'arbalète de cristal",
+   "icone": "eternal_starlight:crystal_crossbow",
+   "x": 23.5,
+   "y": -4.5,
+   "apres": [
+    "es_arbalete_meca"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crystal_crossbow",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "acier de golem, cristaux rouges et bleus, ficelles, crochet"
+  },
+  {
+   "cle": "es_petale",
+   "repere": "Les pétales tenaces",
+   "icone": "eternal_starlight:tenacious_petal",
+   "x": 24.5,
+   "y": 2.5,
+   "apres": [
+    "es_monstre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:tenacious_petal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lâchés par la Lunar Monstrosity, avec les lianes tenaces"
+  },
+  {
+   "cle": "es_faux_petale",
+   "repere": "La faux de pétales",
+   "icone": "eternal_starlight:petal_scythe",
+   "x": 26.5,
+   "y": 2.5,
+   "apres": [
+    "es_petale"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:petal_scythe",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "pétales et lianes tenaces"
+  },
+  {
+   "cle": "es_lance_croissant",
+   "repere": "La lance du croissant",
+   "icone": "eternal_starlight:crescent_spear",
+   "x": 24.5,
+   "y": 4.5,
+   "apres": [
+    "es_petale"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crescent_spear",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "pétales et lianes tenaces, deepsilver"
+  },
+  {
+   "cle": "es_chaine",
+   "repere": "La chaîne d'âmes",
+   "icone": "eternal_starlight:chain_of_souls",
+   "x": 26.5,
+   "y": 4.5,
+   "apres": [
+    "es_petale"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:chain_of_souls",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "pétales et lianes tenaces, rosée d'âme, pépites"
+  },
+  {
+   "cle": "es_moonring",
+   "repere": "Le glaive Moonring",
+   "icone": "eternal_starlight:moonring_greatsword",
+   "x": 26.5,
+   "y": 6.5,
+   "apres": [
+    "es_petale"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:moonring_greatsword",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "pétales et lianes tenaces, rosée d'âme"
+  },
+  {
+   "cle": "es_teleport",
+   "repere": "La baguette de téléportation",
+   "icone": "eternal_starlight:wand_of_teleportation",
+   "x": 22,
+   "y": 5,
+   "apres": [
+    "es_monstre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:wand_of_teleportation",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "lâchée par la Lunar Monstrosity"
+  },
+  {
+   "cle": "es_pioche_unrealium",
+   "repere": "La pioche en unrealium",
+   "icone": "eternal_starlight:unrealium_pickaxe",
+   "x": 26.5,
+   "y": 0,
+   "apres": [
+    "es_armure_unrealium"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:unrealium_pickaxe",
+     1
+    ]
+   ],
+   "xp": 150
+  },
+  {
+   "cle": "es_arbalete_unrealium",
+   "repere": "L'arbalète en unrealium",
+   "icone": "eternal_starlight:unrealium_crossbow",
+   "x": 28.5,
+   "y": 0,
+   "apres": [
+    "es_pioche_unrealium"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:unrealium_crossbow",
+     1
+    ]
+   ],
+   "xp": 200
+  },
+  {
+   "cle": "es_malarite",
+   "repere": "La malarite",
+   "icone": "eternal_starlight:malarite",
+   "x": 3,
+   "y": -8,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:malarite",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "minerai de grimstone, voidstone et boue ; aussi lâchée par les stranghouls"
+  },
+  {
+   "cle": "es_pioche_malarite",
+   "repere": "La pioche en malarite",
+   "icone": "eternal_starlight:malarite_pickaxe",
+   "x": 5,
+   "y": -8,
+   "apres": [
+    "es_malarite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:malarite_pickaxe",
+     1
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "es_lance_malarite",
+   "repere": "La lance en malarite",
+   "icone": "eternal_starlight:malarite_spear",
+   "x": 7,
+   "y": -8,
+   "apres": [
+    "es_pioche_malarite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:malarite_spear",
+     1
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "es_piquant",
+   "repere": "Le fruit piquant",
+   "icone": "eternal_starlight:pungency_fruit",
+   "x": 9,
+   "y": -8,
+   "apres": [
+    "es_lance_malarite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:pungency_fruit",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "lianes à fruits piquants, stranghouls et troc avec eux"
+  },
+  {
+   "cle": "es_ragout",
+   "repere": "Le ragoût piquant",
+   "icone": "eternal_starlight:pungency_stew",
+   "x": 11,
+   "y": -8,
+   "apres": [
+    "es_piquant"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:pungency_stew",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "fruit piquant, chair putréfiée et bol"
+  },
+  {
+   "cle": "es_stranghoul",
+   "repere": "Embaucher un stranghoul",
+   "icone": "eternal_starlight:stranghoul_spawn_egg",
+   "x": 13,
+   "y": -8,
+   "apres": [
+    "es_ragout"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:hire_stranghoul",
+     "Embaucher un stranghoul"
+    ]
+   ],
+   "xp": 80,
+   "note": "lui donner un ragoût piquant l'engage pour une journée"
+  },
+  {
+   "cle": "es_piquant_argent",
+   "repere": "Le fruit piquant argenté",
+   "icone": "eternal_starlight:silver_pungency_fruit",
+   "x": 15,
+   "y": -8,
+   "apres": [
+    "es_stranghoul"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:silver_pungency_fruit",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "fruit piquant entouré de deepsilver ; donne l'engourdissement, qui absorbe des dégâts"
+  },
+  {
+   "cle": "es_bombe_larmes",
+   "repere": "La bombe à larmes",
+   "icone": "eternal_starlight:tear_bomb",
+   "x": 17,
+   "y": -8,
+   "apres": [
+    "es_piquant_argent"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:tear_bomb",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "malarite, poudre à canon et fruit piquant"
+  },
+  {
+   "cle": "es_gabarit_piquant",
+   "repere": "Le gabarit du fruit piquant",
+   "icone": "eternal_starlight:pungency_fruit_upgrade_smithing_template",
+   "x": 19,
+   "y": -8,
+   "apres": [
+    "es_bombe_larmes"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:pungency_fruit_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "par troc avec les stranghouls"
+  },
+  {
+   "cle": "es_lance_piquant",
+   "repere": "La lance piquante",
+   "icone": "eternal_starlight:pungency_fruit_spear",
+   "x": 21,
+   "y": -8,
+   "apres": [
+    "es_gabarit_piquant",
+    "es_lance_malarite"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:pungency_fruit_spear",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : lance en malarite + fruit piquant + gabarit"
+  },
+  {
+   "cle": "es_baies",
+   "repere": "Les baies lunaires",
+   "icone": "eternal_starlight:lunar_berries",
+   "x": 3,
+   "y": -10,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:lunar_berries",
+     8
+    ]
+   ],
+   "xp": 15
+  },
+  {
+   "cle": "es_crinoa",
+   "repere": "Le crinoa",
+   "icone": "eternal_starlight:crinoa_seeds",
+   "x": 5,
+   "y": -10,
+   "apres": [
+    "es_baies"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crinoa_seeds",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "en cassant l'herbe d'amethysia"
+  },
+  {
+   "cle": "es_porridge",
+   "repere": "Le porridge de crinoa",
+   "icone": "eternal_starlight:crinoa_porridge",
+   "x": 7,
+   "y": -10,
+   "apres": [
+    "es_crinoa"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crinoa_porridge",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "crinoa et bol"
+  },
+  {
+   "cle": "es_boule_crinoa",
+   "repere": "La boule de crinoa",
+   "icone": "eternal_starlight:crinoa_ball",
+   "x": 9,
+   "y": -10,
+   "apres": [
+    "es_porridge"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:crinoa_ball",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "crinoa et baies lunaires"
+  },
+  {
+   "cle": "es_millet",
+   "repere": "Le millet nocturne",
+   "icone": "eternal_starlight:nocturnal_millet",
+   "x": 11,
+   "y": -10,
+   "apres": [
+    "es_boule_crinoa"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:nocturnal_millet",
+     4
+    ]
+   ],
+   "xp": 25
+  },
+  {
+   "cle": "es_popcorn",
+   "repere": "Le millet soufflé",
+   "icone": "eternal_starlight:popped_nocturnal_millet_bucket",
+   "x": 13,
+   "y": -10,
+   "apres": [
+    "es_millet"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:popped_nocturnal_millet_bucket",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "millet nocturne, starcore et seau"
+  },
+  {
+   "cle": "es_grimpe",
+   "repere": "Le ragoût de bouldershroom",
+   "icone": "eternal_starlight:bouldershroom_stew",
+   "x": 15,
+   "y": -10,
+   "apres": [
+    "es_popcorn"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:bouldershroom_stew",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bouldershroom, champignon lumineux et bol ; permet de grimper partout"
+  },
+  {
+   "cle": "es_sandwich",
+   "repere": "Le sandwich jinglestem",
+   "icone": "eternal_starlight:jinglestem_sandwich",
+   "x": 17,
+   "y": -10,
+   "apres": [
+    "es_grimpe"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:jinglestem_sandwich",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "chips de jinglestem et algaleaves"
+  },
+  {
+   "cle": "es_escargot",
+   "repere": "L'escargot de l'ombre",
+   "icone": "eternal_starlight:shadow_escargot",
+   "x": 19,
+   "y": -10,
+   "apres": [
+    "es_sandwich"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:shadow_escargot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "viande cuite et coquille d'escargot de l'ombre, boule de velvetumoss"
+  },
+  {
+   "cle": "es_tourte",
+   "repere": "La tourte à l'escargot",
+   "icone": "eternal_starlight:shadow_snail_pie",
+   "x": 21,
+   "y": -10,
+   "apres": [
+    "es_escargot"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:shadow_snail_pie",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "viande cuite d'escargot de l'ombre, crinoa et amaramber brut"
+  },
+  {
+   "cle": "es_starcore",
+   "repere": "Le starcore",
+   "icone": "eternal_starlight:starcore",
+   "x": 3,
+   "y": -12,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starcore",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai du sous-sol"
+  },
+  {
+   "cle": "es_cendre",
+   "repere": "Les briques de cendre",
+   "icone": "eternal_starlight:cinder_brick",
+   "x": 5,
+   "y": -12,
+   "apres": [
+    "es_starcore"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:cinder_brick",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "seau de lave, starcore et gravier ; remplacent la pierre dans beaucoup de recettes de redstone"
+  },
+  {
+   "cle": "es_salpetre",
+   "repere": "Le salpêtre",
+   "icone": "eternal_starlight:saltpeter_powder",
+   "x": 7,
+   "y": -12,
+   "apres": [
+    "es_cendre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:saltpeter_powder",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai de salpêtre ; sert au four à alliage"
+  },
+  {
+   "cle": "es_bombe_gel",
+   "repere": "La bombe givrée",
+   "icone": "eternal_starlight:frozen_bomb",
+   "x": 9,
+   "y": -12,
+   "apres": [
+    "es_salpetre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:frozen_bomb",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "glacite, starcore et boule de neige de cendre"
+  },
+  {
+   "cle": "es_nid",
+   "repere": "Nourrir les oiseaux de feu",
+   "icone": "eternal_starlight:starfire_bird_nest",
+   "x": 11,
+   "y": -12,
+   "apres": [
+    "es_bombe_gel"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:put_seeds_into_starfire_bird_nest",
+     "Mettre des graines dans un nid"
+    ]
+   ],
+   "xp": 40,
+   "note": "des graines dans leur nid les aident à se reproduire ; ils offrent du starfire"
+  },
+  {
+   "cle": "es_gabarit_feu",
+   "repere": "Le gabarit starfire",
+   "icone": "eternal_starlight:starfire_upgrade_smithing_template",
+   "x": 13,
+   "y": -12,
+   "apres": [
+    "es_nid"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starfire_upgrade_smithing_template",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres de la forge du golem et du jardin maudit ; se copie avec springstone et bloc de starcore"
+  },
+  {
+   "cle": "es_pioche_feu",
+   "repere": "La pioche starfire",
+   "icone": "eternal_starlight:starfire_pickaxe",
+   "x": 15,
+   "y": -12,
+   "apres": [
+    "es_gabarit_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starfire_pickaxe",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "table de forgeron : pioche de springstone + starfire + gabarit"
+  },
+  {
+   "cle": "es_marteau_feu",
+   "repere": "Le marteau starfire",
+   "icone": "eternal_starlight:starfire_hammer",
+   "x": 17,
+   "y": -12,
+   "apres": [
+    "es_pioche_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:starfire_hammer",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "table de forgeron : marteau de springstone + starfire + gabarit"
+  },
+  {
+   "cle": "es_critique",
+   "repere": "Le coup du marteau",
+   "icone": "eternal_starlight:thermal_springstone_hammer",
+   "x": 19,
+   "y": -12,
+   "apres": [
+    "es_marteau_feu"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:hammer_critical_hit",
+     "Déclencher l'attaque spéciale du marteau"
+    ]
+   ],
+   "xp": 60,
+   "note": "coup critique à pleine charge avec un marteau"
+  },
+  {
+   "cle": "es_stellagmite",
+   "repere": "La stellagmite",
+   "icone": "eternal_starlight:stellagmite",
+   "x": 21,
+   "y": -12,
+   "apres": [
+    "es_critique"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:stellagmite",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "dans le sous-sol ; la lave la fait fondre"
+  },
+  {
+   "cle": "es_eclat_mer",
+   "repere": "Les éclats poussiéreux",
+   "icone": "eternal_starlight:dusted_shard",
+   "x": 3,
+   "y": -14,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:dusted_shard",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "en cassant le gravier poussiéreux du fond de la mer"
+  },
+  {
+   "cle": "es_rookfish",
+   "repere": "Le rookfish",
+   "icone": "eternal_starlight:rookfish",
+   "x": 5,
+   "y": -14,
+   "apres": [
+    "es_eclat_mer"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:rookfish",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "rivières et mers d'Eternal Starlight ; se pêche aussi"
+  },
+  {
+   "cle": "es_brochette",
+   "repere": "La brochette de rookfish",
+   "icone": "eternal_starlight:rookfish_skewer",
+   "x": 7,
+   "y": -14,
+   "apres": [
+    "es_rookfish"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:rookfish_skewer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "rookfish cuit et bâton"
+  },
+  {
+   "cle": "es_masque_air",
+   "repere": "Le masque à air",
+   "icone": "eternal_starlight:air_sac_mask",
+   "x": 9,
+   "y": -14,
+   "apres": [
+    "es_brochette",
+    "es_masque_ambre"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:air_sac_mask",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "masque d'amaramber, poches d'air de rookfish, bois de jinglestem, boules de velvetumoss"
+  },
+  {
+   "cle": "es_spirale",
+   "repere": "Les flèches spirales",
+   "icone": "eternal_starlight:spiral_arrow",
+   "x": 11,
+   "y": -14,
+   "apres": [
+    "es_brochette"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:spiral_arrow",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "coquille de coniceras, poche d'air et bâton"
+  },
+  {
+   "cle": "es_abysse",
+   "repere": "Le fruit des abysses",
+   "icone": "eternal_starlight:abyssal_fruit",
+   "x": 13,
+   "y": -14,
+   "apres": [
+    "es_spirale"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:abyssal_fruit",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "sur le varech des abysses"
+  },
+  {
+   "cle": "es_luminofish",
+   "repere": "Le luminofish",
+   "icone": "eternal_starlight:luminofish",
+   "x": 15,
+   "y": -14,
+   "apres": [
+    "es_abysse"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:luminofish",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "dans les Abysses"
+  },
+  {
+   "cle": "es_collier",
+   "repere": "Le collier de perles",
+   "icone": "eternal_starlight:pearl_necklace",
+   "x": 17,
+   "y": -14,
+   "apres": [
+    "es_luminofish"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:pearl_necklace",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "en pêchant au-dessus des Abysses"
+  },
+  {
+   "cle": "es_ether",
+   "repere": "Dans l'éther",
+   "icone": "eternal_starlight:ether_bucket",
+   "x": 19,
+   "y": -14,
+   "apres": [
+    "es_collier"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:in_ether_fluid",
+     "Se tenir dans l'éther"
+    ]
+   ],
+   "xp": 40,
+   "note": "jeter un accessoire dans l'éther peut le changer en amulette à ailes de papillon"
+  },
+  {
+   "cle": "es_bois_cerf",
+   "repere": "Les bois du cerf de l'aurore",
+   "icone": "eternal_starlight:aurora_deer_antler",
+   "x": 21,
+   "y": -14,
+   "apres": [
+    "es_ether"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:aurora_deer_antler",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "énerver le cerf pour qu'il percute un bloc dur : ses bois tombent sans le tuer"
+  },
+  {
+   "cle": "es_b_starlight_forest",
+   "repere": "La forêt étoilée",
+   "icone": "eternal_starlight:lunar_sapling",
+   "x": 3.0,
+   "y": 10.0,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:starlight_forest",
+     "Entrer dans : La forêt étoilée"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_starlight_dense_forest",
+   "repere": "La forêt étoilée dense",
+   "icone": "eternal_starlight:lunar_log",
+   "x": 5.11,
+   "y": 10.3,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:starlight_dense_forest",
+     "Entrer dans : La forêt étoilée dense"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_torreya_forest",
+   "repere": "La forêt de torreyas",
+   "icone": "eternal_starlight:torreya_sapling",
+   "x": 7.05,
+   "y": 11.19,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:torreya_forest",
+     "Entrer dans : La forêt de torreyas"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_scarlet_forest",
+   "repere": "La forêt écarlate",
+   "icone": "eternal_starlight:scarlet_sapling",
+   "x": 8.67,
+   "y": 12.59,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:scarlet_forest",
+     "Entrer dans : La forêt écarlate"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_starlight_taiga",
+   "repere": "La taïga étoilée",
+   "icone": "eternal_starlight:northland_sapling",
+   "x": 9.82,
+   "y": 14.38,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:starlight_taiga",
+     "Entrer dans : La taïga étoilée"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_starlight_permafrost_forest",
+   "repere": "La forêt de permafrost",
+   "icone": "eternal_starlight:ashen_snow",
+   "x": 10.42,
+   "y": 16.43,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:starlight_permafrost_forest",
+     "Entrer dans : La forêt de permafrost"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_permafrost_peaks",
+   "repere": "Les pics de permafrost",
+   "icone": "eternal_starlight:eternal_ice",
+   "x": 10.42,
+   "y": 18.57,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:permafrost_peaks",
+     "Entrer dans : Les pics de permafrost"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_icy_sea",
+   "repere": "La mer glacée",
+   "icone": "eternal_starlight:haze_ice",
+   "x": 9.82,
+   "y": 20.62,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:icy_sea",
+     "Entrer dans : La mer glacée"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_starlit_sea",
+   "repere": "La mer étoilée",
+   "icone": "eternal_starlight:starlit_lily_pad",
+   "x": 8.67,
+   "y": 22.41,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:starlit_sea",
+     "Entrer dans : La mer étoilée"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_spiral_kelp_forest",
+   "repere": "La forêt de varech spirale",
+   "icone": "eternal_starlight:spiral_kelp",
+   "x": 7.05,
+   "y": 23.81,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:spiral_kelp_forest",
+     "Entrer dans : La forêt de varech spirale"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_lush_shallow_sea",
+   "repere": "La mer peu profonde",
+   "icone": "eternal_starlight:golden_coral",
+   "x": 5.11,
+   "y": 24.7,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:lush_shallow_sea",
+     "Entrer dans : La mer peu profonde"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_the_abyss",
+   "repere": "Les Abysses",
+   "icone": "eternal_starlight:abysslate",
+   "x": 3.0,
+   "y": 25.0,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:the_abyss",
+     "Entrer dans : Les Abysses"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_warm_shore",
+   "repere": "Le rivage chaud",
+   "icone": "eternal_starlight:twilight_sand",
+   "x": 0.89,
+   "y": 24.7,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:warm_shore",
+     "Entrer dans : Le rivage chaud"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_grim_shore",
+   "repere": "Le rivage sombre",
+   "icone": "eternal_starlight:dusted_gravel",
+   "x": -1.05,
+   "y": 23.81,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:grim_shore",
+     "Entrer dans : Le rivage sombre"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_shimmer_river",
+   "repere": "La rivière scintillante",
+   "icone": "eternal_starlight:moonlight_lily_pad",
+   "x": -2.67,
+   "y": 22.41,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:shimmer_river",
+     "Entrer dans : La rivière scintillante"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_ether_river",
+   "repere": "La rivière d'éther",
+   "icone": "eternal_starlight:thioquartz_shard",
+   "x": -3.82,
+   "y": 20.62,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:ether_river",
+     "Entrer dans : La rivière d'éther"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_dark_swamp",
+   "repere": "Le marais sombre",
+   "icone": "eternal_starlight:banyin_sapling",
+   "x": -4.42,
+   "y": 18.57,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:dark_swamp",
+     "Entrer dans : Le marais sombre"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_umbral_plains",
+   "repere": "Les plaines d'ombre",
+   "icone": "eternal_starlight:lunar_grass",
+   "x": -4.42,
+   "y": 16.43,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:umbral_plains",
+     "Entrer dans : Les plaines d'ombre"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_glimmer_scrubland",
+   "repere": "La brousse scintillante",
+   "icone": "eternal_starlight:glintgrass",
+   "x": -3.82,
+   "y": 14.38,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:glimmer_scrubland",
+     "Entrer dans : La brousse scintillante"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_crystallized_desert",
+   "repere": "Le désert cristallisé",
+   "icone": "eternal_starlight:red_starlight_crystal_shard",
+   "x": -2.67,
+   "y": 12.59,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:crystallized_desert",
+     "Entrer dans : Le désert cristallisé"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_lucent_mycelium_isle",
+   "repere": "L'île du mycélium luisant",
+   "icone": "eternal_starlight:glowing_mushroom",
+   "x": -1.05,
+   "y": 11.19,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:lucent_mycelium_isle",
+     "Entrer dans : L'île du mycélium luisant"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_b_solaris_isles",
+   "repere": "Les îles Solaris",
+   "icone": "eternal_starlight:golden_grass_block",
+   "x": 0.89,
+   "y": 10.3,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "eternal_starlight:solaris_isles",
+     "Entrer dans : Les îles Solaris"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "es_biomes",
+   "repere": "Tous les biomes",
+   "icone": "eternal_starlight:starlight_flower",
+   "x": 3,
+   "y": 17.5,
+   "apres": [
+    "es_b_starlight_forest",
+    "es_b_starlight_dense_forest",
+    "es_b_torreya_forest",
+    "es_b_scarlet_forest",
+    "es_b_starlight_taiga",
+    "es_b_starlight_permafrost_forest",
+    "es_b_permafrost_peaks",
+    "es_b_icy_sea",
+    "es_b_starlit_sea",
+    "es_b_spiral_kelp_forest",
+    "es_b_lush_shallow_sea",
+    "es_b_the_abyss",
+    "es_b_warm_shore",
+    "es_b_grim_shore",
+    "es_b_shimmer_river",
+    "es_b_ether_river",
+    "es_b_dark_swamp",
+    "es_b_umbral_plains",
+    "es_b_glimmer_scrubland",
+    "es_b_crystallized_desert",
+    "es_b_lucent_mycelium_isle",
+    "es_b_solaris_isles"
+   ],
+   "taches": [
+    [
+     "succes",
+     "eternal_starlight:all_starlight_biomes",
+     "Visiter tous les biomes"
+    ]
+   ],
+   "xp": 500,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "succès eternal_starlight:all_starlight_biomes, 22 biomes"
+  },
+  {
+   "cle": "es_bestiaire",
+   "repere": "Le bestiaire étoilé",
+   "icone": "eternal_starlight:shattered_sword",
+   "x": 22,
+   "y": 17.5,
+   "apres": [
+    "es_m_seeker",
+    "es_m_nightfall_spider",
+    "es_m_lonestar_skeleton",
+    "es_m_ectostone",
+    "es_m_ent",
+    "es_m_ratlin",
+    "es_m_zombified_ratlin",
+    "es_m_thirst_walker",
+    "es_m_gleech",
+    "es_m_twilight_gaze",
+    "es_m_freeze",
+    "es_m_tangled"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:seeking_eye",
+     8
+    ]
+   ],
+   "xp": 400,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "douze créatures ; les yeux chercheurs tombent des seekers, thirst walkers et twilight gazes"
+  },
+  {
+   "cle": "es_m_seeker",
+   "repere": "Le Seeker",
+   "icone": "eternal_starlight:seeker_spawn_egg",
+   "x": 22.0,
+   "y": 12.6,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:seeker",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : presque partout"
+  },
+  {
+   "cle": "es_mo_seeker_tentacle",
+   "repere": "Le piège à tentacules",
+   "icone": "eternal_starlight:tentacle_spike",
+   "x": 22.0,
+   "y": 10.4,
+   "apres": [
+    "es_m_seeker"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:tentacle_spike",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "tentacule de seeker et bâton"
+  },
+  {
+   "cle": "es_m_nightfall_spider",
+   "repere": "L'araignée du crépuscule",
+   "icone": "eternal_starlight:nightfall_spider_spawn_egg",
+   "x": 24.45,
+   "y": 13.26,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:nightfall_spider",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : presque partout"
+  },
+  {
+   "cle": "es_mo_nightfall_spider_eye",
+   "repere": "L'œil d'araignée du crépuscule",
+   "icone": "eternal_starlight:nightfall_spider_eye",
+   "x": 25.55,
+   "y": 11.35,
+   "apres": [
+    "es_m_nightfall_spider"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:nightfall_spider_eye",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "remplace le quartz dans les comparateurs et observateurs"
+  },
+  {
+   "cle": "es_m_lonestar_skeleton",
+   "repere": "Le squelette Lonestar",
+   "icone": "eternal_starlight:lonestar_skeleton_spawn_egg",
+   "x": 26.24,
+   "y": 15.05,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:lonestar_skeleton",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : presque partout"
+  },
+  {
+   "cle": "es_m_ectostone",
+   "repere": "L'Ectostone",
+   "icone": "eternal_starlight:ectostone_spawn_egg",
+   "x": 26.9,
+   "y": 17.5,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:ectostone",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : presque partout"
+  },
+  {
+   "cle": "es_mo_magic",
+   "repere": "La pierre magique",
+   "icone": "eternal_starlight:magic_stone",
+   "x": 29.1,
+   "y": 17.5,
+   "apres": [
+    "es_m_ectostone"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:magic_stone",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâchée par l'Ectostone ; sert au four à alliage"
+  },
+  {
+   "cle": "es_m_ent",
+   "repere": "L'Ent",
+   "icone": "eternal_starlight:ent_spawn_egg",
+   "x": 26.24,
+   "y": 19.95,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:ent",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : forêts, plaines et îles"
+  },
+  {
+   "cle": "es_m_ratlin",
+   "repere": "Le Ratlin",
+   "icone": "eternal_starlight:ratlin_spawn_egg",
+   "x": 24.45,
+   "y": 21.74,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:ratlin",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : forêts, plaines et îles"
+  },
+  {
+   "cle": "es_m_zombified_ratlin",
+   "repere": "Le Ratlin zombifié",
+   "icone": "eternal_starlight:zombified_ratlin_spawn_egg",
+   "x": 22.0,
+   "y": 22.4,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:zombified_ratlin",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : marais sombre"
+  },
+  {
+   "cle": "es_m_thirst_walker",
+   "repere": "Le Thirst Walker",
+   "icone": "eternal_starlight:thirst_walker_spawn_egg",
+   "x": 19.55,
+   "y": 21.74,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:thirst_walker",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : désert cristallisé"
+  },
+  {
+   "cle": "es_m_gleech",
+   "repere": "Le Gleech",
+   "icone": "eternal_starlight:gleech_spawn_egg",
+   "x": 17.76,
+   "y": 19.95,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:gleech",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : désert cristallisé"
+  },
+  {
+   "cle": "es_mo_gleech_egg",
+   "repere": "L'œuf de Gleech",
+   "icone": "eternal_starlight:gleech_egg",
+   "x": 15.85,
+   "y": 21.05,
+   "apres": [
+    "es_m_gleech"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:gleech_egg",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "se lance sur une créature"
+  },
+  {
+   "cle": "es_m_twilight_gaze",
+   "repere": "Le Twilight Gaze",
+   "icone": "eternal_starlight:twilight_gaze_spawn_egg",
+   "x": 17.1,
+   "y": 17.5,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:twilight_gaze",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false,
+   "note": "biomes : les Abysses"
+  },
+  {
+   "cle": "es_m_freeze",
+   "repere": "Le Freeze",
+   "icone": "eternal_starlight:freeze_spawn_egg",
+   "x": 17.76,
+   "y": 15.05,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:freeze",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "es_mo_tube",
+   "repere": "Le tube gelé",
+   "icone": "eternal_starlight:frozen_tube",
+   "x": 15.85,
+   "y": 13.95,
+   "apres": [
+    "es_m_freeze"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:frozen_tube",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lancé sur le Starlight Golem, il le force à se recharger plus tôt"
+  },
+  {
+   "cle": "es_m_tangled",
+   "repere": "Le Tangled",
+   "icone": "eternal_starlight:tangled_spawn_egg",
+   "x": 19.55,
+   "y": 13.26,
+   "apres": [
+    "es_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "eternal_starlight:tangled",
+     1
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "es_mo_rosee",
+   "repere": "La rosée d'âme",
+   "icone": "eternal_starlight:soul_dew",
+   "x": 18.45,
+   "y": 11.35,
+   "apres": [
+    "es_m_tangled"
+   ],
+   "taches": [
+    [
+     "item",
+     "eternal_starlight:soul_dew",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâchée par le Tangled et la Lunar Monstrosity"
   }
  ],
  "rappels": [
@@ -848,6 +3084,44 @@
    "quete": "p_starlight",
    "x": -3,
    "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "eternal_starlight:textures/painting/a_thousand_suns.png",
+   "x": 0.0,
+   "y": -15.0,
+   "h": 4
+  },
+  {
+   "image": "eternal_starlight:textures/painting/riven_welkin.png",
+   "x": 1.25,
+   "y": 28.0,
+   "h": 4
+  },
+  {
+   "image": "eternal_starlight:textures/painting/northland_hut.png",
+   "x": 7.38,
+   "y": -16.75,
+   "h": 3.5
+  },
+  {
+   "image": "eternal_starlight:textures/painting/absolute_zero.png",
+   "x": 14.0,
+   "y": 24.0,
+   "h": 3.5
+  },
+  {
+   "image": "eternal_starlight:textures/painting/crystalborn.png",
+   "x": 19.75,
+   "y": -16.75,
+   "h": 3.5
+  },
+  {
+   "image": "eternal_starlight:textures/painting/monstrous.png",
+   "x": 26.0,
+   "y": 24.75,
+   "h": 3.5
   }
  ]
 }

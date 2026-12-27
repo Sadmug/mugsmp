@@ -2,7 +2,7 @@
 	id: "5A269001D42E17C8"
 	filename: "nether"
 	group: "3573318901C42FF5"
-	order_index: 8
+	order_index: 11
 	icon: {
 		id: "minecraft:netherrack"
 		count: 1
@@ -922,7 +922,9 @@
 			tasks: [
 				{
 					id: "4A03800FD731B060"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "bygonenether:rescue_piglin_prisoner"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -930,6 +932,24 @@
 					id: "04B1CA4B7CF955A7"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "287CF1705A667C08"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "502974A871EDF03E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1828,6 +1848,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0E286A540912AD99"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1879,6 +1905,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "6DE8E498AA5071B3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1925,6 +1957,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3D2ABD9E6BB6E02E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -2819,6 +2857,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "539213297EA9E774"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -3322,6 +3366,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "62D56826F2C6D912"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -3378,6 +3428,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "005FACA50747F558"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
 			]
 		}
 		{
@@ -3433,6 +3489,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7D16F73D955EA167"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -3541,6 +3603,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4CF5E75A37384B32"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
 			]
 		}
 		{
@@ -3644,6 +3712,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "624B649FACD02BBD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -3704,6 +3778,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "44EA3A0DFDC5EDE7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
 			]
 		}
 		{
@@ -3759,6 +3839,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "649A272E56D8F486"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -3878,6 +3964,348 @@
 						count: 1
 					}
 				}
+				{
+					id: "3CB559BB5F833FB0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "1220561BDA728845"
+			x: 2.0d
+			y: 7.0d
+			icon: {
+				id: "minecraft:soul_lantern"
+				count: 1
+			}
+			dependencies: [
+				"6F8EB1147F83FBFD"
+			]
+			tasks: [
+				{
+					id: "7599BD452AA54AFA"
+					type: "structure"
+					structure: "block_factorys_bosses:underworld_arena"
+				}
+			]
+			rewards: [
+				{
+					id: "03D1467C290CAE51"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "455C5325DF983DDB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7FDCB8C83E3F6919"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0FFDD03C4C00A12B"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "645957E2E6B6E47E"
+			x: 4.0d
+			y: 7.0d
+			icon: {
+				id: "block_factorys_bosses:ancient_trial_key"
+				count: 1
+			}
+			dependencies: [
+				"1220561BDA728845"
+			]
+			tasks: [
+				{
+					id: "18C44EF9E978A57D"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:ancient_trial_key"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "66DA8932F1D56658"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0AD209A420810F9B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2868BB12EC537D0A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6475CD787F37A7C1"
+			x: 6.0d
+			y: 7.0d
+			icon: {
+				id: "block_factorys_bosses:underworld_arena_key"
+				count: 1
+			}
+			dependencies: [
+				"645957E2E6B6E47E"
+			]
+			tasks: [
+				{
+					id: "54730DB9E622183E"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:underworld_arena_key"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75F5E31516CD83D7"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "74CEDD8678831999"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2C5C1E39251A2513"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "61F62D8DEE7657C3"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0570662B334F4834"
+			x: 8.2d
+			y: 7.0d
+			icon: {
+				id: "block_factorys_bosses:underworld_knight_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6475CD787F37A7C1"
+			]
+			tasks: [
+				{
+					id: "20C9360DB34E0743"
+					type: "kill"
+					entity: "block_factorys_bosses:underworld_knight"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7E17DE4A0628CBAF"
+					type: "xp"
+					xp: 350
+				}
+				{
+					id: "0AD876A623C89C65"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "37956E3CAEDF74B3"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5377A13ACDA79958"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "563DF82AB152CC3B"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "19FA39246310F818"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
+			]
+		}
+		{
+			id: "17B50BF99F8D3E2A"
+			x: 10.4d
+			y: 7.0d
+			icon: {
+				id: "block_factorys_bosses:knight_sword"
+				count: 1
+			}
+			dependencies: [
+				"0570662B334F4834"
+			]
+			tasks: [
+				{
+					id: "245831F9851A3F90"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:knight_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "33CECBA89BEED113"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4F91BE37B1525948"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1982591B2C566B02"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7EB3DB00B9C4842D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "330276B232088A78"
+			x: 6.0d
+			y: 9.0d
+			icon: {
+				id: "block_factorys_bosses:knight_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"645957E2E6B6E47E"
+			]
+			tasks: [
+				{
+					id: "44BAEAD32C01E181"
+					type: "item"
+					item: {
+						id: "block_factorys_bosses:knight_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "319A8137BB22A583"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "43F420193D08DCFE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "761C892A6C1F31C9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "055CBF50861F88D5"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 	]
@@ -3907,6 +4335,39 @@
 			y: 1.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/burning_skull.png"
+			x: -10.0d
+			y: -9.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/wither.png"
+			x: 0.25d
+			y: 9.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/lava_fall.png"
+			x: 9.75d
+			y: -8.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "block_factorys_bosses:textures/gui/bossbar/knight/complex.png"
+			x: 19.47d
+			y: 4.95d
+			width: 6.063d
+			height: 1.6d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "420E0BE032F35732"
 }

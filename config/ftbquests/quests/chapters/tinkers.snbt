@@ -2,7 +2,7 @@
 	id: "1E37C85E43D6BD0F"
 	filename: "tinkers"
 	group: "3573318901C42FF5"
-	order_index: 4
+	order_index: 7
 	icon: {
 		id: "modernfoundry:tinker_station"
 		count: 1
@@ -2824,6 +2824,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "2DBC5D8AD5197A3F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 		{
@@ -4239,6 +4245,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "71A665E9FE5B0582"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 		{
@@ -5307,6 +5319,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4C9C54201B70CE51"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -5573,6 +5591,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4D09E56A95D70C8F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -5682,6 +5706,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "22DF55D0023B3B9D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -5907,6 +5937,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1D0B7F63511D299E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -5962,6 +5998,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "146C27FE6071EF35"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -6021,6 +6063,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3EB9DDF9E114DDB2"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -6067,6 +6115,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "48209E0FC750BEF6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -6132,6 +6186,47 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/fire.png"
+			x: 9.25d
+			y: -10.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/earth.png"
+			x: 26.25d
+			y: 10.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "handcrafted:textures/painting/lava_puddles.png"
+			x: 43.75d
+			y: -9.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/lava_fall.png"
+			x: 60.75d
+			y: 10.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/match.png"
+			x: 78.5d
+			y: -5.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "105A8F5FD5EFA23C"
 }

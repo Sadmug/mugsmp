@@ -2,7 +2,7 @@
 	id: "43F2153BB43E5116"
 	filename: "twilight"
 	group: "3573318901C42FF5"
-	order_index: 9
+	order_index: 12
 	icon: {
 		id: "twilightforest:twilight_portal_miniature_structure"
 		count: 1
@@ -1085,6 +1085,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "19A4992DAB05F213"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -1254,6 +1260,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "51DC5DD7427E3A47"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -1407,62 +1419,6 @@
 			]
 		}
 		{
-			id: "3E6E13F43E0D7B22"
-			x: 7.0d
-			y: -5.0d
-			icon: {
-				id: "twilightforest:uncrafting_table"
-				count: 1
-			}
-			dependencies: [
-				"15AF8BB9CA3756D7"
-			]
-			tasks: [
-				{
-					id: "2C359E3027CE2188"
-					type: "item"
-					item: {
-						id: "twilightforest:uncrafting_table"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "4C102E546293A25A"
-					type: "xp"
-					xp: 60
-				}
-				{
-					id: "1460644644C5BC6A"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:sprocket"
-						count: 1
-					}
-				}
-				{
-					id: "0B355766FD54971D"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "7112BA8D8B9827C9"
-					type: "item"
-					count: 6
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
 			id: "630C670D51DD35CE"
 			x: 11.0d
 			y: -3.0d
@@ -1524,6 +1480,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0AB77DEE6112A714"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
 				}
 			]
 		}
@@ -1793,6 +1755,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "111C98E38AC08F68"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1840,6 +1808,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "225275C0CEECEF07"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1886,6 +1860,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "51D978BAC17B0786"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -1943,6 +1923,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "60EFCBD45A5B3099"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1959,7 +1945,9 @@
 			tasks: [
 				{
 					id: "367F7119A6B12C48"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "twilightforest:progress_trophy_pedestal"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -1967,6 +1955,24 @@
 					id: "120C177CCFDA2164"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "3EC1D09B75835D23"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2A7CF492E823061D"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2032,6 +2038,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2AB0202274B38D26"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
 				}
 			]
 		}
@@ -2177,6 +2189,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3645028305BEF352"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -2225,6 +2243,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "02D1DCE12DD11E01"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -2393,6 +2417,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2DC0615B08CB2509"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
 				}
 			]
 		}
@@ -2644,6 +2674,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1145A139308FFC4D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -2811,6 +2847,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5AE8F4CEA73A220D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -2863,6 +2905,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2FA363DF4A6809BB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -3023,6 +3071,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "777E5AE026441AC2"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -3128,6 +3182,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5655873A5F863F3B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
 			]
 		}
 		{
@@ -3146,7 +3206,9 @@
 			tasks: [
 				{
 					id: "50F29CE4C1A0332E"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "twilightforest:progression_end"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -3154,6 +3216,39 @@
 					id: "5B913DF37FAAEC33"
 					type: "xp"
 					xp: 200
+				}
+				{
+					id: "35019B95604BB99C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "7BDAAC8B91F90E5D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2160E244E6FE7689"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "231A54BA61171357"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
 				}
 			]
 		}
@@ -3176,6 +3271,31 @@
 			y: -3.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "mcwpaintings:textures/painting/forest_sunset.png"
+			x: -0.75d
+			y: -9.5d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/fox_view.png"
+			x: 12.0d
+			y: 10.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/lowmist.png"
+			x: 24.0d
+			y: -7.5d
+			width: 6.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "4119F2B897E4EAE4"
 }

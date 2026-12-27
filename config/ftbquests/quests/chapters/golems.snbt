@@ -2,7 +2,7 @@
 	id: "1C8183FF1DAF65E5"
 	filename: "golems"
 	group: "3573318901C42FF5"
-	order_index: 6
+	order_index: 9
 	icon: {
 		id: "modulargolems:metal_golem_holder"
 		count: 1
@@ -401,6 +401,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7A7FC478A79BD696"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -651,6 +657,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "060F98E89E4EA540"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 		{
@@ -900,6 +912,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "127E0951C173F7B0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 		{
@@ -1127,6 +1145,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "76FE4F08928FEA3F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
 				}
 			]
 		}
@@ -1494,6 +1518,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "690E260694FD3EFC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1600,6 +1630,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "73BCD3F5E40394ED"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -2074,6 +2110,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0A8C032D46C01DF5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -2236,6 +2278,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "26F74DC3CEE3AE36"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -2644,6 +2692,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "23FCF02DFF165C02"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 	]
@@ -2665,6 +2719,23 @@
 			y: 6.75d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "eternal_starlight:textures/painting/guardian.png"
+			x: 3.25d
+			y: -13.5d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/humble.png"
+			x: 14.5d
+			y: 4.0d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "6DEDF7CAC85393BD"
 }

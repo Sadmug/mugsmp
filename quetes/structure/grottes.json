@@ -1,0 +1,2325 @@
+{
+ "nom": "grottes",
+ "repere": "Alex's Caves",
+ "icone": "alexscaves:cave_map",
+ "groupe": "aventure",
+ "ordre": 8,
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": -12.5,
+   "y": 2
+  },
+  {
+   "quete": "p_palier3",
+   "x": 8.5,
+   "y": -6.5
+  },
+  {
+   "quete": "p_palier2",
+   "x": 8.5,
+   "y": 8
+  },
+  {
+   "quete": "p_palier3",
+   "x": 10.5,
+   "y": 8
+  },
+  {
+   "quete": "p_palier4",
+   "x": 12.5,
+   "y": 8
+  },
+  {
+   "quete": "p_palier3",
+   "x": -14.5,
+   "y": 17
+  },
+  {
+   "quete": "p_palier4",
+   "x": -16.5,
+   "y": 21
+  }
+ ],
+ "images": [
+  {
+   "image": "alexscaves:textures/misc/mod_logo.png",
+   "x": 0,
+   "y": -4,
+   "h": 4
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "gr_debut",
+   "repere": "La cabane souterraine",
+   "icone": "alexscaves:cave_tablet",
+   "x": 0,
+   "y": 0,
+   "taches": [
+    [
+     "structure",
+     "alexscaves:underground_cabin",
+     "Trouver une cabane souterraine"
+    ]
+   ],
+   "xp": 30,
+   "note": "cabanes dans les grottes de l'Overworld (nouveaux terrains) ; cartes chez les cartographes, les marchands ambulants et dans 15 % des coffres de mine",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "gr_tablette",
+   "repere": "La tablette des grottes",
+   "icone": "alexscaves:cave_tablet",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "gr_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:cave_tablet",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "coffre de la cabane ; aussi bastions, temples de jungle, manoirs, huttes de sorcière, ruines sous-marines. Chaque tablette parle d'une seule grotte"
+  },
+  {
+   "cle": "gr_compendium",
+   "repere": "Le carnet des grottes",
+   "icone": "alexscaves:cave_book",
+   "x": -2,
+   "y": 2.5,
+   "apres": [
+    "gr_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:cave_book",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "livre + tablette + pépite d'or ; se remplit en utilisant des codex",
+   "facultative": true
+  },
+  {
+   "cle": "gr_table",
+   "repere": "La table de spéléologie",
+   "icone": "alexscaves:spelunkery_table",
+   "x": 0,
+   "y": 4.5,
+   "apres": [
+    "gr_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:spelunkery_table",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "aucune recette : à casser et ramasser dans la cabane"
+  },
+  {
+   "cle": "gr_codex",
+   "repere": "Le codex",
+   "icone": "alexscaves:cave_codex",
+   "x": 0,
+   "y": 6.5,
+   "apres": [
+    "gr_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:cave_codex",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "tablette + papier dans la table ; cliquer une rune la révèle, passer la loupe dessus montre sa traduction ; retrouver le mot demandé 3 fois ; 5 essais avant que la tablette se brise"
+  },
+  {
+   "cle": "gr_carte",
+   "repere": "La carte de grotte",
+   "icone": "alexscaves:cave_map",
+   "x": 0,
+   "y": 9,
+   "apres": [
+    "gr_codex"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:cave_map",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "codex au centre + 8 papiers autour ; clic droit pour chercher la grotte la plus proche ; sinon s'éloigner et recommencer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_mag",
+   "repere": "Les grottes magnétiques",
+   "icone": "alexscaves:scarlet_neodymium_node",
+   "x": -4.5,
+   "y": 0,
+   "apres": [
+    "gr_carte"
+   ],
+   "taches": [
+    [
+     "biome",
+     "alexscaves:magnetic_caves",
+     "Entrer dans les grottes magnétiques"
+    ]
+   ],
+   "xp": 50,
+   "note": "le néodyme rouge attire les armures et outils en fer et en netherite, le bleu les repousse ; venir sans fer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_neodyme",
+   "repere": "Les deux néodymes",
+   "icone": "alexscaves:raw_scarlet_neodymium",
+   "x": -6.5,
+   "y": 0,
+   "apres": [
+    "gr_mag"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:raw_scarlet_neodymium",
+     3
+    ],
+    [
+     "item",
+     "alexscaves:raw_azure_neodymium",
+     3
+    ]
+   ],
+   "xp": 25,
+   "note": "casser les piliers et les nœuds des cristaux"
+  },
+  {
+   "cle": "gr_lingots",
+   "repere": "Les lingots de néodyme",
+   "icone": "alexscaves:scarlet_neodymium_ingot",
+   "x": -8.5,
+   "y": 0,
+   "apres": [
+    "gr_neodyme"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:scarlet_neodymium_ingot",
+     2
+    ],
+    [
+     "item",
+     "alexscaves:azure_neodymium_ingot",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "3 néodymes bruts d'une couleur + 3 lingots de fer = 1 lingot"
+  },
+  {
+   "cle": "gr_magnetron",
+   "repere": "Le Magnetron",
+   "icone": "alexscaves:heart_of_iron",
+   "x": -10.5,
+   "y": 0,
+   "apres": [
+    "gr_lingots"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexscaves:magnetron",
+     1
+    ],
+    [
+     "item",
+     "alexscaves:heart_of_iron",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "30 à 100 PV selon les blocs qu'il ramasse ; plus fort près d'une scie ou d'une enclume ; laisse tomber son cœur",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_carriere",
+   "repere": "La carrière magnétique",
+   "icone": "alexscaves:quarry",
+   "x": -12.5,
+   "y": 0,
+   "apres": [
+    "gr_magnetron",
+    "gr_ferraille",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:quarry",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "cœur de fer, 2 lingots bleus, 4 plaques de ferraille, 2 diamants"
+  },
+  {
+   "cle": "gr_broyeur",
+   "repere": "Le broyeur de la carrière",
+   "icone": "alexscaves:quarry_smasher",
+   "x": -14.5,
+   "y": 0,
+   "apres": [
+    "gr_carriere",
+    "gr_boundroid"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:quarry_smasher",
+     1
+    ],
+    [
+     "item",
+     "alexscaves:magnetic_light",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "lampes : 1 gizmo de notor + 1 fer = 4 ; poser la carrière, marquer un rectangle derrière elle avec 4 lampes, attendre les éclairs, poser le broyeur dedans"
+  },
+  {
+   "cle": "gr_notor",
+   "repere": "Le gizmo de notor",
+   "icone": "alexscaves:notor_gizmo",
+   "x": -6.5,
+   "y": -2,
+   "apres": [
+    "gr_mag"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:notor_gizmo",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "le notor scanne le joueur et prévient les monstres ; 6 PV"
+  },
+  {
+   "cle": "gr_holo",
+   "repere": "Le projecteur d'hologrammes",
+   "icone": "alexscaves:hologram_projector",
+   "x": -6.5,
+   "y": -4,
+   "apres": [
+    "gr_notor"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:hologram_projector",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 gizmos + 3 verres + 3 fers ; affiche la créature liée avec un holocodeur",
+   "facultative": true
+  },
+  {
+   "cle": "gr_fleches",
+   "repere": "Les flèches chercheuses",
+   "icone": "alexscaves:seeking_arrow",
+   "x": -8.5,
+   "y": -2,
+   "apres": [
+    "gr_lingots"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:seeking_arrow",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "8 flèches + 1 lingot rouge ; elles se courbent vers les créatures"
+  },
+  {
+   "cle": "gr_bouclier",
+   "repere": "Le bouclier à résistance",
+   "icone": "alexscaves:resistor_shield",
+   "x": -10.5,
+   "y": -2,
+   "apres": [
+    "gr_magnetron"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:resistor_shield",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "cœur de fer + 3 lingots de chaque couleur ; onde magnétique en parant, s'accroupir pour inverser repousser/attirer"
+  },
+  {
+   "cle": "gr_boundroid",
+   "repere": "La masse du boundroid",
+   "icone": "alexscaves:heavyweight",
+   "x": -12.5,
+   "y": -2,
+   "apres": [
+    "gr_magnetron"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:heavyweight",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "accroché au plafond, il laisse pendre sa tête puis l'écrase au sol ; tirer sur le treuil le fait tomber"
+  },
+  {
+   "cle": "gr_ferrouslime",
+   "repere": "Le ferrouslime",
+   "icone": "alexscaves:ferrouslime_ball",
+   "x": -6.5,
+   "y": 2,
+   "apres": [
+    "gr_mag"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:ferrouslime_ball",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "slime volant ; plusieurs fusionnent en un seul plus fort"
+  },
+  {
+   "cle": "gr_ferraille",
+   "repere": "La ferraille",
+   "icone": "alexscaves:scrap_metal",
+   "x": -8.5,
+   "y": 2,
+   "apres": [
+    "gr_ferrouslime"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:scrap_metal",
+     8
+    ]
+   ],
+   "xp": 25,
+   "note": "boule de ferrouslime + fer brut + 2 graviers = 2 limailles, à cuire ; aussi dans les ruines"
+  },
+  {
+   "cle": "gr_teletor",
+   "repere": "Le telecore",
+   "icone": "alexscaves:telecore",
+   "x": -10.5,
+   "y": 2,
+   "apres": [
+    "gr_lingots"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:telecore",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "butin du teletor, qui fait voler un outil en fer"
+  },
+  {
+   "cle": "gr_gant",
+   "repere": "Le gantelet de galène",
+   "icone": "alexscaves:galena_gauntlet",
+   "x": -10.5,
+   "y": 4,
+   "apres": [
+    "gr_teletor",
+    "gr_ferrouslime"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:galena_gauntlet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "telecore, 2 boules de ferrouslime, 5 galènes compactes, 1 lingot rouge ; dans l'autre main, lance l'outil en fer tenu jusqu'à 20 blocs"
+  },
+  {
+   "cle": "gr_pri",
+   "repere": "Les grottes primordiales",
+   "icone": "alexscaves:tree_star",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "gr_carte"
+   ],
+   "taches": [
+    [
+     "biome",
+     "alexscaves:primordial_caves",
+     "Entrer dans les grottes primordiales"
+    ]
+   ],
+   "xp": 50,
+   "note": "éclairées comme en plein jour par l'ambersol ; aucun monstre classique, mais des dinosaures",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_etoile",
+   "repere": "L'étoile des arbres",
+   "icone": "alexscaves:tree_star",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "gr_pri"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:tree_star",
+     3
+    ]
+   ],
+   "xp": 20,
+   "note": "feuilles des arbres de jungle anciens ; nourriture préférée des herbivores"
+  },
+  {
+   "cle": "gr_fougere",
+   "repere": "La crosse de fougère",
+   "icone": "alexscaves:fiddlehead",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "gr_etoile"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:fiddlehead",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "pousse après qu'un grottoceratops a mangé une fougère bouclée"
+  },
+  {
+   "cle": "gr_salade",
+   "repere": "La salade sereine",
+   "icone": "alexscaves:serene_salad",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "gr_fougere"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:serene_salad",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "crosse de fougère + étoile des arbres + pignons (branches de pewen) + bol ; sert à apprivoiser"
+  },
+  {
+   "cle": "gr_massue",
+   "repere": "La massue primitive",
+   "icone": "alexscaves:primitive_club",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "gr_salade",
+    "gr_os"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:primitive_club",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 os lourd + 2 cycas ; peut étourdir jusqu'à 15 secondes"
+  },
+  {
+   "cle": "gr_tremor",
+   "repere": "Apprivoiser un tremorsaurus",
+   "icone": "alexscaves:tremorsaurus_egg",
+   "x": 14.5,
+   "y": 0,
+   "apres": [
+    "gr_massue"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/tame_tremorsaurus",
+     "Apprivoiser un tremorsaurus"
+    ]
+   ],
+   "xp": 150,
+   "note": "150 PV ; l'étourdir à la massue, lui donner une salade sereine, recommencer plusieurs fois ; se monte et rugit",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_calcaire",
+   "repere": "Les lances de calcaire",
+   "icone": "alexscaves:limestone_spear",
+   "x": 6.5,
+   "y": -2,
+   "apres": [
+    "gr_pri"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:limestone_spear",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "3 calcaires + 2 bâtons = 4 lances à jeter, empilables"
+  },
+  {
+   "cle": "gr_trilo",
+   "repere": "Les queues de trilocaris",
+   "icone": "alexscaves:trilocaris_tail",
+   "x": 8.5,
+   "y": -2,
+   "apres": [
+    "gr_etoile"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:trilocaris_tail",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "dans les mares ; elles se mangent cuites"
+  },
+  {
+   "cle": "gr_subter",
+   "repere": "Apprivoiser un subterranodon",
+   "icone": "alexscaves:subterranodon_egg",
+   "x": 10.5,
+   "y": -2,
+   "apres": [
+    "gr_trilo"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/tame_subterranodon",
+     "Apprivoiser un subterranodon"
+    ]
+   ],
+   "xp": 60,
+   "note": "lui donner des queues de trilocaris ; on ne peut le monter qu'au palier 4 (vol)"
+  },
+  {
+   "cle": "gr_viande",
+   "repere": "La viande de dinosaure",
+   "icone": "alexscaves:dinosaur_chop",
+   "x": 6.5,
+   "y": 2,
+   "apres": [
+    "gr_pri"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:dinosaur_chop",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "grottoceratops (50 PV), relicheirus (120), tremorsaurus (150)"
+  },
+  {
+   "cle": "gr_nuggets",
+   "repere": "Les nuggets de dinosaure",
+   "icone": "alexscaves:dinosaur_nugget",
+   "x": 8.5,
+   "y": 2,
+   "apres": [
+    "gr_viande"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:dinosaur_nugget",
+     12
+    ]
+   ],
+   "xp": 25,
+   "note": "1 côtelette cuite = 12 nuggets"
+  },
+  {
+   "cle": "gr_vallu",
+   "repere": "Apprivoiser un vallumraptor",
+   "icone": "alexscaves:vallumraptor_egg",
+   "x": 10.5,
+   "y": 2,
+   "apres": [
+    "gr_nuggets",
+    "gr_salade"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/tame_vallumraptor",
+     "Apprivoiser un vallumraptor"
+    ]
+   ],
+   "xp": 80,
+   "note": "laisser des nuggets dans un coffre ; quand il en a volé un, il se détend : lui donner une salade sereine"
+  },
+  {
+   "cle": "gr_os",
+   "repere": "Les os lourds",
+   "icone": "alexscaves:heavy_bone",
+   "x": 6.5,
+   "y": 4,
+   "apres": [
+    "gr_viande"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:heavy_bone",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "butin du relicheirus et du tremorsaurus"
+  },
+  {
+   "cle": "gr_tenue",
+   "repere": "La tenue primordiale",
+   "icone": "alexscaves:primordial_tunic",
+   "x": 8.5,
+   "y": 4,
+   "apres": [
+    "gr_os"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:primordial_helmet",
+     1
+    ],
+    [
+     "item",
+     "alexscaves:primordial_tunic",
+     1
+    ],
+    [
+     "item",
+     "alexscaves:primordial_pants",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "cuir épais (grottoceratops), os lourds et blocs d'os ; la viande crue nourrit et rend plus"
+  },
+  {
+   "cle": "gr_ambre",
+   "repere": "La curiosité d'ambre",
+   "icone": "alexscaves:amber_curiosity",
+   "x": 6.5,
+   "y": -4,
+   "apres": [
+    "gr_calcaire"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:amber_curiosity",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "trouvée parfois en cassant de l'ambre au plafond"
+  },
+  {
+   "cle": "gr_catalyseur",
+   "repere": "Le catalyseur funeste",
+   "icone": "alexscaves:ominous_catalyst",
+   "x": 8.5,
+   "y": -4,
+   "apres": [
+    "gr_ambre",
+    "gr_os",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:ominous_catalyst",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "curiosité d'ambre entourée de 8 os lourds"
+  },
+  {
+   "cle": "gr_volcan",
+   "repere": "Le volcan",
+   "icone": "alexscaves:primal_magma",
+   "x": 10.5,
+   "y": -4,
+   "apres": [
+    "gr_catalyseur"
+   ],
+   "taches": [
+    [
+     "structure",
+     "alexscaves:volcano",
+     "Trouver un volcan"
+    ]
+   ],
+   "xp": 40,
+   "note": "dans les grottes primordiales"
+  },
+  {
+   "cle": "gr_luxtro",
+   "repere": "Le Luxtructosaurus",
+   "icone": "alexscaves:tectonic_shard",
+   "x": 12.5,
+   "y": -4,
+   "apres": [
+    "gr_volcan"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexscaves:luxtructosaurus",
+     1
+    ]
+   ],
+   "xp": 400,
+   "note": "jeter le catalyseur en haut du volcan ; 600 PV et plus à plusieurs ; saute, écrase le sol, crache du feu ; ciel rouge et volcans en éruption pendant le combat",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_lance",
+   "repere": "La lance d'extinction",
+   "icone": "alexscaves:extinction_spear",
+   "x": 14.5,
+   "y": -4,
+   "apres": [
+    "gr_luxtro"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:extinction_spear",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 éclats tectoniques, 1 lance de calcaire, 2 curiosités d'ambre, 1 os lourd ; revient après le lancer"
+  },
+  {
+   "cle": "gr_titan",
+   "repere": "L'atlatitan",
+   "icone": "alexscaves:heavy_bone",
+   "x": 14.5,
+   "y": -2,
+   "apres": [
+    "gr_luxtro"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/atlatitan_stomp",
+     "Écraser le terrain sur le dos d'un atlatitan"
+    ]
+   ],
+   "xp": 80,
+   "note": "n'apparaît qu'après la mort du Luxtructosaurus ; salade sereine = monture temporaire ; son piétinement aplatit la zone",
+   "facultative": true
+  },
+  {
+   "cle": "gr_aby",
+   "repere": "Le gouffre abyssal",
+   "icone": "alexscaves:abyssmarine",
+   "x": -4.5,
+   "y": 10,
+   "apres": [
+    "gr_carte"
+   ],
+   "taches": [
+    [
+     "biome",
+     "alexscaves:abyssal_chasm",
+     "Descendre dans le gouffre abyssal"
+    ]
+   ],
+   "xp": 50,
+   "note": "au fond des océans, sous des centaines de blocs d'eau ; les bancs de poissons-lanternes remontent la nuit et trahissent l'endroit",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_moule",
+   "repere": "Les moules",
+   "icone": "alexscaves:mussel",
+   "x": -6.5,
+   "y": 10,
+   "apres": [
+    "gr_aby"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:mussel",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "sur les surfaces solides du gouffre ; elles se multiplient, plus vite sur des bûches"
+  },
+  {
+   "cle": "gr_perle",
+   "repere": "Les perles",
+   "icone": "alexscaves:pearl",
+   "x": -8.5,
+   "y": 10,
+   "apres": [
+    "gr_moule"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:pearl",
+     2
+    ]
+   ],
+   "xp": 25,
+   "note": "parfois en cassant une moule"
+  },
+  {
+   "cle": "gr_autel",
+   "repere": "L'autel abyssal",
+   "icone": "alexscaves:abyssal_altar",
+   "x": -10.5,
+   "y": 10,
+   "apres": [
+    "gr_perle"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:abyssal_altar",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "4 abyssmarines + 1 perle"
+  },
+  {
+   "cle": "gr_echange",
+   "repere": "Échanger avec les Deep Ones",
+   "icone": "alexscaves:pearl",
+   "x": -12.5,
+   "y": 10,
+   "apres": [
+    "gr_autel"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/trade_with_deep_one",
+     "Réussir un échange avec un Deep One"
+    ]
+   ],
+   "xp": 50,
+   "note": "poser une perle sur l'autel quand des Deep Ones sont proches ; ne jamais les frapper, ils s'en souviennent pour toujours"
+  },
+  {
+   "cle": "gr_amis",
+   "repere": "L'amitié des Deep Ones",
+   "icone": "alexscaves:gazing_pearl",
+   "x": -14.5,
+   "y": 10,
+   "apres": [
+    "gr_echange"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/deep_ones_become_neutral",
+     "Ne plus faire fuir les Deep Ones"
+    ]
+   ],
+   "xp": 80,
+   "note": "chaque échange améliore leur opinion ; la perle observatrice change de couleur selon leur humeur"
+  },
+  {
+   "cle": "gr_tresors",
+   "repere": "Les trésors des profondeurs",
+   "icone": "alexscaves:magic_conch",
+   "x": -16.5,
+   "y": 10,
+   "apres": [
+    "gr_amis"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "alexscaves:magic_conch",
+      "alexscaves:ortholance",
+      "alexscaves:sea_staff"
+     ],
+     1,
+     "Une conque magique, une ortholance ou un bâton des mers"
+    ]
+   ],
+   "xp": 100,
+   "note": "chevalier : conque magique, ortholance, trident ; mage : bâton des mers. La conque appelle des Deep Ones partout"
+  },
+  {
+   "cle": "gr_lueur",
+   "repere": "La bioluminescence",
+   "icone": "alexscaves:bioluminesscence",
+   "x": -6.5,
+   "y": 8,
+   "apres": [
+    "gr_aby"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:bioluminesscence",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "butin du ver gossamer, bleu et lumineux"
+  },
+  {
+   "cle": "gr_torche",
+   "repere": "Les torches bioluminescentes",
+   "icone": "alexscaves:bioluminescent_torch",
+   "x": -8.5,
+   "y": 8,
+   "apres": [
+    "gr_lueur"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:bioluminescent_torch",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "bioluminescence + bâton = 4 ; éclairent sous l'eau"
+  },
+  {
+   "cle": "gr_flotteur",
+   "repere": "Le flotteur",
+   "icone": "alexscaves:floater",
+   "x": -10.5,
+   "y": 8,
+   "apres": [
+    "gr_torche"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:floater",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "4 bioluminescences + 3 éponges ping-pong ; remonte à la surface en quelques secondes"
+  },
+  {
+   "cle": "gr_plongee",
+   "repere": "La tenue de plongée",
+   "icone": "alexscaves:diving_helmet",
+   "x": -6.5,
+   "y": 12,
+   "apres": [
+    "gr_aby"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/diving_armor",
+     "Réunir toute la tenue de plongée"
+    ]
+   ],
+   "xp": 70,
+   "note": "portée par les noyés du gouffre, et coffres des ruines abyssales ; casque = 40 secondes d'air en plus, bottes = marche dans la vase"
+  },
+  {
+   "cle": "gr_ruines",
+   "repere": "Les ruines abyssales",
+   "icone": "alexscaves:abyssmarine_bricks",
+   "x": -8.5,
+   "y": 12,
+   "apres": [
+    "gr_plongee"
+   ],
+   "taches": [
+    [
+     "structure",
+     "alexscaves:abyssal_ruins",
+     "Trouver des ruines abyssales"
+    ]
+   ],
+   "xp": 40,
+   "note": "seul endroit du gouffre avec de l'air ; gardées par des mines vivantes"
+  },
+  {
+   "cle": "gr_sousmarin",
+   "repere": "Le sous-marin",
+   "icone": "alexscaves:enigmatic_engine",
+   "x": -10.5,
+   "y": 12,
+   "apres": [
+    "gr_ruines"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/ride_submarine",
+     "Monter dans un sous-marin"
+    ]
+   ],
+   "xp": 60,
+   "note": "parfois dans les ruines ; réparer avec des lingots de cuivre, gratter l'oxydation à la hache ; air illimité et projecteurs"
+  },
+  {
+   "cle": "gr_broyecoque",
+   "repere": "Le Hullbreaker",
+   "icone": "alexscaves:immortal_embryo",
+   "x": -12.5,
+   "y": 12,
+   "apres": [
+    "gr_sousmarin"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexscaves:hullbreaker",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "poisson de 15 blocs, 400 PV et plus à plusieurs ; attiré par tout ce qui brille : couper les projecteurs pour lui échapper",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_embryon",
+   "repere": "L'embryon immortel",
+   "icone": "alexscaves:immortal_embryo",
+   "x": -14.5,
+   "y": 12,
+   "apres": [
+    "gr_broyecoque"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:immortal_embryo",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin du Hullbreaker ; sert plus tard à l'œuf de Tremorzilla"
+  },
+  {
+   "cle": "gr_moteur",
+   "repere": "Le moteur énigmatique",
+   "icone": "alexscaves:enigmatic_engine",
+   "x": -14.5,
+   "y": 14,
+   "apres": [
+    "gr_broyecoque"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:enigmatic_engine",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "butin du Hullbreaker ; entouré d'un cube de cuivre avec 6 verres des profondeurs à l'avant, il devient un sous-marin neuf",
+   "facultative": true
+  },
+  {
+   "cle": "gr_sushi",
+   "repere": "Le sushi des abysses",
+   "icone": "alexscaves:deep_sea_sushi_roll",
+   "x": -6.5,
+   "y": 14,
+   "apres": [
+    "gr_plongee"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:deep_sea_sushi_roll",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "poisson-trépied + cochon de mer + poisson-lanterne + varech séché",
+   "facultative": true
+  },
+  {
+   "cle": "gr_charge",
+   "repere": "La charge de profondeur",
+   "icone": "alexscaves:depth_charge",
+   "x": -8.5,
+   "y": 14,
+   "apres": [
+    "gr_ruines"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:depth_charge",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "tuer le mine guardian avant qu'il n'explose ; se lance et casse les blocs même sous l'eau"
+  },
+  {
+   "cle": "gr_tox",
+   "repere": "Les grottes toxiques",
+   "icone": "alexscaves:radrock",
+   "x": 4.5,
+   "y": 10,
+   "apres": [
+    "gr_carte"
+   ],
+   "taches": [
+    [
+     "biome",
+     "alexscaves:toxic_caves",
+     "Entrer dans les grottes toxiques"
+    ]
+   ],
+   "xp": 50,
+   "note": "radiations : plus aucune régénération, et des dégâts si ça monte ; l'acide ronge l'armure puis le joueur",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_uranium",
+   "repere": "L'uranium",
+   "icone": "alexscaves:uranium",
+   "x": 6.5,
+   "y": 10,
+   "apres": [
+    "gr_tox"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:uranium",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "minerai radrock_uranium_ore, fréquent ici"
+  },
+  {
+   "cle": "gr_barre",
+   "repere": "La barre d'uranium",
+   "icone": "alexscaves:uranium_rod",
+   "x": 8.5,
+   "y": 10,
+   "apres": [
+    "gr_uranium",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:uranium_rod",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "6 uraniums + 1 bâton de blaze + 2 fers ; irradie celui qui la porte"
+  },
+  {
+   "cle": "gr_raygun",
+   "repere": "Le raygun",
+   "icone": "alexscaves:raygun",
+   "x": 10.5,
+   "y": 10,
+   "apres": [
+    "gr_barre",
+    "gr_polymere",
+    "gr_nucleeper",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:raygun",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "4 plaques de polymère, 2 barres, 1 noyau fissile ; se recharge avec des barres d'uranium"
+  },
+  {
+   "cle": "gr_bombe",
+   "repere": "La bombe nucléaire",
+   "icone": "alexscaves:nuclear_bomb",
+   "x": 12.5,
+   "y": 10,
+   "apres": [
+    "gr_raygun",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:nuclear_bomb",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "2 barres, 1 bloc d'uranium, 2 noyaux fissiles, 4 blocs de fer ; détruit presque tout autour ; se désamorce avec des cisailles"
+  },
+  {
+   "cle": "gr_oeuf",
+   "repere": "L'œuf de Tremorzilla",
+   "icone": "alexscaves:tremorzilla_egg",
+   "x": 14.5,
+   "y": 10,
+   "apres": [
+    "gr_bombe",
+    "gr_embryon",
+    "gr_luxtro",
+    "gr_tremor"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:tremorzilla_egg",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "5 éclats tectoniques, 1 embryon immortel, 1 œuf de tremorsaurus"
+  },
+  {
+   "cle": "gr_zilla",
+   "repere": "Dompter le Tremorzilla",
+   "icone": "alexscaves:tremorzilla_egg",
+   "x": 16.5,
+   "y": 10,
+   "apres": [
+    "gr_oeuf"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/tame_tremorzilla",
+     "Apprivoiser un Tremorzilla"
+    ]
+   ],
+   "xp": 500,
+   "note": "l'œuf n'éclot que dans une explosion nucléaire ; nourrir la bête de déchets nucléaires (waste_drum) ; 500 PV, rayon de 100 blocs",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "gr_nucleeper",
+   "repere": "Le noyau fissile",
+   "icone": "alexscaves:fissile_core",
+   "x": 6.5,
+   "y": 8,
+   "apres": [
+    "gr_tox"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:fissile_core",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "butin occasionnel du nucleeper ; le tuer avant que sa tête se referme, sinon explosion atomique"
+  },
+  {
+   "cle": "gr_brainiac",
+   "repere": "Les restes calcinés",
+   "icone": "alexscaves:charred_remnant",
+   "x": 6.5,
+   "y": 6,
+   "apres": [
+    "gr_nucleeper"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:charred_remnant",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "butin du brainiac, gros mutant de 40 PV qui boit son baril pour se soigner"
+  },
+  {
+   "cle": "gr_fourneau",
+   "repere": "Le fourneau nucléaire",
+   "icone": "alexscaves:nuclear_furnace_component",
+   "x": 8.5,
+   "y": 6,
+   "apres": [
+    "gr_brainiac",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:nuclear_furnace_component",
+     8
+    ]
+   ],
+   "xp": 80,
+   "note": "4 restes calcinés, 4 uraniums, 1 haut fourneau = 2 ; 8 composants posés en cube ; brûle des barres d'uranium, 5 fois plus vite ; retirer les déchets avec des barils en métal sinon il explose"
+  },
+  {
+   "cle": "gr_soufre",
+   "repere": "La poudre de soufre",
+   "icone": "alexscaves:sulfur_dust",
+   "x": 6.5,
+   "y": 12,
+   "apres": [
+    "gr_tox"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:sulfur_dust",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "amas de soufre ; 2 poudres + gravier = poudre à canon"
+  },
+  {
+   "cle": "gr_pate",
+   "repere": "La pâte toxique",
+   "icone": "alexscaves:toxic_paste",
+   "x": 8.5,
+   "y": 12,
+   "apres": [
+    "gr_soufre"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:toxic_paste",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "butin des gammaroachs, neutres sauf si le joueur est irradié"
+  },
+  {
+   "cle": "gr_radon",
+   "repere": "La bouteille de radon",
+   "icone": "alexscaves:radon_bottle",
+   "x": 10.5,
+   "y": 12,
+   "apres": [
+    "gr_pate"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:radon_bottle",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "fiole vide sur une cheminée géothermique qui crache du gaz vert, au-dessus de l'acide"
+  },
+  {
+   "cle": "gr_polymere",
+   "repere": "Les plaques de polymère",
+   "icone": "alexscaves:polymer_plate",
+   "x": 12.5,
+   "y": 12,
+   "apres": [
+    "gr_radon"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:polymer_plate",
+     24
+    ]
+   ],
+   "xp": 40,
+   "note": "pâte toxique + radon + soufre + fer = 4 plaques"
+  },
+  {
+   "cle": "gr_hazmat",
+   "repere": "La combinaison anti-radiations",
+   "icone": "alexscaves:hazmat_mask",
+   "x": 14.5,
+   "y": 12,
+   "apres": [
+    "gr_polymere"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/hazmat_armor",
+     "Fabriquer toute la combinaison"
+    ]
+   ],
+   "xp": 80,
+   "note": "24 plaques : masque 5, plastron 8, jambières 7, bottes 4 ; réduit les radiations et l'acide"
+  },
+  {
+   "cle": "gr_detonateur",
+   "repere": "Le détonateur",
+   "icone": "alexscaves:remote_detonator",
+   "x": 14.5,
+   "y": 14,
+   "apres": [
+    "gr_polymere",
+    "gr_nucleeper"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:remote_detonator",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "noyau fissile, bloc de redstone, 3 plaques ; clic sur un explosif pour le lier, puis déclenchement à distance",
+   "facultative": true
+  },
+  {
+   "cle": "gr_raycat",
+   "repere": "Apprivoiser un raycat",
+   "icone": "alexscaves:radgill",
+   "x": 6.5,
+   "y": 14,
+   "apres": [
+    "gr_tox"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/tame_raycat",
+     "Apprivoiser un raycat"
+    ]
+   ],
+   "xp": 50,
+   "note": "lui donner des radgills, les poissons à trois yeux de l'acide ; il absorbe les radiations de son maître et fait fuir les nucleepers"
+  },
+  {
+   "cle": "gr_nourriture",
+   "repere": "Manger irradié",
+   "icone": "alexscaves:green_soylent",
+   "x": 8.5,
+   "y": 14,
+   "apres": [
+    "gr_soufre"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "alexscaves:spelunkie",
+      "alexscaves:slam",
+      "alexscaves:green_soylent"
+     ],
+     2,
+     "De la nourriture qui soigne malgré les radiations"
+    ]
+   ],
+   "xp": 20,
+   "note": "spelunkie : soufre + 2 sucres ; slam : 2 soufres + porc cru + poudre d'os ; green soylent : butin du brainiac"
+  },
+  {
+   "cle": "gr_oub",
+   "repere": "Les creux oubliés",
+   "icone": "alexscaves:peering_coprolith",
+   "x": -4.5,
+   "y": 19,
+   "apres": [
+    "gr_carte"
+   ],
+   "taches": [
+    [
+     "biome",
+     "alexscaves:forlorn_hollows",
+     "Entrer dans les creux oubliés"
+    ]
+   ],
+   "xp": 50,
+   "note": "noir presque total ; la lumière attire les papillons, et les papillons attirent les fanatiques",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_underzealot",
+   "repere": "Les lambeaux sombres",
+   "icone": "alexscaves:dark_tatters",
+   "x": -6.5,
+   "y": 19,
+   "apres": [
+    "gr_oub"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:dark_tatters",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "butin de l'underzealot, taupe fanatique qui s'enterre après chaque coup et casse les torches"
+  },
+  {
+   "cle": "gr_watcher",
+   "repere": "La gemme occulte",
+   "icone": "alexscaves:occult_gem",
+   "x": -8.5,
+   "y": 19,
+   "apres": [
+    "gr_underzealot"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:occult_gem",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "butin occasionnel du watcher : il naît quand 4 underzealots sacrifient un papillon de nuit ; il prend possession du joueur"
+  },
+  {
+   "cle": "gr_forsaken",
+   "repere": "Le Forsaken",
+   "icone": "alexscaves:pure_darkness",
+   "x": -10.5,
+   "y": 19,
+   "apres": [
+    "gr_watcher"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexscaves:forsaken",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "naît quand les underzealots sacrifient une vesper ; 250 PV et plus à plusieurs ; à faible vie il devient noir et se soigne hors de la lumière",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_soie",
+   "repere": "La soie d'ombre",
+   "icone": "alexscaves:shadow_silk",
+   "x": -12.5,
+   "y": 19,
+   "apres": [
+    "gr_forsaken",
+    "gr_papillon"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:shadow_silk",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "4 lambeaux sombres + 1 obscurité pure (Forsaken) + 4 poussières de papillon = 2 soies"
+  },
+  {
+   "cle": "gr_dreadbow",
+   "repere": "Le dreadbow",
+   "icone": "alexscaves:dreadbow",
+   "x": -14.5,
+   "y": 19,
+   "apres": [
+    "gr_soie",
+    "gr_vesper",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:dreadbow",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 soies d'ombre, 2 ailes de vesper, 1 obscurité pure ; fait tomber une pluie de flèches sur la cible"
+  },
+  {
+   "cle": "gr_cape",
+   "repere": "La cape des ténèbres",
+   "icone": "alexscaves:cloak_of_darkness",
+   "x": -14.5,
+   "y": 21,
+   "apres": [
+    "gr_soie",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:hood_of_darkness",
+     1
+    ],
+    [
+     "item",
+     "alexscaves:cloak_of_darkness",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "capuche : 4 soies + 1 gemme ; cape : 7 soies + 1 gemme ; dans le noir une jauge se remplit, puis 10 secondes de vol très rapide"
+  },
+  {
+   "cle": "gr_papillon",
+   "repere": "La poussière de papillon",
+   "icone": "alexscaves:moth_dust",
+   "x": -6.5,
+   "y": 17,
+   "apres": [
+    "gr_oub"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:moth_dust",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "butin des gloomoths, qui viennent tourner autour des torches"
+  },
+  {
+   "cle": "gr_boule",
+   "repere": "Les boules antimites",
+   "icone": "alexscaves:moth_ball",
+   "x": -8.5,
+   "y": 17,
+   "apres": [
+    "gr_papillon"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:moth_ball",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "poussière + guano + 2 ficelles ; éloigne les papillons des lumières",
+   "facultative": true
+  },
+  {
+   "cle": "gr_totem",
+   "repere": "Le totem de possession",
+   "icone": "alexscaves:totem_of_possession",
+   "x": -10.5,
+   "y": 17,
+   "apres": [
+    "gr_watcher"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:totem_of_possession",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "gemme occulte, 2 branches de thornwood, 6 poussières de papillon ; frapper une créature pour la lier puis la diriger en maintenant le clic"
+  },
+  {
+   "cle": "gr_guano",
+   "repere": "Le guano",
+   "icone": "alexscaves:guano",
+   "x": -6.5,
+   "y": 21,
+   "apres": [
+    "gr_oub"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:guano",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "tas au sol"
+  },
+  {
+   "cle": "gr_engrais",
+   "repere": "L'engrais",
+   "icone": "alexscaves:fertilizer",
+   "x": -8.5,
+   "y": 21,
+   "apres": [
+    "gr_guano"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:fertilizer",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "2 guanos + 1 poudre d'os ; plus fort que la poudre d'os"
+  },
+  {
+   "cle": "gr_vesper",
+   "repere": "Les ailes de vesper",
+   "icone": "alexscaves:vesper_wing",
+   "x": -10.5,
+   "y": 21,
+   "apres": [
+    "gr_watcher"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:vesper_wing",
+     2
+    ]
+   ],
+   "xp": 30,
+   "note": "grandes chauves-souris ; parer au bouclier les cloue au sol un moment"
+  },
+  {
+   "cle": "gr_corrodent",
+   "repere": "Les dents de corrodent",
+   "icone": "alexscaves:corrodent_teeth",
+   "x": -6.5,
+   "y": 23,
+   "apres": [
+    "gr_oub"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:corrodent_teeth",
+     2
+    ]
+   ],
+   "xp": 25,
+   "note": "rongeur qui traverse les blocs ; il a peur de la lumière : poser une torche"
+  },
+  {
+   "cle": "gr_fouisseuse",
+   "repere": "Les flèches fouisseuses",
+   "icone": "alexscaves:burrowing_arrow",
+   "x": -8.5,
+   "y": 23,
+   "apres": [
+    "gr_corrodent"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:burrowing_arrow",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "dents + bâton + lambeau sombre = 4 ; creusent jusqu'à 5 blocs"
+  },
+  {
+   "cle": "gr_suc",
+   "repere": "La caverne sucrée",
+   "icone": "alexscaves:candy_cane",
+   "x": 4.5,
+   "y": 19,
+   "apres": [
+    "gr_carte"
+   ],
+   "taches": [
+    [
+     "biome",
+     "alexscaves:candy_cavity",
+     "Entrer dans la caverne sucrée"
+    ]
+   ],
+   "xp": 50,
+   "note": "tout est en bonbon : chocolat, gâteau, rivières de soda violet",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_canne",
+   "repere": "Les sucres d'orge",
+   "icone": "alexscaves:candy_cane",
+   "x": 6.5,
+   "y": 19,
+   "apres": [
+    "gr_suc"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:candy_cane",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "poussent partout ; aussi butin des caniacs, squelettes en sucre d'orge"
+  },
+  {
+   "cle": "gr_crochet",
+   "repere": "Les grappins en sucre d'orge",
+   "icone": "alexscaves:candy_cane_hook",
+   "x": 8.5,
+   "y": 19,
+   "apres": [
+    "gr_canne"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:candy_cane_hook",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "sucre d'orge aiguisé (caniac), 3 lianes de réglisse, 1 bâton de sucre d'orge ; un dans chaque main"
+  },
+  {
+   "cle": "gr_gumbeeper",
+   "repere": "Les boules de gomme",
+   "icone": "alexscaves:gumball_pile",
+   "x": 10.5,
+   "y": 19,
+   "apres": [
+    "gr_crochet"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:gumball_pile",
+     5
+    ]
+   ],
+   "xp": 30,
+   "note": "butin du gumbeeper, à tuer avant son explosion finale"
+  },
+  {
+   "cle": "gr_gobthumper",
+   "repere": "Le gobthumper",
+   "icone": "alexscaves:gobthumper",
+   "x": 12.5,
+   "y": 19,
+   "apres": [
+    "gr_gumbeeper",
+    "gr_gelatine"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:gobthumper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 gélatines, 3 tas de boules de gomme, 1 sucre d'orge aiguisé = 2 ; posé, il attire les vers de gomme"
+  },
+  {
+   "cle": "gr_gumworm",
+   "repere": "Le ver de gomme",
+   "icone": "alexscaves:sweet_tooth",
+   "x": 14.5,
+   "y": 19,
+   "apres": [
+    "gr_gobthumper"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexscaves:gum_worm",
+     1
+    ],
+    [
+     "item",
+     "alexscaves:sweet_tooth",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "150 PV, des dizaines de blocs de long, neutre ; avec un grappin dans chaque main on peut s'y accrocher et le conduire",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "gr_sac",
+   "repere": "Le sac de satiété",
+   "icone": "alexscaves:sack_of_sating",
+   "x": 16.5,
+   "y": 19,
+   "apres": [
+    "gr_gumworm"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:sack_of_sating",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "1 dent sucrée, 5 gélatines, 2 lianes de réglisse ; glisser de la nourriture dessus, il nourrit tout seul"
+  },
+  {
+   "cle": "gr_village",
+   "repere": "Le village de pain d'épices",
+   "icone": "alexscaves:gingerbread_block",
+   "x": 6.5,
+   "y": 17,
+   "apres": [
+    "gr_suc"
+   ],
+   "taches": [
+    [
+     "structure",
+     "alexscaves:gingerbread_town",
+     "Trouver un village de pain d'épices"
+    ]
+   ],
+   "xp": 30,
+   "note": "ses habitants volent les bonbons dans l'inventaire"
+  },
+  {
+   "cle": "gr_miettes",
+   "repere": "Les miettes de pain d'épices",
+   "icone": "alexscaves:gingerbread_crumbs",
+   "x": 8.5,
+   "y": 17,
+   "apres": [
+    "gr_village"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:gingerbread_crumbs",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "en frappant les bonshommes ; ils se vengent en groupe ; 8 miettes = 1 gingerbarrel"
+  },
+  {
+   "cle": "gr_armure",
+   "repere": "L'armure de pain d'épices",
+   "icone": "alexscaves:gingerbread_chestplate",
+   "x": 10.5,
+   "y": 17,
+   "apres": [
+    "gr_miettes"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/gingerbread_armor",
+     "Réunir toute l'armure de pain d'épices"
+    ]
+   ],
+   "xp": 60,
+   "note": "les bonshommes assemblent une pièce avec 9 bonbons rares rangés dans un gingerbarrel ; plus elle est usée, plus on court vite",
+   "facultative": true
+  },
+  {
+   "cle": "gr_tour",
+   "repere": "La tour des licowitches",
+   "icone": "alexscaves:licoroot",
+   "x": 12.5,
+   "y": 17,
+   "apres": [
+    "gr_gumbeeper"
+   ],
+   "taches": [
+    [
+     "structure",
+     "alexscaves:licowitch_tower",
+     "Trouver une tour de licowitch"
+    ]
+   ],
+   "xp": 40,
+   "note": "en haut des plus grands licoroots"
+  },
+  {
+   "cle": "gr_essence",
+   "repere": "L'essence radieuse",
+   "icone": "alexscaves:radiant_essence",
+   "x": 14.5,
+   "y": 17,
+   "apres": [
+    "gr_tour"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:radiant_essence",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "butin des licowitches et coffres de leur tour ; elles jettent des potions de faim et invoquent des créatures"
+  },
+  {
+   "cle": "gr_creuset",
+   "repere": "Le creuset de conversion",
+   "icone": "alexscaves:conversion_crucible",
+   "x": 16.5,
+   "y": 17,
+   "apres": [
+    "gr_essence"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:conversion_crucible",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "essence radieuse, chaudron, 7 blocs d'or ; change le biome d'une petite zone avec un biome treat",
+   "facultative": true
+  },
+  {
+   "cle": "gr_poisson",
+   "repere": "Le poisson en gélatine",
+   "icone": "alexscaves:sweetish_fish_red",
+   "x": 6.5,
+   "y": 21,
+   "apres": [
+    "gr_suc"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "alexscaves:sweetish_fish_red",
+      "alexscaves:sweetish_fish_green",
+      "alexscaves:sweetish_fish_yellow",
+      "alexscaves:sweetish_fish_blue",
+      "alexscaves:sweetish_fish_pink"
+     ],
+     4,
+     "Des sweetish fish, n'importe quelle couleur"
+    ]
+   ],
+   "xp": 20,
+   "note": "dans les rivières de soda violet"
+  },
+  {
+   "cle": "gr_gelatine",
+   "repere": "La gélatine",
+   "icone": "alexscaves:gelatin_red",
+   "x": 8.5,
+   "y": 21,
+   "apres": [
+    "gr_poisson"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "alexscaves:gelatin_red",
+      "alexscaves:gelatin_green",
+      "alexscaves:gelatin_yellow",
+      "alexscaves:gelatin_blue",
+      "alexscaves:gelatin_pink"
+     ],
+     4,
+     "De la gélatine, n'importe quelle couleur"
+    ]
+   ],
+   "xp": 20,
+   "note": "cuire un sweetish fish ; aussi butin des ours en gélatine"
+  },
+  {
+   "cle": "gr_bottes",
+   "repere": "Les bottes rebondissantes",
+   "icone": "alexscaves:rainbounce_boots",
+   "x": 10.5,
+   "y": 21,
+   "apres": [
+    "gr_gelatine"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:rainbounce_boots",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 gélatines + 2 sundrops (bonbons soleil qui éclairent la grotte) ; plus aucun dégât de chute"
+  },
+  {
+   "cle": "gr_shotgum",
+   "repere": "Le shot gum",
+   "icone": "alexscaves:shot_gum",
+   "x": 12.5,
+   "y": 21,
+   "apres": [
+    "gr_gumbeeper"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:shot_gum",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "verre en sucre, 2 tas de boules de gomme, 4 fers, 1 pépite ; un tas = 5 tirs ; les billes rebondissent"
+  },
+  {
+   "cle": "gr_caramel",
+   "repere": "Le caramel",
+   "icone": "alexscaves:caramel",
+   "x": 6.5,
+   "y": 23,
+   "apres": [
+    "gr_suc"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:caramel",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "butin des cubes de caramel, dont les flaques ralentissent"
+  },
+  {
+   "cle": "gr_pomme",
+   "repere": "La pomme d'amour",
+   "icone": "alexscaves:caramel_apple",
+   "x": 8.5,
+   "y": 23,
+   "apres": [
+    "gr_caramel"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:caramel_apple",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "1 pomme + 8 caramels"
+  },
+  {
+   "cle": "gr_candicorn",
+   "repere": "Apprivoiser un candicorn",
+   "icone": "alexscaves:sweet_puff",
+   "x": 10.5,
+   "y": 23,
+   "apres": [
+    "gr_pomme"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexscaves:alexscaves/tame_candicorn",
+     "Apprivoiser un candicorn"
+    ]
+   ],
+   "xp": 60,
+   "note": "plusieurs pommes d'amour, puis une selle ; charge quand il va vite"
+  },
+  {
+   "cle": "gr_sundae",
+   "repere": "Le sundae",
+   "icone": "alexscaves:sundae",
+   "x": 6.5,
+   "y": 25,
+   "apres": [
+    "gr_caramel"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexscaves:sundae",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "sucre d'orge, caramel, baies sucrées, 3 boules de glace différentes, bol ; meilleure chance de Sugar Rush (tout va plus vite pour toi)",
+   "facultative": true
+  }
+ ]
+}

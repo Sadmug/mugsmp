@@ -933,6 +933,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "324AC289753423D4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -1044,6 +1050,15 @@
 		}
 	]
 	quest_links: [ ]
-	images: [ ]
+	images: [
+		{
+			image: "create:textures/gui/title/background/panorama_3.png"
+			x: 4.5d
+			y: -4.5d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "4B2AF53054764945"
 }

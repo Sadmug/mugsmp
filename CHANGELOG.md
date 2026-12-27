@@ -8,6 +8,28 @@
 - Après un boss : durée du combat, nombre de joueurs et plus gros frappeur dans le chat. Un conseil s'affiche au premier coup.
 - `/back` ramène à l'endroit de ta mort, une fois par mort. Le jeu le propose en réapparaissant, il suffit de cliquer.
 - Casser ta tombe remet tes accessoires directement en place. S'il n'y a plus de place libre, ils vont dans l'inventaire.
+- Accessoires : nouvel écran. On garde son inventaire complet, avec les accessoires dans un panneau à gauche. La pastille d'une case montre ou cache l'accessoire sur le personnage, et le petit bouton de l'inventaire ouvre et ferme l'écran.
+- Botania, en portage non officiel : fleurs, mana, runes, portail d'Alfheim, gardien de Gaïa et reliques. Les fleurs mystiques poussent dans les zones pas encore explorées ; ailleurs, le fertilisant floral en fait pousser. La plaque du terracier s'ouvre au palier 2, le portail d'Alfheim au palier 3, la tiare volante et le lingot de Gaïa au palier 4.
+- Botania, quêtes : nouveau chapitre dans le livre de quêtes, de la première fleur jusqu'aux reliques.
+- Botania, livre : le Lexica est dans le Tome akashique. Un tome déjà reçu se complète à la connexion du joueur.
+- Hostile Neural Networks : des modèles apprennent les créatures que tu tues, puis des machines les simulent pour en tirer le butin. La chambre de simulation attend le palier 2, le fabricateur de butin le palier 3, le centre de données le palier 4. Pas de modèle de Mimic, et l'œuf de dragon reste unique.
+- Livre de quêtes, deux nouveaux chapitres : Simulations, et la chasse aux creepers et endermen rares.
+- Livre de quêtes : Eternal Starlight et Bumblezone passent de 76 à 284 quêtes, et dix boss de plus ont leur suite de quêtes.
+- Livre de quêtes : toutes les quêtes ont leur texte.
+- Livre de quêtes : les étapes importantes et les boss donnent en plus une récompense au choix, et 47 cases à cocher se valident maintenant toutes seules.
+- Livre de quêtes : des tableaux et des illustrations du jeu et des mods décorent les chapitres.
+- Mimics : ils n'entrent plus dans les générateurs, leurs artefacts se trouvent en explorant.
+- Table de décraft (Twilight Forest) : elle ne fonctionne plus et ne se fabrique plus.
+- Alex's Mobs, en portage non officiel : des dizaines d'animaux et de monstres à apprivoiser, monter ou éviter, et le ver du vide dans l'End. Le dictionnaire animal est dans le Tome akashique.
+- Alex's Caves, en portage non officiel : six grottes géantes sous l'Overworld, magnétiques, primordiales, abyssales, toxiques, oubliées et sucrées. Elles n'apparaissent que dans les zones pas encore explorées, et se trouvent avec une carte de grotte. Les objets les plus forts attendent les paliers 2, 3 et 4.
+- Carnet des grottes : ce que tu y as débloqué reste après une mort.
+- Livre de quêtes : un chapitre pour Alex's Mobs (68 quêtes) et un pour Alex's Caves (113 quêtes).
+- Armure Excelsius : elle ne se fabrique plus.
+- Lanternes qui tombent : elles ne mettent plus le feu.
+- Coffres des épreuves : un coffre déjà ouvert se rouvre avec une nouvelle clé.
+- Mannequin d'entraînement : il affiche les dégâts de tes coups. Il ne donne pas d'expérience de mage.
+- Touches : plusieurs actions peuvent partager une touche, avec une roue pour choisir.
+- Fours plus légers pour le serveur, fuites de mémoire corrigées, et les machines de Create s'affichent bien avec des shaders.
 - Clic droit avec un accessoire en main : il s'équipe. Les objets qui servent déjà au clic droit, comme les sacs à dos, gardent leur usage.
 - Maj sur un objet : une seule comparaison avec celui que tu portes, au lieu de deux affichées l'une sur l'autre.
 - Boss d'Apotheosis : leur contour se voit à travers les murs jusqu'à leur mort, et de plus loin. Avant, il s'éteignait au bout de 3 minutes et disparaissait vers 67 blocs.
@@ -18,6 +40,7 @@
 - Tinkers, matériaux : 35 métaux et gemmes du pack servent à fabriquer des pièces, directement dans l'établi à pièces. Les plus forts attendent les paliers 2, 3 et 4.
 - Tinkers, niveaux : les outils et armures gagnent de l'expérience à l'usage, et un emplacement d'amélioration par niveau, jusqu'au niveau 5.
 - Tinkers, armes : espadon, lance, pique et étoile du matin.
+- Tinkers et Apotheosis : les outils, armes et armures Tinkers ne prennent plus d'affixes, d'emplacements ni de gemmes. Ce qui était déjà posé reste sur l'objet, sans effet.
 - Tinkers et Create : lunettes, clé, bras télescopique, plongée, réservoir dorsal et broyage automatique se posent sur les outils et armures.
 - Tinkers, planificateur : un bouton dans l'établi permet d'essayer un outil et ses améliorations avant de le fabriquer.
 - Tinkers, fonderie : un minerai fondu rend un lingot, plus son bonus habituel de fonderie. Les villageois ne se fondent plus.

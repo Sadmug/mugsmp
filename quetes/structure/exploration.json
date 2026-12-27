@@ -113,7 +113,9 @@
    ],
    "taches": [
     [
-     "check"
+     "biome",
+     "#mugsmp:quetes/terralith",
+     "Entrer dans un biome de Terralith"
     ]
    ],
    "xp": 20,
@@ -130,7 +132,9 @@
    ],
    "taches": [
     [
-     "check"
+     "biome",
+     "#mugsmp:quetes/regions_unexplored",
+     "Entrer dans un biome de Regions Unexplored"
     ]
    ],
    "xp": 20,
@@ -147,7 +151,9 @@
    ],
    "taches": [
     [
-     "check"
+     "biome",
+     "#mugsmp:quetes/grottes_yung",
+     "Entrer dans une grotte de YUNG"
     ]
    ],
    "xp": 20,
@@ -164,7 +170,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#minecraft:village",
+     "Entrer dans un village"
     ]
    ],
    "xp": 20,
@@ -181,7 +189,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/taverne",
+     "Entrer dans une taverne"
     ]
    ],
    "xp": 20,
@@ -198,7 +208,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "ribbits:ribbit_village",
+     "Entrer dans un village de Ribbits"
     ]
    ],
    "xp": 20,
@@ -255,7 +267,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "takesapillage:bastille",
+     "Entrer dans la Bastille"
     ]
    ],
    "xp": 50,
@@ -273,7 +287,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/donjon",
+     "Entrer dans un donjon"
     ]
    ],
    "xp": 30,
@@ -290,7 +306,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/mine",
+     "Entrer dans une mine abandonnée"
     ]
    ],
    "xp": 30,
@@ -307,7 +325,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/temple",
+     "Entrer dans un temple"
     ]
    ],
    "xp": 30,
@@ -324,7 +344,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/when_dungeons_arise",
+     "Entrer dans un lieu de When Dungeons Arise"
     ]
    ],
    "xp": 50,
@@ -341,7 +363,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/dungeons_and_taverns",
+     "Entrer dans un lieu de Dungeons and Taverns"
     ]
    ],
    "xp": 30,
@@ -358,7 +382,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/explorify",
+     "Entrer dans un lieu d'Explorify"
     ]
    ],
    "xp": 20,
@@ -375,7 +401,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/cimetiere",
+     "Entrer dans un cimetière"
     ]
    ],
    "xp": 30,
@@ -1117,7 +1145,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "aquamirae:adventure/find_ice_maze",
+     "Trouver le labyrinthe de glace"
     ]
    ],
    "xp": 40,
@@ -1199,6 +1229,295 @@
    ],
    "xp": 100,
    "note": "frozen_key lâchée par Captain Cornelia ; table de butin chests/frozen_chest"
+  },
+  {
+   "cle": "ex_tour_dragon",
+   "repere": "La tour du dragon",
+   "icone": "block_factorys_bosses:dragon_banner",
+   "x": 8.5,
+   "y": 11.5,
+   "apres": [
+    "ex_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "block_factorys_bosses:dragon_tower",
+     "Entrer dans la tour du dragon"
+    ]
+   ],
+   "xp": 50,
+   "note": "structure block_factorys_bosses:dragon_tower ; biomes : plaines, jungles, marais, savane, collines et forêts battues par le vent"
+  },
+  {
+   "cle": "ex_ashlord",
+   "repere": "Ashlord, le dragon infernal",
+   "icone": "block_factorys_bosses:infernal_dragon_spawn_egg",
+   "x": 10.5,
+   "y": 11.5,
+   "apres": [
+    "ex_tour_dragon"
+   ],
+   "taches": [
+    [
+     "kill",
+     "block_factorys_bosses:infernal_dragon",
+     1
+    ]
+   ],
+   "xp": 300,
+   "taille": 1.5,
+   "note": "boss de la tour ; lâche 8 à 19 os de dragon et son crâne"
+  },
+  {
+   "cle": "ex_os_dragon",
+   "repere": "L'armure en os de dragon",
+   "icone": "block_factorys_bosses:dragon_bones_chestplate",
+   "x": 12.5,
+   "y": 11.5,
+   "apres": [
+    "ex_ashlord"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:dragon_bones_chestplate",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "plastron, jambières et bottes en dragon_bone, motifs habituels ; pas de casque"
+  },
+  {
+   "cle": "ex_nid_ver",
+   "repere": "Le nid du ver des sables",
+   "icone": "minecraft:sandstone",
+   "x": 8.5,
+   "y": 13.5,
+   "apres": [
+    "ex_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "block_factorys_bosses:sandworm_nest",
+     "Entrer dans le nid du ver des sables"
+    ]
+   ],
+   "xp": 50,
+   "note": "structure block_factorys_bosses:sandworm_nest, dans les déserts"
+  },
+  {
+   "cle": "ex_sirok",
+   "repere": "Sirok, le ver des sables",
+   "icone": "block_factorys_bosses:sandworm_spawn_egg",
+   "x": 10.5,
+   "y": 13.5,
+   "apres": [
+    "ex_nid_ver"
+   ],
+   "taches": [
+    [
+     "kill",
+     "block_factorys_bosses:sandworm",
+     1
+    ]
+   ],
+   "xp": 300,
+   "taille": 1.5,
+   "note": "lâche le gant de Sirok"
+  },
+  {
+   "cle": "ex_gant_ver",
+   "repere": "Le gant de Sirok",
+   "icone": "block_factorys_bosses:sandworm_gauntlet",
+   "x": 12.5,
+   "y": 13.5,
+   "apres": [
+    "ex_sirok"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:sandworm_gauntlet",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "clic droit maintenu : tire du poison"
+  },
+  {
+   "cle": "ex_repaire_yeti",
+   "repere": "Le repaire du yéti",
+   "icone": "minecraft:packed_ice",
+   "x": 8.5,
+   "y": 15.5,
+   "apres": [
+    "ex_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "block_factorys_bosses:yeti_hideout",
+     "Entrer dans le repaire du yéti"
+    ]
+   ],
+   "xp": 50,
+   "note": "structure block_factorys_bosses:yeti_hideout, dans les plaines enneigées"
+  },
+  {
+   "cle": "ex_skor",
+   "repere": "Skor, le yéti",
+   "icone": "block_factorys_bosses:yeti_spawn_egg",
+   "x": 10.5,
+   "y": 15.5,
+   "apres": [
+    "ex_repaire_yeti"
+   ],
+   "taches": [
+    [
+     "kill",
+     "block_factorys_bosses:yeti",
+     1
+    ]
+   ],
+   "xp": 300,
+   "taille": 1.5,
+   "note": "lâche le gant de Skor"
+  },
+  {
+   "cle": "ex_gant_glace",
+   "repere": "Le gant de Skor",
+   "icone": "block_factorys_bosses:ice_gauntlet",
+   "x": 12.5,
+   "y": 15.5,
+   "apres": [
+    "ex_skor"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:ice_gauntlet",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lâché par Skor"
+  },
+  {
+   "cle": "ex_oeil_maudit",
+   "repere": "L'œil de la malédiction",
+   "icone": "cataclysm:cursed_eye",
+   "x": 8.5,
+   "y": 17.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:cursed_eye",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "œil de l'Ender au centre, 4 lingots d'or aux coins, 2 membranes de phantom, 1 os, 1 chair putréfiée ; lancé, il mène à la prison gelée"
+  },
+  {
+   "cle": "ex_prison",
+   "repere": "La prison gelée",
+   "icone": "minecraft:blue_ice",
+   "x": 10.5,
+   "y": 17.5,
+   "apres": [
+    "ex_oeil_maudit"
+   ],
+   "taches": [
+    [
+     "structure",
+     "cataclysm:frosted_prison",
+     "Entrer dans la prison gelée"
+    ]
+   ],
+   "xp": 80,
+   "note": "structure cataclysm:frosted_prison, dans les plaines enneigées ; la pierre tombale maudite qui appelle le boss est tout en bas"
+  },
+  {
+   "cle": "ex_maledictus",
+   "repere": "Maledictus",
+   "icone": "cataclysm:cursed_tombstone",
+   "x": 12.5,
+   "y": 17.5,
+   "apres": [
+    "ex_prison"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:maledictus",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 1.5,
+   "note": "clic droit sur la pierre tombale maudite ; si elle répond « Its power is still weak », elle n'est pas prête ; lâche des lingots de cursium"
+  },
+  {
+   "cle": "ex_cursium",
+   "repere": "Le cursium",
+   "icone": "cataclysm:cursium_ingot",
+   "x": 14.5,
+   "y": 17.5,
+   "apres": [
+    "ex_maledictus"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:cursium_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lâché par Maledictus ; 9 lingots = 1 bloc"
+  },
+  {
+   "cle": "ex_cursium_armure",
+   "repere": "L'armure de cursium",
+   "icone": "cataclysm:cursium_chestplate",
+   "x": 16.5,
+   "y": 17.5,
+   "apres": [
+    "ex_cursium"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:cursium_chestplate",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forgeron : pièce en netherite + lingot de cursium + gabarit de cursium (6 lingots d'or, 2 d'acier noir, gabarit de netherite)"
+  },
+  {
+   "cle": "ex_cursium_arme",
+   "repere": "Le Soul Render",
+   "icone": "cataclysm:soul_render",
+   "x": 16.5,
+   "y": 19.5,
+   "apres": [
+    "ex_cursium"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:soul_render",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "3 lingots de cursium et 2 d'acier noir ; autres armes : cursed_bow, the_annihilator"
   }
  ],
  "rappels": [
@@ -1211,6 +1530,31 @@
    "quete": "y_invoker",
    "x": -11,
    "y": 2
+  },
+  {
+   "quete": "p_palier2",
+   "x": 6,
+   "y": 17.5
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/unpacked.png",
+   "x": -7.75,
+   "y": -9.25,
+   "h": 4
+  },
+  {
+   "image": "handcrafted:textures/painting/green_woods.png",
+   "x": 3.38,
+   "y": 20.5,
+   "h": 3.5
+  },
+  {
+   "image": "spawn:textures/painting/the_reptile.png",
+   "x": 12.0,
+   "y": -7.0,
+   "h": 3
   }
  ]
 }

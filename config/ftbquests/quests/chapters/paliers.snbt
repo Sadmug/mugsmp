@@ -131,6 +131,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0EF3891D28C11F0F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 		{
@@ -177,6 +183,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "54B68A48F4464232"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
 				}
 			]
 		}
@@ -583,6 +595,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5FD660D9BA249974"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -638,6 +656,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "43701DFC4A60E56D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
 				}
 			]
 		}
@@ -966,6 +990,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "6FBAA5C01337B15F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -1030,6 +1060,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "49354EE32302BE02"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
 				}
 			]
 		}
@@ -1169,6 +1205,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7372216603C8AB65"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -1271,10 +1313,33 @@
 						count: 1
 					}
 				}
+				{
+					id: "422909545E6F3F50"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 	]
 	quest_links: [ ]
-	images: [ ]
+	images: [
+		{
+			image: "mugsmp:textures/painting/p_4x2_2.png"
+			x: 7.75d
+			y: -6.5d
+			width: 7.0d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/endboss.png"
+			x: 24.25d
+			y: 4.5d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "350932B368E9E952"
 }

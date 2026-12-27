@@ -122,6 +122,24 @@ for (const nom of fs.readdirSync(chapitres)) {
   }
 }
 for (const boss of Object.keys(table)) assert.deepEqual([...table[boss]].sort(), (livre[boss] || []).sort(), boss)
+// Niveaux des modèles de données : les numéros du livre, et une seule commande par niveau atteint.
+{
+  let filtre, change
+  const envois = []
+  const monde = vm.createContext({PlayerEvents: {inventoryChanged: (objet, f) => { filtre = objet; change = f }}, Java: {loadClass: () => ({getData: pile => pile.donnees})}})
+  vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/quetes_modeles.js', 'utf8'), monde)
+  const taches = [...vm.runInContext('MUGSMP_MODELES_NIVEAUX', monde)].map(n => n.tache)
+  const chapitre = fs.readFileSync(chapitres + 'simulations.snbt', 'utf8')
+  for (const tache of taches) assert.match(chapitre, new RegExp('\\{[^{}]*id: "' + tache + '"[^{}]*type: "custom"|\\{[^{}]*type: "custom"[^{}]*id: "' + tache + '"'), tache)
+  assert.equal(filtre, 'hostilenetworks:data_model')
+  const tenir = (donnees, creatif = false) => change({item: {donnees}, player: {username: 'ana', isCreative: () => creatif, isSpectator: () => false}, server: {runCommandSilent: x => envois.push(x)}})
+  tenir(5); tenir(1254, true)
+  assert.equal(envois.length, 0)
+  tenir(60); tenir(60)
+  assert.deepEqual(envois, taches.slice(0, 2).map(t => 'ftbquests change_progress ana complete ' + t))
+  tenir(2000)
+  assert.equal(envois.length, 4)
+}
 const commandes = []
 const joueur = (username, x, dimension = 'nether', mode = '') => ({
   username, x, y: 0, z: 0, level: {dimension}, isCreative: () => mode === 'creatif', isSpectator: () => mode === 'spectateur'

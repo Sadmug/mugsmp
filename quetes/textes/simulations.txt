@@ -1,0 +1,743 @@
+# Textes du chapitre « simulations » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:simulations]
+titre: Simulations
+sous-titre:
+
+
+[hn_debut]
+# tâche : obtenir hostilenetworks:deep_learner x1
+# note : obsidienne, répéteurs, redstone, vitre ; porte 4 modèles qui apprennent à chaque créature tuée
+titre: L'apprenant profond
+sous-titre:
+la petite tablette qui apprend toute seule, glisse jusqu'à 4 modèles dedans, garde-la sur toi et tape des mobs, elle prend des notes
+
+
+[hn_cadre]
+# tâche : obtenir hostilenetworks:blank_data_model x1
+# après : hn_debut
+# note : argile, répéteur, redstone, pierre lisse, or ; clic droit sur une créature pour choisir le modèle
+titre: Le cadre de modèle
+sous-titre:
+le cadre vide, clic droit sur n'importe quelle bestiole avec et il devient son modèle
+
+
+[hn_modele]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_cadre
+# note : clic droit avec le cadre sur une créature, puis le ranger dans l'apprenant profond
+titre: Le premier modèle
+sous-titre:
+t'as ton premier modèle, range-le direct dans l'apprenant profond sinon il apprend rien du tout
+
+
+[hn_t_basique]
+# tâche : case à cocher
+# après : hn_modele
+# note : 6 données : tuer la créature avec l'apprenant profond sur soi ; le modèle doit repasser dans l'inventaire
+titre: Modèle basique
+sous-titre:
+6 données et ton modèle devient basique, tkt ça va vite, c'est le minimum pour la chambre
+1. mets le modèle dans l'apprenant profond
+2. garde l'apprenant sur toi et tue la créature du modèle
+3. ressors le modèle dans ton inventaire pour valider la quête
+
+
+[hn_t_avance]
+# tâche : case à cocher
+# après : hn_t_basique
+# note : 54 données
+titre: Modèle avancé
+sous-titre:
+54 données, là ton modèle commence à capter comment le mob fonctionne
+
+
+[hn_t_superieur]
+# tâche : case à cocher
+# après : hn_t_avance
+# note : 354 données
+titre: Modèle supérieur
+sous-titre:
+354 données, monte-toi une ferme à mobs mais donne le dernier coup toi-même, sinon ça compte pas
+
+
+[hn_t_conscient]
+# tâche : case à cocher
+# après : hn_t_superieur
+# note : 1254 données : la chambre ne rate plus aucune prédiction
+titre: Modèle conscient
+sous-titre:
+1254 données, ton modèle a genre une âme mtn, la chambre rate plus jamais avec lui
+
+
+[hn_matrice]
+# tâche : obtenir hostilenetworks:prediction_matrix x16
+# après : hn_debut
+# note : fer, or, vitres, argile ; une par simulation
+titre: La matrice de prédiction
+sous-titre:
+le carburant des simulations, il en part une à chaque fois donc fais-en un bon paquet
+
+
+[hn_chambre]
+# tâche : obtenir hostilenetworks:sim_chamber x1
+# après : hn_matrice, p_palier2
+# note : palier 2 ; perles de l'Ender, comparateur, lapis, obsidienne ; électricité ; un modèle basique au moins
+titre: La chambre de simulation
+sous-titre:
+la matrix version minecraft, elle simule des mobs sans que t'aies à lever ton épée
+1. pose-la et branche-la à l'électricité
+2. mets un modèle au moins basique dedans
+3. ajoute des matrices de prédiction et laisse tourner
+
+
+[hn_prediction]
+# tâche : obtenir hostilenetworks:prediction x1
+# après : hn_chambre, hn_t_basique
+# note : une simulation dure 15 secondes ; plus le modèle est avancé, moins elle rate
+titre: La première prédiction
+sous-titre:
+15 secondes par simulation, si ça rate c'est que ton modèle est encore trop bête, fais-le monter
+
+
+[hn_fabricateur]
+# tâche : obtenir hostilenetworks:loot_fabricator x1
+# après : hn_prediction, p_palier3
+# note : palier 3 ; netherite, diamants, or, comparateur ; change une prédiction en objets au choix
+titre: Le fabricateur de butin
+sous-titre:
+donne-lui une prédiction et choisis ton loot dans la liste, c'est amazon mais sans payer
+
+
+[hn_directive]
+# tâche : obtenir hostilenetworks:fab_directive x1
+# après : hn_fabricateur
+# note : clic droit pour copier les choix d'un fabricateur, accroupi pour les coller
+titre: La directive de fabrication
+sous-titre:
+clic droit sur un fabricateur pour copier ses choix, accroupi clic droit pour les coller sur un autre, le ctrl c ctrl v des flemmards
+
+
+[hn_centre]
+# tâche : obtenir hostilenetworks:data_center x1
+# après : hn_directive, p_palier4
+# note : palier 4 ; chambre, fabricateur, étoile du Nether, éclats d'écho ; 25 modèles à la fois
+titre: Le centre de données
+sous-titre:
+25 modèles qui tournent en même temps, la salle des serveurs de la nasa
+1. fabrique le bloc ici
+2. construis la coque de la quête d'après
+3. branche les ports et remplis de modèles
+
+
+[hn_ports]
+# tâche : obtenir hostilenetworks:data_center_io_port x4
+# après : hn_centre
+# note : remplacent un bloc de verre ; clic droit : énergie, modèles, entrées, sorties
+titre: Les ports d'entrée et de sortie
+sous-titre:
+remplace des blocs de verre de la coque par des ports, puis clic droit dessus pour choisir énergie, modèles, entrées ou sorties
+
+
+[hn_coque]
+# tâche : obtenir minecraft:obsidian x49
+# tâche : obtenir minecraft:black_stained_glass x164
+# après : hn_centre
+# note : cube creux de 7 x 7 x 7 : sol en obsidienne, murs et plafond en verre noir, le centre dans le mur du bas, tourné vers l'extérieur
+titre: La coque
+sous-titre:
+un gros cube creux de 7 par 7 par 7
+1. un sol plein en obsidienne
+2. les murs et le plafond en verre noir
+3. le centre de données dans le mur du bas, tourné vers l'extérieur
+laisse bien tout vide à l'intérieur
+
+
+[hn_g_overworld]
+# tâche : obtenir hostilenetworks:overworld_prediction x8
+# après : hn_prediction
+# note : donne du fer, de la poudre à canon, des os, de la chair, de la prismarine
+titre: Matière de la surface
+sous-titre:
+la matière de surface se transforme en fer, os, poudre à canon, chair ou prismarine, le couteau suisse du loot
+
+
+[hn_g_nether]
+# tâche : obtenir hostilenetworks:nether_prediction x8
+# après : hn_prediction
+# note : quatre prédictions de la surface autour d'une netherrack ; donne or, bâtons de blaze, larmes de ghast, verrues
+titre: Matière du Nether
+sous-titre:
+pas encore de mobs du nether? quatre prédictions de la surface autour d'une netherrack et ça passe crème
+
+
+[hn_g_twilight]
+# tâche : obtenir hostilenetworks:twilight_prediction x8
+# après : hn_prediction
+# note : créatures de la Twilight Forest ; donne steeleaf, liveroot, torchberries
+titre: Matière du crépuscule
+sous-titre:
+chaque créature de la twilight forest en donne, parfait pour la steeleaf et les racines vivantes sans y retourner
+
+
+[hn_g_end]
+# tâche : obtenir hostilenetworks:end_prediction x8
+# après : hn_prediction, p_palier3
+# note : créatures de l'End et endermen ; donne perles, pierre de l'End, chorus
+titre: Matière de l'End
+sous-titre:
+endermen et compagnie, ça te sort des perles et du chorus à la chaîne
+
+
+[hn_m_chicken]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Poulet
+sous-titre:
+commence par le plus facile, le poulet va pas trop se débattre
+
+
+[hn_m_cow]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Vache
+sous-titre:
+clic droit sur une vache, elle comprend rien et toi t'as du cuir à vie
+
+
+[hn_m_mooshroom]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Champimeuh
+sous-titre:
+la vache champignon des îles, attrape son modèle avant de la traire
+
+
+[hn_m_pig]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Cochon
+sous-titre:
+le cochon, du bacon infini en théorie, en pratique aussi
+
+
+[hn_m_sheep]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Mouton
+sous-titre:
+fais pas le mouton, prends son modèle comme tout le monde
+
+
+[hn_m_rabbit]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Lapin
+sous-titre:
+bonne chance pour cliquer sur un lapin qui saute partout
+
+
+[hn_m_polar_bear]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Ours polaire
+sous-titre:
+l'ours blanc, si y'a son petit à côté clique vite et cours encore plus vite
+
+
+[hn_m_snow_golem]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Golem de neige
+sous-titre:
+deux blocs de neige et une citrouille, tu le construis et tu le scannes, trop facile
+
+
+[hn_m_bat]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Chauve-souris
+sous-titre:
+la chauve-souris qui vole n'importe comment, vise bien ou coince-la dans un coin
+
+
+[hn_m_cod]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Morue
+sous-titre:
+une morue c'est petit et ça bouge, prends une potion ou une grande respiration
+
+
+[hn_m_squid]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Poulpe
+sous-titre:
+l'encre à volonté pour tous tes livres que t'écriras jamais
+
+
+[hn_m_glow_squid]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Poulpe luisant
+sous-titre:
+le poulpe qui brille dans les grottes sous l'eau, au moins lui tu le vois arriver
+
+
+[hn_c_animaux]
+# tâche : obtenir hostilenetworks:overworld_prediction x64
+# après : hn_m_chicken, hn_m_cow, hn_m_mooshroom, hn_m_pig, hn_m_sheep, hn_m_rabbit, hn_m_polar_bear, hn_m_snow_golem, hn_m_bat, hn_m_cod, hn_m_squid, hn_m_glow_squid
+# note : 12 modèles
+titre: Tous les animaux
+sous-titre:
+12 modèles et un gros tas de matière de surface, t'as ton zoo virtuel
+
+
+[hn_m_zombie]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Zombie
+sous-titre:
+le classique, parfait pour apprendre comment tout ça marche
+
+
+[hn_m_skeleton]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Squelette
+sous-titre:
+clic droit sur un squelette sans te prendre une flèche, niveau expert
+
+
+[hn_m_creeper]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Creeper
+sous-titre:
+approche-toi d'un creeper, clique, et pars, réfléchis pas
+
+
+[hn_m_spider]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Araignée
+sous-titre:
+de la ficelle et des yeux en illimité, tant pis si t'as peur des araignées
+
+
+[hn_m_slime]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Slime
+sous-titre:
+fini de courir dans les marais les soirs de pleine lune pour trois boules de slime
+
+
+[hn_m_drowned]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Noyé
+sous-titre:
+le zombie qui sait nager, vise ceux près du bord
+
+
+[hn_m_phantom]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Phantom
+sous-titre:
+dors pas pendant trois nuits et il viendra tout seul te chercher, trkl
+
+
+[hn_m_witch]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Sorcière
+sous-titre:
+elle te balance des potions pendant que tu cliques, garde du lait
+
+
+[hn_m_breeze]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Breeze
+sous-titre:
+il est dans les chambres d'épreuve et il tient pas en place, bon courage
+
+
+[hn_m_guardian]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Gardien
+sous-titre:
+file au monument avec de quoi respirer, son laser pardonne pas
+
+
+[hn_m_elder_guardian]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Grand gardien
+sous-titre:
+le papi du monument, y'en a que trois par monument donc clique avant de taper
+
+
+[hn_m_vindicator]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+titre: Vindicateur
+sous-titre:
+le mec à la hache des manoirs, clic droit puis bouclier direct
+
+
+[hn_m_evoker]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+# note : le fabricateur en tire des totems
+titre: Évocateur
+sous-titre:
+le plus rentable de tous, le fabricateur en tire des totems, oui des totems
+
+
+[hn_m_iron_golem]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele
+# note : le fabricateur en tire du fer
+titre: Golem de fer
+sous-titre:
+la ferme à fer sans les villageois qui gueulent, le voisinage te remercie
+
+
+[hn_c_monstres]
+# tâche : obtenir hostilenetworks:prediction x64
+# après : hn_m_zombie, hn_m_skeleton, hn_m_creeper, hn_m_spider, hn_m_slime, hn_m_drowned, hn_m_phantom, hn_m_witch, hn_m_breeze, hn_m_guardian, hn_m_elder_guardian, hn_m_vindicator, hn_m_evoker, hn_m_iron_golem
+# note : 14 modèles
+titre: Tous les monstres
+sous-titre:
+14 modèles et 64 prédictions au choix, tu fais trembler personne mais t'es riche
+
+
+[hn_m_blaze]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+titre: Blaze
+sous-titre:
+des bâtons de blaze sans prendre feu, c'est ça le progrès
+
+
+[hn_m_ghast]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+titre: Ghast
+sous-titre:
+il est à trois kilomètres en l'air, attends qu'il s'approche ou attrape-le au grappin
+
+
+[hn_m_hoglin]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+titre: Hoglin
+sous-titre:
+le cochon version énervée, clique avant qu'il te catapulte
+
+
+[hn_m_magma_cube]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+titre: Cube de magma
+sous-titre:
+le slime mais en chaud, cherche-le dans les deltas de basalte
+
+
+[hn_m_wither_skeleton]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+titre: Wither squelette
+sous-titre:
+le meilleur modèle pour pas passer ta vie à farmer des crânes
+
+
+[hn_m_zombified_piglin]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+titre: Piglin zombifié
+sous-titre:
+clic droit ça va, clic gauche et t'as tout le quartier sur le dos
+
+
+[hn_m_wither]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_nether
+# note : 8192 FE par tick : une centrale est nécessaire
+titre: Wither
+sous-titre:
+8192 FE par tick, prévois une vraie centrale sinon ta base passe en mode bougie
+
+
+[hn_c_nether]
+# tâche : obtenir hostilenetworks:nether_prediction x64
+# après : hn_m_blaze, hn_m_ghast, hn_m_hoglin, hn_m_magma_cube, hn_m_wither_skeleton, hn_m_zombified_piglin, hn_m_wither
+# note : 7 modèles
+titre: Les démons du Nether
+sous-titre:
+les 7 modèles du nether et 64 matières, même le diable a quitté le groupe
+
+
+[hn_m_enderman]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_end
+titre: Enderman
+sous-titre:
+le regarde pas dans les yeux, vise les pieds et clique
+
+
+[hn_m_shulker]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_end
+titre: Shulker
+sous-titre:
+il est collé à son mur il bouge pas, le modèle le plus chill de l'end
+
+
+[hn_m_ender_dragon]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_end
+# note : donne du souffle de dragon, pas d'œuf
+titre: Ender Dragon
+sous-titre:
+attends que le dragon se pose sur la fontaine pour cliquer, ça donne du souffle mais pas d'oeuf faut pas rêver
+
+
+[hn_m_warden]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_end
+titre: Warden
+sous-titre:
+clic droit sur un warden, mdr bonne chance frère
+
+
+[hn_c_end]
+# tâche : obtenir hostilenetworks:end_prediction x64
+# après : hn_m_enderman, hn_m_shulker, hn_m_ender_dragon, hn_m_warden
+# note : 4 modèles
+titre: Les créatures du vide
+sous-titre:
+4 modèles, un dragon et un warden dans ta poche, respect
+
+
+[hn_m_deer]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Cerf
+sous-titre:
+le cerf de la twilight, tout mignon et tout gentil
+
+
+[hn_m_raven]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Corbeau
+sous-titre:
+le corbeau, il s'envole au moindre bruit alors avance doucement
+
+
+[hn_m_kobold]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Kobold
+sous-titre:
+un petit truc accro au pain, jettes-en un par terre et scanne-le pendant qu'il se barre avec
+
+
+[hn_m_goblin]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Chevalier gobelin
+sous-titre:
+il est caché dans les couloirs de la forteresse des gobelins, passe par derrière
+
+
+[hn_m_redcap]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Redcap
+sous-titre:
+un nain avec un bonnet et une pioche, il est pas venu pour miner
+
+
+[hn_m_skeleton_druid]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Squelette druide
+sous-titre:
+le squelette écolo, il balance de la magie nature au lieu de flèches
+
+
+[hn_m_naga]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Naga
+sous-titre:
+premier boss du coin, clique dessus quand elle est sonnée contre un mur
+
+
+[hn_m_death_tome]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Livre maudit
+sous-titre:
+un livre qui mord, voilà pourquoi je lis pas
+
+
+[hn_m_lich]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Liche du crépuscule
+sous-titre:
+en haut de sa tour, choisis la vraie liche et pas ses copies
+
+
+[hn_m_minotaur]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Minotaure
+sous-titre:
+un taureau avec une hache dans un labyrinthe, grec antique vibes
+
+
+[hn_m_fire_beetle]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Scarabée de feu
+sous-titre:
+un scarabée lance-flammes, clique de côté pas en face
+
+
+[hn_m_minoshroom]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Minoshroom
+sous-titre:
+le boss du labyrinthe, moitié taureau moitié champignon et 100 pourcent énervé
+
+
+[hn_m_helmet_crab]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Crabe à casque
+sous-titre:
+un crabe caché dans un casque, honnêtement bon plan de sa part
+
+
+[hn_m_wraith]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Spectre
+sous-titre:
+le fantôme de la colline aux tombes, il passe à travers les murs donc surveille ton dos
+
+
+[hn_m_hydra]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Hydre
+sous-titre:
+plusieurs têtes et toutes de mauvaise humeur, clique de loin sur le corps
+
+
+[hn_m_towerwood_borer]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Foreur de la tour
+sous-titre:
+le ver qui sort du bois de la tour noire, la termite de l'enfer
+
+
+[hn_m_carminite_golem]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Golem de carminite
+sous-titre:
+le gros golem de la tour noire, lent mais ça pique
+
+
+[hn_m_ur_ghast]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Ur-Ghast
+sous-titre:
+le ghast géant au sommet de la tour noire, il pleure et ça fait mal
+
+
+[hn_m_winter_wolf]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Loup d'hiver
+sous-titre:
+un loup qui souffle du froid, non on peut pas le caresser
+
+
+[hn_m_yeti]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Yéti
+sous-titre:
+le petit yéti, il t'attrape et te lance comme un frisbee
+
+
+[hn_m_alpha_yeti]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Yéti alpha
+sous-titre:
+la version papa, attends qu'il soit fatigué de lancer des glaçons
+
+
+[hn_m_stable_ice_core]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Noyau de glace
+sous-titre:
+un bloc de glace qui flotte et qui tire, me demande pas
+
+
+[hn_m_snow_queen]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Reine des neiges
+sous-titre:
+libérée délivrée mais elle elle rigole pas, clique entre deux attaques
+
+
+[hn_m_troll]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Troll
+sous-titre:
+le troll des grottes des hauts plateaux, un vrai, pas celui du discord
+
+
+[hn_m_giant]
+# tâche : obtenir hostilenetworks:data_model x1
+# après : hn_modele, p_twilight
+titre: Géant
+sous-titre:
+lui tu peux pas le rater, il fait la taille d'un immeuble
+
+
+[hn_c_crepuscule]
+# tâche : obtenir hostilenetworks:twilight_prediction x64
+# après : hn_m_deer, hn_m_raven, hn_m_kobold, hn_m_goblin, hn_m_redcap, hn_m_skeleton_druid, hn_m_naga, hn_m_death_tome, hn_m_lich, hn_m_minotaur, hn_m_fire_beetle, hn_m_minoshroom, hn_m_helmet_crab, hn_m_wraith, hn_m_hydra, hn_m_towerwood_borer, hn_m_carminite_golem, hn_m_ur_ghast, hn_m_winter_wolf, hn_m_yeti, hn_m_alpha_yeti, hn_m_stable_ice_core, hn_m_snow_queen, hn_m_troll, hn_m_giant
+# note : 25 modèles
+titre: Le bestiaire du crépuscule
+sous-titre:
+25 modèles, toute la twilight forest dans tes machines, t'es officiellement un malade
+

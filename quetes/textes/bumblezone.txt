@@ -59,7 +59,7 @@ une soupe sucrée-salée avec du dard dedans, wallah j'espère c'est digeste
 
 
 [bz_beehemoth]
-# tâche : case à cocher
+# tâche : Apprivoiser un béhémoth (validée par le succès the_bumblezone:beehemoth/tamed_beehemoth)
 # après : bz_seau_miel
 # note : avancement tamed_beehemoth (apprivoiser un beehemoth), placé après l'obtention du seau de miel
 titre: Le béhémoth
@@ -193,7 +193,7 @@ fabrique la boussole à miel et clique droit pour trouver des structures
 
 
 [bz_labyrinthe]
-# tâche : case à cocher
+# tâche : Entrer dans le labyrinthe d'alvéoles (validée en y entrant)
 # après : bz_boussole
 # note : structure cell_maze (avancement enter_cell_maze). L'avancement suivant, obtain_throne_honey_compass, y fait obtenir une boussole pointant vers le trône
 titre: Le labyrinthe d'alvéoles
@@ -211,7 +211,7 @@ la fleur cristalline des jardins suspendus permet même d'enchanter avec du miel
 
 
 [bz_reine]
-# tâche : case à cocher
+# tâche : Faire un premier échange avec la reine (validée par le succès the_bumblezone:the_queens_desire/the_beginning)
 # après : bz_labyrinthe
 # note : structure throne_pillar. Avancement the_beginning : premier échange avec la reine. Suite d'avancements the_queens_desire
 titre: La reine des abeilles
@@ -335,4 +335,796 @@ arène jaune nettoyée, l'essence de rayonnement brille fort et repousse les omb
 titre: L'essence de continuité
 sous-titre:
 arène blanche terminée, l'essence de continuité te sauve carrément d'une mort bête
+
+
+[bz_canon_plein]
+# tâche : Charger et tirer un canon plein d'abeilles (validée par le succès the_bumblezone:tools/bee_cannon_full)
+# après : bz_canon
+titre: Une volée d'abeilles
+sous-titre:
+remplis le canon d'abeilles et tire, c'est cruel mais elles ont l'air de kiffer
+
+
+[bz_cristaux_pleins]
+# tâche : Charger et tirer un canon plein de cristaux (validée par le succès the_bumblezone:tools/cystal_cannon_full)
+# après : bz_canon_cristal, bz_canon_plein
+titre: Une volée de cristaux
+sous-titre:
+le même délire mais avec des cristaux de miel, le fusil à pompe sucré
+
+
+[bz_lance_poison]
+# tâche : Empoisonner une cible avec la lance (validée par le succès the_bumblezone:stinger_spear/stinger_spear_poisoning)
+# après : bz_lance
+# note : lance avec l'enchantement Neurotoxine
+titre: La lance empoisonnée
+sous-titre:
+mets neurotoxine sur ta lance et pique quelqu'un, il va passer un sale moment
+
+
+[bz_lance_paralysie]
+# tâche : Paralyser une cible avec la lance (validée par le succès the_bumblezone:stinger_spear/stinger_spear_paralyzing)
+# après : bz_lance_poison
+# note : lance avec l'enchantement Neurotoxine
+titre: La lance paralysante
+sous-titre:
+toujours neurotoxine, des fois la cible bouge plus du tout, c'est là que tu cognes
+
+
+[bz_lance_loin]
+# tâche : Tuer une créature de très loin avec la lance (validée par le succès the_bumblezone:stinger_spear/stinger_spear_long_range_kill)
+# après : bz_lance_paralysie
+titre: Le lancer longue distance
+sous-titre:
+prends du recul, encore, encore un peu, et lance, si tu le tues tu peux faire les jo
+
+
+[bz_armure]
+# tâche : Avoir les quatre pièces et la lance à dard (validée par le succès the_bumblezone:armor/warrior_bee)
+# après : bz_casque, bz_plastron, bz_jambieres, bz_bottes, bz_lance
+# note : les quatre pièces d'armure d'abeille et la lance
+titre: La guerrière abeille
+sous-titre:
+casque, plastron, jambières, bottes et la lance à dard, maya l'abeille version commando
+
+
+[bz_vol]
+# tâche : Voler avec trois autres pièces portées (validée par le succès the_bumblezone:armor/bumble_bee_chestplate_max_flight)
+# après : bz_armure
+# note : plastron de bourdon et au moins trois autres pièces ou accessoires d'abeille
+titre: Le vol du bourdon
+sous-titre:
+porte le plastron du bourdon avec au moins trois autres pièces ou accessoires d'abeille et décolle chef
+
+
+[bz_vision]
+# tâche : Repérer 50 abeilles à la fois (validée par le succès the_bumblezone:armor/stingless_bee_helmet_super_sight)
+# après : bz_armure
+titre: La vision des abeilles
+sous-titre:
+avec le casque tu vois les abeilles de loin, repères-en 50 d'un coup, compte pas je te crois
+
+
+[bz_charpentiere]
+# tâche : Creuser 64 blocs accroupi avec les bottes (validée par le succès the_bumblezone:armor/carpenter_bee_boots_mined_blocks)
+# après : bz_armure
+# note : bûches, feuilles ou rayons ; accroupi avec les bottes
+titre: L'abeille charpentière
+sous-titre:
+garde les bottes, accroupis-toi et creuse 64 bûches, feuilles ou rayons, la pioche au chômage
+
+
+[bz_reine_beehemoth]
+# tâche : Atteindre l'amitié maximale avec un béhémoth (validée par le succès the_bumblezone:beehemoth/queen_beehemoth)
+# après : bz_beehemoth
+# note : 1000 points d'amitié
+titre: La reine béhémoth
+sous-titre:
+1000 points d'amitié avec ton béhémoth, nourris-le et sois sympa, à la fin c'est ta reine
+
+
+[bz_bouclier_max]
+# tâche : Forger le bouclier le plus solide (validée par le succès the_bumblezone:honey_crystal_shield/obtain_maxed_honey_crystal_shield)
+# après : bz_bouclier
+# note : réparations répétées à l'enclume
+titre: Le bouclier renforcé
+sous-titre:
+répare ton bouclier à l'enclume encore et encore, il devient plus solide à chaque fois
+
+
+[bz_boire_gelee]
+# tâche : Boire une bouteille de gelée royale (validée par le succès the_bumblezone:honey_bucket/drink_royal_jelly_bottle)
+# après : bz_gelee
+titre: Boire la gelée royale
+sous-titre:
+cul sec la gelée royale, y'a que les reines qui y ont droit normalement
+
+
+[bz_toile_redstone]
+# tâche : obtenir the_bumblezone:redstone_honey_web x1
+# après : bz_toile
+# note : toile de miel et redstone ; donne un signal quand on la traverse
+titre: La toile de miel redstone
+sous-titre:
+de la toile de miel avec de la redstone, elle donne un signal dès que quelqu'un passe dedans, parfait pour les pièges
+
+
+[bz_fleur_grande]
+# tâche : Faire grandir la fleur au maximum (validée par le succès the_bumblezone:crystalline_flower/grow_crystalline_flower)
+# après : bz_fleur
+# note : clic droit sur la fleur ; lui donner objets et expérience
+titre: Faire pousser la fleur
+sous-titre:
+clic droit sur la fleur, donne-lui tes objets inutiles et ton xp, elle grandit toute seule la gourmande
+
+
+[bz_fleur_livre]
+# tâche : Enchanter un livre avec la fleur (validée par le succès the_bumblezone:crystalline_flower/enchant_crystalline_flower)
+# après : bz_fleur_grande
+# note : enchantement qui coûte au moins 5 étages de la fleur
+titre: Enchanter avec la fleur
+sous-titre:
+quand elle est assez haute mets un livre et choisis l'enchantement, prends-en un qui coûte au moins 5 étages
+
+
+[bz_nid]
+# tâche : Fabriquer un nid d'abeilles (validée par le succès the_bumblezone:combs_and_wax/craft_beeswax_to_beehive)
+# après : bz_cire_ruche
+# note : cire de ruche et rayon de miel
+titre: Fabriquer un nid
+sous-titre:
+cire de ruche et rayon de miel, offre un toit à tes abeilles, c'est pas donné l'immobilier
+
+
+[bz_sculpter]
+# tâche : Voir toutes les sculptures de la cire (validée par le succès the_bumblezone:combs_and_wax/carve_carvable_wax)
+# après : bz_cire
+# note : cisailles ou épée sur la cire à sculpter
+titre: Sculpter la cire
+sous-titre:
+cisailles ou épée sur la cire à sculpter, clique jusqu'à voir tous les motifs, t'es un artiste
+
+
+[bz_sculpter_ancienne]
+# tâche : Sculpter de la cire ancienne (validée par le succès the_bumblezone:combs_and_wax/carve_ancient_wax)
+# après : bz_sculpter
+titre: La cire ancienne
+sous-titre:
+la même chose sur de la cire ancienne, le patrimoine on s'en fout visiblement
+
+
+[bz_bougie_potion]
+# tâche : obtenir the_bumblezone:potion_candle x1
+# après : bz_bougie
+# note : diffuse l'effet d'une potion autour d'elle
+titre: La bougie à potion
+sous-titre:
+une bougie qui diffuse l'effet d'une potion autour d'elle, allume et profite avec les potes
+
+
+[bz_bougie_melange]
+# tâche : Fabriquer une bougie avec 2 potions ou plus (validée par le succès the_bumblezone:candles/multi_potion_potion_candle)
+# après : bz_bougie_potion
+titre: Le mélange de potions
+sous-titre:
+mets deux potions ou plus dans la même bougie, l'encens de luxe
+
+
+[bz_bougie_ame]
+# tâche : Donner une flamme bleue à une bougie (validée par le succès the_bumblezone:candles/light_soul_super_candle)
+# après : bz_bougie
+# note : poser la bougie juste au-dessus de sable des âmes ou de terre des âmes, puis l'allumer
+titre: La flamme bleue
+sous-titre:
+pose ta bougie sur du sable ou de la terre des âmes puis allume-la, flamme bleue, ambiance cimetière
+
+
+[bz_bougies]
+# tâche : Avoir les 17 super bougies (validée par le succès the_bumblezone:candles/obtain_all_colored_super_candles)
+# après : bz_bougie_ame
+titre: Toutes les bougies
+sous-titre:
+les 17 super bougies, une pour chaque couleur et une de base, ton anniversaire va être long
+
+
+[bz_tas]
+# tâche : obtenir the_bumblezone:pile_of_pollen x4
+# après : bz_debut
+titre: Le tas de pollen
+sous-titre:
+du pollen en tas, si t'es allergique je suis désolé pour toi
+
+
+[bz_cache]
+# tâche : Se cacher dans un gros tas de pollen (validée par le succès the_bumblezone:pollen_pile/hide_in_pollen_pile)
+# après : bz_tas
+titre: Se cacher dans le pollen
+sous-titre:
+rentre dans un gros tas de pollen et bouge plus, personne te trouvera
+
+
+[bz_fouille]
+# tâche : Brosser les six tas de pollen suspects (validée par le succès the_bumblezone:pollen_pile/brush_pollen_pollen_suspicious)
+# après : bz_cache
+# note : le succès demande les six sortes de pollen suspect
+titre: Le pollen suspect
+sous-titre:
+prends un pinceau et brosse les six sortes de pollen suspect, indiana jones chez les abeilles
+
+
+[bz_polliniser]
+# tâche : Lancer du pollen sur une abeille (validée par le succès the_bumblezone:pollen_puff/pollen_puff_pollinate_bee)
+# après : bz_fouille
+titre: Polliniser une abeille
+sous-titre:
+lance une boule de pollen sur une abeille, elle fait la suite toute seule
+
+
+[bz_mallette]
+# tâche : obtenir the_bumblezone:buzzing_briefcase x1
+# après : bz_polliniser
+# note : coffres de la Bumblezone, pêche et reine des abeilles
+titre: La mallette bourdonnante
+sous-titre:
+une mallette pleine d'abeilles, dans les coffres du coin, à la pêche ou chez la reine
+
+
+[bz_variantes]
+# tâche : Capturer 14 abeilles rares dans la mallette (validée par le succès the_bumblezone:bees/variant_bee_briefcase_capture)
+# après : bz_mallette
+# note : 14 abeilles variantes dans une seule mallette
+titre: Quatorze abeilles rares
+sous-titre:
+14 abeilles rares différentes dans une seule mallette, le pokédex qui pique
+
+
+[bz_coiffe]
+# tâche : obtenir the_bumblezone:flower_headwear x1
+# après : bz_variantes
+# note : casque en cuir et fleurs ; attire les abeilles et protège dans le labyrinthe d'alvéoles
+titre: La coiffe de fleurs
+sous-titre:
+casque en cuir et quelques fleurs, les abeilles t'adorent et ça protège dans le labyrinthe d'alvéoles
+
+
+[bz_rootmin]
+# tâche : Changer la fleur d'un Rootmin (validée par le succès the_bumblezone:rootmin/rootmin_flower_swap)
+# après : bz_coiffe
+# note : avec une pièce d'armure d'abeille, clic droit fleur en main
+titre: Le Rootmin
+sous-titre:
+mets une pièce d'armure d'abeille et clic droit sur un rootmin avec une fleur, change-lui sa coupe
+
+
+[bz_slime]
+# tâche : Récolter le miel d'un slime de miel (validée par le succès the_bumblezone:honey_slime/honey_slime_harvest)
+# après : bz_rootmin
+titre: Le slime de miel
+sous-titre:
+un slime recouvert de miel, récolte-le comme un petit pot, il t'en voudra pas longtemps
+
+
+[bz_rideau]
+# tâche : Fabriquer un rideau de ficelle (validée par le succès the_bumblezone:decor/craft_string_curtain_recipe)
+# après : bz_slime
+# note : bloque les abeilles
+titre: Le rideau de ficelle
+sous-titre:
+un rideau de ficelle, toi tu passes, les abeilles non
+
+
+[bz_peche]
+# tâche : Pêcher un butin rare dans la Bumblezone (validée par le succès the_bumblezone:tools/fish_rare_loot)
+# après : bz_rideau
+titre: La pêche dans la ruche
+sous-titre:
+ta canne marche aussi dans la bumblezone, insiste jusqu'à sortir un truc rare
+
+
+[bz_sortie]
+# tâche : Quitter la Bumblezone par le haut ou le bas (validée par le succès the_bumblezone:teleportation/teleport_out_of_bumblezone)
+# après : bz_peche
+# note : passer tout en haut ou tout en bas de la dimension
+titre: Sortir de la ruche
+sous-titre:
+monte tout en haut ou descends tout en bas de la dimension et hop t'es dehors
+
+
+[bz_d_back_in_action]
+# tâche : Rendre leur dard à 12 abeilles (validée par le succès the_bumblezone:the_queens_desire/back_in_action)
+# après : bz_reine
+# note : dard en main sur une abeille qui vient de piquer
+titre: Sauver les abeilles
+sous-titre:
+rends leur dard à 12 abeilles qui viennent de piquer, clic droit avec un dard, t'es infirmier mtn
+
+
+[bz_d_crazy_trader]
+# tâche : Faire 128 échanges avec la reine (validée par le succès the_bumblezone:the_queens_desire/crazy_trader)
+# après : bz_reine
+titre: La folie du troc
+sous-titre:
+128 échanges avec la reine, là c'est plus du commerce c'est une relation
+
+
+[bz_d_fighting_the_swarm]
+# tâche : Tuer 8 poissons d'argent (validée par le succès the_bumblezone:the_queens_desire/fighting_the_swarm)
+# après : bz_reine
+titre: Contre les nuées
+sous-titre:
+8 poissons d'argent à écraser, la désinsectisation c'est un métier
+
+
+[bz_d_flooding_the_housing_market]
+# tâche : Fabriquer 6 ruches ou nids (validée par le succès the_bumblezone:the_queens_desire/flooding_the_housing_market)
+# après : bz_reine
+titre: Le marché du logement
+sous-titre:
+fabrique 6 ruches ou nids, t'es promoteur immobilier pour abeilles
+
+
+[bz_d_honey_drunk]
+# tâche : Boire 8 bouteilles de miel (validée par le succès the_bumblezone:the_queens_desire/honey_drunk)
+# après : bz_reine
+titre: Ivre de miel
+sous-titre:
+8 bouteilles de miel d'affilée, demain ça va être dur
+
+
+[bz_d_hungry_hungry_bees]
+# tâche : Nourrir des abeilles 48 fois (validée par le succès the_bumblezone:the_queens_desire/hungry_hungry_bees)
+# après : bz_reine
+# note : eau sucrée ou aliments au miel
+titre: Les abeilles affamées
+sous-titre:
+nourris des abeilles 48 fois, eau sucrée ou trucs au miel, elles disent jamais non
+
+
+[bz_d_love_bees]
+# tâche : Faire naître 8 bébés abeilles (validée par le succès the_bumblezone:the_queens_desire/love_bees)
+# après : bz_reine
+titre: L'amour des abeilles
+sous-titre:
+8 bébés abeilles, mets les fleurs et la petite musique
+
+
+[bz_d_otherworldly_mites]
+# tâche : Tuer 4 endermites (validée par le succès the_bumblezone:the_queens_desire/otherworldly_mites)
+# après : bz_reine
+titre: Les mites d'ailleurs
+sous-titre:
+tue 4 endermites, balance des perles de l'ender jusqu'à ce qu'il en sorte
+
+
+[bz_d_peak_inefficiency]
+# tâche : Tuer un Wither avec la lance à dard (validée par le succès the_bumblezone:the_queens_desire/peak_inefficiency)
+# après : bz_reine
+titre: Le comble de l'inefficacité
+sous-titre:
+tuer un wither avec la lance à dard, oui y'a mieux comme arme, c'est justement le but
+
+
+[bz_d_poison_warfare]
+# tâche : Tirer 32 dards à l'arc ou à l'arbalète (validée par le succès the_bumblezone:the_queens_desire/poison_warfare)
+# après : bz_reine
+titre: La guerre du poison
+sous-titre:
+tire 32 dards avec ton arc ou ton arbalète, les flèches c'est has been
+
+
+[bz_d_pollen_fight]
+# tâche : Toucher 24 cibles avec du pollen (validée par le succès the_bumblezone:the_queens_desire/pollen_fight)
+# après : bz_reine
+titre: La bataille de pollen
+sous-titre:
+touche 24 cibles avec des boules de pollen, une bataille de boules de neige mais ça éternue
+
+
+[bz_d_slimy_mitosis]
+# tâche : Faire naître 6 slimes de miel (validée par le succès the_bumblezone:the_queens_desire/slimy_mitosis)
+# après : bz_reine
+# note : ils aiment le sucre
+titre: La mitose gluante
+sous-titre:
+fais naître 6 slimes de miel, donne-leur du sucre et regarde ailleurs
+
+
+[bz_d_terror_fangs]
+# tâche : Tuer 16 araignées bleues (validée par le succès the_bumblezone:the_queens_desire/terror_fangs)
+# après : bz_reine
+titre: Les crocs de la terreur
+sous-titre:
+16 araignées bleues, celles des mines abandonnées, prends du lait pour le poison
+
+
+[bz_d_the_crazy_florist]
+# tâche : Faire pousser 8 fleurs avec du pollen (validée par le succès the_bumblezone:the_queens_desire/the_crazy_florist)
+# après : bz_reine
+# note : lancer du pollen sur des fleurs
+titre: Le fleuriste fou
+sous-titre:
+lance du pollen sur des fleurs jusqu'à en faire pousser 8, jardinage à distance
+
+
+[bz_d_the_great_dragon_slayer]
+# tâche : Tuer l'Ender Dragon en armure d'abeille complète (validée par le succès the_bumblezone:the_queens_desire/the_great_dragon_slayer)
+# après : bz_reine, p_dragon
+titre: Le tueur de dragon
+sous-titre:
+tue l'ender dragon en armure d'abeille complète, le dragon va pas s'en remettre
+
+
+[bz_d_too_many_legs]
+# tâche : Tuer 32 araignées (validée par le succès the_bumblezone:the_queens_desire/too_many_legs)
+# après : bz_reine
+# note : les araignées bleues ne comptent pas
+titre: Trop de pattes
+sous-titre:
+32 araignées normales, les bleues comptent pas ici, ça fait 256 pattes si t'as bien compté
+
+
+[bz_d_fin]
+# tâche : Finir tous les défis de la reine (validée par le succès the_bumblezone:the_queens_desire/journeys_end)
+# après : bz_d_back_in_action, bz_d_crazy_trader, bz_d_fighting_the_swarm, bz_d_flooding_the_housing_market, bz_d_honey_drunk, bz_d_hungry_hungry_bees, bz_d_love_bees, bz_d_otherworldly_mites, bz_d_peak_inefficiency, bz_d_poison_warfare, bz_d_pollen_fight, bz_d_slimy_mitosis, bz_d_terror_fangs, bz_d_the_crazy_florist, bz_d_the_great_dragon_slayer, bz_d_too_many_legs
+# note : clic droit sur la reine pour la récompense finale
+titre: Les désirs de la reine
+sous-titre:
+t'as fait tous les défis, clic droit sur la reine pour ta grosse récompense, elle est fière de toi
+
+
+[bz_s_bee_house]
+# tâche : Trouver : La maison des abeilles (validée en y entrant)
+# après : bz_boussole
+titre: La maison des abeilles
+sous-titre:
+une petite maison d'abeilles perdue dans la ruche, frappe avant d'entrer
+
+
+[bz_s_honey_fountain]
+# tâche : Trouver : La fontaine de miel (validée en y entrant)
+# après : bz_boussole
+titre: La fontaine de miel
+sous-titre:
+une fontaine qui coule du miel, amène des bouteilles vides
+
+
+[bz_s_goliath_honey_fountain]
+# tâche : Trouver : La fontaine géante (validée en y entrant)
+# après : bz_boussole
+titre: La fontaine géante
+sous-titre:
+la même fontaine mais pour les géants, amène des seaux cette fois
+
+
+[bz_s_honey_cave_room]
+# tâche : Trouver : La grotte de miel (validée en y entrant)
+# après : bz_boussole
+titre: La grotte de miel
+sous-titre:
+une salle cachée dans la roche en miel, écoute bien les murs
+
+
+[bz_s_hanging_garden]
+# tâche : Trouver : Le jardin suspendu (validée en y entrant)
+# après : bz_boussole
+titre: Le jardin suspendu
+sous-titre:
+un jardin accroché au plafond, regarde en haut pour une fois
+
+
+[bz_s_pollinated_stream]
+# tâche : Trouver : Le ruisseau pollinisé (validée en y entrant)
+# après : bz_boussole
+titre: Le ruisseau pollinisé
+sous-titre:
+un petit ruisseau plein de pollen, joli mais atchoum
+
+
+[bz_s_overgrown_flower]
+# tâche : Trouver : La fleur démesurée (validée en y entrant)
+# après : bz_boussole
+titre: La fleur démesurée
+sous-titre:
+une fleur de la taille d'un immeuble, tu peux pas la rater
+
+
+[bz_s_cherry_veteran_tree]
+# tâche : Trouver : Le vieux cerisier (validée en y entrant)
+# après : bz_boussole
+titre: Le vieux cerisier
+sous-titre:
+un très vieux cerisier, pose-toi dessous et respire deux minutes
+
+
+[bz_s_honey_slime_ranch]
+# tâche : Trouver : Le ranch des slimes (validée en y entrant)
+# après : bz_boussole
+titre: Le ranch des slimes
+sous-titre:
+le ranch des slimes de miel, yeehaw
+
+
+[bz_s_gazebuzz_cluster]
+# tâche : Trouver : Les kiosques (validée en y entrant)
+# après : bz_boussole
+titre: Les kiosques
+sous-titre:
+plusieurs petits kiosques, parfait pour un mariage d'abeilles
+
+
+[bz_s_honitel]
+# tâche : Trouver : L'honitel (validée en y entrant)
+# après : bz_boussole
+titre: L'honitel
+sous-titre:
+l'hôtel des abeilles, petit déj au miel midi miel et soir miel
+
+
+[bz_s_bumbling_beepartments]
+# tâche : Trouver : Les abeillements (validée en y entrant)
+# après : bz_boussole
+titre: Les abeillements
+sous-titre:
+des immeubles entiers d'abeilles, imagine le bruit chez les voisins
+
+
+[bz_s_subway]
+# tâche : Trouver : Le métro (validée en y entrant)
+# après : bz_boussole
+titre: Le métro
+sous-titre:
+un métro dans une ruche, lui au moins il est pas en grève
+
+
+[bz_s_dance_floor]
+# tâche : Trouver : La piste de danse (validée en y entrant)
+# après : bz_boussole
+titre: La piste de danse
+sous-titre:
+une piste de danse, les abeilles dansent pour se parler donc va leur dire un truc
+
+
+[bz_s_pirate_ship]
+# tâche : Trouver : Le bateau pirate (validée en y entrant)
+# après : bz_boussole
+titre: Le bateau pirate
+sous-titre:
+un bateau pirate en pleine ruche, cherche pas à comprendre et fouille
+
+
+[bz_s_cannon_range]
+# tâche : Trouver : Le champ de tir (validée en y entrant)
+# après : bz_boussole
+titre: Le champ de tir
+sous-titre:
+le stand de tir au canon, sors le tien et entraîne-toi
+
+
+[bz_s_candle_parkour]
+# tâche : Trouver : Le parcours de bougies (validée en y entrant)
+# après : bz_boussole
+titre: Le parcours de bougies
+sous-titre:
+un parcours de sauts entre les bougies, tombe pas tout le monde regarde
+
+
+[bz_s_battle_cubes]
+# tâche : Trouver : Les cubes de combat (validée en y entrant)
+# après : bz_boussole
+titre: Les cubes de combat
+sous-titre:
+des gros cubes faits pour se battre, choisis ton cube et ton adversaire
+
+
+[bz_s_stinger_spear_shrine]
+# tâche : Trouver : Le sanctuaire de la lance (validée en y entrant)
+# après : bz_boussole
+titre: Le sanctuaire de la lance
+sous-titre:
+le petit temple dédié à la lance à dard, un peu de respect
+
+
+[bz_s_ancient_shrine]
+# tâche : Trouver : L'ancien sanctuaire (validée en y entrant)
+# après : bz_boussole
+titre: L'ancien sanctuaire
+sous-titre:
+un vieux sanctuaire oublié, fouille bien les recoins
+
+
+[bz_s_ancient_hoops]
+# tâche : Trouver : Les anneaux anciens (validée en y entrant)
+# après : bz_boussole
+titre: Les anneaux anciens
+sous-titre:
+de grands anneaux anciens qui flottent, le quidditch des abeilles
+
+
+[bz_s_hive_temple]
+# tâche : Trouver : Le temple de la ruche (validée en y entrant)
+# après : bz_boussole
+titre: Le temple de la ruche
+sous-titre:
+le temple de la ruche, garde ton casque sur la tête quand même
+
+
+[bz_s_ice_monolith]
+# tâche : Trouver : Le monolithe de glace (validée en y entrant)
+# après : bz_boussole
+titre: Le monolithe de glace
+sous-titre:
+un bloc de glace énorme dans une ruche, quelqu'un a laissé la clim
+
+
+[bz_s_mite_fortress]
+# tâche : Trouver : La forteresse des mites (validée en y entrant)
+# après : bz_boussole
+titre: La forteresse des mites
+sous-titre:
+la forteresse des mites, y'en a partout, prends une arme qui tape large
+
+
+[bz_s_phantasm_aviary]
+# tâche : Trouver : La volière des phantoms (validée en y entrant)
+# après : bz_boussole
+titre: La volière des phantoms
+sous-titre:
+une volière pleine de phantoms, dors avant d'y aller
+
+
+[bz_s_throne_pillar]
+# tâche : Trouver : Le pilier du trône (validée en y entrant)
+# après : bz_boussole
+titre: Le pilier du trône
+sous-titre:
+un pilier avec le trône tout en haut, celui de la reine alors essuie tes pieds
+
+
+[bz_structures]
+# tâche : Entrer dans toutes les structures (validée par le succès the_bumblezone:structures/enter_all_structures)
+# après : bz_s_bee_house, bz_s_honey_fountain, bz_s_goliath_honey_fountain, bz_s_honey_cave_room, bz_s_hanging_garden, bz_s_pollinated_stream, bz_s_overgrown_flower, bz_s_cherry_veteran_tree, bz_s_honey_slime_ranch, bz_s_gazebuzz_cluster, bz_s_honitel, bz_s_bumbling_beepartments, bz_s_subway, bz_s_dance_floor, bz_s_pirate_ship, bz_s_cannon_range, bz_s_candle_parkour, bz_s_battle_cubes, bz_s_stinger_spear_shrine, bz_s_ancient_shrine, bz_s_ancient_hoops, bz_s_hive_temple, bz_s_ice_monolith, bz_s_mite_fortress, bz_s_phantasm_aviary, bz_s_throne_pillar, bz_labyrinthe
+# note : 32 structures, sanctuaires des essences compris
+titre: Toutes les structures
+sous-titre:
+toutes les structures de la ruche, 32 en comptant les sanctuaires, garde ta boussole à miel sous la main
+
+
+[bz_b_sugar_water_floor]
+# tâche : Entrer dans : Le fond d'eau sucrée (validée en y entrant)
+# après : bz_debut
+titre: Le fond d'eau sucrée
+sous-titre:
+tout en bas de la dimension, un océan d'eau sucrée, ça colle aux bottes
+
+
+[bz_b_hive_wall]
+# tâche : Entrer dans : Le mur de la ruche (validée en y entrant)
+# après : bz_debut
+titre: Le mur de la ruche
+sous-titre:
+le grand mur de la ruche, du rayon de miel à perte de vue
+
+
+[bz_b_hive_pillar]
+# tâche : Entrer dans : Les piliers de la ruche (validée en y entrant)
+# après : bz_debut
+titre: Les piliers de la ruche
+sous-titre:
+des piliers de ruche gigantesques, passe entre les deux et te perds pas
+
+
+[bz_b_pollinated_fields]
+# tâche : Entrer dans : Les champs pollinisés (validée en y entrant)
+# après : bz_debut
+titre: Les champs pollinisés
+sous-titre:
+les champs couverts de pollen, tout est jaune même toi mtn
+
+
+[bz_b_pollinated_pillar]
+# tâche : Entrer dans : Les piliers pollinisés (validée en y entrant)
+# après : bz_debut
+titre: Les piliers pollinisés
+sous-titre:
+des piliers et du pollen, le même délire mais à la verticale
+
+
+[bz_b_crystal_canyon]
+# tâche : Entrer dans : Le canyon de cristal (validée en y entrant)
+# après : bz_debut
+titre: Le canyon de cristal
+sous-titre:
+un canyon rempli de cristaux de miel, ça brille et ça pique
+
+
+[bz_b_floral_meadow]
+# tâche : Entrer dans : Les prairies fleuries (validée en y entrant)
+# après : bz_debut
+titre: Les prairies fleuries
+sous-titre:
+des prairies pleines de fleurs, le coin le plus instagrammable de la ruche
+
+
+[bz_b_bumbling_beepartments]
+# tâche : Entrer dans : Les abeillements (validée en y entrant)
+# après : bz_debut
+titre: Les abeillements
+sous-titre:
+le quartier des immeubles, oui ça compte comme un biome
+
+
+[bz_biomes]
+# tâche : Visiter tous les biomes de la Bumblezone (validée par le succès the_bumblezone:biomes/discover_all_biomes)
+# après : bz_b_sugar_water_floor, bz_b_hive_wall, bz_b_hive_pillar, bz_b_pollinated_fields, bz_b_pollinated_pillar, bz_b_crystal_canyon, bz_b_floral_meadow, bz_b_bumbling_beepartments
+# note : 8 biomes
+titre: Tous les biomes de la ruche
+sous-titre:
+les 8 biomes de la bumblezone visités, t'es plus un touriste t'as la carte de résident
+
+
+[bz_disques]
+# tâche : Avoir les 14 disques (validée par le succès the_bumblezone:music_discs/obtain_all_music_discs)
+# après : bz_reine
+# note : 14 disques, par la reine et la pêche
+titre: Les disques des abeilles
+sous-titre:
+les 14 disques, entre la reine et la pêche t'en as pour un moment, mais quelle playlist
+
+
+[bz_bannieres]
+# tâche : Avoir les 8 motifs (validée par le succès the_bumblezone:decor/obtain_all_banner_patterns)
+# après : bz_reine
+# note : 8 motifs, par la reine, le pollen suspect et les sanctuaires
+titre: Les motifs de bannière
+sous-titre:
+les 8 motifs de bannière, chez la reine, dans le pollen suspect et dans les sanctuaires
+
+
+[bz_rideaux]
+# tâche : Avoir les 16 rideaux (validée par le succès the_bumblezone:decor/obtain_all_string_curtains)
+# après : bz_rideau
+# note : 16 couleurs
+titre: Tous les rideaux
+sous-titre:
+16 rideaux pour 16 couleurs, valérie damidot serait fière
+
+
+[bz_vent]
+# tâche : obtenir the_bumblezone:windy_air x1
+# après : bz_reine
+# note : par troc avec la reine
+titre: L'air venteux
+sous-titre:
+un bloc d'air qui pousse tout ce qui passe dedans, fais du troc avec la reine pour l'avoir
+
+
+[bz_infusion]
+# tâche : Consommer l'essence des abeilles (validée par le succès the_bumblezone:essence/bee_essence_infusion)
+# après : bz_essence
+titre: Consommer l'essence
+sous-titre:
+consomme l'essence des abeilles, à partir de là t'es un peu de la famille
+
+
+[bz_sanctuaire]
+# tâche : Entrer dans un sanctuaire sempiternel (validée par le succès the_bumblezone:structures/enter_sempiternal_sanctum)
+# après : bz_infusion
+# note : seulement après avoir consommé l'essence des abeilles
+titre: Le sanctuaire sempiternel
+sous-titre:
+la porte s'ouvre seulement si t'as consommé l'essence des abeilles, derrière y'a des vraies épreuves
+
+
+[bz_six_essences]
+# tâche : Gagner le défi rouge (validée par le succès the_bumblezone:essence/essence_raging)
+# tâche : Gagner le défi violet (validée par le succès the_bumblezone:essence/essence_knowing)
+# tâche : Gagner le défi bleu (validée par le succès the_bumblezone:essence/essence_calming)
+# tâche : Gagner le défi vert (validée par le succès the_bumblezone:essence/essence_life)
+# tâche : Gagner le défi jaune (validée par le succès the_bumblezone:essence/essence_radiance)
+# tâche : Gagner le défi blanc (validée par le succès the_bumblezone:essence/essence_continuity)
+# après : bz_ess_rouge, bz_ess_violet, bz_ess_bleu, bz_ess_vert, bz_ess_jaune, bz_ess_blanc
+# note : un défi par couleur de sanctuaire
+titre: Les six essences
+sous-titre:
+un défi par couleur, rouge, violet, bleu, vert, jaune et blanc, gagne les six et la ruche te doit tout
 

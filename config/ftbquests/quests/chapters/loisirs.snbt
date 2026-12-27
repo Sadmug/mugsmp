@@ -471,6 +471,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3A16860561D630CD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -573,6 +579,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "23C561A7C823C74B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
 				}
 			]
 		}
@@ -1568,6 +1580,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0745DC5A3A7550A6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -2523,6 +2541,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/pigscene.png"
+			x: -9.25d
+			y: -7.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/capybara_spa.png"
+			x: 0.25d
+			y: 7.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/donkey_kong.png"
+			x: 9.5d
+			y: -8.5d
+			width: 4.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "73C988AC05DA6930"
 }

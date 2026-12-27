@@ -2,7 +2,7 @@
 	id: "22D61673A6AAA784"
 	filename: "undergarden"
 	group: "3573318901C42FF5"
-	order_index: 11
+	order_index: 14
 	icon: {
 		id: "undergarden:catalyst"
 		count: 1
@@ -1481,7 +1481,9 @@
 			tasks: [
 				{
 					id: "2537936CFB8568E2"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "undergarden:undergarden/stoneborn_trade"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -1489,6 +1491,24 @@
 					id: "4DAF984419D38430"
 					type: "xp"
 					xp: 40
+				}
+				{
+					id: "5B18D91D03B6407F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0A23B6EEEAE2990B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1694,6 +1714,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "49B2A93E336EECD8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -1944,6 +1970,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0690D591F61E8F3D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -2004,6 +2036,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1D24DBED6FFF5234"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -2063,6 +2101,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0E52B22826BBC125"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -2128,6 +2172,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0CA8B9A21722BB4E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -2146,7 +2196,9 @@
 			tasks: [
 				{
 					id: "3DE4BCFC0441F440"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "undergarden:undergarden/summon_minion"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -2154,6 +2206,33 @@
 					id: "7936E676DE216A56"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "0E4A1EA819F52CAB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3D1B983002D1D4F0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2DBFEB1EFDBC7A69"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2202,6 +2281,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2C3D49AFB2669A52"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -2309,6 +2394,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7015EE34CE191EE7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -2379,6 +2470,23 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "mcwpaintings:textures/painting/mystery_cave.png"
+			x: 2.0d
+			y: -7.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "hybrid_aquatic:textures/painting/chasm.png"
+			x: 18.17d
+			y: 4.0d
+			width: 2.667d
+			height: 4.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "43DDBAFB703244C1"
 }

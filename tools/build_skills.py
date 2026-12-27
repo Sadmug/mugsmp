@@ -135,8 +135,11 @@ ARBRES = {
         "titre": "Mage", "icone": "irons_spellbooks:arcane_essence", "fond": "minecraft:textures/block/amethyst_block.png",
         "gagne": "Blesse des créatures avec de la magie et réussis les succès des mods de magie.",
         "sources": [source("deal_damage", {
-            "degats": var(("get_dealt_damage", None)), "magie": var(("get_damage_source", None), ("puffish_skills:is_magic", None))},
-            "min(degats, 60) * magie * 0.25", anti_farming_per_entity={"limit_per_entity": 200, "reset_after_seconds": 300})],
+            "degats": var(("get_dealt_damage", None)), "magie": var(("get_damage_source", None), ("puffish_skills:is_magic", None)),
+            # Le mannequin d'entraînement ne donne rien : on le repose à volonté.
+            "mannequin": var(("get_damaged_living_entity", None), ("get_type", None),
+                             ("puffish_skills:test", {"entity_type": "dummmmmmy:target_dummy"}))},
+            "min(degats, 60) * magie * (1 - mannequin) * 0.25", anti_farming_per_entity={"limit_per_entity": 200, "reset_after_seconds": 300})],
         "racine": ("Première étincelle", "minecraft:amethyst_shard", [("mana", 10)]),
         "branches": [
             [("Petite réserve", "minecraft:glass_bottle", [("mana", 10)]), ("Fiole pleine", "minecraft:lapis_lazuli", [("mana", 10)]),

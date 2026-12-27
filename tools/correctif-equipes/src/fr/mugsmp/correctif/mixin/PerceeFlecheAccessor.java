@@ -6,7 +6,7 @@ import org.spongepowered.asm.mixin.Mixin;
 import org.spongepowered.asm.mixin.gen.Accessor;
 
 @Mixin(AbstractArrow.class)
-interface PerceeFlecheAccessor {
+public interface PerceeFlecheAccessor {
     @Accessor("PIERCE_LEVEL")
     static EntityDataAccessor<Byte> mugsmp$percee() {
         throw new AssertionError();

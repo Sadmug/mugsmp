@@ -225,7 +225,18 @@
    ],
    "taches": [
     [
-     "check"
+     "parmi",
+     [
+      "farmersdelight:wild_beetroots",
+      "farmersdelight:wild_cabbages",
+      "farmersdelight:wild_carrots",
+      "farmersdelight:wild_onions",
+      "farmersdelight:wild_potatoes",
+      "farmersdelight:wild_rice",
+      "farmersdelight:wild_tomatoes"
+     ],
+     1,
+     "Une culture sauvage, n'importe laquelle"
     ]
    ],
    "xp": 10
@@ -2836,6 +2847,32 @@
    "quete": "p_palier3",
    "x": 19.5,
    "y": 6
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/baroque.png",
+   "x": -1.75,
+   "y": -6.75,
+   "h": 3.5
+  },
+  {
+   "image": "handcrafted:textures/painting/cookies_on_a_plate.png",
+   "x": 6.75,
+   "y": 20.75,
+   "h": 3.5
+  },
+  {
+   "image": "garnished:textures/painting/absolute_nutz.png",
+   "x": 15.25,
+   "y": -6.75,
+   "h": 3.5
+  },
+  {
+   "image": "minecraft:textures/painting/kebab.png",
+   "x": 23.75,
+   "y": 22.5,
+   "h": 3
   }
  ]
 }

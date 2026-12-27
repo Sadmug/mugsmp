@@ -217,6 +217,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7C7469BA83251FB5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -379,6 +385,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "644B79C68C114160"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -636,6 +648,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "116F6A840E29061F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -1142,6 +1160,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3A8AED9D1F9F1D08"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -1224,6 +1248,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "677ED769DC724A99"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -1318,6 +1348,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3B9162EE2F0C5322"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -1365,6 +1401,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "292258269C140E90"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -1411,6 +1453,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0D3E70F6C9EEA4DB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -1470,6 +1518,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5BDC7C53F8F8FA0E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1315239279062057119L
 				}
 			]
 		}
@@ -1755,6 +1809,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "60B72259CC3BB82B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
+				}
 			]
 		}
 		{
@@ -1910,6 +1970,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3DB379DD687DD21F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
+				}
 			]
 		}
 		{
@@ -1975,6 +2041,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "240ECC3E3941FF88"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
+				}
 			]
 		}
 		{
@@ -2030,6 +2102,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "08EF8656AC61F3C0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
 				}
 			]
 		}
@@ -2095,6 +2173,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0A4C46E1FD15198E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
 				}
 			]
 		}
@@ -2173,6 +2257,23 @@
 			y: 2.5d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/fire.png"
+			x: 3.0d
+			y: -5.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/lava_fall.png"
+			x: 22.75d
+			y: 8.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "10F326B5A22121D9"
 }

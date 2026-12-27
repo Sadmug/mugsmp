@@ -2,7 +2,7 @@
 	id: "7EECB75694CB162A"
 	filename: "equipement"
 	group: "3573318901C42FF5"
-	order_index: 1
+	order_index: 4
 	icon: {
 		id: "minecraft:iron_chestplate"
 		count: 1
@@ -2091,7 +2091,14 @@
 			tasks: [
 				{
 					id: "73725A5ABDFECA3A"
-					type: "checkmark"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(artifacts:anglers_hat|artifacts:antidote_vessel|artifacts:aqua_dashers|artifacts:bunny_hoppers|artifacts:charm_of_shrinking|artifacts:charm_of_sinking|artifacts:chorus_totem|artifacts:cloud_in_a_bottle|artifacts:cowboy_hat|artifacts:cross_necklace|artifacts:crystal_heart|artifacts:digging_claws|artifacts:everlasting_beef|artifacts:feral_claws|artifacts:fire_gauntlet|artifacts:flame_pendant|artifacts:flippers|artifacts:golden_hook|artifacts:helium_flamingo|artifacts:kitty_slippers|artifacts:lucky_scarf|artifacts:night_vision_goggles|artifacts:novelty_drinking_hat|artifacts:obsidian_skull|artifacts:onion_ring|artifacts:panic_necklace|artifacts:pickaxe_heater|artifacts:plastic_drinking_hat|artifacts:pocket_piston|artifacts:power_glove|artifacts:rooted_boots|artifacts:running_shoes|artifacts:scarf_of_invisibility|artifacts:shock_pendant|artifacts:snorkel|artifacts:snowshoes|artifacts:steadfast_spikes|artifacts:strider_shoes|artifacts:superstitious_hat|artifacts:thorn_pendant|artifacts:umbrella|artifacts:universal_attractor|artifacts:vampiric_glove|artifacts:villager_hat|artifacts:warp_drive|artifacts:whoopee_cushion|artifacts:withered_bracelet)$/)"
+						}
+					}
 				}
 			]
 			rewards: [
@@ -2099,6 +2106,24 @@
 					id: "3F40378EFECD6C9E"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "11E3B8DEA812E3D0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6765A3F6C108FB9C"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2175,7 +2200,14 @@
 			tasks: [
 				{
 					id: "6CF5F823ED95CF2E"
-					type: "checkmark"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(relics_rpgs:greater_healing_taken|relics_rpgs:greater_perk_defense_block|relics_rpgs:greater_perk_evasion_attack|relics_rpgs:greater_perk_heal_cleanse|relics_rpgs:greater_perk_heal_danger|relics_rpgs:greater_perk_melee_stun|relics_rpgs:greater_perk_ranged_levitate|relics_rpgs:greater_perk_roll_damage|relics_rpgs:greater_perk_shield_reset|relics_rpgs:greater_perk_spell_stun|relics_rpgs:greater_proc_defense_danger|relics_rpgs:greater_proc_physical_trance|relics_rpgs:greater_proc_spell_trance|relics_rpgs:jewel_figurine_citrine|relics_rpgs:jewel_figurine_jade|relics_rpgs:jewel_figurine_ruby|relics_rpgs:jewel_figurine_sapphire|relics_rpgs:jewel_figurine_tanzanite|relics_rpgs:jewel_figurine_topaz|relics_rpgs:lesser_evasion|relics_rpgs:lesser_melee_crit_chance|relics_rpgs:lesser_melee_crit_damage|relics_rpgs:lesser_proc_arcane_fire|relics_rpgs:lesser_proc_crit_damage|relics_rpgs:lesser_proc_frost_healing|relics_rpgs:lesser_proc_spell_crit|relics_rpgs:lesser_roll|relics_rpgs:lesser_use_damage|relics_rpgs:lesser_use_dex|relics_rpgs:lesser_use_health|relics_rpgs:lesser_use_ranged|relics_rpgs:lesser_use_spell_haste|relics_rpgs:lesser_use_spell_power|relics_rpgs:medium_proc_arcane_power|relics_rpgs:medium_proc_attack_damage|relics_rpgs:medium_proc_attack_speed|relics_rpgs:medium_proc_defense|relics_rpgs:medium_proc_evasion|relics_rpgs:medium_proc_fire_power|relics_rpgs:medium_proc_frost_power|relics_rpgs:medium_proc_healing_power|relics_rpgs:medium_proc_ranged_damage|relics_rpgs:medium_proc_spell_haste|relics_rpgs:medium_proc_spell_power|relics_rpgs:superior_use_area_attack_damage|relics_rpgs:superior_use_area_defense_health|relics_rpgs:superior_use_zone_healing_taken|relics_rpgs:superior_use_zone_spell_power)$/)"
+						}
+					}
 				}
 			]
 			rewards: [
@@ -2183,6 +2215,24 @@
 					id: "23CD99A3916D36CE"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "18287D234A60CC1F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "24C12EE6F95B279F"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2662,6 +2712,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "56179508F604BA9D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -2755,6 +2811,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "47C805CF1914261B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -2915,6 +2977,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "77EA6513321CFF12"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -3140,6 +3208,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5110C09D4268BA30"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -3159,7 +3233,9 @@
 			tasks: [
 				{
 					id: "58565770D0351C12"
-					type: "checkmark"
+					type: "stat"
+					stat: "minecraft:aviate_one_cm"
+					value: 50000
 				}
 			]
 			rewards: [
@@ -3167,6 +3243,39 @@
 					id: "1123AC45CAE0A7F0"
 					type: "xp"
 					xp: 200
+				}
+				{
+					id: "47E9817E6960A451"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "4361ADC3A2B44DD5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4CB1728F9FBBBB18"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "31929EA7737F64BB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
 				}
 			]
 		}
@@ -3197,6 +3306,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/bust.png"
+			x: 1.25d
+			y: -11.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/finding.png"
+			x: 15.0d
+			y: 7.0d
+			width: 6.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/backyard.png"
+			x: 28.5d
+			y: -7.0d
+			width: 3.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "354772B4A04B58B3"
 }

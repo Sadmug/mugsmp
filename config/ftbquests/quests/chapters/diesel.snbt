@@ -1231,6 +1231,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "390982EC14393D88"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -1289,6 +1295,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "6FA8441C87A852EC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1441,6 +1453,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "007EFEB861133494"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1560,6 +1578,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "52362BE6FA95FCFD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
 			]
 		}
 		{
@@ -1607,6 +1631,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "79665EE7FE28C860"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1694,6 +1724,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0C53AA28D0DADFC6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
 			]
 		}
 		{
@@ -1749,6 +1785,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "694C93B874790629"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
 				}
 			]
 		}
@@ -1870,6 +1912,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0CE4C10307FE6585"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
 			]
 		}
 		{
@@ -1941,6 +1989,23 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "handcrafted:textures/painting/safari_sunset.png"
+			x: 4.38d
+			y: -7.25d
+			width: 5.25d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/sunset.png"
+			x: 13.0d
+			y: 7.0d
+			width: 5.0d
+			height: 2.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "0315064FF6D8B023"
 }

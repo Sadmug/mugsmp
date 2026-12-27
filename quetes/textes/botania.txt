@@ -1,0 +1,1443 @@
+# Textes du chapitre « botania » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:botania]
+titre: Botania
+sous-titre:
+
+
+[bo_lexica]
+# tâche : obtenir botania:lexicon x1
+# note : un livre et une pousse d'arbre, à l'établi. Chaque chapitre s'ouvre au fur et à mesure des découvertes
+titre: Le Lexica Botania
+sous-titre:
+un livre et une pousse d'arbre, c'est ton guide pour tout le mod, garde-le et ouvre-le quand t'es perdu, il se débloque petit à petit
+
+
+[bo_fleurs]
+# tâche : obtenir botania:{couleur}_mystical_flower x8 (Fleurs mystiques (couleur au choix))
+# après : bo_lexica
+# note : 16 couleurs, un peu brillantes, dans tout l'Overworld sauf les biomes champignon. Elles ne poussent que dans les terrains découverts après l'ajout du mod : ailleurs, utiliser le fertilisant floral
+titre: Les fleurs mystiques
+sous-titre:
+des fleurs qui brillent, y'en a 16 couleurs partout dehors
+si t'en vois aucune c'est que ton coin est trop vieux, va explorer plus loin ou fabrique du fertilisant floral
+
+
+[bo_engrais]
+# tâche : obtenir botania:fertilizer x1
+# après : bo_lexica
+# facultative
+# note : une poudre d'os et 4 colorants. Fait pousser des fleurs mystiques sur l'herbe : la solution quand il n'y en a pas autour de la base
+titre: Le fertilisant floral
+sous-titre:
+une poudre d'os et 4 colorants, clic droit sur l'herbe et ça fait pousser des fleurs mystiques, la triche officielle
+
+
+[bo_petales]
+# tâche : obtenir botania:{couleur}_petal x16 (Pétales mystiques (couleur au choix))
+# après : bo_fleurs
+# note : une fleur donne 2 pétales à l'établi. Un pétale planté (clic droit au sol) puis nourri à la poudre d'os donne une grande fleur, soit 4 pétales : de quoi multiplier une couleur
+titre: Les pétales
+sous-titre:
+mets une fleur dans l'établi pour avoir 2 pétales
+le bon plan : plante un pétale au sol, mets de la poudre d'os dessus et tu récupères une grande fleur, donc 4 pétales
+
+
+[bo_sacoche]
+# tâche : obtenir botania:flower_bag x1
+# après : bo_petales
+# facultative
+# note : de la laine et 2 pétales. Range les fleurs mystiques ramassées
+titre: La sacoche à fleurs
+sous-titre:
+de la laine et 2 pétales, toutes tes fleurs dans un seul sac au lieu de 16 cases
+
+
+[bo_apothicaire]
+# tâche : obtenir botania:apothecary_default x1
+# après : bo_petales
+# note : pierres taillées et 2 pétales. On y verse un seau d'eau, on jette les pétales dedans, puis une graine pour terminer. L'eau est consommée à chaque fleur
+titre: L'apothicaire de pétales
+sous-titre:
+la grosse vasque en pierre où tu fabriques toutes tes fleurs magiques
+1. verse un seau d'eau dedans
+2. jette les pétales de la recette
+3. jette une graine pour finir
+l'eau part à chaque fleur, garde ton seau
+
+
+[bo_paquerette]
+# tâche : obtenir botania:pure_daisy x1
+# après : bo_apothicaire
+# note : 4 pétales blancs et une graine dans l'apothicaire. Plantée, elle transforme les 8 blocs autour d'elle, en environ une minute
+titre: La pâquerette pure
+sous-titre:
+4 pétales blancs et une graine dans l'apothicaire
+plante-la et mets des blocs tout autour, en une minute à peu près elle les transforme, toute la suite dépend d'elle
+
+
+[bo_vifbois]
+# tâche : obtenir botania:livingwood_log x8
+# après : bo_paquerette
+# note : n'importe quelle bûche posée à côté de la pâquerette pure
+titre: Le vifbois
+sous-titre:
+pose des bûches de n'importe quel bois autour de la pâquerette et va te faire un café
+
+
+[bo_viveroche]
+# tâche : obtenir botania:livingrock x16
+# après : bo_paquerette
+# note : de la pierre lisse (pas de la pierre taillée) posée à côté de la pâquerette pure
+titre: La viveroche
+sous-titre:
+pareil mais avec de la pierre lisse, pas de la cobble, recuis ta cobble au four d'abord
+
+
+[bo_baguette]
+# tâche : obtenir botania:twig_wand x1
+# après : bo_vifbois
+# note : 3 brindilles de vifbois (2 bûches l'une) et 2 pétales. Accroupi + clic droit dans le vide : change de mode. En mode liaison, accroupi + clic droit sur un bloc puis sur un autre les relie
+titre: La baguette sylvestre
+sous-titre:
+la baguette pour tout relier
+1. accroupi clic droit dans le vide pour changer de mode
+2. en mode liaison, accroupi clic droit sur un bloc puis sur un autre
+voilà ils sont copains
+
+
+[bo_diffuseur]
+# tâche : obtenir botania:mana_spreader x1
+# après : bo_baguette, bo_viveroche
+# note : 6 bûches de vifbois, un lingot de cuivre et un pétale. Il envoie le mana là où il vise ; la baguette l'oriente
+titre: Le diffuseur de mana
+sous-titre:
+le canon à mana, il tire là où il regarde, tourne-le avec la baguette
+
+
+[bo_endoflamme]
+# tâche : obtenir botania:endoflame x1
+# après : bo_diffuseur
+# note : pétales : 2 marron, 1 rouge, 1 gris clair. Brûle le charbon et autres combustibles jetés à côté d'elle. À planter près du diffuseur, elle s'y relie seule
+titre: L'endoflamme
+sous-titre:
+une fleur qui mange du charbon et qui recrache du mana
+plante-la près du diffuseur, elle s'y relie toute seule, et jette du charbon à ses pieds
+
+
+[bo_hydroangelle]
+# tâche : obtenir botania:hydroangeas x1
+# après : bo_diffuseur
+# facultative
+# note : pétales : 2 bleus, 2 cyan. Boit l'eau dormante autour d'elle. Lente, et elle fane après 3 jours de jeu
+titre: L'hydroangelle
+sous-titre:
+elle boit l'eau autour d'elle et donne un peu de mana, elle est lente et elle meurt au bout de 3 jours, on l'aime pas trop
+
+
+[bo_bassin]
+# tâche : obtenir botania:mana_pool x1
+# après : bo_diffuseur, bo_viveroche
+# note : 5 blocs de viveroche en U. C'est le réservoir : tout le mod puise dedans
+titre: Le bassin de mana
+sous-titre:
+5 viveroches en forme de u, c'est ton compte en banque à mana
+
+
+[bo_circuit]
+# tâche : case à cocher
+# après : bo_bassin, bo_endoflamme
+# note : endoflamme → diffuseur → bassin : planter la fleur près du diffuseur, viser le bassin avec la baguette, jeter du charbon près de la fleur. La baguette sur le bassin affiche son niveau
+titre: Le premier circuit
+sous-titre:
+là tu lances ton premier vrai montage
+1. plante l'endoflamme près du diffuseur
+2. vise le bassin avec le diffuseur en utilisant la baguette
+3. jette du charbon à côté de la fleur
+4. clic droit sur le bassin avec la baguette pour voir le niveau monter
+
+
+[bo_dilue]
+# tâche : obtenir botania:diluted_pool x1
+# après : bo_bassin
+# facultative
+# note : comme le bassin, en dalles de viveroche. Contient beaucoup moins
+titre: Le petit bassin
+sous-titre:
+le même en dalles, il contient beaucoup moins mais il est pas cher, le studio étudiant
+
+
+[bo_monocle]
+# tâche : obtenir botania:monocle x1
+# après : bo_manacier, bo_verre
+# facultative
+# note : verre de mana, manacier et pépites d'or. Se porte en accessoire
+titre: Le monocle de manavision
+sous-titre:
+un monocle de riche qui te montre le mana, ça se met dans les accessoires
+
+
+[bo_manacier]
+# tâche : obtenir botania:manasteel_ingot x4
+# après : bo_circuit
+# note : jeter des lingots de fer dans le bassin (3 000 de mana le lingot)
+titre: Le manacier
+sous-titre:
+jette des lingots de fer dans le bassin et ils ressortent bleus, c'est la base de tout le reste
+
+
+[bo_poudre]
+# tâche : obtenir botania:mana_powder x4
+# après : bo_circuit
+# note : poudre à canon, redstone, poudre lumineuse ou sucre, dans le bassin
+titre: La poudre de mana
+sous-titre:
+poudre à canon, redstone, glowstone ou sucre, plouf dans le bassin, choisis ce qui te sert le moins
+
+
+[bo_ficelle]
+# tâche : obtenir botania:mana_string x4
+# après : bo_circuit
+# note : de la ficelle dans le bassin
+titre: La ficelle de mana
+sous-titre:
+de la ficelle dans le bassin, garde-en pour l'arc et les pendentifs
+
+
+[bo_perle]
+# tâche : obtenir botania:mana_pearl x1
+# après : bo_circuit
+# note : une perle de l'Ender dans le bassin
+titre: La perle de mana
+sous-titre:
+une perle de l'ender dans le bassin, si t'en as pas va chasser l'enderman du coin
+
+
+[bo_diamant]
+# tâche : obtenir botania:mana_diamond x1
+# après : bo_circuit
+# note : un diamant dans le bassin (10 000 de mana)
+titre: Le diamant de mana
+sous-titre:
+oui faut jeter un diamant dans l'eau magique, wallah ça marche
+
+
+[bo_verre]
+# tâche : obtenir botania:mana_glass x4
+# après : bo_circuit
+# note : du verre dans le bassin
+titre: Le verre de mana
+sous-titre:
+du verre dans le bassin, la fenêtre la plus chère de ta maison
+
+
+[bo_tablette]
+# tâche : obtenir botania:mana_tablet x1
+# après : bo_perle, bo_manacier
+# note : 8 blocs de viveroche autour d'une perle ou d'un diamant de mana. Se remplit en la jetant dans un bassin plein. Portée sur soi, elle nourrit les outils en mana
+titre: La tablette de mana
+sous-titre:
+ta batterie portable
+jette-la dans un bassin plein pour la recharger puis garde-la sur toi, tes outils mangent dedans
+
+
+[bo_anneau_mana]
+# tâche : obtenir botania:mana_ring x1
+# après : bo_tablette
+# note : la tablette et 4 manacier. Même rôle, mais se porte en accessoire
+titre: L'anneau de mana
+sous-titre:
+la même batterie mais en bague, une case de gagnée
+
+
+[bo_outils_mana]
+# tâche : obtenir botania:manasteel_pick x1
+# tâche : obtenir botania:manasteel_sword x1
+# après : bo_manacier, bo_baguette
+# note : comme les outils en fer, avec des brindilles de vifbois. Ils se réparent avec le mana porté sur soi
+titre: Les outils en manacier
+sous-titre:
+comme le fer mais ils se réparent tout seuls avec le mana que tu portes, franchement cheaté pour le prix
+
+
+[bo_armure_mana]
+# tâche : obtenir botania:manasteel_helmet x1
+# tâche : obtenir botania:manasteel_chestplate x1
+# tâche : obtenir botania:manasteel_leggings x1
+# tâche : obtenir botania:manasteel_boots x1
+# après : bo_outils_mana
+# note : 24 lingots. Portée en entier, elle réduit le coût en mana des outils
+titre: L'armure en manacier
+sous-titre:
+24 lingots, porte tout d'un coup et tes outils consomment moins
+
+
+[bo_manasoie]
+# tâche : obtenir botania:manaweave_cloth x4
+# après : bo_ficelle
+# note : 4 ficelles de mana. Sert à la tenue en manasoie, faite pour les bâtons
+titre: La manasoie
+sous-titre:
+4 ficelles de mana, le tissu des sorciers du dimanche
+
+
+[bo_tenue]
+# tâche : obtenir botania:manaweave_helmet x1
+# tâche : obtenir botania:manaweave_chestplate x1
+# tâche : obtenir botania:manaweave_leggings x1
+# tâche : obtenir botania:manaweave_boots x1
+# après : bo_manasoie
+# facultative
+# note : 24 manasoies. Portée en entier, elle améliore les bâtons
+titre: La tenue en manasoie
+sous-titre:
+la tenue pour ceux qui jouent avec des bâtons, ils tapent mieux quand t'as tout sur toi
+
+
+[bo_biscuit]
+# tâche : obtenir botania:mana_cookie x1
+# après : bo_circuit
+# facultative
+# note : un cookie dans le bassin (20 000 de mana)
+titre: Le cookie au mana
+sous-titre:
+un cookie dans le bassin, 20 000 de mana pour un goûter, ça les vaut
+
+
+[bo_patate]
+# tâche : obtenir botania:tiny_potato x1
+# après : bo_circuit
+# facultative
+# note : une pomme de terre dans le bassin. Elle se pose et se caresse (clic droit)
+titre: La petite patate
+sous-titre:
+une petite patate toute mignonne, pose-la et caresse-la, je dis pas plus, c'est la meilleure quête du chapitre
+
+
+[bo_aimant]
+# tâche : obtenir botania:magnet_ring x1
+# après : bo_lentille
+# facultative
+# note : une lentille magnétique (lentille + fer + or) et 4 manacier. Attire les objets au sol
+titre: L'anneau magnétique
+sous-titre:
+les objets au sol viennent à toi, tu vas plus jamais te baisser
+
+
+[bo_halo]
+# tâche : obtenir botania:crafting_halo x1
+# après : bo_manacier, bo_perle
+# facultative
+# note : établi, perle de mana et 3 manacier. Un établi portatif qui retient 11 recettes
+titre: Le halo artisanal
+sous-titre:
+un établi dans la poche qui retient 11 recettes, les vrais savent
+
+
+[bo_lentille]
+# tâche : obtenir botania:lens_normal x1
+# après : bo_manacier
+# note : 4 manacier autour d'un verre. Se place dans le diffuseur (clic droit). Seule, elle ne fait rien : c'est la base des autres
+titre: La lentille de mana
+sous-titre:
+elle fait rien toute seule mais elle sert à fabriquer toutes les autres, se met dans le diffuseur avec clic droit
+
+
+[bo_minage]
+# tâche : obtenir botania:lens_mine x1
+# après : bo_lentille
+# facultative
+# note : lentille + 2 lapis + piston + redstone. Le mana tiré casse les blocs
+titre: La lentille de minage
+sous-titre:
+le mana de ton diffuseur casse des blocs mtn, vise pas ta maison
+
+
+[bo_pulse]
+# tâche : obtenir botania:redstone_spreader x1
+# après : bo_diffuseur
+# facultative
+# note : un diffuseur et de la redstone. Il ne tire qu'au signal
+titre: Le diffuseur pulsé
+sous-titre:
+un diffuseur qui tire que quand tu lui envoies un signal de redstone, comme un interrupteur
+
+
+[bo_repartiteur]
+# tâche : obtenir botania:mana_distributor x1
+# après : bo_manacier
+# facultative
+# note : viveroche et 2 manacier. Partage le mana reçu entre les bassins collés à lui
+titre: Le répartiteur
+sous-titre:
+colle-le à plusieurs bassins, il partage le mana entre eux, lui au moins il sait partager
+
+
+[bo_caisse]
+# tâche : obtenir botania:open_crate x1
+# après : bo_vifbois
+# facultative
+# note : lâche au sol tout ce qui entre dedans. La pièce de base pour nourrir une endoflamme toute seule
+titre: La caisse percée
+sous-titre:
+tout ce qui rentre dedans tombe par terre, parfait pour nourrir une endoflamme pendant que tu dors
+
+
+[bo_racine]
+# tâche : obtenir botania:redstone_root x2
+# après : bo_circuit
+# note : redstone et herbe ou fougère. Ingrédient de beaucoup de fleurs ; un signal de redstone éteint alors la fleur
+titre: La racine de redstone
+sous-titre:
+redstone et une touffe d'herbe, y'en a dans plein de fleurs donc fais-en d'avance
+
+
+[bo_fonctionnelle]
+# tâche : Obtenir une fleur fonctionnelle (validée par le succès botania:main/functional_flower)
+# après : bo_racine
+# note : elles dépensent le mana d'un bassin proche (jamais directement d'un diffuseur). La bellépine, qui blesse les créatures, est la plus simple : 3 pétales rouges, 2 cyan, une racine
+titre: Une fleur fonctionnelle
+sous-titre:
+ces fleurs-là consomment du mana au lieu d'en faire
+plante-la près d'un bassin, pas d'un diffuseur
+commence par la bellépine, 3 pétales rouges, 2 cyan et une racine, elle fait mal aux mobs
+
+
+[bo_betepine]
+# tâche : obtenir botania:dreadthorn x1
+# après : bo_fonctionnelle
+# facultative
+# note : 3 pétales noirs, 2 cyan, une racine. Ne blesse que les animaux adultes
+titre: La bêtépine
+sous-titre:
+elle tape que les animaux adultes, la ferme à steak qui se gère toute seule
+
+
+[bo_scillence]
+# tâche : obtenir botania:bergamute x1
+# après : bo_fonctionnelle
+# facultative
+# note : 1 pétale orange, 2 verts, une racine. Étouffe les bruits autour d'elle
+titre: La scillence
+sous-titre:
+une fleur qui coupe le son autour d'elle, pose-la à côté de ta ferme à cochons et revis
+
+
+[bo_solegnolia]
+# tâche : obtenir botania:solegnolia x1
+# après : bo_fonctionnelle
+# facultative
+# note : 2 pétales marron, 1 rouge, 1 bleu, une racine. Empêche les aimants de prendre les objets autour d'elle
+titre: La solégnolïa
+sous-titre:
+empêche ton aimant de tout ramasser dans une zone, pratique autour des montages
+
+
+[bo_autel]
+# tâche : obtenir botania:runic_altar x1
+# après : bo_anneau_mana, bo_perle
+# note : 5 viveroches et une perle ou un diamant de mana. Poser les ingrédients dessus, viser l'autel avec un diffuseur, puis poser une viveroche et utiliser la baguette. Les runes servant d'ingrédient sont rendues
+titre: L'autel runique
+sous-titre:
+là où tu fabriques les runes
+1. pose les ingrédients dessus
+2. vise l'autel avec un diffuseur et attends qu'il soit plein
+3. pose une viveroche dessus et clic droit avec la baguette
+les runes utilisées dans une recette te sont rendues, elles sont pas perdues
+
+
+[bo_rune_eau]
+# tâche : obtenir botania:rune_water x1
+# après : bo_autel
+# note : poudre de mana, manacier, poudre d'os, canne à sucre, canne à pêche. La recette donne 2 runes
+titre: La rune d'eau
+sous-titre:
+canne à sucre, canne à pêche, poudre d'os et un peu de manacier, t'en as 2 d'un coup
+
+
+[bo_rune_terre]
+# tâche : obtenir botania:rune_earth x1
+# après : bo_autel
+# note : poudre de mana, manacier, pierre, boue, champignon. La recette donne 2 runes
+titre: La rune de terre
+sous-titre:
+pierre, boue et champignon, la rune qui sent la forêt après la pluie
+
+
+[bo_rune_air]
+# tâche : obtenir botania:rune_air x1
+# après : bo_autel
+# note : poudre de mana, manacier, tapis, plume, ficelle. La recette donne 2 runes
+titre: La rune d'air
+sous-titre:
+tapis, plume et ficelle, léger comme ton effort jusqu'ici
+
+
+[bo_rune_mana]
+# tâche : obtenir botania:rune_mana x1
+# après : bo_autel
+# note : 5 manacier et une perle de mana
+titre: La rune de mana
+sous-titre:
+5 manacier et une perle de mana, celle-là on te la demande tout le temps
+
+
+[bo_rune_ete]
+# tâche : obtenir botania:rune_summer x1
+# après : bo_rune_terre, bo_rune_air
+# note : runes de terre et d'air, 2 sables, boule de slime, tranche de pastèque
+titre: La rune de l'été
+sous-titre:
+sable, slime, pastèque et deux runes, il manque que les tongs
+
+
+[bo_rune_hiver]
+# tâche : obtenir botania:rune_winter x1
+# après : bo_rune_eau, bo_rune_terre
+# note : runes d'eau et de terre, 2 blocs de neige, laine, gâteau
+titre: La rune de l'hiver
+sous-titre:
+de la neige, de la laine et un gâteau, oui un gâteau, le noël des runes
+
+
+[bo_aura]
+# tâche : obtenir botania:aura_ring x1
+# après : bo_rune_mana
+# note : rune de mana et 4 manacier. Fabrique un peu de mana tout seul et remplit les objets portés
+titre: L'anneau d'aura
+sous-titre:
+une bague qui fabrique un peu de mana toute seule, petit salaire mais régulier
+
+
+[bo_ceinture]
+# tâche : obtenir botania:travel_belt x1
+# après : bo_rune_terre, bo_rune_air
+# note : runes de terre et d'air, 3 cuirs, manacier. Marche plus vite, saute plus haut, monte les blocs sans sauter
+titre: La ceinture du voyageur
+sous-titre:
+tu marches plus vite, tu sautes plus haut et tu montes les blocs sans sauter, essaie de revenir en arrière après ça
+
+
+[bo_celerite]
+# tâche : obtenir botania:mining_ring x1
+# après : bo_rune_terre
+# facultative
+# note : rune de terre, pioche en or, manacier. Mine plus vite
+titre: L'anneau de célérité
+sous-titre:
+une bague pour miner plus vite, tes voisins vont croire que t'as triché
+
+
+[bo_dexterite]
+# tâche : obtenir botania:dodge_ring x1
+# après : bo_rune_air
+# facultative
+# note : rune d'air, émeraude, manacier. Double appui sur gauche ou droite : une esquive
+titre: L'anneau de dextérité
+sous-titre:
+double appui sur gauche ou droite et t'esquives, le dark souls du mod
+
+
+[bo_givrant]
+# tâche : obtenir botania:ice_pendant x1
+# après : bo_rune_eau, bo_rune_hiver, bo_ficelle
+# facultative
+# note : runes d'eau et de l'hiver, ficelle de mana, manacier. Gèle l'eau sous les pas
+titre: Le pendentif givrant
+sous-titre:
+l'eau gèle sous tes pieds, jésus version hiver
+
+
+[bo_terres]
+# tâche : obtenir botania:dirt_rod x1
+# après : bo_rune_terre
+# facultative
+# note : rune de terre, brindille, terre. Pose de la terre contre du mana
+titre: Le bâton des terres
+sous-titre:
+il pose de la terre contre du mana, plus besoin d'en trimballer 10 stacks
+
+
+[bo_mers]
+# tâche : obtenir botania:water_rod x1
+# après : bo_rune_eau
+# facultative
+# note : rune d'eau, brindille, fiole d'eau. Pose de l'eau contre du mana
+titre: Le bâton des mers
+sous-titre:
+de l'eau au bout d'un bâton, le seau est au chômage
+
+
+[bo_cieux]
+# tâche : obtenir botania:tornado_rod x1
+# après : bo_rune_air
+# facultative
+# note : rune d'air, brindille, plume. Propulse vers le haut pendant une seconde et amortit la chute
+titre: Le bâton des cieux
+sous-titre:
+il te propulse en l'air pendant une seconde et amortit la chute, amuse-toi mais regarde le plafond
+
+
+[bo_entunia]
+# tâche : obtenir botania:hopperhock x1
+# après : bo_rune_air, bo_fonctionnelle
+# note : 2 pétales gris, 2 gris clair, rune d'air, racine. Ramasse les objets au sol et les range dans les coffres voisins
+titre: L'entunia
+sous-titre:
+elle ramasse ce qui traîne par terre et le range dans les coffres à côté, la fleur la plus utile de ta vie
+
+
+[bo_rannuncarpus]
+# tâche : obtenir botania:rannuncarpus x1
+# après : bo_rune_terre, bo_fonctionnelle
+# facultative
+# note : 2 pétales orange, 1 jaune, rune de terre, racine. Pose au sol les blocs jetés à côté
+titre: Le rannuncarpus
+sous-titre:
+jette des blocs à côté, elle les pose pour toi, le maçon du jardin
+
+
+[bo_argilonia]
+# tâche : obtenir botania:clayconia x1
+# après : bo_rune_terre, bo_fonctionnelle
+# facultative
+# note : 2 pétales gris clair, 1 gris, 1 cyan, rune de terre. Change le sable en argile
+titre: L'argilonia
+sous-titre:
+du sable devient de l'argile, tes briques te disent merci
+
+
+[bo_jiyuulipe]
+# tâche : obtenir botania:jiyuulia x1
+# tâche : obtenir botania:tangleberrie x1
+# après : bo_rune_eau, bo_rune_air, bo_fonctionnelle
+# facultative
+# note : deux fleurs de garde : la première repousse les créatures, la seconde les retient dans sa zone
+titre: Jiyuulipe et raipronce
+sous-titre:
+une fleur qui repousse les mobs et une autre qui les garde dans sa zone, un videur et un geôlier
+
+
+[bo_narslimus]
+# tâche : obtenir botania:narslimmus x1
+# après : bo_rune_ete, bo_rune_eau
+# facultative
+# note : 2 pétales vert clair, 2 verts, 1 noir, runes de l'été et d'eau. Absorbe les slimes apparus dans un tronçon à slimes et en fait du mana
+titre: Le narslimus
+sous-titre:
+pose-la dans un chunk à slimes, elle les mange et fait du mana, zéro culpabilité
+
+
+[bo_arcana]
+# tâche : obtenir botania:rosa_arcana x1
+# après : bo_rune_mana
+# facultative
+# note : 2 pétales roses, 2 violets, 1 vert clair, rune de mana. Change l'expérience des joueurs proches en mana
+titre: La rosa arcana
+sous-titre:
+elle boit l'xp des joueurs autour et en fait du mana, donc garde tes niveaux loin d'elle
+
+
+[bo_pylone]
+# tâche : obtenir botania:mana_pylon x2
+# après : bo_diamant, bo_manacier
+# note : diamant de mana, 2 manacier, 2 lingots d'or. Base des pylônes du portail et de l'enchanteur
+titre: Les pylônes de mana
+sous-titre:
+diamant de mana et or, fais-en plusieurs, ils servent pour l'enchanteur et pour le portail
+
+
+[bo_enchanteur]
+# tâche : case à cocher
+# après : bo_pylone
+# note : structure du Lexica : 17 obsidiennes, 6 pylônes, 10 fleurs et un bloc de lapis, à activer à la baguette. Applique l'enchantement de livres posés autour, sans les consommer
+titre: L'enchanteur de mana
+sous-titre:
+met les enchantements de tes livres sur ton objet sans manger les livres
+1. ouvre le lexica et copie la structure, 17 obsidiennes, 6 pylônes, 10 fleurs et un bloc de lapis
+2. clic droit sur le lapis avec la baguette pour l'activer
+3. pose l'objet dessus, les livres autour, et amène du mana
+
+
+[bo_rune_feu]
+# tâche : obtenir botania:rune_fire x1
+# après : p_palier2, bo_autel
+# note : poudre de mana, manacier, brique du Nether, poudre à canon, charbon. La recette donne 2 runes
+titre: La rune de feu
+sous-titre:
+t'es allé au nether donc brique, poudre à canon et charbon, ça chauffe
+
+
+[bo_rune_printemps]
+# tâche : obtenir botania:rune_spring x1
+# après : bo_rune_feu, bo_rune_eau
+# note : runes d'eau et de feu, 3 pousses d'arbre, blé
+titre: La rune du printemps
+sous-titre:
+trois pousses d'arbre et du blé, ça sent les allergies
+
+
+[bo_rune_automne]
+# tâche : obtenir botania:rune_autumn x1
+# après : bo_rune_feu, bo_rune_air
+# note : runes de feu et d'air, 3 feuillages, œil d'araignée
+titre: La rune de l'automne
+sous-titre:
+trois feuillages et un oeil d'araignée, halloween en une rune
+
+
+[bo_quartz]
+# tâche : obtenir botania:quartz_mana x4
+# après : p_palier2, bo_circuit
+# note : du quartz du Nether dans le bassin
+titre: Le quartz de mana
+sous-titre:
+quartz dans le bassin, garde-en pour les sept péchés juste après
+
+
+[bo_envie]
+# tâche : obtenir botania:rune_envy x1
+# après : bo_rune_hiver, bo_quartz, bo_diamant
+# facultative
+# note : 2 diamants de mana, quartz de mana, runes de l'hiver et d'eau
+titre: La rune d'envie
+sous-titre:
+diamants, quartz et runes de l'hiver et d'eau, la rune qui regarde l'assiette du voisin
+
+
+[bo_gourmandise]
+# tâche : obtenir botania:rune_gluttony x1
+# après : bo_rune_hiver, bo_rune_feu, bo_quartz, bo_diamant
+# facultative
+# note : 2 diamants de mana, quartz de mana, runes de l'hiver et de feu
+titre: La rune de gourmandise
+sous-titre:
+hiver et feu, la rune qui a déjà fini l'assiette
+
+
+[bo_avarice]
+# tâche : obtenir botania:rune_greed x1
+# après : bo_rune_printemps, bo_quartz, bo_diamant
+# note : 2 diamants de mana, quartz de mana, runes du printemps et d'eau
+titre: La rune d'avarice
+sous-titre:
+printemps et eau, elle te prêtera jamais un dinar
+
+
+[bo_luxure]
+# tâche : obtenir botania:rune_lust x1
+# après : bo_rune_ete, bo_quartz, bo_diamant
+# facultative
+# note : 2 diamants de mana, quartz de mana, runes de l'été et d'air
+titre: La rune de luxure
+sous-titre:
+été et air, on va pas développer
+
+
+[bo_orgueil]
+# tâche : obtenir botania:rune_pride x1
+# après : bo_rune_ete, bo_rune_feu, bo_quartz, bo_diamant
+# note : 2 diamants de mana, quartz de mana, runes de l'été et de feu
+titre: La rune d'orgueil
+sous-titre:
+été et feu, elle sait qu'elle est belle
+
+
+[bo_paresse]
+# tâche : obtenir botania:rune_sloth x1
+# après : bo_rune_automne, bo_quartz, bo_diamant
+# facultative
+# note : 2 diamants de mana, quartz de mana, runes de l'automne et d'air
+titre: La rune de paresse
+sous-titre:
+automne et air, elle voulait même pas être craftée
+
+
+[bo_colere]
+# tâche : obtenir botania:rune_wrath x1
+# après : bo_rune_hiver, bo_quartz, bo_diamant
+# facultative
+# note : 2 diamants de mana, quartz de mana, runes de l'hiver et de terre
+titre: La rune de colère
+sous-titre:
+hiver et terre, celle qui claque les portes
+
+
+[bo_rune_ombre]
+# tâche : obtenir botania:rune_light x1
+# tâche : obtenir botania:rune_shadow x1
+# tâche : obtenir botania:rune_storm x1
+# après : bo_rune_mana, bo_rune_eau, bo_rune_air
+# facultative
+# note : trois runes propres à cette version du mod. Lumière : rune de mana, 2 poudres lumineuses, manacier. Ombre : pareil avec 2 poches d'encre. Tempête : runes d'air et d'eau, paratonnerre, perle de mana
+titre: Lumière, ombre et tempête
+sous-titre:
+lumière, ombre et tempête, trois runes à fabriquer, garde-les pour les fleurs plus loin
+
+
+[bo_etincelle]
+# tâche : obtenir botania:spark x2
+# après : p_palier2, bo_bassin
+# note : poudre de blaze, pépite d'or, pétales. Posée sur un bassin et sur un autre bloc proche, elle fait passer le mana sans diffuseur
+titre: L'étincelle
+sous-titre:
+pose-en une sur ton bassin et une sur l'autre bloc, le mana passe tout seul, fini de viser avec les diffuseurs
+
+
+[bo_plaque]
+# tâche : obtenir botania:terra_plate x1
+# après : bo_rune_feu, bo_rune_eau, bo_rune_terre, bo_rune_air, bo_rune_mana, bo_quartz
+# note : 3 blocs de lapis, un bloc de quartz de mana, runes d'eau, de terre, de feu, d'air et de mana. À poser au centre d'un damier de 3 sur 3 : 5 viveroches (centre et coins), 4 blocs de lapis
+titre: La plaque d'agglomération
+sous-titre:
+la table pour fabriquer le terracier
+1. fais un damier de 3 par 3 au sol, viveroche au centre et dans les coins, blocs de lapis entre
+2. pose la plaque au milieu
+3. amène du mana, avec des étincelles c'est le plus rapide
+
+
+[bo_terracier]
+# tâche : obtenir botania:terrasteel_ingot x1
+# après : bo_plaque, bo_etincelle, bo_perle, bo_diamant
+# note : jeter ensemble sur la plaque un manacier, une perle et un diamant de mana, puis fournir 500 000 de mana (un demi-bassin). Des étincelles sur la plaque et le bassin sont le plus rapide. Reprendre un objet fait perdre le mana versé
+titre: Le terracier
+sous-titre:
+le gros cap du mod
+1. jette un manacier, une perle de mana et un diamant de mana ensemble sur la plaque
+2. envoie 500 000 de mana, la moitié d'un bassin
+3. touche à rien pendant ce temps, si tu reprends un objet le mana est perdu
+
+
+[bo_lame]
+# tâche : obtenir botania:terra_sword x1
+# après : bo_terracier
+# note : 2 terraciers et une brindille. Chaque coup lance un rayon qui blesse à distance, contre du mana
+titre: La lame Terra
+sous-titre:
+une épée qui tire un rayon à chaque coup, tu tapes le mob d'en face sans bouger du canapé
+
+
+[bo_destructeur]
+# tâche : obtenir botania:terra_pick x1
+# après : bo_terracier, bo_tablette
+# note : 4 terraciers, une tablette de mana, 2 brindilles. Se charge dans un bassin et monte en rang ; à partir du rang C, accroupi + clic droit active la zone de minage
+titre: Le destructeur Terra
+sous-titre:
+la meilleure pioche du mod
+jette-la dans un bassin pour la charger, elle monte en rang
+à partir du rang c, accroupi clic droit et elle mine toute une zone d'un coup
+
+
+[bo_decoupeur]
+# tâche : obtenir botania:terra_axe x1
+# après : bo_terracier
+# facultative
+# note : 3 terraciers, pierre lumineuse, brindilles. Abat l'arbre entier
+titre: Le découpeur Terra
+sous-titre:
+un coup et tout l'arbre tombe, greenpeace te cherche
+
+
+[bo_armure_terra]
+# tâche : obtenir botania:terrasteel_helmet x1
+# tâche : obtenir botania:terrasteel_chestplate x1
+# tâche : obtenir botania:terrasteel_leggings x1
+# tâche : obtenir botania:terrasteel_boots x1
+# après : bo_terracier, bo_armure_mana, bo_rune_printemps, bo_rune_ete, bo_rune_automne, bo_rune_hiver
+# note : chaque pièce en manacier, 3 terraciers et une rune de saison : printemps pour le casque, été pour le plastron, automne pour les jambières, hiver pour les bottes
+titre: L'armure en terracier
+sous-titre:
+ta pièce en manacier, 3 terraciers et une rune de saison
+printemps pour le casque, été pour le plastron, automne pour les jambières et hiver pour les bottes
+
+
+[bo_grand_anneau]
+# tâche : obtenir botania:mana_ring_greater x1
+# après : bo_terracier, bo_anneau_mana
+# note : un anneau de mana et un terracier. Garde le mana déjà stocké
+titre: Le puissant anneau de mana
+sous-titre:
+ton anneau plus un terracier, il garde tout le mana que t'avais déjà dedans
+
+
+[bo_miroir]
+# tâche : obtenir botania:mana_mirror x1
+# après : bo_terracier, bo_tablette
+# facultative
+# note : terracier, perle, tablette, viveroche et brindille. Relié à un bassin (accroupi + clic droit dessus), il donne accès à son mana
+titre: Le miroir de mana
+sous-titre:
+relie-le à un bassin en accroupi clic droit, après t'as ton mana partout sur toi, le wifi du mana
+
+
+[bo_gourmaryllis]
+# tâche : obtenir botania:gourmaryllis x1
+# après : bo_rune_feu, bo_rune_ete, bo_rune_ombre
+# facultative
+# note : 2 pétales gris clair, 2 jaunes, 1 rouge, runes de feu, de l'été et de l'ombre. Mange la nourriture jetée à côté, une à la fois ; varier les plats rapporte plus
+titre: La gourmaryllis
+sous-titre:
+elle mange ta bouffe une par une, change de plat à chaque fois elle paie mieux, une vraie critique culinaire
+
+
+[bo_thermalys]
+# tâche : obtenir botania:thermalily x1
+# après : bo_rune_feu, bo_rune_terre, bo_rune_ombre
+# facultative
+# note : 2 pétales orange, 1 rouge, runes de terre, de feu et de la tempête. Boit la lave, puis se repose de 20 secondes à 5 minutes
+titre: La thermalys
+sous-titre:
+elle boit un seau de lave puis elle fait la sieste entre 20 secondes et 5 minutes, je la respecte
+
+
+[bo_entropinnyum]
+# tâche : obtenir botania:entropinnyum x1
+# après : bo_rune_feu, bo_colere
+# facultative
+# note : 2 pétales rouges, 2 gris, 2 blancs, runes de colère et de feu. Absorbe l'explosion d'une TNT et en fait du mana, sans dégâts, si la fleur est vide
+titre: L'entropinnyum
+sous-titre:
+fais péter une tnt à côté, elle mange l'explosion et en fait du mana, rien ne casse si elle est vide, vérifie avant quand même
+
+
+[bo_exoflamme]
+# tâche : obtenir botania:exoflame x1
+# après : bo_rune_feu, bo_rune_ete, bo_fonctionnelle
+# facultative
+# note : 2 pétales rouges, 1 gris, 1 gris clair, runes de feu et de l'été. Fait chauffer les fours proches sans combustible
+titre: L'exoflamme
+sous-titre:
+tes fours chauffent sans charbon, elle se paie en mana, la facture d'énergie idéale
+
+
+[bo_agricarnation]
+# tâche : obtenir botania:agricarnation x1
+# après : bo_rune_printemps, bo_fonctionnelle
+# facultative
+# note : 2 pétales vert clair, 1 vert, 1 jaune, rune du printemps, racine. Fait pousser les cultures proches
+titre: L'agricarnation
+sous-titre:
+fait pousser tes cultures autour, le voisin qui met de l'engrais en cachette
+
+
+[bo_fontes]
+# tâche : obtenir botania:smelt_rod x1
+# après : bo_rune_feu
+# facultative
+# note : rune de feu, bâton de blaze, brindilles. Cuit le bloc visé, posé dans le monde
+titre: Le bâton des fontes
+sous-titre:
+vise un bloc posé et il cuit sur place, four portatif de sauvage
+
+
+[bo_magmatique]
+# tâche : obtenir botania:lava_pendant x1
+# après : bo_rune_feu, bo_rune_ete, bo_ficelle
+# facultative
+# note : runes de feu et de l'été, ficelle de mana, manacier. Éteint le feu sur soi
+titre: Le pendentif magmatique
+sous-titre:
+éteint le feu sur toi, à mettre avant chaque balade dans le nether
+
+
+[bo_nuagique]
+# tâche : obtenir botania:cloud_pendant x1
+# après : bo_rune_automne, bo_ficelle
+# facultative
+# note : runes d'air et de l'automne, ficelle de mana, manacier. Un second saut en l'air
+titre: Le pendentif nuagique
+sous-titre:
+un deuxième saut en plein air, mario approuve
+
+
+[bo_sanglant]
+# tâche : obtenir botania:blood_pendant x1
+# après : p_palier2, bo_diamant
+# facultative
+# note : larme de ghast, cristaux de prismarine, diamant de mana. Se charge d'un breuvage à l'alambic : son effet reste actif contre du mana
+titre: Le pendentif sanglant
+sous-titre:
+charge-le avec un breuvage à l'alambic, l'effet reste sur toi tant que t'as du mana
+
+
+[bo_alambic]
+# tâche : obtenir botania:brewery x1
+# après : p_palier2, bo_rune_mana, bo_verre
+# note : viveroche, rune de mana, alambic, bloc de manacier. Les breuvages contiennent 4 doses et se paient en mana
+titre: L'alambic botanique
+sous-titre:
+l'alambic version nature, tes potions s'appellent breuvages mtn et y'a 4 doses dedans
+
+
+[bo_breuvage]
+# tâche : Préparer un breuvage (validée par le succès botania:main/brew_pickup)
+# après : bo_alambic
+# note : une fiole en verre de mana, puis les ingrédients. Vitesse : verrue du Nether, sucre, redstone
+titre: Un premier breuvage
+sous-titre:
+prends une fiole en verre de mana et mets les ingrédients
+pour commencer facile fais la vitesse : verrue du nether, sucre et redstone
+
+
+[bo_natura]
+# tâche : obtenir botania:natura_pylon x2
+# après : p_palier3, bo_pylone, bo_terracier
+# note : un pylône de mana, 3 pépites de terracier, un œil de l'Ender. Chacun se pose juste au-dessus d'un bassin de mana
+titre: Les pylônes Natura
+sous-titre:
+un pylône de mana, des pépites de terracier et un oeil de l'ender, chacun se pose juste au-dessus d'un bassin
+
+
+[bo_coeur]
+# tâche : obtenir botania:alfheim_portal x1
+# après : p_palier3, bo_terracier, bo_vifbois
+# note : 6 bûches de vifbois et 3 pépites de terracier. C'est le cœur du portail
+titre: Le vifbois sigillaire
+sous-titre:
+le coeur du portail, 6 vifbois et 3 pépites de terracier, le perds pas en chemin
+
+
+[bo_portail]
+# tâche : Ouvrir le portail (validée par le succès botania:main/elf_portal_open)
+# après : bo_natura, bo_coeur, bo_baguette
+# note : cadre du Lexica : 8 vifbois, 3 vifbois scintillants, le cœur en bas au milieu. Il faut 2 bassins bien remplis avec un pylône Natura au-dessus, à moins de 5 blocs. Baguette sur le cœur pour l'ouvrir. On y jette des objets, il en rend d'autres : personne ne le traverse
+titre: Le portail d'Alfheim
+sous-titre:
+la porte des elfes, regarde bien le schéma du lexica
+1. monte le cadre, 8 vifbois, 3 vifbois scintillants et le coeur en bas au milieu
+2. mets 2 bassins bien pleins à moins de 5 blocs, avec un pylône natura au-dessus de chacun
+3. clic droit avec la baguette sur le coeur
+on passe pas dedans, on jette des objets et les elfes en rendent d'autres
+
+
+[bo_lexica_elfe]
+# tâche : Échanger son Lexica (validée par le succès botania:main/elf_lexicon_pickup)
+# après : bo_portail
+# note : jeter son Lexica Botania dans le portail. Il revient avec les chapitres elfiques
+titre: Le Lexica des elfes
+sous-titre:
+jette ton lexica dans le portail, tkt il revient, avec les chapitres des elfes en plus
+
+
+[bo_elementium]
+# tâche : obtenir botania:elementium_ingot x4
+# après : bo_portail
+# note : 2 lingots de manacier donnent 1 élémentium
+titre: L'élémentium
+sous-titre:
+2 manacier contre 1 élémentium, les elfes savent négocier
+
+
+[bo_feerique]
+# tâche : obtenir botania:pixie_dust x2
+# après : bo_portail
+# note : une perle de mana dans le portail
+titre: La poudre féerique
+sous-titre:
+une perle de mana dans le portail contre de la poudre de fée, la clochette économie
+
+
+[bo_dragonite]
+# tâche : obtenir botania:dragonstone x2
+# après : bo_portail
+# note : un diamant de mana dans le portail
+titre: La dragonite
+sous-titre:
+un diamant de mana contre une pierre rose, non c'est pas une arnaque
+
+
+[bo_boisreve]
+# tâche : obtenir botania:dreamwood_log x8
+# après : bo_portail
+# note : des bûches de vifbois dans le portail
+titre: Le boisrêve
+sous-titre:
+du vifbois dans le portail et il revient plus rêveur
+
+
+[bo_outils_elfe]
+# tâche : obtenir botania:elementium_pickaxe x1
+# tâche : obtenir botania:elementium_sword x1
+# après : bo_elementium, bo_boisreve
+# note : comme en fer, avec des brindilles de boisrêve. La pioche jette les blocs sans valeur, l'épée fait venir des pixies
+titre: Les outils en élémentium
+sous-titre:
+la pioche jette toute seule les blocs nuls et l'épée appelle des pixies, travail d'équipe
+
+
+[bo_armure_elfe]
+# tâche : obtenir botania:elementium_helmet x1
+# tâche : obtenir botania:elementium_chestplate x1
+# tâche : obtenir botania:elementium_leggings x1
+# tâche : obtenir botania:elementium_boots x1
+# après : bo_elementium
+# note : 24 lingots. Des pixies attaquent parfois celui qui vous frappe
+titre: L'armure en élémentium
+sous-titre:
+24 lingots, quand on te tape des pixies vont parfois s'en occuper à ta place
+
+
+[bo_diffuseur_elfe]
+# tâche : obtenir botania:elven_spreader x1
+# après : bo_elementium, bo_boisreve
+# note : 6 bûches de boisrêve, élémentium, pétale. Plus rapide et plus de mana à la fois
+titre: Le diffuseur elfique
+sous-titre:
+plus rapide et plus de mana à chaque tir, la fibre après l'adsl
+
+
+[bo_diffuseur_plus]
+# tâche : obtenir botania:elementium_spreader x1
+# après : bo_diffuseur_elfe, bo_feerique
+# facultative
+# note : un diffuseur elfique, 2 élémentiums, poudre féerique. Suivi du modèle en terracier (2 terraciers), puis du modèle Gaïa
+titre: Diffuseurs supérieurs
+sous-titre:
+encore un cran au-dessus, après y'a la version terracier puis celle de gaïa, ça s'arrête jamais
+
+
+[bo_augments]
+# tâche : obtenir botania:spark_upgrade_dominant x1
+# tâche : obtenir botania:spark_upgrade_recessive x1
+# après : bo_feerique, bo_etincelle
+# facultative
+# note : poudre féerique, manacier et une rune : feu pour dominante (attire le mana), terre pour récessive (le distribue), eau pour dispersive (remplit les joueurs), air pour isolée
+titre: Les améliorations d'étincelle
+sous-titre:
+des options pour tes étincelles
+dominante avec la rune de feu, elle attire le mana
+récessive avec la terre, elle le distribue
+dispersive avec l'eau, elle recharge les joueurs autour
+isolée avec l'air, elle fait sa vie
+
+
+[bo_jasminerai]
+# tâche : obtenir botania:orechid x1
+# après : bo_feerique, bo_orgueil, bo_avarice, bo_fonctionnelle
+# note : 2 pétales gris, 1 jaune, 1 vert, 1 rouge, runes d'orgueil et d'avarice, racine, poudre féerique. Change la pierre autour en minerais, contre beaucoup de mana
+titre: Le jasminerai
+sous-titre:
+plante-la dans la pierre et elle la change en minerais, ça coûte une fortune en mana mais regarde ça
+
+
+[bo_raffleurie]
+# tâche : obtenir botania:rafflowsia x1
+# après : bo_feerique, bo_orgueil, bo_rune_terre
+# facultative
+# note : 2 pétales violets, 2 verts, 1 noir, runes de terre et d'orgueil, poudre féerique. Mange les fleurs plantées autour ; varier les fleurs rapporte plus
+titre: La raffleurie
+sous-titre:
+elle mange les autres fleurs, varie les couleurs elle paie mieux, une ambiance spéciale dans le jardin
+
+
+[bo_gatorchidee]
+# tâche : obtenir botania:kekimurus x1
+# après : bo_feerique, bo_gourmandise
+# facultative
+# note : 2 pétales blancs, 2 orange, 2 marron, rune de gourmandise, poudre féerique. Mange les gâteaux posés autour
+titre: La gatorchidée
+sous-titre:
+elle mange des gâteaux entiers, la plus humaine de toutes les fleurs
+
+
+[bo_spectrolus]
+# tâche : obtenir botania:spectrolus x1
+# après : bo_feerique, bo_rune_hiver, bo_rune_air
+# facultative
+# note : 8 pétales (rouge, vert, bleu, blanc), runes de l'hiver et d'air, poudre féerique. Mange la laine jetée à côté, dans l'ordre des couleurs
+titre: Le spectrolus
+sous-titre:
+jette-lui de la laine dans l'ordre des couleurs, si tu te trompes elle boude, prévois des moutons
+
+
+[bo_tresorthensia]
+# tâche : obtenir botania:loonium x1
+# après : bo_feerique, bo_paresse, bo_gourmandise, bo_envie
+# facultative
+# note : 4 pétales verts, 1 gris, runes de paresse, de gourmandise et d'envie, racine, poudre féerique. Fait apparaître des monstres qui portent du butin de donjon, contre du mana
+titre: Le trésorthensia
+sous-titre:
+elle fait venir des monstres avec du butin de donjon sur eux, prépare ton épée avant de l'allumer
+
+
+[bo_arc]
+# tâche : obtenir botania:crystal_bow x1
+# après : bo_dragonite, bo_ficelle
+# facultative
+# note : 2 dragonites, ficelle de mana, brindille. Tire des flèches de mana
+titre: L'arc de cristal
+sous-titre:
+deux dragonites et de la ficelle, tu tires des flèches de mana, plus jamais à court
+
+
+[bo_enderlame]
+# tâche : obtenir botania:ender_dagger x1
+# après : bo_manacier, bo_perle, bo_baguette
+# facultative
+# note : perle de mana, manacier, brindille. Une lame faite pour les Endermen
+titre: L'enderlame
+sous-titre:
+une lame faite pour les endermen, rends-leur tout ce qu'ils t'ont fait
+
+
+[bo_air_ender]
+# tâche : obtenir botania:ender_air_bottle x1
+# après : p_palier3
+# note : clic droit avec une fiole vide dans l'End. Il faut donc avoir ouvert le portail de l'End
+titre: L'air du néant
+sous-titre:
+va dans l'end avec une fiole vide et clic droit, tu ramènes de l'air, littéralement
+
+
+[bo_corporea]
+# tâche : obtenir botania:corporea_spark x4
+# après : bo_air_ender, bo_etincelle, bo_feerique
+# note : étincelle, poudre féerique, air du néant. Posées sur des coffres, elles relient le stockage. Un réseau demande une étincelle maîtresse (une dragonite en plus)
+titre: Les étincelles Corporea
+sous-titre:
+colle-les sur tes coffres et ils se parlent entre eux, il te faut aussi une étincelle maîtresse pour que ça marche
+
+
+[bo_maitresse]
+# tâche : obtenir botania:corporea_spark_master x1
+# après : bo_corporea, bo_dragonite
+# note : une étincelle Corporea et une dragonite. Une seule par réseau
+titre: L'étincelle maîtresse
+sous-titre:
+la cheffe du réseau, une seule sinon elles se battent
+
+
+[bo_index]
+# tâche : obtenir botania:corporea_index x1
+# après : bo_maitresse
+# note : 2 airs du néant, une dragonite, 3 obsidiennes, une étincelle Corporea. Debout à côté, on demande un objet en l'écrivant dans le chat
+titre: L'index Corporea
+sous-titre:
+mets-toi à côté et écris l'objet que tu veux dans le chat, il arrive, c'est siri pour tes coffres
+
+
+[bo_cube]
+# tâche : obtenir botania:corporea_crystal_cube x1
+# tâche : obtenir botania:corporea_funnel x1
+# après : bo_maitresse
+# facultative
+# note : le cristal affiche la quantité d'un objet et le donne au clic ; le distributeur le sort au signal de redstone
+titre: Le cristal et le distributeur
+sous-titre:
+le cristal te dit combien t'en as et te le donne au clic, le distributeur le crache quand il reçoit de la redstone
+
+
+[bo_ficelle_rouge]
+# tâche : obtenir botania:red_string x1
+# après : bo_air_ender, bo_feerique
+# facultative
+# note : ficelle, bloc de redstone, poudre féerique, air du néant. Donne accès à un bloc à distance
+titre: La ficelle rouge
+sous-titre:
+accès à un bloc à distance, le fil rouge du destin mais pour les coffres
+
+
+[bo_luminiseur]
+# tâche : obtenir botania:light_relay x2
+# après : bo_ficelle_rouge, bo_dragonite
+# facultative
+# note : ficelle rouge, dragonite, 2 poudres lumineuses. Reliés à la baguette, ils transportent les joueurs, 20 blocs entre chaque
+titre: Les luminiseurs
+sous-titre:
+relie-les avec la baguette et voyage en ligne de lumière, un tous les 20 blocs maximum
+
+
+[bo_pylones_gaia]
+# tâche : obtenir botania:gaia_pylon x4
+# après : bo_elementium, bo_feerique, bo_pylone
+# note : un pylône de mana, 2 poudres féeriques, 2 élémentiums chacun. Quatre autour d'une balise, à 4 blocs en diagonale et un bloc plus haut qu'elle
+titre: Les pylônes Gaïa
+sous-titre:
+quatre pylônes à poser autour d'une balise
+chacun à 4 blocs en diagonale et un bloc plus haut que la balise, compte bien sinon rien se passe
+
+
+[bo_gaia]
+# tâche : Vaincre le gardien de Gaïa (validée par le succès botania:main/gaia_guardian_kill)
+# après : bo_pylones_gaia, bo_terracier
+# note : balise active, 4 pylônes Gaïa, puis accroupi + clic droit sur la balise avec un lingot de terracier. Zone ronde et dégagée. Plus on est nombreux, plus il a de vie
+titre: Le gardien de Gaïa
+sous-titre:
+le vrai boss du mod, viens stuff ou tu vas repartir haggar
+1. une balise allumée, tes 4 pylônes gaïa et une grande zone ronde bien vide
+2. accroupi clic droit sur la balise avec un lingot de terracier
+3. bouge tout le temps, plus vous êtes nombreux plus il a de vie
+
+
+[bo_esprit]
+# tâche : obtenir botania:life_essence x4
+# après : bo_gaia
+# note : lâchés par le gardien. 6 pour chaque joueur qui l'a touché, 8 pour celui qui porte le dernier coup
+titre: Les esprits de Gaïa
+sous-titre:
+il en lâche 6 pour chaque joueur qui l'a touché et 8 pour celui qui le termine, battez-vous pas trop
+
+
+[bo_assembleur]
+# tâche : obtenir botania:spawner_mover x1
+# après : bo_esprit, bo_air_ender, bo_dragonite
+# facultative
+# note : déplace un générateur de monstres. Usage unique
+titre: L'assembleur de vie
+sous-titre:
+déplace un générateur de monstres une seule fois, réfléchis bien où tu le poses
+
+
+[bo_talisman]
+# tâche : obtenir botania:black_hole_talisman x1
+# après : bo_esprit, bo_air_ender, bo_elementium
+# facultative
+# note : élémentium, esprit de Gaïa, air du néant. Stocke des milliers d'exemplaires d'un même bloc
+titre: Le talisman du néant
+sous-titre:
+range des milliers du même bloc dans une seule case, la cobble a enfin trouvé sa maison
+
+
+[bo_capes]
+# tâche : obtenir botania:holy_cloak x1
+# après : bo_esprit
+# facultative
+# note : 4 laines blanches, 4 poudres lumineuses, esprit de Gaïa. Annule un coup reçu, puis se recharge. Il existe aussi la cape du péché et la cape de justice
+titre: La cape de vertu
+sous-titre:
+elle annule un coup puis se recharge, y'a aussi la cape du péché et celle de justice, choisis ton camp
+
+
+[bo_traceur]
+# tâche : obtenir botania:super_travel_belt x1
+# après : bo_esprit, bo_ceinture, bo_elementium
+# facultative
+# note : ceinture du voyageur, 3 élémentiums, esprit de Gaïa
+titre: La ceinture du traceur
+sous-titre:
+la ceinture du voyageur sous stéroïdes, le decathlon des dieux
+
+
+[bo_diffuseur_gaia]
+# tâche : obtenir botania:gaia_spreader x1
+# après : bo_esprit, bo_diffuseur_elfe, bo_dragonite
+# facultative
+# note : diffuseur elfique, dragonite, esprit de Gaïa
+titre: Le diffuseur Gaïa
+sous-titre:
+le dernier diffuseur, y'a plus rien après, promis
+
+
+[bo_dandevie]
+# tâche : obtenir botania:dandelifeon x1
+# après : bo_esprit, bo_rune_feu, bo_rune_eau, bo_rune_terre, bo_rune_air
+# facultative
+# note : 2 pétales violets, 1 vert clair, 1 vert, les 4 runes de base, racine, esprit de Gaïa. Produit du mana avec un jeu de la vie sur 25 blocs de côté
+titre: La dandevie
+sous-titre:
+du mana avec le jeu de la vie sur 25 blocs de côté, si tu comprends du premier coup va passer ton bac
+
+
+[bo_tiare]
+# tâche : obtenir botania:flight_tiara x1
+# après : p_palier4, bo_esprit, bo_air_ender, bo_elementium
+# note : 7 ingrédients : esprits de Gaïa, élémentium, airs du néant, plume. Fait voler une minute au plus contre du mana, puis se recharge au sol, deux fois moins vite
+titre: La tiare Flügel
+sous-titre:
+des ailes pour voler une minute maximum, après elle se recharge au sol deux fois moins vite, regarde ta jauge avant de sauter
+
+
+[bo_lingot_gaia]
+# tâche : obtenir botania:gaia_ingot x1
+# après : p_palier4, bo_esprit, bo_terracier
+# note : 4 esprits de Gaïa autour d'un terracier
+titre: Le lingot d'esprit de Gaïa
+sous-titre:
+4 esprits autour d'un terracier, c'est ton ticket pour la revanche
+
+
+[bo_gaia2]
+# tâche : Vaincre le gardien renforcé (validée par le succès botania:challenge/gaia_guardian_hardmode)
+# après : bo_lingot_gaia
+# note : même rituel, avec un lingot d'esprit de Gaïa au lieu du terracier. Bien plus fort que le premier
+titre: Gaïa, seconde épreuve
+sous-titre:
+même rituel mais avec le lingot de gaïa, il est beaucoup plus fort et beaucoup plus vexé, viens avec des potes
+
+
+[bo_de]
+# tâche : obtenir botania:dice x1
+# après : bo_gaia2
+# note : lâché par le gardien renforcé. Le lancer donne une relique qu'on n'a pas encore, liée à son propriétaire
+titre: Le dé du destin
+sous-titre:
+il lâche un dé, lance-le et t'as une relique que t'as pas encore, elle est liée à toi donc pas la peine de la vendre
+
+
+[bo_fruit]
+# tâche : Le fruit de la Grisaia (validée par le succès botania:challenge/infinite_fruit)
+# après : bo_de
+# facultative
+# note : relique : se mange sans fin, contre du mana
+titre: Le fruit de la Grisaia
+sous-titre:
+relique, un fruit qui se finit jamais, mange du mana et oublie la cuisine
+
+
+[bo_babylone]
+# tâche : La clé de Babylone (validée par le succès botania:challenge/king_key)
+# après : bo_de
+# facultative
+# note : relique : fait pleuvoir des armes de lumière sur la cible
+titre: La clé de Babylone
+sous-titre:
+relique, une pluie d'armes de lumière sur la cible, gilgamesh veut te parler
+
+
+[bo_flugel]
+# tâche : L'œil du Flügel (validée par le succès botania:challenge/flugel_eye)
+# après : bo_de
+# facultative
+# note : relique : téléporte au point enregistré
+titre: L'œil du Flügel
+sous-titre:
+relique, enregistre un point et téléporte-toi dessus quand tu veux
+
+
+[bo_thor]
+# tâche : L'anneau de Thor (validée par le succès botania:challenge/thor_ring)
+# après : bo_de
+# facultative
+# note : relique : élargit encore la zone du destructeur Terra
+titre: L'anneau de Thor
+sous-titre:
+relique, ton destructeur terra mine encore plus large, la montagne a peur
+
+
+[bo_odin]
+# tâche : L'anneau d'Odin (validée par le succès botania:challenge/odin_ring)
+# après : bo_de
+# facultative
+# note : relique : 20 points de vie en plus et plusieurs protections
+titre: L'anneau d'Odin
+sous-titre:
+relique, 20 points de vie en plus et plein de protections, papy odin veille sur toi
+
+
+[bo_loki]
+# tâche : L'anneau de Loki (validée par le succès botania:challenge/loki_ring)
+# après : bo_de
+# facultative
+# note : relique : répète chaque pose de bloc à d'autres endroits
+titre: L'anneau de Loki
+sous-titre:
+relique, chaque bloc que tu poses est posé aussi ailleurs, les builders vont pleurer de joie
+

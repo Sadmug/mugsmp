@@ -129,7 +129,9 @@
    ],
    "taches": [
     [
-     "check"
+     "biome",
+     "#mugsmp:quetes/iles_end",
+     "Atteindre les îles extérieures"
     ]
    ],
    "xp": 50,
@@ -209,7 +211,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "#mugsmp:quetes/cite_end",
+     "Entrer dans une cité de l'End"
     ]
    ],
    "xp": 80,
@@ -340,7 +344,10 @@
    ],
    "taches": [
     [
-     "check"
+     "stat",
+     "minecraft:aviate_one_cm",
+     10000,
+     "Planer sur 100 blocs"
     ]
    ],
    "xp": 100
@@ -549,7 +556,9 @@
    ],
    "taches": [
     [
-     "check"
+     "biome",
+     "#mugsmp:quetes/betterend",
+     "Entrer dans un biome de BetterEnd"
     ]
    ],
    "xp": 50,
@@ -568,7 +577,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "betterend:end_village",
+     "Entrer dans un village de l'End"
     ]
    ],
    "xp": 80,
@@ -1086,6 +1097,237 @@
    ],
    "xp": 200,
    "note": "infusion : plastron de terminite au centre, gemme d'ambre (north) et 4 crystal_shards (diagonales)"
+  },
+  {
+   "cle": "en_arene_obs",
+   "repere": "L'arène d'obsidienne",
+   "icone": "bosses_of_mass_destruction:obsidilith_end_frame",
+   "x": 8,
+   "y": -8,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "structure",
+     "bosses_of_mass_destruction:obsidilith_arena",
+     "Entrer dans l'arène d'obsidienne"
+    ]
+   ],
+   "xp": 60,
+   "note": "structure bosses_of_mass_destruction:obsidilith_arena, sur les îles de l'End"
+  },
+  {
+   "cle": "en_obsidilith",
+   "repere": "L'Obsidilith",
+   "icone": "minecraft:obsidian",
+   "x": 5.8,
+   "y": -8,
+   "apres": [
+    "en_arene_obs"
+   ],
+   "taches": [
+    [
+     "kill",
+     "bosses_of_mass_destruction:obsidilith",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 1.5,
+   "note": "poser un œil de l'Ender sur l'autel d'obsidienne de l'arène ; à sa mort, une boîte de shulker apparaît avec le butin"
+  },
+  {
+   "cle": "en_coeur_obs",
+   "repere": "Le cœur d'obsidienne",
+   "icone": "bosses_of_mass_destruction:obsidian_heart",
+   "x": 3.6,
+   "y": -8,
+   "apres": [
+    "en_obsidilith"
+   ],
+   "taches": [
+    [
+     "item",
+     "bosses_of_mass_destruction:obsidian_heart",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "dans la boîte laissée par l'Obsidilith ; sert à la lance souterraine (earthdive_spear) et à l'autel anti-monstres (mob_ward)"
+  },
+  {
+   "cle": "en_oeil_vide",
+   "repere": "L'œil du vide",
+   "icone": "cataclysm:void_eye",
+   "x": 10,
+   "y": -8,
+   "apres": [
+    "en_passerelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:void_eye",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "œil de l'Ender, 2 carapaces de shulker, 2 briques de pierre de l'End, 2 piliers et 2 blocs de purpur ; lancé, il mène à la citadelle en ruine"
+  },
+  {
+   "cle": "en_citadelle",
+   "repere": "La citadelle en ruine",
+   "icone": "cataclysm:void_stone",
+   "x": 12,
+   "y": -8,
+   "apres": [
+    "en_oeil_vide"
+   ],
+   "taches": [
+    [
+     "structure",
+     "cataclysm:ruined_citadel",
+     "Entrer dans la citadelle en ruine"
+    ]
+   ],
+   "xp": 80,
+   "note": "structure cataclysm:ruined_citadel, hautes terres et terres médianes de l'End"
+  },
+  {
+   "cle": "en_gardien",
+   "repere": "L'Ender Guardian",
+   "icone": "cataclysm:ender_guardian_spawn_egg",
+   "x": 14.2,
+   "y": -8,
+   "apres": [
+    "en_citadelle"
+   ],
+   "taches": [
+    [
+     "kill",
+     "cataclysm:ender_guardian",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 1.5,
+   "note": "lâche le gantelet du gardien"
+  },
+  {
+   "cle": "en_gantelet",
+   "repere": "Le gantelet du gardien",
+   "icone": "cataclysm:gauntlet_of_guard",
+   "x": 16.4,
+   "y": -8,
+   "apres": [
+    "en_gardien"
+   ],
+   "taches": [
+    [
+     "item",
+     "cataclysm:gauntlet_of_guard",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "en main principale, clic droit : attire les créatures"
+  },
+  {
+   "cle": "en_oeil_cristal",
+   "repere": "Le cristal œil",
+   "icone": "legendary_monsters:eye_crystal",
+   "x": 18.5,
+   "y": 2.5,
+   "apres": [
+    "en_station"
+   ],
+   "taches": [
+    [
+     "item",
+     "legendary_monsters:eye_crystal",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "lâché par l'Annihilation Pursuer ; se pose dans la machine de téléportation de la station"
+  },
+  {
+   "cle": "en_obliterateur",
+   "repere": "L'Obliterator",
+   "icone": "legendary_monsters:the_obliterator_spawn_egg",
+   "x": 20.7,
+   "y": 2.5,
+   "apres": [
+    "en_oeil_cristal"
+   ],
+   "taches": [
+    [
+     "kill",
+     "legendary_monsters:the_obliterator",
+     1
+    ]
+   ],
+   "xp": 500,
+   "taille": 1.5,
+   "note": "insérer le cristal œil dans la machine de téléportation de la station pour l'appeler"
+  },
+  {
+   "cle": "en_eclat_portail",
+   "repere": "Les éclats de portail",
+   "icone": "legendary_monsters:portal_shard",
+   "x": 22.9,
+   "y": 2.5,
+   "apres": [
+    "en_obliterateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "legendary_monsters:portal_shard",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "lâchés par l'Obliterator"
+  },
+  {
+   "cle": "en_annihilateur",
+   "repere": "L'armure d'annihilateur",
+   "icone": "legendary_monsters:annihilator_chestplate",
+   "x": 24.9,
+   "y": 2.5,
+   "apres": [
+    "en_eclat_portail"
+   ],
+   "taches": [
+    [
+     "item",
+     "legendary_monsters:annihilator_chestplate",
+     1
+    ]
+   ],
+   "xp": 300,
+   "note": "table de forgeron : pièce en netherite + éclat de portail + gabarit (4 lingots d'enderitium, 4 pierres de l'End, 1 fiole d'annihilation)"
+  },
+  {
+   "cle": "en_atome",
+   "repere": "Le briseur d'atomes",
+   "icone": "legendary_monsters:atom_splitter",
+   "x": 24.9,
+   "y": 4.5,
+   "apres": [
+    "en_eclat_portail"
+   ],
+   "taches": [
+    [
+     "item",
+     "legendary_monsters:atom_splitter",
+     1
+    ]
+   ],
+   "xp": 250,
+   "note": "2 fioles d'annihilation, 1 barre de l'End, 2 éclats de portail, 1 lingot d'enderitium"
   }
  ],
  "rappels": [
@@ -1108,6 +1350,20 @@
    "quete": "p_palier4",
    "x": 14,
    "y": 17
+  }
+ ],
+ "images": [
+  {
+   "image": "betterend:textures/images/eternal_ritual/ritual_finished.png",
+   "x": 4.0,
+   "y": -11.5,
+   "h": 4.5
+  },
+  {
+   "image": "minecraft:textures/painting/endboss.png",
+   "x": 18.0,
+   "y": 19.75,
+   "h": 3.5
   }
  ]
 }

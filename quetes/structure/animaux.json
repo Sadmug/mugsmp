@@ -1,0 +1,1398 @@
+{
+ "nom": "animaux",
+ "repere": "Alex's Mobs",
+ "icone": "alexsmobs:animal_dictionary",
+ "groupe": "aventure",
+ "ordre": 7,
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 11,
+   "y": -4
+  },
+  {
+   "quete": "p_palier4",
+   "x": 13,
+   "y": -6
+  },
+  {
+   "quete": "p_palier2",
+   "x": -5,
+   "y": 12
+  },
+  {
+   "quete": "p_nether",
+   "x": 1,
+   "y": 10.5
+  },
+  {
+   "quete": "p_end",
+   "x": 0.75,
+   "y": 15
+  },
+  {
+   "quete": "p_palier4",
+   "x": 11,
+   "y": 15
+  }
+ ],
+ "images": [
+  {
+   "image": "mcwpaintings:textures/painting/savanna_large.png",
+   "x": 0,
+   "y": -10.5,
+   "h": 3
+  },
+  {
+   "image": "hybrid_aquatic:textures/painting/majestic_behemoth.png",
+   "x": -6,
+   "y": 15.5,
+   "h": 3.5
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "an_debut",
+   "repere": "Le dictionnaire animal",
+   "icone": "alexsmobs:animal_dictionary",
+   "x": 0,
+   "y": 0,
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "déjà dans le tome akashique de départ (sinon /tome) ; une page par animal : où il vit, ce qu'il mange, comment l'apprivoiser",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "an_banane",
+   "repere": "Les bananes",
+   "icone": "alexsmobs:banana",
+   "x": -3,
+   "y": -6,
+   "apres": [
+    "an_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:banana",
+     8
+    ]
+   ],
+   "xp": 20,
+   "note": "casser des feuilles de jungle ; sert pour les singes",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_capucin",
+   "repere": "Apprivoiser un capucin",
+   "icone": "alexsmobs:banana",
+   "x": -5,
+   "y": -8,
+   "apres": [
+    "an_banane"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_capuchin",
+     "Apprivoiser un capucin"
+    ]
+   ],
+   "xp": 40,
+   "note": "avec des bananes ; s'installe sur l'épaule et jette des pierres"
+  },
+  {
+   "cle": "an_flechette",
+   "repere": "La fléchette ancienne",
+   "icone": "alexsmobs:ancient_dart",
+   "x": -7,
+   "y": -8,
+   "apres": [
+    "an_capucin"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:ancient_dart",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rare, coffres des temples de jungle ; donnée au capucin, ses tirs transpercent",
+   "facultative": true
+  },
+  {
+   "cle": "an_gorille",
+   "repere": "Apprivoiser un gorille",
+   "icone": "alexsmobs:banana",
+   "x": -5,
+   "y": -6,
+   "apres": [
+    "an_banane"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_gorilla",
+     "Apprivoiser un gorille"
+    ]
+   ],
+   "xp": 50,
+   "note": "avec beaucoup de bananes ; le dos argenté est 2 à 3 fois plus fort ; il défend son ami"
+  },
+  {
+   "cle": "an_tigre",
+   "repere": "La bénédiction du tigre",
+   "icone": "minecraft:chicken",
+   "x": -7,
+   "y": -6,
+   "apres": [
+    "an_gorille"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tigers_blessing",
+     "Recevoir la bénédiction du tigre"
+    ]
+   ],
+   "xp": 50,
+   "note": "jungles de bambou ; lui jeter du porc cru, du poulet cru... ; quelques minutes sans être attaqué, et les tigres aident au combat"
+  },
+  {
+   "cle": "an_fourmis",
+   "repere": "La fourmilière",
+   "icone": "alexsmobs:leafcutter_anthill",
+   "x": -5,
+   "y": -4,
+   "apres": [
+    "an_banane"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:gongylidia",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "jungles ; la piétiner fait sortir la reine et la colère ; gongylidia : clic sur une chambre couverte de champignons, avec un shroomlight à côté pour ne pas énerver la colonie"
+  },
+  {
+   "cle": "an_chrysalide",
+   "repere": "Ta propre fourmilière",
+   "icone": "alexsmobs:leafcutter_ant_pupa",
+   "x": -7,
+   "y": -4,
+   "apres": [
+    "an_fourmis"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:leafcutter_ant_pupa",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "rare, en cassant une chambre ; posée sur de la terre, elle démarre une colonie"
+  },
+  {
+   "cle": "an_colibri",
+   "repere": "La mangeoire à colibris",
+   "icone": "alexsmobs:hummingbird_feeder",
+   "x": -9,
+   "y": -6,
+   "apres": [
+    "an_tigre"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:hummingbird_feeder",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "fiole, 2 tournesols, 4 cuivres ; à remplir d'eau et de sucre ; les colibris font pousser les cultures plus vite que les abeilles"
+  },
+  {
+   "cle": "an_lasso",
+   "repere": "Le lasso en liane",
+   "icone": "alexsmobs:vine_lasso",
+   "x": -9,
+   "y": -4,
+   "apres": [
+    "an_chrysalide"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:vine_lasso",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "laisse, 4 lianes, 2 peaux de serpent muées (anaconda des marais après quelques gros repas) ; attrape même les monstres",
+   "facultative": true
+  },
+  {
+   "cle": "an_acacia",
+   "repere": "Les fleurs d'acacia",
+   "icone": "alexsmobs:acacia_blossom",
+   "x": 3,
+   "y": -6,
+   "apres": [
+    "an_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:acacia_blossom",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "tombent rarement des feuilles d'acacia",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_elephant",
+   "repere": "Apprivoiser un éléphant",
+   "icone": "alexsmobs:acacia_blossom",
+   "x": 5,
+   "y": -6,
+   "apres": [
+    "an_acacia"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_elephant",
+     "Apprivoiser un éléphant"
+    ]
+   ],
+   "xp": 60,
+   "note": "fleurs d'acacia ; ceux à défenses seulement bébés ; se monte ; un coffre dessus = grand inventaire (s'accroupir pour l'ouvrir)"
+  },
+  {
+   "cle": "an_tapis",
+   "repere": "L'éléphant bien habillé",
+   "icone": "minecraft:red_carpet",
+   "x": 7,
+   "y": -6,
+   "apres": [
+    "an_elephant"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/elephant_swag",
+     "Mettre un tapis sur un éléphant"
+    ]
+   ],
+   "xp": 15,
+   "note": "n'importe quel tapis ; se retire aux cisailles",
+   "facultative": true
+  },
+  {
+   "cle": "an_kangourou",
+   "repere": "Le burger de kangourou",
+   "icone": "alexsmobs:kangaroo_burger",
+   "x": 5,
+   "y": -8,
+   "apres": [
+    "an_acacia"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:kangaroo_burger",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "2 pains + 1 viande cuite ; le kangourou s'apprivoise avec 10 à 15 carottes et porte des objets dans sa poche"
+  },
+  {
+   "cle": "an_emeu",
+   "repere": "Les jambières d'émeu",
+   "icone": "alexsmobs:emu_leggings",
+   "x": 7,
+   "y": -8,
+   "apres": [
+    "an_kangourou"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:emu_leggings",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 plumes d'émeu + 3 peaux de kangourou ; esquivent certains projectiles"
+  },
+  {
+   "cle": "an_maraca",
+   "repere": "La maraca",
+   "icone": "alexsmobs:maraca",
+   "x": 5,
+   "y": -4,
+   "apres": [
+    "an_acacia"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:maraca",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "3 planches, 1 bâton, 1 hochet de crotale ; le crotale prévient avec son bruit avant de mordre"
+  },
+  {
+   "cle": "an_cafard",
+   "repere": "La Cucaracha",
+   "icone": "alexsmobs:sombrero",
+   "x": 7,
+   "y": -4,
+   "apres": [
+    "an_maraca"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/la_cucaracha",
+     "Donner une maraca à un cafard"
+    ]
+   ],
+   "xp": 20,
+   "note": "cafards dans les grottes sombres",
+   "facultative": true
+  },
+  {
+   "cle": "an_geocoucou",
+   "repere": "Les bottes de géocoucou",
+   "icone": "alexsmobs:roadrunner_boots",
+   "x": 9,
+   "y": -8,
+   "apres": [
+    "an_emeu"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:roadrunner_boots",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 plumes, bottes de cuir, 2 grès sculptés ; rapides sur le sable"
+  },
+  {
+   "cle": "an_guepe",
+   "repere": "Le faucon tarentule",
+   "icone": "alexsmobs:tarantula_hawk_wing_fragment",
+   "x": 9,
+   "y": -6,
+   "apres": [
+    "an_elephant"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_tarantula_hawk",
+     "Apprivoiser un faucon tarentule"
+    ]
+   ],
+   "xp": 60,
+   "note": "guêpe géante des déserts ; 15 à 25 yeux d'araignée ; tueuse d'araignées"
+  },
+  {
+   "cle": "an_elytres",
+   "repere": "Les élytres de faucon",
+   "icone": "alexsmobs:tarantula_hawk_elytra",
+   "x": 11,
+   "y": -6,
+   "apres": [
+    "an_guepe",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:tarantula_hawk_elytra",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "des élytres + 2 ailes (9 fragments chacune)"
+  },
+  {
+   "cle": "an_rafalleur",
+   "repere": "La poche de sable",
+   "icone": "alexsmobs:pocket_sand",
+   "x": 9,
+   "y": -4,
+   "apres": [
+    "an_maraca",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:pocket_sand",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "œil de rafalleur, 5 cuirs, 3 sables ; le rafalleur n'apparaît dans les déserts que pendant l'orage, à partir du palier 2"
+  },
+  {
+   "cle": "an_ours",
+   "repere": "Apprivoiser un grizzli",
+   "icone": "minecraft:honeycomb",
+   "x": -3,
+   "y": 1,
+   "apres": [
+    "an_debut"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_grizzly_bear",
+     "Apprivoiser un grizzli"
+    ]
+   ],
+   "xp": 60,
+   "note": "du miel d'abord pour le calmer, du saumon ensuite ; se monte",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_fourrure",
+   "repere": "La fourrure d'ours",
+   "icone": "alexsmobs:bear_fur",
+   "x": -5,
+   "y": 1,
+   "apres": [
+    "an_ours"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:bear_fur",
+     2
+    ]
+   ],
+   "xp": 25,
+   "note": "les grizzlis en perdent parfois ; aussi butin"
+  },
+  {
+   "cle": "an_huile",
+   "repere": "L'huile de poisson",
+   "icone": "alexsmobs:fish_oil",
+   "x": -5,
+   "y": 3,
+   "apres": [
+    "an_ours"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:fish_oil",
+     3
+    ]
+   ],
+   "xp": 30,
+   "note": "4 blobfish + 1 fiole ; blobfish dans les océans les plus profonds"
+  },
+  {
+   "cle": "an_aigle",
+   "repere": "Apprivoiser un aigle",
+   "icone": "alexsmobs:fish_oil",
+   "x": -7,
+   "y": 3,
+   "apres": [
+    "an_huile"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_bald_eagle",
+     "Apprivoiser un pygargue"
+    ]
+   ],
+   "xp": 60,
+   "note": "montagnes boisées ; huile de poisson ; se soigne avec du poisson"
+  },
+  {
+   "cle": "an_gant",
+   "repere": "Le gant de fauconnerie",
+   "icone": "alexsmobs:falconry_glove",
+   "x": -7,
+   "y": 1,
+   "apres": [
+    "an_fourrure",
+    "an_aigle"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:falconry_glove",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "fourrure d'ours + 4 cuirs ; tenir l'aigle, frapper pour le lancer sur la cible regardée"
+  },
+  {
+   "cle": "an_capot",
+   "repere": "Le capot de fauconnerie",
+   "icone": "alexsmobs:falconry_hood",
+   "x": -9,
+   "y": 1,
+   "apres": [
+    "an_gant"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:falconry_hood",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "plume de géocoucou + 3 cuirs ; posé sur l'aigle, on le pilote soi-même jusqu'à 150 blocs ; s'accroupir pour arrêter"
+  },
+  {
+   "cle": "an_elan",
+   "repere": "Le casque d'élan",
+   "icone": "alexsmobs:moose_headgear",
+   "x": -5,
+   "y": -1,
+   "apres": [
+    "an_ours"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:moose_headgear",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 bois d'élan, 1 fer, 2 ficelles ; un élan perd un bois tous les 7 à 10 jours ; plaines et taïgas enneigées"
+  },
+  {
+   "cle": "an_givre",
+   "repere": "Le casque du traqueur givrant",
+   "icone": "alexsmobs:froststalker_helmet",
+   "x": -7,
+   "y": -1,
+   "apres": [
+    "an_elan"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:froststalker_helmet",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "corne + 5 glaces compactes ; pics de glace et sommets gelés ; la meute croit que le porteur est des leurs"
+  },
+  {
+   "cle": "an_raton",
+   "repere": "La casquette de trappeur",
+   "icone": "alexsmobs:frontier_cap",
+   "x": -9,
+   "y": -1,
+   "apres": [
+    "an_fourrure"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:frontier_cap",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "5 fourrures d'ours, queue de raton laveur, casque en cuir ; plus rapide accroupi"
+  },
+  {
+   "cle": "an_corbeau",
+   "repere": "Le corbeau facteur",
+   "icone": "minecraft:pumpkin_seeds",
+   "x": -9,
+   "y": 3,
+   "apres": [
+    "an_aigle"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "note": "lui jeter des graines de citrouille ; en mode « rassembler », il range les objets dans le coffre dont le cadre montre le même objet"
+  },
+  {
+   "cle": "an_crocodile",
+   "repere": "Le plastron de crocodile",
+   "icone": "alexsmobs:crocodile_chestplate",
+   "x": 3,
+   "y": 1,
+   "apres": [
+    "an_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:crocodile_chestplate",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 écailles ; rivières et marais ; tombent à la mort ou quand un bébé devient adulte ; parer sa charge l'étourdit ; nage plus rapide",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_tortue",
+   "repere": "Le casque de tortue à pointes",
+   "icone": "alexsmobs:spiked_turtle_shell",
+   "x": 5,
+   "y": -1,
+   "apres": [
+    "an_crocodile"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:spiked_turtle_shell",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "casque de tortue + 5 écailles épineuses : tondre une tortue alligator couverte de mousse ; 15 secondes d'air en plus"
+  },
+  {
+   "cle": "an_orque",
+   "repere": "La bénédiction de l'orque",
+   "icone": "minecraft:salmon",
+   "x": 5,
+   "y": 1,
+   "apres": [
+    "an_crocodile"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/orcas_might",
+     "Nager avec un groupe d'orques"
+    ]
+   ],
+   "xp": 40,
+   "note": "océans froids ; attaque plus rapide ; ne jamais en frapper une, tout le groupe attaque"
+  },
+  {
+   "cle": "an_cachalot",
+   "repere": "Sauver un cachalot",
+   "icone": "alexsmobs:ambergris",
+   "x": 7,
+   "y": 1,
+   "apres": [
+    "an_orque"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/save_cachalot_whale",
+     "Sauver un cachalot échoué"
+    ],
+    [
+     "item",
+     "alexsmobs:ambergris",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "pendant les gros orages ils s'échouent sur les plages ; le pousser dans l'eau, il recrache de l'ambregris"
+  },
+  {
+   "cle": "an_echo",
+   "repere": "L'écholocateur",
+   "icone": "alexsmobs:echolocator",
+   "x": 9,
+   "y": 1,
+   "apres": [
+    "an_cachalot"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:echolocator",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "ambregris + 2 dents de cachalot + 4 fers ; montre la direction des grottes proches, usages limités"
+  },
+  {
+   "cle": "an_poissonvolant",
+   "repere": "Les bottes de poisson volant",
+   "icone": "alexsmobs:flying_fish_boots",
+   "x": 5,
+   "y": 3,
+   "apres": [
+    "an_crocodile"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:flying_fish_boots",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 poissons volants + 2 ficelles ; océans tièdes ; on bondit hors de l'eau"
+  },
+  {
+   "cle": "an_mante",
+   "repere": "Apprivoiser une crevette mante",
+   "icone": "minecraft:tropical_fish",
+   "x": 7,
+   "y": 3,
+   "apres": [
+    "an_poissonvolant"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_mantis_shrimp",
+     "Apprivoiser une crevette mante"
+    ]
+   ],
+   "xp": 60,
+   "note": "mangroves et récifs chauds ; 10 à 30 poissons tropicaux ; casse les blocs du type qu'on lui donne en s'accroupissant ; un seau d'eau la fait vivre à terre"
+  },
+  {
+   "cle": "an_tentacule",
+   "repere": "Le grappin-calmar",
+   "icone": "alexsmobs:squid_grapple",
+   "x": 9,
+   "y": 3,
+   "apres": [
+    "an_mante"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:squid_grapple",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "3 tentacules perdus + arbalète + 3 cuivres ; un calmar géant perd un tentacule quand un cachalot l'attaque ; 4 tentacules à la fois"
+  },
+  {
+   "cle": "an_squeladon",
+   "repere": "Le crâne de squeladon",
+   "icone": "alexsmobs:skelewag_sword",
+   "x": 7,
+   "y": -1,
+   "apres": [
+    "an_tortue"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:skelewag_sword",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "seulement près des épaves ; très agressif et rapide ; le crâne est une épée qui pare comme un bouclier"
+  },
+  {
+   "cle": "an_meduse",
+   "repere": "Le verre arc-en-ciel",
+   "icone": "alexsmobs:rainbow_glass",
+   "x": 9,
+   "y": -1,
+   "apres": [
+    "an_squeladon"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:rainbow_glass",
+     8
+    ]
+   ],
+   "xp": 25,
+   "note": "gelée de méduse de peigne (océans gelés, la nuit) + 8 verres ; éclaire et change de couleur",
+   "facultative": true
+  },
+  {
+   "cle": "an_rocheux",
+   "repere": "Le plastron rocheux",
+   "icone": "alexsmobs:rocky_chestplate",
+   "x": -3,
+   "y": 8,
+   "apres": [
+    "an_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:rocky_chestplate",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "8 carapaces ; rouleau rocheux des grottes de spéléothèmes ; roule en courant ; coule vite dans l'eau",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_papilloneur",
+   "repere": "Apprivoiser un papilloneur",
+   "icone": "minecraft:spore_blossom",
+   "x": -5,
+   "y": 6,
+   "apres": [
+    "an_rocheux"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_flutter",
+     "Apprivoiser un papilloneur"
+    ]
+   ],
+   "xp": 40,
+   "note": "grottes luxuriantes ; 4 à 6 fleurs toutes différentes ; tire des boules de pollen"
+  },
+  {
+   "cle": "an_mineur",
+   "repere": "La pioche fantomatique",
+   "icone": "alexsmobs:ghostly_pickaxe",
+   "x": -7,
+   "y": 6,
+   "apres": [
+    "an_papilloneur"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:ghostly_pickaxe",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "sous-mineur, fantôme des mines abandonnées après un long moment sur place ; seulement blessé par la magie (potions jetables) ; garde 9 piles d'objets quand l'inventaire est plein ; se répare aux membranes de fantôme"
+  },
+  {
+   "cle": "an_millepattes",
+   "repere": "Les jambières de mille-pattes",
+   "icone": "alexsmobs:centipede_leggings",
+   "x": -5,
+   "y": 8,
+   "apres": [
+    "an_rocheux",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:centipede_leggings",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "7 pattes ; grottes profondes, à partir du palier 2 ; morsure empoisonnée ; permet de grimper aux murs"
+  },
+  {
+   "cle": "an_skreecher",
+   "repere": "Le boumer de sculk",
+   "icone": "alexsmobs:sculk_boomer",
+   "x": -7,
+   "y": 8,
+   "apres": [
+    "an_millepattes"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:sculk_boomer",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "3 âmes de skreecher, 3 sculk, 3 blocs d'os ; au plafond de l'abîme, son vacarme réveille un Warden : le tirer à l'arc avant"
+  },
+  {
+   "cle": "an_murmure",
+   "repere": "Le murmure",
+   "icone": "alexsmobs:elastic_tendon",
+   "x": -9,
+   "y": 8,
+   "apres": [
+    "an_skreecher"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexsmobs:murmur",
+     1
+    ],
+    [
+     "item",
+     "alexsmobs:elastic_tendon",
+     3
+    ]
+   ],
+   "xp": 80,
+   "note": "plus profond que le mille-pattes ; tête au bout d'un cou de 50 blocs ; viser le corps, la tête ne prend que la moitié des dégâts"
+  },
+  {
+   "cle": "an_fouet",
+   "repere": "Le fouet de tendon",
+   "icone": "alexsmobs:tendon_whip",
+   "x": -11,
+   "y": 8,
+   "apres": [
+    "an_murmure",
+    "an_dropbear"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:tendon_whip",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "3 griffes de dropbear, 3 tendons élastiques, 1 bâton"
+  },
+  {
+   "cle": "an_moustique",
+   "repere": "Le moustique cramoisi",
+   "icone": "alexsmobs:mosquito_proboscis",
+   "x": 3,
+   "y": 8,
+   "apres": [
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:mosquito_proboscis",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "forêts cramoisies ; il suce le sang puis le recrache",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_sang",
+   "repere": "Le pulvérisateur de sang",
+   "icone": "alexsmobs:blood_sprayer",
+   "x": 5,
+   "y": 8,
+   "apres": [
+    "an_moustique"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:blood_sprayer",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "2 sacs de sang (moustique tué gonflé), 1 proboscis, 3 briques du Nether ; munitions : sacs de sang"
+  },
+  {
+   "cle": "an_mosco",
+   "repere": "Le Mosco biscornu",
+   "icone": "alexsmobs:warped_muscle",
+   "x": 7,
+   "y": 8,
+   "apres": [
+    "an_sang"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexsmobs:warped_mosco",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "un moustique cramoisi qui pique un mungus couvert de champignon biscornu, ou un champimeuh (réglage du pack), se transforme ; 100 PV, se soigne en frappant",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_hemolymphe",
+   "repere": "Le blaster d'hémolymphe",
+   "icone": "alexsmobs:hemolymph_blaster",
+   "x": 9,
+   "y": 8,
+   "apres": [
+    "an_mosco",
+    "an_imicreme"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:hemolymph_blaster",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "3 sacs à hémolymphe, muscle déformé, proboscis, imicrème, pulvérisateur de sang"
+  },
+  {
+   "cle": "an_larve",
+   "repere": "La larve de moustique",
+   "icone": "alexsmobs:mosquito_larva",
+   "x": 5,
+   "y": 10,
+   "apres": [
+    "an_moustique"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:mosquito_larva",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "asticot (mouches) + proboscis"
+  },
+  {
+   "cle": "an_dropbear",
+   "repere": "Les griffes de dropbear",
+   "icone": "alexsmobs:dropbear_claw",
+   "x": 5,
+   "y": 6,
+   "apres": [
+    "an_moustique"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:dropbear_claw",
+     3
+    ]
+   ],
+   "xp": 30,
+   "note": "pendu au plafond des étendues du Nether, il se laisse tomber sur les passants"
+  },
+  {
+   "cle": "an_straddlite",
+   "repere": "La straddlite",
+   "icone": "alexsmobs:straddlite",
+   "x": 7,
+   "y": 6,
+   "apres": [
+    "an_dropbear"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:straddlite",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "butin rare du straddler, deltas de basalte, agressif"
+  },
+  {
+   "cle": "an_selle",
+   "repere": "La selle de straddlite",
+   "icone": "alexsmobs:straddle_saddle",
+   "x": 9,
+   "y": 6,
+   "apres": [
+    "an_straddlite"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:straddle_saddle",
+     1
+    ],
+    [
+     "item",
+     "alexsmobs:straddle_helmet",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "selle : 2 straddlites + 2 selles ; coque : 3 straddlites + 2 ficelles ; les deux sur un laviathan paisible = bateau de lave à 4 places"
+  },
+  {
+   "cle": "an_vautour",
+   "repere": "Le cœur d'âme",
+   "icone": "alexsmobs:soul_heart",
+   "x": 7,
+   "y": 10,
+   "apres": [
+    "an_larve"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:soul_heart",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "vautour des âmes, près des fossiles des vallées des âmes ; à tuer après qu'il a volé de la vie"
+  },
+  {
+   "cle": "an_phage",
+   "repere": "Le capside",
+   "icone": "alexsmobs:capsid",
+   "x": 3,
+   "y": 15,
+   "apres": [
+    "p_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:capsid",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "endériophage ; il donne la grippe de l'End : chorus ou lait avant 10 minutes, sinon mort ; un capside monte les objets vers le bloc du dessus",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_imicreme",
+   "repere": "L'imicrème",
+   "icone": "alexsmobs:mimicream",
+   "x": 5,
+   "y": 13,
+   "apres": [
+    "an_phage"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:mimicream",
+     2
+    ]
+   ],
+   "xp": 50,
+   "note": "imicubes autour des cités de l'End ; ils copient l'arme et l'armure de celui qui les frappe"
+  },
+  {
+   "cle": "an_morue",
+   "repere": "La morue cosmique",
+   "icone": "alexsmobs:cosmic_cod",
+   "x": 5,
+   "y": 15,
+   "apres": [
+    "an_phage"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:cosmic_cod",
+     3
+    ]
+   ],
+   "xp": 30,
+   "note": "morue posée dans un capside, ou bancs sous les îles"
+  },
+  {
+   "cle": "an_cosmaw",
+   "repere": "Apprivoiser un cosmaw",
+   "icone": "alexsmobs:cosmic_cod",
+   "x": 7,
+   "y": 15,
+   "apres": [
+    "an_morue"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/tame_cosmaw",
+     "Apprivoiser un cosmaw"
+    ]
+   ],
+   "xp": 80,
+   "note": "plusieurs morues cosmiques ; rattrape son maître quand il tombe dans le vide"
+  },
+  {
+   "cle": "an_spectre",
+   "repere": "Le spectre",
+   "icone": "minecraft:lead",
+   "x": 5,
+   "y": 17,
+   "apres": [
+    "an_phage",
+    "an_vautour"
+   ],
+   "taches": [
+    [
+     "succes",
+     "alexsmobs:alexsmobs/spectre",
+     "Attirer un spectre avec un cœur d'âme"
+    ]
+   ],
+   "xp": 60,
+   "note": "entre les îles ; tenir un cœur d'âme pour l'attirer, puis une laisse : il tire le joueur au-dessus du vide ; s'accroupir pour lâcher"
+  },
+  {
+   "cle": "an_ver",
+   "repere": "Le ver mystérieux",
+   "icone": "alexsmobs:mysterious_worm",
+   "x": 7,
+   "y": 17,
+   "apres": [
+    "an_larve",
+    "an_phage"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:mysterious_worm",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "larve de moustique posée dans un capside ; jeté dans le vide de l'End, il appelle le ver du vide"
+  },
+  {
+   "cle": "an_verduvide",
+   "repere": "Le ver du vide",
+   "icone": "alexsmobs:void_worm_eye",
+   "x": 9,
+   "y": 17,
+   "apres": [
+    "an_ver"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexsmobs:void_worm",
+     1
+    ]
+   ],
+   "xp": 400,
+   "note": "400 PV ; ne frapper que la tête : un segment détruit coupe le ver en deux ; il ouvre des portails",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_tailleur",
+   "repere": "Le tailleur dimensionnel",
+   "icone": "alexsmobs:dimensional_carver",
+   "x": 11,
+   "y": 17,
+   "apres": [
+    "an_verduvide"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:dimensional_carver",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "2 mandibules, 1 œil, 2 netherites ; ouvre un portail vers son point d'apparition, avec un portail de retour temporaire"
+  },
+  {
+   "cle": "an_voyeur",
+   "repere": "Le voyant éloigné",
+   "icone": "alexsmobs:farseer_arm",
+   "x": 13,
+   "y": 17,
+   "apres": [
+    "an_tailleur",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "kill",
+     "alexsmobs:farseer",
+     1
+    ],
+    [
+     "item",
+     "alexsmobs:farseer_arm",
+     2
+    ]
+   ],
+   "xp": 300,
+   "note": "tailleur posé dans un capside = tailleur éclaté, qui ouvre un portail à un million de blocs ; plusieurs fois dans la même direction jusqu'au bord du monde ; ses attaques traversent l'armure",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "an_transmutation",
+   "repere": "La table de transmutation",
+   "icone": "alexsmobs:transmutation_table",
+   "x": 15,
+   "y": 17,
+   "apres": [
+    "an_voyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:transmutation_table",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "étoile du Nether, 2 bras de voyant, 3 obsidiennes ; change une pile d'objets contre de l'expérience, 3 choix possibles"
+  },
+  {
+   "cle": "an_endergrade",
+   "repere": "L'endergrade",
+   "icone": "alexsmobs:chorus_on_a_stick",
+   "x": 9,
+   "y": 15,
+   "apres": [
+    "an_cosmaw",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "alexsmobs:chorus_on_a_stick",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "canne à pêche + chorus ; selle sur un endergrade des forêts de chorus ; lent mais il vole, monture du palier 4",
+   "facultative": true
+  }
+ ]
+}

@@ -1,0 +1,2240 @@
+{
+ "nom": "simulations",
+ "repere": "Simulations",
+ "icone": "hostilenetworks:deep_learner",
+ "groupe": "tech",
+ "ordre": 42,
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 4.5,
+   "y": -2.5
+  },
+  {
+   "quete": "p_palier3",
+   "x": 10.75,
+   "y": -2.5
+  },
+  {
+   "quete": "p_palier4",
+   "x": 17,
+   "y": -2.5
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "hn_debut",
+   "repere": "L'apprenant profond",
+   "icone": "hostilenetworks:deep_learner",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:deep_learner",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "obsidienne, répéteurs, redstone, vitre ; porte 4 modèles qui apprennent à chaque créature tuée"
+  },
+  {
+   "cle": "hn_cadre",
+   "repere": "Le cadre de modèle",
+   "icone": "hostilenetworks:blank_data_model",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "hn_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:blank_data_model",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "argile, répéteur, redstone, pierre lisse, or ; clic droit sur une créature pour choisir le modèle"
+  },
+  {
+   "cle": "hn_modele",
+   "repere": "Le premier modèle",
+   "icone": "hostilenetworks:data_model",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "hn_cadre"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "clic droit avec le cadre sur une créature, puis le ranger dans l'apprenant profond"
+  },
+  {
+   "cle": "hn_t_basique",
+   "repere": "Modèle basique",
+   "icone": "hostilenetworks:data_model",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "script",
+     "Avoir un modèle basique"
+    ]
+   ],
+   "xp": 40,
+   "note": "6 données : tuer la créature avec l'apprenant profond sur soi ; le modèle doit repasser dans l'inventaire"
+  },
+  {
+   "cle": "hn_t_avance",
+   "repere": "Modèle avancé",
+   "icone": "hostilenetworks:data_model",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "hn_t_basique"
+   ],
+   "taches": [
+    [
+     "script",
+     "Avoir un modèle avancé"
+    ]
+   ],
+   "xp": 60,
+   "note": "54 données"
+  },
+  {
+   "cle": "hn_t_superieur",
+   "repere": "Modèle supérieur",
+   "icone": "hostilenetworks:data_model",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "hn_t_avance"
+   ],
+   "taches": [
+    [
+     "script",
+     "Avoir un modèle supérieur"
+    ]
+   ],
+   "xp": 100,
+   "note": "354 données"
+  },
+  {
+   "cle": "hn_t_conscient",
+   "repere": "Modèle conscient",
+   "icone": "hostilenetworks:data_model",
+   "x": 12.75,
+   "y": 0,
+   "apres": [
+    "hn_t_superieur"
+   ],
+   "taches": [
+    [
+     "script",
+     "Avoir un modèle conscient de soi"
+    ]
+   ],
+   "xp": 250,
+   "taille": 1.5,
+   "note": "1254 données : la chambre ne rate plus aucune prédiction"
+  },
+  {
+   "cle": "hn_matrice",
+   "repere": "La matrice de prédiction",
+   "icone": "hostilenetworks:prediction_matrix",
+   "x": 2.5,
+   "y": -2.5,
+   "apres": [
+    "hn_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:prediction_matrix",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "fer, or, vitres, argile ; une par simulation"
+  },
+  {
+   "cle": "hn_chambre",
+   "repere": "La chambre de simulation",
+   "icone": "hostilenetworks:sim_chamber",
+   "x": 6.5,
+   "y": -2.5,
+   "apres": [
+    "hn_matrice",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:sim_chamber",
+     1
+    ]
+   ],
+   "xp": 100,
+   "taille": 1.5,
+   "note": "palier 2 ; perles de l'Ender, comparateur, lapis, obsidienne ; électricité ; un modèle basique au moins"
+  },
+  {
+   "cle": "hn_prediction",
+   "repere": "La première prédiction",
+   "icone": "hostilenetworks:prediction",
+   "x": 8.75,
+   "y": -2.5,
+   "apres": [
+    "hn_chambre",
+    "hn_t_basique"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:prediction",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "une simulation dure 15 secondes ; plus le modèle est avancé, moins elle rate"
+  },
+  {
+   "cle": "hn_fabricateur",
+   "repere": "Le fabricateur de butin",
+   "icone": "hostilenetworks:loot_fabricator",
+   "x": 12.75,
+   "y": -2.5,
+   "apres": [
+    "hn_prediction",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:loot_fabricator",
+     1
+    ]
+   ],
+   "xp": 150,
+   "taille": 1.5,
+   "note": "palier 3 ; netherite, diamants, or, comparateur ; change une prédiction en objets au choix"
+  },
+  {
+   "cle": "hn_directive",
+   "repere": "La directive de fabrication",
+   "icone": "hostilenetworks:fab_directive",
+   "x": 15,
+   "y": -2.5,
+   "apres": [
+    "hn_fabricateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:fab_directive",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "clic droit pour copier les choix d'un fabricateur, accroupi pour les coller"
+  },
+  {
+   "cle": "hn_centre",
+   "repere": "Le centre de données",
+   "icone": "hostilenetworks:data_center",
+   "x": 19,
+   "y": -2.5,
+   "apres": [
+    "hn_directive",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_center",
+     1
+    ]
+   ],
+   "xp": 400,
+   "taille": 1.5,
+   "note": "palier 4 ; chambre, fabricateur, étoile du Nether, éclats d'écho ; 25 modèles à la fois"
+  },
+  {
+   "cle": "hn_ports",
+   "repere": "Les ports d'entrée et de sortie",
+   "icone": "hostilenetworks:data_center_io_port",
+   "x": 21.25,
+   "y": -2.5,
+   "apres": [
+    "hn_centre"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_center_io_port",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "remplacent un bloc de verre ; clic droit : énergie, modèles, entrées, sorties"
+  },
+  {
+   "cle": "hn_coque",
+   "repere": "La coque",
+   "icone": "minecraft:black_stained_glass",
+   "x": 23.25,
+   "y": -2.5,
+   "apres": [
+    "hn_centre"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:obsidian",
+     49
+    ],
+    [
+     "item",
+     "minecraft:black_stained_glass",
+     164
+    ]
+   ],
+   "xp": 150,
+   "note": "cube creux de 7 x 7 x 7 : sol en obsidienne, murs et plafond en verre noir, le centre dans le mur du bas, tourné vers l'extérieur"
+  },
+  {
+   "cle": "hn_g_overworld",
+   "repere": "Matière de la surface",
+   "icone": "hostilenetworks:overworld_prediction",
+   "x": 8.75,
+   "y": -5,
+   "apres": [
+    "hn_prediction"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:overworld_prediction",
+     8
+    ]
+   ],
+   "xp": 50,
+   "note": "donne du fer, de la poudre à canon, des os, de la chair, de la prismarine"
+  },
+  {
+   "cle": "hn_g_nether",
+   "repere": "Matière du Nether",
+   "icone": "hostilenetworks:nether_prediction",
+   "x": 10.75,
+   "y": -5,
+   "apres": [
+    "hn_prediction"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:nether_prediction",
+     8
+    ]
+   ],
+   "xp": 80,
+   "note": "quatre prédictions de la surface autour d'une netherrack ; donne or, bâtons de blaze, larmes de ghast, verrues"
+  },
+  {
+   "cle": "hn_g_twilight",
+   "repere": "Matière du crépuscule",
+   "icone": "hostilenetworks:twilight_prediction",
+   "x": 12.75,
+   "y": -5,
+   "apres": [
+    "hn_prediction"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:twilight_prediction",
+     8
+    ]
+   ],
+   "xp": 80,
+   "note": "créatures de la Twilight Forest ; donne steeleaf, liveroot, torchberries"
+  },
+  {
+   "cle": "hn_g_end",
+   "repere": "Matière de l'End",
+   "icone": "hostilenetworks:end_prediction",
+   "x": 14.75,
+   "y": -5,
+   "apres": [
+    "hn_prediction",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:end_prediction",
+     8
+    ]
+   ],
+   "xp": 100,
+   "note": "créatures de l'End et endermen ; donne perles, pierre de l'End, chorus"
+  },
+  {
+   "cle": "hn_m_chicken",
+   "repere": "Poulet",
+   "icone": "hostilenetworks:data_model",
+   "x": 2.0,
+   "y": 4.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:chicken"
+     },
+     "Avoir le modèle : Poulet"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:chicken"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_cow",
+   "repere": "Vache",
+   "icone": "hostilenetworks:data_model",
+   "x": 4.0,
+   "y": 4.54,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:cow"
+     },
+     "Avoir le modèle : Vache"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:cow"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_mooshroom",
+   "repere": "Champimeuh",
+   "icone": "hostilenetworks:data_model",
+   "x": 5.46,
+   "y": 6.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:mooshroom"
+     },
+     "Avoir le modèle : Champimeuh"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:mooshroom"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_pig",
+   "repere": "Cochon",
+   "icone": "hostilenetworks:data_model",
+   "x": 6.0,
+   "y": 8.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:pig"
+     },
+     "Avoir le modèle : Cochon"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:pig"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_sheep",
+   "repere": "Mouton",
+   "icone": "hostilenetworks:data_model",
+   "x": 5.46,
+   "y": 10.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:sheep"
+     },
+     "Avoir le modèle : Mouton"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:sheep"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_rabbit",
+   "repere": "Lapin",
+   "icone": "hostilenetworks:data_model",
+   "x": 4.0,
+   "y": 11.46,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:rabbit"
+     },
+     "Avoir le modèle : Lapin"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:rabbit"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_polar_bear",
+   "repere": "Ours polaire",
+   "icone": "hostilenetworks:data_model",
+   "x": 2.0,
+   "y": 12.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:polar_bear"
+     },
+     "Avoir le modèle : Ours polaire"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:polar_bear"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_snow_golem",
+   "repere": "Golem de neige",
+   "icone": "hostilenetworks:data_model",
+   "x": 0.0,
+   "y": 11.46,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:snow_golem"
+     },
+     "Avoir le modèle : Golem de neige"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:snow_golem"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_bat",
+   "repere": "Chauve-souris",
+   "icone": "hostilenetworks:data_model",
+   "x": -1.46,
+   "y": 10.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:bat"
+     },
+     "Avoir le modèle : Chauve-souris"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:bat"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_cod",
+   "repere": "Morue",
+   "icone": "hostilenetworks:data_model",
+   "x": -2.0,
+   "y": 8.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:cod"
+     },
+     "Avoir le modèle : Morue"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:cod"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_squid",
+   "repere": "Poulpe",
+   "icone": "hostilenetworks:data_model",
+   "x": -1.46,
+   "y": 6.0,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:squid"
+     },
+     "Avoir le modèle : Poulpe"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:squid"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_glow_squid",
+   "repere": "Poulpe luisant",
+   "icone": "hostilenetworks:data_model",
+   "x": -0.0,
+   "y": 4.54,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:glow_squid"
+     },
+     "Avoir le modèle : Poulpe luisant"
+    ]
+   ],
+   "xp": 20,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:glow_squid"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_c_animaux",
+   "repere": "Tous les animaux",
+   "icone": "hostilenetworks:overworld_prediction",
+   "x": 2,
+   "y": 8,
+   "apres": [
+    "hn_m_chicken",
+    "hn_m_cow",
+    "hn_m_mooshroom",
+    "hn_m_pig",
+    "hn_m_sheep",
+    "hn_m_rabbit",
+    "hn_m_polar_bear",
+    "hn_m_snow_golem",
+    "hn_m_bat",
+    "hn_m_cod",
+    "hn_m_squid",
+    "hn_m_glow_squid"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:overworld_prediction",
+     64
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "12 modèles"
+  },
+  {
+   "cle": "hn_m_zombie",
+   "repere": "Zombie",
+   "icone": "hostilenetworks:data_model",
+   "x": 13.25,
+   "y": 3.8,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:zombie"
+     },
+     "Avoir le modèle : Zombie"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:zombie"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_skeleton",
+   "repere": "Squelette",
+   "icone": "hostilenetworks:data_model",
+   "x": 15.29,
+   "y": 4.27,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:skeleton"
+     },
+     "Avoir le modèle : Squelette"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:skeleton"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_creeper",
+   "repere": "Creeper",
+   "icone": "hostilenetworks:data_model",
+   "x": 16.92,
+   "y": 5.57,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:creeper"
+     },
+     "Avoir le modèle : Creeper"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:creeper"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_spider",
+   "repere": "Araignée",
+   "icone": "hostilenetworks:data_model",
+   "x": 17.83,
+   "y": 7.45,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:spider"
+     },
+     "Avoir le modèle : Araignée"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:spider"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_slime",
+   "repere": "Slime",
+   "icone": "hostilenetworks:data_model",
+   "x": 17.83,
+   "y": 9.55,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:slime"
+     },
+     "Avoir le modèle : Slime"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:slime"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_drowned",
+   "repere": "Noyé",
+   "icone": "hostilenetworks:data_model",
+   "x": 16.92,
+   "y": 11.43,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:drowned"
+     },
+     "Avoir le modèle : Noyé"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:drowned"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_phantom",
+   "repere": "Phantom",
+   "icone": "hostilenetworks:data_model",
+   "x": 15.29,
+   "y": 12.73,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:phantom"
+     },
+     "Avoir le modèle : Phantom"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:phantom"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_witch",
+   "repere": "Sorcière",
+   "icone": "hostilenetworks:data_model",
+   "x": 13.25,
+   "y": 13.2,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:witch"
+     },
+     "Avoir le modèle : Sorcière"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:witch"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_breeze",
+   "repere": "Breeze",
+   "icone": "hostilenetworks:data_model",
+   "x": 11.21,
+   "y": 12.73,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:breeze"
+     },
+     "Avoir le modèle : Breeze"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:breeze"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_guardian",
+   "repere": "Gardien",
+   "icone": "hostilenetworks:data_model",
+   "x": 9.58,
+   "y": 11.43,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:guardian"
+     },
+     "Avoir le modèle : Gardien"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:guardian"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_elder_guardian",
+   "repere": "Grand gardien",
+   "icone": "hostilenetworks:data_model",
+   "x": 8.67,
+   "y": 9.55,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:elder_guardian"
+     },
+     "Avoir le modèle : Grand gardien"
+    ]
+   ],
+   "xp": 60,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:elder_guardian"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_vindicator",
+   "repere": "Vindicateur",
+   "icone": "hostilenetworks:data_model",
+   "x": 8.67,
+   "y": 7.45,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:vindicator"
+     },
+     "Avoir le modèle : Vindicateur"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:vindicator"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_evoker",
+   "repere": "Évocateur",
+   "icone": "hostilenetworks:data_model",
+   "x": 9.58,
+   "y": 5.57,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:evoker"
+     },
+     "Avoir le modèle : Évocateur"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:evoker"
+   },
+   "lignes": false,
+   "note": "le fabricateur en tire des totems"
+  },
+  {
+   "cle": "hn_m_iron_golem",
+   "repere": "Golem de fer",
+   "icone": "hostilenetworks:data_model",
+   "x": 11.21,
+   "y": 4.27,
+   "apres": [
+    "hn_modele"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:iron_golem"
+     },
+     "Avoir le modèle : Golem de fer"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:iron_golem"
+   },
+   "lignes": false,
+   "note": "le fabricateur en tire du fer"
+  },
+  {
+   "cle": "hn_c_monstres",
+   "repere": "Tous les monstres",
+   "icone": "hostilenetworks:prediction",
+   "x": 13.25,
+   "y": 8.5,
+   "apres": [
+    "hn_m_zombie",
+    "hn_m_skeleton",
+    "hn_m_creeper",
+    "hn_m_spider",
+    "hn_m_slime",
+    "hn_m_drowned",
+    "hn_m_phantom",
+    "hn_m_witch",
+    "hn_m_breeze",
+    "hn_m_guardian",
+    "hn_m_elder_guardian",
+    "hn_m_vindicator",
+    "hn_m_evoker",
+    "hn_m_iron_golem"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:prediction",
+     64
+    ]
+   ],
+   "xp": 300,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "14 modèles"
+  },
+  {
+   "cle": "hn_m_blaze",
+   "repere": "Blaze",
+   "icone": "hostilenetworks:data_model",
+   "x": 23.5,
+   "y": 2.9,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:blaze"
+     },
+     "Avoir le modèle : Blaze"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:blaze"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_ghast",
+   "repere": "Ghast",
+   "icone": "hostilenetworks:data_model",
+   "x": 25.53,
+   "y": 3.88,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:ghast"
+     },
+     "Avoir le modèle : Ghast"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:ghast"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_hoglin",
+   "repere": "Hoglin",
+   "icone": "hostilenetworks:data_model",
+   "x": 26.03,
+   "y": 6.08,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:hoglin"
+     },
+     "Avoir le modèle : Hoglin"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:hoglin"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_magma_cube",
+   "repere": "Cube de magma",
+   "icone": "hostilenetworks:data_model",
+   "x": 24.63,
+   "y": 7.84,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:magma_cube"
+     },
+     "Avoir le modèle : Cube de magma"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:magma_cube"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_wither_skeleton",
+   "repere": "Wither squelette",
+   "icone": "hostilenetworks:data_model",
+   "x": 22.37,
+   "y": 7.84,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:wither_skeleton"
+     },
+     "Avoir le modèle : Wither squelette"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:wither_skeleton"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_zombified_piglin",
+   "repere": "Piglin zombifié",
+   "icone": "hostilenetworks:data_model",
+   "x": 20.97,
+   "y": 6.08,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:zombified_piglin"
+     },
+     "Avoir le modèle : Piglin zombifié"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:zombified_piglin"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_wither",
+   "repere": "Wither",
+   "icone": "hostilenetworks:data_model",
+   "x": 21.47,
+   "y": 3.88,
+   "apres": [
+    "hn_modele",
+    "p_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:wither"
+     },
+     "Avoir le modèle : Wither"
+    ]
+   ],
+   "xp": 150,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:wither"
+   },
+   "lignes": false,
+   "note": "8192 FE par tick : une centrale est nécessaire"
+  },
+  {
+   "cle": "hn_c_nether",
+   "repere": "Les démons du Nether",
+   "icone": "hostilenetworks:nether_prediction",
+   "x": 23.5,
+   "y": 5.5,
+   "apres": [
+    "hn_m_blaze",
+    "hn_m_ghast",
+    "hn_m_hoglin",
+    "hn_m_magma_cube",
+    "hn_m_wither_skeleton",
+    "hn_m_zombified_piglin",
+    "hn_m_wither"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:nether_prediction",
+     64
+    ]
+   ],
+   "xp": 400,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "7 modèles"
+  },
+  {
+   "cle": "hn_m_enderman",
+   "repere": "Enderman",
+   "icone": "hostilenetworks:data_model",
+   "x": 23.5,
+   "y": 9.5,
+   "apres": [
+    "hn_modele",
+    "p_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:enderman"
+     },
+     "Avoir le modèle : Enderman"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:enderman"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_shulker",
+   "repere": "Shulker",
+   "icone": "hostilenetworks:data_model",
+   "x": 25.5,
+   "y": 11.5,
+   "apres": [
+    "hn_modele",
+    "p_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:shulker"
+     },
+     "Avoir le modèle : Shulker"
+    ]
+   ],
+   "xp": 80,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:shulker"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_ender_dragon",
+   "repere": "Ender Dragon",
+   "icone": "hostilenetworks:data_model",
+   "x": 23.5,
+   "y": 13.5,
+   "apres": [
+    "hn_modele",
+    "p_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:ender_dragon"
+     },
+     "Avoir le modèle : Ender Dragon"
+    ]
+   ],
+   "xp": 200,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:ender_dragon"
+   },
+   "lignes": false,
+   "note": "donne du souffle de dragon, pas d'œuf"
+  },
+  {
+   "cle": "hn_m_warden",
+   "repere": "Warden",
+   "icone": "hostilenetworks:data_model",
+   "x": 21.5,
+   "y": 11.5,
+   "apres": [
+    "hn_modele",
+    "p_end"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:warden"
+     },
+     "Avoir le modèle : Warden"
+    ]
+   ],
+   "xp": 150,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:warden"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_c_end",
+   "repere": "Les créatures du vide",
+   "icone": "hostilenetworks:end_prediction",
+   "x": 23.5,
+   "y": 11.5,
+   "apres": [
+    "hn_m_enderman",
+    "hn_m_shulker",
+    "hn_m_ender_dragon",
+    "hn_m_warden"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:end_prediction",
+     64
+    ]
+   ],
+   "xp": 400,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "4 modèles"
+  },
+  {
+   "cle": "hn_m_deer",
+   "repere": "Cerf",
+   "icone": "hostilenetworks:data_model",
+   "x": 10.0,
+   "y": 15.2,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/deer"
+     },
+     "Avoir le modèle : Cerf"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/deer"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_raven",
+   "repere": "Corbeau",
+   "icone": "hostilenetworks:data_model",
+   "x": 12.06,
+   "y": 15.46,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/raven"
+     },
+     "Avoir le modèle : Corbeau"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/raven"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_kobold",
+   "repere": "Kobold",
+   "icone": "hostilenetworks:data_model",
+   "x": 14.0,
+   "y": 16.23,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/kobold"
+     },
+     "Avoir le modèle : Kobold"
+    ]
+   ],
+   "xp": 30,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/kobold"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_goblin",
+   "repere": "Chevalier gobelin",
+   "icone": "hostilenetworks:data_model",
+   "x": 15.68,
+   "y": 17.45,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/goblin"
+     },
+     "Avoir le modèle : Chevalier gobelin"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/goblin"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_redcap",
+   "repere": "Redcap",
+   "icone": "hostilenetworks:data_model",
+   "x": 17.01,
+   "y": 19.05,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/redcap"
+     },
+     "Avoir le modèle : Redcap"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/redcap"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_skeleton_druid",
+   "repere": "Squelette druide",
+   "icone": "hostilenetworks:data_model",
+   "x": 17.89,
+   "y": 20.94,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/skeleton_druid"
+     },
+     "Avoir le modèle : Squelette druide"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/skeleton_druid"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_naga",
+   "repere": "Naga",
+   "icone": "hostilenetworks:data_model",
+   "x": 18.28,
+   "y": 22.98,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/naga"
+     },
+     "Avoir le modèle : Naga"
+    ]
+   ],
+   "xp": 80,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/naga"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_death_tome",
+   "repere": "Livre maudit",
+   "icone": "hostilenetworks:data_model",
+   "x": 18.15,
+   "y": 25.06,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/death_tome"
+     },
+     "Avoir le modèle : Livre maudit"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/death_tome"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_lich",
+   "repere": "Liche du crépuscule",
+   "icone": "hostilenetworks:data_model",
+   "x": 17.51,
+   "y": 27.03,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/lich"
+     },
+     "Avoir le modèle : Liche du crépuscule"
+    ]
+   ],
+   "xp": 80,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/lich"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_minotaur",
+   "repere": "Minotaure",
+   "icone": "hostilenetworks:data_model",
+   "x": 16.4,
+   "y": 28.79,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/minotaur"
+     },
+     "Avoir le modèle : Minotaure"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/minotaur"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_fire_beetle",
+   "repere": "Scarabée de feu",
+   "icone": "hostilenetworks:data_model",
+   "x": 14.88,
+   "y": 30.21,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/fire_beetle"
+     },
+     "Avoir le modèle : Scarabée de feu"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/fire_beetle"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_minoshroom",
+   "repere": "Minoshroom",
+   "icone": "hostilenetworks:data_model",
+   "x": 13.06,
+   "y": 31.22,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/minoshroom"
+     },
+     "Avoir le modèle : Minoshroom"
+    ]
+   ],
+   "xp": 80,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/minoshroom"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_helmet_crab",
+   "repere": "Crabe à casque",
+   "icone": "hostilenetworks:data_model",
+   "x": 11.04,
+   "y": 31.73,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/helmet_crab"
+     },
+     "Avoir le modèle : Crabe à casque"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/helmet_crab"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_wraith",
+   "repere": "Spectre",
+   "icone": "hostilenetworks:data_model",
+   "x": 8.96,
+   "y": 31.73,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/wraith"
+     },
+     "Avoir le modèle : Spectre"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/wraith"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_hydra",
+   "repere": "Hydre",
+   "icone": "hostilenetworks:data_model",
+   "x": 6.94,
+   "y": 31.22,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/hydra"
+     },
+     "Avoir le modèle : Hydre"
+    ]
+   ],
+   "xp": 100,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/hydra"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_towerwood_borer",
+   "repere": "Foreur de la tour",
+   "icone": "hostilenetworks:data_model",
+   "x": 5.12,
+   "y": 30.21,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/towerwood_borer"
+     },
+     "Avoir le modèle : Foreur de la tour"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/towerwood_borer"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_carminite_golem",
+   "repere": "Golem de carminite",
+   "icone": "hostilenetworks:data_model",
+   "x": 3.6,
+   "y": 28.79,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/carminite_golem"
+     },
+     "Avoir le modèle : Golem de carminite"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/carminite_golem"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_ur_ghast",
+   "repere": "Ur-Ghast",
+   "icone": "hostilenetworks:data_model",
+   "x": 2.49,
+   "y": 27.03,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/ur_ghast"
+     },
+     "Avoir le modèle : Ur-Ghast"
+    ]
+   ],
+   "xp": 120,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/ur_ghast"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_winter_wolf",
+   "repere": "Loup d'hiver",
+   "icone": "hostilenetworks:data_model",
+   "x": 1.85,
+   "y": 25.06,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/winter_wolf"
+     },
+     "Avoir le modèle : Loup d'hiver"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/winter_wolf"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_yeti",
+   "repere": "Yéti",
+   "icone": "hostilenetworks:data_model",
+   "x": 1.72,
+   "y": 22.98,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/yeti"
+     },
+     "Avoir le modèle : Yéti"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/yeti"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_alpha_yeti",
+   "repere": "Yéti alpha",
+   "icone": "hostilenetworks:data_model",
+   "x": 2.11,
+   "y": 20.94,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/alpha_yeti"
+     },
+     "Avoir le modèle : Yéti alpha"
+    ]
+   ],
+   "xp": 100,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/alpha_yeti"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_stable_ice_core",
+   "repere": "Noyau de glace",
+   "icone": "hostilenetworks:data_model",
+   "x": 2.99,
+   "y": 19.05,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/stable_ice_core"
+     },
+     "Avoir le modèle : Noyau de glace"
+    ]
+   ],
+   "xp": 40,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/stable_ice_core"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_snow_queen",
+   "repere": "Reine des neiges",
+   "icone": "hostilenetworks:data_model",
+   "x": 4.32,
+   "y": 17.45,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/snow_queen"
+     },
+     "Avoir le modèle : Reine des neiges"
+    ]
+   ],
+   "xp": 120,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/snow_queen"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_troll",
+   "repere": "Troll",
+   "icone": "hostilenetworks:data_model",
+   "x": 6.0,
+   "y": 16.23,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/troll"
+     },
+     "Avoir le modèle : Troll"
+    ]
+   ],
+   "xp": 50,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/troll"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_m_giant",
+   "repere": "Géant",
+   "icone": "hostilenetworks:data_model",
+   "x": 7.94,
+   "y": 15.46,
+   "apres": [
+    "hn_modele",
+    "p_twilight"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:data_model",
+     1,
+     {
+      "hostilenetworks:data_model": "hostilenetworks:twilightforest/giant"
+     },
+     "Avoir le modèle : Géant"
+    ]
+   ],
+   "xp": 60,
+   "composants": {
+    "hostilenetworks:data_model": "hostilenetworks:twilightforest/giant"
+   },
+   "lignes": false
+  },
+  {
+   "cle": "hn_c_crepuscule",
+   "repere": "Le bestiaire du crépuscule",
+   "icone": "hostilenetworks:twilight_prediction",
+   "x": 10,
+   "y": 23.5,
+   "apres": [
+    "hn_m_deer",
+    "hn_m_raven",
+    "hn_m_kobold",
+    "hn_m_goblin",
+    "hn_m_redcap",
+    "hn_m_skeleton_druid",
+    "hn_m_naga",
+    "hn_m_death_tome",
+    "hn_m_lich",
+    "hn_m_minotaur",
+    "hn_m_fire_beetle",
+    "hn_m_minoshroom",
+    "hn_m_helmet_crab",
+    "hn_m_wraith",
+    "hn_m_hydra",
+    "hn_m_towerwood_borer",
+    "hn_m_carminite_golem",
+    "hn_m_ur_ghast",
+    "hn_m_winter_wolf",
+    "hn_m_yeti",
+    "hn_m_alpha_yeti",
+    "hn_m_stable_ice_core",
+    "hn_m_snow_queen",
+    "hn_m_troll",
+    "hn_m_giant"
+   ],
+   "taches": [
+    [
+     "item",
+     "hostilenetworks:twilight_prediction",
+     64
+    ]
+   ],
+   "xp": 600,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "25 modèles"
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/skeleton.png",
+   "x": 1.42,
+   "y": -5.5,
+   "h": 3.5
+  },
+  {
+   "image": "eternal_starlight:textures/painting/imaginary.png",
+   "x": 8.5,
+   "y": 34.5,
+   "h": 3.5
+  },
+  {
+   "image": "mcwpaintings:textures/painting/bat.png",
+   "x": 15.5,
+   "y": -7.5,
+   "h": 3
+  },
+  {
+   "image": "minecraft:textures/painting/void.png",
+   "x": 20.0,
+   "y": 28.5,
+   "h": 3
+  }
+ ]
+}

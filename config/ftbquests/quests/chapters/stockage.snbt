@@ -2,7 +2,7 @@
 	id: "4EDEA4E714EC6B82"
 	filename: "stockage"
 	group: "3573318901C42FF5"
-	order_index: 5
+	order_index: 8
 	icon: {
 		id: "sophisticatedbackpacks:backpack"
 		count: 1
@@ -354,6 +354,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2BB96B81F321A7AA"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -1378,6 +1384,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "337A1403B0AA44D2"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
 			]
 		}
 		{
@@ -1491,6 +1503,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "68A50D83A3C2D111"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
 				}
 			]
 		}
@@ -1670,6 +1688,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "6BAFD0E65C2D00B8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
 			]
 		}
 		{
@@ -1732,6 +1756,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "1EE306359A200EEF"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
 				}
 			]
 		}
@@ -2115,6 +2145,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "53FCB076EB007CE8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -3020,6 +3056,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1C3D0969FE6B26B7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 	]
@@ -3041,6 +3083,31 @@
 			y: 3.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "handcrafted:textures/painting/terrarium.png"
+			x: -3.75d
+			y: -9.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/passage.png"
+			x: 5.0d
+			y: 10.0d
+			width: 6.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/stack.png"
+			x: 10.5d
+			y: -12.0d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "3EDCAB0EB19DF06E"
 }

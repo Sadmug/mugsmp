@@ -475,7 +475,14 @@
 			tasks: [
 				{
 					id: "1F7E892AA428481B"
-					type: "checkmark"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(farmersdelight:wild_beetroots|farmersdelight:wild_cabbages|farmersdelight:wild_carrots|farmersdelight:wild_onions|farmersdelight:wild_potatoes|farmersdelight:wild_rice|farmersdelight:wild_tomatoes)$/)"
+						}
+					}
 				}
 			]
 			rewards: [
@@ -483,6 +490,15 @@
 					id: "3DBC1C9D43695D09"
 					type: "xp"
 					xp: 10
+				}
+				{
+					id: "6ECA2C96DFFD9747"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2818,6 +2834,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "00D5C4B0A3DE059C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
 			]
 		}
 		{
@@ -2868,6 +2890,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "001E133F93F21C50"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -2922,6 +2950,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7B324D97947888A0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
 			]
 		}
 		{
@@ -2968,6 +3002,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7C00B880A80E0BAA"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -3019,6 +3059,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "628500F572616076"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
 				}
 			]
 		}
@@ -5543,6 +5589,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "322964FF6A653C9A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -5813,6 +5865,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "038F057D395E500B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -5973,6 +6031,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2AB9C223429004E8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
 				}
 			]
 		}
@@ -6495,6 +6559,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "77E012AA24BE3A7D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2903339368591508055L
+				}
 			]
 		}
 		{
@@ -6559,6 +6629,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "761FCF0F0A9D21D8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4424380134746309663L
+				}
 			]
 		}
 	]
@@ -6580,6 +6656,39 @@
 			y: 6.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/baroque.png"
+			x: -1.75d
+			y: -6.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "handcrafted:textures/painting/cookies_on_a_plate.png"
+			x: 6.75d
+			y: 20.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "garnished:textures/painting/absolute_nutz.png"
+			x: 15.25d
+			y: -6.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/kebab.png"
+			x: 23.75d
+			y: 22.5d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "03DD4A66888966AC"
 }

@@ -1,0 +1,472 @@
+# Textes du chapitre « chasse » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:chasse]
+titre: La chasse aux variantes
+sous-titre:
+
+
+[ch_debut]
+# tâche : case à cocher
+# note : Creeper Overhaul et Enderman Overhaul : chaque biome a son creeper et son enderman, le modèle vanilla n'y apparaît plus
+titre: La chasse aux variantes
+sous-titre:
+ici chaque biome a son creeper et son enderman à lui, y'a 34 têtes à ramener, prends ton épée et va voir du pays
+
+
+[ch_creepers]
+# tâche : vaincre creeperoverhaul:cave_creeper x1
+# après : ch_debut
+# note : premier creeper à trouver : celui des cavernes, il vit sous presque tous les biomes
+titre: Seize creepers
+sous-titre:
+16 creepers différents à tuer, commence par celui des cavernes, il est sous tes pieds un peu partout
+
+
+[ch_c_foret]
+# tâche : vaincre creeperoverhaul:birch_creeper x1
+# après : ch_creepers
+# note : forêts de bouleaux ; lâche bûches de bouleau
+titre: Le creeper des bouleaux
+sous-titre:
+tout blanc comme les bouleaux, tu le vois vraiment au dernier moment, il lâche des bûches
+
+
+[ch_c_sombre]
+# tâche : vaincre creeperoverhaul:dark_oak_creeper x1
+# après : ch_creepers
+# note : forêts sombres ; lâche toiles et bûches de chêne noir
+titre: Le creeper des chênes noirs
+sous-titre:
+planqué sous les chênes noirs même en plein jour, il donne des toiles et du bois
+
+
+[ch_c_sapin]
+# tâche : vaincre creeperoverhaul:spruce_creeper x1
+# après : ch_creepers
+# note : taïgas ; lâche bûches de sapin
+titre: Le creeper des sapins
+sous-titre:
+on dirait un petit sapin mais celui-là tu l'invites pas à noël
+
+
+[ch_c_neige]
+# tâche : vaincre creeperoverhaul:snowy_creeper x1
+# après : ch_creepers
+# note : biomes enneigés ; lâche laine blanche
+titre: Le creeper des neiges
+sous-titre:
+une boule de neige qui explose, au moins il lâche de la laine
+
+
+[ch_c_colline]
+# tâche : vaincre creeperoverhaul:hills_creeper x1
+# après : ch_creepers
+# note : collines ; lâche poudre à canon
+titre: Le creeper des collines
+sous-titre:
+le montagnard, le combat pas au bord d'une falaise tu vas comprendre pourquoi
+
+
+[ch_c_caverne]
+# tâche : vaincre creeperoverhaul:cave_creeper x1
+# après : ch_creepers
+# note : sous terre, presque partout ; lâche minerais bruts, parfois émeraude ou diamant
+titre: Le creeper des cavernes
+sous-titre:
+il est rempli de minerais bruts, et parfois une émeraude ou un diamant, le jackpot qui fait boum
+
+
+[ch_c_goutte]
+# tâche : vaincre creeperoverhaul:dripstone_creeper x1
+# après : ch_creepers
+# note : grottes ; lâche spéléothèmes pointus
+titre: Le creeper de spéléothème
+sous-titre:
+plein de piques sur le dos, tape-le mais lui fais pas de câlin
+
+
+[ch_c_champignon]
+# tâche : vaincre creeperoverhaul:mushroom_creeper x1
+# après : ch_creepers
+# note : îles aux champignons, rare ; lâche poudre à canon
+titre: Le creeper champignon
+sous-titre:
+que sur les îles aux champignons, rare de fou, si tu le croises laisse pas passer
+
+
+[ch_c_ocean]
+# tâche : vaincre creeperoverhaul:ocean_creeper x1
+# après : ch_creepers
+# note : océans chauds et tièdes, très rare ; lâche poissons
+titre: Le creeper de l'océan
+sous-titre:
+un creeper qui nage, océans chauds ou tièdes, ultra rare donc prends ta canne et ta patience
+
+
+[ch_c_plage]
+# tâche : vaincre creeperoverhaul:beach_creeper x1
+# après : ch_creepers
+# note : plages ; lâche coquille de nautile, éclat de prismarine
+titre: Le creeper des plages
+sous-titre:
+le creeper en vacances, il lâche des coquilles de nautile et de la prismarine
+
+
+[ch_c_marais]
+# tâche : vaincre creeperoverhaul:swamp_creeper x1
+# après : ch_creepers
+# note : marais ; lâche os
+titre: Le creeper des marais
+sous-titre:
+il sent la vase et il est rempli d'os, on veut pas savoir à qui
+
+
+[ch_c_jungle]
+# tâche : vaincre creeperoverhaul:jungle_creeper x1
+# après : ch_creepers
+# note : jungles ; lâche poudre à canon
+titre: Le creeper de la jungle
+sous-titre:
+camouflage parfait, dans la jungle regarde deux fois chaque buisson
+
+
+[ch_c_bambou]
+# tâche : vaincre creeperoverhaul:bamboo_creeper x1
+# après : ch_creepers
+# note : jungles ; lâche bambou
+titre: Le creeper des bambous
+sous-titre:
+le panda raté, il lâche du bambou
+
+
+[ch_c_savane]
+# tâche : vaincre creeperoverhaul:savannah_creeper x1
+# après : ch_creepers
+# note : savanes ; lâche bûches d'acacia
+titre: Le creeper de la savane
+sous-titre:
+il se fait passer pour un acacia, bien tenté mais on t'a vu
+
+
+[ch_c_desert]
+# tâche : vaincre creeperoverhaul:desert_creeper x1
+# après : ch_creepers
+# note : déserts ; lâche cactus
+titre: Le creeper du désert
+sous-titre:
+un cactus qui te suit c'est pas un cactus
+
+
+[ch_c_badlands]
+# tâche : vaincre creeperoverhaul:badlands_creeper x1
+# après : ch_creepers
+# note : badlands ; lâche pépites d'or
+titre: Le creeper des badlands
+sous-titre:
+le plus riche de la bande, il est plein de pépites d'or
+
+
+[ch_endermen]
+# tâche : vaincre endermanoverhaul:cave_enderman x1
+# après : ch_debut
+# note : premier enderman à trouver : celui des cavernes
+titre: Dix-huit endermen
+sous-titre:
+18 endermen à trouver, le premier traîne dans les cavernes, et baisse les yeux steuplé
+
+
+[ch_e_neige]
+# tâche : vaincre endermanoverhaul:snowy_enderman x1
+# après : ch_endermen
+# note : biomes enneigés
+titre: L'enderman des neiges
+sous-titre:
+grand, froid et susceptible, cherche-le dans les biomes enneigés
+
+
+[ch_o_snowy_hood]
+# tâche : obtenir endermanoverhaul:snowy_hood x1
+# après : ch_e_neige
+# note : lâché par l'enderman des neiges
+titre: La capuche des neiges
+sous-titre:
+pique-lui sa capuche, avec ça sur la tête tu peux regarder les endermen dans les yeux sans les énerver
+
+
+[ch_e_pics]
+# tâche : vaincre endermanoverhaul:ice_spikes_enderman x1
+# après : ch_endermen
+# note : pics de glace
+titre: L'enderman des pics de glace
+sous-titre:
+que dans les pics de glace, le biome le plus joli et le plus vide du jeu
+
+
+[ch_o_icy_pearl]
+# tâche : obtenir endermanoverhaul:icy_pearl x1
+# après : ch_e_pics
+# note : lâché par l'enderman des pics de glace, aussi par celui des neiges
+titre: La perle glacée
+sous-titre:
+la perle glacée, elle gèle tout le monde autour quand elle tombe, l'enderman des neiges en lâche aussi si t'as la flemme des pics
+
+
+[ch_e_collines]
+# tâche : vaincre endermanoverhaul:windswept_hills_enderman x1
+# après : ch_endermen
+# note : collines battues par le vent
+titre: L'enderman des hauteurs
+sous-titre:
+il vit en haut des collines venteuses, attention au recul en bord de falaise
+
+
+[ch_e_sombre]
+# tâche : vaincre endermanoverhaul:dark_oak_enderman x1
+# après : ch_endermen
+# note : forêts sombres
+titre: L'enderman des forêts sombres
+sous-titre:
+dans la forêt sombre il fait déjà nuit, donc il est réveillé même à midi
+
+
+[ch_e_caverne]
+# tâche : vaincre endermanoverhaul:cave_enderman x1
+# après : ch_endermen
+# note : sous terre
+titre: L'enderman des cavernes
+sous-titre:
+sous terre, regarde le sol en marchant et pas droit devant toi
+
+
+[ch_e_champignon]
+# tâche : vaincre endermanoverhaul:mushroom_fields_enderman x1
+# après : ch_endermen
+# note : îles aux champignons
+titre: L'enderman champignon
+sous-titre:
+lui aussi il vit sur les îles aux champignons, le seul endroit que tu croyais trkl
+
+
+[ch_e_fleurs]
+# tâche : vaincre endermanoverhaul:flower_fields_enderman x1
+# après : ch_endermen
+# note : plaines de tournesols, prairies, cerisaies, forêts fleuries
+titre: L'enderman des fleurs
+sous-titre:
+plaines de tournesols, prairies, cerisiers ou forêts fleuries, le seul enderman qui sent bon
+
+
+[ch_e_corail]
+# tâche : vaincre endermanoverhaul:coral_enderman x1
+# après : ch_endermen
+# note : océans chauds
+titre: L'enderman du corail
+sous-titre:
+un enderman qui vit dans l'eau alors que les autres en meurent, le rebelle
+
+
+[ch_o_bubble_pearl]
+# tâche : obtenir endermanoverhaul:bubble_pearl x1
+# après : ch_e_corail
+# note : lâché par l'enderman du corail
+titre: La perle à bulles
+sous-titre:
+la perle à bulles vole tout droit sans jamais retomber, seul l'enderman du corail en a
+
+
+[ch_e_marais]
+# tâche : vaincre endermanoverhaul:swamp_enderman x1
+# après : ch_endermen
+# note : marais
+titre: L'enderman des marais
+sous-titre:
+dans les marais, il est vert et il est pas content
+
+
+[ch_o_summoner_pearl]
+# tâche : obtenir endermanoverhaul:summoner_pearl x1
+# après : ch_e_marais
+# note : lâché par l'enderman des marais, aussi par celui des hauteurs
+titre: La perle invocatrice
+sous-titre:
+tous ceux qui sont autour de là où elle tombe se retrouvent collés au même endroit, elle vient des endermen des marais ou des hauteurs
+
+
+[ch_e_desert]
+# tâche : vaincre endermanoverhaul:desert_enderman x1
+# après : ch_endermen
+# note : déserts
+titre: L'enderman du désert
+sous-titre:
+au moins dans le désert tu le vois venir de loin, et lui aussi
+
+
+[ch_e_savane]
+# tâche : vaincre endermanoverhaul:savanna_enderman x1
+# après : ch_endermen
+# note : savanes
+titre: L'enderman de la savane
+sous-titre:
+grand et fin au milieu des hautes herbes, une girafe mais en méchant
+
+
+[ch_o_savanna_hood]
+# tâche : obtenir endermanoverhaul:savanna_hood x1
+# après : ch_e_savane
+# note : lâché par l'enderman de la savane
+titre: La capuche de la savane
+sous-titre:
+la capuche de l'enderman de la savane, elle calme les endermen comme l'autre mais en mode safari
+
+
+[ch_e_badlands]
+# tâche : vaincre endermanoverhaul:badlands_enderman x1
+# après : ch_endermen
+# note : badlands
+titre: L'enderman des badlands
+sous-titre:
+rouge sur fond rouge, cherche les yeux
+
+
+[ch_o_badlands_hood]
+# tâche : obtenir endermanoverhaul:badlands_hood x1
+# après : ch_e_badlands
+# note : lâché par l'enderman des badlands
+titre: La capuche des badlands
+sous-titre:
+la dernière capuche de la collection, avec ça t'as la garde-robe complète
+
+
+[ch_n_carmin]
+# tâche : vaincre endermanoverhaul:crimson_forest_enderman x1
+# après : p_nether
+# note : forêt carmin, dans le Nether
+titre: L'enderman carmin
+sous-titre:
+version nether, il se balade dans la forêt carmin avec les hoglins, ambiance
+
+
+[ch_o_crimson_pearl]
+# tâche : obtenir endermanoverhaul:crimson_pearl x1
+# après : ch_n_carmin
+# note : lâchée par l'enderman carmin
+titre: La perle carmin
+sous-titre:
+la perle rouge, elle te téléporte et te donne force 2 en arrivant, parfait pour arriver comme un haggar
+
+
+[ch_n_biscornu]
+# tâche : vaincre endermanoverhaul:warped_forest_enderman x1
+# après : p_nether
+# note : forêt biscornue, dans le Nether
+titre: L'enderman biscornu
+sous-titre:
+la forêt biscornue c'est leur quartier général, ouvre l'oeil enfin non justement
+
+
+[ch_o_warped_pearl]
+# tâche : obtenir endermanoverhaul:warped_pearl x1
+# après : ch_n_biscornu
+# note : lâchée par l'enderman biscornu
+titre: La perle biscornue
+sous-titre:
+la perle bleue-verte, elle te téléporte avec résistance 2 en bonus, mieux qu'une perle normale quoi
+
+
+[ch_n_ames]
+# tâche : vaincre endermanoverhaul:soulsand_valley_enderman x1
+# après : p_nether
+# note : vallée des âmes, dans le Nether
+titre: L'enderman des âmes
+sous-titre:
+dans la vallée des âmes, tu cours au ralenti et lui il se téléporte, normal
+
+
+[ch_o_soul_pearl]
+# tâche : obtenir endermanoverhaul:soul_pearl x1
+# après : ch_n_ames
+# note : lâchée par l'enderman des âmes
+titre: La perle d'âme
+sous-titre:
+accroupi clic droit sur quelqu'un pour le lier, puis lance la perle et c'est lui qui se téléporte, oui on peut embêter ses potes
+
+
+[ch_n_terres]
+# tâche : vaincre endermanoverhaul:nether_wastes_enderman x1
+# après : p_nether
+# note : terres désolées du Nether, dans le Nether
+titre: L'enderman des terres du Nether
+sous-titre:
+le basique du nether dans les terres désolées, facile à trouver, moins facile à tuer
+
+
+[ch_f_end]
+# tâche : vaincre endermanoverhaul:end_enderman x1
+# après : p_end
+# note : partout dans l'End ; il peut téléporter le joueur qu'il frappe
+titre: L'enderman de l'End
+sous-titre:
+il est partout dans l'end et quand il te frappe il peut te téléporter, reste loin du vide
+
+
+[ch_o_corrupted_pearl]
+# tâche : obtenir endermanoverhaul:corrupted_pearl x1
+# après : ch_f_end
+# note : lâchée par l'enderman de l'End
+titre: La perle corrompue
+sous-titre:
+lance-la sur quelqu'un et il se retrouve n'importe où, le videur de l'end
+
+
+[ch_f_iles]
+# tâche : vaincre endermanoverhaul:end_islands_enderman x1
+# après : p_end
+# note : îles extérieures de l'End
+titre: L'enderman des îles de l'End
+sous-titre:
+que sur les îles extérieures, passe la petite passerelle après le dragon
+
+
+[ch_o_ancient_pearl]
+# tâche : obtenir endermanoverhaul:ancient_pearl x1
+# après : ch_f_iles
+# note : lâchée par l'enderman des îles de l'End
+titre: La perle ancienne
+sous-titre:
+elle appelle un enderman gentil qui se bat pour toi, accroupi clic droit sur lui pour récupérer la perle
+
+
+[ch_t_creepers]
+# tâche : obtenir minecraft:gunpowder x64
+# après : ch_c_foret, ch_c_sombre, ch_c_sapin, ch_c_neige, ch_c_colline, ch_c_caverne, ch_c_goutte, ch_c_champignon, ch_c_ocean, ch_c_plage, ch_c_marais, ch_c_jungle, ch_c_bambou, ch_c_savane, ch_c_desert, ch_c_badlands
+# note : demande les seize creepers
+titre: Le chasseur de creepers
+sous-titre:
+les 16 creepers au tapis et 64 poudres à canon pour fêter ça
+
+
+[ch_t_endermen]
+# tâche : obtenir minecraft:ender_pearl x16
+# après : ch_e_neige, ch_e_pics, ch_e_collines, ch_e_sombre, ch_e_caverne, ch_e_champignon, ch_e_fleurs, ch_e_corail, ch_e_marais, ch_e_desert, ch_e_savane, ch_e_badlands
+# note : demande les douze endermen de la surface et des cavernes
+titre: Le chasseur d'endermen
+sous-titre:
+les 12 endermen de la surface et des cavernes sont tombés, garde 16 perles en souvenir
+
+
+[ch_t_final]
+# tâche : case à cocher
+# après : ch_t_creepers, ch_t_endermen, ch_n_carmin, ch_n_biscornu, ch_n_ames, ch_n_terres, ch_f_end, ch_f_iles
+# note : les trente-quatre variantes
+titre: Le grand veneur
+sous-titre:
+34 sur 34, tu peux accrocher ça au mur, mtn c'est eux qui baissent les yeux
+

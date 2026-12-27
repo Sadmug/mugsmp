@@ -2,7 +2,7 @@
 	id: "073109DD16FBBB40"
 	filename: "bumblezone"
 	group: "3573318901C42FF5"
-	order_index: 10
+	order_index: 13
 	icon: {
 		id: "the_bumblezone:honeycomb_brood_block"
 		count: 1
@@ -267,7 +267,9 @@
 			tasks: [
 				{
 					id: "5B857BA6EFE5038D"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "the_bumblezone:beehemoth/tamed_beehemoth"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -275,6 +277,33 @@
 					id: "18F6CDB7DB43317C"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "7C06FD1D2381CE11"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "77D53800584377FE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6291E066548DCAE1"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1000,7 +1029,8 @@
 			tasks: [
 				{
 					id: "786731802A3D31A0"
-					type: "checkmark"
+					type: "structure"
+					structure: "the_bumblezone:cell_maze"
 				}
 			]
 			rewards: [
@@ -1008,6 +1038,33 @@
 					id: "4D4546956BCF00A3"
 					type: "xp"
 					xp: 60
+				}
+				{
+					id: "1E6BCED5CCC3E719"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7A60A377477C5635"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "31788CC997AF8C11"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1074,7 +1131,9 @@
 			tasks: [
 				{
 					id: "6F54AF00DD14B4AC"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/the_beginning"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -1082,6 +1141,30 @@
 					id: "5C96E9B0ABC1AF08"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "6D65147B26CAEFBD"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5763A3CBB2FE6288"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "54E7081C75B1B2A4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
 				}
 			]
 		}
@@ -1477,6 +1560,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3E017D7AAC28C065"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -1533,6 +1622,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "64AB7CE567D3EE2E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
 				}
 			]
 		}
@@ -1591,6 +1686,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "74C1D748DA17B451"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -1647,6 +1748,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "23C70EE6C3D9FF98"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
 				}
 			]
 		}
@@ -1705,6 +1812,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0DEE94A21788F335"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -1761,6 +1874,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "6C40C80B128F783C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
 				}
 			]
 		}
@@ -1819,6 +1938,5204 @@
 						count: 1
 					}
 				}
+				{
+					id: "35BD9B0C599985F2"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
+			]
+		}
+		{
+			id: "56FE90838117247C"
+			x: -8.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:bee_cannon"
+				count: 1
+			}
+			dependencies: [
+				"1F670D85D21B6AF3"
+			]
+			tasks: [
+				{
+					id: "28CC859F25258128"
+					type: "advancement"
+					advancement: "the_bumblezone:tools/bee_cannon_full"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7D606554A59ABF7A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2F7858E353E2DF1B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4B611EE171F01E59"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4F66FA1C03BCE87B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2102372C8BD330B0"
+			x: -10.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:crystal_cannon"
+				count: 1
+			}
+			dependencies: [
+				"4AEA4C30DCE1DAF0"
+				"56FE90838117247C"
+			]
+			tasks: [
+				{
+					id: "308045AD22DA023C"
+					type: "advancement"
+					advancement: "the_bumblezone:tools/cystal_cannon_full"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4E22B9E24739D4F7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "567EEE7617FF5A84"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "766CF8F09CC5A575"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7CF582770FC6891B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3864A4F94ADBF6E3"
+			x: -6.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+				count: 1
+			}
+			dependencies: [
+				"10443B2A2B7A5A26"
+			]
+			tasks: [
+				{
+					id: "4FC03B8091E0E538"
+					type: "advancement"
+					advancement: "the_bumblezone:stinger_spear/stinger_spear_poisoning"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5B412E605E7B15C8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "21703E876C6C6005"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "213F030D0D815061"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "18A2E357C3E4932F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "421B313B0605EF1D"
+			x: -8.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+				count: 1
+			}
+			dependencies: [
+				"3864A4F94ADBF6E3"
+			]
+			tasks: [
+				{
+					id: "490B72535ECD53CD"
+					type: "advancement"
+					advancement: "the_bumblezone:stinger_spear/stinger_spear_paralyzing"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F1388E7C039EB6C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6C4162501F98ED01"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "223F83A60455ACC7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0C076546436BA9D9"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "086E5CB8E401F569"
+			x: -10.0d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+				count: 1
+			}
+			dependencies: [
+				"421B313B0605EF1D"
+			]
+			tasks: [
+				{
+					id: "100BC18AEC36A81F"
+					type: "advancement"
+					advancement: "the_bumblezone:stinger_spear/stinger_spear_long_range_kill"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "20BAA6ED0BC760B1"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "45E6F63E18A3FBA4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "49372D3B90106F04"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7FB490D7F3FB2788"
+			x: 15.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:stingless_bee_helmet_1"
+				count: 1
+			}
+			dependencies: [
+				"265AF978BC77B3A8"
+				"462D3DD1D1346296"
+				"3709D2C46007C751"
+				"66CD4F82C8583298"
+				"10443B2A2B7A5A26"
+			]
+			dep_line_visibility: {
+				265AF978BC77B3A8: false
+				462D3DD1D1346296: false
+				10443B2A2B7A5A26: false
+			}
+			tasks: [
+				{
+					id: "757C3D2EE9BCEBDC"
+					type: "advancement"
+					advancement: "the_bumblezone:armor/warrior_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0A0F1EEE65C7C889"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "39FF4EC22720BCF7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3675BF53AE2B83FD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "62250D909CB23A2E"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7CD307182B6E9E17"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "58E894E62A9AF951"
+			x: 17.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:bumble_bee_chestplate_1"
+				count: 1
+			}
+			dependencies: [
+				"7FB490D7F3FB2788"
+			]
+			tasks: [
+				{
+					id: "1118C165714ECBFE"
+					type: "advancement"
+					advancement: "the_bumblezone:armor/bumble_bee_chestplate_max_flight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "07981608FA136746"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3874175ADB4A44E4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "61D520E0EC84801C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6CE63080C364AFB9"
+			x: 19.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:stingless_bee_helmet_2"
+				count: 1
+			}
+			dependencies: [
+				"7FB490D7F3FB2788"
+			]
+			tasks: [
+				{
+					id: "0C02D83A70611E65"
+					type: "advancement"
+					advancement: "the_bumblezone:armor/stingless_bee_helmet_super_sight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "06AD7F68E7388B1A"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "373E0B6A25C4A7E6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6D2DC9FA521324D2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3BF500E74E124361"
+			x: 21.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:carpenter_bee_boots_1"
+				count: 1
+			}
+			dependencies: [
+				"7FB490D7F3FB2788"
+			]
+			tasks: [
+				{
+					id: "5AC8E940430FA5F9"
+					type: "advancement"
+					advancement: "the_bumblezone:armor/carpenter_bee_boots_mined_blocks"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2744C3C8ECBE4101"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "76A59763093D9C18"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "31AD70517121F637"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "45590777CC031734"
+			x: 0.0d
+			y: -4.0d
+			icon: {
+				id: "the_bumblezone:beehemoth_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"1C42DACA29947400"
+			]
+			tasks: [
+				{
+					id: "2160A4523FB5E894"
+					type: "advancement"
+					advancement: "the_bumblezone:beehemoth/queen_beehemoth"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "41E4FDC5A7439172"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "3DB531CCF81DCE2D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "70FAA899EDB584E4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "52FCC9F80F1BD95A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "19FC8C3F09571636"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
+			]
+		}
+		{
+			id: "6714ADD5C34BDDE9"
+			x: 8.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:honey_crystal_shield"
+				count: 1
+			}
+			dependencies: [
+				"51B9FDBAEC83F78B"
+			]
+			tasks: [
+				{
+					id: "3E7971F621EF61ED"
+					type: "advancement"
+					advancement: "the_bumblezone:honey_crystal_shield/obtain_maxed_honey_crystal_shield"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "533B4541B0A83439"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "41B1237A71D096A6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "003FF3C20EB8E977"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "025672CD6F6FBE4E"
+			x: 12.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:royal_jelly_bottle"
+				count: 1
+			}
+			dependencies: [
+				"229CA3E217CF41F8"
+			]
+			tasks: [
+				{
+					id: "65EA11571AF80976"
+					type: "advancement"
+					advancement: "the_bumblezone:honey_bucket/drink_royal_jelly_bottle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "45F753FB21E2CDA0"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0AECC7D1E0D6F071"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "310D5031FD4474CC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "65D5ED3F8503E4FE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1398DC8AAB33763F"
+			x: 8.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:redstone_honey_web"
+				count: 1
+			}
+			dependencies: [
+				"0501C4709A680C0D"
+			]
+			tasks: [
+				{
+					id: "5BD2508502C5568F"
+					type: "item"
+					item: {
+						id: "the_bumblezone:redstone_honey_web"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "584A9C499435BCA5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "127CB9DCD6AA4C85"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0D2AD4627D6833EA"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1EC1269E5D5465C0"
+			x: 10.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:crystalline_flower"
+				count: 1
+			}
+			dependencies: [
+				"6878D89A89697724"
+			]
+			dep_line_visibility: {
+				6878D89A89697724: false
+			}
+			tasks: [
+				{
+					id: "22EB7818F394197E"
+					type: "advancement"
+					advancement: "the_bumblezone:crystalline_flower/grow_crystalline_flower"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "178B1897F0729F0E"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "395528F5F2D59207"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2F6D33F7D3F5489B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "3809577490F390D3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "28B442924014108D"
+			x: 12.0d
+			y: 4.0d
+			icon: {
+				id: "minecraft:enchanted_book"
+				count: 1
+			}
+			dependencies: [
+				"1EC1269E5D5465C0"
+			]
+			tasks: [
+				{
+					id: "11027F43C4BB0BDF"
+					type: "advancement"
+					advancement: "the_bumblezone:crystalline_flower/enchant_crystalline_flower"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3219F078EE8BED51"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0F2284E3356A1E6D"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5ED9DF60789596FF"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6FE4761E78593E7D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "695AE0B828A7E1B1"
+			x: -6.0d
+			y: 2.0d
+			icon: {
+				id: "minecraft:bee_nest"
+				count: 1
+			}
+			dependencies: [
+				"462CD26C75737B06"
+			]
+			tasks: [
+				{
+					id: "14E163F9E819F91F"
+					type: "advancement"
+					advancement: "the_bumblezone:combs_and_wax/craft_beeswax_to_beehive"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "74330AB258E9623E"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4DF786D2919BED3A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6E067EFB8CD8FE48"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "459098C09F564223"
+			x: -8.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:carvable_wax"
+				count: 1
+			}
+			dependencies: [
+				"3491622735C32D43"
+			]
+			tasks: [
+				{
+					id: "2C7B455E2224BE2B"
+					type: "advancement"
+					advancement: "the_bumblezone:combs_and_wax/carve_carvable_wax"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4DF502DB2F51E52B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5FBC2C84CA1A1023"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0917804F3DFA91E0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1A315703F1215ADB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "42A19D4BE9EE416E"
+			x: -10.0d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:ancient_wax_bricks"
+				count: 1
+			}
+			dependencies: [
+				"459098C09F564223"
+			]
+			tasks: [
+				{
+					id: "5B2F84B00F15F78B"
+					type: "advancement"
+					advancement: "the_bumblezone:combs_and_wax/carve_ancient_wax"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "541EC25C73BBEBFF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "365B91B914C9FF78"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "128D472F719D6532"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "50B3AF397F0E0989"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3ABA9B2C85C411F1"
+			x: -4.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:potion_candle"
+				count: 1
+			}
+			dependencies: [
+				"412B2E13B9C7DEEC"
+			]
+			tasks: [
+				{
+					id: "269967B37278A224"
+					type: "item"
+					item: {
+						id: "the_bumblezone:potion_candle"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27280F0D2A1AC3E8"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3793E482697E89C6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1738E935707F8950"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "738CC8F04EDD9D0B"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2D665484A86EFBE5"
+			x: -6.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:potion_candle"
+				count: 1
+			}
+			dependencies: [
+				"3ABA9B2C85C411F1"
+			]
+			tasks: [
+				{
+					id: "00356E36EFB20267"
+					type: "advancement"
+					advancement: "the_bumblezone:candles/multi_potion_potion_candle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "72889B38E00DAC71"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "45E64CD9787B804A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1F656A0CFB82ADDC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "68CDBCDFCD1F930D"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2B1428641B3B45E2"
+			x: -8.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:super_candle_light_blue"
+				count: 1
+			}
+			dependencies: [
+				"412B2E13B9C7DEEC"
+			]
+			tasks: [
+				{
+					id: "7AD0C386E7642562"
+					type: "advancement"
+					advancement: "the_bumblezone:candles/light_soul_super_candle"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5F3CF730E8518661"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6A014E2752213840"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4E2AB2D11155C933"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3E6AD550AAF865D6"
+			x: -10.0d
+			y: 4.0d
+			icon: {
+				id: "the_bumblezone:super_candle_red"
+				count: 1
+			}
+			dependencies: [
+				"2B1428641B3B45E2"
+			]
+			tasks: [
+				{
+					id: "0695E08511C5CDF5"
+					type: "advancement"
+					advancement: "the_bumblezone:candles/obtain_all_colored_super_candles"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "59C10C55E5522212"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "45C45BB88BDF76E6"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5521F63229320397"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "78BB6D345E69E850"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "550333EA7F0E860D"
+			x: -10.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:pile_of_pollen"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "43573C7D20FE2E90"
+					type: "item"
+					item: {
+						id: "the_bumblezone:pile_of_pollen"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1EB99CC74E04931D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5DA3DFF3FC475511"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "67CB3AA3D7785FB5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "067FBB690395399C"
+			x: -8.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:pile_of_pollen"
+				count: 1
+			}
+			dependencies: [
+				"550333EA7F0E860D"
+			]
+			tasks: [
+				{
+					id: "793ADB20763B2E8F"
+					type: "advancement"
+					advancement: "the_bumblezone:pollen_pile/hide_in_pollen_pile"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7550F0039DE9565E"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "63B17DF7697816B6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5D97974C644C1D56"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "67807741CCC76235"
+			x: -6.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:brush"
+				count: 1
+			}
+			dependencies: [
+				"067FBB690395399C"
+			]
+			tasks: [
+				{
+					id: "71F4840F57B78A09"
+					type: "advancement"
+					advancement: "the_bumblezone:pollen_pile/brush_pollen_pollen_suspicious"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "379EB8CC856937B6"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3718458AD3809D76"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1B4DC122FBA54CE5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "590EA7B723CA80E4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "68525A96A38E7A4C"
+			x: -4.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:pollen_puff"
+				count: 1
+			}
+			dependencies: [
+				"67807741CCC76235"
+			]
+			tasks: [
+				{
+					id: "067FF094F6222850"
+					type: "advancement"
+					advancement: "the_bumblezone:pollen_puff/pollen_puff_pollinate_bee"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6E72C2D945708A96"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "62688219CA1EE916"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C24DB511021EDA1"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "26B57A7793101511"
+			x: -2.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:buzzing_briefcase"
+				count: 1
+			}
+			dependencies: [
+				"68525A96A38E7A4C"
+			]
+			tasks: [
+				{
+					id: "39A9D02F77A7DAB2"
+					type: "item"
+					item: {
+						id: "the_bumblezone:buzzing_briefcase"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "169DF2D772E90CC4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7B25191D4EAD8EDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "11CF70029C11294B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "30A40A71319A35F8"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "04BDF541EA6F6D1D"
+			x: 0.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:variant_bee_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"26B57A7793101511"
+			]
+			tasks: [
+				{
+					id: "22E62C4BF07EDDB9"
+					type: "advancement"
+					advancement: "the_bumblezone:bees/variant_bee_briefcase_capture"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7442036347EF7DB7"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "604BD531CC7C3885"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7CF05108AE1EEEF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "65684D854B439525"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "4D6B94F832BBD7DB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "3DB684014E4F9B3C"
+			x: 2.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:flower_headwear"
+				count: 1
+			}
+			dependencies: [
+				"04BDF541EA6F6D1D"
+			]
+			tasks: [
+				{
+					id: "18A7B58F29A9D3CD"
+					type: "item"
+					item: {
+						id: "the_bumblezone:flower_headwear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "019EB2011B3C5F26"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "01BE0149E50EA605"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3168CCA2BF026C24"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "05FCB4E19203B474"
+			x: 4.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:rootmin_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"3DB684014E4F9B3C"
+			]
+			tasks: [
+				{
+					id: "51356DE8CCF360F4"
+					type: "advancement"
+					advancement: "the_bumblezone:rootmin/rootmin_flower_swap"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2752D472393A871E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6043A25BDEEC471B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "25BE984F76BE08EE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "12DB657A309BDAA2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "418324A7CFDC30F5"
+			x: 6.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:honey_slime_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"05FCB4E19203B474"
+			]
+			tasks: [
+				{
+					id: "05FC41403CB8DE7F"
+					type: "advancement"
+					advancement: "the_bumblezone:honey_slime/honey_slime_harvest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5A9243389597D663"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "07A7F6AC478E5B1E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5904E3F2DE806D02"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "433E190FA01382FC"
+			x: 8.0d
+			y: 6.0d
+			icon: {
+				id: "the_bumblezone:string_curtain_white"
+				count: 1
+			}
+			dependencies: [
+				"418324A7CFDC30F5"
+			]
+			tasks: [
+				{
+					id: "25806EA72574FACB"
+					type: "advancement"
+					advancement: "the_bumblezone:decor/craft_string_curtain_recipe"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1B42A7FBCCB99101"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "23DBA2052F853F29"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1E1B7A7053613795"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "33959776ED433F59"
+			x: 10.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:fishing_rod"
+				count: 1
+			}
+			dependencies: [
+				"433E190FA01382FC"
+			]
+			tasks: [
+				{
+					id: "72BCC69314F88919"
+					type: "advancement"
+					advancement: "the_bumblezone:tools/fish_rare_loot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5AB74B45AA19BE67"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6F9FAC7223AD32FA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "15CA3F93845F6C62"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7CCB163B843A5D16"
+			x: 12.0d
+			y: 6.0d
+			icon: {
+				id: "minecraft:ender_pearl"
+				count: 1
+			}
+			dependencies: [
+				"33959776ED433F59"
+			]
+			tasks: [
+				{
+					id: "334C56F3E1792403"
+					type: "advancement"
+					advancement: "the_bumblezone:teleportation/teleport_out_of_bumblezone"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D2694B1E162AE72"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "10E3EC2E130209AF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0F1B0BE139D0A726"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3F60B3D77A0C385B"
+			x: 9.0d
+			y: -18.7d
+			icon: {
+				id: "the_bumblezone:bee_stinger"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "1B097C2BFCEF6924"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/back_in_action"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "548F21E2008C5F48"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7F36E6A4223459E5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "046D40C113AF9E33"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "12AA6B49A5B98691"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "36FFFC497FA0ECCD"
+			x: 11.18d
+			y: -18.27d
+			icon: {
+				id: "the_bumblezone:honey_cocoon"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "74CE0DF876BFFDD4"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/crazy_trader"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3FAFD1E67F7C20B4"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "45F03FBC711E3EF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "465223AF7A819AA8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "25A7A0499929000D"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3A5A83DA5D715D13"
+			x: 13.03d
+			y: -17.03d
+			icon: {
+				id: "minecraft:infested_stone"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "2A1AB02F55639E20"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/fighting_the_swarm"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "08E0152282E442B9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "18F815EDCE23CA43"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0FB33A124B647A5B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "49FF869CA2B1FC0E"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7B2F8BA51F2AD852"
+			x: 14.27d
+			y: -15.18d
+			icon: {
+				id: "minecraft:beehive"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "4CDE2B3C7EF37BE5"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/flooding_the_housing_market"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "275F1AD9C45D37EB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4FAB1BFB9BA66C7F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "63F7800EB41AC64B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4D342F4803DE5482"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6D882BD93E2FEAFB"
+			x: 14.7d
+			y: -13.0d
+			icon: {
+				id: "minecraft:honey_bottle"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "5DBD27BCD7524B97"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/honey_drunk"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "171F68E7841574C1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6A5CA465FC12BEF3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0CB262765D3C2C67"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3AFEE5FD80EB0F95"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0020E5EA6F9C441E"
+			x: 14.27d
+			y: -10.82d
+			icon: {
+				id: "the_bumblezone:sugar_water_bottle"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "480EDF385545DE25"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/hungry_hungry_bees"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D6B13FEF642A60C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "12B601B602F1B171"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "52A6BAA87E2F07E9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "09C809F1E0AA2A38"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7DC0C3BC758716F5"
+			x: 13.03d
+			y: -8.97d
+			icon: {
+				id: "minecraft:dandelion"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "183F7E8D24E59DAD"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/love_bees"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "400E309FDA848D2A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6AC894A2011C2FC3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1343E59DA68C06F9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "70B81A5895172306"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5D1E7C1F89567B4F"
+			x: 11.18d
+			y: -7.73d
+			icon: {
+				id: "minecraft:ender_pearl"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "1FD44EC219585D52"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/otherworldly_mites"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3B69A4D8E8247D22"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "54B63A44D664F4CA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7589672C2BF458BC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "06806D9E59511F9E"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2F87A003B4EB84C9"
+			x: 9.0d
+			y: -7.3d
+			icon: {
+				id: "minecraft:nether_star"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "0EF1564C1323B1F8"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/peak_inefficiency"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "47A05EDE1B392B94"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B5D4CD515C17E8F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6039EAC24E6BDEDA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C3FE0AB1985FE00"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1BC53C399138B8BC"
+			x: 6.82d
+			y: -7.73d
+			icon: {
+				id: "the_bumblezone:bee_stinger"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "1312CAE4AB841530"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/poison_warfare"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7740E4C35AD8AB0A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D24047928FB08B4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2A31253EFDF95D29"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "47E10BDEA6C9FB59"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2E9FEEF998F5F174"
+			x: 4.97d
+			y: -8.97d
+			icon: {
+				id: "the_bumblezone:pollen_puff"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "63549579F2AADC7F"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/pollen_fight"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4DF620DC0B22A886"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "72AC7BD9A8E2F906"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0F962640420A4BED"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "75492652B8BE11FC"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1B8C74AFC0F9B59C"
+			x: 3.73d
+			y: -10.82d
+			icon: {
+				id: "the_bumblezone:honey_slime_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "42DF8A7ED03D5016"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/slimy_mitosis"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2E2A3742566BEA23"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6C6E13A1F2AC0739"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "19F4167DA88D9A12"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "67074D3DF2DDA130"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5239D9B285CC6B85"
+			x: 3.3d
+			y: -13.0d
+			icon: {
+				id: "minecraft:cave_spider_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "0FADDF123CC6E7BA"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/terror_fangs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5A8A2AE5EF6AF824"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "58E93F2940A9BEB6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "745F751467F12644"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2EC3335F6EF7625E"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2852D623D203C415"
+			x: 3.73d
+			y: -15.18d
+			icon: {
+				id: "minecraft:poppy"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "345973FBB107FE7F"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/the_crazy_florist"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "29344BCCC4E6F6F1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "26D51E448C456EF8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1F1F6827636B50CD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4426E9AB141D0AF5"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6CD691615EF9AF93"
+			x: 4.97d
+			y: -17.03d
+			icon: {
+				id: "minecraft:dragon_head"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+				"56DD9DBDFA9C2608"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+				56DD9DBDFA9C2608: false
+			}
+			tasks: [
+				{
+					id: "63A847AF6A31CBFC"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/the_great_dragon_slayer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "41C98A7BEBAAB0BB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "365303142F21FE04"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3A3AC8D38EE01A97"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3A274A8ED52568B7"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "14F02946B92B1886"
+			x: 6.82d
+			y: -18.27d
+			icon: {
+				id: "minecraft:spider_eye"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "5447146283B962D8"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/too_many_legs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "419AE0182FE1B168"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7AD70AF5EAA7D2CD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "50F71C5D434AA881"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "10BEC961C9D84985"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1E0DCA1986E0A9DC"
+			x: 9.0d
+			y: -13.0d
+			icon: {
+				id: "the_bumblezone:bee_queen_spawn_egg"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"3F60B3D77A0C385B"
+				"36FFFC497FA0ECCD"
+				"3A5A83DA5D715D13"
+				"7B2F8BA51F2AD852"
+				"6D882BD93E2FEAFB"
+				"0020E5EA6F9C441E"
+				"7DC0C3BC758716F5"
+				"5D1E7C1F89567B4F"
+				"2F87A003B4EB84C9"
+				"1BC53C399138B8BC"
+				"2E9FEEF998F5F174"
+				"1B8C74AFC0F9B59C"
+				"5239D9B285CC6B85"
+				"2852D623D203C415"
+				"6CD691615EF9AF93"
+				"14F02946B92B1886"
+			]
+			tasks: [
+				{
+					id: "12C11BDC567E7F04"
+					type: "advancement"
+					advancement: "the_bumblezone:the_queens_desire/journeys_end"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1348EBA8662D82D9"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "2D7BD048529797FF"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "24C86B3A39F10ACD"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6F4131AA6514BD4D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0BC668D7259ACDEE"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1686F8AF45DD2041"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
+			]
+		}
+		{
+			id: "5369030E1078A1B9"
+			x: 2.0d
+			y: 8.4d
+			icon: {
+				id: "minecraft:beehive"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "3A560EF613E05803"
+					type: "structure"
+					structure: "the_bumblezone:bee_house"
+				}
+			]
+			rewards: [
+				{
+					id: "4EFB965407618F05"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "715B24AB240EFBDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "25755A75693F8028"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5D89CE5F1AE09F7B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2303605CAD977B54"
+			x: 4.06d
+			y: 8.65d
+			icon: {
+				id: "the_bumblezone:honey_bucket"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "22C49306CCADA9DA"
+					type: "structure"
+					structure: "the_bumblezone:honey_fountain"
+				}
+			]
+			rewards: [
+				{
+					id: "03E75135B8E5B9EE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6F717E03A6854810"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0F70F10ED6A71BF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "24EC0377AD8DCCAC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "52D4F7717F7AA610"
+			x: 6.0d
+			y: 9.39d
+			icon: {
+				id: "the_bumblezone:filled_porous_honeycomb_block"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "7F91007FC5F8CD29"
+					type: "structure"
+					structure: "the_bumblezone:goliath_honey_fountain"
+				}
+			]
+			rewards: [
+				{
+					id: "304C548401F30DA7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0B49FEE69B59955D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "23EA5E37DB1C1D3E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1B6EBF7C7B190935"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "57FC7B1544EA6DF5"
+			x: 7.7d
+			y: 10.56d
+			icon: {
+				id: "the_bumblezone:honey_crystal"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "385B980F24BEA2A9"
+					type: "structure"
+					structure: "the_bumblezone:honey_cave_room"
+				}
+			]
+			rewards: [
+				{
+					id: "4B03C6CE9138BBB9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1DB025D1E7EF1788"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3B432F8C78DC950B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "325336A702E6D7F7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "72FF600DDD7F17C0"
+			x: 9.08d
+			y: 12.11d
+			icon: {
+				id: "minecraft:hanging_roots"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "3931D3B689EBA7BD"
+					type: "structure"
+					structure: "the_bumblezone:hanging_garden"
+				}
+			]
+			rewards: [
+				{
+					id: "49FFA976424C647D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5536F0BBB969A9D0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "01492F7BFDF50CF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "59EFCB68E195FF8A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1AB0466C3A2B9402"
+			x: 10.04d
+			y: 13.95d
+			icon: {
+				id: "the_bumblezone:pile_of_pollen"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "43BE2661F97FDF98"
+					type: "structure"
+					structure: "the_bumblezone:pollinated_stream"
+				}
+			]
+			rewards: [
+				{
+					id: "18273A761BA30D58"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "46557A3118DE622B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0F91DD136C062EFA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "32A6AB4E1E32FEF2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4657631303088C50"
+			x: 10.54d
+			y: 15.96d
+			icon: {
+				id: "minecraft:sunflower"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "50B7C7D7DA937FB3"
+					type: "structure"
+					structure: "the_bumblezone:overgrown_flower"
+				}
+			]
+			rewards: [
+				{
+					id: "2242F1CB7298CC92"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0CFD32BED4704DE4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1A7554E8C7ABE975"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0CFC33225E28B675"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "62B8FDA5405E1440"
+			x: 10.54d
+			y: 18.04d
+			icon: {
+				id: "minecraft:cherry_sapling"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "5D3FB6D3EE035D2F"
+					type: "structure"
+					structure: "the_bumblezone:cherry_veteran_tree"
+				}
+			]
+			rewards: [
+				{
+					id: "20F47394B653894B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4A7DD5EF56497845"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4F8C78D5AB6F1989"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3413F783A23E0193"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "089499C27B2DEC70"
+			x: 10.04d
+			y: 20.05d
+			icon: {
+				id: "the_bumblezone:honey_slime_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "12134A98E73D8B7F"
+					type: "structure"
+					structure: "the_bumblezone:honey_slime_ranch"
+				}
+			]
+			rewards: [
+				{
+					id: "717B6797D2747FC3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E2E3EA438210283"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "622E888733986761"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "06D6F38FC574B22E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6A0D26BCD6F6DC3A"
+			x: 9.08d
+			y: 21.89d
+			icon: {
+				id: "minecraft:lantern"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "3ABE232078BB6B12"
+					type: "structure"
+					structure: "the_bumblezone:gazebuzz_cluster"
+				}
+			]
+			rewards: [
+				{
+					id: "204B5D3DFD49E315"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6220996F17251164"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1EA02F65FC820D7B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "427F6C532DF10678"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "446D44656E569BB8"
+			x: 7.7d
+			y: 23.44d
+			icon: {
+				id: "minecraft:yellow_bed"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "6DEEE3DF0C41078E"
+					type: "structure"
+					structure: "the_bumblezone:honitel"
+				}
+			]
+			rewards: [
+				{
+					id: "3501F2ED5354BDAF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6D67AFAC0D03519C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "05DD8E4566B78682"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "69D23AAC00C39F3D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "62A8A8FFE9879A76"
+			x: 6.0d
+			y: 24.61d
+			icon: {
+				id: "the_bumblezone:porous_honeycomb_block"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "599FDB482A424A31"
+					type: "structure"
+					structure: "the_bumblezone:bumbling_beepartments"
+				}
+			]
+			rewards: [
+				{
+					id: "4876F591464DA20B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "559E739CD80192EA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4B4EB35F246D070C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1972A1A280BE9106"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "39832808677885F5"
+			x: 4.06d
+			y: 25.35d
+			icon: {
+				id: "minecraft:minecart"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "43E9D19FFBC74F32"
+					type: "structure"
+					structure: "the_bumblezone:subway"
+				}
+			]
+			rewards: [
+				{
+					id: "0FB6ECA3C1C658F9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "08E83CDB0DBE6DF5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "27D31ED896FE277F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "48CD378044457475"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6383B3E562A802DF"
+			x: 2.0d
+			y: 25.6d
+			icon: {
+				id: "minecraft:jukebox"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "2151661A1FC28A96"
+					type: "structure"
+					structure: "the_bumblezone:dance_floor"
+				}
+			]
+			rewards: [
+				{
+					id: "7CB37BD548E77F8E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "12ECFEEB0896171B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3D74886691907060"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "38A0494C2CF79BC2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3E4CA2BECA9D3821"
+			x: -0.06d
+			y: 25.35d
+			icon: {
+				id: "minecraft:oak_boat"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "3342CB1325EA2E7D"
+					type: "structure"
+					structure: "the_bumblezone:pirate_ship"
+				}
+			]
+			rewards: [
+				{
+					id: "13BABDA1CFDFC3E5"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "48196D91FA10ED79"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "50ACDAE18236A0AC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0271B309C93A587B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6648E30458ABBF46"
+			x: -2.0d
+			y: 24.61d
+			icon: {
+				id: "the_bumblezone:bee_cannon"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "1650FF7CDC3F2AFB"
+					type: "structure"
+					structure: "the_bumblezone:cannon_range"
+				}
+			]
+			rewards: [
+				{
+					id: "0440EC1D98346D31"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7674FA043B4B1DE4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "22369248996B257C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "53F60FDD4EA71532"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7CE988E99B36DFEE"
+			x: -3.7d
+			y: 23.44d
+			icon: {
+				id: "the_bumblezone:super_candle_orange"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "0FE0BE4CDA785030"
+					type: "structure"
+					structure: "the_bumblezone:candle_parkour"
+				}
+			]
+			rewards: [
+				{
+					id: "279268E186E7417B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "40B6A93CE7BFC56A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "44B4E3ECA942BCED"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2F1E144DA66D6FE7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "226E79A2E3AA8E60"
+			x: -5.08d
+			y: 21.89d
+			icon: {
+				id: "the_bumblezone:honey_crystal_shield"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "7DF14ECA619440F5"
+					type: "structure"
+					structure: "the_bumblezone:battle_cubes"
+				}
+			]
+			rewards: [
+				{
+					id: "74A374A9551C9679"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "314D20A09B094984"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6883DAF8CB8E6153"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "62844C040ED7DAA6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1F2AB391FA629767"
+			x: -6.04d
+			y: 20.05d
+			icon: {
+				id: "the_bumblezone:stinger_spear"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "1E34D787F5A0F97D"
+					type: "structure"
+					structure: "the_bumblezone:stinger_spear_shrine"
+				}
+			]
+			rewards: [
+				{
+					id: "6A213B21BD7564B9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "76934F0D9B5C77DA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2A84F584F7314B59"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2525EB9A1EC3818F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "618FF1FC0172FA76"
+			x: -6.54d
+			y: 18.04d
+			icon: {
+				id: "the_bumblezone:ancient_wax_bricks"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "72BBBBFEDAB06645"
+					type: "structure"
+					structure: "the_bumblezone:ancient_shrine"
+				}
+			]
+			rewards: [
+				{
+					id: "5F1404F5973AA876"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "377C51386723F69B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6F1F4EF9DB1907D4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0BF7D5C9F48284E1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "36227A6E5E693174"
+			x: -6.54d
+			y: 15.96d
+			icon: {
+				id: "the_bumblezone:ancient_wax_diamond"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "11520D9F42804555"
+					type: "structure"
+					structure: "the_bumblezone:ancient_hoops"
+				}
+			]
+			rewards: [
+				{
+					id: "51EA8912AD7932C6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "16A6C1A164B2A912"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6386787D4E3712AA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "410C916830A40512"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2F97348EC72895D6"
+			x: -6.04d
+			y: 13.95d
+			icon: {
+				id: "the_bumblezone:ancient_wax_compound_eyes"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "706C42AAD234216E"
+					type: "structure"
+					structure: "the_bumblezone:hive_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "305C39AC1E7DC139"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "282347306B540EA0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4ED84AF482BCF028"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "05F24773D87EDF0F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7EE9ABDF603584EB"
+			x: -5.08d
+			y: 12.11d
+			icon: {
+				id: "minecraft:packed_ice"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "0F77EFBC5F92DC5E"
+					type: "structure"
+					structure: "the_bumblezone:ice_monolith"
+				}
+			]
+			rewards: [
+				{
+					id: "638A4539D46131C7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "58C4BDBB1150B192"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2D6F50A043CC7E37"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5E16A4DFB6638ECC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "415788B207A86EF4"
+			x: -3.7d
+			y: 10.56d
+			icon: {
+				id: "minecraft:end_stone_bricks"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "47C4A1FDEE5F746C"
+					type: "structure"
+					structure: "the_bumblezone:mite_fortress"
+				}
+			]
+			rewards: [
+				{
+					id: "53B4F75BFFBFD030"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6861D2251B1B49DB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5B27E170E48FBD14"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "02552B45F3F2745C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1D6675F7D5BD9A08"
+			x: -2.0d
+			y: 9.39d
+			icon: {
+				id: "minecraft:phantom_membrane"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "0A24EA7F191D468F"
+					type: "structure"
+					structure: "the_bumblezone:phantasm_aviary"
+				}
+			]
+			rewards: [
+				{
+					id: "41097D85AE8D43D1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6139B20E95287D11"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7F7498BBD1325217"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "30320D14484E558F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4083324C2FF96E41"
+			x: -0.06d
+			y: 8.65d
+			icon: {
+				id: "the_bumblezone:honey_compass"
+				count: 1
+			}
+			dependencies: [
+				"30DC6330F26CEDD8"
+			]
+			dep_line_visibility: {
+				30DC6330F26CEDD8: false
+			}
+			tasks: [
+				{
+					id: "439A80C1AF6A615E"
+					type: "structure"
+					structure: "the_bumblezone:throne_pillar"
+				}
+			]
+			rewards: [
+				{
+					id: "256C71164F611226"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7518CF1A77EDCAFA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "47324FB2B3CA8BDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0408FB64BF28535A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3CE68589D22A38F8"
+			x: 2.0d
+			y: 17.0d
+			icon: {
+				id: "minecraft:filled_map"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"5369030E1078A1B9"
+				"2303605CAD977B54"
+				"52D4F7717F7AA610"
+				"57FC7B1544EA6DF5"
+				"72FF600DDD7F17C0"
+				"1AB0466C3A2B9402"
+				"4657631303088C50"
+				"62B8FDA5405E1440"
+				"089499C27B2DEC70"
+				"6A0D26BCD6F6DC3A"
+				"446D44656E569BB8"
+				"62A8A8FFE9879A76"
+				"39832808677885F5"
+				"6383B3E562A802DF"
+				"3E4CA2BECA9D3821"
+				"6648E30458ABBF46"
+				"7CE988E99B36DFEE"
+				"226E79A2E3AA8E60"
+				"1F2AB391FA629767"
+				"618FF1FC0172FA76"
+				"36227A6E5E693174"
+				"2F97348EC72895D6"
+				"7EE9ABDF603584EB"
+				"415788B207A86EF4"
+				"1D6675F7D5BD9A08"
+				"4083324C2FF96E41"
+				"2C2511208F1087C4"
+			]
+			dep_line_visibility: {
+				2C2511208F1087C4: false
+			}
+			tasks: [
+				{
+					id: "58CD7165DC6027FA"
+					type: "advancement"
+					advancement: "the_bumblezone:structures/enter_all_structures"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19719403C71182C8"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "0A0D911DA79A990D"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "00AACFDCF56967D5"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6E4265385BB08984"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "52C9E9C866E0942A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "2B423617DBDBD768"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
+			]
+		}
+		{
+			id: "6F2B450700439C88"
+			x: 20.0d
+			y: 8.6d
+			icon: {
+				id: "the_bumblezone:sugar_water_bucket"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "7BC7EBF1CA3C9259"
+					type: "biome"
+					biome: "the_bumblezone:sugar_water_floor"
+				}
+			]
+			rewards: [
+				{
+					id: "035828D489A49297"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3DD331474744B779"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "08DBB6929F8FB3BB"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2D4618DD7E9A30B7"
+			x: 22.4d
+			y: 9.6d
+			icon: {
+				id: "minecraft:honeycomb_block"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "4CD33406DCE58BCB"
+					type: "biome"
+					biome: "the_bumblezone:hive_wall"
+				}
+			]
+			rewards: [
+				{
+					id: "7F7B9241F3A60A5E"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "68F79C410B5D5194"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "50B7B63724EC2903"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "37C4B71818D751D7"
+			x: 23.4d
+			y: 12.0d
+			icon: {
+				id: "the_bumblezone:porous_honeycomb_block"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "47461D81E08D40C7"
+					type: "biome"
+					biome: "the_bumblezone:hive_pillar"
+				}
+			]
+			rewards: [
+				{
+					id: "5F0C87C4446E5856"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "340BDB5DBDDC98B0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "39DE1A69FA3220B9"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7470F77E240BD0CF"
+			x: 22.4d
+			y: 14.4d
+			icon: {
+				id: "the_bumblezone:pile_of_pollen"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "70B32549C5FFE010"
+					type: "biome"
+					biome: "the_bumblezone:pollinated_fields"
+				}
+			]
+			rewards: [
+				{
+					id: "179A1C2F2D3622BD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "284738E81CFFF2C5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "16FA473FE9C86A79"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "061350A8FE5C0E71"
+			x: 20.0d
+			y: 15.4d
+			icon: {
+				id: "the_bumblezone:pollen_puff"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "0F4679C123FCFCA0"
+					type: "biome"
+					biome: "the_bumblezone:pollinated_pillar"
+				}
+			]
+			rewards: [
+				{
+					id: "6A581E8A0BC27CC9"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1B7EE5DFF2A7E04E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0FDA3FE25D002FE3"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "34A866EF7FAF3437"
+			x: 17.6d
+			y: 14.4d
+			icon: {
+				id: "the_bumblezone:honey_crystal"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "44BF28435AF2AC33"
+					type: "biome"
+					biome: "the_bumblezone:crystal_canyon"
+				}
+			]
+			rewards: [
+				{
+					id: "3561D176B766B72C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "63EE1AD72801111F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "21F83FBC101D3EAB"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "721A9E321D9DAB6B"
+			x: 16.6d
+			y: 12.0d
+			icon: {
+				id: "minecraft:flowering_azalea"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "5788AAEAC77475AE"
+					type: "biome"
+					biome: "the_bumblezone:floral_meadow"
+				}
+			]
+			rewards: [
+				{
+					id: "70204460313CC6BC"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0F6573ADEE0EACAA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1AD6F1868E353A57"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "289FAE4EBB0196B7"
+			x: 17.6d
+			y: 9.6d
+			icon: {
+				id: "minecraft:bee_nest"
+				count: 1
+			}
+			dependencies: [
+				"4751DA6B5893420F"
+			]
+			dep_line_visibility: {
+				4751DA6B5893420F: false
+			}
+			tasks: [
+				{
+					id: "5E93FD53FD9CC53F"
+					type: "biome"
+					biome: "the_bumblezone:bumbling_beepartments"
+				}
+			]
+			rewards: [
+				{
+					id: "2F27B8A4B7A1C5DA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6AC5BD5CEFE41916"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4BDEF9D03D713EA9"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "10C884E345F988EC"
+			x: 20.0d
+			y: 12.0d
+			icon: {
+				id: "minecraft:bee_nest"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"6F2B450700439C88"
+				"2D4618DD7E9A30B7"
+				"37C4B71818D751D7"
+				"7470F77E240BD0CF"
+				"061350A8FE5C0E71"
+				"34A866EF7FAF3437"
+				"721A9E321D9DAB6B"
+				"289FAE4EBB0196B7"
+			]
+			tasks: [
+				{
+					id: "2B1B0DFA12BEEC6F"
+					type: "advancement"
+					advancement: "the_bumblezone:biomes/discover_all_biomes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5AD976E11788A5EB"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "5E2C410CB5245059"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "624107E5BC396AC1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1AB63D3697C2119C"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "53E6DFE7FF92079F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
+			]
+		}
+		{
+			id: "7060B276A8C20C4C"
+			x: 17.0d
+			y: 18.0d
+			icon: {
+				id: "the_bumblezone:music_disc_hive_speed_beepop"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "432075FD1FC2F097"
+					type: "advancement"
+					advancement: "the_bumblezone:music_discs/obtain_all_music_discs"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "53E741027DF073F8"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "52ADC467FE8B3FF2"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "1225D319E6B99170"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4467465B2DF3B3E0"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1ADB3CD15C6BE329"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
+			]
+		}
+		{
+			id: "702CC19B953580F3"
+			x: 19.0d
+			y: 18.0d
+			icon: {
+				id: "the_bumblezone:banner_pattern_bee"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "6BE3B8B0F883044E"
+					type: "advancement"
+					advancement: "the_bumblezone:decor/obtain_all_banner_patterns"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "04827B989FF7D062"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "25588870F4C44A6A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "72CE35722F91A49E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6EBFFF561B512130"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "15A8B2C41BB3ED99"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
+			]
+		}
+		{
+			id: "001468523A321D57"
+			x: 21.0d
+			y: 18.0d
+			icon: {
+				id: "the_bumblezone:string_curtain_red"
+				count: 1
+			}
+			dependencies: [
+				"433E190FA01382FC"
+			]
+			dep_line_visibility: {
+				433E190FA01382FC: false
+			}
+			tasks: [
+				{
+					id: "73DDF7BDA2D43F6A"
+					type: "advancement"
+					advancement: "the_bumblezone:decor/obtain_all_string_curtains"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0A7EF4C3F39339CA"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "664B3814F53B531A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "40B3933EFDE2D6CB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6FBC061B8C43F5A5"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6F9B53EBF1A7C8E3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "3C6E46B276CA1AF3"
+			x: 23.0d
+			y: 18.0d
+			icon: {
+				id: "the_bumblezone:windy_air"
+				count: 1
+			}
+			dependencies: [
+				"2D773F885D025BC3"
+			]
+			dep_line_visibility: {
+				2D773F885D025BC3: false
+			}
+			tasks: [
+				{
+					id: "6FF7294A69197A9F"
+					type: "item"
+					item: {
+						id: "the_bumblezone:windy_air"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C730ECD3E81D8B5"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1B46DFEDB4BBC389"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6470E4BD953D30D6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "62293F7ADD651F30"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4628186187245587576L
+				}
+			]
+		}
+		{
+			id: "58BA640CD808C035"
+			x: 15.5d
+			y: -2.0d
+			icon: {
+				id: "the_bumblezone:essence_of_the_bees"
+				count: 1
+			}
+			dependencies: [
+				"30EF511D5D6A84D4"
+			]
+			tasks: [
+				{
+					id: "15EF2623D4316938"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/bee_essence_infusion"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7C8B73EE2C9194E0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6DF1E1C1D2B1F818"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "39FB0F863751FAB4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "693A9F9D3D7B1AEB"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0AE51E1B01A70AAC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "39EB77AEB1217C90"
+			x: 15.5d
+			y: 2.0d
+			icon: {
+				id: "the_bumblezone:luminescent_wax_node"
+				count: 1
+			}
+			dependencies: [
+				"58BA640CD808C035"
+			]
+			tasks: [
+				{
+					id: "1778CC8A27B11EE1"
+					type: "advancement"
+					advancement: "the_bumblezone:structures/enter_sempiternal_sanctum"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "12C27C9A6ABA240B"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "06431DBDB990EE7D"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7C45435DB2FE9205"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "74ED28FB28EE853F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "71502FDB6DC5318E"
+			x: 24.5d
+			y: 0.0d
+			icon: {
+				id: "the_bumblezone:essence_radiance"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"01FE2A92C51655D2"
+				"48FDC9027E983D9C"
+				"14D0D0D5B2F763C2"
+				"4746A4174F61DD01"
+				"186F376B3AEC16FB"
+				"14DE8C270534F535"
+			]
+			dep_line_visibility: {
+				01FE2A92C51655D2: false
+				4746A4174F61DD01: false
+			}
+			tasks: [
+				{
+					id: "2C6B49C4796466B5"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_raging"
+					criterion: ""
+				}
+				{
+					id: "0AFAC94A33639328"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_knowing"
+					criterion: ""
+				}
+				{
+					id: "2D9C9557278ED0CD"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_calming"
+					criterion: ""
+				}
+				{
+					id: "6B50C652F9E9CE76"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_life"
+					criterion: ""
+				}
+				{
+					id: "4CA493FFC1D2B067"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_radiance"
+					criterion: ""
+				}
+				{
+					id: "77CD31C0426F91A7"
+					type: "advancement"
+					advancement: "the_bumblezone:essence/essence_continuity"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "21C125F3F811F290"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "381D2CA94E0B432C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "01E464761BCB6AEE"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "06D1C29217848E95"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6FBFBD5298B9A241"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "599519ECE54058A9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 	]
@@ -1840,6 +7157,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/sunflowers.png"
+			x: -4.25d
+			y: -7.2d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/meditative.png"
+			x: 7.25d
+			y: 27.3d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/fireflies.png"
+			x: 17.88d
+			y: -16.95d
+			width: 5.25d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "4751DA6B5893420F"
 }

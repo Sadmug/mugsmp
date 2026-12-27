@@ -2341,6 +2341,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4A47DE32FD578AA1"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
 			]
 		}
 		{
@@ -4131,7 +4137,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						count: 1
 						components: {
-							"ftbfiltersystem:filter": "item(/^(mcwwindows:acacia_curtain_rod|mcwwindows:birch_curtain_rod|mcwwindows:cherry_curtain_rod|mcwwindows:crimson_curtain_rod|mcwwindows:dark_oak_curtain_rod|mcwwindows:jungle_curtain_rod|mcwwindows:mangrove_curtain_rod|mcwwindows:oak_curtain_rod|mcwwindows:spruce_curtain_rod|mcwwindows:warped_curtain_rod)$/)"
+							"ftbfiltersystem:filter": "item(/^(mcwwindows:acacia_curtain_rod|mcwwindows:birch_curtain_rod|mcwwindows:cherry_curtain_rod|mcwwindows:crimson_curtain_rod|mcwwindows:dark_oak_curtain_rod|mcwwindows:golden_curtain_rod|mcwwindows:jungle_curtain_rod|mcwwindows:mangrove_curtain_rod|mcwwindows:oak_curtain_rod|mcwwindows:spruce_curtain_rod|mcwwindows:warped_curtain_rod)$/)"
 						}
 					}
 				}
@@ -5540,6 +5546,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "213F663599FF5351"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2903339368591508055L
+				}
 			]
 		}
 		{
@@ -6142,6 +6154,39 @@
 			y: 11.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "minecraft:textures/painting/owlemons.png"
+			x: -12.25d
+			y: -11.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/autumn.png"
+			x: -5.25d
+			y: 22.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/shinto.png"
+			x: 2.5d
+			y: -12.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/courbet.png"
+			x: 8.5d
+			y: 19.75d
+			width: 5.0d
+			height: 2.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "277AC5C03004A819"
 }

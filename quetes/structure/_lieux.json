@@ -1,0 +1,23 @@
+{
+ "structures": {
+  "taverne": ["#nova_structures:taverns", "explorify:tavern", "dungeons_arise:greenwood_pub"],
+  "temple": ["betterdeserttemples:desert_temple", "betterjungletemples:jungle_temple", "betterwitchhuts:witch_hut", "betterwitchhuts:witch_circle", "minecraft:desert_pyramid", "minecraft:jungle_pyramid", "minecraft:swamp_hut"],
+  "monument": ["betteroceanmonuments:ocean_monument", "minecraft:monument"],
+  "donjon": ["#betterdungeons:better_dungeons"],
+  "mine": ["#bettermineshafts:better_mineshafts", "minecraft:mineshaft", "minecraft:mineshaft_mesa"],
+  "when_dungeons_arise": "dungeons_arise:*",
+  "dungeons_and_taverns": ["#nova_structures:firewatch_tower", "#nova_structures:remnants", "#nova_structures:shrine", "nova_structures:badlands_miner_outpost", "nova_structures:bunker", "nova_structures:creeping_crypt", "nova_structures:deepslate_camp", "nova_structures:desert_ruins", "nova_structures:illager_camp", "nova_structures:illager_hideout", "nova_structures:illager_manor", "nova_structures:jungle_ruins", "nova_structures:lone_citadel", "nova_structures:mangrove_witch_hut", "nova_structures:ruin_town", "nova_structures:shrine_tower", "nova_structures:stray_fort", "nova_structures:toxic_lair", "nova_structures:trident_trial_monument", "nova_structures:undead_crypt", "nova_structures:underground_house", "nova_structures:wild_ruin", "nova_structures:witch_villa"],
+  "explorify": ["explorify:badlands_pyramid", "explorify:black_spiral", "explorify:campsite", "explorify:dark_forest_settlement", "explorify:desert_shrine", "explorify:farmstead", "explorify:guide_post_cold", "explorify:guide_post_warm", "explorify:mangrove_hut", "explorify:mausoleum", "explorify:ruins", "explorify:supply_cache/birch", "explorify:supply_cache/dark", "explorify:supply_cache/desert", "explorify:supply_cache/forest", "explorify:supply_cache/jungle", "explorify:supply_cache/mangrove", "explorify:supply_cache/taiga", "explorify:watchtower/plains", "explorify:watchtower/savanna", "explorify:watchtower/taiga"],
+  "cimetiere": ["graveyard:altar", "graveyard:crypt", "graveyard:haunted_house", "graveyard:large_graveyard", "graveyard:lich_prison", "graveyard:medium_graveyard", "graveyard:mushroom_grave", "graveyard:overrun_desert_village", "graveyard:overrun_plains_village", "graveyard:overrun_savanna_village", "graveyard:overrun_snowy_village", "graveyard:overrun_taiga_village", "graveyard:ruins", "graveyard:small_desert_grave", "graveyard:small_desert_graveyard", "graveyard:small_grave", "graveyard:small_graveyard", "graveyard:small_mountain_grave", "graveyard:small_savanna_grave"],
+  "citadelle_aether": ["aether_villages:olympic_citadel", "deep_aether:altar_camp", "explore_ruins_aether:holy_shrine", "explore_ruins_aether:moa_nest", "explore_ruins_aether:sky_lake", "explore_ruins_aether:valkyrie_library", "explore_ruins_aether:valkyrie_ship", "explore_ruins_aether:small_hellfire_dungeon"],
+  "cite_end": ["minecraft:end_city", "nova_structures:end_castle"]
+ },
+ "biomes": {
+  "terralith": "terralith:*",
+  "regions_unexplored": "regions_unexplored:*",
+  "grottes_yung": "yungscavebiomes:*",
+  "mer_gelee": ["minecraft:frozen_ocean", "minecraft:deep_frozen_ocean"],
+  "betterend": "betterend:*",
+  "iles_end": ["minecraft:end_highlands", "minecraft:end_midlands", "minecraft:small_end_islands", "minecraft:end_barrens", "betterend:*"]
+ }
+}

@@ -1,0 +1,5247 @@
+{
+	id: "7B40964DF2F03EE5"
+	filename: "simulations"
+	group: "0343793742C2E3CC"
+	order_index: 10
+	icon: {
+		id: "hostilenetworks:deep_learner"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "5643DC74745E7D63"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:deep_learner"
+				count: 1
+			}
+			tasks: [
+				{
+					id: "00F0DA20DFEB5C32"
+					type: "item"
+					item: {
+						id: "hostilenetworks:deep_learner"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "411A36A71E6E7B95"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4433FB4D7A968C9B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0EB2B216FDC03209"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7EBB94EC899D513F"
+			x: 2.5d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:blank_data_model"
+				count: 1
+			}
+			dependencies: [
+				"5643DC74745E7D63"
+			]
+			tasks: [
+				{
+					id: "07D9F83F76C92617"
+					type: "item"
+					item: {
+						id: "hostilenetworks:blank_data_model"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7FE4316E2E491BD2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "66F484CDF242E183"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5103A691761ACF92"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3FC0C0F9560EB46B"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+			}
+			dependencies: [
+				"7EBB94EC899D513F"
+			]
+			tasks: [
+				{
+					id: "07A09F7C08B739EB"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05691EA43F2FE0BA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4A567D430E8FA40C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "58E5BEA8EC0ABE63"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "13B82D39BE80BFD7"
+			x: 6.5d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			tasks: [
+				{
+					id: "199DCC8406668C85"
+					type: "custom"
+				}
+			]
+			rewards: [
+				{
+					id: "7C2933922476AD6F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "411E1DB77EAB3C1F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5EDCBD3E6F2DC631"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C1ADE80B2BF3326"
+			x: 8.5d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+			}
+			dependencies: [
+				"13B82D39BE80BFD7"
+			]
+			tasks: [
+				{
+					id: "02EF71160CD8C707"
+					type: "custom"
+				}
+			]
+			rewards: [
+				{
+					id: "45FB72AEBB076A73"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3DCA11F53B0AB26F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "147F5987FEC3AFE9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0195B7CFCA2809EB"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "274120EC81DCC198"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+			}
+			dependencies: [
+				"2C1ADE80B2BF3326"
+			]
+			tasks: [
+				{
+					id: "7A7A71C776525AE8"
+					type: "custom"
+				}
+			]
+			rewards: [
+				{
+					id: "23071C02DCC743FB"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1AC7F7FF81D09BB2"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "52009828BEFC9F62"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6ACF06848E44A5FD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3574805920582776547L
+				}
+			]
+		}
+		{
+			id: "0F65680E8E896F04"
+			x: 12.75d
+			y: 0.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+			}
+			size: 1.5d
+			dependencies: [
+				"274120EC81DCC198"
+			]
+			tasks: [
+				{
+					id: "58D4E340270A2B62"
+					type: "custom"
+				}
+			]
+			rewards: [
+				{
+					id: "372E1E39E780B77D"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "7C9C5D17A3C15539"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3956E23440DA923F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "340D4F6F7EED7F61"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0FD4902A13D9D54F"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "630FD3F32AB48C40"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2166072851149076377L
+				}
+			]
+		}
+		{
+			id: "704DE7D328B1CA00"
+			x: 2.5d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:prediction_matrix"
+				count: 1
+			}
+			dependencies: [
+				"5643DC74745E7D63"
+			]
+			tasks: [
+				{
+					id: "6B288DF4FA0B9260"
+					type: "item"
+					item: {
+						id: "hostilenetworks:prediction_matrix"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "34650E934CA2A5B4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3FCE3C8692025117"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C1C3BA1E123F289"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "040D043984853797"
+			x: 6.5d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:sim_chamber"
+				count: 1
+			}
+			size: 1.5d
+			dependencies: [
+				"704DE7D328B1CA00"
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "64EC1693A77D2411"
+					type: "item"
+					item: {
+						id: "hostilenetworks:sim_chamber"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "57CB2C67B31E3F66"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "273B0236E87D62E9"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5ED502123A3A7E3F"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "424BD0D8B4BC1F7E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
+			]
+		}
+		{
+			id: "36D81A7CE5E066D7"
+			x: 8.75d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:prediction"
+				count: 1
+			}
+			dependencies: [
+				"040D043984853797"
+				"13B82D39BE80BFD7"
+			]
+			tasks: [
+				{
+					id: "7B87DF9EDAB185C7"
+					type: "item"
+					item: {
+						id: "hostilenetworks:prediction"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "02E1964C1318B22B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "717AD930993C35E9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7422EEECAD44F889"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "79260A4273A377EB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4321C9AE4C06B71A"
+			x: 12.75d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:loot_fabricator"
+				count: 1
+			}
+			size: 1.5d
+			dependencies: [
+				"36D81A7CE5E066D7"
+				"45C594487A04A220"
+			]
+			tasks: [
+				{
+					id: "0CCFE01CE921055D"
+					type: "item"
+					item: {
+						id: "hostilenetworks:loot_fabricator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A5656C1FDD7278C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0F6AC43A9F5F5B4B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "79FC423E0CFA18DA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "68E614D72F8B8C08"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "352D554EBE7B01D7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
+			]
+		}
+		{
+			id: "5FCB1E81714EA187"
+			x: 15.0d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:fab_directive"
+				count: 1
+			}
+			dependencies: [
+				"4321C9AE4C06B71A"
+			]
+			tasks: [
+				{
+					id: "7EEDDD58364EBE04"
+					type: "item"
+					item: {
+						id: "hostilenetworks:fab_directive"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "72961F6589015258"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4749A78478797A11"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "60F42A73C1634000"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "41598CAE584E839D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "69DE83480A5A7295"
+			x: 19.0d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:data_center"
+				count: 1
+			}
+			size: 1.5d
+			dependencies: [
+				"5FCB1E81714EA187"
+				"1EDE0DFD03C10132"
+			]
+			tasks: [
+				{
+					id: "0360BE6EA2B812C1"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_center"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6590AFCEFC3C38C9"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "7749850F8EB3414A"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "1FC4E0E7AD3AA316"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "37DF9CAE48A647D3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
+				}
+			]
+		}
+		{
+			id: "04208DA754AC973F"
+			x: 21.25d
+			y: -2.5d
+			icon: {
+				id: "hostilenetworks:data_center_io_port"
+				count: 1
+			}
+			dependencies: [
+				"69DE83480A5A7295"
+			]
+			tasks: [
+				{
+					id: "79F2466A4D479DF5"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_center_io_port"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "39B2E16C1518DC6F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6397E83F9A6DF994"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "282A106ADEF84F41"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0EE1C29B4452F3EB"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "66A5A1E434ECEEBD"
+			x: 23.25d
+			y: -2.5d
+			icon: {
+				id: "minecraft:black_stained_glass"
+				count: 1
+			}
+			dependencies: [
+				"69DE83480A5A7295"
+			]
+			tasks: [
+				{
+					id: "33BA319BBF95D85E"
+					type: "item"
+					item: {
+						id: "minecraft:obsidian"
+						count: 1
+					}
+					count: 49L
+				}
+				{
+					id: "190F07FECD9D0F8C"
+					type: "item"
+					item: {
+						id: "minecraft:black_stained_glass"
+						count: 1
+					}
+					count: 164L
+				}
+			]
+			rewards: [
+				{
+					id: "144BA6A653100EC7"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5BFA7450F1E3D9CB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "39BD47FD7C4D00EB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "53DA28929630DB1B"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0B4D44007BF114D6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
+			]
+		}
+		{
+			id: "1A173F4E07D07513"
+			x: 8.75d
+			y: -5.0d
+			icon: {
+				id: "hostilenetworks:overworld_prediction"
+				count: 1
+			}
+			dependencies: [
+				"36D81A7CE5E066D7"
+			]
+			tasks: [
+				{
+					id: "299EF40C3314BF60"
+					type: "item"
+					item: {
+						id: "hostilenetworks:overworld_prediction"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "62606284D5CBACD1"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "15D8006DA940F13D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "14A0F893322ECFE3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "57014C918EADCDE1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "450D4E0A7FF82C85"
+			x: 10.75d
+			y: -5.0d
+			icon: {
+				id: "hostilenetworks:nether_prediction"
+				count: 1
+			}
+			dependencies: [
+				"36D81A7CE5E066D7"
+			]
+			tasks: [
+				{
+					id: "3B6A43533F168D89"
+					type: "item"
+					item: {
+						id: "hostilenetworks:nether_prediction"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "78DA64A66EF43B84"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4001538CBAC96B0A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6D03DB178B3F1322"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31CC64F099D08F68"
+			x: 12.75d
+			y: -5.0d
+			icon: {
+				id: "hostilenetworks:twilight_prediction"
+				count: 1
+			}
+			dependencies: [
+				"36D81A7CE5E066D7"
+			]
+			tasks: [
+				{
+					id: "2FA593194784300C"
+					type: "item"
+					item: {
+						id: "hostilenetworks:twilight_prediction"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4A4B396C6832C25F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7D1052A05EBE9A98"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "213FDFB7E9F9843B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7137FAA813EC8B36"
+			x: 14.75d
+			y: -5.0d
+			icon: {
+				id: "hostilenetworks:end_prediction"
+				count: 1
+			}
+			dependencies: [
+				"36D81A7CE5E066D7"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				36D81A7CE5E066D7: false
+			}
+			tasks: [
+				{
+					id: "27B628FD9E91FB51"
+					type: "item"
+					item: {
+						id: "hostilenetworks:end_prediction"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "518A0566888E90C3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1E3494F7F6192B8D"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "05461C419778D68A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "69E6371FC92B0CBF"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
+			]
+		}
+		{
+			id: "38DEE14F5A7E1446"
+			x: 2.0d
+			y: 4.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:chicken"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "79F35B969338EA38"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:chicken"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "6E86A2E0342A938E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "31A77EA3AA47524C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "22E252915D3C36F6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "125A84FA487414A4"
+			x: 4.0d
+			y: 4.54d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:cow"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "5345319E28119678"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:cow"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "7B529228ACE9ECBF"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "78178EF23EF54166"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "47D891452CFFCF09"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "41D06CEA2851F7FF"
+			x: 5.46d
+			y: 6.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:mooshroom"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "341BEA799F717B78"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:mooshroom"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "407FBB46A6CBA778"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "73DF62307C51151C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "11E899507FA8C8FA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "25795287B01B1692"
+			x: 6.0d
+			y: 8.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:pig"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "07BC77BF6A6D4570"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:pig"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "5E544D2C91D53389"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "32B6491341A71B38"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "65992E84531DB28A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "27324947DFF97412"
+			x: 5.46d
+			y: 10.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:sheep"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "67B91AED7A446D1E"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:sheep"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "605CE164074FC9EB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "253EC01CA1590E98"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "379173D3C0AD2456"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "496FCA26F023084B"
+			x: 4.0d
+			y: 11.46d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:rabbit"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "50EE5C29FA105AAF"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:rabbit"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "19ACA08EAB690396"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3073FD39C9638326"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "767D6AF404CB80C6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "447166CD4EE76AE9"
+			x: 2.0d
+			y: 12.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:polar_bear"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "597F932A84672477"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:polar_bear"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4B2834CE1158F4E7"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "12B724B1411872A9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4189EA3BE68D0ECB"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1D98342D6920121A"
+			x: 0.0d
+			y: 11.46d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:snow_golem"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "6FB1A136F4E71055"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:snow_golem"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "646A7BBF8439FD8A"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "26860F24FE070B8D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5A743FEFFA4F5F58"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "143A5DDC22EBCAFF"
+			x: -1.46d
+			y: 10.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:bat"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "34AF493B4C35E916"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:bat"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "7AD87B54CC1490D3"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4C8253A430D10BF3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3BFF886C9C96B7CB"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6DC112A31B724149"
+			x: -2.0d
+			y: 8.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:cod"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "484D52B471E5B27A"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:cod"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "13CF838D8DC4902B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3EC048AD02CAC153"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "454171775522237B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "444A7BD79D1D006C"
+			x: -1.46d
+			y: 6.0d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:squid"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "6E71BD2C05D37B0A"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:squid"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4C5C2565211C55D6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "450BF09225C1CA59"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "00C09FA9CD59E69E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3B4AC94916CF72A2"
+			x: -0.0d
+			y: 4.54d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:glow_squid"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "0C7CCF8055992A93"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:glow_squid"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "5226CDDD860AAD64"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "5B0EE8A2D97DE3F7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "06108A76C460DB78"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6CD76B0599C9B5C0"
+			x: 2.0d
+			y: 8.0d
+			icon: {
+				id: "hostilenetworks:overworld_prediction"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"38DEE14F5A7E1446"
+				"125A84FA487414A4"
+				"41D06CEA2851F7FF"
+				"25795287B01B1692"
+				"27324947DFF97412"
+				"496FCA26F023084B"
+				"447166CD4EE76AE9"
+				"1D98342D6920121A"
+				"143A5DDC22EBCAFF"
+				"6DC112A31B724149"
+				"444A7BD79D1D006C"
+				"3B4AC94916CF72A2"
+			]
+			tasks: [
+				{
+					id: "431802FFDD0A689A"
+					type: "item"
+					item: {
+						id: "hostilenetworks:overworld_prediction"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "25467FD3DEA43ADE"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "1C3D16BD07D55522"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "4022E717582F9A4C"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3414FEFF85A8A437"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "61B5B0EE02E6606C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2166072851149076377L
+				}
+			]
+		}
+		{
+			id: "645949692DF0AF73"
+			x: 13.25d
+			y: 3.8d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:zombie"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "2417AB3796F90FBE"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:zombie"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "35D38972BC776F84"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "21EE36D12494BDF5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2E98FF59DBE775D2"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "17FCC4A3140B72F1"
+			x: 15.29d
+			y: 4.27d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:skeleton"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "289C9250871051B4"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:skeleton"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4F7FBC7B6210EA5F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1414C17E9694AA5B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "426EBF7B965C54F8"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "73066691ED192737"
+			x: 16.92d
+			y: 5.57d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:creeper"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "05CCA4244040E19F"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:creeper"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "767040401E0DE270"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "318E4F5E1CF66B3E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "37FD63B471C79280"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2AB262E98A7C05F0"
+			x: 17.83d
+			y: 7.45d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:spider"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "5299787C71861360"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:spider"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "3A1D8330BB7945B9"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4163AD297BE429BA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "61BEDAE14AF467C6"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2F060C8732349D86"
+			x: 17.83d
+			y: 9.55d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:slime"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "7D8FAC85BA4B8A89"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:slime"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "3B1DA9BA29596695"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "62B7B118DCF0BD6B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "49FF2E52F56C507E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "551984445ED23164"
+			x: 16.92d
+			y: 11.43d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:drowned"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "4C1F57E13B0E6D58"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:drowned"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "702582D040D51131"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0F2671132186F88B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5534178C0576EEBD"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "28746657444797B2"
+			x: 15.29d
+			y: 12.73d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:phantom"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "35F632605018EEC7"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:phantom"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "032F7B651D932AF2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "569B768A0DF049B9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7949100DBFF1DFC2"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "294A9F97A15FDF4B"
+			x: 13.25d
+			y: 13.2d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:witch"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "5B09FDFF00B3E397"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:witch"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "7DAE4DF51FFB6216"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "712698A92B052554"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "01E5C892D6D96D94"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1485CEB15FE8C035"
+			x: 11.21d
+			y: 12.73d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:breeze"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "1F7A9C1B1E1B1A66"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:breeze"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "37994E71A8DF7769"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2431A9E853EB74C1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5D0703EA425CDAF4"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C491FEBC38912A1"
+			x: 9.58d
+			y: 11.43d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:guardian"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "69442873CDA6453A"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:guardian"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "60E7CFFB53455699"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "02D0B4E430E0B637"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "29F40389DD37AA9A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "725CE37188EEEA1E"
+			x: 8.67d
+			y: 9.55d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:elder_guardian"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "7DED5FD2BFEC0A25"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:elder_guardian"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "263FC9D27A4804BF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0CE267B85FF426FA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "523C2C17FEFA377D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "14EF99AA5B4172D4"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7C89082BD6EC35C5"
+			x: 8.67d
+			y: 7.45d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:vindicator"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "09E19A80108C59CD"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:vindicator"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "202D07433F8CF50A"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "46FA4A0BC0D5EB9B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "61BFEE878D14D80F"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "78335B24B45B0EE9"
+			x: 9.58d
+			y: 5.57d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:evoker"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "39F3577AB9B909AA"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:evoker"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "2FB7221A1DA5585F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0346EFABCC0293C6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "56BF22EFE7F19A37"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "57877482F90CFFEC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6D2DF47C6FB2F59A"
+			x: 11.21d
+			y: 4.27d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:iron_golem"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "5DABAE3262B6B719"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:iron_golem"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "62E56A1CAF743272"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "260C61B2C105F633"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "06B43DC7C9275F68"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6984020F46075D2E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2D94602A0DD6F8F5"
+			x: 13.25d
+			y: 8.5d
+			icon: {
+				id: "hostilenetworks:prediction"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"645949692DF0AF73"
+				"17FCC4A3140B72F1"
+				"73066691ED192737"
+				"2AB262E98A7C05F0"
+				"2F060C8732349D86"
+				"551984445ED23164"
+				"28746657444797B2"
+				"294A9F97A15FDF4B"
+				"1485CEB15FE8C035"
+				"5C491FEBC38912A1"
+				"725CE37188EEEA1E"
+				"7C89082BD6EC35C5"
+				"78335B24B45B0EE9"
+				"6D2DF47C6FB2F59A"
+			]
+			tasks: [
+				{
+					id: "6E3C9AFC504F5E11"
+					type: "item"
+					item: {
+						id: "hostilenetworks:prediction"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "286F614BBB4EB875"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "3F2A68F8CD14A19E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "21FCF0865852E185"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "140279AE483FA039"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1721ED57533CCB0A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2166072851149076377L
+				}
+			]
+		}
+		{
+			id: "274385B28E564E09"
+			x: 23.5d
+			y: 2.9d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:blaze"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "7E3336D581E2CA57"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:blaze"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "3876A020325E58A9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7496B8F24C8A4488"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7E177032F0AAE84F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1D58CA0CBD2C6F94"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "41B6C50221B461C7"
+			x: 25.53d
+			y: 3.88d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:ghast"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "012294F1E72A4D26"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:ghast"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "79327D0FD012C9BE"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "53594B44DED25DD2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "742D6F5544B3D42B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "710F20CBF1768238"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6AAF401348626B73"
+			x: 26.03d
+			y: 6.08d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:hoglin"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "0FD051A0D0781BA0"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:hoglin"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "39E02B6D560F3FA9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6705614EB7CB9A7B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "61C5B8372EAFCADD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4263135B47C4B8E1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "41FB1B5996783548"
+			x: 24.63d
+			y: 7.84d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:magma_cube"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "1E993DB66E536420"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:magma_cube"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "0FD233F933B4DE35"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "52040181E1ECAFBC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5E6F7BE9C78F4128"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3CC7F44C10780A19"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1C1DF75B20A91B7B"
+			x: 22.37d
+			y: 7.84d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:wither_skeleton"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "7A6049FA0A625BFB"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:wither_skeleton"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4F176766CAACBCC4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3A2056883A18DA76"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "588EE1C8B0B541C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0459AD6DA5D45F40"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3F1DFFD51A679E9B"
+			x: 20.97d
+			y: 6.08d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:zombified_piglin"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "012861D338571508"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:zombified_piglin"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "22DBB241C3BF404A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0B364CE5642098B8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "021684677D8F9797"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6EEC9666C87BF0BF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4B9B4723CD835A21"
+			x: 21.47d
+			y: 3.88d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:wither"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"5C38384CD1ADA52D"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "2267C382560539ED"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:wither"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4C5FF115CB199A1E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7B104F54FE5AF25A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "319A9778BDF501C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "08B4FB9EE05D2E14"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "653701CD7F1847C0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
+			]
+		}
+		{
+			id: "1D74D35DFA0EE95B"
+			x: 23.5d
+			y: 5.5d
+			icon: {
+				id: "hostilenetworks:nether_prediction"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"274385B28E564E09"
+				"41B6C50221B461C7"
+				"6AAF401348626B73"
+				"41FB1B5996783548"
+				"1C1DF75B20A91B7B"
+				"3F1DFFD51A679E9B"
+				"4B9B4723CD835A21"
+			]
+			tasks: [
+				{
+					id: "77CA2808B0FE6110"
+					type: "item"
+					item: {
+						id: "hostilenetworks:nether_prediction"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "372EF051154C5AAE"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6CAD06429D684B82"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "61C1442F97FA235C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "219F521F6C0A13CD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1315239279062057119L
+				}
+			]
+		}
+		{
+			id: "3928D309B329F06B"
+			x: 23.5d
+			y: 9.5d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:enderman"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"365856802C775971"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "33F433E4D2784515"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:enderman"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "03605BB6FE2DD036"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0C108AAD00579FD1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "69A54B414830B420"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "758493C79641B55D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "292692A2F410B1A7"
+			x: 25.5d
+			y: 11.5d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:shulker"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"365856802C775971"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "058979B9549E1B11"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:shulker"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "53D32E8351F4D9AE"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "5ACB7412D0A66FD4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4C389FA998B6C1E2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7A4A28B603AE7ACF"
+			x: 23.5d
+			y: 13.5d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:ender_dragon"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"365856802C775971"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "4366CEDB278D27BC"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:ender_dragon"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "3E666DCFB31BBD25"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "4678C18356B3ACCB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "476DDB3BBD693C9E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "76BE68D7B2556BDF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0F33F3F10BBCF4D4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
+			]
+		}
+		{
+			id: "75E998DBAF67E30A"
+			x: 21.5d
+			y: 11.5d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:warden"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"365856802C775971"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "731249E27FAD6DE7"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:warden"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "52EDB62786BD6504"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5A6CA8A8C3040989"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3ECFEBE8D34B2123"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "487AAAF097C5F237"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1B439FCDD23BC2DE"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 912025466834645526L
+				}
+			]
+		}
+		{
+			id: "5A14F5D5442B14AF"
+			x: 23.5d
+			y: 11.5d
+			icon: {
+				id: "hostilenetworks:end_prediction"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"3928D309B329F06B"
+				"292692A2F410B1A7"
+				"7A4A28B603AE7ACF"
+				"75E998DBAF67E30A"
+			]
+			tasks: [
+				{
+					id: "7A55AC50D9CEF003"
+					type: "item"
+					item: {
+						id: "hostilenetworks:end_prediction"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "6FCD8AB258DEF908"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "69DCF8F4F43F28FE"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "644E964991C92C38"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "28E289539A187C04"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8939188432310040517L
+				}
+			]
+		}
+		{
+			id: "3951F04BE745699D"
+			x: 10.0d
+			y: 15.2d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/deer"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "361370F712746B12"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/deer"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "2F53C13E4B496AB6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "34EB41DA49314A5A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "73179C0D6B7764CC"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B375350248D2E49"
+			x: 12.06d
+			y: 15.46d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/raven"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "7D6DB5C9864EB1ED"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/raven"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "3235A6D3DD3B14CA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7735D913A815D227"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "73C08AF0199D5F9B"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "54234D0AE07DD791"
+			x: 14.0d
+			y: 16.23d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/kobold"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "6C9D5EB6D8F39C78"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/kobold"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4C75EBD68EFAF26C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4BE0BCD2B3426B3D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0C2B1148D88E7E08"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "638B6A34D1E0AF0C"
+			x: 15.68d
+			y: 17.45d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/goblin"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "6EC6E89E51530884"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/goblin"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "6CFA7E2CC263687F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "44B21720B827EDA0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7C43A3502AF7E263"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "141EC71F6CE23941"
+			x: 17.01d
+			y: 19.05d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/redcap"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "53163E973D924FBB"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/redcap"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "6D040B7B48ED9D58"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "28BB3315478ECA94"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "447091751C4A1459"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0DD79DF1596C7792"
+			x: 17.89d
+			y: 20.94d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/skeleton_druid"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "74BA07E9409F0A27"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/skeleton_druid"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "702AD033F51ED1FF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0B54232167103B97"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2B8398AC805863BA"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "169262E5248A05BA"
+			x: 18.28d
+			y: 22.98d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/naga"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "0EEB002F8CCF7969"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/naga"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "5BD508DF6FB2D612"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "784D591385A27481"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "10E10C7796EC6886"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "16DABDDEAFDFDECA"
+			x: 18.15d
+			y: 25.06d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/death_tome"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "4A810E11310F7757"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/death_tome"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "08CA425C8F6867EC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4C7FABC9FBBA03CD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "778F09D9022BB114"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "247224DB6F379276"
+			x: 17.51d
+			y: 27.03d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/lich"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "13E8C04ECD5A9349"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/lich"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "2014F93CDB8F84B3"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4B62EBFED3A32AF4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2947FBFC0944C0B5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3F8EEFA6823AA7FD"
+			x: 16.4d
+			y: 28.79d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/minotaur"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "31E705D6C88DDF13"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/minotaur"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "03A8CE8A383F3D02"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "059EDBB2F17502E1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0D984719B3924B92"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "76B6A8D0BEDCFA7B"
+			x: 14.88d
+			y: 30.21d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/fire_beetle"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "509BEE071A1E675F"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/fire_beetle"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "6753FDC7D9072AE0"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0F1C987DA7E2F486"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5BC13B67AC21D651"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7D7E0DA7B3D64E4B"
+			x: 13.06d
+			y: 31.22d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/minoshroom"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "6D9074622FCEDFF2"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/minoshroom"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "0ED1EA644D549BE5"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "341E842E0ACEA8AE"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "47F68F89FF570D7A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "12E45D62D889F170"
+			x: 11.04d
+			y: 31.73d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/helmet_crab"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "2D4E82BA859BEFC5"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/helmet_crab"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "1D73C733BD5587B5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "699F791C36567BEB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0ABD69ED409FA072"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1EB23B18464FDC8B"
+			x: 8.96d
+			y: 31.73d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/wraith"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "0A579DED6270E85A"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/wraith"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "5264F4F686639F57"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0E8F9C66290C1E23"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4EABDC2922D6733A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "20F6D22A555CEDFD"
+			x: 6.94d
+			y: 31.22d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/hydra"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "7ED14FB43EC25251"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/hydra"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "6E27264C0CB8FD83"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2F9DD9305D1606A7"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "40AB8373C2DBB7E1"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7C70575E5AF5C02A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
+			]
+		}
+		{
+			id: "6C021D7528E8D316"
+			x: 5.12d
+			y: 30.21d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/towerwood_borer"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "1E45782F1403ED1D"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/towerwood_borer"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "30229151942E0745"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1D75FA85B2C1386D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "26F96A31BE5CFB4D"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "61F796F9B39A22C6"
+			x: 3.6d
+			y: 28.79d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/carminite_golem"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "39940C00CC0E3BD5"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/carminite_golem"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "649F1E08494E246F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "22C92E51392A1DC0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "64A8654C88593E52"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "31750026D2A501C1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "743409C8D1770219"
+			x: 2.49d
+			y: 27.03d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/ur_ghast"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "583775B0FDB06879"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/ur_ghast"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4ACAFD48DE5713A0"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "1C1B9ABBB9380307"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5AD7520E5FFF3B50"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "07FF49879BBF2220"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "738EF36192F554D8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
+			]
+		}
+		{
+			id: "5E603E533B6EAA96"
+			x: 1.85d
+			y: 25.06d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/winter_wolf"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "4370014232CFEDB7"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/winter_wolf"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "128BC434D7AE839F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "646145D95CBAAD24"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3B7E1B0CEAD8F3AD"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7B27AAB7D82DB9D6"
+			x: 1.72d
+			y: 22.98d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/yeti"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "270C7B53EDC23C09"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/yeti"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "3CDEAC86F49B7052"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "417D1F0F56E73B7E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "592531FE2CEC1720"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0375DD1BEC5DE013"
+			x: 2.11d
+			y: 20.94d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/alpha_yeti"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "0E3567D848B872A5"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/alpha_yeti"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "5AF8A6CEB43BF5DC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "0AC145A996428999"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "60817F3B6E789FAC"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6F68920D312DEAF3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
+			]
+		}
+		{
+			id: "1B61E38D011980D2"
+			x: 2.99d
+			y: 19.05d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/stable_ice_core"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "0C3F41FE2F2CB62E"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/stable_ice_core"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "4614AD4C917B4D2C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5BF259C141602FCD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "00CE23117C943F91"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2CC03A4B9BD346D6"
+			x: 4.32d
+			y: 17.45d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/snow_queen"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "06B218679F5D1BAB"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/snow_queen"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "227C21B92B4867A3"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "6B1A7026813586EC"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "168518E38E9E283A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "66C841BCFA40F5CB"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "197DDCCAC7A6757B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
+			]
+		}
+		{
+			id: "644F150AA6A77057"
+			x: 6.0d
+			y: 16.23d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/troll"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "03FE34BDF14D8B74"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/troll"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "227E4A54D20EFD35"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2A2CC3FFB40EDAD6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0DB8047F4DCF7285"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1D4A7B9F9D6EB1A8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "33FE33424E36C349"
+			x: 7.94d
+			y: 15.46d
+			icon: {
+				id: "hostilenetworks:data_model"
+				count: 1
+				components: {
+					"hostilenetworks:data_model": "hostilenetworks:twilightforest/giant"
+				}
+			}
+			dependencies: [
+				"3FC0C0F9560EB46B"
+				"1346CBBD97A9157E"
+			]
+			dep_line_visibility: {
+				3FC0C0F9560EB46B: false
+			}
+			tasks: [
+				{
+					id: "5C55B4FC418A11B9"
+					type: "item"
+					item: {
+						id: "hostilenetworks:data_model"
+						count: 1
+						components: {
+							"hostilenetworks:data_model": "hostilenetworks:twilightforest/giant"
+						}
+					}
+					match_components: "fuzzy"
+				}
+			]
+			rewards: [
+				{
+					id: "1FCB2B9B1F54FC3A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "13464EF14A07E97C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2BE933C973BAADB1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "709F758E09662A41"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "450D1111D145D470"
+			x: 10.0d
+			y: 23.5d
+			icon: {
+				id: "hostilenetworks:twilight_prediction"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"3951F04BE745699D"
+				"0B375350248D2E49"
+				"54234D0AE07DD791"
+				"638B6A34D1E0AF0C"
+				"141EC71F6CE23941"
+				"0DD79DF1596C7792"
+				"169262E5248A05BA"
+				"16DABDDEAFDFDECA"
+				"247224DB6F379276"
+				"3F8EEFA6823AA7FD"
+				"76B6A8D0BEDCFA7B"
+				"7D7E0DA7B3D64E4B"
+				"12E45D62D889F170"
+				"1EB23B18464FDC8B"
+				"20F6D22A555CEDFD"
+				"6C021D7528E8D316"
+				"61F796F9B39A22C6"
+				"743409C8D1770219"
+				"5E603E533B6EAA96"
+				"7B27AAB7D82DB9D6"
+				"0375DD1BEC5DE013"
+				"1B61E38D011980D2"
+				"2CC03A4B9BD346D6"
+				"644F150AA6A77057"
+				"33FE33424E36C349"
+			]
+			tasks: [
+				{
+					id: "090F76A98A4B9A59"
+					type: "item"
+					item: {
+						id: "hostilenetworks:twilight_prediction"
+						count: 1
+					}
+					count: 64L
+				}
+			]
+			rewards: [
+				{
+					id: "59D0DE0D61337AB5"
+					type: "xp"
+					xp: 600
+				}
+				{
+					id: "5E623F3A9E21D488"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "0B4899C741A8E714"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5AFD0B9D7210D39D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3EF418C89DCD4A29"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "54C1DD72ED913767"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1315239279062057119L
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "6E9D239EC28391D1"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 4.5d
+			y: -2.5d
+		}
+		{
+			id: "5CBA1835D353BB2C"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 10.75d
+			y: -2.5d
+		}
+		{
+			id: "06400B80DE72DDD8"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 17.0d
+			y: -2.5d
+		}
+	]
+	images: [
+		{
+			image: "minecraft:textures/painting/skeleton.png"
+			x: 1.42d
+			y: -5.5d
+			width: 4.667d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/imaginary.png"
+			x: 8.5d
+			y: 34.5d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/bat.png"
+			x: 15.5d
+			y: -7.5d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/void.png"
+			x: 20.0d
+			y: 28.5d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
+	autofocus_id: "5643DC74745E7D63"
+}

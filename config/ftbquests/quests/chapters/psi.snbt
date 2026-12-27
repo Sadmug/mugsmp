@@ -530,6 +530,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5CA74B666B37DE89"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
+				}
 			]
 		}
 		{
@@ -644,6 +650,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "248B5374F63D12D7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
 				}
 			]
 		}
@@ -1469,6 +1481,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4B578EF2511D57B6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
+				}
 			]
 		}
 		{
@@ -1515,6 +1533,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "30D6628FB4A74114"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
 				}
 			]
 		}
@@ -1568,6 +1592,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "6A75E3C8BDD218D8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -1618,6 +1648,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "6653F11E07197AEB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
 				}
 			]
 		}
@@ -1730,6 +1766,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "1242C15FBD2B7C64"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
 				}
 			]
 		}
@@ -1913,6 +1955,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7C485A5C0AD634DC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4509433252378315049L
 				}
 			]
 		}
@@ -2103,6 +2151,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1DB3C7C3D1DFA7AA"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
 			]
 		}
 		{
@@ -2159,6 +2213,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3761AA5BFE9FBFF8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -2227,6 +2287,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0FDAB59CB9950224"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8145589571546677475L
+				}
 			]
 		}
 		{
@@ -2278,6 +2344,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "1B701DBB184A8626"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -2335,6 +2407,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0524EA75ADF7E690"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -2403,6 +2481,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5F0A97BA17AB2155"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8145589571546677475L
+				}
 			]
 		}
 	]
@@ -2424,6 +2508,23 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "psi:textures/logo.png"
+			x: 7.5d
+			y: -5.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/energized.png"
+			x: 22.75d
+			y: 9.0d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "6675B70798946CD7"
 }

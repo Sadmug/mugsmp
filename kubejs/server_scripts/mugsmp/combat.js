@@ -56,7 +56,8 @@ const MUGSMP_COMBAT_GROUPE_AUSSI = [
   'legendary_monsters:cloud_golem', 'legendary_monsters:overgrown_colossus', 'legendary_monsters:ancient_guardian',
   'legendary_monsters:posessed_paladin', 'legendary_monsters:annihilation_pursuer',
   'eternal_starlight:the_gatekeeper', 'eternal_starlight:starlight_golem', 'eternal_starlight:solar_creeper',
-  'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian', 'bosses_of_mass_destruction:obsidilith'
+  'cataclysm:maledictus', 'cataclysm:scylla', 'cataclysm:ender_guardian', 'bosses_of_mass_destruction:obsidilith',
+  'alexscaves:luxtructosaurus', 'alexscaves:hullbreaker', 'alexscaves:forsaken'
 ]
 // Vie ajoutee par joueur quand 0.5 ne convient pas. Le Wroughtnaut n'encaisse qu'un
 // coup ou deux par ouverture ; les autres ont si peu de vie qu'un groupe les tue

@@ -1,0 +1,5938 @@
+{
+	id: "1CAC8E5756F2C2FA"
+	filename: "grottes"
+	group: "3573318901C42FF5"
+	order_index: 3
+	icon: {
+		id: "alexscaves:cave_map"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "112C6F7A15706830"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:cave_tablet"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "128C03DEE36FA0BC"
+					type: "structure"
+					structure: "alexscaves:underground_cabin"
+				}
+			]
+			rewards: [
+				{
+					id: "00F2177A62ECBD05"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6ECAEBC40F29BA46"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7ABE7DF46A74F865"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1AA6FF93B0A95203"
+			x: 0.0d
+			y: 2.5d
+			icon: {
+				id: "alexscaves:cave_tablet"
+				count: 1
+			}
+			dependencies: [
+				"112C6F7A15706830"
+			]
+			tasks: [
+				{
+					id: "521ABDF23D0F7753"
+					type: "item"
+					item: {
+						id: "alexscaves:cave_tablet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C3A027526AF998B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "01EE2CE8A02713EF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6AC7937DDB90BA65"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C6520D5D8ECEE26"
+			x: -2.0d
+			y: 2.5d
+			icon: {
+				id: "alexscaves:cave_book"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1AA6FF93B0A95203"
+			]
+			tasks: [
+				{
+					id: "4B69063FC1461E72"
+					type: "item"
+					item: {
+						id: "alexscaves:cave_book"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5C92F27655EF7748"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7B325C99456DCF46"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "60D67849E708936B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29AD2728E5663E90"
+			x: 0.0d
+			y: 4.5d
+			icon: {
+				id: "alexscaves:spelunkery_table"
+				count: 1
+			}
+			dependencies: [
+				"1AA6FF93B0A95203"
+			]
+			tasks: [
+				{
+					id: "2F2206BEE82766F2"
+					type: "item"
+					item: {
+						id: "alexscaves:spelunkery_table"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5421DA12761AC3E6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3A2BBD1BE90F384E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5380B3DADDAFB40E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3DF40D5182B69A12"
+			x: 0.0d
+			y: 6.5d
+			icon: {
+				id: "alexscaves:cave_codex"
+				count: 1
+			}
+			dependencies: [
+				"29AD2728E5663E90"
+			]
+			tasks: [
+				{
+					id: "5EE99C7BF628C5B4"
+					type: "item"
+					item: {
+						id: "alexscaves:cave_codex"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A23EAA51922B78A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0D9456980E6537BE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3B9A7E5F03F34056"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "42D582ED1970EF98"
+			x: 0.0d
+			y: 9.0d
+			icon: {
+				id: "alexscaves:cave_map"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"3DF40D5182B69A12"
+			]
+			tasks: [
+				{
+					id: "0C90E8A22EFD1A9F"
+					type: "item"
+					item: {
+						id: "alexscaves:cave_map"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "41146FEAC1C71747"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "79630257BD79BC66"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "78327515DAFEAB2B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "62DCDCCC273313B8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3E3120575DB3ED1F"
+			x: -4.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:scarlet_neodymium_node"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"42D582ED1970EF98"
+			]
+			tasks: [
+				{
+					id: "101588424B214E99"
+					type: "biome"
+					biome: "alexscaves:magnetic_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "23B60CBF80D24F54"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3ABA2EABBA414200"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "222FA600C9EF33D3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "24A9C69D77A7D80D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "73C6B881244AAD73"
+			x: -6.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:raw_scarlet_neodymium"
+				count: 1
+			}
+			dependencies: [
+				"3E3120575DB3ED1F"
+			]
+			tasks: [
+				{
+					id: "0ABFE7971E5E21FE"
+					type: "item"
+					item: {
+						id: "alexscaves:raw_scarlet_neodymium"
+						count: 1
+					}
+					count: 3L
+				}
+				{
+					id: "278700C57A29838C"
+					type: "item"
+					item: {
+						id: "alexscaves:raw_azure_neodymium"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "5E199199416CA588"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7DEA96CCA8842D3A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "09A3214B4F409B6A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "227D0E04AF66E938"
+			x: -8.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:scarlet_neodymium_ingot"
+				count: 1
+			}
+			dependencies: [
+				"73C6B881244AAD73"
+			]
+			tasks: [
+				{
+					id: "58BA02A36B602907"
+					type: "item"
+					item: {
+						id: "alexscaves:scarlet_neodymium_ingot"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "73F6BEE2C6FCC1AA"
+					type: "item"
+					item: {
+						id: "alexscaves:azure_neodymium_ingot"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "37B4D02F3084356F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "358C20E8D1CE7ADC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1DF286232401B30C"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "05D3223A47CBBF8F"
+			x: -10.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:heart_of_iron"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"227D0E04AF66E938"
+			]
+			tasks: [
+				{
+					id: "7C357AD2E102C27B"
+					type: "kill"
+					entity: "alexscaves:magnetron"
+					value: 1L
+				}
+				{
+					id: "51C688F5A0826F55"
+					type: "item"
+					item: {
+						id: "alexscaves:heart_of_iron"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1BD06BFC97211499"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4CB0D462482E8F44"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "65158C758995269D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "06C1A0C38EE45FFC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
+			]
+		}
+		{
+			id: "27ACBCBBDC6E20E5"
+			x: -12.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:quarry"
+				count: 1
+			}
+			dependencies: [
+				"05D3223A47CBBF8F"
+				"5E1DF90A4D90DE79"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "7E3DA21A7A4225BA"
+					type: "item"
+					item: {
+						id: "alexscaves:quarry"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "015AFD3D16EE76BF"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0F3DB3AEF18D5033"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "71723688D117E0C7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6314CC566DD8B8CB"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B1131D05ACF8F69"
+			x: -14.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:quarry_smasher"
+				count: 1
+			}
+			dependencies: [
+				"27ACBCBBDC6E20E5"
+				"029AF47C9638E4AF"
+			]
+			tasks: [
+				{
+					id: "673F0C23A2D16BC6"
+					type: "item"
+					item: {
+						id: "alexscaves:quarry_smasher"
+						count: 1
+					}
+				}
+				{
+					id: "60DE98C9AC1D1B92"
+					type: "item"
+					item: {
+						id: "alexscaves:magnetic_light"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3E2F2F7DF317E97C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4688A2ED4F058902"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1D72CE8ADCACF9D9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "58F778464B50D8A6"
+			x: -6.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:notor_gizmo"
+				count: 1
+			}
+			dependencies: [
+				"3E3120575DB3ED1F"
+			]
+			tasks: [
+				{
+					id: "7E48A30B7997DD33"
+					type: "item"
+					item: {
+						id: "alexscaves:notor_gizmo"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1A0ADDD9EB77FFC6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "648D9229C3CB0F8F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0500653B46251831"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "73FDFD683601850A"
+			x: -6.5d
+			y: -4.0d
+			icon: {
+				id: "alexscaves:hologram_projector"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"58F778464B50D8A6"
+			]
+			tasks: [
+				{
+					id: "5B24E7793D40A6CE"
+					type: "item"
+					item: {
+						id: "alexscaves:hologram_projector"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7CA964C420F5ECFC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0668B9A844AD264C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "50030C9FC9923745"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7088CD8E8493CDAE"
+			x: -8.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:seeking_arrow"
+				count: 1
+			}
+			dependencies: [
+				"227D0E04AF66E938"
+			]
+			tasks: [
+				{
+					id: "5E45C0B7EB999112"
+					type: "item"
+					item: {
+						id: "alexscaves:seeking_arrow"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5AE3A62746FCA91C"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "359E79F60F9547DB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4E444E98AA7EBDFE"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "09FD96ACA2E6A3C4"
+			x: -10.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:resistor_shield"
+				count: 1
+			}
+			dependencies: [
+				"05D3223A47CBBF8F"
+			]
+			tasks: [
+				{
+					id: "7381C6D685702F31"
+					type: "item"
+					item: {
+						id: "alexscaves:resistor_shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "079D7B3BEEC7169B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "0DC34B910EDE21A9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "009AD3350C558DF6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "418F6B8B7C3437F5"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "029AF47C9638E4AF"
+			x: -12.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:heavyweight"
+				count: 1
+			}
+			dependencies: [
+				"05D3223A47CBBF8F"
+			]
+			tasks: [
+				{
+					id: "762F2AA92B956227"
+					type: "item"
+					item: {
+						id: "alexscaves:heavyweight"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35D9E386A555F4CB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "45B8AC5EEB69CE24"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6D05ABDE4669934C"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5BE0669BE26DFAC6"
+			x: -6.5d
+			y: 2.0d
+			icon: {
+				id: "alexscaves:ferrouslime_ball"
+				count: 1
+			}
+			dependencies: [
+				"3E3120575DB3ED1F"
+			]
+			tasks: [
+				{
+					id: "0BD3B3592980F59E"
+					type: "item"
+					item: {
+						id: "alexscaves:ferrouslime_ball"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "224C4AC66E4F91BB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "019298CFB6DAAE85"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "63200A1F25691E70"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5E1DF90A4D90DE79"
+			x: -8.5d
+			y: 2.0d
+			icon: {
+				id: "alexscaves:scrap_metal"
+				count: 1
+			}
+			dependencies: [
+				"5BE0669BE26DFAC6"
+			]
+			tasks: [
+				{
+					id: "5759195DF89A07C3"
+					type: "item"
+					item: {
+						id: "alexscaves:scrap_metal"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "00975209ED9CA482"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "7F2E4E78102BAAE0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1A1DE146189BB8C1"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5DEB4FACAACA5998"
+			x: -10.5d
+			y: 2.0d
+			icon: {
+				id: "alexscaves:telecore"
+				count: 1
+			}
+			dependencies: [
+				"227D0E04AF66E938"
+			]
+			tasks: [
+				{
+					id: "3F95BC555A7D2751"
+					type: "item"
+					item: {
+						id: "alexscaves:telecore"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "20B5594E1B804C8B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1FB25ABBE8586423"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0BA7470F4E789C82"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0BDDCE4F6BD434B5"
+			x: -10.5d
+			y: 4.0d
+			icon: {
+				id: "alexscaves:galena_gauntlet"
+				count: 1
+			}
+			dependencies: [
+				"5DEB4FACAACA5998"
+				"5BE0669BE26DFAC6"
+			]
+			tasks: [
+				{
+					id: "5184D48355C3A6C1"
+					type: "item"
+					item: {
+						id: "alexscaves:galena_gauntlet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "508877482284942A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "53C791C05AB5551F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "47272099CC050A39"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1BAE923CE3931D62"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:tree_star"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"42D582ED1970EF98"
+			]
+			tasks: [
+				{
+					id: "273C26FC616F0854"
+					type: "biome"
+					biome: "alexscaves:primordial_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "0AEEEB99E0A68105"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "46F6E16229EA6184"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4262E2E835308FA1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "32F590C657528531"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C2BD987463BBD0A"
+			x: 6.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:tree_star"
+				count: 1
+			}
+			dependencies: [
+				"1BAE923CE3931D62"
+			]
+			tasks: [
+				{
+					id: "530782D43C5037CF"
+					type: "item"
+					item: {
+						id: "alexscaves:tree_star"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "337A211C5E4B54D9"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "15221B73FC1F4528"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3DD80142F9FF6D62"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3FA9D87AF211631D"
+			x: 8.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:fiddlehead"
+				count: 1
+			}
+			dependencies: [
+				"5C2BD987463BBD0A"
+			]
+			tasks: [
+				{
+					id: "6CC6E62140298010"
+					type: "item"
+					item: {
+						id: "alexscaves:fiddlehead"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4A6907E7C5FD81C4"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "1A1D723304DC45B4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7E3401AC5654C917"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2A3A4D7DDBC209F4"
+			x: 10.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:serene_salad"
+				count: 1
+			}
+			dependencies: [
+				"3FA9D87AF211631D"
+			]
+			tasks: [
+				{
+					id: "5C044957A1FF09D0"
+					type: "item"
+					item: {
+						id: "alexscaves:serene_salad"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "5F7754A274220F5A"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "097FCB32CDFC41F6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "381975B9BB255FDF"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "07154921283D9F31"
+			x: 12.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:primitive_club"
+				count: 1
+			}
+			dependencies: [
+				"2A3A4D7DDBC209F4"
+				"2B82F8B35D54694D"
+			]
+			dep_line_visibility: {
+				2B82F8B35D54694D: false
+			}
+			tasks: [
+				{
+					id: "577299DD9121B4B5"
+					type: "item"
+					item: {
+						id: "alexscaves:primitive_club"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27A0728A8CCA74B3"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7D26BC6CE18ABC13"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1E280B647CDEB054"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6C2463839C1CCE35"
+			x: 14.5d
+			y: 0.0d
+			icon: {
+				id: "alexscaves:tremorsaurus_egg"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"07154921283D9F31"
+			]
+			tasks: [
+				{
+					id: "07C2D1FFCD79D376"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_tremorsaurus"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3E899DBB1969E024"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "345E9EB6832F1AA4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "45D0F46B73C26492"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2B16FDB407266D95"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1B776BDE21D03BD7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
+			]
+		}
+		{
+			id: "40F9D288399A1AFB"
+			x: 6.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:limestone_spear"
+				count: 1
+			}
+			dependencies: [
+				"1BAE923CE3931D62"
+			]
+			tasks: [
+				{
+					id: "23CCBCF876D19837"
+					type: "item"
+					item: {
+						id: "alexscaves:limestone_spear"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "198DAC459C8147A2"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "3A4CFFAE6C7334CA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "413C4FCFF365C32F"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "17F67E53FD0E4193"
+			x: 8.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:trilocaris_tail"
+				count: 1
+			}
+			dependencies: [
+				"5C2BD987463BBD0A"
+			]
+			tasks: [
+				{
+					id: "66584D550A53D040"
+					type: "item"
+					item: {
+						id: "alexscaves:trilocaris_tail"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3A4B48AF973CF836"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2C697F2E8EB7B79B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7C1D98CC1729C14A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "65BE639CEA2ACD1E"
+			x: 10.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:subterranodon_egg"
+				count: 1
+			}
+			dependencies: [
+				"17F67E53FD0E4193"
+			]
+			tasks: [
+				{
+					id: "1906557CBFB9807C"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_subterranodon"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "31A3BE80B23D6E9E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "25CAE4D2B08EDE3F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "042EBD83CCE6D9F8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "694B7A809F0146DE"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "606CBDE119BB21F1"
+			x: 6.5d
+			y: 2.0d
+			icon: {
+				id: "alexscaves:dinosaur_chop"
+				count: 1
+			}
+			dependencies: [
+				"1BAE923CE3931D62"
+			]
+			tasks: [
+				{
+					id: "3097BA2642A49291"
+					type: "item"
+					item: {
+						id: "alexscaves:dinosaur_chop"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "69B908427A07393C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "45F2C0FD4463697E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4C38226ED70CF039"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "063EFC506C7810D9"
+			x: 8.5d
+			y: 2.0d
+			icon: {
+				id: "alexscaves:dinosaur_nugget"
+				count: 1
+			}
+			dependencies: [
+				"606CBDE119BB21F1"
+			]
+			tasks: [
+				{
+					id: "6580C7496A0DDB6A"
+					type: "item"
+					item: {
+						id: "alexscaves:dinosaur_nugget"
+						count: 1
+					}
+					count: 12L
+				}
+			]
+			rewards: [
+				{
+					id: "23C9327C08715EF6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "25E45297F852FD9D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "605B7149AD73E25B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3384086D360B4054"
+			x: 10.5d
+			y: 2.0d
+			icon: {
+				id: "alexscaves:vallumraptor_egg"
+				count: 1
+			}
+			dependencies: [
+				"063EFC506C7810D9"
+				"2A3A4D7DDBC209F4"
+			]
+			tasks: [
+				{
+					id: "2ED2FC24D5E13CEC"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_vallumraptor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1F0D2EDE39EF0BFB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7178CB7371AF2718"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "10A45645A1081B9A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2B82F8B35D54694D"
+			x: 6.5d
+			y: 4.0d
+			icon: {
+				id: "alexscaves:heavy_bone"
+				count: 1
+			}
+			dependencies: [
+				"606CBDE119BB21F1"
+			]
+			tasks: [
+				{
+					id: "6699EC1BCB873FD5"
+					type: "item"
+					item: {
+						id: "alexscaves:heavy_bone"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "651E7518E93877F7"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "14C968765715D132"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "28832DD92B103F15"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5A314EA2D574E19D"
+			x: 8.5d
+			y: 4.0d
+			icon: {
+				id: "alexscaves:primordial_tunic"
+				count: 1
+			}
+			dependencies: [
+				"2B82F8B35D54694D"
+			]
+			tasks: [
+				{
+					id: "1ED3812CDD901C2B"
+					type: "item"
+					item: {
+						id: "alexscaves:primordial_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "2A05E7401A227EF3"
+					type: "item"
+					item: {
+						id: "alexscaves:primordial_tunic"
+						count: 1
+					}
+				}
+				{
+					id: "2507188FEB08D324"
+					type: "item"
+					item: {
+						id: "alexscaves:primordial_pants"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "219F94E303C3557E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "05DD91D4DEAA09A7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "65A7FBB3BF75FE69"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "277B9A3234B73896"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "088110684ED43537"
+			x: 6.5d
+			y: -4.0d
+			icon: {
+				id: "alexscaves:amber_curiosity"
+				count: 1
+			}
+			dependencies: [
+				"40F9D288399A1AFB"
+			]
+			tasks: [
+				{
+					id: "00EE5C5F290DE920"
+					type: "item"
+					item: {
+						id: "alexscaves:amber_curiosity"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4979D30F2E92D7AD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7390D2C46BD93DD6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6FCDEE3C5EC0DE8A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6122DA8AC5C0E646"
+			x: 8.5d
+			y: -4.0d
+			icon: {
+				id: "alexscaves:ominous_catalyst"
+				count: 1
+			}
+			dependencies: [
+				"088110684ED43537"
+				"2B82F8B35D54694D"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				2B82F8B35D54694D: false
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "68DF8FC22F3218D4"
+					type: "item"
+					item: {
+						id: "alexscaves:ominous_catalyst"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "48EF086273B0C9B1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2EC426DF931DB262"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "79A8E15505359183"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "190AFEC4592E567D"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "779FEA82B586FCF3"
+			x: 10.5d
+			y: -4.0d
+			icon: {
+				id: "alexscaves:primal_magma"
+				count: 1
+			}
+			dependencies: [
+				"6122DA8AC5C0E646"
+			]
+			tasks: [
+				{
+					id: "7732FCD338CE9CBE"
+					type: "structure"
+					structure: "alexscaves:volcano"
+				}
+			]
+			rewards: [
+				{
+					id: "5CA105F9E5D098EF"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "797F2BC861431550"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "25AFB369F949D058"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "28AF1D52E4039DCD"
+			x: 12.5d
+			y: -4.0d
+			icon: {
+				id: "alexscaves:tectonic_shard"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"779FEA82B586FCF3"
+			]
+			tasks: [
+				{
+					id: "21D177B19C9EA6FD"
+					type: "kill"
+					entity: "alexscaves:luxtructosaurus"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "17CC9AD9D768247C"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6CE85060D632F553"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "4322CD4C711D73A5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3A845F8C2C639F63"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
+			]
+		}
+		{
+			id: "6313885640E9706D"
+			x: 14.5d
+			y: -4.0d
+			icon: {
+				id: "alexscaves:extinction_spear"
+				count: 1
+			}
+			dependencies: [
+				"28AF1D52E4039DCD"
+			]
+			tasks: [
+				{
+					id: "14ECB5D7C0ECD829"
+					type: "item"
+					item: {
+						id: "alexscaves:extinction_spear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2A5B92E4FA087B05"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "49001CAD39BBBFE2"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "13A99B36041A826F"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "39677CA809A5F1AA"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "20F1D24D111B8013"
+			x: 14.5d
+			y: -2.0d
+			icon: {
+				id: "alexscaves:heavy_bone"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"28AF1D52E4039DCD"
+			]
+			tasks: [
+				{
+					id: "5886189EAE9C9F84"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/atlatitan_stomp"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2E2D3427785FF8BF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "55F7D3D630575F84"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "06161BD9E2C6D60E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "208EE2156EE4CF2B"
+			x: -4.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:abyssmarine"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"42D582ED1970EF98"
+			]
+			tasks: [
+				{
+					id: "3A6F94B278F6D3DE"
+					type: "biome"
+					biome: "alexscaves:abyssal_chasm"
+				}
+			]
+			rewards: [
+				{
+					id: "6E8ECF39378321DF"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6A1C10E9A7044C5E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "540A1CCEA9728691"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "68D25DC9900CE853"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7BECB1BC3053DE04"
+			x: -6.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:mussel"
+				count: 1
+			}
+			dependencies: [
+				"208EE2156EE4CF2B"
+			]
+			tasks: [
+				{
+					id: "58AC825B11A04027"
+					type: "item"
+					item: {
+						id: "alexscaves:mussel"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "4E7AB1C1A4C5D74D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "28288AF83EFE7C43"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "253862C2736B9707"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "25B5A2ED9DA9F1F8"
+			x: -8.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:pearl"
+				count: 1
+			}
+			dependencies: [
+				"7BECB1BC3053DE04"
+			]
+			tasks: [
+				{
+					id: "2E4DCB3C69CEEC5B"
+					type: "item"
+					item: {
+						id: "alexscaves:pearl"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "7362F5DB8D1638BB"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3426BD76C46D9728"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "45EF2EB7902A463F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "43F64B18A693E71B"
+			x: -10.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:abyssal_altar"
+				count: 1
+			}
+			dependencies: [
+				"25B5A2ED9DA9F1F8"
+			]
+			tasks: [
+				{
+					id: "17EB4B2C99DEF7B3"
+					type: "item"
+					item: {
+						id: "alexscaves:abyssal_altar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CEB8A8D9F35A73C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "096F8A6042B5EC77"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "106117AB1B628FDE"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4B8E8303286D085B"
+			x: -12.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:pearl"
+				count: 1
+			}
+			dependencies: [
+				"43F64B18A693E71B"
+			]
+			tasks: [
+				{
+					id: "4BB3AA91DA9C7F4E"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/trade_with_deep_one"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0DBB441BFD9730C4"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3B47ECA2748ADAEB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6CB0338A95FEC9A5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6F860972A1BAD4C1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1ECDB31DFF14B105"
+			x: -14.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:gazing_pearl"
+				count: 1
+			}
+			dependencies: [
+				"4B8E8303286D085B"
+			]
+			tasks: [
+				{
+					id: "2ED5A4385C8B0EE2"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/deep_ones_become_neutral"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "602C0490C3749EB6"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "250321242D55542A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1E3225D2CFA76862"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0883A432EDA85548"
+			x: -16.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:magic_conch"
+				count: 1
+			}
+			dependencies: [
+				"1ECDB31DFF14B105"
+			]
+			tasks: [
+				{
+					id: "00BA716DC7BB114D"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(alexscaves:magic_conch|alexscaves:ortholance|alexscaves:sea_staff)$/)"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7336FAD1F87D4AD2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "1C67F4CF46512AF6"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "339368EE1532D5AF"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1CF52B678BD03779"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
+				}
+			]
+		}
+		{
+			id: "1B3B47061A66CB5A"
+			x: -6.5d
+			y: 8.0d
+			icon: {
+				id: "alexscaves:bioluminesscence"
+				count: 1
+			}
+			dependencies: [
+				"208EE2156EE4CF2B"
+			]
+			tasks: [
+				{
+					id: "14B88091B9AADE35"
+					type: "item"
+					item: {
+						id: "alexscaves:bioluminesscence"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1AC53319E69657BD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "55805DF57CFE33EA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4709F040C55A0778"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "58A4058371962C20"
+			x: -8.5d
+			y: 8.0d
+			icon: {
+				id: "alexscaves:bioluminescent_torch"
+				count: 1
+			}
+			dependencies: [
+				"1B3B47061A66CB5A"
+			]
+			tasks: [
+				{
+					id: "0DE585A9C77E27A7"
+					type: "item"
+					item: {
+						id: "alexscaves:bioluminescent_torch"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5C2FB65536470C85"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "56D718BABEA618F6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1A19AFA51E495B04"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "08594B88CE127BDC"
+			x: -10.5d
+			y: 8.0d
+			icon: {
+				id: "alexscaves:floater"
+				count: 1
+			}
+			dependencies: [
+				"58A4058371962C20"
+			]
+			tasks: [
+				{
+					id: "1CE45AB3A33144E2"
+					type: "item"
+					item: {
+						id: "alexscaves:floater"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EE0DC9058CC2C49"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0156F711AFB966C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "763A3F384A5F70F7"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "04CF950EC55F13C6"
+			x: -6.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:diving_helmet"
+				count: 1
+			}
+			dependencies: [
+				"208EE2156EE4CF2B"
+			]
+			tasks: [
+				{
+					id: "65CAA59DD819FD81"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/diving_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3CD786B0094C1686"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "30D6274C73871032"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7887A5E07D490B33"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6432B408C8AE4B12"
+			x: -8.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:abyssmarine_bricks"
+				count: 1
+			}
+			dependencies: [
+				"04CF950EC55F13C6"
+			]
+			tasks: [
+				{
+					id: "66A7BFFA626506AC"
+					type: "structure"
+					structure: "alexscaves:abyssal_ruins"
+				}
+			]
+			rewards: [
+				{
+					id: "1020D7A348697341"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "79909529A7AAD938"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4F4424C63AB4B3B7"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "62047AE779E05BAC"
+			x: -10.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:enigmatic_engine"
+				count: 1
+			}
+			dependencies: [
+				"6432B408C8AE4B12"
+			]
+			tasks: [
+				{
+					id: "1A02E1F55FB55552"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/ride_submarine"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6933EB8F37692324"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D423EE1D3C8AB03"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4CFCE1340C71561D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1BFF05C049D82C87"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "733C8421F51B442D"
+			x: -12.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:immortal_embryo"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"62047AE779E05BAC"
+			]
+			tasks: [
+				{
+					id: "7A5DAB367E977A0B"
+					type: "kill"
+					entity: "alexscaves:hullbreaker"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "54EDA85E70AA1A01"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "05053A6F00D668A5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "0073EE691F340948"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "416BC6CEC515DDE5"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "08F8B2B257C04855"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
+				}
+			]
+		}
+		{
+			id: "667A949EC9DF92E2"
+			x: -14.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:immortal_embryo"
+				count: 1
+			}
+			dependencies: [
+				"733C8421F51B442D"
+			]
+			tasks: [
+				{
+					id: "7BC07228D49BA4ED"
+					type: "item"
+					item: {
+						id: "alexscaves:immortal_embryo"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "390D3243AE996209"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "68B97CC47F5B0358"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1412BEE4D9CF5F41"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2591B11EEA20CD7C"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4F31928CAA08C824"
+			x: -14.5d
+			y: 14.0d
+			icon: {
+				id: "alexscaves:enigmatic_engine"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"733C8421F51B442D"
+			]
+			tasks: [
+				{
+					id: "22DB225161142962"
+					type: "item"
+					item: {
+						id: "alexscaves:enigmatic_engine"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "064137C8E43C3591"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0A5F4380AC98BF84"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7D8F9E5021944CDD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "74175215D82F0167"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "262A6B98F56D7210"
+			x: -6.5d
+			y: 14.0d
+			icon: {
+				id: "alexscaves:deep_sea_sushi_roll"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"04CF950EC55F13C6"
+			]
+			tasks: [
+				{
+					id: "01F8DC26898F38BF"
+					type: "item"
+					item: {
+						id: "alexscaves:deep_sea_sushi_roll"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "0D545515B435946B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "411967952868ACE2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6C967A5EC412AFE9"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55D385CB7F7AFEF2"
+			x: -8.5d
+			y: 14.0d
+			icon: {
+				id: "alexscaves:depth_charge"
+				count: 1
+			}
+			dependencies: [
+				"6432B408C8AE4B12"
+			]
+			tasks: [
+				{
+					id: "08354D1F244A4E35"
+					type: "item"
+					item: {
+						id: "alexscaves:depth_charge"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "18E5FACEBE4F8183"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "01CB7160F238F27E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3742F80CF0365DF0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2E77498F703EA8B6"
+			x: 4.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:radrock"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"42D582ED1970EF98"
+			]
+			tasks: [
+				{
+					id: "4184979D1CD812BF"
+					type: "biome"
+					biome: "alexscaves:toxic_caves"
+				}
+			]
+			rewards: [
+				{
+					id: "6D3F8A17DB46C215"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "602DCA2A11CBEF11"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "503A10F045877021"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "00D59AC54688710E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3345535C35D33E15"
+			x: 6.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:uranium"
+				count: 1
+			}
+			dependencies: [
+				"2E77498F703EA8B6"
+			]
+			tasks: [
+				{
+					id: "4155CD9FBD30B710"
+					type: "item"
+					item: {
+						id: "alexscaves:uranium"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4CBD1ABFF0237439"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2E01615126D9E287"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5DACC726FEDEE4C9"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5239F3DB00DB3061"
+			x: 8.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:uranium_rod"
+				count: 1
+			}
+			dependencies: [
+				"3345535C35D33E15"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "7AD6F954DFB1D141"
+					type: "item"
+					item: {
+						id: "alexscaves:uranium_rod"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "1436F09936E37D23"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4EC1B72547323BF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "38D5AD2BE7935DA8"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3019501FCFAD5D18"
+			x: 10.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:raygun"
+				count: 1
+			}
+			dependencies: [
+				"5239F3DB00DB3061"
+				"6E0A7289FE781D78"
+				"1F0E7CFFDE804931"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "57835B9D35245DAF"
+					type: "item"
+					item: {
+						id: "alexscaves:raygun"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0022A2F22D58FC10"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "44C8CEFE862798D0"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1D325D15A6A2FD9E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0CB0C9CFCFDA732E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "6F562C215BF01E0A"
+			x: 12.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:nuclear_bomb"
+				count: 1
+			}
+			dependencies: [
+				"3019501FCFAD5D18"
+				"1EDE0DFD03C10132"
+			]
+			dep_line_visibility: {
+				1EDE0DFD03C10132: false
+			}
+			tasks: [
+				{
+					id: "4863B35D093548D0"
+					type: "item"
+					item: {
+						id: "alexscaves:nuclear_bomb"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EFC06ED67A1E79B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6716C9743B3C7BE8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "68899E2B8EF891C6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "19E5B7E6C44AA8B1"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0B45AC9570B5C999"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "70970DE7C72069A8"
+			x: 14.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:tremorzilla_egg"
+				count: 1
+			}
+			dependencies: [
+				"6F562C215BF01E0A"
+				"667A949EC9DF92E2"
+				"28AF1D52E4039DCD"
+				"6C2463839C1CCE35"
+			]
+			dep_line_visibility: {
+				667A949EC9DF92E2: false
+				28AF1D52E4039DCD: false
+				6C2463839C1CCE35: false
+			}
+			tasks: [
+				{
+					id: "14FCAC4C6CCB8900"
+					type: "item"
+					item: {
+						id: "alexscaves:tremorzilla_egg"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6658EF5A718CC87D"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "58D056F801EDBC30"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "2382897BD40477CB"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "10DE194C4EFFD1DE"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "5B468DBC465A387D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "2AA5E21D6FBE9586"
+			x: 16.5d
+			y: 10.0d
+			icon: {
+				id: "alexscaves:tremorzilla_egg"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"70970DE7C72069A8"
+			]
+			tasks: [
+				{
+					id: "233ED570637DDF08"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_tremorzilla"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "61FBDCCBE282FBA0"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "0E82CE993C90E747"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "4D0295D6910FCC1B"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "749CF494C60A50EE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0E3B4FE4A90C85CA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "5627B4BE5641DC63"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "1F0E7CFFDE804931"
+			x: 6.5d
+			y: 8.0d
+			icon: {
+				id: "alexscaves:fissile_core"
+				count: 1
+			}
+			dependencies: [
+				"2E77498F703EA8B6"
+			]
+			tasks: [
+				{
+					id: "548DD816CB30BFDB"
+					type: "item"
+					item: {
+						id: "alexscaves:fissile_core"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4E1D84DA1F17D2CA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "79A9F241F93A48ED"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3AFE3138A62C3864"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "312B0AA6B6B4ACE9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31B72CFCB4478D26"
+			x: 6.5d
+			y: 6.0d
+			icon: {
+				id: "alexscaves:charred_remnant"
+				count: 1
+			}
+			dependencies: [
+				"1F0E7CFFDE804931"
+			]
+			tasks: [
+				{
+					id: "6CC436AA09CA594B"
+					type: "item"
+					item: {
+						id: "alexscaves:charred_remnant"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "39D84D3CD7C203A2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "055E2036A849CB3E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "270410631DA2ED3D"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1B3B7E2072A716D4"
+			x: 8.5d
+			y: 6.0d
+			icon: {
+				id: "alexscaves:nuclear_furnace_component"
+				count: 1
+			}
+			dependencies: [
+				"31B72CFCB4478D26"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "0F263E8BCB605074"
+					type: "item"
+					item: {
+						id: "alexscaves:nuclear_furnace_component"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5FED18D5D71ADC29"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3D3744CAD520C38B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1086580FDE5DED34"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7AEDEB5F6D9A4C5F"
+			x: 6.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:sulfur_dust"
+				count: 1
+			}
+			dependencies: [
+				"2E77498F703EA8B6"
+			]
+			tasks: [
+				{
+					id: "604F9757AF3C04CF"
+					type: "item"
+					item: {
+						id: "alexscaves:sulfur_dust"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "7F14D40C23648D53"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "55AF68830FED34CF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4CEB3DD8851AE9C5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "453158523A44553B"
+			x: 8.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:toxic_paste"
+				count: 1
+			}
+			dependencies: [
+				"7AEDEB5F6D9A4C5F"
+			]
+			tasks: [
+				{
+					id: "6F20E88A80F9CD14"
+					type: "item"
+					item: {
+						id: "alexscaves:toxic_paste"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "7FA09CA2661B3A38"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "78D4B714A6BC9803"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1EFAF1B2C6AA489A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1A8D5B8FC97E82E6"
+			x: 10.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:radon_bottle"
+				count: 1
+			}
+			dependencies: [
+				"453158523A44553B"
+			]
+			tasks: [
+				{
+					id: "620E134EF8040745"
+					type: "item"
+					item: {
+						id: "alexscaves:radon_bottle"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "08B6952E43BA9204"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6FCE806A108E3903"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4E88A9BB043858DD"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6E0A7289FE781D78"
+			x: 12.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:polymer_plate"
+				count: 1
+			}
+			dependencies: [
+				"1A8D5B8FC97E82E6"
+			]
+			tasks: [
+				{
+					id: "7CFA83E2089F8269"
+					type: "item"
+					item: {
+						id: "alexscaves:polymer_plate"
+						count: 1
+					}
+					count: 24L
+				}
+			]
+			rewards: [
+				{
+					id: "2CDD2F46BE22E1A9"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3BE59DE276E635D1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "60DFE176F01673A7"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2BB3B653EF8E4D70"
+			x: 14.5d
+			y: 12.0d
+			icon: {
+				id: "alexscaves:hazmat_mask"
+				count: 1
+			}
+			dependencies: [
+				"6E0A7289FE781D78"
+			]
+			tasks: [
+				{
+					id: "36DA9C6A0A047409"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/hazmat_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "68B3246E588A1B3F"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "2BCB0FC3B6872D96"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "480FD9C8D4288ECD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4E5CD26B9ED868D4"
+			x: 14.5d
+			y: 14.0d
+			icon: {
+				id: "alexscaves:remote_detonator"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6E0A7289FE781D78"
+				"1F0E7CFFDE804931"
+			]
+			dep_line_visibility: {
+				1F0E7CFFDE804931: false
+			}
+			tasks: [
+				{
+					id: "5A7D0BFA84E11A4F"
+					type: "item"
+					item: {
+						id: "alexscaves:remote_detonator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4926B9C6032C285A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "04C905B529E3A236"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "49D55E78D1251988"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1D76CA35177DE9A6"
+			x: 6.5d
+			y: 14.0d
+			icon: {
+				id: "alexscaves:radgill"
+				count: 1
+			}
+			dependencies: [
+				"2E77498F703EA8B6"
+			]
+			tasks: [
+				{
+					id: "4F632094F44F6DE0"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_raycat"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1FA55AC17FB27F95"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4C06C6F27B0AC437"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6FB1A7882244E1F5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0C42F02C07A5E3FA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7AC5CFC1E9E9D55F"
+			x: 8.5d
+			y: 14.0d
+			icon: {
+				id: "alexscaves:green_soylent"
+				count: 1
+			}
+			dependencies: [
+				"7AEDEB5F6D9A4C5F"
+			]
+			tasks: [
+				{
+					id: "734AEE3102D6FF59"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(alexscaves:spelunkie|alexscaves:slam|alexscaves:green_soylent)$/)"
+						}
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "0191ECAA1DC2229F"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "12A128B2B724C12F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "723ABF2216565DBA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3F00D8E0142B62B7"
+			x: -4.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:peering_coprolith"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"42D582ED1970EF98"
+			]
+			tasks: [
+				{
+					id: "1F1CEEE76F3FE653"
+					type: "biome"
+					biome: "alexscaves:forlorn_hollows"
+				}
+			]
+			rewards: [
+				{
+					id: "6CB5A52374AE5702"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "030DC55E9CA6F99E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2B37054D31344178"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "41319635A5171144"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "64425A74E77AAC6A"
+			x: -6.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:dark_tatters"
+				count: 1
+			}
+			dependencies: [
+				"3F00D8E0142B62B7"
+			]
+			tasks: [
+				{
+					id: "3B54835384985568"
+					type: "item"
+					item: {
+						id: "alexscaves:dark_tatters"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "52F27FF5E685B278"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "59B12E6E922CE81D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "496C43147D422E30"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2E8C8159B4896656"
+			x: -8.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:occult_gem"
+				count: 1
+			}
+			dependencies: [
+				"64425A74E77AAC6A"
+			]
+			tasks: [
+				{
+					id: "3A2F017CBCB1C032"
+					type: "item"
+					item: {
+						id: "alexscaves:occult_gem"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "58759E0B32B852D2"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1A18E866598B4876"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "10DA20BB60BD5532"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1EF2B7FDE712BE57"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "28917B7D466097AC"
+			x: -10.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:pure_darkness"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"2E8C8159B4896656"
+			]
+			tasks: [
+				{
+					id: "36F407DDC38677B5"
+					type: "kill"
+					entity: "alexscaves:forsaken"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "5597A16F35678871"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "653E87F884164856"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "2C72B8B39ACCC0EE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "659F3673ED382835"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "2285F8D4DE1449C1"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
+				}
+			]
+		}
+		{
+			id: "2812F9831C864E8E"
+			x: -12.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:shadow_silk"
+				count: 1
+			}
+			dependencies: [
+				"28917B7D466097AC"
+				"1194D4A9FFF29BFB"
+			]
+			dep_line_visibility: {
+				1194D4A9FFF29BFB: false
+			}
+			tasks: [
+				{
+					id: "6C0A14A26FA0896F"
+					type: "item"
+					item: {
+						id: "alexscaves:shadow_silk"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "4BC60ECF08792C9A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "5B7DCBAC576E88E1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2A68AC4C03D4D054"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "68F689FF169F126F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "38436276CA30F1E3"
+			x: -14.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:dreadbow"
+				count: 1
+			}
+			dependencies: [
+				"2812F9831C864E8E"
+				"1D00FCE884B7642B"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				45C594487A04A220: false
+			}
+			tasks: [
+				{
+					id: "4B2440EBDA4C2F96"
+					type: "item"
+					item: {
+						id: "alexscaves:dreadbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6A7C7C5BCBD00EC3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "53BF7423FE4BB295"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2EB352011C9899E8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "5FD7B3452C31E5CB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "1285E442771BC730"
+			x: -14.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:cloak_of_darkness"
+				count: 1
+			}
+			dependencies: [
+				"2812F9831C864E8E"
+				"1EDE0DFD03C10132"
+			]
+			dep_line_visibility: {
+				1EDE0DFD03C10132: false
+			}
+			tasks: [
+				{
+					id: "5DA2120024626072"
+					type: "item"
+					item: {
+						id: "alexscaves:hood_of_darkness"
+						count: 1
+					}
+				}
+				{
+					id: "521FF5F881A12E31"
+					type: "item"
+					item: {
+						id: "alexscaves:cloak_of_darkness"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "49FA093B9F2A8DF0"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "051D042BE1C5267B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "443AFFC6CDAC087F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4FF5942B1F4BA28C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "5B67A7E918BEA498"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "1194D4A9FFF29BFB"
+			x: -6.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:moth_dust"
+				count: 1
+			}
+			dependencies: [
+				"3F00D8E0142B62B7"
+			]
+			tasks: [
+				{
+					id: "199980F82FE03FE9"
+					type: "item"
+					item: {
+						id: "alexscaves:moth_dust"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "401FA634B7D2975E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "71FFA4D138A707F9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "322A9F603A244932"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "30E01BCDEAC63414"
+			x: -8.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:moth_ball"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1194D4A9FFF29BFB"
+			]
+			tasks: [
+				{
+					id: "34A1E592003B1F91"
+					type: "item"
+					item: {
+						id: "alexscaves:moth_ball"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "71E998C5BDA42E65"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2886CCF67B1348DC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "53AEE2F726E404DA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "51B2D188A211D1D6"
+			x: -10.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:totem_of_possession"
+				count: 1
+			}
+			dependencies: [
+				"2E8C8159B4896656"
+			]
+			tasks: [
+				{
+					id: "34F1F88E7FB14377"
+					type: "item"
+					item: {
+						id: "alexscaves:totem_of_possession"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A83F98C37284323"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7B41601D9F1875E6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4A78C2D35931C100"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "36741124359952C0"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1B4DC7D98823D946"
+			x: -6.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:guano"
+				count: 1
+			}
+			dependencies: [
+				"3F00D8E0142B62B7"
+			]
+			tasks: [
+				{
+					id: "18B729D0C2AC08D8"
+					type: "item"
+					item: {
+						id: "alexscaves:guano"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "6826BB7F3F0768E1"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4623466A442558C1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "37EE9B8D55542F36"
+			x: -8.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:fertilizer"
+				count: 1
+			}
+			dependencies: [
+				"1B4DC7D98823D946"
+			]
+			tasks: [
+				{
+					id: "3CFD6748FC0251A5"
+					type: "item"
+					item: {
+						id: "alexscaves:fertilizer"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "52791B933A6DA7A1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7B4D52414A1E732B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "368A411EB679F496"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1D00FCE884B7642B"
+			x: -10.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:vesper_wing"
+				count: 1
+			}
+			dependencies: [
+				"2E8C8159B4896656"
+			]
+			tasks: [
+				{
+					id: "35D43F3C455CC18D"
+					type: "item"
+					item: {
+						id: "alexscaves:vesper_wing"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "7F3BAC7C4CDBEEDA"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1579CD06A1C074D3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6C8057B8B6FBD4DE"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "11418E0A8C0B3A16"
+			x: -6.5d
+			y: 23.0d
+			icon: {
+				id: "alexscaves:corrodent_teeth"
+				count: 1
+			}
+			dependencies: [
+				"3F00D8E0142B62B7"
+			]
+			tasks: [
+				{
+					id: "72D9D46C71CAED08"
+					type: "item"
+					item: {
+						id: "alexscaves:corrodent_teeth"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "6794BAB4746A41DF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "07FD8AD9A181157B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "40240A971E5EE4E1"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "344943B08346FD8B"
+			x: -8.5d
+			y: 23.0d
+			icon: {
+				id: "alexscaves:burrowing_arrow"
+				count: 1
+			}
+			dependencies: [
+				"11418E0A8C0B3A16"
+			]
+			tasks: [
+				{
+					id: "519C71B6447A4B1B"
+					type: "item"
+					item: {
+						id: "alexscaves:burrowing_arrow"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3A215EAD66AA5124"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0D888499B20C827B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6C7F16CA907D30AE"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31FD0B509F32A57D"
+			x: 4.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:candy_cane"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"42D582ED1970EF98"
+			]
+			tasks: [
+				{
+					id: "4BEC0A8659F57D1A"
+					type: "biome"
+					biome: "alexscaves:candy_cavity"
+				}
+			]
+			rewards: [
+				{
+					id: "25762375E263644D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1FB04CF1E04910E8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6D7D08A119585C79"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "63FBCCD576BCC7BA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6CFB80F139A3B983"
+			x: 6.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:candy_cane"
+				count: 1
+			}
+			dependencies: [
+				"31FD0B509F32A57D"
+			]
+			tasks: [
+				{
+					id: "3D4127759D8BA510"
+					type: "item"
+					item: {
+						id: "alexscaves:candy_cane"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "588EEEA7E76ADF41"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "27E9C21C74798D8B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0CC46CD367402C17"
+			x: 8.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:candy_cane_hook"
+				count: 1
+			}
+			dependencies: [
+				"6CFB80F139A3B983"
+			]
+			tasks: [
+				{
+					id: "0BA2AA0D5F8480C3"
+					type: "item"
+					item: {
+						id: "alexscaves:candy_cane_hook"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "79DF80FB826D8F84"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1DA1D8C55D2CFAFE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "694678A50FF50F45"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1CD3A4EAED7918F8"
+			x: 10.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:gumball_pile"
+				count: 1
+			}
+			dependencies: [
+				"0CC46CD367402C17"
+			]
+			tasks: [
+				{
+					id: "5D72A56AAA7A732F"
+					type: "item"
+					item: {
+						id: "alexscaves:gumball_pile"
+						count: 1
+					}
+					count: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "1D1CD696F99E9B6C"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "328C64C315D76E2E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5D5E91D5B69D5B8B"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4FF4301125ADAF8A"
+			x: 12.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:gobthumper"
+				count: 1
+			}
+			dependencies: [
+				"1CD3A4EAED7918F8"
+				"2DB1D7A6075A8815"
+			]
+			tasks: [
+				{
+					id: "7C23FEEF4CB6FEFA"
+					type: "item"
+					item: {
+						id: "alexscaves:gobthumper"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "42632C6E4DDB40C5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4DB04B38649DE05A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "562254A5474F80D0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1ED1515EE304B59C"
+			x: 14.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:sweet_tooth"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"4FF4301125ADAF8A"
+			]
+			tasks: [
+				{
+					id: "065F035187EF164B"
+					type: "kill"
+					entity: "alexscaves:gum_worm"
+					value: 1L
+				}
+				{
+					id: "1E767527F913EEA6"
+					type: "item"
+					item: {
+						id: "alexscaves:sweet_tooth"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "686C1CA7A470FAB5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "2728D973F89F46D3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3362F32E78005037"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "63A87E8F5370CAB0"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "75B9E1F3B245C65B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
+				}
+			]
+		}
+		{
+			id: "1B6A9709C39BF0EE"
+			x: 16.5d
+			y: 19.0d
+			icon: {
+				id: "alexscaves:sack_of_sating"
+				count: 1
+			}
+			dependencies: [
+				"1ED1515EE304B59C"
+			]
+			tasks: [
+				{
+					id: "66B79A237FB49DDC"
+					type: "item"
+					item: {
+						id: "alexscaves:sack_of_sating"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4389E12B413A5383"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "60D6B57F7BF08F95"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7536BF4BEAF5C789"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "09DDE23B29766198"
+			x: 6.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:gingerbread_block"
+				count: 1
+			}
+			dependencies: [
+				"31FD0B509F32A57D"
+			]
+			tasks: [
+				{
+					id: "018ACDE4C4EC71F8"
+					type: "structure"
+					structure: "alexscaves:gingerbread_town"
+				}
+			]
+			rewards: [
+				{
+					id: "22ECA99E9AF78C20"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "23F6B5FE1EF9BB76"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5818ED32EE835C7E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "43F61FCD19135A40"
+			x: 8.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:gingerbread_crumbs"
+				count: 1
+			}
+			dependencies: [
+				"09DDE23B29766198"
+			]
+			tasks: [
+				{
+					id: "4BB22F3BA6AA51AB"
+					type: "item"
+					item: {
+						id: "alexscaves:gingerbread_crumbs"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "6964E0CDCD403BDB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "164ABA5E876EE9B5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4F1A66CB6DFBB7DD"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29B050A17428549C"
+			x: 10.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:gingerbread_chestplate"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"43F61FCD19135A40"
+			]
+			tasks: [
+				{
+					id: "3279B49A8A5FE698"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/gingerbread_armor"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6A3A08A423974F3C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5178C7EF76FA6F35"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0A6D97A262872248"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7FD57933F5D4468E"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2B0AC889F1B3F15C"
+			x: 12.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:licoroot"
+				count: 1
+			}
+			dependencies: [
+				"1CD3A4EAED7918F8"
+			]
+			tasks: [
+				{
+					id: "47983CF707A6AE26"
+					type: "structure"
+					structure: "alexscaves:licowitch_tower"
+				}
+			]
+			rewards: [
+				{
+					id: "7F1D36817B0E1AA1"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1D4C9927A72B31C1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "40BAB962D1547165"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2D422F190691545F"
+			x: 14.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:radiant_essence"
+				count: 1
+			}
+			dependencies: [
+				"2B0AC889F1B3F15C"
+			]
+			tasks: [
+				{
+					id: "6DF8CA93A4DD5A2C"
+					type: "item"
+					item: {
+						id: "alexscaves:radiant_essence"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5F2F0E8EFDBC0D98"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2ECB08E02414C08F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5602F7A041BD4153"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6E3084A6E6A9A6AD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "48DD4CF28B2B35AC"
+			x: 16.5d
+			y: 17.0d
+			icon: {
+				id: "alexscaves:conversion_crucible"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2D422F190691545F"
+			]
+			tasks: [
+				{
+					id: "7EF78EDEC198ABA7"
+					type: "item"
+					item: {
+						id: "alexscaves:conversion_crucible"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E2102FED6EEA960"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "53577E8281CA5ACB"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3B104CF351864960"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "46051B64F614A473"
+			x: 6.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:sweetish_fish_red"
+				count: 1
+			}
+			dependencies: [
+				"31FD0B509F32A57D"
+			]
+			tasks: [
+				{
+					id: "751BCCF11E179925"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(alexscaves:sweetish_fish_red|alexscaves:sweetish_fish_green|alexscaves:sweetish_fish_yellow|alexscaves:sweetish_fish_blue|alexscaves:sweetish_fish_pink)$/)"
+						}
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0533AE0A77ACC68D"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "31368F7123D59BB0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "43BFF6CBF0F58085"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2DB1D7A6075A8815"
+			x: 8.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:gelatin_red"
+				count: 1
+			}
+			dependencies: [
+				"46051B64F614A473"
+			]
+			tasks: [
+				{
+					id: "028FFE9DEB81EB75"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(alexscaves:gelatin_red|alexscaves:gelatin_green|alexscaves:gelatin_yellow|alexscaves:gelatin_blue|alexscaves:gelatin_pink)$/)"
+						}
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "6CB80788D38ABCBC"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6DCBEB5333AA9835"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "11E0B99B45E86B91"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "58C62BD56EDC2E39"
+			x: 10.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:rainbounce_boots"
+				count: 1
+			}
+			dependencies: [
+				"2DB1D7A6075A8815"
+			]
+			tasks: [
+				{
+					id: "3F857BF5B0B5D621"
+					type: "item"
+					item: {
+						id: "alexscaves:rainbounce_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E425E6BBA073B55"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "6BDAB785E93ECD55"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "408D438B76A7F0D8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7E8B700FE23CD113"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "577ABDD435071373"
+			x: 12.5d
+			y: 21.0d
+			icon: {
+				id: "alexscaves:shot_gum"
+				count: 1
+			}
+			dependencies: [
+				"1CD3A4EAED7918F8"
+			]
+			tasks: [
+				{
+					id: "1971E2D9BECF22B0"
+					type: "item"
+					item: {
+						id: "alexscaves:shot_gum"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7403AED109FEBC41"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "38273BF5C960AEDC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2B37919D69E9093C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "52888E637F939F24"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2AE255ECD4536B3A"
+			x: 6.5d
+			y: 23.0d
+			icon: {
+				id: "alexscaves:caramel"
+				count: 1
+			}
+			dependencies: [
+				"31FD0B509F32A57D"
+			]
+			tasks: [
+				{
+					id: "3A9B234DA7FE8FF1"
+					type: "item"
+					item: {
+						id: "alexscaves:caramel"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "29897265AD58BF28"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "351A3351739B3120"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "461B726E0337E50A"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "504F54A45DAEFDD9"
+			x: 8.5d
+			y: 23.0d
+			icon: {
+				id: "alexscaves:caramel_apple"
+				count: 1
+			}
+			dependencies: [
+				"2AE255ECD4536B3A"
+			]
+			tasks: [
+				{
+					id: "73CB6EB81D848C58"
+					type: "item"
+					item: {
+						id: "alexscaves:caramel_apple"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "6D106B8F52EF277E"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "02B6909A54EC5E29"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "53FB3ACF748A17D5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "484DF51F1ABAD32B"
+			x: 10.5d
+			y: 23.0d
+			icon: {
+				id: "alexscaves:sweet_puff"
+				count: 1
+			}
+			dependencies: [
+				"504F54A45DAEFDD9"
+			]
+			tasks: [
+				{
+					id: "45CD421C340785C8"
+					type: "advancement"
+					advancement: "alexscaves:alexscaves/tame_candicorn"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "19EFE3B43D9AE6CC"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2B4903A7A8DEFFFC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2F4FBC7E13E4DC65"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1BF6620A6A94DFA6"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1CD7F37F33AA8BC2"
+			x: 6.5d
+			y: 25.0d
+			icon: {
+				id: "alexscaves:sundae"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2AE255ECD4536B3A"
+			]
+			tasks: [
+				{
+					id: "157E27ED8E1F9C8E"
+					type: "item"
+					item: {
+						id: "alexscaves:sundae"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "085429DDF82BABF6"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "25EF742BE4B2273C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C35B07C00A87C1A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "1D68C1611E8E4890"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: -12.5d
+			y: 2.0d
+		}
+		{
+			id: "574B77A15817404E"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 8.5d
+			y: -6.5d
+		}
+		{
+			id: "5CEF74561F6F8D07"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 8.5d
+			y: 8.0d
+		}
+		{
+			id: "746AA36AFC023712"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 10.5d
+			y: 8.0d
+		}
+		{
+			id: "3C2FB45FD2C3F32C"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 12.5d
+			y: 8.0d
+		}
+		{
+			id: "16C0FD8E7B0E9C28"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: -14.5d
+			y: 17.0d
+		}
+		{
+			id: "654A7D21E09FF831"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: -16.5d
+			y: 21.0d
+		}
+	]
+	images: [
+		{
+			image: "alexscaves:textures/misc/mod_logo.png"
+			x: 0.0d
+			y: -4.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+	]
+	autofocus_id: "112C6F7A15706830"
+}

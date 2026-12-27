@@ -20,6 +20,10 @@ ServerEvents.recipes(event => {
 
   // Tinkers' Construct : un villageois soigné en boucle dans la fonderie donnait des émeraudes sans fin
   event.remove({ id: 'modernfoundry:smeltery/entity_melting/villager' })
+
+  // Armure Excelsius (vol permanent) et la tenue d'ingénieur dont elle part : bloquées.
+  // Elles sont aussi masquées dans JEI (client_scripts/mugsmp/blocages.js).
+  event.remove({ output: /^cataclysm_spellbooks:(excelsius_.+|engineer_(hood|suit|leggings|boots))$/ })
 })
 
 ServerEvents.tags('item', event => {

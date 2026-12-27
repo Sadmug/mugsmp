@@ -458,7 +458,7 @@ ouvre les slots d'accessoires à côté de ton perso pour tout équiper
 
 
 [eq_artefact]
-# tâche : case à cocher
+# tâche : obtenir x1 (Un artefact, n'importe lequel)
 # après : eq_curios
 # note : Artifacts : aucun artefact ne se fabrique (seule recette du mod : cuire le Everlasting Beef en Eternal Steak). On les trouve dans les coffres de structures (mine abandonnée, donjon, pyramide, temple de jungle, épave, trésor enfoui, avant-poste, manoir, forteresse, cité antique, coffres de village...), par archéologie, et sur les mimics
 titre: Un premier artefact
@@ -477,7 +477,7 @@ ce coffre au campement souterrain a des dents, tue-le pour un artefact
 
 
 [eq_relique]
-# tâche : case à cocher
+# tâche : obtenir x1 (Une relique, n'importe laquelle)
 # après : eq_curios
 # facultative
 # note : Relics (série RPG) : reliques classées en 4 niveaux, placées dans les coffres de structures par config/rpg_series/loot_equipment_v2.json. Six figurines ont une recette (2 gemmes de Jewelry + 1 lingot d'or), mais cette recette porte une condition « fabric » : non vérifié qu'elle fonctionne sur NeoForge. Emplacement exact de la relique non vérifié
@@ -655,7 +655,7 @@ trouve les élytres dans les vaisseaux de l'end, mais patience avant de voler
 
 
 [eq_elytre]
-# tâche : case à cocher
+# tâche : Planer sur 500 blocs (validée toute seule)
 # après : eq_elytre_trouver, p_palier4
 # note : MUGSMP_ELYTRE_PALIER = 4 dans paliers.js : vaut pour tout objet de torse dont l'identifiant contient « elytra », élytres des mods comprises
 titre: Voler

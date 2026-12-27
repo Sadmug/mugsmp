@@ -582,7 +582,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "undergarden:undergarden/stoneborn_trade",
+     "Échanger avec un stoneborn"
     ]
    ],
    "xp": 40,
@@ -845,7 +847,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "undergarden:undergarden/summon_minion",
+     "Réveiller un serviteur oublié"
     ]
    ],
    "xp": 60,
@@ -941,6 +945,20 @@
    "quete": "y_forgotten",
    "x": 14.5,
    "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "mcwpaintings:textures/painting/mystery_cave.png",
+   "x": 2.0,
+   "y": -7.25,
+   "h": 3.5
+  },
+  {
+   "image": "hybrid_aquatic:textures/painting/chasm.png",
+   "x": 18.17,
+   "y": 4.0,
+   "h": 4
   }
  ]
 }

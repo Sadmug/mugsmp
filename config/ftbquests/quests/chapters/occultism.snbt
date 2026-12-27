@@ -1266,6 +1266,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "29603C515C1CA892"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
+				}
 			]
 		}
 		{
@@ -2283,6 +2289,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "667B1383CB1A6B09"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -2867,6 +2879,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "77FDC5679AC8C395"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -2920,6 +2938,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7E5C89E5E5736F76"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
 				}
 			]
 		}
@@ -3081,6 +3105,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "375A0B38DC03164A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -3144,6 +3174,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3D1C3B30A2C25B3A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7089602185148956785L
 				}
 			]
 		}
@@ -3227,6 +3263,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "349D5D00E15C49BE"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6604372139009044906L
 				}
 			]
 		}
@@ -3397,6 +3439,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "1DFFDB04397D55B9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7089602185148956785L
 				}
 			]
 		}
@@ -3573,6 +3621,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "20EC8C27CEE53BB1"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6604372139009044906L
 				}
 			]
 		}
@@ -3970,6 +4024,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "2064D18CF0818C15"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6351009184684900016L
+				}
 			]
 		}
 		{
@@ -4019,6 +4079,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "56F45CCDDF750F4E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -4306,6 +4372,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "19C3796385511EE8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
 			]
 		}
 		{
@@ -4352,6 +4424,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "42E6657F4BF87A92"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -4445,6 +4523,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1A0D522CAB566F38"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8145589571546677475L
+				}
 			]
 		}
 	]
@@ -4482,6 +4566,39 @@
 			y: 5.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "occultism:textures/gui/book/summoning.png"
+			x: 8.25d
+			y: -7.5d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "occultism:textures/gui/book/infusion.png"
+			x: 25.5d
+			y: 4.5d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "occultism:textures/gui/book/pentagram_rose.png"
+			x: 41.0d
+			y: -7.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "occultism:textures/gui/book/spirits.png"
+			x: 57.25d
+			y: 10.25d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "3262B9997C36FF34"
 }

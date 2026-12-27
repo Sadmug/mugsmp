@@ -67,6 +67,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Aether Addon: Treasure Reforging | 1.21.1-1.0.1-neoforge | LicenseRef-Custom | [Modrinth](https://modrinth.com/mod/aether-treasure-reforging) / [Source](https://github.com/The-Aether-Team/Treasure-Reforging) |
 | Aether Villages | 1.0.8 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/aether-villages) |
 | Akashic Tome | 1.21.1-1.8-30 | CC-BY-NC-SA-3.0 | [Modrinth](https://modrinth.com/mod/akashic-tome) / [Source](https://github.com/VazkiiMods/AkashicTome) |
+| Alex's Caves Continued | 1.1.3 | LGPL-3.0 | [Modrinth](https://modrinth.com/mod/alexs-caves-continued) / [Source](https://github.com/Codx-org/AlexsCavesContinued), unofficial port of Alex's Caves by Alexthe668 and Noonyeyz |
+| Alex's Mobs Continued | 2.3.0 | LGPL-3.0 | [Modrinth](https://modrinth.com/mod/alexs-mobs-continued) / [Source](https://github.com/Codx-org/AlexsMobsContinued), unofficial port of Alex's Mobs by Alexthe668 and Carro1001 |
 | Almost Unified | 1.21.1-1.5.0+neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/almostunified) / [Source](https://github.com/AlmostReliable/almostunified) |
 | Alpha Below | 1.0.4-neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/alpha-below) |
 | Alshanex's Familiars | 1.21.1_v5.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/alshanexs-familiars) |
@@ -117,6 +119,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Cloth Config API | 15.0.166+neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) / [Source](https://github.com/shedaniel/ClothConfig/) |
 | Clumps | 19.0.0.1 | MIT | [Modrinth](https://modrinth.com/mod/clumps) / [Source](https://github.com/jaredlll08/Clumps) |
 | CodeChicken Lib | 4.6.1.537 | LGPL-2.1-or-later | [Modrinth](https://modrinth.com/mod/codechicken-lib) |
+| CodxLib | 1.6.1 | MIT | [Modrinth](https://modrinth.com/mod/codxlib) |
 | Collective | 1.21.1-9.5-fabric+forge+neo | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/collective) / [Source](https://github.com/Serilum/Collective) |
 | Comforts | 9.0.5+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/comforts) / [Source](https://github.com/illusivesoulworks/comforts) |
 | Common Network | 1.0.21-1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/common-network) / [Source](https://github.com/mysticdrew/common-networking) |
@@ -211,6 +214,14 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Fantasy Armor (Medieval Series) | 1.3.1-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fantasy_armor) / [Source](https://github.com/kend1e/FANTASY-ARMOR) |
 | Farmer's Delight | 1.21.1-1.3.4 | MIT | [Modrinth](https://modrinth.com/mod/farmers-delight) / [Source](https://github.com/vectorwing/FarmersDelight) |
 | Farming for Blockheads | 21.1.14+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/farming-for-blockheads) / [Source](https://github.com/TwelveIterations/FarmingForBlockheads) |
+| FastFurnace | 9.0.1 | MIT | [Modrinth](https://modrinth.com/mod/fastfurnace) / [Source](https://github.com/Shadows-of-Fire/FastFurnace) |
+| Hostile Neural Networks | 6.6.0 | MIT | [Modrinth](https://modrinth.com/mod/hostile-neural-networks) / [Source](https://github.com/Shadows-of-Fire/Hostile-Neural-Networks) |
+| MmmMmmMmmMmm | 1.21-2.1.2 | Supplementaries Team License v.1.5 | [Modrinth](https://modrinth.com/mod/mmmmmmmmmmmm) |
+| Colorwheel | 1.3.3+mc1.21.1 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/colorwheel) / [Source](https://github.com/djefrey/Colorwheel) |
+| KeyBind Bundles | 1.5.0 | MIT | [Modrinth](https://modrinth.com/mod/keybind-bundles) |
+| Repeatable Trial Vaults | 1.0.3 | MIT | [Modrinth](https://modrinth.com/mod/repeatable-trial-vaults) / [Source](https://github.com/Buuz135/Repeatable-Trial-Vaults) |
+| Observable | 5.4.4 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/observable) / [Source](https://github.com/tasgon/observable) |
+| AllTheLeaks | 1.1.16+1.21.1 | MIT | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/alltheleaks) |
 | FastSuite | 1.21.1-6.0.7 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fastsuite) / [Source](https://github.com/Shadows-of-Fire/FastSuite) |
 | FastWorkbench | 1.21.1-9.1.3 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/fastworkbench) / [Source](https://github.com/Shadows-of-Fire/FastWorkbench) |
 | Female Gender Mod | 3.2.2 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/female-gender) / [Source](https://github.com/WildfireRomeo/WildfireFemaleGenderMod) |
@@ -305,7 +316,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.21 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.21.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.25 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.25.jar`, source in `tools/correctif-equipes/`) |
 | MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
@@ -470,6 +481,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | BadOptimizations | 3.0.1 | ISC | [Modrinth](https://modrinth.com/mod/badoptimizations) / [Source](https://github.com/imthosea/BadOptimizations/) |
 | Better Advancements | 0.4.3.21 | LicenseRef-Dont-Be-a-Jerk | [Modrinth](https://modrinth.com/mod/better-advancements) / [Source](https://github.com/way2muchnoise/BetterAdvancements) |
 | Better Ping Display | 1.1 | MIT | [Modrinth](https://modrinth.com/mod/better-ping-display) / [Source](https://github.com/Quintinity/better-ping-display) |
+| Botania Revived | 3.0.10 | [Botania License](https://botaniamod.net/license.html) | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/botania-revived) / [Source](https://github.com/Velron-Devs/Botania-Revived), unofficial port of [Botania](https://github.com/VazkiiMods/Botania) by Vazkii |
 | Colorful Hearts | 10.5.9 | MIT | [Modrinth](https://modrinth.com/mod/colorful-hearts) / [Source](https://github.com/Terrails/colorful-hearts) |
 | Chat Heads | 0.15.7 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/chat-heads) / [Source](https://github.com/dzwdz/chat_heads) |
 | Controlling | 19.0.7 | MIT | [Modrinth](https://modrinth.com/mod/controlling) / [Source](https://github.com/jaredlll08/Controlling) |

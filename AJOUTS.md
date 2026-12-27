@@ -49,6 +49,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Tinkers Construct (Unofficial port), ajouté le 27 décembre 2026. Son identifiant est `modernfoundry`. Le Correctif 1.2.21 répare le contenu perdu des tables cassées, les objets perdus dans les poches d'outils, le plantage des flèches et les clics sur les machines de Create avec un plastron. Retirer ces corrections si une nouvelle version du port les contient.
 - Quatre addons Tinkers de la 1.20.1 portés par nous, ajoutés le 27 décembre 2026 : Tinkers' Levelling Addon (niveau 5 au plus, 50 à l'origine), Tinkers' Weaponry (vitesses d'attaque baissées, « Bashing » réécrit), Engineer's Materials (améliorations Create seulement, sans ses matériaux déjà présents dans le port) et Tinkers' Planner (joueur). Sources dans `tools/ports-tinkers/`, compilation avec `python tools/build_ports_tinkers.py`.
 - 35 matériaux Tinkers tirés des mods du pack, générés par `python tools/tinkers_materiaux.py` et verrouillés par palier.
+- Apotheosis coupé sur tout l'équipement Tinkers (tag `modernfoundry:modifiable`, addons compris) par `kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json`. Supprimer ce fichier le réactive, avec les affixes et gemmes déjà posés.
 - Données réparées du port de Tinkers 1.6.1, dans `kubejs/data/` : `neoforge/loot_modifiers/`, les tags `minecraft/tags/{block,item,damage_type,entity_type}/`, `twilightforest/tags/` et `create/tags/`, et `modernfoundry/{loot_table,advancement}/`. Le port avait oublié ces fichiers ou les avait laissés au format 1.20.1. À retirer quand une version du port les contient.
 - Swing Through Grass, ajouté le 27 décembre 2026. Seul le serveur en a besoin. Complète Better Combat, qui ne traverse l'herbe qu'avec les armes qu'il reconnaît.
 
@@ -97,7 +98,20 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Ambiance : Immersive Melodies, Simple Hats, Doggy Talents Next, Pet Cemetery
 
 **Magie**
-- Nature's Aura (à la place de Botania, qui n'existe pas en 1.21.1)
+- Nature's Aura
+- Botania Revived, portage non officiel de Botania 1.21.1, ajouté le 27 décembre 2026. `config/botania-common.toml` remet les valeurs du mod officiel et coupe trois modules ajoutés par le portage : objets créatifs fabricables, asgardandelion (un million de mana par tick) et stockage Sophisticated (une case multipliée par un million). Ce fichier doit être le même sur le serveur et chez les joueurs. Le plafond de dégâts du gardien de Gaïa (32 dans l'officiel) reste levé, comme pour les autres boss.
+- Le Correctif 1.2.23 répare sept défauts du portage : conteneur à ficelle rouge (objets doublés ou perdus), plantage de Corporea, sacoches, capes, pixies, hache en élémentium et enderlame. `kubejs/data/botania/` remet la tête de Gaïa et protège le contenu des boîtes contre les explosions.
+- Hostile Neural Networks, ajouté le 27 décembre 2026. Paliers dans `paliers.js` : chambre de simulation au 2, fabricateur au 3, centre de données au 4, matières de l'End au 3. `kubejs/data/hostilenetworks/data_models/` retire le modèle du Mimic (il rouvrait la ferme à artefacts), l'œuf de dragon du modèle de l'Ender Dragon, et fait passer la simulation du Wither de 2560 à 8192 FE par tick.
+- Ajoutés le même jour : MmmMmmMmmMmm (mannequin), Colorwheel (machines de Create avec shaders, joueurs seulement), KeyBind Bundles (joueurs seulement), Repeatable Trial Vaults, Observable (mesure ce qui ralentit le serveur : `/observable run`), AllTheLeaks et FastFurnace. FastFurnace, Repeatable Trial Vaults et Observable n'existent qu'en version bêta pour 1.21.1.
+- Le Correctif 1.2.24 garde la forge de BetterNether deux fois plus rapide : avec FastFurnace, elle cuisait à la vitesse d'un four normal tout en usant son combustible deux fois plus vite.
+- Fermés : les Mimics dans les générateurs (`kubejs/data/apothic_spawners/`), la table de décraft en entier (`disableUncrafting` et `disableUncraftingTable` dans `config/twilightforest-common.toml`) et l'armure Excelsius (`correctifs_recettes.js`). La quête de la table est retirée ; son texte reste à la fin de `quetes/textes/twilight.txt`.
+- Alex's Mobs Continued et Alex's Caves Continued, portages non officiels, ajoutés le 27 décembre 2026 à la demande des joueurs, avec leur bibliothèque CodxLib.
+  - Paliers (`paliers.js`) : carrière magnétique au 2 ; raygun, lance d'extinction, dreadbow, catalyseur funeste et fourneau nucléaire au 3 ; cape des ténèbres, bombe nucléaire, œuf de Tremorzilla et table de transmutation au 4. Le subterranodon et l'endergrade se montent au palier 4, comme tout ce qui vole. Mille-pattes, murmure, rafalleur et skreecher apparaissent à partir du palier 2.
+  - `config/amc.json` : ver du vide à 400 points de vie, imicrème qui ne répare plus les objets (elle les doublait), transmutation limitée au butin des créatures et des coffres, et le champimeuh accepté pour créer le Mosco biscornu.
+  - `config/alexscaves_biome_generation/` : réglages d'apparition des six grottes. Avec les réglages d'origine, elles n'apparaissaient pas dans notre terrain. Elles ne sont que dans les zones pas encore explorées.
+  - Le Correctif 1.2.25 fait apparaître les grottes malgré Lithostitched, garde la progression du carnet des grottes après une mort, et rend le sous-mineur sensible aux potions lancées (sa pioche était impossible à obtenir).
+  - Alex's Caves n'a pas de traduction française : ses objets ont leur nom anglais en jeu.
+- Écartés : Masterful Botany (marteau qui casse les blocs des terrains protégés, runes supprimées, dépend d'une bibliothèque en version alpha), Create: Botanic Filters (sa licence interdit de le redistribuer dans le dépôt), Extra Botany Revived (trop puissant), AIOT Botania (compilé pour le Botania officiel).
 
 **Agriculture et élevage**
 - Cultures : Fruits Delight, Cultural Delights, Rustic Delight

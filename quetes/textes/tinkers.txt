@@ -18,6 +18,9 @@ sous-titre:
 # note : le livre est dans le Tome akashique (touche L pour lire les livres du tome). Principe du mod : on fabrique des pièces dans le matériau de son choix, puis on les assemble en outil. Chaque matériau donne ses chiffres et ses traits à la pièce
 titre: Le livre de départ
 sous-titre:
+ici tu fabriques tes outils pièce par pièce, dans le matériau que tu veux
+ouvre ton tome akashique avec la touche l, le livre de départ est dedans
+chaque matériau change les chiffres et les pouvoirs de l'outil, donc teste des mélanges
 
 
 [ti_motif]
@@ -26,6 +29,7 @@ sous-titre:
 # note : 2 planches et 2 bâtons en damier donnent 6 modèles. Il en faut un par pièce, et plusieurs pour les tables
 titre: Les modèles
 sous-titre:
+planches et bâtons en damier, 6 modèles d'un coup, il t'en faut un par pièce donc fais-en trop
 
 
 [ti_part_builder]
@@ -34,6 +38,7 @@ sous-titre:
 # note : 2 modèles au-dessus de 2 planches. C'est là qu'on taille les pièces dans les matériaux qu'on n'a pas besoin de fondre : bois, pierre, silex, os, cuir, ficelle…
 titre: Le fabricant de pièces
 sous-titre:
+2 modèles sur 2 planches, c'est là que tu tailles tout ce qui fond pas, bois, pierre, silex, os, cuir
 
 
 [ti_piece]
@@ -42,6 +47,10 @@ sous-titre:
 # note : un modèle, le matériau, et on choisit la pièce dans la liste. Tête de pioche : 2 unités de matériau. Manche : 1. Liaison : 1
 titre: Tailler une première pièce
 sous-titre:
+ta toute première pièce
+1. mets un modèle et ton matériau dans le fabricant
+2. choisis la pièce dans la liste
+une tête de pioche coûte 2 matériaux, un manche 1 et une liaison 1
 
 
 [ti_station]
@@ -50,6 +59,7 @@ sous-titre:
 # note : 3 modèles au-dessus de 4 planches. On y assemble les pièces, on y répare et on y améliore les outils
 titre: L'atelier de bricoleur
 sous-titre:
+3 modèles sur 4 planches, tu vas y vivre, on y monte, répare et améliore les outils
 
 
 [ti_pioche]
@@ -58,6 +68,10 @@ sous-titre:
 # note : tête de pioche + manche + liaison. Dans l'atelier, cliquer sur l'image de l'outil à gauche montre où va chaque pièce
 titre: Une première pioche
 sous-titre:
+ta première vraie pioche
+1. taille une tête de pioche, un manche et une liaison
+2. dans l'atelier clique sur l'image de la pioche à gauche, il te montre où mettre quoi
+3. récupère ta pioche et jette celle en bois
 
 
 [ti_etabli]
@@ -67,6 +81,7 @@ sous-titre:
 # note : un modèle et un établi. Les objets posés dedans y restent, et il voit le coffre collé à côté
 titre: Le poste d'artisanat
 sous-titre:
+un établi qui garde tes objets quand tu le fermes et qui voit le coffre collé à côté, impossible de revenir en arrière
 
 
 [ti_coffre_pieces]
@@ -76,6 +91,7 @@ sous-titre:
 # note : range les pièces terminées à côté des ateliers
 titre: Le coffre à pièces
 sous-titre:
+toutes tes pièces au même endroit au lieu de traîner dans 4 coffres
 
 
 [ti_coffre_outils]
@@ -85,6 +101,7 @@ sous-titre:
 # note : un modèle, du lapis, une planche et un coffre. En jeu : « Coffre du Modern Foundry »
 titre: Le coffre à améliorations
 sous-titre:
+du lapis, une planche et un coffre, il range tes améliorations, il s'appelle « Coffre du Modern Foundry » en jeu
 
 
 [ti_hache]
@@ -93,6 +110,7 @@ sous-titre:
 # note : petite tête de hache + manche + liaison
 titre: La hachette
 sous-titre:
+petite tête de hache, manche et liaison, les arbres commencent à stresser
 
 
 [ti_mattock]
@@ -101,6 +119,7 @@ sous-titre:
 # note : petite tête de hache + manche + tête d'herminette. Hache et pelle à la fois, et le clic droit laboure
 titre: La houe-pioche
 sous-titre:
+hache et pelle en même temps, et clic droit ça laboure, le couteau suisse du fermier
 
 
 [ti_pickadze]
@@ -109,6 +128,7 @@ sous-titre:
 # note : tête de pioche + manche + tête d'herminette. Pioche et pelle à la fois, creuse 2 blocs de haut. Trop faible pour les minerais durs comme le diamant
 titre: La pioche herminette
 sous-titre:
+pioche et pelle à la fois, elle creuse 2 blocs de haut mais elle casse pas les minerais durs comme le diamant
 
 
 [ti_kama]
@@ -117,6 +137,7 @@ sous-titre:
 # note : petite lame + manche + liaison. Coupe les plantes et tond les moutons. Clic droit : récolte et replante
 titre: La faucille
 sous-titre:
+coupe l'herbe, tond les moutons, et clic droit récolte et replante tout seul, merci qui
 
 
 [ti_epee]
@@ -125,6 +146,7 @@ sous-titre:
 # note : petite lame + 2 manches
 titre: L'épée
 sous-titre:
+une petite lame et 2 manches, simple, efficace, ça coupe
 
 
 [ti_dague]
@@ -133,6 +155,7 @@ sous-titre:
 # note : petite lame + manche, donne deux dagues : une dans chaque main
 titre: Les dagues
 sous-titre:
+une lame et un manche te donnent 2 dagues, une dans chaque main, mode assassin
 
 
 [ti_tool_smith]
@@ -141,6 +164,7 @@ sous-titre:
 # note : pioche, hachette, houe-pioche, pioche herminette, faucille, épée et dague. Le succès se valide outil après outil, pas besoin de les garder
 titre: Les sept petits outils
 sous-titre:
+les sept petits outils fabriqués au moins une fois, t'es pas obligé de tous les garder
 
 
 [ti_arbalete]
@@ -149,6 +173,7 @@ sous-titre:
 # note : branche d'arc + poignée d'arc + corde. La corde se taille dans la ficelle : 4 ficelles par unité
 titre: L'arbalète
 sous-titre:
+branche d'arc, poignée et corde, la corde c'est de la ficelle, 4 par morceau
 
 
 [ti_fleches]
@@ -157,6 +182,8 @@ sous-titre:
 # note : pointe + tige + plumes, donne 4 flèches. Pointes : silex, améthyste, verre… Tiges : bois, os, bambou, cactus. Plumes : plume, feuilles, papier
 titre: Les flèches sur mesure
 sous-titre:
+pointe, tige et plumes, 4 flèches à chaque fois
+mélange les matériaux, silex ou améthyste devant, bois ou os au milieu, plume ou papier derrière
 
 
 [ti_shuriken]
@@ -166,6 +193,7 @@ sous-titre:
 # note : 2 pointes de flèche donnent 4 shurikens
 titre: Les shurikens
 sous-titre:
+deux pointes de flèche et t'as 4 shurikens, naruto run obligatoire
 
 
 [ti_hache_lancer]
@@ -175,6 +203,7 @@ sous-titre:
 # note : pointe de flèche + tige
 titre: La hache de lancer
 sous-titre:
+une pointe et une tige, tu la lances, tu fais semblant que t'as visé
 
 
 [ti_canne]
@@ -184,6 +213,7 @@ sous-titre:
 # note : branche d'arc + corde + pointe de flèche
 titre: La canne à pêche
 sous-titre:
+branche d'arc, corde et pointe de flèche en guise d'hameçon, ta canne sur mesure
 
 
 [ti_visee]
@@ -193,6 +223,7 @@ sous-titre:
 # note : une arme à distance à la précision de 1. La précision se lit dans la description de l'arme
 titre: Un tir de très loin
 sous-titre:
+trouve le bon mélange pour avoir 1 en précision, c'est écrit dans la description de l'arme, après t'as plus d'excuse
 
 
 [ti_reparer]
@@ -201,6 +232,8 @@ sous-titre:
 # note : dans l'atelier avec le matériau de la tête, ou avec un kit de réparation du même matériau (2 unités au fabricant de pièces). Un outil usé à zéro n'est pas détruit : il est cassé et se répare
 titre: Réparer un outil
 sous-titre:
+un outil à zéro est pas perdu, il est juste cassé
+remets du matériau de la tête dans l'atelier avec lui, ou un kit de réparation du même matériau, et il repart comme neuf
 
 
 [ti_changer]
@@ -209,6 +242,7 @@ sous-titre:
 # note : l'outil et la nouvelle pièce dans l'atelier : l'ancienne pièce est perdue, les améliorations restent
 titre: Changer une pièce
 sous-titre:
+mets ton outil et une nouvelle pièce dans l'atelier, l'ancienne pièce disparaît mais tes améliorations restent, donc garde ta pioche préférée à vie
 
 
 [ti_niveaux]
@@ -217,6 +251,8 @@ sous-titre:
 # note : utiliser un outil lui donne de l'expérience. Un niveau = un emplacement d'amélioration de plus, 5 niveaux au maximum. Touche Alt sur l'objet pour voir où il en est
 titre: Les outils gagnent des niveaux
 sous-titre:
+plus tu te sers d'un outil plus il monte de niveau, 5 maximum, et chaque niveau donne une place d'amélioration en plus
+appuie sur alt en regardant l'objet pour voir où t'en es
 
 
 [ti_planificateur]
@@ -226,6 +262,7 @@ sous-titre:
 # note : le bouton du planificateur est dans l'atelier : on choisit pièces et améliorations, et il affiche les chiffres finaux
 titre: Essayer un outil sans le fabriquer
 sous-titre:
+un bouton dans l'atelier pour tester ton outil de rêve sans rien dépenser, le lèche-vitrine
 
 
 [ti_modifier]
@@ -234,6 +271,8 @@ sous-titre:
 # note : petits outils : 3 emplacements d'amélioration et 1 de capacité. L'amélioration se pose dans l'atelier avec l'outil
 titre: Une première amélioration
 sous-titre:
+un petit outil a 3 places d'amélioration et 1 place de capacité
+pose l'outil et l'ingrédient dans l'atelier et récupère-le, c'est tout
 
 
 [ti_hate]
@@ -242,6 +281,7 @@ sous-titre:
 # note : 45 redstones par niveau, 5 niveaux au plus. On peut en mettre moins à la fois, le compteur avance
 titre: Hâte : miner plus vite
 sous-titre:
+45 redstones par niveau et ça monte à 5, tu peux en mettre un peu à la fois, ta pioche a bu trois cafés
 
 
 [ti_emeraude]
@@ -251,6 +291,7 @@ sous-titre:
 # note : un seul de chaque suffit, chacun prend un emplacement. Plus de durabilité
 titre: Émeraude et diamant
 sous-titre:
+un diamant et une émeraude, un seul de chaque, et ton outil tient beaucoup plus longtemps
 
 
 [ti_chance]
@@ -261,6 +302,10 @@ sous-titre:
 # note : niveau 1 : 2 cuivres, 2 blocs de lapis, un bleuet ou une orchidée bleue. Niveau 2 : or et carotte dorée. Niveau 3 : orrose et patte de lapin. Prend l'emplacement de capacité
 titre: La chance
 sous-titre:
+la fortune version tinkers, ça prend ta place de capacité
+niveau 1 : 2 cuivres, 2 blocs de lapis et une fleur bleue
+niveau 2 : de l'or et une carotte dorée
+niveau 3 : de l'orrose et une patte de lapin
 
 
 [ti_magnetique]
@@ -270,6 +315,7 @@ sous-titre:
 # note : une boussole dans l'atelier : les objets minés viennent au joueur
 titre: L'aimant
 sous-titre:
+une boussole dans l'atelier et ce que tu mines vient direct dans tes poches
 
 
 [ti_gratuits]
@@ -279,6 +325,10 @@ sous-titre:
 # note : quatre objets donnent chacun un emplacement sans en coûter : livre et plume, tête de mob, disque de musique, et un minerai de diamant, d'émeraude ou de cobalt. Le blackstone doré échange l'emplacement de capacité contre 2 emplacements d'amélioration. La quête demande les cinq
 titre: Les emplacements en plus
 sous-titre:
+des places d'amélioration gratuites, oui gratuites
+livre et plume, une tête de mob, un disque de musique et un minerai de diamant, d'émeraude ou de cobalt, chacun en donne une
+le blackstone doré échange ta place de capacité contre 2 places d'amélioration
+fais les cinq pour valider
 
 
 [ti_soyeux]
@@ -288,6 +338,8 @@ sous-titre:
 # note : une toile d'araignée dans la table de coulée, et un lingot d'orrose fondu dessus. Il en faut 5. Prend l'emplacement de capacité, comme la chance
 titre: Le toucher de soie
 sous-titre:
+toile d'araignée dans la table de coulée, un lingot d'orrose fondu dessus, et ça 5 fois
+prend ta place de capacité comme la chance, faut choisir
 
 
 [ti_grout]
@@ -296,6 +348,7 @@ sous-titre:
 # note : argile + sable + gravier donnent 2 coulis. Avec un bloc d'argile, 4 sables et 4 graviers : 8 d'un coup
 titre: Le coulis
 sous-titre:
+argile, sable et gravier, un peu de boue grise et c'est le début de la fonderie
 
 
 [ti_brique]
@@ -304,6 +357,7 @@ sous-titre:
 # note : le coulis passe au four. 4 briques donnent un bloc
 titre: Les briques fondues
 sous-titre:
+passe le coulis au four, 4 briques font un bloc, fais-en des stacks tu vas pas le regretter
 
 
 [ti_fondoir]
@@ -312,6 +366,11 @@ sous-titre:
 # note : 5 briques fondues et une jauge (8 briques et du verre). Fond 3 objets à la fois et garde un seul métal, 24 lingots au plus. 1 minerai donne 1 lingot. Livre « La fonte pour les nuls », dans le tome
 titre: Le creuset
 sous-titre:
+ta première machine à fondre, tkt c'est plus simple que ça en a l'air
+1. fabrique une jauge avec 8 briques fondues et du verre
+2. ajoute 5 briques fondues
+3. jette tes minerais dedans, 3 à la fois et un seul métal en même temps
+le livre « La fonte pour les nuls » est dans ton tome
 
 
 [ti_chauffe]
@@ -320,6 +379,7 @@ sous-titre:
 # note : se place sous le creuset et brûle du charbon ou du bois : 800°, assez pour le cuivre, l'or et le fer. Pas pour l'obsidienne ni l'améthyste
 titre: Le chauffe-bloc
 sous-titre:
+à mettre sous le creuset, il brûle du charbon ou du bois et monte à 800 degrés, assez pour le cuivre, l'or et le fer
 
 
 [ti_lave]
@@ -328,6 +388,7 @@ sous-titre:
 # note : un réservoir de lave sous le creuset à la place du chauffe-bloc : 1000°. Il faut ça pour l'améthyste (950°) et l'obsidienne (1000°)
 titre: Chauffer à la lave
 sous-titre:
+remplace le chauffe-bloc par un réservoir de lave et tu passes à 1000 degrés, l'améthyste et l'obsidienne fondent enfin
 
 
 [ti_table]
@@ -337,6 +398,10 @@ sous-titre:
 # note : le robinet se pose sur le côté du creuset, la table juste en dessous. Clic droit sur le robinet pour verser
 titre: La table et le robinet
 sous-titre:
+pour couler tes pièces
+1. pose le robinet sur le côté du creuset
+2. mets la table juste en dessous
+3. clic droit sur le robinet et regarde couler, c'est hypnotisant
 
 
 [ti_bassin]
@@ -345,6 +410,7 @@ sous-titre:
 # note : pour couler des blocs entiers : 9 lingots par bloc
 titre: Le bassin
 sous-titre:
+le grand frère de la table pour couler des blocs entiers, 9 lingots le bloc
 
 
 [ti_rigole]
@@ -354,6 +420,7 @@ sous-titre:
 # note : amènent le métal plus loin que sous le robinet
 titre: Les canaux
 sous-titre:
+des petits canaux pour emmener le métal plus loin, le plombier de la lave
 
 
 [ti_moule_sable]
@@ -362,6 +429,10 @@ sous-titre:
 # note : 1 sable donne 4 moules vierges. On presse la pièce voulue dessus, dans la table. La pièce n'est pas perdue, mais le moule ne sert qu'une fois
 titre: Un moule en sable
 sous-titre:
+le moule jetable
+1. du sable à l'établi donne 4 moules vierges
+2. pose le moule dans la table et presse ta pièce dessus
+la pièce te revient mais le moule sert qu'une fois
 
 
 [ti_moule_or]
@@ -370,6 +441,10 @@ sous-titre:
 # note : un lingot d'or fondu versé sur une pièce posée dans la table. La pièce est perdue, le moule sert pour toujours
 titre: Un moule en or
 sous-titre:
+le moule à vie
+1. pose une pièce dans la table
+2. verse un lingot d'or fondu dessus
+la pièce est perdue mais le moule est à toi pour toujours, prends-en une en bois pas en diamant
 
 
 [ti_lingots]
@@ -378,6 +453,7 @@ sous-titre:
 # note : même principe avec un lingot posé dans la table
 titre: Le moule à lingots
 sous-titre:
+pose un lingot dans la table et verse de l'or dessus, le moule dont tu vas te servir tous les jours
 
 
 [ti_collection]
@@ -387,6 +463,7 @@ sous-titre:
 # note : le coffre à moules les range tous
 titre: La collection de moules
 sous-titre:
+tous les moules en or, le coffre à moules les garde bien rangés, attrapez-les tous
 
 
 [ti_tete_fer]
@@ -395,6 +472,10 @@ sous-titre:
 # note : moule de tête de pioche dans la table, 2 lingots de fer fondus dessus. Le fer, le cuivre et les alliages se coulent toujours, ils ne se taillent pas au fabricant de pièces
 titre: Une tête en fer coulée
 sous-titre:
+le fer ça se taille pas ça se coule
+1. moule de tête de pioche dans la table
+2. 2 lingots de fer fondus dessus
+3. attends que ça refroidisse et monte ta pioche
 
 
 [ti_livre_fonderie]
@@ -403,6 +484,7 @@ sous-titre:
 # note : il est aussi dans le Tome akashique : le sortir du tome suffit
 titre: Le livre de la fonderie
 sous-titre:
+sors le livre « La fonte avancée » du tome akashique, c'est tout, la quête la plus facile du chapitre
 
 
 [ti_controleur]
@@ -411,6 +493,7 @@ sous-titre:
 # note : un bloc de briques fondues dans le bassin, et 4 lingots de cuivre fondus dessus
 titre: Le contrôleur de fonderie
 sous-titre:
+un bloc de briques fondues dans le bassin et 4 lingots de cuivre fondus dessus, c'est le cerveau de ta fonderie
 
 
 [ti_blocs]
@@ -420,6 +503,12 @@ sous-titre:
 # note : une boîte rectangulaire creuse : sol en briques fondues pleines, murs en briques, verre fondu ou échelle. Au moins un réservoir de lave dans un mur. Le contrôleur aussi est dans un mur. 16 blocs de côté au plus, murs compris
 titre: Les murs de la fonderie
 sous-titre:
+tu construis une grosse boîte vide ouverte sur le dessus, trkl y'a pas d'examen
+1. le sol en briques fondues pleines
+2. les murs en briques, en verre fondu ou en échelle
+3. au moins un réservoir de lave dans un mur
+4. le contrôleur dans un mur aussi
+ça peut aller jusqu'à 16 blocs de côté, commence petit
 
 
 [ti_drain]
@@ -428,6 +517,7 @@ sous-titre:
 # note : dans un mur, avec un robinet devant : c'est par là que le métal sort
 titre: Le drain
 sous-titre:
+le trou par où sort le métal, dans un mur avec un robinet devant, sinon t'as juste une piscine de fer
 
 
 [ti_trappes]
@@ -438,6 +528,7 @@ sous-titre:
 # note : la goulotte fait entrer les objets par un entonnoir. Le conduit ne laisse passer qu'un seul liquide, choisi à l'avance
 titre: La goulotte et le conduit
 sous-titre:
+la goulotte fait entrer les objets avec un entonnoir et le conduit laisse passer qu'un seul liquide, de quoi tout automatiser
 
 
 [ti_fonderie]
@@ -446,6 +537,11 @@ sous-titre:
 # note : clic droit sur le contrôleur. S'il refuse, le message dit quel bloc ne va pas. Contrairement au creuset, elle garde plusieurs métaux et les mélange. Les créatures qui tombent dedans fondent aussi
 titre: Allumer la fonderie
 sous-titre:
+le grand moment
+1. clic droit sur le contrôleur
+2. si ça marche pas lis le message, il te dit quel bloc va pas
+elle garde plusieurs métaux en même temps et les mélange
+et tombe pas dedans, tu fonds aussi
 
 
 [ti_or_rose]
@@ -454,6 +550,7 @@ sous-titre:
 # note : autant de cuivre que d'or dans la fonderie. Le mélange se fait seul dès que les deux sont fondus
 titre: L'orrose
 sous-titre:
+autant de cuivre que d'or dans la fonderie, ça se mélange tout seul, l'iphone 6s des alliages
 
 
 [ti_bronze]
@@ -462,6 +559,7 @@ sous-titre:
 # note : 1 lingot de cuivre et 1 éclat d'améthyste. L'améthyste fond à 950° : lave obligatoire
 titre: Le bronzéthyste
 sous-titre:
+du cuivre et un éclat d'améthyste, mais faut de la lave, l'améthyste fond qu'à 950 degrés
 
 
 [ti_fonte_porc]
@@ -471,6 +569,7 @@ sous-titre:
 # note : fer, miel et soupe de viande fondue
 titre: Le ferchon
 sous-titre:
+du fer, du miel et de la soupe de viande fondue, wallah c'est la vraie recette
 
 
 [ti_nahuatl]
@@ -480,6 +579,7 @@ sous-titre:
 # note : une planche dans le bassin, et un quart de bloc d'obsidienne fondue dessus. Peut servir de manche
 titre: Le nahuatl
 sous-titre:
+une planche dans le bassin et un peu d'obsidienne fondue dessus, ça fait des manches violets solides
 
 
 [ti_enclume]
@@ -488,6 +588,9 @@ sous-titre:
 # note : 3 blocs d'alliage et 4 blocs de briques fondues. Orrose, bronzéthyste, acierslime et ferchon conviennent. Il faut l'enclume pour les grands outils
 titre: L'enclume de bricoleur
 sous-titre:
+3 blocs d'alliage et 4 blocs de briques fondues
+orrose, bronzéthyste, acierslime ou ferchon, au choix
+sans elle pas de grands outils, donc c'est la prochaine étape
 
 
 [ti_marteau]
@@ -496,6 +599,9 @@ sous-titre:
 # note : tête de marteau + manche solide + 2 grandes plaques. Mine 3 blocs sur 3. Une tête de marteau coûte 8 unités de matériau
 titre: Le marteau lourd
 sous-titre:
+mine en 3 par 3 d'un seul coup
+tête de marteau, manche solide et 2 grandes plaques
+rien que la tête coûte 8 matériaux, prépare le portefeuille
 
 
 [ti_excavatrice]
@@ -504,6 +610,7 @@ sous-titre:
 # note : grande plaque + 2 manches solides + collier solide. La même chose pour la terre
 titre: La pelleteuse
 sous-titre:
+pareil que le marteau mais pour la terre, ton jardin a plus aucune chance
 
 
 [ti_veines]
@@ -512,6 +619,7 @@ sous-titre:
 # note : tête de marteau + manche solide + collier solide + grande plaque. Suit le filon au lieu de creuser un carré
 titre: Le marteau de veine
 sous-titre:
+il suit le filon tout seul au lieu de creuser un carré, le chien truffier du minerai
 
 
 [ti_grande_hache]
@@ -520,6 +628,7 @@ sous-titre:
 # note : grande tête de hache + manche solide + tête de pioche + collier solide. Abat l'arbre d'un coup
 titre: La hache large
 sous-titre:
+un coup et l'arbre entier tombe, idris elba peut aller se rhabiller
 
 
 [ti_faux]
@@ -528,6 +637,7 @@ sous-titre:
 # note : grande lame + 2 manches solides + collier solide. Récolte en zone, et le clic droit replante
 titre: La faux
 sous-titre:
+récolte toute une zone et clic droit replante derrière, l'agriculteur de l'année
 
 
 [ti_couperet]
@@ -536,6 +646,7 @@ sous-titre:
 # note : grande lame + 2 manches solides + grande plaque. Longue portée, gros dégâts, et fait parfois tomber la tête des mobs
 titre: Le fendoir
 sous-titre:
+énorme, longue portée, gros dégâts, et des fois la tête du mob vient avec
 
 
 [ti_arc_long]
@@ -544,6 +655,7 @@ sous-titre:
 # note : 2 branches d'arc + poignée + corde
 titre: L'arc long
 sous-titre:
+2 branches, une poignée et une corde, prends de la distance et vise bien
 
 
 [ti_javelot]
@@ -552,6 +664,7 @@ sous-titre:
 # note : petite lame + manche + branche d'arc + poignée d'arc. Se lance et se ramasse
 titre: Le javelot
 sous-titre:
+tu le lances, tu vas le chercher, tu recommences, ça fait le cardio
 
 
 [ti_forge]
@@ -561,6 +674,7 @@ sous-titre:
 # note : le succès se valide outil après outil
 titre: Les huit grands outils
 sous-titre:
+les huit grands outils fabriqués une fois chacun, le forgeron du village te vouvoie
 
 
 [ti_espadon]
@@ -569,6 +683,7 @@ sous-titre:
 # note : lame d'espadon + 2 manches. Lent, touche en zone et soigne un peu à chaque coup
 titre: L'espadon
 sous-titre:
+lent mais il touche tout le monde autour et te soigne un peu à chaque coup, cloud en pls
 
 
 [ti_lance]
@@ -577,6 +692,7 @@ sous-titre:
 # note : pointe de lance + 2 manches. Frappe de loin et perce l'armure
 titre: La lance
 sous-titre:
+une pointe et 2 manches, tu tapes de loin et ça passe à travers l'armure
 
 
 [ti_pique]
@@ -586,6 +702,7 @@ sous-titre:
 # note : pointe de lance + 2 manches solides. Frappe plusieurs cibles de loin, meilleure contre les créatures marines
 titre: La pique
 sous-titre:
+touche plusieurs mobs de loin, encore meilleure contre les bestioles marines, brochette de poisson
 
 
 [ti_morgenstern]
@@ -595,6 +712,7 @@ sous-titre:
 # note : grande plaque + 2 manches. Chaque coup d'affilée ajoute 8 % de dégâts, 40 % au plus
 titre: L'étoile du matin
 sous-titre:
+chaque coup d'affilée fait 8 pourcent de plus, jusqu'à 40, donc arrête surtout pas de taper
 
 
 [ti_gros_coup]
@@ -604,6 +722,7 @@ sous-titre:
 # note : le compte se fait sur les dégâts affichés de l'arme, pas sur un coup réel
 titre: Un coup énorme
 sous-titre:
+monte une arme avec 20 de dégâts affichés ou plus, pas besoin de taper quelqu'un pour vérifier, enfin tu peux
 
 
 [ti_etabli_retouche]
@@ -612,6 +731,8 @@ sous-titre:
 # note : 3 blocs de briques fondues et 4 pierres. En jeu, l'objet s'appelle juste « Établi ». Une éponge mouillée retire l'amélioration choisie : l'emplacement revient, les matériaux sont perdus
 titre: Retirer une amélioration
 sous-titre:
+3 blocs de briques fondues et 4 pierres, il s'appelle juste « Établi » en jeu fais gaffe
+mets ton outil et une éponge mouillée pour enlever une amélioration, la place revient mais les matériaux non
 
 
 [ti_venin]
@@ -621,6 +742,7 @@ sous-titre:
 # note : l'outil et une fiole de venin dans le fabricant de pièces rendent les pièces de l'outil
 titre: Démonter un outil
 sous-titre:
+l'outil et une fiole de venin dans le fabricant de pièces, il te rend les pièces, le recyclage c'est bien
 
 
 [ti_voyageur]
@@ -629,6 +751,7 @@ sous-titre:
 # note : à l'établi, avec un lingot de métal et du cuir. Léger, avec de la place pour les améliorations
 titre: L'équipement du voyageur
 sous-titre:
+du métal et du cuir à l'établi, léger et plein de place pour les améliorations, la tenue de rando
 
 
 [ti_bouclier_voyageur]
@@ -638,6 +761,7 @@ sous-titre:
 # note : bois et cuir
 titre: Le bouclier du voyageur
 sous-titre:
+du bois et du cuir, le premier bouclier du petit scout
 
 
 [ti_maille]
@@ -646,6 +770,7 @@ sous-titre:
 # note : une maille : 2 unités de matériau. Cuir au fabricant de pièces, métal dans la table de coulée
 titre: Les mailles
 sous-titre:
+2 matériaux la maille, le cuir se taille au fabricant et le métal se coule dans la table
 
 
 [ti_moule_plaque]
@@ -654,6 +779,7 @@ sous-titre:
 # note : les moules de plaques se taillent au fabricant de pièces, directement dans du sable : 1 sable en donne 4
 titre: Le moule d'une pièce d'armure
 sous-titre:
+les moules d'armure se taillent direct dans du sable au fabricant de pièces, 1 sable en donne 4
 
 
 [ti_plaques]
@@ -665,6 +791,10 @@ sous-titre:
 # note : une plaque et des mailles dans l'atelier. Plaque de casque : 3 lingots, de plastron : 6. 2 emplacements d'amélioration et 3 de défense par pièce
 titre: L'armure de plaques
 sous-titre:
+l'armure sur mesure
+1. coule la plaque, 3 lingots pour un casque, 6 pour un plastron
+2. ajoute les mailles dans l'atelier
+chaque pièce a 2 places d'amélioration et 3 de défense, amuse-toi
 
 
 [ti_bouclier_plaque]
@@ -673,6 +803,7 @@ sous-titre:
 # facultative
 titre: Le bouclier de plaques
 sous-titre:
+le bouclier en métal, celui qui va avec l'armure, le petit scout a grandi
 
 
 [ti_renforts]
@@ -681,6 +812,8 @@ sous-titre:
 # note : un modèle dans la table de coulée, un lingot de fer fondu dessus. 5 renforts de fer protègent des projectiles, 5 renforts de briques fondues du feu, 5 renforts d'or de la magie. Ils prennent un emplacement de défense
 titre: Les protections
 sous-titre:
+un modèle dans la table, un lingot de fer fondu dessus, et 5 renforts font une protection
+fer contre les projectiles, briques fondues contre le feu, or contre la magie
 
 
 [ti_rapide]
@@ -690,6 +823,7 @@ sous-titre:
 # note : 45 redstones sur des jambières, 3 niveaux au plus
 titre: Courir plus vite
 sous-titre:
+45 redstones sur tes jambières et tu cours plus vite, 3 niveaux maximum après c'est du dopage
 
 
 [ti_slime_ciel]
@@ -698,6 +832,7 @@ sous-titre:
 # note : slimes bleu clair. Ils apparaissent en surface, et surtout sur les îles du ciel
 titre: Les céletslimes
 sous-titre:
+des slimes bleu clair, y'en a sur les îles du ciel et des fois en surface, tapes-en trois
 
 
 [ti_livre_gadgets]
@@ -706,6 +841,7 @@ sous-titre:
 # note : il est aussi dans le Tome akashique : le sortir du tome suffit
 titre: Le livre des gadgets
 sous-titre:
+sors le livre des gadgets du tome akashique, y'a plein de trucs rigolos dedans
 
 
 [ti_ile_ciel]
@@ -714,6 +850,8 @@ sous-titre:
 # note : îles flottantes au-dessus des océans, plages, rivières, montagnes, badlands, collines, taïgas et forêts. Seulement dans les terrains jamais visités avant l'ajout du mod
 titre: Une île dans le ciel
 sous-titre:
+lève la tête, y'a des îles qui flottent au-dessus de l'océan, des montagnes ou des forêts
+que dans les terrains où personne est allé avant l'ajout du mod, donc pars loin
 
 
 [ti_ile_terre]
@@ -723,6 +861,7 @@ sous-titre:
 # note : posée sur l'océan, verte ou bleue. Terrains neufs seulement
 titre: Une île de slime en mer
 sous-titre:
+une île toute gluante posée sur l'océan, verte ou bleue, seulement dans les terrains neufs, prends un bateau
 
 
 [ti_ile_argile]
@@ -732,6 +871,7 @@ sous-titre:
 # note : une île du ciel sur cinq. Les terracubes y vivent
 titre: L'île d'argile
 sous-titre:
+une île du ciel sur cinq est en argile avec des terracubes dessus, lève la tête et insiste
 
 
 [ti_geode_terre]
@@ -740,6 +880,8 @@ sous-titre:
 # note : sous terre, dans les terrains neufs. Utilisé avec l'éponge mouillée, le cristal vert récupère une amélioration de défense au lieu de la perdre
 titre: Les géodes de cristal vert
 sous-titre:
+du cristal vert sous terre dans les terrains neufs
+avec l'éponge mouillée il te rend une amélioration de défense au lieu de la perdre, garde-les
 
 
 [ti_geode_ciel]
@@ -748,6 +890,8 @@ sous-titre:
 # note : plus profondes, jusque vers Y −40, jamais sous les océans, plages et rivières. Le cristal bleu et l'éponge mouillée récupèrent une amélioration classique
 titre: Les géodes de cristal bleu
 sous-titre:
+du cristal bleu, plus profond, jamais sous l'océan ni les plages
+avec l'éponge mouillée tu récupères une amélioration classique
 
 
 [ti_slimesteel]
@@ -756,6 +900,7 @@ sous-titre:
 # note : 1 lingot de fer, 1 boule de céletslime et 1 brique fondue donnent 2 lingots. Les trois fondent ensemble dans la fonderie
 titre: L'acierslime
 sous-titre:
+1 fer, 1 boule de céletslime et 1 brique fondue ensemble dans la fonderie, 2 lingots qui rebondissent
 
 
 [ti_surrenfort]
@@ -765,6 +910,7 @@ sous-titre:
 # note : une vitre d'obsidienne et de l'acierslime fondu dans la table de coulée. 4 par niveau, 5 niveaux au plus. Durabilité
 titre: Le sur-renfort
 sous-titre:
+une vitre d'obsidienne et de l'acierslime fondu dessus, 4 par niveau et 5 niveaux, ta pioche te survivra
 
 
 [ti_double_saut]
@@ -774,6 +920,7 @@ sous-titre:
 # note : sur des bottes : 2 pistons, un bloc de céletslime et 2 membranes de phantom. 2 niveaux au plus. Prend l'emplacement de capacité
 titre: Le double saut
 sous-titre:
+2 pistons, un bloc de céletslime et 2 membranes de phantom sur tes bottes, tu sautes en l'air une deuxième fois, normal
 
 
 [ti_suit]
@@ -782,6 +929,9 @@ sous-titre:
 # note : du slime fondu versé dans le bassin sur une base taillée au fabricant de pièces : lacets pour les bottes, carapace pour les jambes, cage thoracique pour le torse. Le casque se coule sur un crâne
 titre: La combinaison de slime
 sous-titre:
+une armure entière en slime, ça protège pas énormément mais qu'est-ce qu'on rigole
+taille les bases au fabricant de pièces, lacets, carapace et cage thoracique, puis verse du slime fondu dessus dans le bassin
+pour le casque tu verses sur un crâne
 
 
 [ti_crane]
@@ -791,6 +941,7 @@ sous-titre:
 # note : le succès demande un casque de chaque sorte de crâne
 titre: Les casques à crâne
 sous-titre:
+un casque de slime sur chaque sorte de crâne, faudra toutes les têtes, la collection la plus glauque du serveur
 
 
 [ti_sac_cochon]
@@ -800,6 +951,7 @@ sous-titre:
 # note : une selle dans la table de coulée, avec 4 boules de céletslime fondues. Clic droit sur la créature
 titre: Porter un mob sur le dos
 sous-titre:
+une selle et 4 boules de céletslime fondues dans la table, puis clic droit sur un cochon, il monte sur ton dos, oui
 
 
 [ti_baton_ciel]
@@ -809,6 +961,7 @@ sous-titre:
 # note : cristaux bleus, orrose et bûches de célébène, les arbres des îles du ciel
 titre: Le bâton du ciel
 sous-titre:
+cristaux bleus, orrose et bûches de célébène, les arbres des îles du ciel, gandalf valide
 
 
 [ti_anciens]
@@ -818,6 +971,8 @@ sous-titre:
 # note : ils ne se fabriquent pas : on les trouve dans des coffres, sur certains mobs, ou chez le marchand ambulant. Leurs matériaux sont tirés au hasard et leurs pièces ne se changent pas. Quatre à trouver
 titre: Les outils anciens
 sous-titre:
+ça se fabrique pas, faut les trouver dans des coffres, sur des mobs ou chez le marchand ambulant
+les matériaux sont au hasard et tu peux pas changer les pièces, y'en a quatre à choper
 
 
 [ti_create_clef]
@@ -827,6 +982,7 @@ sous-titre:
 # note : dans l'atelier avec l'outil. Prend l'emplacement de capacité
 titre: La clé de Create dans l'outil
 sous-titre:
+la clé de create direct dans ton outil, un objet de moins à trimballer, elle prend la place de capacité
 
 
 [ti_create_lunettes]
@@ -836,6 +992,7 @@ sous-titre:
 # note : n'importe quel casque Tinkers, et ça ne coûte aucun emplacement
 titre: Les lunettes d'ingénieur sur le casque
 sous-titre:
+colle les lunettes d'ingénieur sur n'importe quel casque tinkers, ça coûte aucune place, y'a aucune raison de pas le faire
 
 
 [ti_create_plongee]
@@ -845,6 +1002,9 @@ sous-titre:
 # note : casque : casque de plongée en cuivre, plaque de cuivre et algue. Bottes : 2 alliages d'andésite et 2 pépites de fer
 titre: Le masque et les semelles de plongée
 sous-titre:
+casque : casque de plongée en cuivre, une plaque de cuivre et une algue
+bottes : 2 alliages d'andésite et 2 pépites de fer
+et hop tu marches au fond de l'eau
 
 
 [ti_cobalt]
@@ -853,6 +1013,7 @@ sous-titre:
 # note : dans le Nether, surtout entre Y 8 et Y 32. Fond à 950° : lave obligatoire
 titre: Le cobalt
 sous-titre:
+descends entre 8 et 32 en hauteur dans le nether, c'est là qu'il est, et il fond qu'à la lave
 
 
 [ti_cobalt_outil]
@@ -861,6 +1022,7 @@ sous-titre:
 # note : les pièces en cobalt ne se fabriquent qu'à partir du palier 2
 titre: Un outil en cobalt
 sous-titre:
+tu viens de passer palier 2, le cobalt est à toi, coule-toi une tête et sens la différence
 
 
 [ti_tranchant]
@@ -869,6 +1031,7 @@ sous-titre:
 # note : 36 quartz par niveau de Tranchant. 25 poudres de blaze pour Enflammé
 titre: Tranchant et feu
 sous-titre:
+36 quartz par niveau de tranchant, et 25 poudres de blaze pour enflammer tes cibles, barbecue gratuit
 
 
 [ti_metaux_p2]
@@ -877,6 +1040,7 @@ sous-titre:
 # note : mithril, or de blaze, fer cramoisi, iesnium et carminite se taillent directement au fabricant de pièces
 titre: Les métaux du palier 2
 sous-titre:
+mithril, or de blaze, fer cramoisi, iesnium et carminite, tout ça se taille direct au fabricant sans rien fondre
 
 
 [ti_ile_sang]
@@ -886,6 +1050,7 @@ sous-titre:
 # note : posée sur l'océan de lave du Nether. Terrains neufs seulement
 titre: L'île de sang
 sous-titre:
+une île posée sur l'océan de lave du nether, que dans les terrains neufs, ambiance vacances en enfer
 
 
 [ti_ichor]
@@ -894,6 +1059,8 @@ sous-titre:
 # note : dans le haut du Nether, terrains neufs seulement. Le cristal orange et l'éponge mouillée récupèrent une capacité
 titre: Les géodes d'ichor
 sous-titre:
+du cristal orange tout en haut du nether, dans les terrains neufs
+avec l'éponge mouillée il te rend une capacité sans la perdre
 
 
 [ti_mortier_nether]
@@ -902,6 +1069,7 @@ sous-titre:
 # note : crème de magma + sable ou terre des âmes + gravier
 titre: Le coulis du Nether
 sous-titre:
+crème de magma, sable ou terre des âmes et gravier, la même boue qu'avant mais de mauvaise humeur
 
 
 [ti_brique_nether]
@@ -910,6 +1078,7 @@ sous-titre:
 # note : le coulis du Nether passe au four
 titre: Les briques calcinées
 sous-titre:
+le coulis du nether au four, des briques noires, on refait tout mais en plus stylé
 
 
 [ti_livre_foundry]
@@ -918,6 +1087,7 @@ sous-titre:
 # note : il est aussi dans le Tome akashique : le sortir du tome suffit
 titre: Le livre de la grande fonderie
 sous-titre:
+sors « Fonderie fantastique » du tome akashique, t'as même pas besoin de le lire, mais lis-le
 
 
 [ti_alliageur]
@@ -926,6 +1096,7 @@ sous-titre:
 # note : 5 briques calcinées et une jauge calcinée. Mélange les liquides des réservoirs collés autour de lui, sans fonderie
 titre: L'alliageur
 sous-titre:
+5 briques calcinées et une jauge calcinée, colle-lui des réservoirs autour et il mélange leurs liquides, pas besoin de fonderie
 
 
 [ti_table_brulee]
@@ -935,6 +1106,7 @@ sous-titre:
 # après : ti_alliageur
 titre: La table et le bassin calcinés
 sous-titre:
+la table, le bassin et le robinet version nether, le même boulot en noir
 
 
 [ti_sang_blaze]
@@ -943,6 +1115,10 @@ sous-titre:
 # note : un blaze qui tombe dans la fonderie en donne. Le meilleur carburant : 1500°. Remplir un réservoir entier puis le ramasser
 titre: Le sang flamboyant
 sous-titre:
+le meilleur carburant du mod, 1500 degrés
+1. fais tomber un blaze dans ta fonderie, désolé pour lui
+2. remplis un réservoir entier de son sang
+3. casse le réservoir et ramasse-le pour valider
 
 
 [ti_cinderslime]
@@ -952,6 +1128,7 @@ sous-titre:
 # note : or, ichor et brique calcinée fondus ensemble
 titre: Le scorieslime
 sous-titre:
+or, ichor et brique calcinée fondus ensemble, un slime qui sort de l'enfer
 
 
 [ti_encyclopedie]
@@ -961,6 +1138,7 @@ sous-titre:
 # note : tous les livres en un. Elle est aussi dans le Tome akashique
 titre: L'encyclopédie
 sous-titre:
+tous les livres du mod en un seul, elle est aussi dans ton tome akashique, t'as fini tes études
 
 
 [ti_extendo]
@@ -970,6 +1148,8 @@ sous-titre:
 # note : 2 extensions de bras, une petite et une grande roue dentée sur un plastron. 3 blocs de portée en plus, mais les attaques font moitié moins de dégâts. Prend 2 emplacements
 titre: Le bras rallongé
 sous-titre:
+2 extensions de bras et 2 roues dentées sur un plastron, 3 blocs de portée en plus
+mais tu tapes moitié moins fort et ça prend 2 places, parfait pour construire, nul pour se battre
 
 
 [ti_dorsal]
@@ -979,6 +1159,7 @@ sous-titre:
 # note : plaque de laiton, courroie, plaque de fer et alliage d'andésite. Prend l'emplacement de capacité
 titre: Le réservoir d'air sur le plastron
 sous-titre:
+plaque de laiton, courroie, plaque de fer et alliage d'andésite, ton plastron garde de l'air dans le dos, ça prend la place de capacité
 
 
 [ti_broyage]
@@ -988,6 +1169,7 @@ sous-titre:
 # note : 2 roues de broyage, un lingot et 2 roues dentées sur une pioche : les minerais sortent déjà broyés. 25 % moins rapide
 titre: La pioche qui broie
 sous-titre:
+2 roues de broyage, un lingot et 2 roues dentées sur ta pioche, les minerais sortent déjà broyés, un quart moins vite mais t'as zappé toute l'usine
 
 
 [ti_foundry_controleur]
@@ -996,6 +1178,10 @@ sous-titre:
 # note : même nom en jeu que l'autre contrôleur, mais en briques calcinées : un bloc de briques calcinées dans le bassin, et un bloc entier d'obsidienne fondue dessus. L'obsidienne se fait aussi dans l'alliageur avec de l'eau et de la lave
 titre: Le contrôleur de la grande fonderie
 sous-titre:
+le même nom que l'autre contrôleur mais en noir
+1. un bloc de briques calcinées dans le bassin
+2. un bloc entier d'obsidienne fondue dessus
+si t'as pas d'obsidienne, l'alliageur en fait avec de l'eau et de la lave
 
 
 [ti_foundry]
@@ -1004,6 +1190,8 @@ sous-titre:
 # note : même forme que la fonderie, tout en briques calcinées. Elle ne fait pas les alliages, mais chaque minerai donne en plus un second liquide : du diamant avec le cobalt, par exemple
 titre: Allumer la grande fonderie
 sous-titre:
+la même boîte que la fonderie mais tout en briques calcinées
+elle fait pas les alliages par contre chaque minerai te donne un deuxième liquide en bonus, du diamant avec le cobalt par exemple, donc garde les deux
 
 
 [ti_manyullyn]
@@ -1012,6 +1200,7 @@ sous-titre:
 # note : 3 cobalts pour 1 débris antique, fondus dans la fonderie. Le débris fond à 1175° : sang flamboyant obligatoire
 titre: La manyulline
 sous-titre:
+3 cobalts pour 1 débris antique dans la fonderie, et faut du sang flamboyant sinon le débris fond pas, le violet de la victoire
 
 
 [ti_hepatizon]
@@ -1020,6 +1209,7 @@ sous-titre:
 # note : 2 cuivres, 1 cobalt et 1 quartz
 titre: L'hépatizon
 sous-titre:
+2 cuivres, 1 cobalt et 1 quartz, moins connu mais il mérite sa chance
 
 
 [ti_reine]
@@ -1028,6 +1218,7 @@ sous-titre:
 # note : 1 cobalt, 1 or et 1 crème de magma
 titre: Le reineslime
 sous-titre:
+1 cobalt, 1 or et 1 crème de magma, un métal qui colle un peu aux doigts
 
 
 [ti_metaux_p3]
@@ -1036,6 +1227,7 @@ sous-titre:
 # note : nethersteel, pyrium, cloggrum, froststeel, utherium, thallasium, terminite, aeternium… se taillent au fabricant de pièces
 titre: Les métaux du palier 3
 sous-titre:
+nethersteel, pyrium, cloggrum, froststeel, utherium et compagnie, tous les métaux des nouvelles dimensions se taillent au fabricant de pièces
 
 
 [ti_maitre]
@@ -1045,6 +1237,7 @@ sous-titre:
 # note : le succès montre la liste des matériaux dans l'écran des progrès
 titre: Le maître des matériaux
 sous-titre:
+un outil dans chaque matériau demandé, la liste est dans l'écran des progrès, à ce niveau c'est une addiction
 
 
 [ti_netherite]
@@ -1052,6 +1245,7 @@ sous-titre:
 # après : ti_manyullyn
 titre: Un outil qui mine tout
 sous-titre:
+un outil assez fort pour tout miner, plus un seul bloc te dit non, enfin sauf la bedrock
 
 
 [ti_lanternes]
@@ -1061,6 +1255,7 @@ sous-titre:
 # note : 64 lanternes, chacune remplie de 50 unités de manyulline fondue. Pour le plaisir
 titre: Un stock de lanternes hors de prix
 sous-titre:
+64 lanternes remplies de manyulline fondue, ça sert à rien, c'est hors de prix, c'est magnifique
 
 
 [ti_ile_ender]
@@ -1070,6 +1265,7 @@ sous-titre:
 # note : dans l'End, sur les îles extérieures. Terrains neufs seulement
 titre: L'île d'ender
 sous-titre:
+une île sur les îles extérieures de l'end, terrains neufs seulement, le slime violet te salue
 
 
 [ti_cristal_ender]
@@ -1079,6 +1275,8 @@ sous-titre:
 # note : dans l'End. Le cristal violet et l'éponge mouillée récupèrent n'importe quelle amélioration
 titre: Les géodes d'ender
 sous-titre:
+le cristal violet de l'end
+avec l'éponge mouillée il récupère n'importe quelle amélioration, le meilleur des quatre
 
 
 [ti_slimes]
@@ -1087,6 +1285,7 @@ sous-titre:
 # facultative
 titre: Tous les slimes
 sous-titre:
+une boule de slime de chaque sorte, tes poches vont coller pendant une semaine
 
 
 [ti_incassable]
@@ -1097,6 +1296,7 @@ sous-titre:
 # note : 2 carapaces de shulker, un souffle de dragon et 2 netherites. L'outil ne s'use plus jamais. Prend l'emplacement de capacité
 titre: L'outil incassable
 sous-titre:
+2 carapaces de shulker, un souffle de dragon et 2 netherites, et ton outil s'use plus jamais, il prend la place de capacité mais franchement ça vaut
 
 
 [ti_ailes]
@@ -1105,6 +1305,8 @@ sous-titre:
 # note : une paire d'élytres dans l'atelier avec un plastron Tinkers. Prend 2 emplacements de capacité : il faut en gagner un
 titre: Des ailes sur le plastron
 sous-titre:
+tes élytres direct sur ton plastron tinkers, armure et vol en même temps
+ça demande 2 places de capacité donc faut en gagner une avant
 
 
 [ti_slimelytra]
@@ -1114,6 +1316,7 @@ sous-titre:
 # note : une paire d'élytres dans le bassin, et du slime fondu versé dessus
 titre: Les ailes de slime
 sous-titre:
+des élytres dans le bassin et du slime fondu dessus, tu voles et tu rebondis
 
 
 [ti_metaux_p4]
@@ -1122,6 +1325,7 @@ sous-titre:
 # note : zanite, gravitite, acier tyrien, deepsilver, golem steel, aethersent… se taillent au fabricant de pièces
 titre: Les matériaux du palier 4
 sous-titre:
+zanite, gravitite, acier tyrien, deepsilver, golem steel et compagnie, les derniers matériaux du mod, taille-les au fabricant de pièces
 
 
 [ti_fin]
@@ -1130,4 +1334,5 @@ sous-titre:
 # note : un outil au niveau 5, avec tous ses emplacements remplis
 titre: L'outil parfait
 sous-titre:
+un outil niveau 5 avec toutes ses places remplies, donne-lui un nom il fait partie de la famille mtn
 

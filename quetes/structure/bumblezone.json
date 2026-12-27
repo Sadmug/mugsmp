@@ -114,7 +114,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "the_bumblezone:beehemoth/tamed_beehemoth",
+     "Apprivoiser un béhémoth"
     ]
    ],
    "xp": 60,
@@ -403,7 +405,9 @@
    ],
    "taches": [
     [
-     "check"
+     "structure",
+     "the_bumblezone:cell_maze",
+     "Entrer dans le labyrinthe d'alvéoles"
     ]
    ],
    "xp": 60,
@@ -439,7 +443,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "the_bumblezone:the_queens_desire/the_beginning",
+     "Faire un premier échange avec la reine"
     ]
    ],
    "xp": 100,
@@ -703,6 +709,1883 @@
    "xp": 200,
    "note": "récompense white_arena_victory",
    "forme": "hexagon"
+  },
+  {
+   "cle": "bz_canon_plein",
+   "repere": "Une volée d'abeilles",
+   "icone": "the_bumblezone:bee_cannon",
+   "x": -8,
+   "y": -4,
+   "apres": [
+    "bz_canon"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:tools/bee_cannon_full",
+     "Charger et tirer un canon plein d'abeilles"
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "bz_cristaux_pleins",
+   "repere": "Une volée de cristaux",
+   "icone": "the_bumblezone:crystal_cannon",
+   "x": -10,
+   "y": -4,
+   "apres": [
+    "bz_canon_cristal",
+    "bz_canon_plein"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:tools/cystal_cannon_full",
+     "Charger et tirer un canon plein de cristaux"
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "bz_lance_poison",
+   "repere": "La lance empoisonnée",
+   "icone": "the_bumblezone:stinger_spear",
+   "x": -6,
+   "y": -2,
+   "apres": [
+    "bz_lance"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:stinger_spear/stinger_spear_poisoning",
+     "Empoisonner une cible avec la lance"
+    ]
+   ],
+   "xp": 50,
+   "note": "lance avec l'enchantement Neurotoxine"
+  },
+  {
+   "cle": "bz_lance_paralysie",
+   "repere": "La lance paralysante",
+   "icone": "the_bumblezone:stinger_spear",
+   "x": -8,
+   "y": -2,
+   "apres": [
+    "bz_lance_poison"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:stinger_spear/stinger_spear_paralyzing",
+     "Paralyser une cible avec la lance"
+    ]
+   ],
+   "xp": 60,
+   "note": "lance avec l'enchantement Neurotoxine"
+  },
+  {
+   "cle": "bz_lance_loin",
+   "repere": "Le lancer longue distance",
+   "icone": "the_bumblezone:stinger_spear",
+   "x": -10,
+   "y": -2,
+   "apres": [
+    "bz_lance_paralysie"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:stinger_spear/stinger_spear_long_range_kill",
+     "Tuer une créature de très loin avec la lance"
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "bz_armure",
+   "repere": "La guerrière abeille",
+   "icone": "the_bumblezone:stingless_bee_helmet_1",
+   "x": 15,
+   "y": -4,
+   "apres": [
+    "bz_casque",
+    "bz_plastron",
+    "bz_jambieres",
+    "bz_bottes",
+    "bz_lance"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:armor/warrior_bee",
+     "Avoir les quatre pièces et la lance à dard"
+    ]
+   ],
+   "xp": 150,
+   "note": "les quatre pièces d'armure d'abeille et la lance"
+  },
+  {
+   "cle": "bz_vol",
+   "repere": "Le vol du bourdon",
+   "icone": "the_bumblezone:bumble_bee_chestplate_1",
+   "x": 17,
+   "y": -4,
+   "apres": [
+    "bz_armure"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:armor/bumble_bee_chestplate_max_flight",
+     "Voler avec trois autres pièces portées"
+    ]
+   ],
+   "xp": 80,
+   "note": "plastron de bourdon et au moins trois autres pièces ou accessoires d'abeille"
+  },
+  {
+   "cle": "bz_vision",
+   "repere": "La vision des abeilles",
+   "icone": "the_bumblezone:stingless_bee_helmet_2",
+   "x": 19,
+   "y": -4,
+   "apres": [
+    "bz_armure"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:armor/stingless_bee_helmet_super_sight",
+     "Repérer 50 abeilles à la fois"
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "bz_charpentiere",
+   "repere": "L'abeille charpentière",
+   "icone": "the_bumblezone:carpenter_bee_boots_1",
+   "x": 21,
+   "y": -4,
+   "apres": [
+    "bz_armure"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:armor/carpenter_bee_boots_mined_blocks",
+     "Creuser 64 blocs accroupi avec les bottes"
+    ]
+   ],
+   "xp": 80,
+   "note": "bûches, feuilles ou rayons ; accroupi avec les bottes"
+  },
+  {
+   "cle": "bz_reine_beehemoth",
+   "repere": "La reine béhémoth",
+   "icone": "the_bumblezone:beehemoth_spawn_egg",
+   "x": 0,
+   "y": -4,
+   "apres": [
+    "bz_beehemoth"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:beehemoth/queen_beehemoth",
+     "Atteindre l'amitié maximale avec un béhémoth"
+    ]
+   ],
+   "xp": 200,
+   "note": "1000 points d'amitié"
+  },
+  {
+   "cle": "bz_bouclier_max",
+   "repere": "Le bouclier renforcé",
+   "icone": "the_bumblezone:honey_crystal_shield",
+   "x": 8,
+   "y": 2,
+   "apres": [
+    "bz_bouclier"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:honey_crystal_shield/obtain_maxed_honey_crystal_shield",
+     "Forger le bouclier le plus solide"
+    ]
+   ],
+   "xp": 80,
+   "note": "réparations répétées à l'enclume"
+  },
+  {
+   "cle": "bz_boire_gelee",
+   "repere": "Boire la gelée royale",
+   "icone": "the_bumblezone:royal_jelly_bottle",
+   "x": 12,
+   "y": 2,
+   "apres": [
+    "bz_gelee"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:honey_bucket/drink_royal_jelly_bottle",
+     "Boire une bouteille de gelée royale"
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "bz_toile_redstone",
+   "repere": "La toile de miel redstone",
+   "icone": "the_bumblezone:redstone_honey_web",
+   "x": 8,
+   "y": 4,
+   "apres": [
+    "bz_toile"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:redstone_honey_web",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "toile de miel et redstone ; donne un signal quand on la traverse"
+  },
+  {
+   "cle": "bz_fleur_grande",
+   "repere": "Faire pousser la fleur",
+   "icone": "the_bumblezone:crystalline_flower",
+   "x": 10,
+   "y": 4,
+   "apres": [
+    "bz_fleur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:crystalline_flower/grow_crystalline_flower",
+     "Faire grandir la fleur au maximum"
+    ]
+   ],
+   "xp": 100,
+   "note": "clic droit sur la fleur ; lui donner objets et expérience"
+  },
+  {
+   "cle": "bz_fleur_livre",
+   "repere": "Enchanter avec la fleur",
+   "icone": "minecraft:enchanted_book",
+   "x": 12,
+   "y": 4,
+   "apres": [
+    "bz_fleur_grande"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:crystalline_flower/enchant_crystalline_flower",
+     "Enchanter un livre avec la fleur"
+    ]
+   ],
+   "xp": 100,
+   "note": "enchantement qui coûte au moins 5 étages de la fleur"
+  },
+  {
+   "cle": "bz_nid",
+   "repere": "Fabriquer un nid",
+   "icone": "minecraft:bee_nest",
+   "x": -6,
+   "y": 2,
+   "apres": [
+    "bz_cire_ruche"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:combs_and_wax/craft_beeswax_to_beehive",
+     "Fabriquer un nid d'abeilles"
+    ]
+   ],
+   "xp": 40,
+   "note": "cire de ruche et rayon de miel"
+  },
+  {
+   "cle": "bz_sculpter",
+   "repere": "Sculpter la cire",
+   "icone": "the_bumblezone:carvable_wax",
+   "x": -8,
+   "y": 2,
+   "apres": [
+    "bz_cire"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:combs_and_wax/carve_carvable_wax",
+     "Voir toutes les sculptures de la cire"
+    ]
+   ],
+   "xp": 50,
+   "note": "cisailles ou épée sur la cire à sculpter"
+  },
+  {
+   "cle": "bz_sculpter_ancienne",
+   "repere": "La cire ancienne",
+   "icone": "the_bumblezone:ancient_wax_bricks",
+   "x": -10,
+   "y": 2,
+   "apres": [
+    "bz_sculpter"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:combs_and_wax/carve_ancient_wax",
+     "Sculpter de la cire ancienne"
+    ]
+   ],
+   "xp": 50
+  },
+  {
+   "cle": "bz_bougie_potion",
+   "repere": "La bougie à potion",
+   "icone": "the_bumblezone:potion_candle",
+   "x": -4,
+   "y": 4,
+   "apres": [
+    "bz_bougie"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:potion_candle",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "diffuse l'effet d'une potion autour d'elle"
+  },
+  {
+   "cle": "bz_bougie_melange",
+   "repere": "Le mélange de potions",
+   "icone": "the_bumblezone:potion_candle",
+   "x": -6,
+   "y": 4,
+   "apres": [
+    "bz_bougie_potion"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:candles/multi_potion_potion_candle",
+     "Fabriquer une bougie avec 2 potions ou plus"
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "bz_bougie_ame",
+   "repere": "La flamme bleue",
+   "icone": "the_bumblezone:super_candle_light_blue",
+   "x": -8,
+   "y": 4,
+   "apres": [
+    "bz_bougie"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:candles/light_soul_super_candle",
+     "Donner une flamme bleue à une bougie"
+    ]
+   ],
+   "xp": 40,
+   "note": "poser la bougie juste au-dessus de sable des âmes ou de terre des âmes, puis l'allumer"
+  },
+  {
+   "cle": "bz_bougies",
+   "repere": "Toutes les bougies",
+   "icone": "the_bumblezone:super_candle_red",
+   "x": -10,
+   "y": 4,
+   "apres": [
+    "bz_bougie_ame"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:candles/obtain_all_colored_super_candles",
+     "Avoir les 17 super bougies"
+    ]
+   ],
+   "xp": 100
+  },
+  {
+   "cle": "bz_tas",
+   "repere": "Le tas de pollen",
+   "icone": "the_bumblezone:pile_of_pollen",
+   "x": -10,
+   "y": 6,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:pile_of_pollen",
+     4
+    ]
+   ],
+   "xp": 20
+  },
+  {
+   "cle": "bz_cache",
+   "repere": "Se cacher dans le pollen",
+   "icone": "the_bumblezone:pile_of_pollen",
+   "x": -8,
+   "y": 6,
+   "apres": [
+    "bz_tas"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:pollen_pile/hide_in_pollen_pile",
+     "Se cacher dans un gros tas de pollen"
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "bz_fouille",
+   "repere": "Le pollen suspect",
+   "icone": "minecraft:brush",
+   "x": -6,
+   "y": 6,
+   "apres": [
+    "bz_cache"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:pollen_pile/brush_pollen_pollen_suspicious",
+     "Brosser les six tas de pollen suspects"
+    ]
+   ],
+   "xp": 100,
+   "note": "le succès demande les six sortes de pollen suspect"
+  },
+  {
+   "cle": "bz_polliniser",
+   "repere": "Polliniser une abeille",
+   "icone": "the_bumblezone:pollen_puff",
+   "x": -4,
+   "y": 6,
+   "apres": [
+    "bz_fouille"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:pollen_puff/pollen_puff_pollinate_bee",
+     "Lancer du pollen sur une abeille"
+    ]
+   ],
+   "xp": 30
+  },
+  {
+   "cle": "bz_mallette",
+   "repere": "La mallette bourdonnante",
+   "icone": "the_bumblezone:buzzing_briefcase",
+   "x": -2,
+   "y": 6,
+   "apres": [
+    "bz_polliniser"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:buzzing_briefcase",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres de la Bumblezone, pêche et reine des abeilles"
+  },
+  {
+   "cle": "bz_variantes",
+   "repere": "Quatorze abeilles rares",
+   "icone": "the_bumblezone:variant_bee_spawn_egg",
+   "x": 0,
+   "y": 6,
+   "apres": [
+    "bz_mallette"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:bees/variant_bee_briefcase_capture",
+     "Capturer 14 abeilles rares dans la mallette"
+    ]
+   ],
+   "xp": 120,
+   "note": "14 abeilles variantes dans une seule mallette"
+  },
+  {
+   "cle": "bz_coiffe",
+   "repere": "La coiffe de fleurs",
+   "icone": "the_bumblezone:flower_headwear",
+   "x": 2,
+   "y": 6,
+   "apres": [
+    "bz_variantes"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:flower_headwear",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "casque en cuir et fleurs ; attire les abeilles et protège dans le labyrinthe d'alvéoles"
+  },
+  {
+   "cle": "bz_rootmin",
+   "repere": "Le Rootmin",
+   "icone": "the_bumblezone:rootmin_spawn_egg",
+   "x": 4,
+   "y": 6,
+   "apres": [
+    "bz_coiffe"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:rootmin/rootmin_flower_swap",
+     "Changer la fleur d'un Rootmin"
+    ]
+   ],
+   "xp": 50,
+   "note": "avec une pièce d'armure d'abeille, clic droit fleur en main"
+  },
+  {
+   "cle": "bz_slime",
+   "repere": "Le slime de miel",
+   "icone": "the_bumblezone:honey_slime_spawn_egg",
+   "x": 6,
+   "y": 6,
+   "apres": [
+    "bz_rootmin"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:honey_slime/honey_slime_harvest",
+     "Récolter le miel d'un slime de miel"
+    ]
+   ],
+   "xp": 40
+  },
+  {
+   "cle": "bz_rideau",
+   "repere": "Le rideau de ficelle",
+   "icone": "the_bumblezone:string_curtain_white",
+   "x": 8,
+   "y": 6,
+   "apres": [
+    "bz_slime"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:decor/craft_string_curtain_recipe",
+     "Fabriquer un rideau de ficelle"
+    ]
+   ],
+   "xp": 30,
+   "note": "bloque les abeilles"
+  },
+  {
+   "cle": "bz_peche",
+   "repere": "La pêche dans la ruche",
+   "icone": "minecraft:fishing_rod",
+   "x": 10,
+   "y": 6,
+   "apres": [
+    "bz_rideau"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:tools/fish_rare_loot",
+     "Pêcher un butin rare dans la Bumblezone"
+    ]
+   ],
+   "xp": 80
+  },
+  {
+   "cle": "bz_sortie",
+   "repere": "Sortir de la ruche",
+   "icone": "minecraft:ender_pearl",
+   "x": 12,
+   "y": 6,
+   "apres": [
+    "bz_peche"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:teleportation/teleport_out_of_bumblezone",
+     "Quitter la Bumblezone par le haut ou le bas"
+    ]
+   ],
+   "xp": 30,
+   "note": "passer tout en haut ou tout en bas de la dimension"
+  },
+  {
+   "cle": "bz_d_back_in_action",
+   "repere": "Sauver les abeilles",
+   "icone": "the_bumblezone:bee_stinger",
+   "x": 9.0,
+   "y": -18.7,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/back_in_action",
+     "Rendre leur dard à 12 abeilles"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false,
+   "note": "dard en main sur une abeille qui vient de piquer"
+  },
+  {
+   "cle": "bz_d_crazy_trader",
+   "repere": "La folie du troc",
+   "icone": "the_bumblezone:honey_cocoon",
+   "x": 11.18,
+   "y": -18.27,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/crazy_trader",
+     "Faire 128 échanges avec la reine"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_fighting_the_swarm",
+   "repere": "Contre les nuées",
+   "icone": "minecraft:infested_stone",
+   "x": 13.03,
+   "y": -17.03,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/fighting_the_swarm",
+     "Tuer 8 poissons d'argent"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_flooding_the_housing_market",
+   "repere": "Le marché du logement",
+   "icone": "minecraft:beehive",
+   "x": 14.27,
+   "y": -15.18,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/flooding_the_housing_market",
+     "Fabriquer 6 ruches ou nids"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_honey_drunk",
+   "repere": "Ivre de miel",
+   "icone": "minecraft:honey_bottle",
+   "x": 14.7,
+   "y": -13.0,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/honey_drunk",
+     "Boire 8 bouteilles de miel"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_hungry_hungry_bees",
+   "repere": "Les abeilles affamées",
+   "icone": "the_bumblezone:sugar_water_bottle",
+   "x": 14.27,
+   "y": -10.82,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/hungry_hungry_bees",
+     "Nourrir des abeilles 48 fois"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false,
+   "note": "eau sucrée ou aliments au miel"
+  },
+  {
+   "cle": "bz_d_love_bees",
+   "repere": "L'amour des abeilles",
+   "icone": "minecraft:dandelion",
+   "x": 13.03,
+   "y": -8.97,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/love_bees",
+     "Faire naître 8 bébés abeilles"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_otherworldly_mites",
+   "repere": "Les mites d'ailleurs",
+   "icone": "minecraft:ender_pearl",
+   "x": 11.18,
+   "y": -7.73,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/otherworldly_mites",
+     "Tuer 4 endermites"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_peak_inefficiency",
+   "repere": "Le comble de l'inefficacité",
+   "icone": "minecraft:nether_star",
+   "x": 9.0,
+   "y": -7.3,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/peak_inefficiency",
+     "Tuer un Wither avec la lance à dard"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_poison_warfare",
+   "repere": "La guerre du poison",
+   "icone": "the_bumblezone:bee_stinger",
+   "x": 6.82,
+   "y": -7.73,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/poison_warfare",
+     "Tirer 32 dards à l'arc ou à l'arbalète"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_pollen_fight",
+   "repere": "La bataille de pollen",
+   "icone": "the_bumblezone:pollen_puff",
+   "x": 4.97,
+   "y": -8.97,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/pollen_fight",
+     "Toucher 24 cibles avec du pollen"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_slimy_mitosis",
+   "repere": "La mitose gluante",
+   "icone": "the_bumblezone:honey_slime_spawn_egg",
+   "x": 3.73,
+   "y": -10.82,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/slimy_mitosis",
+     "Faire naître 6 slimes de miel"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false,
+   "note": "ils aiment le sucre"
+  },
+  {
+   "cle": "bz_d_terror_fangs",
+   "repere": "Les crocs de la terreur",
+   "icone": "minecraft:cave_spider_spawn_egg",
+   "x": 3.3,
+   "y": -13.0,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/terror_fangs",
+     "Tuer 16 araignées bleues"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_the_crazy_florist",
+   "repere": "Le fleuriste fou",
+   "icone": "minecraft:poppy",
+   "x": 3.73,
+   "y": -15.18,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/the_crazy_florist",
+     "Faire pousser 8 fleurs avec du pollen"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false,
+   "note": "lancer du pollen sur des fleurs"
+  },
+  {
+   "cle": "bz_d_the_great_dragon_slayer",
+   "repere": "Le tueur de dragon",
+   "icone": "minecraft:dragon_head",
+   "x": 4.97,
+   "y": -17.03,
+   "apres": [
+    "bz_reine",
+    "p_dragon"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/the_great_dragon_slayer",
+     "Tuer l'Ender Dragon en armure d'abeille complète"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false
+  },
+  {
+   "cle": "bz_d_too_many_legs",
+   "repere": "Trop de pattes",
+   "icone": "minecraft:spider_eye",
+   "x": 6.82,
+   "y": -18.27,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/too_many_legs",
+     "Tuer 32 araignées"
+    ]
+   ],
+   "xp": 60,
+   "lignes": false,
+   "note": "les araignées bleues ne comptent pas"
+  },
+  {
+   "cle": "bz_d_fin",
+   "repere": "Les désirs de la reine",
+   "icone": "the_bumblezone:bee_queen_spawn_egg",
+   "x": 9,
+   "y": -13,
+   "apres": [
+    "bz_d_back_in_action",
+    "bz_d_crazy_trader",
+    "bz_d_fighting_the_swarm",
+    "bz_d_flooding_the_housing_market",
+    "bz_d_honey_drunk",
+    "bz_d_hungry_hungry_bees",
+    "bz_d_love_bees",
+    "bz_d_otherworldly_mites",
+    "bz_d_peak_inefficiency",
+    "bz_d_poison_warfare",
+    "bz_d_pollen_fight",
+    "bz_d_slimy_mitosis",
+    "bz_d_terror_fangs",
+    "bz_d_the_crazy_florist",
+    "bz_d_the_great_dragon_slayer",
+    "bz_d_too_many_legs"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:the_queens_desire/journeys_end",
+     "Finir tous les défis de la reine"
+    ]
+   ],
+   "xp": 500,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "clic droit sur la reine pour la récompense finale"
+  },
+  {
+   "cle": "bz_s_bee_house",
+   "repere": "La maison des abeilles",
+   "icone": "minecraft:beehive",
+   "x": 2.0,
+   "y": 8.4,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:bee_house",
+     "Trouver : La maison des abeilles"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_honey_fountain",
+   "repere": "La fontaine de miel",
+   "icone": "the_bumblezone:honey_bucket",
+   "x": 4.06,
+   "y": 8.65,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:honey_fountain",
+     "Trouver : La fontaine de miel"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_goliath_honey_fountain",
+   "repere": "La fontaine géante",
+   "icone": "the_bumblezone:filled_porous_honeycomb_block",
+   "x": 6.0,
+   "y": 9.39,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:goliath_honey_fountain",
+     "Trouver : La fontaine géante"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_honey_cave_room",
+   "repere": "La grotte de miel",
+   "icone": "the_bumblezone:honey_crystal",
+   "x": 7.7,
+   "y": 10.56,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:honey_cave_room",
+     "Trouver : La grotte de miel"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_hanging_garden",
+   "repere": "Le jardin suspendu",
+   "icone": "minecraft:hanging_roots",
+   "x": 9.08,
+   "y": 12.11,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:hanging_garden",
+     "Trouver : Le jardin suspendu"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_pollinated_stream",
+   "repere": "Le ruisseau pollinisé",
+   "icone": "the_bumblezone:pile_of_pollen",
+   "x": 10.04,
+   "y": 13.95,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:pollinated_stream",
+     "Trouver : Le ruisseau pollinisé"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_overgrown_flower",
+   "repere": "La fleur démesurée",
+   "icone": "minecraft:sunflower",
+   "x": 10.54,
+   "y": 15.96,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:overgrown_flower",
+     "Trouver : La fleur démesurée"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_cherry_veteran_tree",
+   "repere": "Le vieux cerisier",
+   "icone": "minecraft:cherry_sapling",
+   "x": 10.54,
+   "y": 18.04,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:cherry_veteran_tree",
+     "Trouver : Le vieux cerisier"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_honey_slime_ranch",
+   "repere": "Le ranch des slimes",
+   "icone": "the_bumblezone:honey_slime_spawn_egg",
+   "x": 10.04,
+   "y": 20.05,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:honey_slime_ranch",
+     "Trouver : Le ranch des slimes"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_gazebuzz_cluster",
+   "repere": "Les kiosques",
+   "icone": "minecraft:lantern",
+   "x": 9.08,
+   "y": 21.89,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:gazebuzz_cluster",
+     "Trouver : Les kiosques"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_honitel",
+   "repere": "L'honitel",
+   "icone": "minecraft:yellow_bed",
+   "x": 7.7,
+   "y": 23.44,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:honitel",
+     "Trouver : L'honitel"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_bumbling_beepartments",
+   "repere": "Les abeillements",
+   "icone": "the_bumblezone:porous_honeycomb_block",
+   "x": 6.0,
+   "y": 24.61,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:bumbling_beepartments",
+     "Trouver : Les abeillements"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_subway",
+   "repere": "Le métro",
+   "icone": "minecraft:minecart",
+   "x": 4.06,
+   "y": 25.35,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:subway",
+     "Trouver : Le métro"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_dance_floor",
+   "repere": "La piste de danse",
+   "icone": "minecraft:jukebox",
+   "x": 2.0,
+   "y": 25.6,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:dance_floor",
+     "Trouver : La piste de danse"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_pirate_ship",
+   "repere": "Le bateau pirate",
+   "icone": "minecraft:oak_boat",
+   "x": -0.06,
+   "y": 25.35,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:pirate_ship",
+     "Trouver : Le bateau pirate"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_cannon_range",
+   "repere": "Le champ de tir",
+   "icone": "the_bumblezone:bee_cannon",
+   "x": -2.0,
+   "y": 24.61,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:cannon_range",
+     "Trouver : Le champ de tir"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_candle_parkour",
+   "repere": "Le parcours de bougies",
+   "icone": "the_bumblezone:super_candle_orange",
+   "x": -3.7,
+   "y": 23.44,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:candle_parkour",
+     "Trouver : Le parcours de bougies"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_battle_cubes",
+   "repere": "Les cubes de combat",
+   "icone": "the_bumblezone:honey_crystal_shield",
+   "x": -5.08,
+   "y": 21.89,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:battle_cubes",
+     "Trouver : Les cubes de combat"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_stinger_spear_shrine",
+   "repere": "Le sanctuaire de la lance",
+   "icone": "the_bumblezone:stinger_spear",
+   "x": -6.04,
+   "y": 20.05,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:stinger_spear_shrine",
+     "Trouver : Le sanctuaire de la lance"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_ancient_shrine",
+   "repere": "L'ancien sanctuaire",
+   "icone": "the_bumblezone:ancient_wax_bricks",
+   "x": -6.54,
+   "y": 18.04,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:ancient_shrine",
+     "Trouver : L'ancien sanctuaire"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_ancient_hoops",
+   "repere": "Les anneaux anciens",
+   "icone": "the_bumblezone:ancient_wax_diamond",
+   "x": -6.54,
+   "y": 15.96,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:ancient_hoops",
+     "Trouver : Les anneaux anciens"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_hive_temple",
+   "repere": "Le temple de la ruche",
+   "icone": "the_bumblezone:ancient_wax_compound_eyes",
+   "x": -6.04,
+   "y": 13.95,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:hive_temple",
+     "Trouver : Le temple de la ruche"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_ice_monolith",
+   "repere": "Le monolithe de glace",
+   "icone": "minecraft:packed_ice",
+   "x": -5.08,
+   "y": 12.11,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:ice_monolith",
+     "Trouver : Le monolithe de glace"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_mite_fortress",
+   "repere": "La forteresse des mites",
+   "icone": "minecraft:end_stone_bricks",
+   "x": -3.7,
+   "y": 10.56,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:mite_fortress",
+     "Trouver : La forteresse des mites"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_phantasm_aviary",
+   "repere": "La volière des phantoms",
+   "icone": "minecraft:phantom_membrane",
+   "x": -2.0,
+   "y": 9.39,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:phantasm_aviary",
+     "Trouver : La volière des phantoms"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_s_throne_pillar",
+   "repere": "Le pilier du trône",
+   "icone": "the_bumblezone:honey_compass",
+   "x": -0.06,
+   "y": 8.65,
+   "apres": [
+    "bz_boussole"
+   ],
+   "taches": [
+    [
+     "structure",
+     "the_bumblezone:throne_pillar",
+     "Trouver : Le pilier du trône"
+    ]
+   ],
+   "xp": 50,
+   "lignes": false
+  },
+  {
+   "cle": "bz_structures",
+   "repere": "Toutes les structures",
+   "icone": "minecraft:filled_map",
+   "x": 2,
+   "y": 17,
+   "apres": [
+    "bz_s_bee_house",
+    "bz_s_honey_fountain",
+    "bz_s_goliath_honey_fountain",
+    "bz_s_honey_cave_room",
+    "bz_s_hanging_garden",
+    "bz_s_pollinated_stream",
+    "bz_s_overgrown_flower",
+    "bz_s_cherry_veteran_tree",
+    "bz_s_honey_slime_ranch",
+    "bz_s_gazebuzz_cluster",
+    "bz_s_honitel",
+    "bz_s_bumbling_beepartments",
+    "bz_s_subway",
+    "bz_s_dance_floor",
+    "bz_s_pirate_ship",
+    "bz_s_cannon_range",
+    "bz_s_candle_parkour",
+    "bz_s_battle_cubes",
+    "bz_s_stinger_spear_shrine",
+    "bz_s_ancient_shrine",
+    "bz_s_ancient_hoops",
+    "bz_s_hive_temple",
+    "bz_s_ice_monolith",
+    "bz_s_mite_fortress",
+    "bz_s_phantasm_aviary",
+    "bz_s_throne_pillar",
+    "bz_labyrinthe"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:structures/enter_all_structures",
+     "Entrer dans toutes les structures"
+    ]
+   ],
+   "xp": 500,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "32 structures, sanctuaires des essences compris"
+  },
+  {
+   "cle": "bz_b_sugar_water_floor",
+   "repere": "Le fond d'eau sucrée",
+   "icone": "the_bumblezone:sugar_water_bucket",
+   "x": 20.0,
+   "y": 8.6,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:sugar_water_floor",
+     "Entrer dans : Le fond d'eau sucrée"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_hive_wall",
+   "repere": "Le mur de la ruche",
+   "icone": "minecraft:honeycomb_block",
+   "x": 22.4,
+   "y": 9.6,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:hive_wall",
+     "Entrer dans : Le mur de la ruche"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_hive_pillar",
+   "repere": "Les piliers de la ruche",
+   "icone": "the_bumblezone:porous_honeycomb_block",
+   "x": 23.4,
+   "y": 12.0,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:hive_pillar",
+     "Entrer dans : Les piliers de la ruche"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_pollinated_fields",
+   "repere": "Les champs pollinisés",
+   "icone": "the_bumblezone:pile_of_pollen",
+   "x": 22.4,
+   "y": 14.4,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:pollinated_fields",
+     "Entrer dans : Les champs pollinisés"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_pollinated_pillar",
+   "repere": "Les piliers pollinisés",
+   "icone": "the_bumblezone:pollen_puff",
+   "x": 20.0,
+   "y": 15.4,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:pollinated_pillar",
+     "Entrer dans : Les piliers pollinisés"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_crystal_canyon",
+   "repere": "Le canyon de cristal",
+   "icone": "the_bumblezone:honey_crystal",
+   "x": 17.6,
+   "y": 14.4,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:crystal_canyon",
+     "Entrer dans : Le canyon de cristal"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_floral_meadow",
+   "repere": "Les prairies fleuries",
+   "icone": "minecraft:flowering_azalea",
+   "x": 16.6,
+   "y": 12.0,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:floral_meadow",
+     "Entrer dans : Les prairies fleuries"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_b_bumbling_beepartments",
+   "repere": "Les abeillements",
+   "icone": "minecraft:bee_nest",
+   "x": 17.6,
+   "y": 9.6,
+   "apres": [
+    "bz_debut"
+   ],
+   "taches": [
+    [
+     "biome",
+     "the_bumblezone:bumbling_beepartments",
+     "Entrer dans : Les abeillements"
+    ]
+   ],
+   "xp": 30,
+   "lignes": false
+  },
+  {
+   "cle": "bz_biomes",
+   "repere": "Tous les biomes de la ruche",
+   "icone": "minecraft:bee_nest",
+   "x": 20,
+   "y": 12,
+   "apres": [
+    "bz_b_sugar_water_floor",
+    "bz_b_hive_wall",
+    "bz_b_hive_pillar",
+    "bz_b_pollinated_fields",
+    "bz_b_pollinated_pillar",
+    "bz_b_crystal_canyon",
+    "bz_b_floral_meadow",
+    "bz_b_bumbling_beepartments"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:biomes/discover_all_biomes",
+     "Visiter tous les biomes de la Bumblezone"
+    ]
+   ],
+   "xp": 300,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "8 biomes"
+  },
+  {
+   "cle": "bz_disques",
+   "repere": "Les disques des abeilles",
+   "icone": "the_bumblezone:music_disc_hive_speed_beepop",
+   "x": 17,
+   "y": 18,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:music_discs/obtain_all_music_discs",
+     "Avoir les 14 disques"
+    ]
+   ],
+   "xp": 300,
+   "lignes": false,
+   "note": "14 disques, par la reine et la pêche"
+  },
+  {
+   "cle": "bz_bannieres",
+   "repere": "Les motifs de bannière",
+   "icone": "the_bumblezone:banner_pattern_bee",
+   "x": 19,
+   "y": 18,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:decor/obtain_all_banner_patterns",
+     "Avoir les 8 motifs"
+    ]
+   ],
+   "xp": 200,
+   "lignes": false,
+   "note": "8 motifs, par la reine, le pollen suspect et les sanctuaires"
+  },
+  {
+   "cle": "bz_rideaux",
+   "repere": "Tous les rideaux",
+   "icone": "the_bumblezone:string_curtain_red",
+   "x": 21,
+   "y": 18,
+   "apres": [
+    "bz_rideau"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:decor/obtain_all_string_curtains",
+     "Avoir les 16 rideaux"
+    ]
+   ],
+   "xp": 150,
+   "lignes": false,
+   "note": "16 couleurs"
+  },
+  {
+   "cle": "bz_vent",
+   "repere": "L'air venteux",
+   "icone": "the_bumblezone:windy_air",
+   "x": 23,
+   "y": 18,
+   "apres": [
+    "bz_reine"
+   ],
+   "taches": [
+    [
+     "item",
+     "the_bumblezone:windy_air",
+     1
+    ]
+   ],
+   "xp": 100,
+   "lignes": false,
+   "note": "par troc avec la reine"
+  },
+  {
+   "cle": "bz_infusion",
+   "repere": "Consommer l'essence",
+   "icone": "the_bumblezone:essence_of_the_bees",
+   "x": 15.5,
+   "y": -2,
+   "apres": [
+    "bz_essence"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:essence/bee_essence_infusion",
+     "Consommer l'essence des abeilles"
+    ]
+   ],
+   "xp": 150
+  },
+  {
+   "cle": "bz_sanctuaire",
+   "repere": "Le sanctuaire sempiternel",
+   "icone": "the_bumblezone:luminescent_wax_node",
+   "x": 15.5,
+   "y": 2,
+   "apres": [
+    "bz_infusion"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:structures/enter_sempiternal_sanctum",
+     "Entrer dans un sanctuaire sempiternel"
+    ]
+   ],
+   "xp": 100,
+   "note": "seulement après avoir consommé l'essence des abeilles"
+  },
+  {
+   "cle": "bz_six_essences",
+   "repere": "Les six essences",
+   "icone": "the_bumblezone:essence_radiance",
+   "x": 24.5,
+   "y": 0,
+   "apres": [
+    "bz_ess_rouge",
+    "bz_ess_violet",
+    "bz_ess_bleu",
+    "bz_ess_vert",
+    "bz_ess_jaune",
+    "bz_ess_blanc"
+   ],
+   "taches": [
+    [
+     "succes",
+     "the_bumblezone:essence/essence_raging",
+     "Gagner le défi rouge"
+    ],
+    [
+     "succes",
+     "the_bumblezone:essence/essence_knowing",
+     "Gagner le défi violet"
+    ],
+    [
+     "succes",
+     "the_bumblezone:essence/essence_calming",
+     "Gagner le défi bleu"
+    ],
+    [
+     "succes",
+     "the_bumblezone:essence/essence_life",
+     "Gagner le défi vert"
+    ],
+    [
+     "succes",
+     "the_bumblezone:essence/essence_radiance",
+     "Gagner le défi jaune"
+    ],
+    [
+     "succes",
+     "the_bumblezone:essence/essence_continuity",
+     "Gagner le défi blanc"
+    ]
+   ],
+   "xp": 500,
+   "forme": "octagon",
+   "taille": 2,
+   "recompense": "grande",
+   "note": "un défi par couleur de sanctuaire"
   }
  ],
  "rappels": [
@@ -715,6 +2598,26 @@
    "quete": "p_dragon",
    "x": 13,
    "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/sunflowers.png",
+   "x": -4.25,
+   "y": -7.2,
+   "h": 4
+  },
+  {
+   "image": "minecraft:textures/painting/meditative.png",
+   "x": 7.25,
+   "y": 27.3,
+   "h": 3
+  },
+  {
+   "image": "mcwpaintings:textures/painting/fireflies.png",
+   "x": 17.88,
+   "y": -16.95,
+   "h": 3.5
   }
  ]
 }

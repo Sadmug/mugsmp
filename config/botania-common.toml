@@ -1,0 +1,37 @@
+#Botania Revived : les valeurs du mod officiel là où le portage les a changées.
+#Le jeu complète ce fichier avec les autres réglages.
+
+[loonium]
+	#Le portage lâche le butin directement. Officiel : des monstres qui le portent.
+	mode = "MOBS"
+
+[asgardandelion]
+	#Fleur ajoutée par le portage : un million de mana par tick.
+	enabled = false
+
+[balance.mana_pool]
+	fabulous_capacity = 1000000
+
+[balance.flowers]
+	#Le portage rendait les minerais presque gratuits (100 de mana au lieu de 17 500).
+	orechid_cost = 17500
+	orechid_range = 5
+	orechid_range_y = 3
+	orechid_ignem_cost = 20000
+	orechid_ignem_range = 5
+	orechid_ignem_range_y = 3
+	orechid_ignem_any_dimension = false
+	marimorphosis_cost = 12
+	marimorphosis_interval = 2
+	marimorphosis_range = 8
+	marimorphosis_range_y = 5
+	entropinnyum_accept_overflow = false
+
+[modules]
+	#Rend fabricables le bassin, la tablette et l'étincelle du mode créatif.
+	creative = false
+	#L'asgardandelion ci-dessus.
+	asg = false
+	#Sacs et coffres jusqu'à 595 cases, et une amélioration qui multiplie une case par un million.
+	#Peut être réactivé plus tard sans rien casser. L'inverse supprimerait les objets déjà posés.
+	sophisticated = false

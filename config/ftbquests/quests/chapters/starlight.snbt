@@ -2,7 +2,7 @@
 	id: "4CA27815F92B9ACF"
 	filename: "starlight"
 	group: "3573318901C42FF5"
-	order_index: 15
+	order_index: 18
 	icon: {
 		id: "eternal_starlight:orb_of_prophecy"
 		count: 1
@@ -74,7 +74,8 @@
 			tasks: [
 				{
 					id: "33643DC37B2A60E7"
-					type: "checkmark"
+					type: "structure"
+					structure: "#eternal_starlight:portal_ruins"
 				}
 			]
 			rewards: [
@@ -82,6 +83,24 @@
 					id: "370632764C44BFC4"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "0BB4F6E645FB9807"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "54AD5E90523E39BB"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -137,6 +156,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "48F16AD92B21D5E9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
 				}
 			]
 		}
@@ -362,6 +387,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "61BC8C233DE8061B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -729,6 +760,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3D147DD893994207"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -1064,6 +1101,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "727B253827B03355"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -1352,7 +1395,9 @@
 			tasks: [
 				{
 					id: "35BBE483FEDF4038"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "eternal_starlight:witness_meteor_shower"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -1360,6 +1405,24 @@
 					id: "3431C8F0591DFB96"
 					type: "xp"
 					xp: 30
+				}
+				{
+					id: "47D1F3551CEA6961"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1AFFCCFD326764C0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1558,6 +1621,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5F63B8C41F4E5363"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -1631,7 +1700,8 @@
 			tasks: [
 				{
 					id: "2CE560799C1DC9CD"
-					type: "checkmark"
+					type: "structure"
+					structure: "eternal_starlight:golem_forge"
 				}
 			]
 			rewards: [
@@ -1639,6 +1709,24 @@
 					id: "4DFBA74C6B3B8FE6"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "104C4508DD57F7CD"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3D8F7C25C1ED716A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1686,6 +1774,12 @@
 						id: "numismatics:bevel"
 						count: 1
 					}
+				}
+				{
+					id: "78705D5480429DD4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
 				}
 			]
 		}
@@ -1752,6 +1846,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "2F05FD459917657B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -1800,6 +1900,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "26EB6C9B0C2DBBED"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -1847,6 +1953,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5C2E0D5C5DAD605A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -1863,7 +1975,8 @@
 			tasks: [
 				{
 					id: "5F5982973F45ACD1"
-					type: "checkmark"
+					type: "structure"
+					structure: "eternal_starlight:cursed_garden"
 				}
 			]
 			rewards: [
@@ -1871,6 +1984,24 @@
 					id: "25284D4F28C72097"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "6F3C8CE486428023"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1AF05A5578CF2FB1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1937,6 +2068,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5066B00F1804A512"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -2000,6 +2137,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "02F825AD4ECF1D9A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
 				}
 			]
 		}
@@ -2072,6 +2215,6055 @@
 						count: 1
 					}
 				}
+				{
+					id: "164EBFA54B263E13"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "37E4BF4EEE52092F"
+			x: 9.0d
+			y: -2.0d
+			icon: {
+				id: "eternal_starlight:amaramber_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"080725B79EDFC8E7"
+			]
+			tasks: [
+				{
+					id: "3C59DCAD4A9EA178"
+					type: "item"
+					item: {
+						id: "eternal_starlight:amaramber_mask"
+						count: 1
+					}
+				}
+				{
+					id: "6B5DE5E4C017A187"
+					type: "item"
+					item: {
+						id: "eternal_starlight:amaramber_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EFA49CBCAAC3DC1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "68A8B87130236133"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4390A1E6BA21B8FF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5B325DEE0B30CE0D"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "35935688F8E18061"
+			x: 11.0d
+			y: -2.0d
+			icon: {
+				id: "eternal_starlight:candlash"
+				count: 1
+			}
+			dependencies: [
+				"37E4BF4EEE52092F"
+			]
+			tasks: [
+				{
+					id: "591B9321940E0BD9"
+					type: "item"
+					item: {
+						id: "eternal_starlight:candlash"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "161BF4941CE8F8EE"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "45344EA1984A7BCA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1B0D6FE208732568"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0E08E63E899E82A2"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1B6C861697C85AC1"
+			x: 11.0d
+			y: -4.0d
+			icon: {
+				id: "eternal_starlight:thermal_springstone_scythe"
+				count: 1
+			}
+			dependencies: [
+				"5E95496761788187"
+			]
+			tasks: [
+				{
+					id: "7AB77F9670A38844"
+					type: "item"
+					item: {
+						id: "eternal_starlight:thermal_springstone_scythe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "73AD6E0A3CB7594F"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "61179F34B901EA45"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5945315F4AE51CE4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "006CF14463171698"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "79D3444CB23DD6AA"
+			x: 9.0d
+			y: -6.0d
+			icon: {
+				id: "eternal_starlight:starlit_diamond_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"373B3B23CB952859"
+			]
+			tasks: [
+				{
+					id: "5F369CBEF5391C5E"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starlit_diamond_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A2FFA3B85A80BF9"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "4040A8471192ECE2"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6353956F04DFDCFE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7009BC807B63B711"
+			x: 11.0d
+			y: -6.0d
+			icon: {
+				id: "eternal_starlight:starlit_diamond_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"79D3444CB23DD6AA"
+			]
+			tasks: [
+				{
+					id: "7E71D4F7D128DDA0"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starlit_diamond_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "33906A4AAC2D383D"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starlit_diamond_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "0272CA9F94EC7449"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starlit_diamond_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "4AF40345309AD502"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starlit_diamond_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0DEDFCB0EF0CEAF6"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6E0ECEACB7781C13"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "6CDD5D47BF273BC5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4C16FC360C760B97"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "43B9F71496AF3F97"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "76EC6A9CEFAE12AD"
+			x: 13.0d
+			y: -6.0d
+			icon: {
+				id: "eternal_starlight:etheric_eye"
+				count: 1
+			}
+			dependencies: [
+				"7009BC807B63B711"
+			]
+			tasks: [
+				{
+					id: "6A140279FF857462"
+					type: "item"
+					item: {
+						id: "eternal_starlight:etheric_eye"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "521419345FCF8C99"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "3DB3B79D55BCB326"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "785059310A80553D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3C2AD95E8DE4877D"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3B8B9F0657279340"
+			x: 13.0d
+			y: 2.0d
+			icon: {
+				id: "eternal_starlight:flowglaze_upgrade_smithing_template"
+				count: 1
+			}
+			dependencies: [
+				"50F1272BD3C82430"
+			]
+			tasks: [
+				{
+					id: "43D85805D8B12676"
+					type: "item"
+					item: {
+						id: "eternal_starlight:flowglaze_upgrade_smithing_template"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "71A376FACB32E193"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7D3051CC9B3A2FFA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "751ECD084EA12BA2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "03EC57C40AD74B41"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3AC9A51A6B14C9DC"
+			x: 15.0d
+			y: 2.0d
+			icon: {
+				id: "eternal_starlight:flowglaze_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"3B8B9F0657279340"
+			]
+			tasks: [
+				{
+					id: "4B4709023ECE741B"
+					type: "item"
+					item: {
+						id: "eternal_starlight:flowglaze_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "47FA2B9C7B711DFE"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "73EB6F69B052079E"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5191EC62CE5D0B75"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "122C59BD06043AC8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "6EF5A2C0483D1257"
+			x: 15.0d
+			y: 4.0d
+			icon: {
+				id: "eternal_starlight:flowglaze_shield"
+				count: 1
+			}
+			dependencies: [
+				"3B8B9F0657279340"
+			]
+			tasks: [
+				{
+					id: "3AAD279FCE968834"
+					type: "item"
+					item: {
+						id: "eternal_starlight:flowglaze_shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "42C832ADFB367F72"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7DD08843D413E25F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "783AD007D01D92B7"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7471446B3836FD5B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "404B3370625AFE35"
+			x: 9.0d
+			y: 4.0d
+			icon: {
+				id: "eternal_starlight:crystalborn_catalyst"
+				count: 1
+			}
+			dependencies: [
+				"158F02532B52544D"
+			]
+			tasks: [
+				{
+					id: "4CBDCEB341D484E6"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crystalborn_catalyst"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0118779D4136686E"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3CFBBFB4416E2EB1"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "254D4E972D2C1648"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4F4D09609DBC4AE2"
+			x: 11.0d
+			y: 4.0d
+			icon: {
+				id: "eternal_starlight:crystallized_moth_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"53B086C8D664E1DC"
+			]
+			dep_line_visibility: {
+				53B086C8D664E1DC: false
+			}
+			tasks: [
+				{
+					id: "36F08C5A83E298B3"
+					type: "advancement"
+					advancement: "eternal_starlight:tame_crystallized_moth"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F90A3150B363F3E"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "04C0D3D8995E17C8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "66272E6554C6F8BE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2874B99B4E3F5217"
+			x: 13.0d
+			y: 4.0d
+			icon: {
+				id: "eternal_starlight:orb_of_prophecy"
+				count: 1
+			}
+			dependencies: [
+				"53B086C8D664E1DC"
+			]
+			dep_line_visibility: {
+				53B086C8D664E1DC: false
+			}
+			tasks: [
+				{
+					id: "3EA15B9961A958B6"
+					type: "item"
+					item: {
+						id: "eternal_starlight:orb_of_prophecy"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75A8E11C7644E3DB"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "22E6034F9D00F1D7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "59DE7BA8DF375D00"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3CFDE4AD6AEE9C06"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3ECE867E25F7A317"
+			x: 13.0d
+			y: 6.0d
+			icon: {
+				id: "eternal_starlight:galactic_quiver"
+				count: 1
+			}
+			dependencies: [
+				"1605394BE8CAFBFC"
+			]
+			tasks: [
+				{
+					id: "5D7AAF5536FCC06C"
+					type: "item"
+					item: {
+						id: "eternal_starlight:galactic_quiver"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5D88FE601F0F0F7B"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "07784196D181BBAA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7500EDCD95FDC9A0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6D7ACBFE49BF63B4"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2917E747A3B0B53F"
+			x: 15.0d
+			y: 6.0d
+			icon: {
+				id: "eternal_starlight:aetherstrike_rocket"
+				count: 1
+			}
+			dependencies: [
+				"3ECE867E25F7A317"
+			]
+			tasks: [
+				{
+					id: "184391B4FC031691"
+					type: "item"
+					item: {
+						id: "eternal_starlight:aetherstrike_rocket"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4B651415155200E2"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "26CEEA290356A1E7"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5B63753A46ED43EA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "3345F9C2A80189A6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "6CD17289FE2712CE"
+			x: 17.0d
+			y: 6.0d
+			icon: {
+				id: "eternal_starlight:rage_of_stars"
+				count: 1
+			}
+			dependencies: [
+				"2917E747A3B0B53F"
+			]
+			tasks: [
+				{
+					id: "082EC4C422345B24"
+					type: "item"
+					item: {
+						id: "eternal_starlight:rage_of_stars"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1879EC751AB3F5EF"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "44399A63A587BA0F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "53CEF9E040670A82"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7AF700F6B3BFBE06"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "11C5AC7FE18F40AD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "22EBF9D8F9351FE5"
+			x: 19.0d
+			y: 6.0d
+			icon: {
+				id: "eternal_starlight:aethersent_block"
+				count: 1
+			}
+			dependencies: [
+				"6CD17289FE2712CE"
+			]
+			tasks: [
+				{
+					id: "5176DD2338CB29F6"
+					type: "advancement"
+					advancement: "eternal_starlight:summon_aethersent_golem"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7176D11748C6E041"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "74AFE7D7DCA7C022"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1BAD225CCCD78F13"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "121098FCCD722A32"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "45A375E868565BE0"
+			x: 14.5d
+			y: -4.75d
+			icon: {
+				id: "eternal_starlight:coldsnap"
+				count: 1
+			}
+			dependencies: [
+				"597A385D0D482080"
+			]
+			tasks: [
+				{
+					id: "3AC11530E1CD3B37"
+					type: "item"
+					item: {
+						id: "eternal_starlight:coldsnap"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0C0B98114C506264"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "212DAB864BC18948"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "449AC29D0D505F42"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "648DB000A7F279BF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "21E4C96AD22A795D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "484525F665447FB4"
+			x: 17.0d
+			y: 2.75d
+			icon: {
+				id: "eternal_starlight:energy_sword"
+				count: 1
+			}
+			dependencies: [
+				"5B05542CA555B9F4"
+			]
+			tasks: [
+				{
+					id: "742E74213D63E891"
+					type: "item"
+					item: {
+						id: "eternal_starlight:energy_sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0AB0298C5B141C8D"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "51FB6B3693B86306"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "349D9EAFB46A0BAB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "45FB4049BCF868D1"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7C347C48702F5A2F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "7689B662208DED2B"
+			x: 19.5d
+			y: -2.5d
+			icon: {
+				id: "eternal_starlight:golem_steel_greatsword"
+				count: 1
+			}
+			dependencies: [
+				"4A6326060E9101C8"
+			]
+			tasks: [
+				{
+					id: "77E845DE005F3332"
+					type: "item"
+					item: {
+						id: "eternal_starlight:golem_steel_greatsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0035E77CBE6D7CE9"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "45BB12F1FCB4BB76"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7CB9A10FA6F486A7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "42D3CE78565AAE08"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "60B1C447EE2C4353"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "56E99DE22376C788"
+			x: 21.5d
+			y: -2.5d
+			icon: {
+				id: "eternal_starlight:energy_boomerang"
+				count: 1
+			}
+			dependencies: [
+				"7689B662208DED2B"
+			]
+			tasks: [
+				{
+					id: "4D8B61C4AB567140"
+					type: "item"
+					item: {
+						id: "eternal_starlight:energy_boomerang"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "419C10522F573497"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "07A2F6387B73F6A2"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1F57A702E722DD89"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6F01156E8EAB51D2"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "3F46638C0739EB2C"
+			x: 23.5d
+			y: -2.5d
+			icon: {
+				id: "eternal_starlight:underminer"
+				count: 1
+			}
+			dependencies: [
+				"56E99DE22376C788"
+			]
+			tasks: [
+				{
+					id: "517921AC0EACB20D"
+					type: "item"
+					item: {
+						id: "eternal_starlight:underminer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5DDF0C23591B1718"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "790497A86F3F1365"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0787A7506F3FCA4C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "38BD2DCF14C0EAF8"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "051620ABC5F5A606"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "184232D59F415FEE"
+			x: 19.5d
+			y: -4.5d
+			icon: {
+				id: "eternal_starlight:mechanical_crossbow"
+				count: 1
+			}
+			dependencies: [
+				"7689B662208DED2B"
+			]
+			tasks: [
+				{
+					id: "04086962993DB167"
+					type: "item"
+					item: {
+						id: "eternal_starlight:mechanical_crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "64D91B75C1B95D9F"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5FD0B0C68AFDE10C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "17FB3F05D1D78921"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5476C14A2E7461D3"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "2E44E99818E7300E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "69D6B9E1CE98C5AD"
+			x: 21.5d
+			y: -4.5d
+			icon: {
+				id: "eternal_starlight:crystal_greatsword"
+				count: 1
+			}
+			dependencies: [
+				"184232D59F415FEE"
+			]
+			tasks: [
+				{
+					id: "20A90F20A46C2D01"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crystal_greatsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "58DEE5AE8A133CE5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "7AAE42EE6DB40658"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "5B5C88A033F55FBD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1B0FFFE96C7C3C62"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0742A636ED93216B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "6D8F3E0EA12D04AD"
+			x: 23.5d
+			y: -4.5d
+			icon: {
+				id: "eternal_starlight:crystal_crossbow"
+				count: 1
+			}
+			dependencies: [
+				"184232D59F415FEE"
+			]
+			tasks: [
+				{
+					id: "04EF4A6BB0A6F65A"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crystal_crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63E5A9829F518814"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "1F3303EE985FDBBB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "5CA684D94455E94A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "627545EB63080BE6"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "2FB84041E17877CC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "22D44D264FDE920D"
+			x: 24.5d
+			y: 2.5d
+			icon: {
+				id: "eternal_starlight:tenacious_petal"
+				count: 1
+			}
+			dependencies: [
+				"08D645AAD0E35ED9"
+			]
+			tasks: [
+				{
+					id: "4D5A773C63FB3B43"
+					type: "item"
+					item: {
+						id: "eternal_starlight:tenacious_petal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7FAD82ECE7EA2338"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1A701D5DD51D25E2"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "035F70AAE02F85FD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6907B09667FB93DA"
+			x: 26.5d
+			y: 2.5d
+			icon: {
+				id: "eternal_starlight:petal_scythe"
+				count: 1
+			}
+			dependencies: [
+				"22D44D264FDE920D"
+			]
+			tasks: [
+				{
+					id: "67ECEB10C5251128"
+					type: "item"
+					item: {
+						id: "eternal_starlight:petal_scythe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0AFCADB8F825B57C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "672BC26E37ECDD57"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "641C5800977BEAA0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3AAFF0BEB1960B49"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "734AE019BEFB3441"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "4D5FBB50700E1548"
+			x: 24.5d
+			y: 4.5d
+			icon: {
+				id: "eternal_starlight:crescent_spear"
+				count: 1
+			}
+			dependencies: [
+				"22D44D264FDE920D"
+			]
+			tasks: [
+				{
+					id: "2409EB882DA5BFA6"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crescent_spear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0CDE981E0CBD77F9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5F95541F758F769D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "17891ECEF7000542"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5991A2AD110C6E13"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "15DE941119D7033C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "65A06095221E608D"
+			x: 26.5d
+			y: 4.5d
+			icon: {
+				id: "eternal_starlight:chain_of_souls"
+				count: 1
+			}
+			dependencies: [
+				"22D44D264FDE920D"
+			]
+			tasks: [
+				{
+					id: "170726ACB8B25CD9"
+					type: "item"
+					item: {
+						id: "eternal_starlight:chain_of_souls"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BA77B3A36B2E9C0"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "022FF672999EFD6D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "0B50ED4D5C1F9FEF"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5C60DA59D13F2860"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "54E6D7506CF46F2C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "47A73B091B6867B4"
+			x: 26.5d
+			y: 6.5d
+			icon: {
+				id: "eternal_starlight:moonring_greatsword"
+				count: 1
+			}
+			dependencies: [
+				"22D44D264FDE920D"
+			]
+			tasks: [
+				{
+					id: "3F36A2834CDD22AD"
+					type: "item"
+					item: {
+						id: "eternal_starlight:moonring_greatsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1FEECC0BEB8C2D87"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2F332C8D19241380"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "610C9D4A926A9294"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "79E2D24CF6DFA444"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0454B43FADF0B5C5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "69A93EA708504C6E"
+			x: 22.0d
+			y: 5.0d
+			icon: {
+				id: "eternal_starlight:wand_of_teleportation"
+				count: 1
+			}
+			dependencies: [
+				"08D645AAD0E35ED9"
+			]
+			tasks: [
+				{
+					id: "07E42EC279357C0A"
+					type: "item"
+					item: {
+						id: "eternal_starlight:wand_of_teleportation"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0993D1C9F27C7A97"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "30DE54C7C56370B4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "17A60FB2AD3E36C8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3DCAFF7210F5E46F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6D4203B710B9E45A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "09E32245A8756F50"
+			x: 26.5d
+			y: 0.0d
+			icon: {
+				id: "eternal_starlight:unrealium_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"58C182027C75650F"
+			]
+			tasks: [
+				{
+					id: "4261D61B6F9FDB28"
+					type: "item"
+					item: {
+						id: "eternal_starlight:unrealium_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "60572B8FADCE61C5"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "18B45270204F4739"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "0201DC46B21BB9C8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "42490CE5042CC61F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "4633DB8F7918E435"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "056F7CF9BAEDA364"
+			x: 28.5d
+			y: 0.0d
+			icon: {
+				id: "eternal_starlight:unrealium_crossbow"
+				count: 1
+			}
+			dependencies: [
+				"09E32245A8756F50"
+			]
+			tasks: [
+				{
+					id: "4F412241FD4A5C95"
+					type: "item"
+					item: {
+						id: "eternal_starlight:unrealium_crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DDE7B8F60636B72"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "009785263C5B592A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "37DF76B5EFB67E13"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4BF88B9955ECE882"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "638E8DE2F8C02756"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "4A06E2B2EB523EA0"
+			x: 3.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:malarite"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			tasks: [
+				{
+					id: "138F8A2D61E019B1"
+					type: "item"
+					item: {
+						id: "eternal_starlight:malarite"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "75EE907415E82B47"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "5BF015ABCDA20F60"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2D5B64465FDBA1E2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6468E0F14C7BF750"
+			x: 5.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:malarite_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"4A06E2B2EB523EA0"
+			]
+			tasks: [
+				{
+					id: "08A73460E7555531"
+					type: "item"
+					item: {
+						id: "eternal_starlight:malarite_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "04DE14B8CF53E098"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0D399D60EBE15BCF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "22A7ABF918072C62"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "51E149CA31203FBA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "45C6691B93B61500"
+			x: 7.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:malarite_spear"
+				count: 1
+			}
+			dependencies: [
+				"6468E0F14C7BF750"
+			]
+			tasks: [
+				{
+					id: "50F88419BCAFFB26"
+					type: "item"
+					item: {
+						id: "eternal_starlight:malarite_spear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "35075E96E20AF7A3"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "42142C03A22B9410"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "37BF2F244F19F30D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "51EC378BC6BED15A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6B0A6B0C3B5B08CA"
+			x: 9.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:pungency_fruit"
+				count: 1
+			}
+			dependencies: [
+				"45C6691B93B61500"
+			]
+			tasks: [
+				{
+					id: "5CD0336E8EC4926D"
+					type: "item"
+					item: {
+						id: "eternal_starlight:pungency_fruit"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "54016EAD92855198"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "110C19138423DCB5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "58F0EB91EB93A460"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4BEB9A08A947D116"
+			x: 11.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:pungency_stew"
+				count: 1
+			}
+			dependencies: [
+				"6B0A6B0C3B5B08CA"
+			]
+			tasks: [
+				{
+					id: "56B20205BEE23990"
+					type: "item"
+					item: {
+						id: "eternal_starlight:pungency_stew"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3719C49293807228"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3A1A38A161703CEE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "336E9BE8A429F1E8"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "46B9573E8D742068"
+			x: 13.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:stranghoul_spawn_egg"
+				count: 1
+			}
+			dependencies: [
+				"4BEB9A08A947D116"
+			]
+			tasks: [
+				{
+					id: "0EF81D0B4817A92F"
+					type: "advancement"
+					advancement: "eternal_starlight:hire_stranghoul"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "29C5CD1C9B6F67C4"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1DD2081B92346DC6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6E8E3BA9AE6C6563"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "34CE6E0F32AEF474"
+			x: 15.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:silver_pungency_fruit"
+				count: 1
+			}
+			dependencies: [
+				"46B9573E8D742068"
+			]
+			tasks: [
+				{
+					id: "7B308A1BAE41B344"
+					type: "item"
+					item: {
+						id: "eternal_starlight:silver_pungency_fruit"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E2E519EDC29CD1B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2CD07A44D0051165"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2CC18BC68F1A59FD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "162A314AA4070FAB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "20AA3C3443D56421"
+			x: 17.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:tear_bomb"
+				count: 1
+			}
+			dependencies: [
+				"34CE6E0F32AEF474"
+			]
+			tasks: [
+				{
+					id: "72C95EE55E6661FC"
+					type: "item"
+					item: {
+						id: "eternal_starlight:tear_bomb"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7B38D7EEE254288D"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1C671CE9A5EDC3D4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "71717384C61FCAB9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "235567DCE0E16E72"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "05EB22F1D62A2C72"
+			x: 19.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:pungency_fruit_upgrade_smithing_template"
+				count: 1
+			}
+			dependencies: [
+				"20AA3C3443D56421"
+			]
+			tasks: [
+				{
+					id: "315903D799F6969E"
+					type: "item"
+					item: {
+						id: "eternal_starlight:pungency_fruit_upgrade_smithing_template"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "45A04D122A530A3A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "20813B65A17CFE33"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "75E765449AE680AD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3460226F92255C74"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5D4DE564DB8F3890"
+			x: 21.0d
+			y: -8.0d
+			icon: {
+				id: "eternal_starlight:pungency_fruit_spear"
+				count: 1
+			}
+			dependencies: [
+				"05EB22F1D62A2C72"
+				"45C6691B93B61500"
+			]
+			dep_line_visibility: {
+				45C6691B93B61500: false
+			}
+			tasks: [
+				{
+					id: "653054D82F7CC83F"
+					type: "item"
+					item: {
+						id: "eternal_starlight:pungency_fruit_spear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "17E80F66C56901A7"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "2682693F24B7F351"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "504FD195EDAF65AC"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "074DB2E0F8A69D64"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "6898DAC6724C546B"
+			x: 3.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:lunar_berries"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			tasks: [
+				{
+					id: "4CCD1EBDCF171323"
+					type: "item"
+					item: {
+						id: "eternal_starlight:lunar_berries"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "7B12F7429C7C5029"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "23B4F3FBC58E257D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1ACB99D01BAC158F"
+			x: 5.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:crinoa_seeds"
+				count: 1
+			}
+			dependencies: [
+				"6898DAC6724C546B"
+			]
+			tasks: [
+				{
+					id: "0329670741CA0263"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crinoa_seeds"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "20D00234D90D56B4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "108229280DCC6700"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6D8354C7917D2D59"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1CF992F1F2C566E4"
+			x: 7.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:crinoa_porridge"
+				count: 1
+			}
+			dependencies: [
+				"1ACB99D01BAC158F"
+			]
+			tasks: [
+				{
+					id: "696A05668AE7E102"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crinoa_porridge"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "27889BB6C11BE6D1"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "69FFEBB6F8CBE640"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "026D27BD18E8663E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4865025691BE8BD3"
+			x: 9.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:crinoa_ball"
+				count: 1
+			}
+			dependencies: [
+				"1CF992F1F2C566E4"
+			]
+			tasks: [
+				{
+					id: "50486BC95661F9BB"
+					type: "item"
+					item: {
+						id: "eternal_starlight:crinoa_ball"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A795C01E3E79794"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "539B40B504585E33"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2B1A9B6E654710C2"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7083DA109D0DC952"
+			x: 11.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:nocturnal_millet"
+				count: 1
+			}
+			dependencies: [
+				"4865025691BE8BD3"
+			]
+			tasks: [
+				{
+					id: "04F268ECB620E8FC"
+					type: "item"
+					item: {
+						id: "eternal_starlight:nocturnal_millet"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1213F76DE9A506F8"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "37BF6188E7E86BFB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "26CC34ECFEC45920"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "591B6681EF5D3E08"
+			x: 13.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:popped_nocturnal_millet_bucket"
+				count: 1
+			}
+			dependencies: [
+				"7083DA109D0DC952"
+			]
+			tasks: [
+				{
+					id: "43BA26572B84C544"
+					type: "item"
+					item: {
+						id: "eternal_starlight:popped_nocturnal_millet_bucket"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3D84EC438EDA81E2"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1B9BC498432E3324"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2DB3A919BA7DF431"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "13FC9E1080BC8313"
+			x: 15.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:bouldershroom_stew"
+				count: 1
+			}
+			dependencies: [
+				"591B6681EF5D3E08"
+			]
+			tasks: [
+				{
+					id: "02A677ED88EC6ED8"
+					type: "item"
+					item: {
+						id: "eternal_starlight:bouldershroom_stew"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "345BD8B92EF8AB3D"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7397220F677956CF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "04FBC4BAD5655655"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "00252973015E9195"
+			x: 17.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:jinglestem_sandwich"
+				count: 1
+			}
+			dependencies: [
+				"13FC9E1080BC8313"
+			]
+			tasks: [
+				{
+					id: "7AE3A161851F5E91"
+					type: "item"
+					item: {
+						id: "eternal_starlight:jinglestem_sandwich"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "308C53DF5A884CFE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "7EEEF7FBD6DD3183"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "411619F468D280B6"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6CAB8038BB0E4268"
+			x: 19.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:shadow_escargot"
+				count: 1
+			}
+			dependencies: [
+				"00252973015E9195"
+			]
+			tasks: [
+				{
+					id: "74DEF8347DA923E4"
+					type: "item"
+					item: {
+						id: "eternal_starlight:shadow_escargot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "03CDBE7A39330783"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "467CC811647CBCD0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4D98E0B9870FA8B9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "079EEA77F531F375"
+			x: 21.0d
+			y: -10.0d
+			icon: {
+				id: "eternal_starlight:shadow_snail_pie"
+				count: 1
+			}
+			dependencies: [
+				"6CAB8038BB0E4268"
+			]
+			tasks: [
+				{
+					id: "461DC1080BF63014"
+					type: "item"
+					item: {
+						id: "eternal_starlight:shadow_snail_pie"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0496FE8AF1E90D32"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3577A90FC0DE039B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "071356A195BEA3E9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7D266EF5C48FC4B6"
+			x: 3.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:starcore"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "4F416F43CEAF7EC3"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starcore"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "056906B463E84626"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2B7896BBA7BAAFCE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "06C32C801AE117B2"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1FEC9468857AE98A"
+			x: 5.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:cinder_brick"
+				count: 1
+			}
+			dependencies: [
+				"7D266EF5C48FC4B6"
+			]
+			tasks: [
+				{
+					id: "3B49F9D8005FC83E"
+					type: "item"
+					item: {
+						id: "eternal_starlight:cinder_brick"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "6A2073B7210610A4"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6234547F4511495D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "12A0DA6C05F46F0E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5CDF12BC8EEF670A"
+			x: 7.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:saltpeter_powder"
+				count: 1
+			}
+			dependencies: [
+				"1FEC9468857AE98A"
+			]
+			tasks: [
+				{
+					id: "2518B77C7BE95E4E"
+					type: "item"
+					item: {
+						id: "eternal_starlight:saltpeter_powder"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "1AC09D415A896BC0"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "27636DBCB29D3DE6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "65158A37D844F72A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "405DF64E3F55EAD1"
+			x: 9.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:frozen_bomb"
+				count: 1
+			}
+			dependencies: [
+				"5CDF12BC8EEF670A"
+			]
+			tasks: [
+				{
+					id: "7EA20931A961C369"
+					type: "item"
+					item: {
+						id: "eternal_starlight:frozen_bomb"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A8DA203AFAC4944"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "014DE794428001AD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "114E74E0C5224049"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1013C02E1D4351C7"
+			x: 11.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:starfire_bird_nest"
+				count: 1
+			}
+			dependencies: [
+				"405DF64E3F55EAD1"
+			]
+			tasks: [
+				{
+					id: "4F88ABB0FFE82ED4"
+					type: "advancement"
+					advancement: "eternal_starlight:put_seeds_into_starfire_bird_nest"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "41A33C598D7B4FDE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "25791957E070ACA6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3FF19D1E1863E7DF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "174203224F264E42"
+			x: 13.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:starfire_upgrade_smithing_template"
+				count: 1
+			}
+			dependencies: [
+				"1013C02E1D4351C7"
+			]
+			tasks: [
+				{
+					id: "264BCB13466FC2BB"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starfire_upgrade_smithing_template"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "25097B38F9771110"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "76BA302618E1F9FA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5B3DDDACDA3F22C5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7E3CD3C2BFED6014"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6E697EEFBD3EF08A"
+			x: 15.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:starfire_pickaxe"
+				count: 1
+			}
+			dependencies: [
+				"174203224F264E42"
+			]
+			tasks: [
+				{
+					id: "0B31F0F849788DFF"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starfire_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0BA4FC7E94871411"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "71F141DD35727DD1"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "46EA0B9572683795"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7A318E7CE15E8007"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "1E9901A84981BB12"
+			x: 17.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:starfire_hammer"
+				count: 1
+			}
+			dependencies: [
+				"6E697EEFBD3EF08A"
+			]
+			tasks: [
+				{
+					id: "74AAC31D7611DCC8"
+					type: "item"
+					item: {
+						id: "eternal_starlight:starfire_hammer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AF118576BA26D67"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "2BDA88BEF0DF7E6E"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5B763CBD294220FD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2B23B0F15AE50D66"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "259A6A82421200E9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
+			]
+		}
+		{
+			id: "6347D71B00724D7B"
+			x: 19.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:thermal_springstone_hammer"
+				count: 1
+			}
+			dependencies: [
+				"1E9901A84981BB12"
+			]
+			tasks: [
+				{
+					id: "552C90BD5CAD4FD2"
+					type: "advancement"
+					advancement: "eternal_starlight:hammer_critical_hit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "51AEEDC7EAAEC101"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "16941CE7B88B0CCD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7490D384F8968C64"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5E9A006D329E89CE"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4330AE934DA8FBEE"
+			x: 21.0d
+			y: -12.0d
+			icon: {
+				id: "eternal_starlight:stellagmite"
+				count: 1
+			}
+			dependencies: [
+				"6347D71B00724D7B"
+			]
+			tasks: [
+				{
+					id: "4028B4E700D1DADF"
+					type: "item"
+					item: {
+						id: "eternal_starlight:stellagmite"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "655F8F87984DEA68"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "65E685A994E5A27A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4751705B1ED6ED9E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7D98A48B07CD2A59"
+			x: 3.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:dusted_shard"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "1320918ED1905F23"
+					type: "item"
+					item: {
+						id: "eternal_starlight:dusted_shard"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "42A209D4C0187F2B"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "523B77449AF0F21F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6CB9AA4856E00D6A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "64B634B8EE35EA12"
+			x: 5.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:rookfish"
+				count: 1
+			}
+			dependencies: [
+				"7D98A48B07CD2A59"
+			]
+			tasks: [
+				{
+					id: "4CB331D18DDAE514"
+					type: "item"
+					item: {
+						id: "eternal_starlight:rookfish"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "6B03545785BCFF32"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6F6FB41C844F4CBB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "06420ED456595BD0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "601B05D2D97FB861"
+			x: 7.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:rookfish_skewer"
+				count: 1
+			}
+			dependencies: [
+				"64B634B8EE35EA12"
+			]
+			tasks: [
+				{
+					id: "3ABC023BF058A81E"
+					type: "item"
+					item: {
+						id: "eternal_starlight:rookfish_skewer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A092B36B6C56A22"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4856E8C5A1D46963"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7C3E0DE320D7D769"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "72335C974C8CF329"
+			x: 9.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:air_sac_mask"
+				count: 1
+			}
+			dependencies: [
+				"601B05D2D97FB861"
+				"37E4BF4EEE52092F"
+			]
+			dep_line_visibility: {
+				37E4BF4EEE52092F: false
+			}
+			tasks: [
+				{
+					id: "2FA6C89A5BAAA558"
+					type: "item"
+					item: {
+						id: "eternal_starlight:air_sac_mask"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3AD9DF0AED98BBDA"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "09CE1BB3001642D8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1AC214C2F524A708"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "42EC9E2B91085911"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "01A7AFF07ED08990"
+			x: 11.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:spiral_arrow"
+				count: 1
+			}
+			dependencies: [
+				"601B05D2D97FB861"
+			]
+			tasks: [
+				{
+					id: "5DB170F92F238CA7"
+					type: "item"
+					item: {
+						id: "eternal_starlight:spiral_arrow"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1019CA3D2194A0E5"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3BD7E4CE242449A5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4C465F4C2A04A4AF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4193E7B2C0CF5454"
+			x: 13.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:abyssal_fruit"
+				count: 1
+			}
+			dependencies: [
+				"01A7AFF07ED08990"
+			]
+			tasks: [
+				{
+					id: "5C0BB807F0863C45"
+					type: "item"
+					item: {
+						id: "eternal_starlight:abyssal_fruit"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "6BB1FF6099DEEA00"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "732A35150C519D51"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1928A1DC7E6E65D2"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "59E9D918C1B1F46D"
+			x: 15.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:luminofish"
+				count: 1
+			}
+			dependencies: [
+				"4193E7B2C0CF5454"
+			]
+			tasks: [
+				{
+					id: "251A25F7696716C8"
+					type: "item"
+					item: {
+						id: "eternal_starlight:luminofish"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1AA80A67BC789DD3"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "355E2176B252CAAE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1F95D573DB7CCB17"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "48E71FE40EAC3702"
+			x: 17.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:pearl_necklace"
+				count: 1
+			}
+			dependencies: [
+				"59E9D918C1B1F46D"
+			]
+			tasks: [
+				{
+					id: "64811D414D98EF10"
+					type: "item"
+					item: {
+						id: "eternal_starlight:pearl_necklace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "374462EF97FABD8B"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7AE297E42074DC87"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "118A5B8DAB5787B1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6FE06A0B2FA66E82"
+			x: 19.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:ether_bucket"
+				count: 1
+			}
+			dependencies: [
+				"48E71FE40EAC3702"
+			]
+			tasks: [
+				{
+					id: "2EE296C9BB2AFD4C"
+					type: "advancement"
+					advancement: "eternal_starlight:in_ether_fluid"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5A7A63FBADBBB147"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "0622223013C44969"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "40B44BEACF1BCDF0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "37081021D05D76D6"
+			x: 21.0d
+			y: -14.0d
+			icon: {
+				id: "eternal_starlight:aurora_deer_antler"
+				count: 1
+			}
+			dependencies: [
+				"6FE06A0B2FA66E82"
+			]
+			tasks: [
+				{
+					id: "59D1D4D49A1188FE"
+					type: "item"
+					item: {
+						id: "eternal_starlight:aurora_deer_antler"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6034B5AFDB581FAB"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "7C709970A83914CD"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "590ECF8E38B2F8EA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "06F6C66FD82758AD"
+			x: 3.0d
+			y: 10.0d
+			icon: {
+				id: "eternal_starlight:lunar_sapling"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "620B29B614469CD9"
+					type: "biome"
+					biome: "eternal_starlight:starlight_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "4098E5737979DFEF"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "26007D9DCB20337F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "632EB1E1AA12E4E6"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31E2019D83DA4508"
+			x: 5.11d
+			y: 10.3d
+			icon: {
+				id: "eternal_starlight:lunar_log"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "7245A6DE94D4294B"
+					type: "biome"
+					biome: "eternal_starlight:starlight_dense_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "596F10664A4A99D7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "68A0C4817DF8CF9E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6049BB213EE8999A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "60927A0E2A4D7BF5"
+			x: 7.05d
+			y: 11.19d
+			icon: {
+				id: "eternal_starlight:torreya_sapling"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "518610E1A2AD6266"
+					type: "biome"
+					biome: "eternal_starlight:torreya_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "0D5570AB1FED3285"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1AC650415403A625"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5D143A448DDCD4BB"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6EB5E4273FB5CCBB"
+			x: 8.67d
+			y: 12.59d
+			icon: {
+				id: "eternal_starlight:scarlet_sapling"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "17EC953E3B217C5B"
+					type: "biome"
+					biome: "eternal_starlight:scarlet_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "1DA7B215BDA250B2"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7821BB5B8F1C7612"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "00C20026C49DDA94"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "19F66934934E52EF"
+			x: 9.82d
+			y: 14.38d
+			icon: {
+				id: "eternal_starlight:northland_sapling"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "4C45FF668CA49FDD"
+					type: "biome"
+					biome: "eternal_starlight:starlight_taiga"
+				}
+			]
+			rewards: [
+				{
+					id: "099924F160E14840"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "0D00B460D40F0C6A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4206AB5C75DC81A5"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "10A34F04F68A334B"
+			x: 10.42d
+			y: 16.43d
+			icon: {
+				id: "eternal_starlight:ashen_snow"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "1765A07CA4FC3CEA"
+					type: "biome"
+					biome: "eternal_starlight:starlight_permafrost_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "4426E1FC9F16D866"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2D3DE3840A2FA92F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4D3EDE5842D4118E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "20C54D921E302FDB"
+			x: 10.42d
+			y: 18.57d
+			icon: {
+				id: "eternal_starlight:eternal_ice"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "2A760F1D4E673680"
+					type: "biome"
+					biome: "eternal_starlight:permafrost_peaks"
+				}
+			]
+			rewards: [
+				{
+					id: "7E8578A3096FF0F8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "141976CAA2077EAD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "777FAC9F4908625A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "646E2DC68A1B3C89"
+			x: 9.82d
+			y: 20.62d
+			icon: {
+				id: "eternal_starlight:haze_ice"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "42D6F7D597A3BDE4"
+					type: "biome"
+					biome: "eternal_starlight:icy_sea"
+				}
+			]
+			rewards: [
+				{
+					id: "0489637C0BD8D5C3"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "4D06368AEFE89C8A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4A53AD310EFBA3AD"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1F424AC8E26AE1F9"
+			x: 8.67d
+			y: 22.41d
+			icon: {
+				id: "eternal_starlight:starlit_lily_pad"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "4DE4D3B01A9F6FB8"
+					type: "biome"
+					biome: "eternal_starlight:starlit_sea"
+				}
+			]
+			rewards: [
+				{
+					id: "0E9D29F58CB36A98"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "7266D4FF79740E49"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "458BCD0AE3F8B6CE"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "058F0AF4FE7073B3"
+			x: 7.05d
+			y: 23.81d
+			icon: {
+				id: "eternal_starlight:spiral_kelp"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "348B7EBE6C04C88B"
+					type: "biome"
+					biome: "eternal_starlight:spiral_kelp_forest"
+				}
+			]
+			rewards: [
+				{
+					id: "3828B5C578B45437"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "3C512BCD0B22CB93"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "611F926B16E44114"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "62C0E2A3969D505C"
+			x: 5.11d
+			y: 24.7d
+			icon: {
+				id: "eternal_starlight:golden_coral"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "2A8C19CABD4375AD"
+					type: "biome"
+					biome: "eternal_starlight:lush_shallow_sea"
+				}
+			]
+			rewards: [
+				{
+					id: "3DEC42AAA4577C01"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6581DE9A3CBF8E17"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "75907A908F6F8F56"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "131E02509F44DFDE"
+			x: 3.0d
+			y: 25.0d
+			icon: {
+				id: "eternal_starlight:abysslate"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "447B2812A7CCD951"
+					type: "biome"
+					biome: "eternal_starlight:the_abyss"
+				}
+			]
+			rewards: [
+				{
+					id: "204F138CD52864AB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "25FDEC82797467D0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "30AF754E9FFA252D"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "61DC203D83107152"
+			x: 0.89d
+			y: 24.7d
+			icon: {
+				id: "eternal_starlight:twilight_sand"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "257EDC3658F67FFB"
+					type: "biome"
+					biome: "eternal_starlight:warm_shore"
+				}
+			]
+			rewards: [
+				{
+					id: "49B7DD2259FB0934"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "66EBC5946B92BCC9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "76A081D69334ECF7"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0ED6D5B84BED9E4A"
+			x: -1.05d
+			y: 23.81d
+			icon: {
+				id: "eternal_starlight:dusted_gravel"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "1510E1216D0DDABA"
+					type: "biome"
+					biome: "eternal_starlight:grim_shore"
+				}
+			]
+			rewards: [
+				{
+					id: "02529266D1D7B5D6"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "25D94E631855EF80"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3AFC1D47F67EE8F3"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "144895A9FF0899DD"
+			x: -2.67d
+			y: 22.41d
+			icon: {
+				id: "eternal_starlight:moonlight_lily_pad"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "2B9F5266F3A9BF7F"
+					type: "biome"
+					biome: "eternal_starlight:shimmer_river"
+				}
+			]
+			rewards: [
+				{
+					id: "7A32E2E2E9054600"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5087D48AFED10211"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1214DF8663757A78"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1281FFC3244AFF0D"
+			x: -3.82d
+			y: 20.62d
+			icon: {
+				id: "eternal_starlight:thioquartz_shard"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "725C20B2BC9480FF"
+					type: "biome"
+					biome: "eternal_starlight:ether_river"
+				}
+			]
+			rewards: [
+				{
+					id: "2B48F9460470BBB7"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "049096BBDE71BEB2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "642C931165247585"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3FC8FE595EFDABC8"
+			x: -4.42d
+			y: 18.57d
+			icon: {
+				id: "eternal_starlight:banyin_sapling"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "42A1B2F21438A345"
+					type: "biome"
+					biome: "eternal_starlight:dark_swamp"
+				}
+			]
+			rewards: [
+				{
+					id: "3CBD94C4CF4941B8"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5832E73709DEEE27"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3E20608222D18F9F"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4ADBE10875EB385B"
+			x: -4.42d
+			y: 16.43d
+			icon: {
+				id: "eternal_starlight:lunar_grass"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "1D9A651C326AD82A"
+					type: "biome"
+					biome: "eternal_starlight:umbral_plains"
+				}
+			]
+			rewards: [
+				{
+					id: "0895341D1ADCB278"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "1227E3CFA2DD912A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1B69266D2623199A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "337E32F7DE693EBD"
+			x: -3.82d
+			y: 14.38d
+			icon: {
+				id: "eternal_starlight:glintgrass"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "1BC8705655D77173"
+					type: "biome"
+					biome: "eternal_starlight:glimmer_scrubland"
+				}
+			]
+			rewards: [
+				{
+					id: "5B74F1FDBBE1A053"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "507170F27B102FDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7BB4973BD109ED59"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C3397BF6494C193"
+			x: -2.67d
+			y: 12.59d
+			icon: {
+				id: "eternal_starlight:red_starlight_crystal_shard"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "490F0451F36DEE9B"
+					type: "biome"
+					biome: "eternal_starlight:crystallized_desert"
+				}
+			]
+			rewards: [
+				{
+					id: "029AB383B21D8E97"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6C1E20CEFBBDA1A2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "22C350DB6FBA182A"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1049E585FF460E43"
+			x: -1.05d
+			y: 11.19d
+			icon: {
+				id: "eternal_starlight:glowing_mushroom"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "71517F358159824A"
+					type: "biome"
+					biome: "eternal_starlight:lucent_mycelium_isle"
+				}
+			]
+			rewards: [
+				{
+					id: "017D1386D730EA50"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "5A4ECB3D9295169A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "427658C8E77A59A7"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "59AF6B25F4CC5504"
+			x: 0.89d
+			y: 10.3d
+			icon: {
+				id: "eternal_starlight:golden_grass_block"
+				count: 1
+			}
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "6C652373DBA2B984"
+					type: "biome"
+					biome: "eternal_starlight:solaris_isles"
+				}
+			]
+			rewards: [
+				{
+					id: "50B598F04CDAE292"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "30C8B278A0482E33"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7C79F9C5D2FCF24C"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0A60AB31257FAA6D"
+			x: 3.0d
+			y: 17.5d
+			icon: {
+				id: "eternal_starlight:starlight_flower"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"06F6C66FD82758AD"
+				"31E2019D83DA4508"
+				"60927A0E2A4D7BF5"
+				"6EB5E4273FB5CCBB"
+				"19F66934934E52EF"
+				"10A34F04F68A334B"
+				"20C54D921E302FDB"
+				"646E2DC68A1B3C89"
+				"1F424AC8E26AE1F9"
+				"058F0AF4FE7073B3"
+				"62C0E2A3969D505C"
+				"131E02509F44DFDE"
+				"61DC203D83107152"
+				"0ED6D5B84BED9E4A"
+				"144895A9FF0899DD"
+				"1281FFC3244AFF0D"
+				"3FC8FE595EFDABC8"
+				"4ADBE10875EB385B"
+				"337E32F7DE693EBD"
+				"2C3397BF6494C193"
+				"1049E585FF460E43"
+				"59AF6B25F4CC5504"
+			]
+			tasks: [
+				{
+					id: "0B1474CD4E0E1111"
+					type: "advancement"
+					advancement: "eternal_starlight:all_starlight_biomes"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4E217EC58A88F684"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "0A65D9B5989E76A1"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "081465C61A58FA9D"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1EA6A522E1FD2926"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0D5770503AF07C28"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "5FFFF28561254D36"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "78F2D1493CAB41DC"
+			x: 22.0d
+			y: 17.5d
+			icon: {
+				id: "eternal_starlight:shattered_sword"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"3D07AC63F0416739"
+				"4588712D236ED8A2"
+				"778E109830839033"
+				"2FA9C8CAD89D188E"
+				"032933FC776C2350"
+				"5C3CF45EFE109429"
+				"011307609896B82D"
+				"024C59BAF7849197"
+				"32F07E908E68BF28"
+				"4773BB39EF42CB25"
+				"24C7A5BDB25B92D7"
+				"120C23FD0DD12177"
+			]
+			tasks: [
+				{
+					id: "09C315E55472F1E7"
+					type: "item"
+					item: {
+						id: "eternal_starlight:seeking_eye"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "72C9A7E0CF75C7E1"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "4C58E2CD104AD9D4"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "5BC8845175E3C615"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "07F7B894CA5E4B95"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
+			]
+		}
+		{
+			id: "3D07AC63F0416739"
+			x: 22.0d
+			y: 12.6d
+			icon: {
+				id: "eternal_starlight:seeker_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "2B68561728ACFEE9"
+					type: "kill"
+					entity: "eternal_starlight:seeker"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "249D0FE1F804A1F8"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "65CE5474F33170B2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "617F845F7AF184EF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "31300295FB9E0C52"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3900D9BE7CCA6BC1"
+			x: 22.0d
+			y: 10.4d
+			icon: {
+				id: "eternal_starlight:tentacle_spike"
+				count: 1
+			}
+			dependencies: [
+				"3D07AC63F0416739"
+			]
+			tasks: [
+				{
+					id: "1AF88E3CB145C9B3"
+					type: "item"
+					item: {
+						id: "eternal_starlight:tentacle_spike"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5A591EE5D7E16BCE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3C6F0A2436562611"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "536F5CE71D2626F9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4588712D236ED8A2"
+			x: 24.45d
+			y: 13.26d
+			icon: {
+				id: "eternal_starlight:nightfall_spider_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "04DA3E97B2713FA1"
+					type: "kill"
+					entity: "eternal_starlight:nightfall_spider"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "613D8FF46367E92E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "63B1285C28B08290"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2610F35CFC088B7D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C459635E5C69547"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3D40712C36D82EF6"
+			x: 25.55d
+			y: 11.35d
+			icon: {
+				id: "eternal_starlight:nightfall_spider_eye"
+				count: 1
+			}
+			dependencies: [
+				"4588712D236ED8A2"
+			]
+			tasks: [
+				{
+					id: "32B351F64AB4F2D2"
+					type: "item"
+					item: {
+						id: "eternal_starlight:nightfall_spider_eye"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1A33FF64D70263AE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "34E38B5F9C92C336"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6F6088D966E85D20"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "778E109830839033"
+			x: 26.24d
+			y: 15.05d
+			icon: {
+				id: "eternal_starlight:lonestar_skeleton_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "23406FC2BF75EEAF"
+					type: "kill"
+					entity: "eternal_starlight:lonestar_skeleton"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "54F4082A891324AB"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "7C3B19883FD6A93B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6C5D860E1580F6C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2C3D2DA3437BE613"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2FA9C8CAD89D188E"
+			x: 26.9d
+			y: 17.5d
+			icon: {
+				id: "eternal_starlight:ectostone_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "68985544F4615AB7"
+					type: "kill"
+					entity: "eternal_starlight:ectostone"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "49FDF98E283111BA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2F24FB887BF0334F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0BAB740E64794355"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5772116855FAAD9C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "397AC4A1BD6C91CA"
+			x: 29.1d
+			y: 17.5d
+			icon: {
+				id: "eternal_starlight:magic_stone"
+				count: 1
+			}
+			dependencies: [
+				"2FA9C8CAD89D188E"
+			]
+			tasks: [
+				{
+					id: "501FB12D21041C82"
+					type: "item"
+					item: {
+						id: "eternal_starlight:magic_stone"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "550CB0D7C7B19B72"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "222858A7290D66C2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "765A24F29AFB562B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "032933FC776C2350"
+			x: 26.24d
+			y: 19.95d
+			icon: {
+				id: "eternal_starlight:ent_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "7FA8C4F4EAF306AA"
+					type: "kill"
+					entity: "eternal_starlight:ent"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "370BEB53DF3DC96B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "10B230FA094207FB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5721E141175C4FD8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "21898C7C61DFF577"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C3CF45EFE109429"
+			x: 24.45d
+			y: 21.74d
+			icon: {
+				id: "eternal_starlight:ratlin_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "6EFA00480C2E30EC"
+					type: "kill"
+					entity: "eternal_starlight:ratlin"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1B41C69D15E41120"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "359B087A0F4248C7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7C2C94BFF24A1781"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4ECB4887012CBF13"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "011307609896B82D"
+			x: 22.0d
+			y: 22.4d
+			icon: {
+				id: "eternal_starlight:zombified_ratlin_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "01F75DB1002A888D"
+					type: "kill"
+					entity: "eternal_starlight:zombified_ratlin"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7CDFD9342F2C26BC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "601DBE90DF6C49BD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "03A82D77397FAC51"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "72C033A30D880766"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "024C59BAF7849197"
+			x: 19.55d
+			y: 21.74d
+			icon: {
+				id: "eternal_starlight:thirst_walker_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "6E945D1BDB79DCB0"
+					type: "kill"
+					entity: "eternal_starlight:thirst_walker"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "203891A6D5B961FC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "15FA7DEDBDA6ED5B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0FA704B9031E99B7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "231D9AEEAACD83E7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "32F07E908E68BF28"
+			x: 17.76d
+			y: 19.95d
+			icon: {
+				id: "eternal_starlight:gleech_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "5180E97D83AA0602"
+					type: "kill"
+					entity: "eternal_starlight:gleech"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7041B4AF17DFF493"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "2577E59903AF56D1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4C9F6815DBCEFF3E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "19BBC5EABDF368D7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5AA2D838A7FD945A"
+			x: 15.85d
+			y: 21.05d
+			icon: {
+				id: "eternal_starlight:gleech_egg"
+				count: 1
+			}
+			dependencies: [
+				"32F07E908E68BF28"
+			]
+			tasks: [
+				{
+					id: "77A3350D3F5ED092"
+					type: "item"
+					item: {
+						id: "eternal_starlight:gleech_egg"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4381E1772649CECD"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "3192775F9D82F7F1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "71CA884DF5736E44"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4773BB39EF42CB25"
+			x: 17.1d
+			y: 17.5d
+			icon: {
+				id: "eternal_starlight:twilight_gaze_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "623D6F200D682ECB"
+					type: "kill"
+					entity: "eternal_starlight:twilight_gaze"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "4C99DF66EA290A9B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "4E69FF89BD5EEE11"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "44DDABAD26C5CA49"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "140622EB7350F152"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "24C7A5BDB25B92D7"
+			x: 17.76d
+			y: 15.05d
+			icon: {
+				id: "eternal_starlight:freeze_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "4AC96617F3C49783"
+					type: "kill"
+					entity: "eternal_starlight:freeze"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "7CDC6EAEC3841CD6"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "74180D08AD553CAF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "213946F685236FAE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7CE2BA40CE707B92"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1A024E28E76DBF30"
+			x: 15.85d
+			y: 13.95d
+			icon: {
+				id: "eternal_starlight:frozen_tube"
+				count: 1
+			}
+			dependencies: [
+				"24C7A5BDB25B92D7"
+			]
+			tasks: [
+				{
+					id: "2248286FDD732127"
+					type: "item"
+					item: {
+						id: "eternal_starlight:frozen_tube"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "605E5854389DB33A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "61603ED3AC362EA8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6E9517AE19776677"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "120C23FD0DD12177"
+			x: 19.55d
+			y: 13.26d
+			icon: {
+				id: "eternal_starlight:tangled_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6F41704EC3E6C58B"
+			]
+			dep_line_visibility: {
+				6F41704EC3E6C58B: false
+			}
+			tasks: [
+				{
+					id: "2FA0F4846050D455"
+					type: "kill"
+					entity: "eternal_starlight:tangled"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "164BF4E53728AFF7"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "3994D9DAA0FC47F3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "465D74F43451F527"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2A09CEC2B82846BA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4F1A7B19BC2ABF60"
+			x: 18.45d
+			y: 11.35d
+			icon: {
+				id: "eternal_starlight:soul_dew"
+				count: 1
+			}
+			dependencies: [
+				"120C23FD0DD12177"
+			]
+			tasks: [
+				{
+					id: "4B6B5784AB5ADF1F"
+					type: "item"
+					item: {
+						id: "eternal_starlight:soul_dew"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "72C461ED11B3B796"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "55E8C24A07522EDE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "277C5C6DFAB9081A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
 			]
 		}
 	]
@@ -2085,6 +8277,55 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "eternal_starlight:textures/painting/a_thousand_suns.png"
+			x: 0.0d
+			y: -15.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/riven_welkin.png"
+			x: 1.25d
+			y: 28.0d
+			width: 4.0d
+			height: 4.0d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/northland_hut.png"
+			x: 7.38d
+			y: -16.75d
+			width: 5.25d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/absolute_zero.png"
+			x: 14.0d
+			y: 24.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/crystalborn.png"
+			x: 19.75d
+			y: -16.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "eternal_starlight:textures/painting/monstrous.png"
+			x: 26.0d
+			y: 24.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "6F41704EC3E6C58B"
 }

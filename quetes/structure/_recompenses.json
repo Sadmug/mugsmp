@@ -1,0 +1,32 @@
+{
+ "tech": {
+  "1": [["create:andesite_alloy", 24], ["create:cogwheel", 16], ["create:belt_connector", 8], ["create:zinc_ingot", 24], ["minecraft:copper_ingot", 32], ["minecraft:redstone", 32]],
+  "2": [["create:brass_ingot", 16], ["create:electron_tube", 12], ["create:precision_mechanism", 1], ["create:brass_casing", 12], ["minecraft:quartz", 32], ["tfmg:steel_ingot", 8]],
+  "3": [["create:precision_mechanism", 3], ["create:sturdy_sheet", 8], ["createaddition:electrum_ingot", 16], ["tfmg:steel_ingot", 24], ["create:brass_ingot", 32], ["minecraft:diamond", 5]],
+  "4": [["create:precision_mechanism", 5], ["create:sturdy_sheet", 16], ["createaddition:electrum_ingot", 32], ["tfmg:steel_ingot", 32], ["minecraft:netherite_scrap", 1], ["minecraft:diamond", 8]]
+ },
+ "magie": {
+  "1": [["irons_spellbooks:arcane_essence", 16], ["irons_spellbooks:common_ink", 3], ["malum:refined_soulstone", 8], ["botania:mana_pearl", 4], ["psi:psidust", 24], ["minecraft:experience_bottle", 16]],
+  "2": [["irons_spellbooks:arcane_essence", 32], ["irons_spellbooks:uncommon_ink", 3], ["malum:hallowed_gold_ingot", 6], ["botania:manasteel_ingot", 8], ["minecraft:blaze_rod", 6], ["minecraft:experience_bottle", 24]],
+  "3": [["irons_spellbooks:arcane_ingot", 3], ["irons_spellbooks:rare_ink", 2], ["malum:soul_stained_steel_ingot", 8], ["botania:mana_diamond", 5], ["minecraft:ender_pearl", 12], ["minecraft:experience_bottle", 32]],
+  "4": [["irons_spellbooks:arcane_ingot", 6], ["irons_spellbooks:epic_ink", 1], ["malum:soul_stained_steel_ingot", 16], ["botania:terrasteel_ingot", 1], ["minecraft:diamond", 8], ["minecraft:experience_bottle", 48]]
+ },
+ "aventure": {
+  "1": [["minecraft:golden_apple", 2], ["minecraft:arrow", 64], ["minecraft:experience_bottle", 16], ["minecraft:emerald", 10], ["minecraft:diamond", 2], ["apotheosis:gem_dust", 6]],
+  "2": [["minecraft:golden_apple", 3], ["minecraft:spectral_arrow", 48], ["minecraft:experience_bottle", 24], ["minecraft:diamond", 3], ["apotheosis:timeworn_fabric", 4], ["apotheosis:gem_dust", 12]],
+  "3": [["minecraft:golden_apple", 4], ["minecraft:experience_bottle", 32], ["minecraft:diamond", 5], ["minecraft:netherite_scrap", 1], ["minecraft:ender_pearl", 12], ["apotheosis:luminous_crystal_shard", 3]],
+  "4": [["minecraft:golden_apple", 6], ["minecraft:experience_bottle", 48], ["minecraft:diamond", 8], ["minecraft:netherite_scrap", 2], ["apotheosis:luminous_crystal_shard", 6], ["apotheosis:arcane_sands", 2]]
+ },
+ "artisan": {
+  "1": [["minecraft:golden_carrot", 16], ["minecraft:bone_meal", 48], ["minecraft:emerald", 10], ["minecraft:name_tag", 2], ["minecraft:glass", 64], ["minecraft:experience_bottle", 16]],
+  "2": [["minecraft:golden_carrot", 32], ["minecraft:emerald", 16], ["minecraft:sea_lantern", 12], ["minecraft:quartz_block", 24], ["minecraft:glowstone", 24], ["minecraft:experience_bottle", 24]],
+  "3": [["minecraft:golden_apple", 4], ["minecraft:emerald", 24], ["minecraft:sea_lantern", 24], ["minecraft:quartz_block", 48], ["minecraft:diamond", 5], ["minecraft:experience_bottle", 32]],
+  "4": [["minecraft:golden_apple", 6], ["minecraft:emerald", 32], ["minecraft:sea_lantern", 48], ["minecraft:quartz_block", 64], ["minecraft:diamond", 8], ["minecraft:experience_bottle", 48]]
+ },
+ "boss": {
+  "1": [["minecraft:diamond", 4], ["minecraft:emerald", 20], ["minecraft:golden_apple", 4], ["minecraft:experience_bottle", 32], ["apotheosis:timeworn_fabric", 6]],
+  "2": [["minecraft:diamond", 6], ["minecraft:netherite_scrap", 1], ["minecraft:golden_apple", 6], ["minecraft:experience_bottle", 48], ["apotheosis:luminous_crystal_shard", 4]],
+  "3": [["minecraft:diamond", 9], ["minecraft:netherite_scrap", 2], ["minecraft:golden_apple", 8], ["minecraft:experience_bottle", 64], ["apotheosis:arcane_sands", 2]],
+  "4": [["minecraft:diamond", 12], ["minecraft:netherite_scrap", 4], ["minecraft:enchanted_golden_apple", 1], ["minecraft:experience_bottle", 64], ["apotheosis:arcane_sands", 4], ["apotheosis:godforged_pearl", 1]]
+ }
+}

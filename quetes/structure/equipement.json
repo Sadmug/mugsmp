@@ -974,7 +974,58 @@
    ],
    "taches": [
     [
-     "check"
+     "parmi",
+     [
+      "artifacts:anglers_hat",
+      "artifacts:antidote_vessel",
+      "artifacts:aqua_dashers",
+      "artifacts:bunny_hoppers",
+      "artifacts:charm_of_shrinking",
+      "artifacts:charm_of_sinking",
+      "artifacts:chorus_totem",
+      "artifacts:cloud_in_a_bottle",
+      "artifacts:cowboy_hat",
+      "artifacts:cross_necklace",
+      "artifacts:crystal_heart",
+      "artifacts:digging_claws",
+      "artifacts:everlasting_beef",
+      "artifacts:feral_claws",
+      "artifacts:fire_gauntlet",
+      "artifacts:flame_pendant",
+      "artifacts:flippers",
+      "artifacts:golden_hook",
+      "artifacts:helium_flamingo",
+      "artifacts:kitty_slippers",
+      "artifacts:lucky_scarf",
+      "artifacts:night_vision_goggles",
+      "artifacts:novelty_drinking_hat",
+      "artifacts:obsidian_skull",
+      "artifacts:onion_ring",
+      "artifacts:panic_necklace",
+      "artifacts:pickaxe_heater",
+      "artifacts:plastic_drinking_hat",
+      "artifacts:pocket_piston",
+      "artifacts:power_glove",
+      "artifacts:rooted_boots",
+      "artifacts:running_shoes",
+      "artifacts:scarf_of_invisibility",
+      "artifacts:shock_pendant",
+      "artifacts:snorkel",
+      "artifacts:snowshoes",
+      "artifacts:steadfast_spikes",
+      "artifacts:strider_shoes",
+      "artifacts:superstitious_hat",
+      "artifacts:thorn_pendant",
+      "artifacts:umbrella",
+      "artifacts:universal_attractor",
+      "artifacts:vampiric_glove",
+      "artifacts:villager_hat",
+      "artifacts:warp_drive",
+      "artifacts:whoopee_cushion",
+      "artifacts:withered_bracelet"
+     ],
+     1,
+     "Un artefact, n'importe lequel"
     ]
    ],
    "xp": 30,
@@ -1011,7 +1062,59 @@
    ],
    "taches": [
     [
-     "check"
+     "parmi",
+     [
+      "relics_rpgs:greater_healing_taken",
+      "relics_rpgs:greater_perk_defense_block",
+      "relics_rpgs:greater_perk_evasion_attack",
+      "relics_rpgs:greater_perk_heal_cleanse",
+      "relics_rpgs:greater_perk_heal_danger",
+      "relics_rpgs:greater_perk_melee_stun",
+      "relics_rpgs:greater_perk_ranged_levitate",
+      "relics_rpgs:greater_perk_roll_damage",
+      "relics_rpgs:greater_perk_shield_reset",
+      "relics_rpgs:greater_perk_spell_stun",
+      "relics_rpgs:greater_proc_defense_danger",
+      "relics_rpgs:greater_proc_physical_trance",
+      "relics_rpgs:greater_proc_spell_trance",
+      "relics_rpgs:jewel_figurine_citrine",
+      "relics_rpgs:jewel_figurine_jade",
+      "relics_rpgs:jewel_figurine_ruby",
+      "relics_rpgs:jewel_figurine_sapphire",
+      "relics_rpgs:jewel_figurine_tanzanite",
+      "relics_rpgs:jewel_figurine_topaz",
+      "relics_rpgs:lesser_evasion",
+      "relics_rpgs:lesser_melee_crit_chance",
+      "relics_rpgs:lesser_melee_crit_damage",
+      "relics_rpgs:lesser_proc_arcane_fire",
+      "relics_rpgs:lesser_proc_crit_damage",
+      "relics_rpgs:lesser_proc_frost_healing",
+      "relics_rpgs:lesser_proc_spell_crit",
+      "relics_rpgs:lesser_roll",
+      "relics_rpgs:lesser_use_damage",
+      "relics_rpgs:lesser_use_dex",
+      "relics_rpgs:lesser_use_health",
+      "relics_rpgs:lesser_use_ranged",
+      "relics_rpgs:lesser_use_spell_haste",
+      "relics_rpgs:lesser_use_spell_power",
+      "relics_rpgs:medium_proc_arcane_power",
+      "relics_rpgs:medium_proc_attack_damage",
+      "relics_rpgs:medium_proc_attack_speed",
+      "relics_rpgs:medium_proc_defense",
+      "relics_rpgs:medium_proc_evasion",
+      "relics_rpgs:medium_proc_fire_power",
+      "relics_rpgs:medium_proc_frost_power",
+      "relics_rpgs:medium_proc_healing_power",
+      "relics_rpgs:medium_proc_ranged_damage",
+      "relics_rpgs:medium_proc_spell_haste",
+      "relics_rpgs:medium_proc_spell_power",
+      "relics_rpgs:superior_use_area_attack_damage",
+      "relics_rpgs:superior_use_area_defense_health",
+      "relics_rpgs:superior_use_zone_healing_taken",
+      "relics_rpgs:superior_use_zone_spell_power"
+     ],
+     1,
+     "Une relique, n'importe laquelle"
     ]
    ],
    "xp": 30,
@@ -1400,7 +1503,10 @@
    ],
    "taches": [
     [
-     "check"
+     "stat",
+     "minecraft:aviate_one_cm",
+     50000,
+     "Planer sur 500 blocs"
     ]
    ],
    "xp": 200,
@@ -1424,6 +1530,26 @@
    "quete": "p_palier4",
    "x": 33,
    "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/bust.png",
+   "x": 1.25,
+   "y": -11.25,
+   "h": 3.5
+  },
+  {
+   "image": "minecraft:textures/painting/finding.png",
+   "x": 15.0,
+   "y": 7.0,
+   "h": 3
+  },
+  {
+   "image": "minecraft:textures/painting/backyard.png",
+   "x": 28.5,
+   "y": -7.0,
+   "h": 4
   }
  ]
 }

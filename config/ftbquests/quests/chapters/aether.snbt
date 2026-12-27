@@ -2,7 +2,7 @@
 	id: "02239011E67FB900"
 	filename: "aether"
 	group: "3573318901C42FF5"
-	order_index: 14
+	order_index: 17
 	icon: {
 		id: "aether:skyroot_log"
 		count: 1
@@ -403,6 +403,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "29B15C2D59776570"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -450,6 +456,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "6F381379D77A2689"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -585,6 +597,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "4328779B92A1D746"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
 				}
 			]
 		}
@@ -773,6 +791,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0FD6882770425046"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -1372,7 +1396,9 @@
 			tasks: [
 				{
 					id: "3A0F33F3698122E2"
-					type: "checkmark"
+					type: "advancement"
+					advancement: "aether:incubate_moa"
+					criterion: ""
 				}
 			]
 			rewards: [
@@ -1380,6 +1406,24 @@
 					id: "1865E0ABA5AAD2EC"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "2CD38F9D6121C423"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0340B54CA118758D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1717,6 +1761,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "28AA3F620417130A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -1733,7 +1783,14 @@
 			tasks: [
 				{
 					id: "1B96718DD2B65484"
-					type: "checkmark"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(aether:hammer_of_kingbdogz|aether:valkyrie_lance|aether:sentry_boots|aether:phoenix_bow|aether:flaming_sword|aether:lightning_knife|aether:cloud_staff|aether:agility_cape|aether:shield_of_repulsion|aether:neptune_helmet|aether:neptune_chestplate|aether:neptune_leggings|aether:neptune_boots|aether:neptune_gloves)$/)"
+						}
+					}
 				}
 			]
 			rewards: [
@@ -1741,6 +1798,30 @@
 					id: "06935EB1D3D33C62"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "2950820082B698BA"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0675958AFF086CB3"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "23B8450115888068"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -1807,6 +1888,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "26D8BE510A44C184"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -1854,6 +1941,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4D5AAF13D7C76528"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -1870,7 +1963,14 @@
 			tasks: [
 				{
 					id: "7B61B3A262B4A492"
-					type: "checkmark"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(aether:holy_sword|aether:lightning_sword|aether:invisibility_cloak|aether:regeneration_stone|aether:valkyrie_helmet|aether:valkyrie_chestplate|aether:valkyrie_leggings|aether:valkyrie_boots|aether:valkyrie_gloves|aether:valkyrie_cape)$/)"
+						}
+					}
 				}
 			]
 			rewards: [
@@ -1878,6 +1978,30 @@
 					id: "1ABC1736C4E94E92"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "79E9FF7D863D7824"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "79F02764EE3D15F3"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7C3D8FFF464C6A68"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -1944,6 +2068,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "08268CAB95E678FC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -1960,7 +2090,14 @@
 			tasks: [
 				{
 					id: "134E238A62E01939"
-					type: "checkmark"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(aether:phoenix_helmet|aether:phoenix_chestplate|aether:phoenix_leggings|aether:phoenix_boots|aether:phoenix_gloves|aether:life_shard|aether:vampire_blade|aether:pig_slayer|aether:iron_bubble)$/)"
+						}
+					}
 				}
 			]
 			rewards: [
@@ -1968,6 +2105,39 @@
 					id: "712B8D0ACB8B2D65"
 					type: "xp"
 					xp: 150
+				}
+				{
+					id: "3C00FF678348999D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3E190CB6F4F47C95"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "64465A1BA71D86B0"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "710191AF5F21EC9C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -2279,6 +2449,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "11B8367026B07750"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -2431,6 +2607,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "00BC118F2102FB01"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 70212704318309194L
+				}
 			]
 		}
 		{
@@ -2543,6 +2725,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4425C8A83B45DFBB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
+				}
 			]
 		}
 		{
@@ -2612,6 +2800,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1DA44734B80A3C55"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
 			]
 		}
 		{
@@ -2630,7 +2824,8 @@
 			tasks: [
 				{
 					id: "0718CE8D7B6DAA4F"
-					type: "checkmark"
+					type: "structure"
+					structure: "#mugsmp:quetes/citadelle_aether"
 				}
 			]
 			rewards: [
@@ -2638,6 +2833,33 @@
 					id: "182E3CF39FE77178"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "1E33CD0364A8DF41"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "044F8D4134F95DE0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "12AC6954AA886FDB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -2652,6 +2874,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "aether:textures/gui/title/aether.png"
+			x: 1.0d
+			y: -6.6d
+			width: 11.0d
+			height: 2.2d
+			rotation: 0.0d
+		}
+		{
+			image: "aether:textures/gui/title/panorama/panorama_0.png"
+			x: 9.25d
+			y: 18.0d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+		{
+			image: "aether:textures/gui/title/panorama/panorama_3.png"
+			x: 17.5d
+			y: -7.25d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "6D9FB37EB0963A69"
 }

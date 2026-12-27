@@ -69,7 +69,7 @@ un seul œuf pour tout le serveur, premier arrivé premier servi au spawn
 
 
 [en_passerelle]
-# tâche : case à cocher
+# tâche : Atteindre les îles extérieures (validée en y entrant)
 # après : p_dragon
 # note : la passerelle de l'End apparaît à la mort du dragon ; on y lance une perle de l'Ender (vanilla)
 titre: Les îles extérieures
@@ -105,7 +105,7 @@ cuis les fruits de chorus pour fabriquer des blocs violets de purpur
 
 
 [en_cite]
-# tâche : case à cocher
+# tâche : Entrer dans une cité de l'End (validée en y entrant)
 # après : en_passerelle
 # note : autres structures de l'End : dungeons-and-taverns end_castle, end_lighthouse, end_ship ; explorify end_shipwreck
 titre: Une cité de l'End
@@ -166,7 +166,7 @@ garde tes élytres au chaud dans le coffre jusqu'au palier 4, patience chef
 
 
 [en_voler]
-# tâche : case à cocher
+# tâche : Planer sur 100 blocs (validée toute seule)
 # après : en_elytre, p_palier4
 titre: Premier vol
 sous-titre:
@@ -264,7 +264,7 @@ neuf gemmes de la station donnent un lingot d'enderitium pour ton stuff
 
 
 [en_be]
-# tâche : case à cocher
+# tâche : Entrer dans un biome de BetterEnd (validée en y entrant)
 # après : en_passerelle
 # note : avancement all_the_biomes : amber_land, blossoming_spires, chorus_forest, crystal_mountains, dragon_graveyards, dry_shrubland, dust_wastelands, foggy_mushroomland…
 titre: Les biomes de BetterEnd
@@ -273,7 +273,7 @@ pars visiter les biomes de betterend, y a autre chose que du vide jaune
 
 
 [en_village]
-# tâche : case à cocher
+# tâche : Entrer dans un village de l'End (validée en y entrant)
 # après : en_be
 # note : avancement betterend village ; ses coffres (end_village_template_loot, end_village_loot) contiennent tous les gabarits de forge de BetterEnd
 titre: Un village de l'End
@@ -504,4 +504,115 @@ infuse un cristal éternel pour alimenter portails éternels et obélisques de r
 titre: Le plastron de crystalite
 sous-titre:
 infuse ton plastron de terminite avec ambre et cristaux pour du crystalite
+
+
+[en_arene_obs]
+# tâche : Entrer dans l'arène d'obsidienne (validée en y entrant)
+# après : en_passerelle
+# note : structure bosses_of_mass_destruction:obsidilith_arena, sur les îles de l'End
+titre: L'arène d'obsidienne
+sous-titre:
+une arène tout en obsidienne posée sur une île de l'end, si t'entends rien c'est mauvais signe
+
+
+[en_obsidilith]
+# tâche : vaincre bosses_of_mass_destruction:obsidilith x1
+# après : en_arene_obs
+# note : poser un œil de l'Ender sur l'autel d'obsidienne de l'arène ; à sa mort, une boîte de shulker apparaît avec le butin
+titre: L'Obsidilith
+sous-titre:
+un gros pilier qui te veut du mal
+1. équipe-toi avant, une fois lancé il rigole plus
+2. pose un oeil de l'ender sur l'autel d'obsidienne
+3. quand il tombe, une boîte de shulker apparaît avec ton butin dedans
+
+
+[en_coeur_obs]
+# tâche : obtenir bosses_of_mass_destruction:obsidian_heart x1
+# après : en_obsidilith
+# note : dans la boîte laissée par l'Obsidilith ; sert à la lance souterraine (earthdive_spear) et à l'autel anti-monstres (mob_ward)
+titre: Le cœur d'obsidienne
+sous-titre:
+dans la boîte que l'obsidilith laisse, garde-le pour la lance souterraine ou l'autel qui empêche les mobs de spawn
+
+
+[en_oeil_vide]
+# tâche : obtenir cataclysm:void_eye x1
+# après : en_passerelle
+# note : œil de l'Ender, 2 carapaces de shulker, 2 briques de pierre de l'End, 2 piliers et 2 blocs de purpur ; lancé, il mène à la citadelle en ruine
+titre: L'œil du vide
+sous-titre:
+oeil de l'ender, carapaces de shulker et purpur, lance-le et suis-le jusqu'à la citadelle
+
+
+[en_citadelle]
+# tâche : Entrer dans la citadelle en ruine (validée en y entrant)
+# après : en_oeil_vide
+# note : structure cataclysm:ruined_citadel, hautes terres et terres médianes de l'End
+titre: La citadelle en ruine
+sous-titre:
+la citadelle en ruine, dans les terres hautes de l'end, ils ont pas fait le ménage depuis mille ans
+
+
+[en_gardien]
+# tâche : vaincre cataclysm:ender_guardian x1
+# après : en_citadelle
+# note : lâche le gantelet du gardien
+titre: L'Ender Guardian
+sous-titre:
+l'ender guardian, des poings plus gros que ta base, reste mobile et tape entre deux coups
+
+
+[en_gantelet]
+# tâche : obtenir cataclysm:gauntlet_of_guard x1
+# après : en_gardien
+# note : en main principale, clic droit : attire les créatures
+titre: Le gantelet du gardien
+sous-titre:
+clic droit et tout le monde vient à toi, le contraire de ma vie sociale
+
+
+[en_oeil_cristal]
+# tâche : obtenir legendary_monsters:eye_crystal x1
+# après : en_station
+# note : lâché par l'Annihilation Pursuer ; se pose dans la machine de téléportation de la station
+titre: Le cristal œil
+sous-titre:
+lâché par l'annihilation pursuer, il se met dans la machine de téléportation de la station
+
+
+[en_obliterateur]
+# tâche : vaincre legendary_monsters:the_obliterator x1
+# après : en_oeil_cristal
+# note : insérer le cristal œil dans la machine de téléportation de la station pour l'appeler
+titre: L'Obliterator
+sous-titre:
+mets le cristal oeil dans la machine de la station et il débarque, dis au revoir à tes amis d'abord
+
+
+[en_eclat_portail]
+# tâche : obtenir legendary_monsters:portal_shard x1
+# après : en_obliterateur
+# note : lâchés par l'Obliterator
+titre: Les éclats de portail
+sous-titre:
+les éclats que l'obliterator laisse par terre, ramasse tout y'a du bon craft derrière
+
+
+[en_annihilateur]
+# tâche : obtenir legendary_monsters:annihilator_chestplate x1
+# après : en_eclat_portail
+# note : table de forgeron : pièce en netherite + éclat de portail + gabarit (4 lingots d'enderitium, 4 pierres de l'End, 1 fiole d'annihilation)
+titre: L'armure d'annihilateur
+sous-titre:
+table de forgeron, ta pièce en netherite, un éclat de portail et le gabarit, tu ressembles enfin à un boss
+
+
+[en_atome]
+# tâche : obtenir legendary_monsters:atom_splitter x1
+# après : en_eclat_portail
+# note : 2 fioles d'annihilation, 1 barre de l'End, 2 éclats de portail, 1 lingot d'enderitium
+titre: Le briseur d'atomes
+sous-titre:
+deux fioles d'annihilation et des éclats de portail, ça coupe tellement fin que ça coupe les atomes
 

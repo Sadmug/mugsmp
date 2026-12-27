@@ -1,0 +1,1126 @@
+# Textes du chapitre « grottes » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:grottes]
+titre: Alex's Caves
+sous-titre:
+
+
+[gr_debut]
+# tâche : Trouver une cabane souterraine (validée en y entrant)
+# note : cabanes dans les grottes de l'Overworld (nouveaux terrains) ; cartes chez les cartographes, les marchands ambulants et dans 15 % des coffres de mine
+titre: La cabane souterraine
+sous-titre:
+une petite cabane perdue dans une grotte, un spéléologue vivait là et il est pas revenu
+si tu tombes pas dessus, achète la carte à un cartographe ou à un marchand ambulant, y'en a aussi dans les coffres de mine
+
+
+[gr_tablette]
+# tâche : obtenir alexscaves:cave_tablet x1
+# après : gr_debut
+# note : coffre de la cabane ; aussi bastions, temples de jungle, manoirs, huttes de sorcière, ruines sous-marines. Chaque tablette parle d'une seule grotte
+titre: La tablette des grottes
+sous-titre:
+dans le coffre de la cabane, chaque tablette parle d'une seule grotte donc regarde bien laquelle t'as
+y'en a aussi dans les bastions, les temples de jungle, les manoirs et les huttes de sorcière
+
+
+[gr_compendium]
+# tâche : obtenir alexscaves:cave_book x1
+# après : gr_tablette
+# facultative
+# note : livre + tablette + pépite d'or ; se remplit en utilisant des codex
+titre: Le carnet des grottes
+sous-titre:
+un livre, une tablette et une pépite d'or, il se remplit à chaque codex que tu utilises, c'est le guide de tout le mod
+
+
+[gr_table]
+# tâche : obtenir alexscaves:spelunkery_table x1
+# après : gr_tablette
+# note : aucune recette : à casser et ramasser dans la cabane
+titre: La table de spéléologie
+sous-titre:
+ça se craft pas, casse celle de la cabane et ramène-la chez toi, il en a plus besoin
+
+
+[gr_codex]
+# tâche : obtenir alexscaves:cave_codex x1
+# après : gr_table
+# note : tablette + papier dans la table ; cliquer une rune la révèle, passer la loupe dessus montre sa traduction ; retrouver le mot demandé 3 fois ; 5 essais avant que la tablette se brise
+titre: Le codex
+sous-titre:
+tu vas déchiffrer une langue de pierre, tkt c'est un mini jeu
+1. mets la tablette et du papier dans la table
+2. clique sur les runes pour les révéler et passe la loupe dessus pour voir la traduction
+3. retrouve le mot demandé, et ça trois fois
+t'as 5 essais, après la tablette se casse
+
+
+[gr_carte]
+# tâche : obtenir alexscaves:cave_map x1
+# après : gr_codex
+# note : codex au centre + 8 papiers autour ; clic droit pour chercher la grotte la plus proche ; sinon s'éloigner et recommencer
+titre: La carte de grotte
+sous-titre:
+ton gps pour les grottes, y'a que ça qui les trouve
+1. mets le codex au milieu de l'établi avec 8 papiers autour
+2. clic droit avec la carte pour lancer la recherche
+3. si elle trouve rien, va plus loin et recommence
+
+
+[gr_mag]
+# tâche : Entrer dans les grottes magnétiques (validée en y entrant)
+# après : gr_carte
+# note : le néodyme rouge attire les armures et outils en fer et en netherite, le bleu les repousse ; venir sans fer
+titre: Les grottes magnétiques
+sous-titre:
+les grottes magnétiques, range ton armure en fer avant d'entrer
+le néodyme rouge t'attire et le bleu te repousse dès que tu portes du fer ou de la netherite
+
+
+[gr_neodyme]
+# tâche : obtenir alexscaves:raw_scarlet_neodymium x3
+# tâche : obtenir alexscaves:raw_azure_neodymium x3
+# après : gr_mag
+# note : casser les piliers et les nœuds des cristaux
+titre: Les deux néodymes
+sous-titre:
+casse les piliers et les cristaux, rouge et bleu, prends les deux y'a pas de camp à choisir
+
+
+[gr_lingots]
+# tâche : obtenir alexscaves:scarlet_neodymium_ingot x2
+# tâche : obtenir alexscaves:azure_neodymium_ingot x2
+# après : gr_neodyme
+# note : 3 néodymes bruts d'une couleur + 3 lingots de fer = 1 lingot
+titre: Les lingots de néodyme
+sous-titre:
+3 néodymes bruts de la même couleur et 3 lingots de fer pour un seul lingot, oui ça fait cher
+
+
+[gr_magnetron]
+# tâche : vaincre alexscaves:magnetron x1
+# tâche : obtenir alexscaves:heart_of_iron x1
+# après : gr_lingots
+# note : 30 à 100 PV selon les blocs qu'il ramasse ; plus fort près d'une scie ou d'une enclume ; laisse tomber son cœur
+titre: Le Magnetron
+sous-titre:
+un tas de blocs qui se met debout et te court après
+plus il ramasse de blocs plus il a de vie, donc l'attends pas à côté d'une enclume ou d'une scie, et il laisse son coeur derrière lui
+
+
+[gr_carriere]
+# tâche : obtenir alexscaves:quarry x1
+# après : gr_magnetron, gr_ferraille, p_palier2
+# note : cœur de fer, 2 lingots bleus, 4 plaques de ferraille, 2 diamants
+titre: La carrière magnétique
+sous-titre:
+coeur de fer, 2 lingots bleus, 4 plaques de ferraille et 2 diamants, elle va creuser à ta place
+
+
+[gr_broyeur]
+# tâche : obtenir alexscaves:quarry_smasher x1
+# tâche : obtenir alexscaves:magnetic_light x4
+# après : gr_carriere, gr_boundroid
+# note : lampes : 1 gizmo de notor + 1 fer = 4 ; poser la carrière, marquer un rectangle derrière elle avec 4 lampes, attendre les éclairs, poser le broyeur dedans
+titre: Le broyeur de la carrière
+sous-titre:
+la machine qui creuse un trou toute seule pendant que tu regardes
+1. pose la carrière
+2. fais un rectangle derrière elle avec 4 lampes magnétiques
+3. attends de voir les éclairs entre les lampes
+4. pose le broyeur à l'intérieur
+et reste pas dedans
+
+
+[gr_notor]
+# tâche : obtenir alexscaves:notor_gizmo x2
+# après : gr_mag
+# note : le notor scanne le joueur et prévient les monstres ; 6 PV
+titre: Le gizmo de notor
+sous-titre:
+un petit robot volant qui te scanne et qui balance ta position aux monstres, 6 points de vie, fais taire cette balance
+
+
+[gr_holo]
+# tâche : obtenir alexscaves:hologram_projector x1
+# après : gr_notor
+# facultative
+# note : 3 gizmos + 3 verres + 3 fers ; affiche la créature liée avec un holocodeur
+titre: Le projecteur d'hologrammes
+sous-titre:
+3 gizmos, 3 verres et 3 fers, il affiche une créature en hologramme, star wars dans ton salon
+
+
+[gr_fleches]
+# tâche : obtenir alexscaves:seeking_arrow x8
+# après : gr_lingots
+# note : 8 flèches + 1 lingot rouge ; elles se courbent vers les créatures
+titre: Les flèches chercheuses
+sous-titre:
+8 flèches et un lingot rouge, elles tournent toutes seules vers la cible, t'as plus aucune excuse pour rater
+
+
+[gr_bouclier]
+# tâche : obtenir alexscaves:resistor_shield x1
+# après : gr_magnetron
+# note : cœur de fer + 3 lingots de chaque couleur ; onde magnétique en parant, s'accroupir pour inverser repousser/attirer
+titre: Le bouclier à résistance
+sous-titre:
+pare un coup et il envoie une onde magnétique, accroupis-toi pour choisir s'il attire ou s'il repousse
+
+
+[gr_boundroid]
+# tâche : obtenir alexscaves:heavyweight x1
+# après : gr_magnetron
+# note : accroché au plafond, il laisse pendre sa tête puis l'écrase au sol ; tirer sur le treuil le fait tomber
+titre: La masse du boundroid
+sous-titre:
+il est au plafond et il laisse tomber sa grosse tête sur toi
+vise le treuil en haut et c'est lui qui tombe, puis pique-lui sa masse
+
+
+[gr_ferrouslime]
+# tâche : obtenir alexscaves:ferrouslime_ball x4
+# après : gr_mag
+# note : slime volant ; plusieurs fusionnent en un seul plus fort
+titre: Le ferrouslime
+sous-titre:
+des slimes volants en métal, s'ils se collent ensemble ils en font un plus gros, donc tape vite
+
+
+[gr_ferraille]
+# tâche : obtenir alexscaves:scrap_metal x8
+# après : gr_ferrouslime
+# note : boule de ferrouslime + fer brut + 2 graviers = 2 limailles, à cuire ; aussi dans les ruines
+titre: La ferraille
+sous-titre:
+boule de ferrouslime, fer brut et 2 graviers, puis au four, ou tu fouilles les ruines comme un ferrailleur
+
+
+[gr_teletor]
+# tâche : obtenir alexscaves:telecore x1
+# après : gr_lingots
+# note : butin du teletor, qui fait voler un outil en fer
+titre: Le telecore
+sous-titre:
+il se bat avec une arme qui flotte devant lui, le jedi du coin, et il laisse tomber son telecore
+
+
+[gr_gant]
+# tâche : obtenir alexscaves:galena_gauntlet x1
+# après : gr_teletor, gr_ferrouslime
+# note : telecore, 2 boules de ferrouslime, 5 galènes compactes, 1 lingot rouge ; dans l'autre main, lance l'outil en fer tenu jusqu'à 20 blocs
+titre: Le gantelet de galène
+sous-titre:
+mets-le dans l'autre main et ton outil en fer part tout seul jusqu'à 20 blocs, thor mais avec une pioche
+
+
+[gr_pri]
+# tâche : Entrer dans les grottes primordiales (validée en y entrant)
+# après : gr_carte
+# note : éclairées comme en plein jour par l'ambersol ; aucun monstre classique, mais des dinosaures
+titre: Les grottes primordiales
+sous-titre:
+des dinosaures, sous terre, en plein jour, spielberg serait jaloux
+aucun monstre normal ici, mais des trucs avec beaucoup plus de dents
+
+
+[gr_etoile]
+# tâche : obtenir alexscaves:tree_star x3
+# après : gr_pri
+# note : feuilles des arbres de jungle anciens ; nourriture préférée des herbivores
+titre: L'étoile des arbres
+sous-titre:
+dans les feuilles des grands arbres anciens, les herbivores en sont fous, petit-pied approuve
+
+
+[gr_fougere]
+# tâche : obtenir alexscaves:fiddlehead x1
+# après : gr_etoile
+# note : pousse après qu'un grottoceratops a mangé une fougère bouclée
+titre: La crosse de fougère
+sous-titre:
+attends qu'un grottoceratops mange une fougère bouclée, ce qui repousse derrière c'est ça
+
+
+[gr_salade]
+# tâche : obtenir alexscaves:serene_salad x2
+# après : gr_fougere
+# note : crosse de fougère + étoile des arbres + pignons (branches de pewen) + bol ; sert à apprivoiser
+titre: La salade sereine
+sous-titre:
+crosse de fougère, étoile des arbres, pignons et un bol, la salade qui calme les dinosaures, fais-en plusieurs
+
+
+[gr_massue]
+# tâche : obtenir alexscaves:primitive_club x1
+# après : gr_salade, gr_os
+# note : 1 os lourd + 2 cycas ; peut étourdir jusqu'à 15 secondes
+titre: La massue primitive
+sous-titre:
+un os lourd et 2 cycas, elle peut assommer jusqu'à 15 secondes, la méthode cromagnon
+
+
+[gr_tremor]
+# tâche : Apprivoiser un tremorsaurus (validée par le succès alexscaves:alexscaves/tame_tremorsaurus)
+# après : gr_massue
+# note : 150 PV ; l'étourdir à la massue, lui donner une salade sereine, recommencer plusieurs fois ; se monte et rugit
+titre: Apprivoiser un tremorsaurus
+sous-titre:
+ton t-rex à toi, 150 points de vie et une haleine horrible
+1. assomme-le avec la massue primitive
+2. pendant qu'il voit des étoiles donne-lui une salade sereine
+3. recommence jusqu'à ce qu'il t'adopte
+après tu montes dessus et il rugit pour toi
+
+
+[gr_calcaire]
+# tâche : obtenir alexscaves:limestone_spear x4
+# après : gr_pri
+# note : 3 calcaires + 2 bâtons = 4 lances à jeter, empilables
+titre: Les lances de calcaire
+sous-titre:
+3 calcaires et 2 bâtons font 4 lances, lance-les t'en as plein
+
+
+[gr_trilo]
+# tâche : obtenir alexscaves:trilocaris_tail x4
+# après : gr_etoile
+# note : dans les mares ; elles se mangent cuites
+titre: Les queues de trilocaris
+sous-titre:
+dans les petites mares, cuis les queues et mange, ou garde-les pour le ptérodactyle
+
+
+[gr_subter]
+# tâche : Apprivoiser un subterranodon (validée par le succès alexscaves:alexscaves/tame_subterranodon)
+# après : gr_trilo
+# note : lui donner des queues de trilocaris ; on ne peut le monter qu'au palier 4 (vol)
+titre: Apprivoiser un subterranodon
+sous-titre:
+donne-lui des queues de trilocaris jusqu'à ce qu'il t'aime
+tu pourras le monter qu'au palier 4, en attendant il fait la déco
+
+
+[gr_viande]
+# tâche : obtenir alexscaves:dinosaur_chop x2
+# après : gr_pri
+# note : grottoceratops (50 PV), relicheirus (120), tremorsaurus (150)
+titre: La viande de dinosaure
+sous-titre:
+une bonne côte de dino, le grottoceratops a 50 de vie, les deux autres plus de 100, choisis ton boucher
+
+
+[gr_nuggets]
+# tâche : obtenir alexscaves:dinosaur_nugget x12
+# après : gr_viande
+# note : 1 côtelette cuite = 12 nuggets
+titre: Les nuggets de dinosaure
+sous-titre:
+1 côtelette cuite te donne 12 nuggets de dinosaure, en forme de dinosaure évidemment
+
+
+[gr_vallu]
+# tâche : Apprivoiser un vallumraptor (validée par le succès alexscaves:alexscaves/tame_vallumraptor)
+# après : gr_nuggets, gr_salade
+# note : laisser des nuggets dans un coffre ; quand il en a volé un, il se détend : lui donner une salade sereine
+titre: Apprivoiser un vallumraptor
+sous-titre:
+le raptor voleur, on va l'avoir par le ventre
+1. laisse des nuggets de dinosaure dans un coffre
+2. éloigne-toi et laisse-le en voler un
+3. quand il est détendu, donne-lui une salade sereine
+
+
+[gr_os]
+# tâche : obtenir alexscaves:heavy_bone x4
+# après : gr_viande
+# note : butin du relicheirus et du tremorsaurus
+titre: Les os lourds
+sous-titre:
+sur le relicheirus ou le tremorsaurus, garde-en un bon stock ça sert à invoquer le boss
+
+
+[gr_tenue]
+# tâche : obtenir alexscaves:primordial_helmet x1
+# tâche : obtenir alexscaves:primordial_tunic x1
+# tâche : obtenir alexscaves:primordial_pants x1
+# après : gr_os
+# note : cuir épais (grottoceratops), os lourds et blocs d'os ; la viande crue nourrit et rend plus
+titre: La tenue primordiale
+sous-titre:
+casque, tunique et pantalon en cuir épais et en os, rends le monde préhistorique
+avec ça la viande crue te nourrit mieux, plus besoin de four
+
+
+[gr_ambre]
+# tâche : obtenir alexscaves:amber_curiosity x1
+# après : gr_calcaire
+# note : trouvée parfois en cassant de l'ambre au plafond
+titre: La curiosité d'ambre
+sous-titre:
+casse l'ambre qui brille au plafond, des fois y'a une bestiole dedans, jurassic park t'as compris
+
+
+[gr_catalyseur]
+# tâche : obtenir alexscaves:ominous_catalyst x1
+# après : gr_ambre, gr_os, p_palier3
+# note : curiosité d'ambre entourée de 8 os lourds
+titre: Le catalyseur funeste
+sous-titre:
+une curiosité d'ambre et 8 os lourds autour, ça sent le boss et c'en est un
+
+
+[gr_volcan]
+# tâche : Trouver un volcan (validée en y entrant)
+# après : gr_catalyseur
+# note : dans les grottes primordiales
+titre: Le volcan
+sous-titre:
+un volcan dans une grotte, tu peux pas le rater il fume, repère le sommet pour la suite
+
+
+[gr_luxtro]
+# tâche : vaincre alexscaves:luxtructosaurus x1
+# après : gr_volcan
+# note : jeter le catalyseur en haut du volcan ; 600 PV et plus à plusieurs ; saute, écrase le sol, crache du feu ; ciel rouge et volcans en éruption pendant le combat
+titre: Le Luxtructosaurus
+sous-titre:
+le gros gros boss du coin, 600 points de vie et encore plus si vous êtes plusieurs
+1. monte en haut du volcan avec le catalyseur funeste
+2. jette-le dedans et recule
+3. il saute, il écrase le sol et il crache du feu, donc reste jamais immobile
+le ciel devient rouge, tkt c'est normal
+
+
+[gr_lance]
+# tâche : obtenir alexscaves:extinction_spear x1
+# après : gr_luxtro
+# note : 3 éclats tectoniques, 1 lance de calcaire, 2 curiosités d'ambre, 1 os lourd ; revient après le lancer
+titre: La lance d'extinction
+sous-titre:
+éclats tectoniques, lance de calcaire, curiosités d'ambre et un os lourd, tu la lances et elle revient comme un bon toutou
+
+
+[gr_titan]
+# tâche : Écraser le terrain sur le dos d'un atlatitan (validée par le succès alexscaves:alexscaves/atlatitan_stomp)
+# après : gr_luxtro
+# facultative
+# note : n'apparaît qu'après la mort du Luxtructosaurus ; salade sereine = monture temporaire ; son piétinement aplatit la zone
+titre: L'atlatitan
+sous-titre:
+il vient seulement après la mort du boss, une salade sereine et tu montes dessus un moment
+fais-le piétiner et y'a plus rien debout, évite de garer ça devant chez toi
+
+
+[gr_aby]
+# tâche : Descendre dans le gouffre abyssal (validée en y entrant)
+# après : gr_carte
+# note : au fond des océans, sous des centaines de blocs d'eau ; les bancs de poissons-lanternes remontent la nuit et trahissent l'endroit
+titre: Le gouffre abyssal
+sous-titre:
+sous l'océan, sous des centaines de blocs d'eau, dans le noir
+la nuit si tu vois des poissons-lanternes remonter c'est que c'est juste en dessous
+prends de quoi respirer longtemps chef
+
+
+[gr_moule]
+# tâche : obtenir alexscaves:mussel x4
+# après : gr_aby
+# note : sur les surfaces solides du gouffre ; elles se multiplient, plus vite sur des bûches
+titre: Les moules
+sous-titre:
+sur les rochers du gouffre, pose-les sur des bûches elles se multiplient plus vite, élevage de moules frites
+
+
+[gr_perle]
+# tâche : obtenir alexscaves:pearl x2
+# après : gr_moule
+# note : parfois en cassant une moule
+titre: Les perles
+sous-titre:
+casse des moules et espère, la perle c'est la monnaie d'en bas
+
+
+[gr_autel]
+# tâche : obtenir alexscaves:abyssal_altar x1
+# après : gr_perle
+# note : 4 abyssmarines + 1 perle
+titre: L'autel abyssal
+sous-titre:
+4 abyssmarines et une perle, une petite table pour faire affaire avec les locaux
+
+
+[gr_echange]
+# tâche : Réussir un échange avec un Deep One (validée par le succès alexscaves:alexscaves/trade_with_deep_one)
+# après : gr_autel
+# note : poser une perle sur l'autel quand des Deep Ones sont proches ; ne jamais les frapper, ils s'en souviennent pour toujours
+titre: Échanger avec les Deep Ones
+sous-titre:
+les deep ones, des gens poissons un peu timides
+1. pose l'autel près d'eux
+2. mets une perle dessus et recule
+3. ils la prennent et te laissent un cadeau
+les frappe jamais, ils oublient pas, jamais
+
+
+[gr_amis]
+# tâche : Ne plus faire fuir les Deep Ones (validée par le succès alexscaves:alexscaves/deep_ones_become_neutral)
+# après : gr_echange
+# note : chaque échange améliore leur opinion ; la perle observatrice change de couleur selon leur humeur
+titre: L'amitié des Deep Ones
+sous-titre:
+chaque échange leur fait oublier que t'es bizarre, la perle observatrice change de couleur selon ce qu'ils pensent de toi
+
+
+[gr_tresors]
+# tâche : obtenir x1 (Une conque magique, une ortholance ou un bâton des mers)
+# après : gr_amis
+# note : chevalier : conque magique, ortholance, trident ; mage : bâton des mers. La conque appelle des Deep Ones partout
+titre: Les trésors des profondeurs
+sous-titre:
+une conque, une ortholance ou un bâton des mers, les chevaliers et les mages en ont
+la conque appelle des deep ones où que tu sois, l'uber des profondeurs
+
+
+[gr_lueur]
+# tâche : obtenir alexscaves:bioluminesscence x4
+# après : gr_aby
+# note : butin du ver gossamer, bleu et lumineux
+titre: La bioluminescence
+sous-titre:
+le grand ver bleu tout lumineux là, il est très joli, et très utile une fois mort
+
+
+[gr_torche]
+# tâche : obtenir alexscaves:bioluminescent_torch x8
+# après : gr_lueur
+# note : bioluminescence + bâton = 4 ; éclairent sous l'eau
+titre: Les torches bioluminescentes
+sous-titre:
+bioluminescence et bâton, 4 torches qui marchent sous l'eau, enfin on voit où on nage
+
+
+[gr_flotteur]
+# tâche : obtenir alexscaves:floater x1
+# après : gr_torche
+# note : 4 bioluminescences + 3 éponges ping-pong ; remonte à la surface en quelques secondes
+titre: Le flotteur
+sous-titre:
+4 bioluminescences et 3 éponges ping-pong, il te remonte à la surface en quelques secondes, ton bouton panique
+
+
+[gr_plongee]
+# tâche : Réunir toute la tenue de plongée (validée par le succès alexscaves:alexscaves/diving_armor)
+# après : gr_aby
+# note : portée par les noyés du gouffre, et coffres des ruines abyssales ; casque = 40 secondes d'air en plus, bottes = marche dans la vase
+titre: La tenue de plongée
+sous-titre:
+la tenue complète, sur les noyés du gouffre et dans les coffres des ruines
+le casque donne 40 secondes d'air en plus et avec les bottes tu marches dans la vase
+
+
+[gr_ruines]
+# tâche : Trouver des ruines abyssales (validée en y entrant)
+# après : gr_plongee
+# note : seul endroit du gouffre avec de l'air ; gardées par des mines vivantes
+titre: Les ruines abyssales
+sous-titre:
+le seul endroit du gouffre où tu peux respirer, fais gaffe aux mines qui te regardent
+
+
+[gr_sousmarin]
+# tâche : Monter dans un sous-marin (validée par le succès alexscaves:alexscaves/ride_submarine)
+# après : gr_ruines
+# note : parfois dans les ruines ; réparer avec des lingots de cuivre, gratter l'oxydation à la hache ; air illimité et projecteurs
+titre: Le sous-marin
+sous-titre:
+un sous-marin abandonné, à toi si tu le retapes
+1. fouille les ruines jusqu'à en trouver un
+2. répare-le avec des lingots de cuivre
+3. gratte la rouille verte à la hache
+4. monte dedans, t'as de l'air à volonté et des phares
+
+
+[gr_broyecoque]
+# tâche : vaincre alexscaves:hullbreaker x1
+# après : gr_sousmarin
+# note : poisson de 15 blocs, 400 PV et plus à plusieurs ; attiré par tout ce qui brille : couper les projecteurs pour lui échapper
+titre: Le Hullbreaker
+sous-titre:
+un poisson de 15 blocs et 400 points de vie qui adore tout ce qui brille
+s'il te suit coupe les phares du sous-marin et prie, si tu veux le combattre viens à plusieurs
+
+
+[gr_embryon]
+# tâche : obtenir alexscaves:immortal_embryo x1
+# après : gr_broyecoque
+# note : butin du Hullbreaker ; sert plus tard à l'œuf de Tremorzilla
+titre: L'embryon immortel
+sous-titre:
+le hullbreaker le laisse derrière lui, garde-le bien au frais, tu comprendras dans les grottes toxiques
+
+
+[gr_moteur]
+# tâche : obtenir alexscaves:enigmatic_engine x1
+# après : gr_broyecoque
+# facultative
+# note : butin du Hullbreaker ; entouré d'un cube de cuivre avec 6 verres des profondeurs à l'avant, il devient un sous-marin neuf
+titre: Le moteur énigmatique
+sous-titre:
+lâché par le hullbreaker lui aussi
+entoure-le d'un cube de cuivre avec 6 verres des profondeurs devant et t'as un sous-marin tout neuf, sans la rouille
+
+
+[gr_sushi]
+# tâche : obtenir alexscaves:deep_sea_sushi_roll x2
+# après : gr_plongee
+# facultative
+# note : poisson-trépied + cochon de mer + poisson-lanterne + varech séché
+titre: Le sushi des abysses
+sous-titre:
+poisson-trépied, cochon de mer, poisson-lanterne et algue séchée, le menu du chef mais au fond de l'océan
+
+
+[gr_charge]
+# tâche : obtenir alexscaves:depth_charge x2
+# après : gr_ruines
+# note : tuer le mine guardian avant qu'il n'explose ; se lance et casse les blocs même sous l'eau
+titre: La charge de profondeur
+sous-titre:
+tue la mine vivante avant qu'elle explose et récupère de quoi faire pareil
+ça se lance et ça casse les blocs même sous l'eau
+
+
+[gr_tox]
+# tâche : Entrer dans les grottes toxiques (validée en y entrant)
+# après : gr_carte
+# note : radiations : plus aucune régénération, et des dégâts si ça monte ; l'acide ronge l'armure puis le joueur
+titre: Les grottes toxiques
+sous-titre:
+tchernobyl mais en minecraft
+avec les radiations tu te soignes plus, et si ça monte trop tu prends des dégâts
+l'acide mange ton armure d'abord et toi ensuite, donc commence par la combinaison
+
+
+[gr_uranium]
+# tâche : obtenir alexscaves:uranium x8
+# après : gr_tox
+# note : minerai radrock_uranium_ore, fréquent ici
+titre: L'uranium
+sous-titre:
+y'en a plein les murs, ça brille vert, le lèche pas
+
+
+[gr_barre]
+# tâche : obtenir alexscaves:uranium_rod x2
+# après : gr_uranium, p_palier2
+# note : 6 uraniums + 1 bâton de blaze + 2 fers ; irradie celui qui la porte
+titre: La barre d'uranium
+sous-titre:
+6 uraniums, un bâton de blaze et 2 fers, elle t'irradie tant que tu la portes donc fais vite
+
+
+[gr_raygun]
+# tâche : obtenir alexscaves:raygun x1
+# après : gr_barre, gr_polymere, gr_nucleeper, p_palier3
+# note : 4 plaques de polymère, 2 barres, 1 noyau fissile ; se recharge avec des barres d'uranium
+titre: Le raygun
+sous-titre:
+plaques, barres et un noyau fissile, piou piou, recharge-le avec des barres d'uranium
+
+
+[gr_bombe]
+# tâche : obtenir alexscaves:nuclear_bomb x1
+# après : gr_raygun, p_palier4
+# note : 2 barres, 1 bloc d'uranium, 2 noyaux fissiles, 4 blocs de fer ; détruit presque tout autour ; se désamorce avec des cisailles
+titre: La bombe nucléaire
+sous-titre:
+la vraie, celle qui efface une base
+pose-la très très loin de chez toi, et de chez les autres
+si tu regrettes, des cisailles la désamorcent, tremble pas
+
+
+[gr_oeuf]
+# tâche : obtenir alexscaves:tremorzilla_egg x1
+# après : gr_bombe, gr_embryon, gr_luxtro, gr_tremor
+# note : 5 éclats tectoniques, 1 embryon immortel, 1 œuf de tremorsaurus
+titre: L'œuf de Tremorzilla
+sous-titre:
+éclats tectoniques, embryon immortel et oeuf de tremorsaurus, trois boss dans une recette, qu'est-ce qui pourrait mal tourner
+
+
+[gr_zilla]
+# tâche : Apprivoiser un Tremorzilla (validée par le succès alexscaves:alexscaves/tame_tremorzilla)
+# après : gr_oeuf
+# note : l'œuf n'éclot que dans une explosion nucléaire ; nourrir la bête de déchets nucléaires (waste_drum) ; 500 PV, rayon de 100 blocs
+titre: Dompter le Tremorzilla
+sous-titre:
+godzilla mais on a pas les droits
+1. pose l'oeuf loin de tout
+2. fais péter une bombe nucléaire à côté, il éclot que comme ça
+3. nourris-le de barils de déchets nucléaires jusqu'à ce qu'il t'aime
+500 points de vie et un rayon qui va à 100 blocs, t'as gagné minecraft
+
+
+[gr_nucleeper]
+# tâche : obtenir alexscaves:fissile_core x1
+# après : gr_tox
+# note : butin occasionnel du nucleeper ; le tuer avant que sa tête se referme, sinon explosion atomique
+titre: Le noyau fissile
+sous-titre:
+un creeper nucléaire, évidemment
+tue-le avant que sa tête se referme, sinon c'est le champignon, et des fois il lâche son noyau
+
+
+[gr_brainiac]
+# tâche : obtenir alexscaves:charred_remnant x4
+# après : gr_nucleeper
+# note : butin du brainiac, gros mutant de 40 PV qui boit son baril pour se soigner
+titre: Les restes calcinés
+sous-titre:
+un gros mutant avec un baril dans le dos, il boit dedans pour se soigner, coupe-lui l'apéro
+
+
+[gr_fourneau]
+# tâche : obtenir alexscaves:nuclear_furnace_component x8
+# après : gr_brainiac, p_palier3
+# note : 4 restes calcinés, 4 uraniums, 1 haut fourneau = 2 ; 8 composants posés en cube ; brûle des barres d'uranium, 5 fois plus vite ; retirer les déchets avec des barils en métal sinon il explose
+titre: Le fourneau nucléaire
+sous-titre:
+5 fois plus rapide qu'un four, et un tout petit peu plus dangereux
+1. fabrique 8 composants, la recette en donne 2
+2. pose-les en cube de 2 par 2 par 2
+3. mets des barres d'uranium comme carburant
+4. vide les déchets avec des barils en métal, si tu oublies il explose
+
+
+[gr_soufre]
+# tâche : obtenir alexscaves:sulfur_dust x8
+# après : gr_tox
+# note : amas de soufre ; 2 poudres + gravier = poudre à canon
+titre: La poudre de soufre
+sous-titre:
+casse les amas jaunes qui sentent l'oeuf pourri, avec du gravier ça fait aussi de la poudre à canon
+
+
+[gr_pate]
+# tâche : obtenir alexscaves:toxic_paste x4
+# après : gr_soufre
+# note : butin des gammaroachs, neutres sauf si le joueur est irradié
+titre: La pâte toxique
+sous-titre:
+sur les gammaroachs, des gros cafards qui te laissent trkl tant que t'es pas irradié
+
+
+[gr_radon]
+# tâche : obtenir alexscaves:radon_bottle x4
+# après : gr_pate
+# note : fiole vide sur une cheminée géothermique qui crache du gaz vert, au-dessus de l'acide
+titre: La bouteille de radon
+sous-titre:
+prends une fiole vide et clic droit sur une cheminée qui crache du gaz vert, retiens ta respiration
+
+
+[gr_polymere]
+# tâche : obtenir alexscaves:polymer_plate x24
+# après : gr_radon
+# note : pâte toxique + radon + soufre + fer = 4 plaques
+titre: Les plaques de polymère
+sous-titre:
+pâte toxique, radon, soufre et fer te donnent 4 plaques, t'en veux 24 pour toute la combi
+
+
+[gr_hazmat]
+# tâche : Fabriquer toute la combinaison (validée par le succès alexscaves:alexscaves/hazmat_armor)
+# après : gr_polymere
+# note : 24 plaques : masque 5, plastron 8, jambières 7, bottes 4 ; réduit les radiations et l'acide
+titre: La combinaison anti-radiations
+sous-titre:
+heisenberg serait fier
+masque 5 plaques, plastron 8, jambières 7 et bottes 4
+elle réduit les radiations et l'acide, réduit j'ai dit, va pas te baigner non plus
+
+
+[gr_detonateur]
+# tâche : obtenir alexscaves:remote_detonator x1
+# après : gr_polymere, gr_nucleeper
+# facultative
+# note : noyau fissile, bloc de redstone, 3 plaques ; clic sur un explosif pour le lier, puis déclenchement à distance
+titre: Le détonateur
+sous-titre:
+clic sur un explosif pour le lier, puis pars loin et appuie, marche sans te retourner c'est plus stylé
+
+
+[gr_raycat]
+# tâche : Apprivoiser un raycat (validée par le succès alexscaves:alexscaves/tame_raycat)
+# après : gr_tox
+# note : lui donner des radgills, les poissons à trois yeux de l'acide ; il absorbe les radiations de son maître et fait fuir les nucleepers
+titre: Apprivoiser un raycat
+sous-titre:
+un chat radioactif, donne-lui des radgills, les poissons à trois yeux dans l'acide
+il absorbe tes radiations et fait fuir les nucleepers, meilleur chat du monde
+
+
+[gr_nourriture]
+# tâche : obtenir x2 (De la nourriture qui soigne malgré les radiations)
+# après : gr_soufre
+# note : spelunkie : soufre + 2 sucres ; slam : 2 soufres + porc cru + poudre d'os ; green soylent : butin du brainiac
+titre: Manger irradié
+sous-titre:
+ici y'a que cette bouffe là qui te soigne, un spelunkie au soufre, du slam ou du green soylent, demande pas ce qu'il y a dedans
+
+
+[gr_oub]
+# tâche : Entrer dans les creux oubliés (validée en y entrant)
+# après : gr_carte
+# note : noir presque total ; la lumière attire les papillons, et les papillons attirent les fanatiques
+titre: Les creux oubliés
+sous-titre:
+le noir total, mais vraiment
+ta torche attire les papillons et les papillons attirent des fanatiques, donc réfléchis avant d'allumer
+
+
+[gr_underzealot]
+# tâche : obtenir alexscaves:dark_tatters x4
+# après : gr_oub
+# note : butin de l'underzealot, taupe fanatique qui s'enterre après chaque coup et casse les torches
+titre: Les lambeaux sombres
+sous-titre:
+une taupe fanatique qui casse les torches et rentre sous terre après chaque coup, le jeu de la taupe en vrai
+
+
+[gr_watcher]
+# tâche : obtenir alexscaves:occult_gem x1
+# après : gr_underzealot
+# note : butin occasionnel du watcher : il naît quand 4 underzealots sacrifient un papillon de nuit ; il prend possession du joueur
+titre: La gemme occulte
+sous-titre:
+il arrive quand 4 taupes sacrifient un papillon, et il prend le contrôle de ton corps
+si tu bouges tout seul c'est pas un bug, trouve-le et tue-le pour sa gemme
+
+
+[gr_forsaken]
+# tâche : vaincre alexscaves:forsaken x1
+# après : gr_watcher
+# note : naît quand les underzealots sacrifient une vesper ; 250 PV et plus à plusieurs ; à faible vie il devient noir et se soigne hors de la lumière
+titre: Le Forsaken
+sous-titre:
+quand les taupes sacrifient une vesper c'est lui qui répond
+250 points de vie, plus si vous êtes plusieurs
+quand il devient tout noir garde-le dans la lumière, sinon il se soigne
+
+
+[gr_soie]
+# tâche : obtenir alexscaves:shadow_silk x4
+# après : gr_forsaken, gr_papillon
+# note : 4 lambeaux sombres + 1 obscurité pure (Forsaken) + 4 poussières de papillon = 2 soies
+titre: La soie d'ombre
+sous-titre:
+4 lambeaux, une obscurité pure du forsaken et 4 poussières de papillon pour 2 soies, tissu de méchant
+
+
+[gr_dreadbow]
+# tâche : obtenir alexscaves:dreadbow x1
+# après : gr_soie, gr_vesper, p_palier3
+# note : 3 soies d'ombre, 2 ailes de vesper, 1 obscurité pure ; fait tomber une pluie de flèches sur la cible
+titre: Le dreadbow
+sous-titre:
+soies d'ombre, ailes de vesper et obscurité pure, une flèche tirée et il pleut des flèches sur la cible
+
+
+[gr_cape]
+# tâche : obtenir alexscaves:hood_of_darkness x1
+# tâche : obtenir alexscaves:cloak_of_darkness x1
+# après : gr_soie, p_palier4
+# note : capuche : 4 soies + 1 gemme ; cape : 7 soies + 1 gemme ; dans le noir une jauge se remplit, puis 10 secondes de vol très rapide
+titre: La cape des ténèbres
+sous-titre:
+la capuche et la cape, 11 soies et 2 gemmes en tout
+reste dans le noir, une jauge se remplit, et quand elle est pleine tu voles super vite pendant 10 secondes, batman
+
+
+[gr_papillon]
+# tâche : obtenir alexscaves:moth_dust x4
+# après : gr_oub
+# note : butin des gloomoths, qui viennent tourner autour des torches
+titre: La poussière de papillon
+sous-titre:
+pose une torche et attends, les gloomoths viennent tout seuls tourner autour
+
+
+[gr_boule]
+# tâche : obtenir alexscaves:moth_ball x1
+# après : gr_papillon
+# facultative
+# note : poussière + guano + 2 ficelles ; éloigne les papillons des lumières
+titre: Les boules antimites
+sous-titre:
+poussière, guano et 2 ficelles, les papillons laissent enfin tes lampes trkl, mamie avait raison
+
+
+[gr_totem]
+# tâche : obtenir alexscaves:totem_of_possession x1
+# après : gr_watcher
+# note : gemme occulte, 2 branches de thornwood, 6 poussières de papillon ; frapper une créature pour la lier puis la diriger en maintenant le clic
+titre: Le totem de possession
+sous-titre:
+gemme occulte, bois de thornwood et poussière de papillon
+tape une créature pour la lier et maintiens clic pour la diriger, ratatouille mais en flippant
+
+
+[gr_guano]
+# tâche : obtenir alexscaves:guano x8
+# après : gr_oub
+# note : tas au sol
+titre: Le guano
+sous-titre:
+du caca de chauve-souris, ramasse-en 8, wallah ça sert
+
+
+[gr_engrais]
+# tâche : obtenir alexscaves:fertilizer x4
+# après : gr_guano
+# note : 2 guanos + 1 poudre d'os ; plus fort que la poudre d'os
+titre: L'engrais
+sous-titre:
+2 guanos et une poudre d'os, plus fort que la poudre d'os toute seule, tes carottes veulent pas savoir
+
+
+[gr_vesper]
+# tâche : obtenir alexscaves:vesper_wing x2
+# après : gr_watcher
+# note : grandes chauves-souris ; parer au bouclier les cloue au sol un moment
+titre: Les ailes de vesper
+sous-titre:
+une énorme chauve-souris, pare avec ton bouclier quand elle fonce et elle reste au sol un moment, là tu tapes
+
+
+[gr_corrodent]
+# tâche : obtenir alexscaves:corrodent_teeth x2
+# après : gr_oub
+# note : rongeur qui traverse les blocs ; il a peur de la lumière : poser une torche
+titre: Les dents de corrodent
+sous-titre:
+un rat qui passe à travers la pierre, il a peur de la lumière, donc une torche et il fait moins le malin
+
+
+[gr_fouisseuse]
+# tâche : obtenir alexscaves:burrowing_arrow x4
+# après : gr_corrodent
+# note : dents + bâton + lambeau sombre = 4 ; creusent jusqu'à 5 blocs
+titre: Les flèches fouisseuses
+sous-titre:
+dents, bâton et lambeau sombre, 4 flèches qui creusent jusqu'à 5 blocs, se cacher derrière un mur ça marche plus
+
+
+[gr_suc]
+# tâche : Entrer dans la caverne sucrée (validée en y entrant)
+# après : gr_carte
+# note : tout est en bonbon : chocolat, gâteau, rivières de soda violet
+titre: La caverne sucrée
+sous-titre:
+tout est en bonbon, le sol, les murs et les gens
+les rivières c'est du soda violet, ton dentiste vient de changer de voiture
+
+
+[gr_canne]
+# tâche : obtenir alexscaves:candy_cane x8
+# après : gr_suc
+# note : poussent partout ; aussi butin des caniacs, squelettes en sucre d'orge
+titre: Les sucres d'orge
+sous-titre:
+y'en a partout par terre, et sur les caniacs, des squelettes en sucre d'orge un peu trop excités
+
+
+[gr_crochet]
+# tâche : obtenir alexscaves:candy_cane_hook x2
+# après : gr_canne
+# note : sucre d'orge aiguisé (caniac), 3 lianes de réglisse, 1 bâton de sucre d'orge ; un dans chaque main
+titre: Les grappins en sucre d'orge
+sous-titre:
+un dans chaque main et tu te balances de mur en mur, spiderman diabétique
+
+
+[gr_gumbeeper]
+# tâche : obtenir alexscaves:gumball_pile x5
+# après : gr_crochet
+# note : butin du gumbeeper, à tuer avant son explosion finale
+titre: Les boules de gomme
+sous-titre:
+un creeper distributeur de chewing-gum, tue-le avant qu'il pète tout
+
+
+[gr_gobthumper]
+# tâche : obtenir alexscaves:gobthumper x1
+# après : gr_gumbeeper, gr_gelatine
+# note : 3 gélatines, 3 tas de boules de gomme, 1 sucre d'orge aiguisé = 2 ; posé, il attire les vers de gomme
+titre: Le gobthumper
+sous-titre:
+gélatines, boules de gomme et un sucre d'orge aiguisé, pose-le et les vers géants rappliquent, dune mais sucré
+
+
+[gr_gumworm]
+# tâche : vaincre alexscaves:gum_worm x1
+# tâche : obtenir alexscaves:sweet_tooth x1
+# après : gr_gobthumper
+# note : 150 PV, des dizaines de blocs de long, neutre ; avec un grappin dans chaque main on peut s'y accrocher et le conduire
+titre: Le ver de gomme
+sous-titre:
+un ver en gomme long de plusieurs dizaines de blocs, 150 points de vie, il t'attaque pas en premier
+avec un grappin dans chaque main tu peux t'accrocher et le conduire, wallah c'est le meilleur transport du serveur
+sa dent sucrée tombe quand il meurt
+
+
+[gr_sac]
+# tâche : obtenir alexscaves:sack_of_sating x1
+# après : gr_gumworm
+# note : 1 dent sucrée, 5 gélatines, 2 lianes de réglisse ; glisser de la nourriture dessus, il nourrit tout seul
+titre: Le sac de satiété
+sous-titre:
+glisse de la nourriture dessus et il te nourrit tout seul, plus jamais tu vas ouvrir ton inventaire pour un steak
+
+
+[gr_village]
+# tâche : Trouver un village de pain d'épices (validée en y entrant)
+# après : gr_suc
+# note : ses habitants volent les bonbons dans l'inventaire
+titre: Le village de pain d'épices
+sous-titre:
+des petits bonshommes en pain d'épices trop mignons, surveille tes poches ils te volent tes bonbons
+
+
+[gr_miettes]
+# tâche : obtenir alexscaves:gingerbread_crumbs x8
+# après : gr_village
+# note : en frappant les bonshommes ; ils se vengent en groupe ; 8 miettes = 1 gingerbarrel
+titre: Les miettes de pain d'épices
+sous-titre:
+tape les bonshommes pour avoir des miettes, mais ils reviennent à dix
+8 miettes font un gingerbarrel, garde-le pour l'armure
+
+
+[gr_armure]
+# tâche : Réunir toute l'armure de pain d'épices (validée par le succès alexscaves:alexscaves/gingerbread_armor)
+# après : gr_miettes
+# facultative
+# note : les bonshommes assemblent une pièce avec 9 bonbons rares rangés dans un gingerbarrel ; plus elle est usée, plus on court vite
+titre: L'armure de pain d'épices
+sous-titre:
+c'est les bonshommes qui la font pour toi
+pose un gingerbarrel près d'eux et range 9 bonbons rares dedans, ils assemblent une pièce
+plus elle est abîmée plus tu cours vite, donc la répare pas trop
+
+
+[gr_tour]
+# tâche : Trouver une tour de licowitch (validée en y entrant)
+# après : gr_gumbeeper
+# note : en haut des plus grands licoroots
+titre: La tour des licowitches
+sous-titre:
+la maison des sorcières en réglisse, tout en haut des plus grands arbres, hansel et gretel ont prévenu
+
+
+[gr_essence]
+# tâche : obtenir alexscaves:radiant_essence x1
+# après : gr_tour
+# note : butin des licowitches et coffres de leur tour ; elles jettent des potions de faim et invoquent des créatures
+titre: L'essence radieuse
+sous-titre:
+sur les licowitches ou dans les coffres de leur tour
+elles te lancent des potions de faim et appellent des copains, mange avant de venir
+
+
+[gr_creuset]
+# tâche : obtenir alexscaves:conversion_crucible x1
+# après : gr_essence
+# facultative
+# note : essence radieuse, chaudron, 7 blocs d'or ; change le biome d'une petite zone avec un biome treat
+titre: Le creuset de conversion
+sous-titre:
+essence radieuse, chaudron et 7 blocs d'or, avec une biome treat tu changes le biome autour, un petit bout de grotte dans ton jardin
+
+
+[gr_poisson]
+# tâche : obtenir x4 (Des sweetish fish, n'importe quelle couleur)
+# après : gr_suc
+# note : dans les rivières de soda violet
+titre: Le poisson en gélatine
+sous-titre:
+des bonbons poisson dans les rivières de soda, n'importe quelle couleur, ils ont tous le même goût de toute façon
+
+
+[gr_gelatine]
+# tâche : obtenir x4 (De la gélatine, n'importe quelle couleur)
+# après : gr_poisson
+# note : cuire un sweetish fish ; aussi butin des ours en gélatine
+titre: La gélatine
+sous-titre:
+fais cuire un sweetish fish, ou tape un ours en gélatine, non pas ceux du paquet
+
+
+[gr_bottes]
+# tâche : obtenir alexscaves:rainbounce_boots x1
+# après : gr_gelatine
+# note : 2 gélatines + 2 sundrops (bonbons soleil qui éclairent la grotte) ; plus aucun dégât de chute
+titre: Les bottes rebondissantes
+sous-titre:
+2 gélatines et 2 sundrops, les bonbons soleil au plafond, et tu prends plus jamais de dégâts de chute, boing
+
+
+[gr_shotgum]
+# tâche : obtenir alexscaves:shot_gum x1
+# après : gr_gumbeeper
+# note : verre en sucre, 2 tas de boules de gomme, 4 fers, 1 pépite ; un tas = 5 tirs ; les billes rebondissent
+titre: Le shot gum
+sous-titre:
+un fusil à boules de gomme, un tas te donne 5 tirs et les billes rebondissent partout, même sur toi
+
+
+[gr_caramel]
+# tâche : obtenir alexscaves:caramel x8
+# après : gr_suc
+# note : butin des cubes de caramel, dont les flaques ralentissent
+titre: Le caramel
+sous-titre:
+sur les cubes de caramel, marche pas dans leurs flaques ça ralentit et ça tache
+
+
+[gr_pomme]
+# tâche : obtenir alexscaves:caramel_apple x2
+# après : gr_caramel
+# note : 1 pomme + 8 caramels
+titre: La pomme d'amour
+sous-titre:
+1 pomme et 8 caramels, le goût de la fête foraine, garde-les pour la licorne
+
+
+[gr_candicorn]
+# tâche : Apprivoiser un candicorn (validée par le succès alexscaves:alexscaves/tame_candicorn)
+# après : gr_pomme
+# note : plusieurs pommes d'amour, puis une selle ; charge quand il va vite
+titre: Apprivoiser un candicorn
+sous-titre:
+une licorne en bonbon, voilà, c'est la quête
+donne-lui des pommes d'amour jusqu'à ce qu'elle craque, mets une selle, et lance-la à fond elle charge tout le monde
+
+
+[gr_sundae]
+# tâche : obtenir alexscaves:sundae x1
+# après : gr_caramel
+# facultative
+# note : sucre d'orge, caramel, baies sucrées, 3 boules de glace différentes, bol ; meilleure chance de Sugar Rush (tout va plus vite pour toi)
+titre: Le sundae
+sous-titre:
+trois glaces différentes, du caramel, des baies et un sucre d'orge
+si t'as de la chance tu passes en sugar rush et tout va plus vite pour toi, comme un gamin à un anniversaire
+

@@ -374,7 +374,9 @@
    ],
    "taches": [
     [
-     "check"
+     "succes",
+     "bygonenether:rescue_piglin_prisoner",
+     "Délivrer un piglin prisonnier"
     ]
    ],
    "xp": 30,
@@ -1483,6 +1485,121 @@
    "xp": 150,
    "note": "lingot de netherite, totem d'immortalité, bloc de redstone, lingot d'or, brique du Nether. Invoque une Netherite Ministrosity, apprivoisable avec une cellule de lave",
    "facultative": true
+  },
+  {
+   "cle": "ne_arene",
+   "repere": "L'arène des Enfers",
+   "icone": "minecraft:soul_lantern",
+   "x": 2,
+   "y": 7,
+   "apres": [
+    "ne_debris"
+   ],
+   "taches": [
+    [
+     "structure",
+     "block_factorys_bosses:underworld_arena",
+     "Entrer dans l'arène des Enfers"
+    ]
+   ],
+   "xp": 60,
+   "note": "structure block_factorys_bosses:underworld_arena, sous les terres du Nether et la vallée des âmes"
+  },
+  {
+   "cle": "ne_cle_epreuve",
+   "repere": "La clé d'épreuve ancienne",
+   "icone": "block_factorys_bosses:ancient_trial_key",
+   "x": 4,
+   "y": 7,
+   "apres": [
+    "ne_arene"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:ancient_trial_key",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "lâchée par les squelettes et chevaliers de l'arène et par ses générateurs ; ouvre les coffres-forts de l'arène"
+  },
+  {
+   "cle": "ne_cle_arene",
+   "repere": "La clé de l'arène",
+   "icone": "block_factorys_bosses:underworld_arena_key",
+   "x": 6,
+   "y": 7,
+   "apres": [
+    "ne_cle_epreuve"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:underworld_arena_key",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres-forts, coffres rares, générateurs et squelettes de l'arène ; ouvre la porte du boss"
+  },
+  {
+   "cle": "ne_helvar",
+   "repere": "Helvar, le chevalier des Enfers",
+   "icone": "block_factorys_bosses:underworld_knight_spawn_egg",
+   "x": 8.2,
+   "y": 7,
+   "apres": [
+    "ne_cle_arene"
+   ],
+   "taches": [
+    [
+     "kill",
+     "block_factorys_bosses:underworld_knight",
+     1
+    ]
+   ],
+   "xp": 350,
+   "taille": 1.5,
+   "note": "derrière la porte de l'arène ; lâche son épée"
+  },
+  {
+   "cle": "ne_epee_helvar",
+   "repere": "L'épée de Helvar",
+   "icone": "block_factorys_bosses:knight_sword",
+   "x": 10.4,
+   "y": 7,
+   "apres": [
+    "ne_helvar"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:knight_sword",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "lâchée par Helvar"
+  },
+  {
+   "cle": "ne_armure_chevalier",
+   "repere": "L'armure de chevalier",
+   "icone": "block_factorys_bosses:knight_chestplate",
+   "x": 6,
+   "y": 9,
+   "apres": [
+    "ne_cle_epreuve"
+   ],
+   "taches": [
+    [
+     "item",
+     "block_factorys_bosses:knight_chestplate",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "coffres rares de l'arène, coffres de la tour du dragon ; aucune recette"
   }
  ],
  "rappels": [
@@ -1500,6 +1617,32 @@
    "quete": "p_monstrosity",
    "x": 14.5,
    "y": 1
+  }
+ ],
+ "images": [
+  {
+   "image": "minecraft:textures/painting/burning_skull.png",
+   "x": -10.0,
+   "y": -9.0,
+   "h": 4
+  },
+  {
+   "image": "minecraft:textures/painting/wither.png",
+   "x": 0.25,
+   "y": 9.75,
+   "h": 3.5
+  },
+  {
+   "image": "mcwpaintings:textures/painting/lava_fall.png",
+   "x": 9.75,
+   "y": -8.75,
+   "h": 3.5
+  },
+  {
+   "image": "block_factorys_bosses:textures/gui/bossbar/knight/complex.png",
+   "x": 19.47,
+   "y": 4.95,
+   "h": 1.6
   }
  ]
 }

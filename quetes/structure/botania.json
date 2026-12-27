@@ -1,0 +1,3125 @@
+{
+ "nom": "botania",
+ "repere": "Botania",
+ "icone": "botania:lexicon",
+ "groupe": "magie",
+ "ordre": 45,
+ "quetes": [
+  {
+   "cle": "bo_lexica",
+   "repere": "Le Lexica Botania",
+   "icone": "botania:lexicon",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "botania:lexicon",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "un livre et une pousse d'arbre, à l'établi. Chaque chapitre s'ouvre au fur et à mesure des découvertes",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_fleurs",
+   "repere": "Les fleurs mystiques",
+   "icone": "botania:pink_mystical_flower",
+   "x": 2.75,
+   "y": 0,
+   "apres": [
+    "bo_lexica"
+   ],
+   "taches": [
+    [
+     "choix",
+     "botania:{couleur}_mystical_flower",
+     8,
+     "Fleurs mystiques (couleur au choix)"
+    ]
+   ],
+   "xp": 10,
+   "note": "16 couleurs, un peu brillantes, dans tout l'Overworld sauf les biomes champignon. Elles ne poussent que dans les terrains découverts après l'ajout du mod : ailleurs, utiliser le fertilisant floral"
+  },
+  {
+   "cle": "bo_engrais",
+   "repere": "Le fertilisant floral",
+   "icone": "botania:fertilizer",
+   "x": 2.75,
+   "y": -2,
+   "apres": [
+    "bo_lexica"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:fertilizer",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "une poudre d'os et 4 colorants. Fait pousser des fleurs mystiques sur l'herbe : la solution quand il n'y en a pas autour de la base",
+   "facultative": true
+  },
+  {
+   "cle": "bo_petales",
+   "repere": "Les pétales",
+   "icone": "botania:pink_petal",
+   "x": 4.75,
+   "y": 0,
+   "apres": [
+    "bo_fleurs"
+   ],
+   "taches": [
+    [
+     "choix",
+     "botania:{couleur}_petal",
+     16,
+     "Pétales mystiques (couleur au choix)"
+    ]
+   ],
+   "xp": 10,
+   "note": "une fleur donne 2 pétales à l'établi. Un pétale planté (clic droit au sol) puis nourri à la poudre d'os donne une grande fleur, soit 4 pétales : de quoi multiplier une couleur"
+  },
+  {
+   "cle": "bo_sacoche",
+   "repere": "La sacoche à fleurs",
+   "icone": "botania:flower_bag",
+   "x": 4.75,
+   "y": -2,
+   "apres": [
+    "bo_petales"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:flower_bag",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "de la laine et 2 pétales. Range les fleurs mystiques ramassées",
+   "facultative": true
+  },
+  {
+   "cle": "bo_apothicaire",
+   "repere": "L'apothicaire de pétales",
+   "icone": "botania:apothecary_default",
+   "x": 7,
+   "y": 0,
+   "apres": [
+    "bo_petales"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:apothecary_default",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pierres taillées et 2 pétales. On y verse un seau d'eau, on jette les pétales dedans, puis une graine pour terminer. L'eau est consommée à chaque fleur",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_paquerette",
+   "repere": "La pâquerette pure",
+   "icone": "botania:pure_daisy",
+   "x": 9.25,
+   "y": 0,
+   "apres": [
+    "bo_apothicaire"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:pure_daisy",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 pétales blancs et une graine dans l'apothicaire. Plantée, elle transforme les 8 blocs autour d'elle, en environ une minute"
+  },
+  {
+   "cle": "bo_vifbois",
+   "repere": "Le vifbois",
+   "icone": "botania:livingwood_log",
+   "x": 11.25,
+   "y": -1,
+   "apres": [
+    "bo_paquerette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:livingwood_log",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "n'importe quelle bûche posée à côté de la pâquerette pure"
+  },
+  {
+   "cle": "bo_viveroche",
+   "repere": "La viveroche",
+   "icone": "botania:livingrock",
+   "x": 11.25,
+   "y": 1,
+   "apres": [
+    "bo_paquerette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:livingrock",
+     16
+    ]
+   ],
+   "xp": 15,
+   "note": "de la pierre lisse (pas de la pierre taillée) posée à côté de la pâquerette pure"
+  },
+  {
+   "cle": "bo_baguette",
+   "repere": "La baguette sylvestre",
+   "icone": "botania:twig_wand",
+   "x": 13.25,
+   "y": -1,
+   "apres": [
+    "bo_vifbois"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:twig_wand",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 brindilles de vifbois (2 bûches l'une) et 2 pétales. Accroupi + clic droit dans le vide : change de mode. En mode liaison, accroupi + clic droit sur un bloc puis sur un autre les relie"
+  },
+  {
+   "cle": "bo_diffuseur",
+   "repere": "Le diffuseur de mana",
+   "icone": "botania:mana_spreader",
+   "x": 15.75,
+   "y": 0,
+   "apres": [
+    "bo_baguette",
+    "bo_viveroche"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_spreader",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "6 bûches de vifbois, un lingot de cuivre et un pétale. Il envoie le mana là où il vise ; la baguette l'oriente",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_endoflamme",
+   "repere": "L'endoflamme",
+   "icone": "botania:endoflame",
+   "x": 15.75,
+   "y": 2.5,
+   "apres": [
+    "bo_diffuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:endoflame",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "pétales : 2 marron, 1 rouge, 1 gris clair. Brûle le charbon et autres combustibles jetés à côté d'elle. À planter près du diffuseur, elle s'y relie seule"
+  },
+  {
+   "cle": "bo_hydroangelle",
+   "repere": "L'hydroangelle",
+   "icone": "botania:hydroangeas",
+   "x": 13.75,
+   "y": 2.5,
+   "apres": [
+    "bo_diffuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:hydroangeas",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "pétales : 2 bleus, 2 cyan. Boit l'eau dormante autour d'elle. Lente, et elle fane après 3 jours de jeu",
+   "facultative": true
+  },
+  {
+   "cle": "bo_bassin",
+   "repere": "Le bassin de mana",
+   "icone": "botania:mana_pool",
+   "x": 18.25,
+   "y": 0,
+   "apres": [
+    "bo_diffuseur",
+    "bo_viveroche"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_pool",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "5 blocs de viveroche en U. C'est le réservoir : tout le mod puise dedans",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_circuit",
+   "repere": "Le premier circuit",
+   "icone": "botania:spark",
+   "x": 18.25,
+   "y": 2.5,
+   "apres": [
+    "bo_bassin",
+    "bo_endoflamme"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 25,
+   "note": "endoflamme → diffuseur → bassin : planter la fleur près du diffuseur, viser le bassin avec la baguette, jeter du charbon près de la fleur. La baguette sur le bassin affiche son niveau"
+  },
+  {
+   "cle": "bo_dilue",
+   "repere": "Le petit bassin",
+   "icone": "botania:diluted_pool",
+   "x": 16.5,
+   "y": -2.25,
+   "apres": [
+    "bo_bassin"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:diluted_pool",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "comme le bassin, en dalles de viveroche. Contient beaucoup moins",
+   "facultative": true
+  },
+  {
+   "cle": "bo_monocle",
+   "repere": "Le monocle de manavision",
+   "icone": "botania:monocle",
+   "x": 18.5,
+   "y": -2.25,
+   "apres": [
+    "bo_manacier",
+    "bo_verre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:monocle",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "verre de mana, manacier et pépites d'or. Se porte en accessoire",
+   "facultative": true
+  },
+  {
+   "cle": "bo_manacier",
+   "repere": "Le manacier",
+   "icone": "botania:manasteel_ingot",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:manasteel_ingot",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "jeter des lingots de fer dans le bassin (3 000 de mana le lingot)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_poudre",
+   "repere": "La poudre de mana",
+   "icone": "botania:mana_powder",
+   "x": 21,
+   "y": 2.5,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_powder",
+     4
+    ]
+   ],
+   "xp": 10,
+   "note": "poudre à canon, redstone, poudre lumineuse ou sucre, dans le bassin"
+  },
+  {
+   "cle": "bo_ficelle",
+   "repere": "La ficelle de mana",
+   "icone": "botania:mana_string",
+   "x": 23,
+   "y": 2.5,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_string",
+     4
+    ]
+   ],
+   "xp": 10,
+   "note": "de la ficelle dans le bassin"
+  },
+  {
+   "cle": "bo_perle",
+   "repere": "La perle de mana",
+   "icone": "botania:mana_pearl",
+   "x": 25,
+   "y": 2.5,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_pearl",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "une perle de l'Ender dans le bassin"
+  },
+  {
+   "cle": "bo_diamant",
+   "repere": "Le diamant de mana",
+   "icone": "botania:mana_diamond",
+   "x": 27,
+   "y": 2.5,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_diamond",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "un diamant dans le bassin (10 000 de mana)"
+  },
+  {
+   "cle": "bo_verre",
+   "repere": "Le verre de mana",
+   "icone": "botania:mana_glass",
+   "x": 20.5,
+   "y": -2.25,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_glass",
+     4
+    ]
+   ],
+   "xp": 10,
+   "note": "du verre dans le bassin"
+  },
+  {
+   "cle": "bo_tablette",
+   "repere": "La tablette de mana",
+   "icone": "botania:mana_tablet",
+   "x": 23.5,
+   "y": 0,
+   "apres": [
+    "bo_perle",
+    "bo_manacier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_tablet",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "8 blocs de viveroche autour d'une perle ou d'un diamant de mana. Se remplit en la jetant dans un bassin plein. Portée sur soi, elle nourrit les outils en mana"
+  },
+  {
+   "cle": "bo_anneau_mana",
+   "repere": "L'anneau de mana",
+   "icone": "botania:mana_ring",
+   "x": 25.5,
+   "y": 0,
+   "apres": [
+    "bo_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_ring",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "la tablette et 4 manacier. Même rôle, mais se porte en accessoire"
+  },
+  {
+   "cle": "bo_outils_mana",
+   "repere": "Les outils en manacier",
+   "icone": "botania:manasteel_pick",
+   "x": 22.5,
+   "y": -2.25,
+   "apres": [
+    "bo_manacier",
+    "bo_baguette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:manasteel_pick",
+     1
+    ],
+    [
+     "item",
+     "botania:manasteel_sword",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "comme les outils en fer, avec des brindilles de vifbois. Ils se réparent avec le mana porté sur soi"
+  },
+  {
+   "cle": "bo_armure_mana",
+   "repere": "L'armure en manacier",
+   "icone": "botania:manasteel_chestplate",
+   "x": 24.5,
+   "y": -2.25,
+   "apres": [
+    "bo_outils_mana"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:manasteel_helmet",
+     1
+    ],
+    [
+     "item",
+     "botania:manasteel_chestplate",
+     1
+    ],
+    [
+     "item",
+     "botania:manasteel_leggings",
+     1
+    ],
+    [
+     "item",
+     "botania:manasteel_boots",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "24 lingots. Portée en entier, elle réduit le coût en mana des outils"
+  },
+  {
+   "cle": "bo_manasoie",
+   "repere": "La manasoie",
+   "icone": "botania:manaweave_cloth",
+   "x": 26.5,
+   "y": -2.25,
+   "apres": [
+    "bo_ficelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:manaweave_cloth",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "4 ficelles de mana. Sert à la tenue en manasoie, faite pour les bâtons"
+  },
+  {
+   "cle": "bo_tenue",
+   "repere": "La tenue en manasoie",
+   "icone": "botania:manaweave_chestplate",
+   "x": 28.5,
+   "y": -2.25,
+   "apres": [
+    "bo_manasoie"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:manaweave_helmet",
+     1
+    ],
+    [
+     "item",
+     "botania:manaweave_chestplate",
+     1
+    ],
+    [
+     "item",
+     "botania:manaweave_leggings",
+     1
+    ],
+    [
+     "item",
+     "botania:manaweave_boots",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "24 manasoies. Portée en entier, elle améliore les bâtons",
+   "facultative": true
+  },
+  {
+   "cle": "bo_biscuit",
+   "repere": "Le cookie au mana",
+   "icone": "botania:mana_cookie",
+   "x": 21.5,
+   "y": -4.25,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_cookie",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "un cookie dans le bassin (20 000 de mana)",
+   "facultative": true
+  },
+  {
+   "cle": "bo_patate",
+   "repere": "La petite patate",
+   "icone": "botania:tiny_potato",
+   "x": 23.5,
+   "y": -4.25,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:tiny_potato",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "une pomme de terre dans le bassin. Elle se pose et se caresse (clic droit)",
+   "facultative": true
+  },
+  {
+   "cle": "bo_aimant",
+   "repere": "L'anneau magnétique",
+   "icone": "botania:magnet_ring",
+   "x": 25.5,
+   "y": -4.25,
+   "apres": [
+    "bo_lentille"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:magnet_ring",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "une lentille magnétique (lentille + fer + or) et 4 manacier. Attire les objets au sol",
+   "facultative": true
+  },
+  {
+   "cle": "bo_halo",
+   "repere": "Le halo artisanal",
+   "icone": "botania:crafting_halo",
+   "x": 27.5,
+   "y": -4.25,
+   "apres": [
+    "bo_manacier",
+    "bo_perle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:crafting_halo",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "établi, perle de mana et 3 manacier. Un établi portatif qui retient 11 recettes",
+   "facultative": true
+  },
+  {
+   "cle": "bo_lentille",
+   "repere": "La lentille de mana",
+   "icone": "botania:lens_normal",
+   "x": 21,
+   "y": 5,
+   "apres": [
+    "bo_manacier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:lens_normal",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "4 manacier autour d'un verre. Se place dans le diffuseur (clic droit). Seule, elle ne fait rien : c'est la base des autres",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_minage",
+   "repere": "La lentille de minage",
+   "icone": "botania:lens_mine",
+   "x": 23,
+   "y": 5,
+   "apres": [
+    "bo_lentille"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:lens_mine",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "lentille + 2 lapis + piston + redstone. Le mana tiré casse les blocs",
+   "facultative": true
+  },
+  {
+   "cle": "bo_pulse",
+   "repere": "Le diffuseur pulsé",
+   "icone": "botania:redstone_spreader",
+   "x": 19,
+   "y": 5,
+   "apres": [
+    "bo_diffuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:redstone_spreader",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "un diffuseur et de la redstone. Il ne tire qu'au signal",
+   "facultative": true
+  },
+  {
+   "cle": "bo_repartiteur",
+   "repere": "Le répartiteur",
+   "icone": "botania:mana_distributor",
+   "x": 17,
+   "y": 5,
+   "apres": [
+    "bo_manacier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_distributor",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "viveroche et 2 manacier. Partage le mana reçu entre les bassins collés à lui",
+   "facultative": true
+  },
+  {
+   "cle": "bo_caisse",
+   "repere": "La caisse percée",
+   "icone": "botania:open_crate",
+   "x": 15,
+   "y": 5,
+   "apres": [
+    "bo_vifbois"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:open_crate",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "lâche au sol tout ce qui entre dedans. La pièce de base pour nourrir une endoflamme toute seule",
+   "facultative": true
+  },
+  {
+   "cle": "bo_racine",
+   "repere": "La racine de redstone",
+   "icone": "botania:redstone_root",
+   "x": 25,
+   "y": 5,
+   "apres": [
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:redstone_root",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "redstone et herbe ou fougère. Ingrédient de beaucoup de fleurs ; un signal de redstone éteint alors la fleur"
+  },
+  {
+   "cle": "bo_fonctionnelle",
+   "repere": "Une fleur fonctionnelle",
+   "icone": "botania:bellethorn",
+   "x": 27.25,
+   "y": 5,
+   "apres": [
+    "bo_racine"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:main/functional_flower",
+     "Obtenir une fleur fonctionnelle"
+    ]
+   ],
+   "xp": 25,
+   "note": "elles dépensent le mana d'un bassin proche (jamais directement d'un diffuseur). La bellépine, qui blesse les créatures, est la plus simple : 3 pétales rouges, 2 cyan, une racine",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_betepine",
+   "repere": "La bêtépine",
+   "icone": "botania:dreadthorn",
+   "x": 27.25,
+   "y": 7.25,
+   "apres": [
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dreadthorn",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "3 pétales noirs, 2 cyan, une racine. Ne blesse que les animaux adultes",
+   "facultative": true
+  },
+  {
+   "cle": "bo_scillence",
+   "repere": "La scillence",
+   "icone": "botania:bergamute",
+   "x": 25.25,
+   "y": 7.25,
+   "apres": [
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:bergamute",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "1 pétale orange, 2 verts, une racine. Étouffe les bruits autour d'elle",
+   "facultative": true
+  },
+  {
+   "cle": "bo_solegnolia",
+   "repere": "La solégnolïa",
+   "icone": "botania:solegnolia",
+   "x": 23.25,
+   "y": 7.25,
+   "apres": [
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:solegnolia",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "2 pétales marron, 1 rouge, 1 bleu, une racine. Empêche les aimants de prendre les objets autour d'elle",
+   "facultative": true
+  },
+  {
+   "cle": "bo_autel",
+   "repere": "L'autel runique",
+   "icone": "botania:runic_altar",
+   "x": 31,
+   "y": 0,
+   "apres": [
+    "bo_anneau_mana",
+    "bo_perle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:runic_altar",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "5 viveroches et une perle ou un diamant de mana. Poser les ingrédients dessus, viser l'autel avec un diffuseur, puis poser une viveroche et utiliser la baguette. Les runes servant d'ingrédient sont rendues",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_rune_eau",
+   "repere": "La rune d'eau",
+   "icone": "botania:rune_water",
+   "x": 33.5,
+   "y": -2,
+   "apres": [
+    "bo_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_water",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "poudre de mana, manacier, poudre d'os, canne à sucre, canne à pêche. La recette donne 2 runes"
+  },
+  {
+   "cle": "bo_rune_terre",
+   "repere": "La rune de terre",
+   "icone": "botania:rune_earth",
+   "x": 33.5,
+   "y": 0,
+   "apres": [
+    "bo_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_earth",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "poudre de mana, manacier, pierre, boue, champignon. La recette donne 2 runes"
+  },
+  {
+   "cle": "bo_rune_air",
+   "repere": "La rune d'air",
+   "icone": "botania:rune_air",
+   "x": 33.5,
+   "y": 2,
+   "apres": [
+    "bo_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_air",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "poudre de mana, manacier, tapis, plume, ficelle. La recette donne 2 runes"
+  },
+  {
+   "cle": "bo_rune_mana",
+   "repere": "La rune de mana",
+   "icone": "botania:rune_mana",
+   "x": 31,
+   "y": -2.5,
+   "apres": [
+    "bo_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_mana",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "5 manacier et une perle de mana"
+  },
+  {
+   "cle": "bo_rune_ete",
+   "repere": "La rune de l'été",
+   "icone": "botania:rune_summer",
+   "x": 35.5,
+   "y": 1,
+   "apres": [
+    "bo_rune_terre",
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_summer",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes de terre et d'air, 2 sables, boule de slime, tranche de pastèque"
+  },
+  {
+   "cle": "bo_rune_hiver",
+   "repere": "La rune de l'hiver",
+   "icone": "botania:rune_winter",
+   "x": 35.5,
+   "y": -1,
+   "apres": [
+    "bo_rune_eau",
+    "bo_rune_terre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_winter",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes d'eau et de terre, 2 blocs de neige, laine, gâteau"
+  },
+  {
+   "cle": "bo_aura",
+   "repere": "L'anneau d'aura",
+   "icone": "botania:aura_ring",
+   "x": 29,
+   "y": -4.25,
+   "apres": [
+    "bo_rune_mana"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:aura_ring",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "rune de mana et 4 manacier. Fabrique un peu de mana tout seul et remplit les objets portés"
+  },
+  {
+   "cle": "bo_ceinture",
+   "repere": "La ceinture du voyageur",
+   "icone": "botania:travel_belt",
+   "x": 31,
+   "y": -5,
+   "apres": [
+    "bo_rune_terre",
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:travel_belt",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "runes de terre et d'air, 3 cuirs, manacier. Marche plus vite, saute plus haut, monte les blocs sans sauter"
+  },
+  {
+   "cle": "bo_celerite",
+   "repere": "L'anneau de célérité",
+   "icone": "botania:mining_ring",
+   "x": 33,
+   "y": -5,
+   "apres": [
+    "bo_rune_terre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mining_ring",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "rune de terre, pioche en or, manacier. Mine plus vite",
+   "facultative": true
+  },
+  {
+   "cle": "bo_dexterite",
+   "repere": "L'anneau de dextérité",
+   "icone": "botania:dodge_ring",
+   "x": 35,
+   "y": -5,
+   "apres": [
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dodge_ring",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "rune d'air, émeraude, manacier. Double appui sur gauche ou droite : une esquive",
+   "facultative": true
+  },
+  {
+   "cle": "bo_givrant",
+   "repere": "Le pendentif givrant",
+   "icone": "botania:ice_pendant",
+   "x": 37,
+   "y": -5,
+   "apres": [
+    "bo_rune_eau",
+    "bo_rune_hiver",
+    "bo_ficelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:ice_pendant",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes d'eau et de l'hiver, ficelle de mana, manacier. Gèle l'eau sous les pas",
+   "facultative": true
+  },
+  {
+   "cle": "bo_terres",
+   "repere": "Le bâton des terres",
+   "icone": "botania:dirt_rod",
+   "x": 31,
+   "y": 4.5,
+   "apres": [
+    "bo_rune_terre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dirt_rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "rune de terre, brindille, terre. Pose de la terre contre du mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_mers",
+   "repere": "Le bâton des mers",
+   "icone": "botania:water_rod",
+   "x": 33,
+   "y": 4.5,
+   "apres": [
+    "bo_rune_eau"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:water_rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "rune d'eau, brindille, fiole d'eau. Pose de l'eau contre du mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_cieux",
+   "repere": "Le bâton des cieux",
+   "icone": "botania:tornado_rod",
+   "x": 35,
+   "y": 4.5,
+   "apres": [
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:tornado_rod",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "rune d'air, brindille, plume. Propulse vers le haut pendant une seconde et amortit la chute",
+   "facultative": true
+  },
+  {
+   "cle": "bo_entunia",
+   "repere": "L'entunia",
+   "icone": "botania:hopperhock",
+   "x": 31,
+   "y": 6.75,
+   "apres": [
+    "bo_rune_air",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:hopperhock",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales gris, 2 gris clair, rune d'air, racine. Ramasse les objets au sol et les range dans les coffres voisins"
+  },
+  {
+   "cle": "bo_rannuncarpus",
+   "repere": "Le rannuncarpus",
+   "icone": "botania:rannuncarpus",
+   "x": 33,
+   "y": 6.75,
+   "apres": [
+    "bo_rune_terre",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rannuncarpus",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "2 pétales orange, 1 jaune, rune de terre, racine. Pose au sol les blocs jetés à côté",
+   "facultative": true
+  },
+  {
+   "cle": "bo_argilonia",
+   "repere": "L'argilonia",
+   "icone": "botania:clayconia",
+   "x": 35,
+   "y": 6.75,
+   "apres": [
+    "bo_rune_terre",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:clayconia",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "2 pétales gris clair, 1 gris, 1 cyan, rune de terre. Change le sable en argile",
+   "facultative": true
+  },
+  {
+   "cle": "bo_jiyuulipe",
+   "repere": "Jiyuulipe et raipronce",
+   "icone": "botania:jiyuulia",
+   "x": 37,
+   "y": 6.75,
+   "apres": [
+    "bo_rune_eau",
+    "bo_rune_air",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:jiyuulia",
+     1
+    ],
+    [
+     "item",
+     "botania:tangleberrie",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "deux fleurs de garde : la première repousse les créatures, la seconde les retient dans sa zone",
+   "facultative": true
+  },
+  {
+   "cle": "bo_narslimus",
+   "repere": "Le narslimus",
+   "icone": "botania:narslimmus",
+   "x": 39,
+   "y": 6.75,
+   "apres": [
+    "bo_rune_ete",
+    "bo_rune_eau"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:narslimmus",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales vert clair, 2 verts, 1 noir, runes de l'été et d'eau. Absorbe les slimes apparus dans un tronçon à slimes et en fait du mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_arcana",
+   "repere": "La rosa arcana",
+   "icone": "botania:rosa_arcana",
+   "x": 37,
+   "y": 4.5,
+   "apres": [
+    "bo_rune_mana"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rosa_arcana",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales roses, 2 violets, 1 vert clair, rune de mana. Change l'expérience des joueurs proches en mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_pylone",
+   "repere": "Les pylônes de mana",
+   "icone": "botania:mana_pylon",
+   "x": 39,
+   "y": -5,
+   "apres": [
+    "bo_diamant",
+    "bo_manacier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_pylon",
+     2
+    ]
+   ],
+   "xp": 25,
+   "note": "diamant de mana, 2 manacier, 2 lingots d'or. Base des pylônes du portail et de l'enchanteur"
+  },
+  {
+   "cle": "bo_enchanteur",
+   "repere": "L'enchanteur de mana",
+   "icone": "botania:enchanter",
+   "x": 41,
+   "y": -5,
+   "apres": [
+    "bo_pylone"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "structure du Lexica : 17 obsidiennes, 6 pylônes, 10 fleurs et un bloc de lapis, à activer à la baguette. Applique l'enchantement de livres posés autour, sans les consommer",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_rune_feu",
+   "repere": "La rune de feu",
+   "icone": "botania:rune_fire",
+   "x": 41,
+   "y": 0,
+   "apres": [
+    "p_palier2",
+    "bo_autel"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_fire",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "poudre de mana, manacier, brique du Nether, poudre à canon, charbon. La recette donne 2 runes",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_rune_printemps",
+   "repere": "La rune du printemps",
+   "icone": "botania:rune_spring",
+   "x": 43.25,
+   "y": -1,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_eau"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_spring",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes d'eau et de feu, 3 pousses d'arbre, blé"
+  },
+  {
+   "cle": "bo_rune_automne",
+   "repere": "La rune de l'automne",
+   "icone": "botania:rune_autumn",
+   "x": 43.25,
+   "y": 1,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_autumn",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes de feu et d'air, 3 feuillages, œil d'araignée"
+  },
+  {
+   "cle": "bo_quartz",
+   "repere": "Le quartz de mana",
+   "icone": "botania:quartz_mana",
+   "x": 41,
+   "y": 2.5,
+   "apres": [
+    "p_palier2",
+    "bo_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:quartz_mana",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "du quartz du Nether dans le bassin"
+  },
+  {
+   "cle": "bo_envie",
+   "repere": "La rune d'envie",
+   "icone": "botania:rune_envy",
+   "x": 45.5,
+   "y": -3,
+   "apres": [
+    "bo_rune_hiver",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_envy",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes de l'hiver et d'eau",
+   "facultative": true
+  },
+  {
+   "cle": "bo_gourmandise",
+   "repere": "La rune de gourmandise",
+   "icone": "botania:rune_gluttony",
+   "x": 47.5,
+   "y": -3,
+   "apres": [
+    "bo_rune_hiver",
+    "bo_rune_feu",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_gluttony",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes de l'hiver et de feu",
+   "facultative": true
+  },
+  {
+   "cle": "bo_avarice",
+   "repere": "La rune d'avarice",
+   "icone": "botania:rune_greed",
+   "x": 49.5,
+   "y": -3,
+   "apres": [
+    "bo_rune_printemps",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_greed",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes du printemps et d'eau"
+  },
+  {
+   "cle": "bo_luxure",
+   "repere": "La rune de luxure",
+   "icone": "botania:rune_lust",
+   "x": 51.5,
+   "y": -3,
+   "apres": [
+    "bo_rune_ete",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_lust",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes de l'été et d'air",
+   "facultative": true
+  },
+  {
+   "cle": "bo_orgueil",
+   "repere": "La rune d'orgueil",
+   "icone": "botania:rune_pride",
+   "x": 45.5,
+   "y": -5,
+   "apres": [
+    "bo_rune_ete",
+    "bo_rune_feu",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_pride",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes de l'été et de feu"
+  },
+  {
+   "cle": "bo_paresse",
+   "repere": "La rune de paresse",
+   "icone": "botania:rune_sloth",
+   "x": 47.5,
+   "y": -5,
+   "apres": [
+    "bo_rune_automne",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_sloth",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes de l'automne et d'air",
+   "facultative": true
+  },
+  {
+   "cle": "bo_colere",
+   "repere": "La rune de colère",
+   "icone": "botania:rune_wrath",
+   "x": 49.5,
+   "y": -5,
+   "apres": [
+    "bo_rune_hiver",
+    "bo_quartz",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_wrath",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 diamants de mana, quartz de mana, runes de l'hiver et de terre",
+   "facultative": true
+  },
+  {
+   "cle": "bo_rune_ombre",
+   "repere": "Lumière, ombre et tempête",
+   "icone": "botania:rune_light",
+   "x": 51.5,
+   "y": -5,
+   "apres": [
+    "bo_rune_mana",
+    "bo_rune_eau",
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rune_light",
+     1
+    ],
+    [
+     "item",
+     "botania:rune_shadow",
+     1
+    ],
+    [
+     "item",
+     "botania:rune_storm",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "trois runes propres à cette version du mod. Lumière : rune de mana, 2 poudres lumineuses, manacier. Ombre : pareil avec 2 poches d'encre. Tempête : runes d'air et d'eau, paratonnerre, perle de mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_etincelle",
+   "repere": "L'étincelle",
+   "icone": "botania:spark",
+   "x": 43.25,
+   "y": 3.25,
+   "apres": [
+    "p_palier2",
+    "bo_bassin"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:spark",
+     2
+    ]
+   ],
+   "xp": 25,
+   "note": "poudre de blaze, pépite d'or, pétales. Posée sur un bassin et sur un autre bloc proche, elle fait passer le mana sans diffuseur",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_plaque",
+   "repere": "La plaque d'agglomération",
+   "icone": "botania:terra_plate",
+   "x": 46,
+   "y": 0,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_eau",
+    "bo_rune_terre",
+    "bo_rune_air",
+    "bo_rune_mana",
+    "bo_quartz"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:terra_plate",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "3 blocs de lapis, un bloc de quartz de mana, runes d'eau, de terre, de feu, d'air et de mana. À poser au centre d'un damier de 3 sur 3 : 5 viveroches (centre et coins), 4 blocs de lapis",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_terracier",
+   "repere": "Le terracier",
+   "icone": "botania:terrasteel_ingot",
+   "x": 49,
+   "y": 0,
+   "apres": [
+    "bo_plaque",
+    "bo_etincelle",
+    "bo_perle",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:terrasteel_ingot",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "jeter ensemble sur la plaque un manacier, une perle et un diamant de mana, puis fournir 500 000 de mana (un demi-bassin). Des étincelles sur la plaque et le bassin sont le plus rapide. Reprendre un objet fait perdre le mana versé",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_lame",
+   "repere": "La lame Terra",
+   "icone": "botania:terra_sword",
+   "x": 51.5,
+   "y": -1,
+   "apres": [
+    "bo_terracier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:terra_sword",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 terraciers et une brindille. Chaque coup lance un rayon qui blesse à distance, contre du mana"
+  },
+  {
+   "cle": "bo_destructeur",
+   "repere": "Le destructeur Terra",
+   "icone": "botania:terra_pick",
+   "x": 53.5,
+   "y": -1,
+   "apres": [
+    "bo_terracier",
+    "bo_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:terra_pick",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "4 terraciers, une tablette de mana, 2 brindilles. Se charge dans un bassin et monte en rang ; à partir du rang C, accroupi + clic droit active la zone de minage"
+  },
+  {
+   "cle": "bo_decoupeur",
+   "repere": "Le découpeur Terra",
+   "icone": "botania:terra_axe",
+   "x": 55.5,
+   "y": -1,
+   "apres": [
+    "bo_terracier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:terra_axe",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 terraciers, pierre lumineuse, brindilles. Abat l'arbre entier",
+   "facultative": true
+  },
+  {
+   "cle": "bo_armure_terra",
+   "repere": "L'armure en terracier",
+   "icone": "botania:terrasteel_chestplate",
+   "x": 51.5,
+   "y": 1,
+   "apres": [
+    "bo_terracier",
+    "bo_armure_mana",
+    "bo_rune_printemps",
+    "bo_rune_ete",
+    "bo_rune_automne",
+    "bo_rune_hiver"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:terrasteel_helmet",
+     1
+    ],
+    [
+     "item",
+     "botania:terrasteel_chestplate",
+     1
+    ],
+    [
+     "item",
+     "botania:terrasteel_leggings",
+     1
+    ],
+    [
+     "item",
+     "botania:terrasteel_boots",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "chaque pièce en manacier, 3 terraciers et une rune de saison : printemps pour le casque, été pour le plastron, automne pour les jambières, hiver pour les bottes"
+  },
+  {
+   "cle": "bo_grand_anneau",
+   "repere": "Le puissant anneau de mana",
+   "icone": "botania:mana_ring_greater",
+   "x": 53.5,
+   "y": 1,
+   "apres": [
+    "bo_terracier",
+    "bo_anneau_mana"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_ring_greater",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "un anneau de mana et un terracier. Garde le mana déjà stocké"
+  },
+  {
+   "cle": "bo_miroir",
+   "repere": "Le miroir de mana",
+   "icone": "botania:mana_mirror",
+   "x": 55.5,
+   "y": 1,
+   "apres": [
+    "bo_terracier",
+    "bo_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:mana_mirror",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "terracier, perle, tablette, viveroche et brindille. Relié à un bassin (accroupi + clic droit dessus), il donne accès à son mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_gourmaryllis",
+   "repere": "La gourmaryllis",
+   "icone": "botania:gourmaryllis",
+   "x": 45.25,
+   "y": 3.25,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_ete",
+    "bo_rune_ombre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:gourmaryllis",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales gris clair, 2 jaunes, 1 rouge, runes de feu, de l'été et de l'ombre. Mange la nourriture jetée à côté, une à la fois ; varier les plats rapporte plus",
+   "facultative": true
+  },
+  {
+   "cle": "bo_thermalys",
+   "repere": "La thermalys",
+   "icone": "botania:thermalily",
+   "x": 47.25,
+   "y": 3.25,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_terre",
+    "bo_rune_ombre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:thermalily",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales orange, 1 rouge, runes de terre, de feu et de la tempête. Boit la lave, puis se repose de 20 secondes à 5 minutes",
+   "facultative": true
+  },
+  {
+   "cle": "bo_entropinnyum",
+   "repere": "L'entropinnyum",
+   "icone": "botania:entropinnyum",
+   "x": 49.25,
+   "y": 3.25,
+   "apres": [
+    "bo_rune_feu",
+    "bo_colere"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:entropinnyum",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 pétales rouges, 2 gris, 2 blancs, runes de colère et de feu. Absorbe l'explosion d'une TNT et en fait du mana, sans dégâts, si la fleur est vide",
+   "facultative": true
+  },
+  {
+   "cle": "bo_exoflamme",
+   "repere": "L'exoflamme",
+   "icone": "botania:exoflame",
+   "x": 51.25,
+   "y": 3.25,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_ete",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:exoflame",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales rouges, 1 gris, 1 gris clair, runes de feu et de l'été. Fait chauffer les fours proches sans combustible",
+   "facultative": true
+  },
+  {
+   "cle": "bo_agricarnation",
+   "repere": "L'agricarnation",
+   "icone": "botania:agricarnation",
+   "x": 53.25,
+   "y": 3.25,
+   "apres": [
+    "bo_rune_printemps",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:agricarnation",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 pétales vert clair, 1 vert, 1 jaune, rune du printemps, racine. Fait pousser les cultures proches",
+   "facultative": true
+  },
+  {
+   "cle": "bo_fontes",
+   "repere": "Le bâton des fontes",
+   "icone": "botania:smelt_rod",
+   "x": 55.25,
+   "y": 3.25,
+   "apres": [
+    "bo_rune_feu"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:smelt_rod",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "rune de feu, bâton de blaze, brindilles. Cuit le bloc visé, posé dans le monde",
+   "facultative": true
+  },
+  {
+   "cle": "bo_magmatique",
+   "repere": "Le pendentif magmatique",
+   "icone": "botania:lava_pendant",
+   "x": 47.25,
+   "y": 5.25,
+   "apres": [
+    "bo_rune_feu",
+    "bo_rune_ete",
+    "bo_ficelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:lava_pendant",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes de feu et de l'été, ficelle de mana, manacier. Éteint le feu sur soi",
+   "facultative": true
+  },
+  {
+   "cle": "bo_nuagique",
+   "repere": "Le pendentif nuagique",
+   "icone": "botania:cloud_pendant",
+   "x": 49.25,
+   "y": 5.25,
+   "apres": [
+    "bo_rune_automne",
+    "bo_ficelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:cloud_pendant",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "runes d'air et de l'automne, ficelle de mana, manacier. Un second saut en l'air",
+   "facultative": true
+  },
+  {
+   "cle": "bo_sanglant",
+   "repere": "Le pendentif sanglant",
+   "icone": "botania:blood_pendant",
+   "x": 51.25,
+   "y": 5.25,
+   "apres": [
+    "p_palier2",
+    "bo_diamant"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:blood_pendant",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "larme de ghast, cristaux de prismarine, diamant de mana. Se charge d'un breuvage à l'alambic : son effet reste actif contre du mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_alambic",
+   "repere": "L'alambic botanique",
+   "icone": "botania:brewery",
+   "x": 43.25,
+   "y": 5.25,
+   "apres": [
+    "p_palier2",
+    "bo_rune_mana",
+    "bo_verre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:brewery",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "viveroche, rune de mana, alambic, bloc de manacier. Les breuvages contiennent 4 doses et se paient en mana"
+  },
+  {
+   "cle": "bo_breuvage",
+   "repere": "Un premier breuvage",
+   "icone": "botania:vial",
+   "x": 45.25,
+   "y": 5.25,
+   "apres": [
+    "bo_alambic"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:main/brew_pickup",
+     "Préparer un breuvage"
+    ]
+   ],
+   "xp": 30,
+   "note": "une fiole en verre de mana, puis les ingrédients. Vitesse : verrue du Nether, sucre, redstone"
+  },
+  {
+   "cle": "bo_natura",
+   "repere": "Les pylônes Natura",
+   "icone": "botania:natura_pylon",
+   "x": 61,
+   "y": -2,
+   "apres": [
+    "p_palier3",
+    "bo_pylone",
+    "bo_terracier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:natura_pylon",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "un pylône de mana, 3 pépites de terracier, un œil de l'Ender. Chacun se pose juste au-dessus d'un bassin de mana"
+  },
+  {
+   "cle": "bo_coeur",
+   "repere": "Le vifbois sigillaire",
+   "icone": "botania:alfheim_portal",
+   "x": 61,
+   "y": 0,
+   "apres": [
+    "p_palier3",
+    "bo_terracier",
+    "bo_vifbois"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:alfheim_portal",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "6 bûches de vifbois et 3 pépites de terracier. C'est le cœur du portail",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_portail",
+   "repere": "Le portail d'Alfheim",
+   "icone": "botania:glimmering_livingwood_log",
+   "x": 63.75,
+   "y": 0,
+   "apres": [
+    "bo_natura",
+    "bo_coeur",
+    "bo_baguette"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:main/elf_portal_open",
+     "Ouvrir le portail"
+    ]
+   ],
+   "xp": 150,
+   "note": "cadre du Lexica : 8 vifbois, 3 vifbois scintillants, le cœur en bas au milieu. Il faut 2 bassins bien remplis avec un pylône Natura au-dessus, à moins de 5 blocs. Baguette sur le cœur pour l'ouvrir. On y jette des objets, il en rend d'autres : personne ne le traverse",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_lexica_elfe",
+   "repere": "Le Lexica des elfes",
+   "icone": "botania:lexicon",
+   "x": 63.75,
+   "y": -2.75,
+   "apres": [
+    "bo_portail"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:main/elf_lexicon_pickup",
+     "Échanger son Lexica"
+    ]
+   ],
+   "xp": 25,
+   "note": "jeter son Lexica Botania dans le portail. Il revient avec les chapitres elfiques"
+  },
+  {
+   "cle": "bo_elementium",
+   "repere": "L'élémentium",
+   "icone": "botania:elementium_ingot",
+   "x": 66.25,
+   "y": 0,
+   "apres": [
+    "bo_portail"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:elementium_ingot",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "2 lingots de manacier donnent 1 élémentium",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_feerique",
+   "repere": "La poudre féerique",
+   "icone": "botania:pixie_dust",
+   "x": 66.25,
+   "y": 2,
+   "apres": [
+    "bo_portail"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:pixie_dust",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "une perle de mana dans le portail"
+  },
+  {
+   "cle": "bo_dragonite",
+   "repere": "La dragonite",
+   "icone": "botania:dragonstone",
+   "x": 66.25,
+   "y": -2,
+   "apres": [
+    "bo_portail"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dragonstone",
+     2
+    ]
+   ],
+   "xp": 20,
+   "note": "un diamant de mana dans le portail"
+  },
+  {
+   "cle": "bo_boisreve",
+   "repere": "Le boisrêve",
+   "icone": "botania:dreamwood_log",
+   "x": 64.25,
+   "y": 2.5,
+   "apres": [
+    "bo_portail"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dreamwood_log",
+     8
+    ]
+   ],
+   "xp": 15,
+   "note": "des bûches de vifbois dans le portail"
+  },
+  {
+   "cle": "bo_outils_elfe",
+   "repere": "Les outils en élémentium",
+   "icone": "botania:elementium_pickaxe",
+   "x": 68.5,
+   "y": -1,
+   "apres": [
+    "bo_elementium",
+    "bo_boisreve"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:elementium_pickaxe",
+     1
+    ],
+    [
+     "item",
+     "botania:elementium_sword",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "comme en fer, avec des brindilles de boisrêve. La pioche jette les blocs sans valeur, l'épée fait venir des pixies"
+  },
+  {
+   "cle": "bo_armure_elfe",
+   "repere": "L'armure en élémentium",
+   "icone": "botania:elementium_chestplate",
+   "x": 70.5,
+   "y": -1,
+   "apres": [
+    "bo_elementium"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:elementium_helmet",
+     1
+    ],
+    [
+     "item",
+     "botania:elementium_chestplate",
+     1
+    ],
+    [
+     "item",
+     "botania:elementium_leggings",
+     1
+    ],
+    [
+     "item",
+     "botania:elementium_boots",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "24 lingots. Des pixies attaquent parfois celui qui vous frappe"
+  },
+  {
+   "cle": "bo_diffuseur_elfe",
+   "repere": "Le diffuseur elfique",
+   "icone": "botania:elven_spreader",
+   "x": 68.5,
+   "y": 1,
+   "apres": [
+    "bo_elementium",
+    "bo_boisreve"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:elven_spreader",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "6 bûches de boisrêve, élémentium, pétale. Plus rapide et plus de mana à la fois"
+  },
+  {
+   "cle": "bo_diffuseur_plus",
+   "repere": "Diffuseurs supérieurs",
+   "icone": "botania:elementium_spreader",
+   "x": 70.5,
+   "y": 1,
+   "apres": [
+    "bo_diffuseur_elfe",
+    "bo_feerique"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:elementium_spreader",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "un diffuseur elfique, 2 élémentiums, poudre féerique. Suivi du modèle en terracier (2 terraciers), puis du modèle Gaïa",
+   "facultative": true
+  },
+  {
+   "cle": "bo_augments",
+   "repere": "Les améliorations d'étincelle",
+   "icone": "botania:spark_upgrade_dominant",
+   "x": 72.5,
+   "y": 1,
+   "apres": [
+    "bo_feerique",
+    "bo_etincelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:spark_upgrade_dominant",
+     1
+    ],
+    [
+     "item",
+     "botania:spark_upgrade_recessive",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "poudre féerique, manacier et une rune : feu pour dominante (attire le mana), terre pour récessive (le distribue), eau pour dispersive (remplit les joueurs), air pour isolée",
+   "facultative": true
+  },
+  {
+   "cle": "bo_jasminerai",
+   "repere": "Le jasminerai",
+   "icone": "botania:orechid",
+   "x": 66.25,
+   "y": 4.25,
+   "apres": [
+    "bo_feerique",
+    "bo_orgueil",
+    "bo_avarice",
+    "bo_fonctionnelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:orechid",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 pétales gris, 1 jaune, 1 vert, 1 rouge, runes d'orgueil et d'avarice, racine, poudre féerique. Change la pierre autour en minerais, contre beaucoup de mana"
+  },
+  {
+   "cle": "bo_raffleurie",
+   "repere": "La raffleurie",
+   "icone": "botania:rafflowsia",
+   "x": 68.25,
+   "y": 4.25,
+   "apres": [
+    "bo_feerique",
+    "bo_orgueil",
+    "bo_rune_terre"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:rafflowsia",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 pétales violets, 2 verts, 1 noir, runes de terre et d'orgueil, poudre féerique. Mange les fleurs plantées autour ; varier les fleurs rapporte plus",
+   "facultative": true
+  },
+  {
+   "cle": "bo_gatorchidee",
+   "repere": "La gatorchidée",
+   "icone": "botania:kekimurus",
+   "x": 70.25,
+   "y": 4.25,
+   "apres": [
+    "bo_feerique",
+    "bo_gourmandise"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:kekimurus",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "2 pétales blancs, 2 orange, 2 marron, rune de gourmandise, poudre féerique. Mange les gâteaux posés autour",
+   "facultative": true
+  },
+  {
+   "cle": "bo_spectrolus",
+   "repere": "Le spectrolus",
+   "icone": "botania:spectrolus",
+   "x": 72.25,
+   "y": 4.25,
+   "apres": [
+    "bo_feerique",
+    "bo_rune_hiver",
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:spectrolus",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "8 pétales (rouge, vert, bleu, blanc), runes de l'hiver et d'air, poudre féerique. Mange la laine jetée à côté, dans l'ordre des couleurs",
+   "facultative": true
+  },
+  {
+   "cle": "bo_tresorthensia",
+   "repere": "Le trésorthensia",
+   "icone": "botania:loonium",
+   "x": 74.25,
+   "y": 4.25,
+   "apres": [
+    "bo_feerique",
+    "bo_paresse",
+    "bo_gourmandise",
+    "bo_envie"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:loonium",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 pétales verts, 1 gris, runes de paresse, de gourmandise et d'envie, racine, poudre féerique. Fait apparaître des monstres qui portent du butin de donjon, contre du mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_arc",
+   "repere": "L'arc de cristal",
+   "icone": "botania:crystal_bow",
+   "x": 72.5,
+   "y": -1,
+   "apres": [
+    "bo_dragonite",
+    "bo_ficelle"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:crystal_bow",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "2 dragonites, ficelle de mana, brindille. Tire des flèches de mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_enderlame",
+   "repere": "L'enderlame",
+   "icone": "botania:ender_dagger",
+   "x": 59.75,
+   "y": 6.5,
+   "apres": [
+    "bo_manacier",
+    "bo_perle",
+    "bo_baguette"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:ender_dagger",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "perle de mana, manacier, brindille. Une lame faite pour les Endermen",
+   "facultative": true
+  },
+  {
+   "cle": "bo_air_ender",
+   "repere": "L'air du néant",
+   "icone": "botania:ender_air_bottle",
+   "x": 62.25,
+   "y": 6.5,
+   "apres": [
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:ender_air_bottle",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "clic droit avec une fiole vide dans l'End. Il faut donc avoir ouvert le portail de l'End"
+  },
+  {
+   "cle": "bo_corporea",
+   "repere": "Les étincelles Corporea",
+   "icone": "botania:corporea_spark",
+   "x": 64.25,
+   "y": 6.5,
+   "apres": [
+    "bo_air_ender",
+    "bo_etincelle",
+    "bo_feerique"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:corporea_spark",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "étincelle, poudre féerique, air du néant. Posées sur des coffres, elles relient le stockage. Un réseau demande une étincelle maîtresse (une dragonite en plus)",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_maitresse",
+   "repere": "L'étincelle maîtresse",
+   "icone": "botania:corporea_spark_master",
+   "x": 66.5,
+   "y": 6.5,
+   "apres": [
+    "bo_corporea",
+    "bo_dragonite"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:corporea_spark_master",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "une étincelle Corporea et une dragonite. Une seule par réseau"
+  },
+  {
+   "cle": "bo_index",
+   "repere": "L'index Corporea",
+   "icone": "botania:corporea_index",
+   "x": 68.5,
+   "y": 6.5,
+   "apres": [
+    "bo_maitresse"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:corporea_index",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 airs du néant, une dragonite, 3 obsidiennes, une étincelle Corporea. Debout à côté, on demande un objet en l'écrivant dans le chat"
+  },
+  {
+   "cle": "bo_cube",
+   "repere": "Le cristal et le distributeur",
+   "icone": "botania:corporea_crystal_cube",
+   "x": 70.5,
+   "y": 6.5,
+   "apres": [
+    "bo_maitresse"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:corporea_crystal_cube",
+     1
+    ],
+    [
+     "item",
+     "botania:corporea_funnel",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "le cristal affiche la quantité d'un objet et le donne au clic ; le distributeur le sort au signal de redstone",
+   "facultative": true
+  },
+  {
+   "cle": "bo_ficelle_rouge",
+   "repere": "La ficelle rouge",
+   "icone": "botania:red_string",
+   "x": 64.25,
+   "y": 8.5,
+   "apres": [
+    "bo_air_ender",
+    "bo_feerique"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:red_string",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "ficelle, bloc de redstone, poudre féerique, air du néant. Donne accès à un bloc à distance",
+   "facultative": true
+  },
+  {
+   "cle": "bo_luminiseur",
+   "repere": "Les luminiseurs",
+   "icone": "botania:light_relay",
+   "x": 66.25,
+   "y": 8.5,
+   "apres": [
+    "bo_ficelle_rouge",
+    "bo_dragonite"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:light_relay",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "ficelle rouge, dragonite, 2 poudres lumineuses. Reliés à la baguette, ils transportent les joueurs, 20 blocs entre chaque",
+   "facultative": true
+  },
+  {
+   "cle": "bo_pylones_gaia",
+   "repere": "Les pylônes Gaïa",
+   "icone": "botania:gaia_pylon",
+   "x": 75.5,
+   "y": 0,
+   "apres": [
+    "bo_elementium",
+    "bo_feerique",
+    "bo_pylone"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:gaia_pylon",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "un pylône de mana, 2 poudres féeriques, 2 élémentiums chacun. Quatre autour d'une balise, à 4 blocs en diagonale et un bloc plus haut qu'elle"
+  },
+  {
+   "cle": "bo_gaia",
+   "repere": "Le gardien de Gaïa",
+   "icone": "botania:life_essence",
+   "x": 78,
+   "y": 0,
+   "apres": [
+    "bo_pylones_gaia",
+    "bo_terracier"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:main/gaia_guardian_kill",
+     "Vaincre le gardien de Gaïa"
+    ]
+   ],
+   "xp": 300,
+   "note": "balise active, 4 pylônes Gaïa, puis accroupi + clic droit sur la balise avec un lingot de terracier. Zone ronde et dégagée. Plus on est nombreux, plus il a de vie",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_esprit",
+   "repere": "Les esprits de Gaïa",
+   "icone": "botania:life_essence",
+   "x": 80.5,
+   "y": 0,
+   "apres": [
+    "bo_gaia"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:life_essence",
+     4
+    ]
+   ],
+   "xp": 40,
+   "note": "lâchés par le gardien. 6 pour chaque joueur qui l'a touché, 8 pour celui qui porte le dernier coup"
+  },
+  {
+   "cle": "bo_assembleur",
+   "repere": "L'assembleur de vie",
+   "icone": "botania:spawner_mover",
+   "x": 82.5,
+   "y": -2,
+   "apres": [
+    "bo_esprit",
+    "bo_air_ender",
+    "bo_dragonite"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:spawner_mover",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "déplace un générateur de monstres. Usage unique",
+   "facultative": true
+  },
+  {
+   "cle": "bo_talisman",
+   "repere": "Le talisman du néant",
+   "icone": "botania:black_hole_talisman",
+   "x": 82.5,
+   "y": 2,
+   "apres": [
+    "bo_esprit",
+    "bo_air_ender",
+    "bo_elementium"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:black_hole_talisman",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "élémentium, esprit de Gaïa, air du néant. Stocke des milliers d'exemplaires d'un même bloc",
+   "facultative": true
+  },
+  {
+   "cle": "bo_capes",
+   "repere": "La cape de vertu",
+   "icone": "botania:holy_cloak",
+   "x": 80.5,
+   "y": 2,
+   "apres": [
+    "bo_esprit"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:holy_cloak",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 laines blanches, 4 poudres lumineuses, esprit de Gaïa. Annule un coup reçu, puis se recharge. Il existe aussi la cape du péché et la cape de justice",
+   "facultative": true
+  },
+  {
+   "cle": "bo_traceur",
+   "repere": "La ceinture du traceur",
+   "icone": "botania:super_travel_belt",
+   "x": 80.5,
+   "y": -2,
+   "apres": [
+    "bo_esprit",
+    "bo_ceinture",
+    "bo_elementium"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:super_travel_belt",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "ceinture du voyageur, 3 élémentiums, esprit de Gaïa",
+   "facultative": true
+  },
+  {
+   "cle": "bo_diffuseur_gaia",
+   "repere": "Le diffuseur Gaïa",
+   "icone": "botania:gaia_spreader",
+   "x": 78,
+   "y": 2.75,
+   "apres": [
+    "bo_esprit",
+    "bo_diffuseur_elfe",
+    "bo_dragonite"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:gaia_spreader",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "diffuseur elfique, dragonite, esprit de Gaïa",
+   "facultative": true
+  },
+  {
+   "cle": "bo_dandevie",
+   "repere": "La dandevie",
+   "icone": "botania:dandelifeon",
+   "x": 78,
+   "y": -2.75,
+   "apres": [
+    "bo_esprit",
+    "bo_rune_feu",
+    "bo_rune_eau",
+    "bo_rune_terre",
+    "bo_rune_air"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dandelifeon",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 pétales violets, 1 vert clair, 1 vert, les 4 runes de base, racine, esprit de Gaïa. Produit du mana avec un jeu de la vie sur 25 blocs de côté",
+   "facultative": true
+  },
+  {
+   "cle": "bo_tiare",
+   "repere": "La tiare Flügel",
+   "icone": "botania:flight_tiara",
+   "x": 88,
+   "y": -2,
+   "apres": [
+    "p_palier4",
+    "bo_esprit",
+    "bo_air_ender",
+    "bo_elementium"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:flight_tiara",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "7 ingrédients : esprits de Gaïa, élémentium, airs du néant, plume. Fait voler une minute au plus contre du mana, puis se recharge au sol, deux fois moins vite",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_lingot_gaia",
+   "repere": "Le lingot d'esprit de Gaïa",
+   "icone": "botania:gaia_ingot",
+   "x": 88,
+   "y": 0,
+   "apres": [
+    "p_palier4",
+    "bo_esprit",
+    "bo_terracier"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:gaia_ingot",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "4 esprits de Gaïa autour d'un terracier",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_gaia2",
+   "repere": "Gaïa, seconde épreuve",
+   "icone": "botania:gaia_ingot",
+   "x": 90.5,
+   "y": 0,
+   "apres": [
+    "bo_lingot_gaia"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/gaia_guardian_hardmode",
+     "Vaincre le gardien renforcé"
+    ]
+   ],
+   "xp": 500,
+   "note": "même rituel, avec un lingot d'esprit de Gaïa au lieu du terracier. Bien plus fort que le premier",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "bo_de",
+   "repere": "Le dé du destin",
+   "icone": "botania:dice",
+   "x": 93,
+   "y": 0,
+   "apres": [
+    "bo_gaia2"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:dice",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "lâché par le gardien renforcé. Le lancer donne une relique qu'on n'a pas encore, liée à son propriétaire",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "bo_fruit",
+   "repere": "Le fruit de la Grisaia",
+   "icone": "botania:infinite_fruit",
+   "x": 95.25,
+   "y": -2,
+   "apres": [
+    "bo_de"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/infinite_fruit",
+     "Le fruit de la Grisaia"
+    ]
+   ],
+   "xp": 80,
+   "note": "relique : se mange sans fin, contre du mana",
+   "facultative": true
+  },
+  {
+   "cle": "bo_babylone",
+   "repere": "La clé de Babylone",
+   "icone": "botania:king_key",
+   "x": 97.25,
+   "y": -2,
+   "apres": [
+    "bo_de"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/king_key",
+     "La clé de Babylone"
+    ]
+   ],
+   "xp": 80,
+   "note": "relique : fait pleuvoir des armes de lumière sur la cible",
+   "facultative": true
+  },
+  {
+   "cle": "bo_flugel",
+   "repere": "L'œil du Flügel",
+   "icone": "botania:flugel_eye",
+   "x": 99.25,
+   "y": -2,
+   "apres": [
+    "bo_de"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/flugel_eye",
+     "L'œil du Flügel"
+    ]
+   ],
+   "xp": 80,
+   "note": "relique : téléporte au point enregistré",
+   "facultative": true
+  },
+  {
+   "cle": "bo_thor",
+   "repere": "L'anneau de Thor",
+   "icone": "botania:thor_ring",
+   "x": 95.25,
+   "y": 2,
+   "apres": [
+    "bo_de"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/thor_ring",
+     "L'anneau de Thor"
+    ]
+   ],
+   "xp": 80,
+   "note": "relique : élargit encore la zone du destructeur Terra",
+   "facultative": true
+  },
+  {
+   "cle": "bo_odin",
+   "repere": "L'anneau d'Odin",
+   "icone": "botania:odin_ring",
+   "x": 97.25,
+   "y": 2,
+   "apres": [
+    "bo_de"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/odin_ring",
+     "L'anneau d'Odin"
+    ]
+   ],
+   "xp": 80,
+   "note": "relique : 20 points de vie en plus et plusieurs protections",
+   "facultative": true
+  },
+  {
+   "cle": "bo_loki",
+   "repere": "L'anneau de Loki",
+   "icone": "botania:loki_ring",
+   "x": 99.25,
+   "y": 2,
+   "apres": [
+    "bo_de"
+   ],
+   "taches": [
+    [
+     "succes",
+     "botania:challenge/loki_ring",
+     "L'anneau de Loki"
+    ]
+   ],
+   "xp": 80,
+   "note": "relique : répète chaque pose de bloc à d'autres endroits",
+   "facultative": true
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 38.25,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 58.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 85.25,
+   "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "botania:textures/gui/entries/flowers.png",
+   "x": 7.75,
+   "y": -4.0,
+   "h": 4
+  },
+  {
+   "image": "botania:textures/gui/entries/apothecary.png",
+   "x": 24.75,
+   "y": 10.25,
+   "h": 4
+  },
+  {
+   "image": "botania:textures/gui/entries/pure_daisy.png",
+   "x": 41.25,
+   "y": -8.25,
+   "h": 4
+  },
+  {
+   "image": "botania:textures/gui/entries/spreader.png",
+   "x": 58.0,
+   "y": 9.5,
+   "h": 4
+  },
+  {
+   "image": "botania:textures/gui/entries/elven_garde.png",
+   "x": 74.75,
+   "y": -5.0,
+   "h": 4.5
+  },
+  {
+   "image": "botania:textures/gui/entries/baubles.png",
+   "x": 91.0,
+   "y": 3.5,
+   "h": 4
+  }
+ ]
+}

@@ -2,7 +2,7 @@
 	id: "27FB5CDCB788B83B"
 	filename: "vol"
 	group: "0343793742C2E3CC"
-	order_index: 11
+	order_index: 12
 	icon: {
 		id: "aeronautics:propeller_bearing"
 		count: 1
@@ -93,6 +93,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "527B07F156AD8874"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -308,6 +314,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "76DD72B77C970F0D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1798184844586846204L
+				}
 			]
 		}
 		{
@@ -363,6 +375,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5AD74E69E70E7281"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -698,6 +716,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0516F521CE8209CA"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 		{
@@ -750,6 +774,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0E6384F06F144B7D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 		{
@@ -798,6 +828,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "12868D3DD99A0307"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -1053,6 +1089,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7051062B78CCE973"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -1494,6 +1536,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1929E95070BFA431"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 		{
@@ -1549,6 +1597,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "61B592048F01EFD9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -1755,6 +1809,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2AA734FD36A0D9BB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -2653,6 +2713,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0CA2BD62D4120099"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 		{
@@ -2856,6 +2922,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "491649B4458D7722"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 		{
@@ -2976,6 +3048,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "511DE3D8C3859134"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 		{
@@ -3031,6 +3109,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5286C622EE9E9863"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
 				}
 			]
 		}
@@ -3092,6 +3176,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "035094401331B324"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3953787876194413687L
+				}
 			]
 		}
 	]
@@ -3105,6 +3195,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "handcrafted:textures/painting/misty_mountains.png"
+			x: 3.75d
+			y: -10.0d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/arctic_sky.png"
+			x: 11.25d
+			y: 12.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/wind.png"
+			x: 20.5d
+			y: -4.5d
+			width: 3.0d
+			height: 3.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "4C0D7DB6BC2AEAD9"
 }

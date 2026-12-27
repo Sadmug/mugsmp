@@ -116,6 +116,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "174A8AF1D9EA9B89"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -167,6 +173,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "04BEFF9F07358BC9"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -326,6 +338,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4C842D2A067F5F83"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -429,6 +447,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "58292E6D9D1450EF"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -837,6 +861,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0CEF095A6E0475F4"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -942,6 +972,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5275A84C8706A6A7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -989,6 +1025,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "046BF8697E0628EE"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -1040,6 +1082,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "47561CBEF05F2729"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
 				}
 			]
 		}
@@ -3483,6 +3531,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0F9F3A6AFDA24B79"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 71830884068150209L
+				}
 			]
 		}
 		{
@@ -3652,6 +3706,23 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "create:textures/gui/title/background/panorama_2.png"
+			x: 5.5d
+			y: -10.0d
+			width: 5.0d
+			height: 5.0d
+			rotation: 0.0d
+		}
+		{
+			image: "create:textures/gui/title/background/panorama_1.png"
+			x: 18.0d
+			y: 9.5d
+			width: 5.0d
+			height: 5.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "7AEA2CBB15F74B44"
 }

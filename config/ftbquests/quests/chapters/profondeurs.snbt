@@ -2,7 +2,7 @@
 	id: "5243ED3A74DDB511"
 	filename: "profondeurs"
 	group: "3573318901C42FF5"
-	order_index: 12
+	order_index: 15
 	icon: {
 		id: "minecraft:sculk"
 		count: 1
@@ -627,6 +627,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "11ED63F6BE5AF7B1"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6265580341519923306L
+				}
 			]
 		}
 		{
@@ -673,6 +679,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "75BAC0C0BA456309"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8935261327826371360L
 				}
 			]
 		}
@@ -829,6 +841,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3473B2D64760F22F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
 			]
 		}
 		{
@@ -894,6 +912,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1D5B71C40F9D8789"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
+				}
 			]
 		}
 		{
@@ -951,6 +975,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "1F33F12FC4DAF3F5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 384592172280933047L
 				}
 			]
 		}
@@ -1500,6 +1530,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "13D6B120BA546041"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -1555,6 +1591,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "09A8FD8F68A26243"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -1620,6 +1662,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "74143BD7DB2CFE8B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
 			]
 		}
 		{
@@ -1675,6 +1723,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5B9D08AE3BB6F365"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -1745,6 +1799,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "07857558992F5386"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -1802,6 +1862,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4F00A143E38ABDD2"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
+				}
 			]
 		}
 	]
@@ -1831,6 +1897,31 @@
 			y: 2.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "deeperdarker:textures/painting/abstraction.png"
+			x: 1.0d
+			y: -5.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "deeperdarker:textures/painting/millipede.png"
+			x: 11.25d
+			y: 9.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "block_factorys_bosses:textures/gui/bossbar/warden/complex.png"
+			x: 21.47d
+			y: -4.05d
+			width: 6.063d
+			height: 1.6d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "1BF6F0B2AFD2545D"
 }

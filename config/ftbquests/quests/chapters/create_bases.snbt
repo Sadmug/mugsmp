@@ -3072,6 +3072,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "726158D04599B0E6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3574805920582776547L
+				}
 			]
 		}
 		{
@@ -5214,6 +5220,23 @@
 		}
 	]
 	quest_links: [ ]
-	images: [ ]
+	images: [
+		{
+			image: "create:textures/gui/title/background/panorama_0.png"
+			x: 5.25d
+			y: -12.0d
+			width: 5.0d
+			height: 5.0d
+			rotation: 0.0d
+		}
+		{
+			image: "create:textures/gui/title/background/panorama_1.png"
+			x: 17.25d
+			y: 11.75d
+			width: 5.0d
+			height: 5.0d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "4539CD291D9B5C14"
 }

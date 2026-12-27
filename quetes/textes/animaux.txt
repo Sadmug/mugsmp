@@ -1,0 +1,695 @@
+# Textes du chapitre « animaux » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:animaux]
+titre: Alex's Mobs
+sous-titre:
+
+
+[an_debut]
+# tâche : case à cocher
+# note : déjà dans le tome akashique de départ (sinon /tome) ; une page par animal : où il vit, ce qu'il mange, comment l'apprivoiser
+titre: Le dictionnaire animal
+sous-titre:
+ouvre ton tome akashique, le dictionnaire animal est déjà dedans, sinon fais /tome
+une page par animal, où il vit, ce qu'il mange et comment devenir pote avec
+
+
+[an_banane]
+# tâche : obtenir alexsmobs:banana x8
+# après : an_debut
+# note : casser des feuilles de jungle ; sert pour les singes
+titre: Les bananes
+sous-titre:
+casse des feuilles de jungle jusqu'à en avoir 8, les singes te regardent déjà différemment
+
+
+[an_capucin]
+# tâche : Apprivoiser un capucin (validée par le succès alexsmobs:alexsmobs/tame_capuchin)
+# après : an_banane
+# note : avec des bananes ; s'installe sur l'épaule et jette des pierres
+titre: Apprivoiser un capucin
+sous-titre:
+donne-lui des bananes et il s'installe sur ton épaule, puis il jette des pierres sur tes ennemis, meilleur garde du corps
+
+
+[an_flechette]
+# tâche : obtenir alexsmobs:ancient_dart x1
+# après : an_capucin
+# facultative
+# note : rare, coffres des temples de jungle ; donnée au capucin, ses tirs transpercent
+titre: La fléchette ancienne
+sous-titre:
+très rare dans les coffres des temples de jungle, donne-la à ton capucin et ses tirs passent à travers les gens
+
+
+[an_gorille]
+# tâche : Apprivoiser un gorille (validée par le succès alexsmobs:alexsmobs/tame_gorilla)
+# après : an_banane
+# note : avec beaucoup de bananes ; le dos argenté est 2 à 3 fois plus fort ; il défend son ami
+titre: Apprivoiser un gorille
+sous-titre:
+beaucoup de bananes, mais vraiment beaucoup
+si t'as un dos argenté il tape 2 à 3 fois plus fort, et il laisse personne toucher à son pote
+
+
+[an_tigre]
+# tâche : Recevoir la bénédiction du tigre (validée par le succès alexsmobs:alexsmobs/tigers_blessing)
+# après : an_gorille
+# note : jungles de bambou ; lui jeter du porc cru, du poulet cru... ; quelques minutes sans être attaqué, et les tigres aident au combat
+titre: La bénédiction du tigre
+sous-titre:
+jette de la viande crue devant un tigre dans la jungle de bambou, de loin hein
+pendant quelques minutes ils t'attaquent plus et ils se battent avec toi
+
+
+[an_fourmis]
+# tâche : obtenir alexsmobs:gongylidia x2
+# après : an_banane
+# note : jungles ; la piétiner fait sortir la reine et la colère ; gongylidia : clic sur une chambre couverte de champignons, avec un shroomlight à côté pour ne pas énerver la colonie
+titre: La fourmilière
+sous-titre:
+une fourmilière géante dans la jungle, marche pas dessus sinon la reine sort et elle est pas contente
+pose un shroomlight à côté et clic droit sur une chambre à champignons, elles laissent faire
+
+
+[an_chrysalide]
+# tâche : obtenir alexsmobs:leafcutter_ant_pupa x1
+# après : an_fourmis
+# note : rare, en cassant une chambre ; posée sur de la terre, elle démarre une colonie
+titre: Ta propre fourmilière
+sous-titre:
+casse une chambre, avec un gros coup de chance t'as une chrysalide
+pose-la sur de la terre et t'as ta colonie à toi, félicitations maman
+
+
+[an_colibri]
+# tâche : obtenir alexsmobs:hummingbird_feeder x1
+# après : an_tigre
+# note : fiole, 2 tournesols, 4 cuivres ; à remplir d'eau et de sucre ; les colibris font pousser les cultures plus vite que les abeilles
+titre: La mangeoire à colibris
+sous-titre:
+fiole, 2 tournesols et 4 cuivres, remplis-la d'eau et de sucre
+les colibris viennent et tes cultures poussent plus vite qu'avec des abeilles
+
+
+[an_lasso]
+# tâche : obtenir alexsmobs:vine_lasso x1
+# après : an_chrysalide
+# facultative
+# note : laisse, 4 lianes, 2 peaux de serpent muées (anaconda des marais après quelques gros repas) ; attrape même les monstres
+titre: Le lasso en liane
+sous-titre:
+une laisse, 4 lianes et 2 peaux de serpent, l'anaconda en laisse après quelques gros repas
+ça attrape même les monstres, yeehaw
+
+
+[an_acacia]
+# tâche : obtenir alexsmobs:acacia_blossom x4
+# après : an_debut
+# note : tombent rarement des feuilles d'acacia
+titre: Les fleurs d'acacia
+sous-titre:
+casse des feuilles d'acacia et prie, ça tombe pas souvent, faut penser à l'éléphant
+
+
+[an_elephant]
+# tâche : Apprivoiser un éléphant (validée par le succès alexsmobs:alexsmobs/tame_elephant)
+# après : an_acacia
+# note : fleurs d'acacia ; ceux à défenses seulement bébés ; se monte ; un coffre dessus = grand inventaire (s'accroupir pour l'ouvrir)
+titre: Apprivoiser un éléphant
+sous-titre:
+donne-lui des fleurs d'acacia et il est à toi
+ceux avec des grandes défenses s'apprivoisent que bébés
+mets un coffre dessus et accroupis-toi pour l'ouvrir, le camion de déménagement
+
+
+[an_tapis]
+# tâche : Mettre un tapis sur un éléphant (validée par le succès alexsmobs:alexsmobs/elephant_swag)
+# après : an_elephant
+# facultative
+# note : n'importe quel tapis ; se retire aux cisailles
+titre: L'éléphant bien habillé
+sous-titre:
+mets un tapis sur ton éléphant, n'importe quelle couleur, il est magnifique et il le sait
+
+
+[an_kangourou]
+# tâche : obtenir alexsmobs:kangaroo_burger x2
+# après : an_acacia
+# note : 2 pains + 1 viande cuite ; le kangourou s'apprivoise avec 10 à 15 carottes et porte des objets dans sa poche
+titre: Le burger de kangourou
+sous-titre:
+2 pains et une viande cuite, ou alors sois sympa
+avec 10 à 15 carottes le kangourou devient ton pote et porte tes affaires dans sa poche
+
+
+[an_emeu]
+# tâche : obtenir alexsmobs:emu_leggings x1
+# après : an_kangourou
+# note : 4 plumes d'émeu + 3 peaux de kangourou ; esquivent certains projectiles
+titre: Les jambières d'émeu
+sous-titre:
+plumes d'émeu et peaux de kangourou, elles esquivent certains tirs toutes seules, l'australie a même perdu une guerre contre eux
+
+
+[an_maraca]
+# tâche : obtenir alexsmobs:maraca x1
+# après : an_acacia
+# note : 3 planches, 1 bâton, 1 hochet de crotale ; le crotale prévient avec son bruit avant de mordre
+titre: La maraca
+sous-titre:
+3 planches, un bâton et un hochet de crotale
+si t'entends tchiki tchiki dans le désert c'est pas la fête, c'est lui qui te prévient avant de mordre
+
+
+[an_cafard]
+# tâche : Donner une maraca à un cafard (validée par le succès alexsmobs:alexsmobs/la_cucaracha)
+# après : an_maraca
+# facultative
+# note : cafards dans les grottes sombres
+titre: La Cucaracha
+sous-titre:
+descends dans une grotte sombre et donne une maraca à un cafard, fais-moi confiance, meilleure quête du serveur
+
+
+[an_geocoucou]
+# tâche : obtenir alexsmobs:roadrunner_boots x1
+# après : an_emeu
+# note : 4 plumes, bottes de cuir, 2 grès sculptés ; rapides sur le sable
+titre: Les bottes de géocoucou
+sous-titre:
+plumes de géocoucou, bottes en cuir et 2 grès sculptés, tu files sur le sable, bip bip
+
+
+[an_guepe]
+# tâche : Apprivoiser un faucon tarentule (validée par le succès alexsmobs:alexsmobs/tame_tarantula_hawk)
+# après : an_elephant
+# note : guêpe géante des déserts ; 15 à 25 yeux d'araignée ; tueuse d'araignées
+titre: Le faucon tarentule
+sous-titre:
+une guêpe géante qui mange des araignées, et toi tu veux l'adopter
+donne-lui 15 à 25 yeux d'araignée et y'aura plus jamais d'araignées chez toi
+
+
+[an_elytres]
+# tâche : obtenir alexsmobs:tarantula_hawk_elytra x1
+# après : an_guepe, p_palier4
+# note : des élytres + 2 ailes (9 fragments chacune)
+titre: Les élytres de faucon
+sous-titre:
+des élytres et 2 ailes de faucon, 9 fragments par aile, le même vol mais en mode insecte
+
+
+[an_rafalleur]
+# tâche : obtenir alexsmobs:pocket_sand x1
+# après : an_maraca, p_palier2
+# note : œil de rafalleur, 5 cuirs, 3 sables ; le rafalleur n'apparaît dans les déserts que pendant l'orage, à partir du palier 2
+titre: La poche de sable
+sous-titre:
+oeil de rafalleur, 5 cuirs et 3 sables, du sable dans les yeux à volonté
+il sort que pendant les orages dans le désert, et seulement à partir du palier 2
+
+
+[an_ours]
+# tâche : Apprivoiser un grizzli (validée par le succès alexsmobs:alexsmobs/tame_grizzly_bear)
+# après : an_debut
+# note : du miel d'abord pour le calmer, du saumon ensuite ; se monte
+titre: Apprivoiser un grizzli
+sous-titre:
+du miel pour qu'il arrête de vouloir te manger, puis du saumon pour devenir potes, dans cet ordre surtout
+après tu montes dessus
+
+
+[an_fourrure]
+# tâche : obtenir alexsmobs:bear_fur x2
+# après : an_ours
+# note : les grizzlis en perdent parfois ; aussi butin
+titre: La fourrure d'ours
+sous-titre:
+les grizzlis en perdent tout seuls de temps en temps, sois patient ou sois méchant
+
+
+[an_huile]
+# tâche : obtenir alexsmobs:fish_oil x3
+# après : an_ours
+# note : 4 blobfish + 1 fiole ; blobfish dans les océans les plus profonds
+titre: L'huile de poisson
+sous-titre:
+4 blobfish et une fiole, ils sont tout au fond des océans les plus profonds, wallah ils sont moches
+
+
+[an_aigle]
+# tâche : Apprivoiser un pygargue (validée par le succès alexsmobs:alexsmobs/tame_bald_eagle)
+# après : an_huile
+# note : montagnes boisées ; huile de poisson ; se soigne avec du poisson
+titre: Apprivoiser un aigle
+sous-titre:
+dans les montagnes avec des arbres, donne-lui de l'huile de poisson et il est à toi, soigne-le avec du poisson
+
+
+[an_gant]
+# tâche : obtenir alexsmobs:falconry_glove x1
+# après : an_fourrure, an_aigle
+# note : fourrure d'ours + 4 cuirs ; tenir l'aigle, frapper pour le lancer sur la cible regardée
+titre: Le gant de fauconnerie
+sous-titre:
+fourrure d'ours et 4 cuirs
+1. prends l'aigle sur ton gant
+2. regarde ta cible
+3. tape dans le vide et il part la chercher, t'es un seigneur du moyen âge mtn
+
+
+[an_capot]
+# tâche : obtenir alexsmobs:falconry_hood x1
+# après : an_gant
+# note : plume de géocoucou + 3 cuirs ; posé sur l'aigle, on le pilote soi-même jusqu'à 150 blocs ; s'accroupir pour arrêter
+titre: Le capot de fauconnerie
+sous-titre:
+plume de géocoucou et 3 cuirs, mets-le sur l'aigle et c'est toi qui le pilotes jusqu'à 150 blocs, le drone bio
+accroupis-toi pour arrêter
+
+
+[an_elan]
+# tâche : obtenir alexsmobs:moose_headgear x1
+# après : an_ours
+# note : 2 bois d'élan, 1 fer, 2 ficelles ; un élan perd un bois tous les 7 à 10 jours ; plaines et taïgas enneigées
+titre: Le casque d'élan
+sous-titre:
+2 bois d'élan, un fer et 2 ficelles
+un élan perd un bois tous les 7 à 10 jours tout seul, suis-le dans la neige ou va plus vite
+
+
+[an_givre]
+# tâche : obtenir alexsmobs:froststalker_helmet x1
+# après : an_elan
+# note : corne + 5 glaces compactes ; pics de glace et sommets gelés ; la meute croit que le porteur est des leurs
+titre: Le casque du traqueur givrant
+sous-titre:
+une corne et 5 glaces compactes, mets-le sur la tête et la meute croit que t'es de la famille, dis rien
+
+
+[an_raton]
+# tâche : obtenir alexsmobs:frontier_cap x1
+# après : an_fourrure
+# note : 5 fourrures d'ours, queue de raton laveur, casque en cuir ; plus rapide accroupi
+titre: La casquette de trappeur
+sous-titre:
+5 fourrures d'ours, une queue de raton et un casque en cuir, davy crockett vibes, t'es plus rapide accroupi
+
+
+[an_corbeau]
+# tâche : case à cocher
+# après : an_aigle
+# note : lui jeter des graines de citrouille ; en mode « rassembler », il range les objets dans le coffre dont le cadre montre le même objet
+titre: Le corbeau facteur
+sous-titre:
+ton employé gratuit
+1. jette-lui des graines de citrouille pour l'apprivoiser
+2. mets un cadre avec un objet sur un coffre
+3. passe le corbeau en mode rassembler
+il range cet objet dans ce coffre tout seul
+
+
+[an_crocodile]
+# tâche : obtenir alexsmobs:crocodile_chestplate x1
+# après : an_debut
+# note : 8 écailles ; rivières et marais ; tombent à la mort ou quand un bébé devient adulte ; parer sa charge l'étourdit ; nage plus rapide
+titre: Le plastron de crocodile
+sous-titre:
+8 écailles pour nager plus vite
+quand il charge lève ton bouclier, il est sonné et là t'as le temps, ou alors élève des bébés ils perdent une écaille en grandissant
+
+
+[an_tortue]
+# tâche : obtenir alexsmobs:spiked_turtle_shell x1
+# après : an_crocodile
+# note : casque de tortue + 5 écailles épineuses : tondre une tortue alligator couverte de mousse ; 15 secondes d'air en plus
+titre: Le casque de tortue à pointes
+sous-titre:
+trouve une tortue alligator pleine de mousse et tonds-la, oui aux cisailles
+5 écailles et un casque de tortue, 15 secondes d'air en plus et ça pique
+
+
+[an_orque]
+# tâche : Nager avec un groupe d'orques (validée par le succès alexsmobs:alexsmobs/orcas_might)
+# après : an_crocodile
+# note : océans froids ; attaque plus rapide ; ne jamais en frapper une, tout le groupe attaque
+titre: La bénédiction de l'orque
+sous-titre:
+nage avec un groupe d'orques dans l'océan froid, tu tapes plus vite après
+en frappe jamais une, même sans faire exprès, sinon t'as toute la famille
+
+
+[an_cachalot]
+# tâche : Sauver un cachalot échoué (validée par le succès alexsmobs:alexsmobs/save_cachalot_whale)
+# tâche : obtenir alexsmobs:ambergris x1
+# après : an_orque
+# note : pendant les gros orages ils s'échouent sur les plages ; le pousser dans l'eau, il recrache de l'ambregris
+titre: Sauver un cachalot
+sous-titre:
+pendant les gros orages y'en a qui s'échouent sur la plage
+pousse-le jusqu'à l'eau et il te recrache de l'ambregris pour dire merci, c'est dégueu mais ça vaut cher
+
+
+[an_echo]
+# tâche : obtenir alexsmobs:echolocator x1
+# après : an_cachalot
+# note : ambregris + 2 dents de cachalot + 4 fers ; montre la direction des grottes proches, usages limités
+titre: L'écholocateur
+sous-titre:
+ambregris, 2 dents de cachalot et 4 fers, il te montre où sont les grottes autour, compte pas trop dessus il s'use
+
+
+[an_poissonvolant]
+# tâche : obtenir alexsmobs:flying_fish_boots x1
+# après : an_crocodile
+# note : 2 poissons volants + 2 ficelles ; océans tièdes ; on bondit hors de l'eau
+titre: Les bottes de poisson volant
+sous-titre:
+2 poissons volants et 2 ficelles, oui des poissons aux pieds, et tu bondis hors de l'eau comme un dauphin
+
+
+[an_mante]
+# tâche : Apprivoiser une crevette mante (validée par le succès alexsmobs:alexsmobs/tame_mantis_shrimp)
+# après : an_poissonvolant
+# note : mangroves et récifs chauds ; 10 à 30 poissons tropicaux ; casse les blocs du type qu'on lui donne en s'accroupissant ; un seau d'eau la fait vivre à terre
+titre: Apprivoiser une crevette mante
+sous-titre:
+le boxeur des mers
+donne-lui 10 à 30 poissons tropicaux, puis accroupis-toi et donne-lui un bloc, il casse tous ceux du même type
+prends un seau d'eau pour qu'il survive sur terre
+
+
+[an_tentacule]
+# tâche : obtenir alexsmobs:squid_grapple x1
+# après : an_mante
+# note : 3 tentacules perdus + arbalète + 3 cuivres ; un calmar géant perd un tentacule quand un cachalot l'attaque ; 4 tentacules à la fois
+titre: Le grappin-calmar
+sous-titre:
+3 tentacules perdus, une arbalète et 3 cuivres, tu t'accroches partout avec 4 tentacules
+les tentacules tombent quand un cachalot se bat avec un calmar géant, prends du popcorn
+
+
+[an_squeladon]
+# tâche : obtenir alexsmobs:skelewag_sword x1
+# après : an_tortue
+# note : seulement près des épaves ; très agressif et rapide ; le crâne est une épée qui pare comme un bouclier
+titre: Le crâne de squeladon
+sous-titre:
+un poisson squelette près des épaves, rapide et de très mauvaise humeur
+son crâne sert d'épée et de bouclier en même temps
+
+
+[an_meduse]
+# tâche : obtenir alexsmobs:rainbow_glass x8
+# après : an_squeladon
+# facultative
+# note : gelée de méduse de peigne (océans gelés, la nuit) + 8 verres ; éclaire et change de couleur
+titre: Le verre arc-en-ciel
+sous-titre:
+la nuit dans les océans gelés y'a des méduses arc-en-ciel, leur gelée et 8 verres font une vitre qui change de couleur, la boîte de nuit est prête
+
+
+[an_rocheux]
+# tâche : obtenir alexsmobs:rocky_chestplate x1
+# après : an_debut
+# note : 8 carapaces ; rouleau rocheux des grottes de spéléothèmes ; roule en courant ; coule vite dans l'eau
+titre: Le plastron rocheux
+sous-titre:
+8 carapaces de rouleau rocheux, cours et tu roules en boule comme sonic
+par contre dans l'eau tu coules comme une pierre, logique
+
+
+[an_papilloneur]
+# tâche : Apprivoiser un papilloneur (validée par le succès alexsmobs:alexsmobs/tame_flutter)
+# après : an_rocheux
+# note : grottes luxuriantes ; 4 à 6 fleurs toutes différentes ; tire des boules de pollen
+titre: Apprivoiser un papilloneur
+sous-titre:
+une petite plante volante dans les grottes luxuriantes, donne-lui 4 à 6 fleurs toutes différentes, elle a du goût
+
+
+[an_mineur]
+# tâche : obtenir alexsmobs:ghostly_pickaxe x1
+# après : an_papilloneur
+# note : sous-mineur, fantôme des mines abandonnées après un long moment sur place ; seulement blessé par la magie (potions jetables) ; garde 9 piles d'objets quand l'inventaire est plein ; se répare aux membranes de fantôme
+titre: La pioche fantomatique
+sous-titre:
+reste un moment dans une mine abandonnée et un mineur fantôme va venir
+ton épée lui fait rien, lance-lui des potions de dégâts
+sa pioche garde 9 piles d'objets quand tes poches sont pleines et se répare aux membranes de phantom
+
+
+[an_millepattes]
+# tâche : obtenir alexsmobs:centipede_leggings x1
+# après : an_rocheux, p_palier2
+# note : 7 pattes ; grottes profondes, à partir du palier 2 ; morsure empoisonnée ; permet de grimper aux murs
+titre: Les jambières de mille-pattes
+sous-titre:
+7 pattes et tu grimpes aux murs, mais faut les prendre au mille-pattes
+il est tout au fond des grottes à partir du palier 2 et sa morsure empoisonne, prends du lait
+
+
+[an_skreecher]
+# tâche : obtenir alexsmobs:sculk_boomer x1
+# après : an_millepattes
+# note : 3 âmes de skreecher, 3 sculk, 3 blocs d'os ; au plafond de l'abîme, son vacarme réveille un Warden : le tirer à l'arc avant
+titre: Le boumer de sculk
+sous-titre:
+il est au plafond dans l'abîme et s'il crie il réveille le warden
+tire-lui dessus à l'arc avant qu'il ouvre la bouche, vraiment
+
+
+[an_murmure]
+# tâche : vaincre alexsmobs:murmur x1
+# tâche : obtenir alexsmobs:elastic_tendon x3
+# après : an_skreecher
+# note : plus profond que le mille-pattes ; tête au bout d'un cou de 50 blocs ; viser le corps, la tête ne prend que la moitié des dégâts
+titre: Le murmure
+sous-titre:
+un corps qui bouge pas et une tête qui te suit au bout d'un cou de 50 blocs, bonne nuit
+tape le corps, la tête prend que la moitié des dégâts
+
+
+[an_fouet]
+# tâche : obtenir alexsmobs:tendon_whip x1
+# après : an_murmure, an_dropbear
+# note : 3 griffes de dropbear, 3 tendons élastiques, 1 bâton
+titre: Le fouet de tendon
+sous-titre:
+3 griffes de dropbear, 3 tendons et un bâton, indiana jones version boucherie
+
+
+[an_moustique]
+# tâche : obtenir alexsmobs:mosquito_proboscis x2
+# après : p_nether
+# note : forêts cramoisies ; il suce le sang puis le recrache
+titre: Le moustique cramoisi
+sous-titre:
+un moustique de la taille d'un chien dans les forêts cramoisies, il te pompe le sang et te le recrache dessus, y'a de quoi finir haggar
+
+
+[an_sang]
+# tâche : obtenir alexsmobs:blood_sprayer x1
+# après : an_moustique
+# note : 2 sacs de sang (moustique tué gonflé), 1 proboscis, 3 briques du Nether ; munitions : sacs de sang
+titre: Le pulvérisateur de sang
+sous-titre:
+2 sacs de sang, une trompe et 3 briques du nether
+tue le moustique quand il est bien gonflé pour avoir les sacs, ils servent aussi de munitions
+
+
+[an_mosco]
+# tâche : vaincre alexsmobs:warped_mosco x1
+# après : an_sang
+# note : un moustique cramoisi qui pique un mungus couvert de champignon biscornu, ou un champimeuh (réglage du pack), se transforme ; 100 PV, se soigne en frappant
+titre: Le Mosco biscornu
+sous-titre:
+tu vas créer un monstre toi-même, bravo
+1. ramène un champimeuh dans le nether, ou un mungus couvert de champignon biscornu
+2. laisse un moustique cramoisi le piquer
+3. il se transforme en un truc musclé de 100 points de vie qui se soigne en te tapant
+
+
+[an_hemolymphe]
+# tâche : obtenir alexsmobs:hemolymph_blaster x1
+# après : an_mosco, an_imicreme
+# note : 3 sacs à hémolymphe, muscle déformé, proboscis, imicrème, pulvérisateur de sang
+titre: Le blaster d'hémolymphe
+sous-titre:
+3 sacs à hémolymphe, muscle déformé, trompe, imicrème et ton pulvérisateur, la version finale du pistolet dégueu
+
+
+[an_larve]
+# tâche : obtenir alexsmobs:mosquito_larva x1
+# après : an_moustique
+# note : asticot (mouches) + proboscis
+titre: La larve de moustique
+sous-titre:
+un asticot et une trompe de moustique, garde-la elle sert à appeler un très gros ver plus tard
+
+
+[an_dropbear]
+# tâche : obtenir alexsmobs:dropbear_claw x3
+# après : an_moustique
+# note : pendu au plafond des étendues du Nether, il se laisse tomber sur les passants
+titre: Les griffes de dropbear
+sous-titre:
+lève la tête dans le nether, il est pendu au plafond et il attend que tu passes dessous
+
+
+[an_straddlite]
+# tâche : obtenir alexsmobs:straddlite x4
+# après : an_dropbear
+# note : butin rare du straddler, deltas de basalte, agressif
+titre: La straddlite
+sous-titre:
+le straddler des deltas de basalte en lâche rarement, il tire et il est jamais content, insiste
+
+
+[an_selle]
+# tâche : obtenir alexsmobs:straddle_saddle x1
+# tâche : obtenir alexsmobs:straddle_helmet x1
+# après : an_straddlite
+# note : selle : 2 straddlites + 2 selles ; coque : 3 straddlites + 2 ficelles ; les deux sur un laviathan paisible = bateau de lave à 4 places
+titre: La selle de straddlite
+sous-titre:
+un bateau vivant pour la lave, 4 places
+1. fabrique la selle, 2 straddlites et 2 selles
+2. fabrique la coque, 3 straddlites et 2 ficelles
+3. mets les deux sur un laviathan qui a rien contre toi
+embarque tes potes, le premier qui saute a perdu
+
+
+[an_vautour]
+# tâche : obtenir alexsmobs:soul_heart x1
+# après : an_larve
+# note : vautour des âmes, près des fossiles des vallées des âmes ; à tuer après qu'il a volé de la vie
+titre: Le cœur d'âme
+sous-titre:
+il tourne près des fossiles dans les vallées des âmes
+laisse-le te voler un peu de vie puis tue-le, le coeur tombe que comme ça
+
+
+[an_phage]
+# tâche : obtenir alexsmobs:capsid x2
+# après : p_end
+# note : endériophage ; il donne la grippe de l'End : chorus ou lait avant 10 minutes, sinon mort ; un capside monte les objets vers le bloc du dessus
+titre: Le capside
+sous-titre:
+attention il donne la grippe de l'end
+mange du chorus ou bois du lait avant 10 minutes, sinon tu meurs, c'est pas une blague
+son capside fait monter les objets vers le bloc du dessus
+
+
+[an_imicreme]
+# tâche : obtenir alexsmobs:mimicream x2
+# après : an_phage
+# note : imicubes autour des cités de l'End ; ils copient l'arme et l'armure de celui qui les frappe
+titre: L'imicrème
+sous-titre:
+des cubes autour des cités de l'end, ils copient ton arme et ton armure dès que tu les tapes, donc viens tout nu ou presque
+
+
+[an_morue]
+# tâche : obtenir alexsmobs:cosmic_cod x3
+# après : an_phage
+# note : morue posée dans un capside, ou bancs sous les îles
+titre: La morue cosmique
+sous-titre:
+pose une morue dans un capside et elle devient cosmique, sinon y'en a des bancs entiers sous les îles, le fish and chips de l'espace
+
+
+[an_cosmaw]
+# tâche : Apprivoiser un cosmaw (validée par le succès alexsmobs:alexsmobs/tame_cosmaw)
+# après : an_morue
+# note : plusieurs morues cosmiques ; rattrape son maître quand il tombe dans le vide
+titre: Apprivoiser un cosmaw
+sous-titre:
+donne-lui des morues cosmiques jusqu'à ce qu'il t'adopte
+si tu tombes dans le vide il vient te chercher, l'assurance vie de l'end
+
+
+[an_spectre]
+# tâche : Attirer un spectre avec un cœur d'âme (validée par le succès alexsmobs:alexsmobs/spectre)
+# après : an_phage, an_vautour
+# note : entre les îles ; tenir un cœur d'âme pour l'attirer, puis une laisse : il tire le joueur au-dessus du vide ; s'accroupir pour lâcher
+titre: Le spectre
+sous-titre:
+un truc transparent énorme qui passe entre les îles
+1. tiens un coeur d'âme pour l'attirer
+2. accroche une laisse dessus
+3. il te tire au-dessus du vide, et accroupis-toi pour lâcher, mais pas au-dessus du vide steuplé
+
+
+[an_ver]
+# tâche : obtenir alexsmobs:mysterious_worm x1
+# après : an_larve, an_phage
+# note : larve de moustique posée dans un capside ; jeté dans le vide de l'End, il appelle le ver du vide
+titre: Le ver mystérieux
+sous-titre:
+pose une larve de moustique dans un capside et t'as un ver bizarre
+jette-le dans le vide de l'end quand t'es prêt, et quand je dis prêt c'est prêt
+
+
+[an_verduvide]
+# tâche : vaincre alexsmobs:void_worm x1
+# après : an_ver
+# note : 400 PV ; ne frapper que la tête : un segment détruit coupe le ver en deux ; il ouvre des portails
+titre: Le ver du vide
+sous-titre:
+le boss du mod, 400 points de vie et des portails partout
+tape que la tête, si tu casses un morceau du milieu il se coupe en deux et t'as deux problèmes, bon courage chef
+
+
+[an_tailleur]
+# tâche : obtenir alexsmobs:dimensional_carver x1
+# après : an_verduvide
+# note : 2 mandibules, 1 œil, 2 netherites ; ouvre un portail vers son point d'apparition, avec un portail de retour temporaire
+titre: Le tailleur dimensionnel
+sous-titre:
+2 mandibules, un oeil et 2 netherites, tu découpes l'air et t'es rentré à ton lit, avec un portail retour qui reste un petit moment
+
+
+[an_voyeur]
+# tâche : vaincre alexsmobs:farseer x1
+# tâche : obtenir alexsmobs:farseer_arm x2
+# après : an_tailleur, p_palier4
+# note : tailleur posé dans un capside = tailleur éclaté, qui ouvre un portail à un million de blocs ; plusieurs fois dans la même direction jusqu'au bord du monde ; ses attaques traversent l'armure
+titre: Le voyant éloigné
+sous-titre:
+le boss du bout du monde, au sens propre
+1. pose ton tailleur dimensionnel dans un capside, il se casse et c'est normal
+2. utilise-le, il ouvre un portail à un million de blocs
+3. recommence toujours dans la même direction jusqu'au bord du monde
+ses attaques passent à travers l'armure, donc bouge
+
+
+[an_transmutation]
+# tâche : obtenir alexsmobs:transmutation_table x1
+# après : an_voyeur
+# note : étoile du Nether, 2 bras de voyant, 3 obsidiennes ; change une pile d'objets contre de l'expérience, 3 choix possibles
+titre: La table de transmutation
+sous-titre:
+étoile du nether, 2 bras de voyant et 3 obsidiennes
+mets une pile d'objets, choisis entre 3 et paie en xp, le casino mais tu gagnes à chaque fois
+
+
+[an_endergrade]
+# tâche : obtenir alexsmobs:chorus_on_a_stick x1
+# après : an_cosmaw, p_palier4
+# facultative
+# note : canne à pêche + chorus ; selle sur un endergrade des forêts de chorus ; lent mais il vole, monture du palier 4
+titre: L'endergrade
+sous-titre:
+une canne à pêche et du chorus, une selle, et tu montes sur un gros truc mou qui vole
+c'est ta monture du palier 4, il est lent mais la vue est belle
+

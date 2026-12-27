@@ -85,6 +85,30 @@ file = "config/aether-common.toml"
 hash = "751dc89ced88cbeab5cf2869362673d1b7e3325833fb8c6105455e7e37360c43"
 
 [[files]]
+file = "config/alexscaves_biome_generation/abyssal_chasm.json"
+hash = "4ed4ad14ddf18f1e7ca4f2e8ac57706b2c16771f738c07482644728e9929cd67"
+
+[[files]]
+file = "config/alexscaves_biome_generation/candy_cavity.json"
+hash = "3cc4e515ffdc4a6d78822b9de7b49e8be1c570efdb49d8cfda267dad41d295ef"
+
+[[files]]
+file = "config/alexscaves_biome_generation/forlorn_hollows.json"
+hash = "788b8c6cfe50ddca53683b7ff0864800c186b38fd7cfdeeb15a9d13fb581494f"
+
+[[files]]
+file = "config/alexscaves_biome_generation/magnetic_caves.json"
+hash = "2d25c6e4a59ef9e57d0f077abfc6d380dd7451a6370d9bfca13ab42754bd00c7"
+
+[[files]]
+file = "config/alexscaves_biome_generation/primordial_caves.json"
+hash = "687a8fe4865bfdb6d08d4f734318ef3500f17ad7e428a21c2a1760282403d47d"
+
+[[files]]
+file = "config/alexscaves_biome_generation/toxic_caves.json"
+hash = "d0e0efa1bfd9847ab295613623c9887ba53daeac7c37d69a77fd823244a44024"
+
+[[files]]
 file = "config/almostunified/duplicates.json"
 hash = "94a5a487e8c3bf8fc1a46b9ba5cfdb325c4f92b71f3dc4730d8ba5eb09d92777"
 
@@ -105,8 +129,12 @@ file = "config/almostunified/unification/materials.json"
 hash = "1b383a5844490a63cf806dd1b67e816bfa9d08e73db3f78c3048dfe696518653"
 
 [[files]]
+file = "config/amc.json"
+hash = "fe1dea20c970551fe2a308815427794d40032db58560d6651c39c99e44ef18fc"
+
+[[files]]
 file = "config/amendments-common.toml"
-hash = "fc6a92e07cdf25345ac60af50bd71be7ba54c82abbf53e29abc61077df4525f6"
+hash = "a8b82b26ea6acd75e3b16c4b32cfbf1e54cade305e35fc37442ee2428fc357c1"
 
 [[files]]
 file = "config/appleskin.json5"
@@ -127,6 +155,10 @@ hash = "dd21198105022c1129f512c17b1b7c45206d389cff72c7ab80f4b01d049149cd"
 [[files]]
 file = "config/bosses_of_mass_destruction.json5"
 hash = "86c4ab4820fd7693ac95cc3b245e7a2e22b7618bbb829f112d64a7da5cf428ea"
+
+[[files]]
+file = "config/botania-common.toml"
+hash = "b2182d342c9afeba17a2245974b061c6a00f8765e6a13e0c581506ec3f384010"
 
 [[files]]
 file = "config/brandon3055/DraconicEvolution.cfg"
@@ -254,183 +286,347 @@ hash = "be8b8c23a11e392c96e4c15c7c98b5907cb28719c82944cf93e987e9ab95b83e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/aether.snbt"
-hash = "94dc1e56a1cdc75b77b3db009e54b33ad71cd1e2a2802c783e420426cab5b6c1"
+hash = "67f8d775cec2c962728c72b4eb5591d665959c4d291c47e92d53b8cf0f0e2b7f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/animaux.snbt"
+hash = "9ac32488a97df7422b90fe6e6359191e7f6b16294f875edb9802ccf2cdb0373c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/apotheosis.snbt"
-hash = "39006c43ff055696cac0ab7bd998e2f1f5409b20d6a2723608ca51f9995d20d8"
+hash = "360ec48cbbc6bc507dad1c45de3d012f361821439851f117162d1fe5fd01e952"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bienvenue.snbt"
-hash = "8bed7b263c1defa651bedbda1bd475598dae0518106b2292b8219ccb2655c99b"
+hash = "346df7a33cfbfed11e9371a2e4d82f3c4bc07ef59f0a89d95552437610ca9b5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/boissons.snbt"
-hash = "8fed8a33873ec78c99b9f818ca120c1ae0ae0b6986cc3e45d0bec4ec99bac9dc"
+hash = "5d67c5b13f165c245a7bca62f661e85a44d8795be53399c3fa81ffb7495a6072"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/botania.snbt"
+hash = "a7052930bc3603e9ef51a6e260ce5eb6066e804e841f51307a97aba45fbb2cce"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/bumblezone.snbt"
-hash = "43afce0df3365af0a55b24c05b3523fa3f6825870e9d7a58c135f20d9a31b178"
+hash = "aa049a25620ba3af20c3c1d73eead9a97df4ca3585e3e9e38302a935297acbf0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/canons.snbt"
-hash = "d1cc879b8600e5c7cab776b6d09ae25e3b9ff9fe892bc23ea9df931cf464b13a"
+hash = "f6b84fe67af06d3271a831ac2c9253275a0b3b6bfa8e30ca12eb80c6c4161077"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/chasse.snbt"
+hash = "dc2099cbb4a40be639c28eb713dd62e0a0662ba88c24aea3468f5e018a655e09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/classes.snbt"
-hash = "6704ab3f2b8bcc245b9437a9d765a5518d6b8bbbcebe6f279fab3efad6937031"
+hash = "caf62b6a3d35e830454263ab8d365c4b6f0a296e0139f763235add1267b3925b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/compagnons.snbt"
-hash = "dce0c043f73855e3675f9fe48c677d7162d0deac198ad61e7b75b32025e02cc0"
+hash = "3bb30514d1156385ddc3c8c66b7ca15aa46d32d0db676c8ad0d0b9bdbe2b77bb"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_bases.snbt"
-hash = "bf66afb873da882ff747da343e5c69aa63822a26795796a772593fb6d0215c27"
+hash = "69d13638f6f86554b196018b8b3b893968bd0c55d295636df57f9366faa98fbf"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_laiton.snbt"
-hash = "634df365568bccd3c2f353cffa8e1096080519892a832f7a810d87b87505f8ef"
+hash = "69825ec02cbc598ec63edd51a26822cd8e632b532c624377bfed9affb6ed1e24"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create_logistique.snbt"
-hash = "7029fe0f71b04f701d949c4534b17f68c8cb4a0aee9f324d5d6ef78cbddb3a22"
+hash = "5526e1142c86b9fcc52290b10a984fac5a9d7e3276061e083d26c4984cbbea3d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/cuisine.snbt"
-hash = "4c66a1d57707adab1dc295fb30766f08782273934cc752a11d24a051a757a831"
+hash = "f233e98753ebdded4f0e1718c11664ce19915cbd4330dcf344086e3f8ba05ba9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deco.snbt"
-hash = "e3e376fc91965f3b5c0f7d6501e8d4ebf6e9b2a7c531fc0ccbdf011c2096f0f0"
+hash = "6a35b58c2b0e3c76d5bbdb53bdf55182c7add9cd56a85dc159ca4ec6390ddd7e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/diesel.snbt"
-hash = "961f3a2a9dc013e8d62672de598b287e14ebf36656de786d73c9b8e6bdc0da86"
+hash = "b3a87f882646728b6242f5963c40eb4e44eb6c1f2b8e1c6eee6748cb6063b998"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/electricite.snbt"
-hash = "9512b32b558c91d010183e841a372bbb1e29f2c044a6de2a2b2924a3ed09bc41"
+hash = "1e10ea3ac1c7b65df03d92a3fb9d78c85a84ac9b6e90ef3fcdd34626fdb7fe5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/end.snbt"
-hash = "48c1663ce4278285605c6e827233af7c3d87ea623715bc7fc50a97882f0f19b7"
+hash = "063849e5bd3c8e093299abc0ce4915b4e4fd39f4426630ba13144925daa253fa"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/equipement.snbt"
-hash = "dfffabf57a417cb1677c7c03b2c57f6b17bb8b0c92b1ccf3ca3f06b0c1b4d3b2"
+hash = "15ecde4127522df6da0657f097c83653e9638495fbe02ed0358c5b91afcd7419"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/exploration.snbt"
-hash = "31daa16e10568ab9d1b53cf09a36a3f3436637a61e3760e422fb4faed2529577"
+hash = "d873d118b9f9dcde081e05bc954858106bff92f104629778cc359ef1e9205c40"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ferme.snbt"
-hash = "73be2856559f313bc1261473a7c0cf3eb3ebff49c8e6a229c9b6f3dace403a4e"
+hash = "1323b266e8792d9bcf1b7dc048e02a888c1fd4dbfa3479dac7f791e5b93d3c67"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/forage.snbt"
-hash = "d33daad232106b930997df81d80bd93b03524812dcb20f242a8598769df39369"
+hash = "557ff2d6582ca0218e81f2747e86c0a7271184e4a9440263535c3b1c8da55693"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/golems.snbt"
-hash = "a982a050e0dc30577197fcd47969e062aa53c72d345df7a2bc6fed54954dc47f"
+hash = "50b093a5b30fad87d5bc39789d20827d4d8613841b661a926067e8754eae4e1c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/grottes.snbt"
+hash = "173ca97a715d79aac73bc3d4d162452ffc1df2fa40486eb44696be2c6286ae14"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/irons_spells.snbt"
-hash = "82599131d7cd529cf04527df113257b58435a6de0d9e8efd78b6529207e112e7"
+hash = "9db17b01deb98e8c22bf0184578701f4a286614a07fcd2e2c7224e4783b8fc2c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/loisirs.snbt"
-hash = "1da54d5fbfc3866fb6353413cd5f34220dbeedb8acd5a2882666fbf9dc7170e5"
+hash = "cfa7825788a80adf35f6b9c64b99f02bfd1b44fff25e1ace7bbf467f1119ad4a"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/malum.snbt"
-hash = "cbacd89880a6b899e8b3196db474fd63c598fab70f75b80ad31b5d3a42ce8496"
+hash = "4e6f55fdb8126bd23e2d10081991d92aac503d66550392c624f51944c9a9b8e8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/mer.snbt"
-hash = "e9d4fcfdd0ea918862d079ca73fc2ecc9a3a42b46eabeec98e40ddf46ee7cb16"
+hash = "8f181a8302cc24cb4bfd548056c1d28bd9ba7f0c286af19f700d46171959a1ef"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/natures_aura.snbt"
-hash = "f1cddfa9759fecd57816155a4dab8ffe310c5c31e61c9363408d2894097447de"
+hash = "ad7b763474885c3e6a24ad2ba7d76e110e3de6aed7e2bd6e45990a00bf782298"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether.snbt"
-hash = "80dfba69995cffe7eedfcea60b9fafd3a542cfa435ed19b074c5c6d5b862d20b"
+hash = "b37ab4a3cc9abab19523aed8594df8bdc0745f11e891a1412e101898b0c7602b"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nucleaire.snbt"
-hash = "a38116e6c615560292c2406637c2b16e6523b472f6d639e042e457e846b6fb80"
+hash = "98f133704a12f8af1c621f4e4ae153e4db540781df6e4428b7e486d607080313"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/occultism.snbt"
-hash = "71c957731be0ce124a2b67409579a646ea5b18570303f4f54e4ff332b76ad0af"
+hash = "44dd0f5fb138493d5547113a7407d7d41c398cec13c24100f35ee15a9c6c2e00"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ordinateurs.snbt"
-hash = "748fe09489d80faa5406d7153b78cd2eb36e8ce82b774700ae7ea8618bccf09d"
+hash = "773aa6127b88edf01f2fcc205f0e0017518e7e5583e2a51366d90c7c1f1aa223"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/paliers.snbt"
-hash = "e5c9b6f70a6c70c33168c91120e742325778b483180e8537107cc33e41beae92"
+hash = "ac95f6fd7f0b7179112b6aa8cf050ad2c720a25c87aae59dd1ad53e6e1e2a9ba"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/profondeurs.snbt"
-hash = "e4ddd652f031797b56cf004ea44a1f317ea527e2b3e6600989b12cfc586fc4e0"
+hash = "78f49a31e7340f899c175c3430fd3c61f5de5bb96d010bc70c4576ce26d9ee31"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/psi.snbt"
-hash = "df841650b59709be0c27379aa1faf2983bd32738623349cfc2ab3ddeda1ddd1f"
+hash = "c7a6a8016fdba1b16c88b7a5ab0c9a3430f7a424bc950c21c807698ab21b10f7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/silent_gear.snbt"
-hash = "a0e63bc88c9450ed17ab47da9cb014654a309e679ab348673f7cf87655ae3ac5"
+hash = "d6862ffd77b2c8a2b4309fb53a7b5c272c618782a11a206432bbca192c362ec7"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/simulations.snbt"
+hash = "ff78484b417529df2701221dfca8d92a6d3f42455157447e6f9dc4eece2fc0d9"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/starlight.snbt"
-hash = "3b26cc74c0fbfb915cf52a6bf1468699ee14d32529d3937784cd09dac3289e66"
+hash = "e44b81c4d317e885776f9a20a97de90d0f13ddf4cb82022872be072b38a1bfc8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/stockage.snbt"
-hash = "e5423ddc73afada0170dee90243514b770455da5ec73451e2c216f8c77c212d1"
+hash = "2c31df87f7e384402c05cb78e0284bbe607c3134cd9a78b2adb7dd46aa461106"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfmg.snbt"
-hash = "a107619f0eb558d781f146101d23c3f55b1dc79d3077b8a296b8985ae0c2db57"
+hash = "9e646e0b480e93fd177f280ac21e726753fea22bd43eb3cf978a2b565b9fcb5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tinkers.snbt"
-hash = "f58051369d848b9f0094b86e9ec4e32d2e25f3df6dcb9dd686481f9d9946afdd"
+hash = "051c048ac840ea9106a426df4c5f562e9936e0cd87801a9cb4e1f044f46f8ea1"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
-hash = "b63d8175943d947cd6494212b2448b3f970d1bcc2ddbc1d10a36ee0f74bbad88"
+hash = "f68136b4af0b152cecc45e621b0e3f7c2162f7951a2151880107bc4444dc4e09"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight.snbt"
-hash = "b1a9b4c11f1ada988fbcbc300eb72e3ca0c9068703898b6b183b106c789a082d"
+hash = "100fa94701d0af43d2c2fa55d9777bcd862ac133b3361bc10f6ef7c008a88e92"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/undergarden.snbt"
-hash = "239c2a257ad6f7e35d050f1f8d97056458511d982cfc4bc8bcb7779bdf96fc46"
+hash = "3759ecc3aac62c8e3660c5ed79fc6dc139de83b89e7d6fad28b28a7cfd881800"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/vol.snbt"
-hash = "9b48ffdb7ea0cd03552c2f21144e7f2325acc11528810cff79ca55de56933bfc"
+hash = "adb0fb5c881d43a5b0bdbeb20616dc276672602d4d157bd9585da749bc0357d4"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/yeux.snbt"
-hash = "46f20d89936000e1dbbd3bf32353d03e68948c383502f090c191ecee79c113a3"
+hash = "211c7d76e9219ab0dcfdf8e69260f5404b97885a81ab6e14f093d13850784755"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "fac0c3a30e0c128db857b87e51811957ff7652083a06f7e01f1ef29b01e94e78"
+hash = "8f295743a77f88f0bb2fc0a856caa9f4c841cec1b013cf56e65818285575ff47"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "42f7a4756238ffe7772a071349c4763668f9289112427f258708e86a401af442"
+hash = "82de514e0e1b9c91bef7eab39149c150d4ec3492c7f1375dd7be714ec12cba60"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/00F97215239CC34A.snbt"
+hash = "f91043e4f7e8fc022968f108684b957ecc3f4bf1ac6042b6ff1db976901ba97c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/00FF31CEF8C8CBC1.snbt"
+hash = "6a6180dac48290d2f8c58511bc6d3acb0cd2cf4c34934c3402857f53d7a504e3"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/02F82EFC8445BD08.snbt"
+hash = "8b54fb36f99626c594b7b7b4563ccc2aa46003ac35661dc2b0c339253dca2836"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/0556588B04336AB7.snbt"
+hash = "8c41be489b6083ebca20004609adb56dd2bcf700f5272d255770ccbc76343da5"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/0CA82A5478C9F216.snbt"
+hash = "79e1f763cf31783d6d0f99aeb458bcf8b3ef6c1b51496b77ee04ac431b7a1f00"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1240AB27E722809F.snbt"
+hash = "353aaa6a9156a1ee2992a8ea03d22a183b9e1855606da7729a07f2363187705e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/14FB3925D786449A.snbt"
+hash = "dbd86ec0a42917c03b16d2f9882e130395cc08044e6d2097aad79ebe2a5042af"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/151783D5CF69F193.snbt"
+hash = "6989d641256cbdc02dd650bdb557205f6cdaad3d75ae157b2ab5b8076ff202bf"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1714D0C74DD4BA2E.snbt"
+hash = "0bd2ea3ddb1620a6bf17e2e9586a9ec24e182a2decded64e88578d080dfc670b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/18F46F96C61707FC.snbt"
+hash = "f53032cb046a183c7ac27d8856f75835402238d4735173e53d2bafca0575c6d6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/1E0F6FC8225BB799.snbt"
+hash = "4b6da12698da6f28e07f2f4e475df712924c11d544108a127f88999c3b26a620"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/2294CDCCAFFE1124.snbt"
+hash = "40ce4d90de22ec56eaf48ab2e1733251e84582e5c4222003bea78deff0a385ad"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/284ABBC5EF4DC257.snbt"
+hash = "51fea9a5ac06e9f32d96f617e570c1560ffad280725d35d8f1bfd7fd23ad03fd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/2D8F21494A4D4DC5.snbt"
+hash = "92a4964265418d5dc3540006e53e7575fdb2756809ef2b8b12477f02d1851336"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/30C141A578F7EECA.snbt"
+hash = "35b6fdaa178ce8e6d709d4da5432963cfd1af28719b9e94b067f437c2db056bd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/311BBB2A805917EB.snbt"
+hash = "5f9fed752ef2995137b5fda8f42d89cba84819ce2d89b55534c45208d51833ac"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/319C430B6D4CB6E3.snbt"
+hash = "bb133b932d51f68897b5a40c37506a17143a040a8538de8c3ea934aecf03786e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/36DEAD2015D06C77.snbt"
+hash = "e8d7e108dbc51489c6a31920db22042b06177d9cea74df43687773ccd05905f6"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/37230DBFDCFD53BE.snbt"
+hash = "415d75c726bc0a529fc418dc8788e3dd182f9c7674bad09dd374dc4841f42245"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/3D668E4A8AD9441F.snbt"
+hash = "a2333a11f62f3d8c531dc245f6d00e1a04f58b3c58554bb606b4ac15b439b1dd"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/3E94B9A6AA580929.snbt"
+hash = "3ac1ac4f2b704c3941a065df25bab3c53a596b4ce75eeb3f7bbef08fa3961c7b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/403A9ED0ED248C78.snbt"
+hash = "66e2121eb8e90a9bf1b0e80bc810e3961b689f63b3bc3deb75546ec231a30804"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/448A1FCB16AFA463.snbt"
+hash = "b3556ddbefff7428ac6df435edb89e3ff444e29ebff98e851006989509b0f734"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/4F5115A99D8D9BB5.snbt"
+hash = "945927ddedc38bd8124afd3bbd9db5f456b48755a88b9cf3d7f08c673b1ccdad"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5018F191B4BDF47F.snbt"
+hash = "bafdc588f19602e13fe69a535b62bc823ea5c578d1c9dceb36b7cc5c2bce8184"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/56F3D01FC7F7386A.snbt"
+hash = "cdec530f899319ed8535f0a2fe316d2e2dbb7990fddd445034820c597c879947"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/582351345262FEB0.snbt"
+hash = "688462a3f6ff9212dd34caf9f410d892d05a428eb7aaba00455477a7a8ab933f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/58F9D80967188671.snbt"
+hash = "a265e78772bcf1ff748fceacae6adef31df152d33ef4cd08c3dc9c86787f75f8"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/59D317ED1A2080B9.snbt"
+hash = "d675c74225855247f1aa32d3f0260c7e4f86251f9359252ae09e4232ab51882f"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/5BA771780E1EF1AA.snbt"
+hash = "56a0c64587331c88701aecb9ab95d0135c3fa8e5a9f66de9b6e7326e1eb4a9d0"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/626353A004A30071.snbt"
+hash = "d8ea13de5bbf60dbfa6532386b2f4f4622fcfe930fcc8cfc7ef7f6d308713963"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/6342B205FC3F583A.snbt"
+hash = "76580d8feb92b31dc630ccb5eb5cae2fae9a5fa1ab50ee8c74f87754a5e9062b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/710AF28EE22A80E3.snbt"
+hash = "cf74e85b1e6a2a76f8b54bf614dc8ec4855c5d9e681876f26fd24d67ec2e9afc"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/72A7C889CA910CAF.snbt"
+hash = "e29be910edbcdeb0abb4987a20af2820edc07f8ddbd49e50cf758eb8c28aec6c"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7C006CD62C604320.snbt"
+hash = "0b76dee09c775e7a260615720cc002c695069cb1c09552450873916444aa872a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/7C0E6084701EF7C5.snbt"
+hash = "b743d5a9dec023a79e002ce19d193e378d6b99ac6f854f7c77ab4df60d8a677c"
 
 [[files]]
 file = "config/ftbultimine-server.snbt"
@@ -662,7 +858,7 @@ hash = "5a77ecb616d5eb4d0ba1da36f595bbb0195d5afa9a51c8b8e9a2439b61f6d4c8"
 
 [[files]]
 file = "config/puffish_skills/categories/mage/experience.json"
-hash = "fe8f6f7c616706add4985289297fdc28b3b72161f1b2afb5c8450bad94afdd4a"
+hash = "e2e9f641083856991791c36a432f450a2687271f01b211a16ca0c12e5ad30677"
 
 [[files]]
 file = "config/puffish_skills/categories/mage/skills.json"
@@ -718,7 +914,7 @@ hash = "b16ced23b6ab4df6b6438b695022f450954f3db43b01fd198668d18e3822677c"
 
 [[files]]
 file = "config/serilum/starterkit/kits/Default.txt"
-hash = "9b30a80c7e06a9a73a40aa3385ecef627ed0edaf769828fa2cb9a11a9dac0112"
+hash = "161378823c12222142f25ac9a506529362289d3adfc34594f367065a65df7315"
 
 [[files]]
 file = "config/servercore/config.yml"
@@ -775,6 +971,10 @@ hash = "0a282f3623f7f9443a1d10b5768865f69e58b74e000dcfb4f40399626b7a6124"
 [[files]]
 file = "config/tslatentitystatus-client.toml"
 hash = "64571fd3e4a5921b67552c50aa00998f1f42c2915f0190cc62e81a01de8d0e09"
+
+[[files]]
+file = "config/twilightforest-common.toml"
+hash = "d919e5dc163fd93f7fd19a43773a5361b800716d08b87795fec227cb9f81fd44"
 
 [[files]]
 file = "config/voicechat/translations.properties"
@@ -1301,6 +1501,10 @@ file = "kubejs/assets/secretroomsmod/models/block/secret_iron_door_top_hinge.jso
 hash = "37b0b6b45dfb7ee9b5d17136b652c481d6ad2891b1ca331ef365c1cf488947ab"
 
 [[files]]
+file = "kubejs/client_scripts/mugsmp/blocages.js"
+hash = "7c912ef8ac5aa742ee02906cfead9a88f335d54d63e79d2f40a0454af583d5be"
+
+[[files]]
 file = "kubejs/client_scripts/mugsmp/discord.js"
 hash = "ab672d0f74088bc534eb13a601c53052fd40e6f357cb7bab042462dd88967974"
 
@@ -1353,6 +1557,10 @@ file = "kubejs/data/apotheosis/affixes/armor/attribute/winged.json"
 hash = "dc461379a9a7be282d75d94fc2228672ee788c19ad5f833cdb2b8609d633f509"
 
 [[files]]
+file = "kubejs/data/apotheosis/data_maps/item/loot_category_overrides.json"
+hash = "3ccfde09a158ba6434393e09b6f4e92478a4df773d80db99ea51e7fc2bc9f890"
+
+[[files]]
 file = "kubejs/data/apotheosis/wanderer_trades/beacon.json"
 hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
 
@@ -1363,6 +1571,30 @@ hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
 [[files]]
 file = "kubejs/data/apotheosis/wanderer_trades/wither_skeleton_skull.json"
 hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
+
+[[files]]
+file = "kubejs/data/apothic_spawners/tags/entity_type/blacklisted_from_spawners.json"
+hash = "1046dfdcd5118abd84b78a9385dd65999e8f71adc57654e1f32b168a1bfafa25"
+
+[[files]]
+file = "kubejs/data/botania/loot_table/blocks/flower_box.json"
+hash = "235a36c289191a0c843e197a287eb8fd37ff7589ef1c4a3bbc3074110f57c5c8"
+
+[[files]]
+file = "kubejs/data/botania/loot_table/blocks/petal_box.json"
+hash = "2d420ddfeb3f9eb35e53b10d17c282261b2d2a316e0a7ba2bcc5f0924397404d"
+
+[[files]]
+file = "kubejs/data/botania/loot_table/blocks/rune_box.json"
+hash = "d85da117c4a7cb564d5a4157250170d4b31212ced298c91849415b10300a3f5f"
+
+[[files]]
+file = "kubejs/data/botania/loot_table/gaia_guardian.json"
+hash = "a415d86e40f80b22244e65a4204235a76666955a3aca7c34a3d65e37bb2035b7"
+
+[[files]]
+file = "kubejs/data/botania/loot_table/gaia_guardian_2.json"
+hash = "a453fc09db6aed013bb8d46ac51b6d6ae8618813d6e99f9a0d468e207dca4101"
 
 [[files]]
 file = "kubejs/data/cataclysm/tags/worldgen/biome/has_structure/burning_arena_biomes.json"
@@ -2583,6 +2815,18 @@ hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
 [[files]]
 file = "kubejs/data/endrem/loot_table/minecraft/chests/simple_dungeon.json"
 hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/artifacts/mimic.json"
+hash = "80901ff63e641a37c059153ec8ca77332fb005c14a809678625ba7f5de55e4d9"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/ender_dragon.json"
+hash = "c22cf4070fd55e238482f76862794824a3bedca10bf0baf5fe1e729d415c193e"
+
+[[files]]
+file = "kubejs/data/hostilenetworks/data_models/wither.json"
+hash = "8ecc61a7dcaad5082c52053774dfcf91d76464c30241aeeb72f20c6696480214"
 
 [[files]]
 file = "kubejs/data/mahoutsukai/weapon_attributes/caliburn.json"
@@ -4001,6 +4245,10 @@ file = "kubejs/data/twilightforest/tags/item/banned_uncraftables.json"
 hash = "aeb56840d27c203d9b83063bbc06743f663718cb3255bc9a56067a2baead5945"
 
 [[files]]
+file = "kubejs/data/twilightforest/tags/item/banned_uncrafting_ingredients.json"
+hash = "3ec2e85cf3571bce45bab0306e615335df504e4f930c0f988d26f9cde13fc933"
+
+[[files]]
 file = "kubejs/server_scripts/mugsmp/accueil.js"
 hash = "706131ea7232b892f237dd739fa1eb32764a080ddccd61ad9bff695b9ae50ae6"
 
@@ -4018,7 +4266,7 @@ hash = "6a9c4a0be3a91965751dedd1d977d870c407abd20b113438313fe4bff43c5f32"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/combat.js"
-hash = "60c202ba47ee7aa82935ca4692b932b6b53ed5463aaa87b6092ba431ee2c00e5"
+hash = "b7e582849f99a70a512e1478cf354d41e595b7454251e2ec9b04f5c315b17520"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/commun.js"
@@ -4034,11 +4282,11 @@ hash = "9d80441ec909ae32b207984f7711d6b9112d086790043cb88c08676214cf8e22"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/correctifs_recettes.js"
-hash = "84e599a4bed6083b6e83940dd012ce1dc9a0dfb4738e00bde3cd2e68959a6316"
+hash = "77ec5c4d26db3b4e66cfc06bfba7b02027aff7c2c98abfd1589ac445ed0f46e9"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/creatures.js"
-hash = "40878bc8b928337f9d7fc4683605219429a8cc8100553136dbb941905544c1ea"
+hash = "c1e0e0ecaf7b4666766feab32f740c74c885a6b814d68935f06a406270afbb2b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/discord.js"
@@ -4082,7 +4330,7 @@ hash = "913ad5e8a6cd75d145bfd43f284f0a7368791ba086d13968deca6589d4caf70b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/paliers.js"
-hash = "04afcd23213915ab4e4f0edf7d3a88523dad69e32dfb5d23a02724483b8da451"
+hash = "f3c1de3e793e0c3b0bdc10c230d9836e61dd925e5855b10287e0c2d3cbe02f56"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/pistes.js"
@@ -4094,7 +4342,11 @@ hash = "61805e969c47a7bae598a8b735f43258a918d8e97bf1ad3e9734baaf21272f28"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/quetes_boss.js"
-hash = "a226678e73c2b636acf4a5e9dfd4824952a6d98eb53529a10fa593cc3853de6a"
+hash = "b961d7ae9fb41f441bf6437ea5045fbeafe239de36686da9a147d75cf791c0a1"
+
+[[files]]
+file = "kubejs/server_scripts/mugsmp/quetes_modeles.js"
+hash = "271e453a8ecaa267d09a89228a22b429f20fd41b9cb8e3e7bbc3faeb6915f9b7"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/repaires.js"
@@ -4114,7 +4366,7 @@ hash = "dbf1f03ff8556a3d3dffb3d335b72fa8c553dac247730c0650fffa2567dabbcb"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/tome.js"
-hash = "34877e2029cb6892e9117b9ea991819fc828c1857d253da8e9d05fce5c7bcd67"
+hash = "865170f9a8a735ba3d493ae8380f2db9e85aa0e7b8cfb7a2eb69a8c5fdda898e"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/travaux.js"
@@ -4174,6 +4426,21 @@ metafile = true
 [[files]]
 file = "mods/akashic-tome.pw.toml"
 hash = "18a5b572a9afdb84b24f5c58c4a53022158f8db746dde95531b780d4713f3fc8"
+metafile = true
+
+[[files]]
+file = "mods/alexs-caves-continued.pw.toml"
+hash = "42871bdf93a10da25f0c036ff87b924259b4025f4f4b8e0350fac9541a2c107e"
+metafile = true
+
+[[files]]
+file = "mods/alexs-mobs-continued.pw.toml"
+hash = "c7fc68946b3f81f8e002024efea49a08b243665637e0c0313e02e399c5366a53"
+metafile = true
+
+[[files]]
+file = "mods/alltheleaks.pw.toml"
+hash = "086cb09b402389a49e01f984e1898dd688b490fba4c42fef9ca274b5dc5f648a"
 metafile = true
 
 [[files]]
@@ -4361,6 +4628,11 @@ hash = "d20e603af6e9156021a1b8db31edd187a089b2b21cd7f70fa7eb7507bf81dbf9"
 metafile = true
 
 [[files]]
+file = "mods/botania-revived.pw.toml"
+hash = "73624ed3a3c18644f079c49c357685fbcc7f26d3a0b1f1b68dc5970dc6475fb9"
+metafile = true
+
+[[files]]
 file = "mods/brandons-core.pw.toml"
 hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
 metafile = true
@@ -4450,6 +4722,11 @@ hash = "7e9d2995c415fd1c7009c6be5b8a3111110c9c862464c47cc36149978211d86b"
 metafile = true
 
 [[files]]
+file = "mods/codxlib.pw.toml"
+hash = "10c5766cfee693bb3843ecd60334400b239b961c24fd4b9db60aceca272e3e17"
+metafile = true
+
+[[files]]
 file = "mods/collective.pw.toml"
 hash = "87ca8367ebf5d193fe05d89d5ca5c7022ac806c41f033daf22d26664b068389e"
 metafile = true
@@ -4457,6 +4734,11 @@ metafile = true
 [[files]]
 file = "mods/colorful-hearts.pw.toml"
 hash = "3f6e74711a0c2677548ec3a5ef36a3fbf79b5a9f2b406aab73b1ca678fc518f9"
+metafile = true
+
+[[files]]
+file = "mods/colorwheel.pw.toml"
+hash = "8c41ec59a14ea99db89ea187dd3b93d71007a092c446080b1b2c35bf01a1dc0a"
 metafile = true
 
 [[files]]
@@ -4959,6 +5241,11 @@ hash = "e0508555d616710585a8d70b9c1f708e1bc10bf7c634c511ca6c282051f3d69a"
 metafile = true
 
 [[files]]
+file = "mods/fastfurnace.pw.toml"
+hash = "632f283dcdbb6a5011c03fa1d3e2fa84b1686e8f718550ccaae427b5b9880403"
+metafile = true
+
+[[files]]
 file = "mods/fastsuite.pw.toml"
 hash = "336456ba2dae48ef86917e5777d8ca24a174dd6def2a8631853afe7c1b468baa"
 metafile = true
@@ -5119,6 +5406,11 @@ hash = "d144fd8da1186ae9350ec320af092584e9b398869564137c0da1843b34a26b7d"
 metafile = true
 
 [[files]]
+file = "mods/hostile-neural-networks.pw.toml"
+hash = "534542ea5df1738d5a0a4690fda61afd9c1bc04a2d7b35903218eb972b2d64ff"
+metafile = true
+
+[[files]]
 file = "mods/hybrid-api.pw.toml"
 hash = "d9dcb694d5b425170563796de784801f1614d6be410df4ca68f64c239024c496"
 metafile = true
@@ -5231,6 +5523,11 @@ metafile = true
 [[files]]
 file = "mods/justenoughbreeding.pw.toml"
 hash = "c2e592ffd5962323e86b553b07fe0512a3429b37354ca4766c3b08bc88002701"
+metafile = true
+
+[[files]]
+file = "mods/keybind-bundles.pw.toml"
+hash = "a3a79f7491ab7ee86eb740165bdde635abd7a4585b7bd45b8090a76250a8a9e5"
 metafile = true
 
 [[files]]
@@ -5444,6 +5741,11 @@ hash = "598509f2a99693155b139ebd17cf7505130fb47bbd7829ca3a31991ca07a3a0e"
 metafile = true
 
 [[files]]
+file = "mods/mmmmmmmmmmmm.pw.toml"
+hash = "616a78e83977651454abca863e6ec9766ea4ce8d559269cd4a7d9aa8bf0223aa"
+metafile = true
+
+[[files]]
 file = "mods/mobs-of-mythology.pw.toml"
 hash = "50cd603d30350db9126baf45151ce068c04cc183c66eb5e3479194829b35bb0a"
 metafile = true
@@ -5503,8 +5805,8 @@ file = "mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar"
 hash = "6b263047b60c8afb987db734f3f18d24a3171de90f021e8dc8151dbdcb5579d6"
 
 [[files]]
-file = "mods/mugsmp-correctif-1.2.21.jar"
-hash = "fb31a5f21edbbc5ff2b5fc915bf663c7a016d5a8adcaa9ce2614bc1d3b8f360c"
+file = "mods/mugsmp-correctif-1.2.25.jar"
+hash = "e95dba8828bf96b7a65a91dc10fb84c00061385783636825cc96ccb774332f9a"
 
 [[files]]
 file = "mods/mugsmp-musique-1.0.0.jar"
@@ -5568,6 +5870,11 @@ metafile = true
 [[files]]
 file = "mods/numismatics.pw.toml"
 hash = "840eb517a83c586b9f543ab9781d4c8529b6fedf2d679f411577c7a583e50fe5"
+metafile = true
+
+[[files]]
+file = "mods/observable.pw.toml"
+hash = "3e477c97729015ac6184c0b56cb148947b7c0dc5cca764336ee96719f05f05e6"
 metafile = true
 
 [[files]]
@@ -5693,6 +6000,11 @@ metafile = true
 [[files]]
 file = "mods/relics-rpg.pw.toml"
 hash = "bee98f0db61db79ee173e45c940a58d1fc09f754797bdb2aee4e10e4884ebd04"
+metafile = true
+
+[[files]]
+file = "mods/repeatable-trial-vaults.pw.toml"
+hash = "3d3a587878a644531bd912305ad0d58ce582d957c085544f5d4dd0703a5f3a0a"
 metafile = true
 
 [[files]]

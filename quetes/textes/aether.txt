@@ -259,7 +259,7 @@ pose l'incubateur avec de l'ambrosium, c'est l'heure de devenir parent d'un gros
 
 
 [ae_moa]
-# tâche : case à cocher
+# tâche : Faire éclore un œuf de moa (validée par le succès aether:incubate_moa)
 # après : ae_incubateur
 # note : œufs aether:blue_moa_egg, white_moa_egg, black_moa_egg ; les coffres du donjon d'argent en contiennent (bleu, blanc)
 titre: Faire éclore un moa
@@ -333,7 +333,7 @@ le boss cube qui glisse partout, attaque-le à la pioche sinon zéro dégât
 
 
 [ae_tresor_bronze]
-# tâche : case à cocher
+# tâche : obtenir x1 (Un objet du trésor de bronze)
 # après : ae_slider
 # note : table bronze_dungeon_treasure : hammer_of_kingbdogz, valkyrie_lance, sentry_boots ; récompenses : phoenix_bow, flaming_sword, lightning_knife, cloud_staff, agility_cape, shield_of_repulsion, armure de Neptune
 titre: Le trésor de bronze
@@ -361,7 +361,7 @@ offre tes médailles à la reine et prépare-toi, elle rigole zéro au corps à 
 
 
 [ae_tresor_argent]
-# tâche : case à cocher
+# tâche : obtenir x1 (Un objet du trésor d'argent)
 # après : ae_reine
 # note : table silver_dungeon_treasure : holy_sword, lightning_sword, invisibility_cloak, regeneration_stone, équipement de valkyrie ; avancements valkyrie_loot, regen_stone
 titre: Le trésor d'argent
@@ -379,7 +379,7 @@ le boss du donjon d'or, renvoie ses boules de glace sur lui pour le calmer
 
 
 [ae_tresor_or]
-# tâche : case à cocher
+# tâche : obtenir x1 (Un objet du trésor d'or)
 # après : ae_soleil
 # note : table gold_dungeon_treasure : armure du phénix (5 pièces), life_shard ; récompenses : vampire_blade, pig_slayer, iron_bubble, armure de gravitite
 titre: Le trésor d'or
@@ -497,7 +497,7 @@ améliore ta gravitite en stratus à la forge, le sommet du drip céleste
 
 
 [ae_citadelle]
-# tâche : case à cocher
+# tâche : Entrer dans un lieu ajouté à l'Aether (validée en y entrant)
 # après : ae_debut
 # facultative
 # note : structures ajoutées par Aether Villages, Deep Aether et Explore Ruins : olympic_citadel, altar_camp, holy_shrine, moa_nest, sky_lake, valkyrie_library, valkyrie_ship, small_hellfire_dungeon

@@ -2,7 +2,7 @@
 	id: "4F455DABD968BDC3"
 	filename: "end"
 	group: "3573318901C42FF5"
-	order_index: 13
+	order_index: 16
 	icon: {
 		id: "minecraft:end_stone"
 		count: 1
@@ -251,6 +251,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "326E32BFE09F221C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -269,7 +275,8 @@
 			tasks: [
 				{
 					id: "66905CDA339C4A80"
-					type: "checkmark"
+					type: "biome"
+					biome: "#mugsmp:quetes/iles_end"
 				}
 			]
 			rewards: [
@@ -277,6 +284,33 @@
 					id: "4DC7227BC707DF54"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "203FDACFE5F46D56"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3B14767B2A87287A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "19F10212D6A2F094"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -446,7 +480,8 @@
 			tasks: [
 				{
 					id: "35FBF5FAA78FF2E5"
-					type: "checkmark"
+					type: "structure"
+					structure: "#mugsmp:quetes/cite_end"
 				}
 			]
 			rewards: [
@@ -454,6 +489,24 @@
 					id: "1A27418E18C5C50F"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "048EE2331E13BCC5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "23AC82C836FF0F30"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -764,6 +817,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "352CDADC26E10120"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -784,7 +843,9 @@
 			tasks: [
 				{
 					id: "4A7F0006226B7C60"
-					type: "checkmark"
+					type: "stat"
+					stat: "minecraft:aviate_one_cm"
+					value: 10000
 				}
 			]
 			rewards: [
@@ -792,6 +853,30 @@
 					id: "4F1F38333AFFED4E"
 					type: "xp"
 					xp: 100
+				}
+				{
+					id: "2AC854C22C7B76B4"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "248D406C5FDDB315"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "7B378B39A8C77F96"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 4938794898484601955L
 				}
 			]
 		}
@@ -1094,6 +1179,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7A790C13B79E9D71"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
 			]
 		}
 		{
@@ -1158,6 +1249,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7B94ED86D10DC891"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
 				}
 			]
 		}
@@ -1262,6 +1359,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "020C1063D0CDDB84"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
 			]
 		}
 		{
@@ -1309,6 +1412,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "3CCCB42E9D250D84"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -1327,7 +1436,8 @@
 			tasks: [
 				{
 					id: "77E227C3D9F3DE4B"
-					type: "checkmark"
+					type: "biome"
+					biome: "#mugsmp:quetes/betterend"
 				}
 			]
 			rewards: [
@@ -1335,6 +1445,33 @@
 					id: "67A1F326AA2E75CC"
 					type: "xp"
 					xp: 50
+				}
+				{
+					id: "7A286F484EFA2564"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2C6341E401B2B7E5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "78888E9D1E308BF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1352,7 +1489,8 @@
 			tasks: [
 				{
 					id: "7B87ED00E7E2E90E"
-					type: "checkmark"
+					type: "structure"
+					structure: "betterend:end_village"
 				}
 			]
 			rewards: [
@@ -1360,6 +1498,24 @@
 					id: "3D62CD5486C913C7"
 					type: "xp"
 					xp: 80
+				}
+				{
+					id: "069CC06F48FF3823"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "61683BF9263DF2B5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
 				}
 			]
 		}
@@ -1672,6 +1828,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1BD892868E7B5EDE"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -1833,6 +1995,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "30192A9022176F74"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -1931,6 +2099,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3425396EEEE6D253"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -2059,6 +2233,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "2FAEE2E83359D881"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -2118,6 +2298,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "20D32B4BE8A1DBAC"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -2164,6 +2350,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5599F4783321792D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
 				}
 			]
 		}
@@ -2245,6 +2437,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1FA1F11FA51F021F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 		{
@@ -2300,6 +2498,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "050FAC58CDE5DDC5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
 				}
 			]
 		}
@@ -2360,6 +2564,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "5169F64382537BF6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3973034413968413630L
 				}
 			]
 		}
@@ -2590,6 +2800,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4C57527BF99D40C0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
 			]
 		}
 		{
@@ -2650,6 +2866,699 @@
 						count: 1
 					}
 				}
+				{
+					id: "7CEDF6E47B7F959B"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
+			]
+		}
+		{
+			id: "7612A987E85871F5"
+			x: 8.0d
+			y: -8.0d
+			icon: {
+				id: "bosses_of_mass_destruction:obsidilith_end_frame"
+				count: 1
+			}
+			dependencies: [
+				"246867C2CAACE5A6"
+			]
+			tasks: [
+				{
+					id: "112CB2992FB1DCBB"
+					type: "structure"
+					structure: "bosses_of_mass_destruction:obsidilith_arena"
+				}
+			]
+			rewards: [
+				{
+					id: "4AEDC6A6E5FB191E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2DB685BBB83665E3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4A3D287209751AF5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3181BD9375D16110"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3E92DD8FDCF687B0"
+			x: 5.8d
+			y: -8.0d
+			icon: {
+				id: "minecraft:obsidian"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"7612A987E85871F5"
+			]
+			tasks: [
+				{
+					id: "6822CF4CB72385EC"
+					type: "kill"
+					entity: "bosses_of_mass_destruction:obsidilith"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "48F74C76615A1466"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "6055746133356D23"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "703216CDF42C8395"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "68BCB5A3320D74AB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
+			]
+		}
+		{
+			id: "716CAE6D602EF27D"
+			x: 3.6d
+			y: -8.0d
+			icon: {
+				id: "bosses_of_mass_destruction:obsidian_heart"
+				count: 1
+			}
+			dependencies: [
+				"3E92DD8FDCF687B0"
+			]
+			tasks: [
+				{
+					id: "3C7A4945C8B770DC"
+					type: "item"
+					item: {
+						id: "bosses_of_mass_destruction:obsidian_heart"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "192095DE5B190DCC"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5B62398F8BB786CC"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "20CB8B76AF7D6446"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "13A27F3B22597DD7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "41B737055B9991B4"
+			x: 10.0d
+			y: -8.0d
+			icon: {
+				id: "cataclysm:void_eye"
+				count: 1
+			}
+			dependencies: [
+				"246867C2CAACE5A6"
+			]
+			tasks: [
+				{
+					id: "254D83CD1A05CA98"
+					type: "item"
+					item: {
+						id: "cataclysm:void_eye"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E705649AABE9613"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6A382EB873C24665"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4B024214F5D87D18"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4582761EF39DF5F3"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "40383D0833D6F055"
+			x: 12.0d
+			y: -8.0d
+			icon: {
+				id: "cataclysm:void_stone"
+				count: 1
+			}
+			dependencies: [
+				"41B737055B9991B4"
+			]
+			tasks: [
+				{
+					id: "444E391C5FC5F76D"
+					type: "structure"
+					structure: "cataclysm:ruined_citadel"
+				}
+			]
+			rewards: [
+				{
+					id: "2F6F81220E65FA6B"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1C357D19CA519DD7"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2D44D523377C63B3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0F1342EA006AF9B7"
+			x: 14.2d
+			y: -8.0d
+			icon: {
+				id: "cataclysm:ender_guardian_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"40383D0833D6F055"
+			]
+			tasks: [
+				{
+					id: "1EEABDFB9B222566"
+					type: "kill"
+					entity: "cataclysm:ender_guardian"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "1DD2C5AC6E6FB5B2"
+					type: "xp"
+					xp: 400
+				}
+				{
+					id: "19087226E28F5139"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "07101513EC5E4DFB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2B7BDBDE89AF90B3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
+			]
+		}
+		{
+			id: "33E83C4326793BD7"
+			x: 16.4d
+			y: -8.0d
+			icon: {
+				id: "cataclysm:gauntlet_of_guard"
+				count: 1
+			}
+			dependencies: [
+				"0F1342EA006AF9B7"
+			]
+			tasks: [
+				{
+					id: "3752914C7437CD8B"
+					type: "item"
+					item: {
+						id: "cataclysm:gauntlet_of_guard"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "039BE1F03C340D1F"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "52A141DD88CFBA44"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "7FED2C180BD62A50"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "468D35C3C1645388"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "6C6F7E2EC0CD13D3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "054EFF6655A0E03D"
+			x: 18.5d
+			y: 2.5d
+			icon: {
+				id: "legendary_monsters:eye_crystal"
+				count: 1
+			}
+			dependencies: [
+				"06D113951BAF20E6"
+			]
+			tasks: [
+				{
+					id: "3C0FF1CB2A6B731E"
+					type: "item"
+					item: {
+						id: "legendary_monsters:eye_crystal"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7B716AEAC5584058"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4B95867BEFB1FB87"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4DECF2CB831BF89E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5A1E027D8FBAA82B"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "70560351108582F2"
+			x: 20.7d
+			y: 2.5d
+			icon: {
+				id: "legendary_monsters:the_obliterator_spawn_egg"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"054EFF6655A0E03D"
+			]
+			tasks: [
+				{
+					id: "7D5FE5E35F6F885A"
+					type: "kill"
+					entity: "legendary_monsters:the_obliterator"
+					value: 1L
+				}
+			]
+			rewards: [
+				{
+					id: "0978524B5014D277"
+					type: "xp"
+					xp: 500
+				}
+				{
+					id: "1B3CA525F741EA87"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "41C7781FF37B19EA"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1A5779468556ECE9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7C7FC2D5F866B8D0"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0C62FBFAF0015522"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 8261792535569042607L
+				}
+			]
+		}
+		{
+			id: "089FAA3E7924853C"
+			x: 22.9d
+			y: 2.5d
+			icon: {
+				id: "legendary_monsters:portal_shard"
+				count: 1
+			}
+			dependencies: [
+				"70560351108582F2"
+			]
+			tasks: [
+				{
+					id: "6B84F4615B4483AD"
+					type: "item"
+					item: {
+						id: "legendary_monsters:portal_shard"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A367C9B450CF973"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "5E0214BF1CA08496"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "164B29C4C07AF782"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "43BAC229B2BB0DD0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 5715373220346829749L
+				}
+			]
+		}
+		{
+			id: "560F276CF1E48608"
+			x: 24.9d
+			y: 2.5d
+			icon: {
+				id: "legendary_monsters:annihilator_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"089FAA3E7924853C"
+			]
+			tasks: [
+				{
+					id: "1F18D163F4C0CDA0"
+					type: "item"
+					item: {
+						id: "legendary_monsters:annihilator_chestplate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "24FAA84ECB83B5F1"
+					type: "xp"
+					xp: 300
+				}
+				{
+					id: "1D263E6047AE8F51"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "16D7AF52310CAD33"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "523FA4BE01859350"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "29AB7BE50614103C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
+			]
+		}
+		{
+			id: "3D533636AF8A56E2"
+			x: 24.9d
+			y: 4.5d
+			icon: {
+				id: "legendary_monsters:atom_splitter"
+				count: 1
+			}
+			dependencies: [
+				"089FAA3E7924853C"
+			]
+			tasks: [
+				{
+					id: "59830F1754FEF3DF"
+					type: "item"
+					item: {
+						id: "legendary_monsters:atom_splitter"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BB255CFCDC1BB61"
+					type: "xp"
+					xp: 250
+				}
+				{
+					id: "77B2B245C0353585"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "7AFC1DF54513F366"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6D2651996169BA88"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0C861F9F0B9C8427"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "10CFD44F9EC55C02"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 1511864934605407386L
+				}
 			]
 		}
 	]
@@ -2687,6 +3596,23 @@
 			y: 17.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "betterend:textures/images/eternal_ritual/ritual_finished.png"
+			x: 4.0d
+			y: -11.5d
+			width: 4.5d
+			height: 4.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/endboss.png"
+			x: 18.0d
+			y: 19.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "18B1E8BB36194300"
 }

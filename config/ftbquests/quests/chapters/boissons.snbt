@@ -1045,6 +1045,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1DE5F5048C90D569"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -1111,6 +1117,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "0492FBD0C4A96D0E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
 				}
 			]
 		}
@@ -2306,6 +2318,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "20F04884F47F397C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
 			]
 		}
 		{
@@ -2511,6 +2529,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7B46CFCAD089A40D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -2570,6 +2594,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "3DF8F530CA19C67A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2903339368591508055L
 				}
 			]
 		}
@@ -3427,6 +3457,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "0153AF52332B166A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 2491842772852412708L
+				}
 			]
 		}
 		{
@@ -3997,6 +4033,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "handcrafted:textures/painting/the_cat_and_the_cup.png"
+			x: -7.0d
+			y: -4.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/cavebird.png"
+			x: 7.0d
+			y: 15.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "minecraft:textures/painting/cotan.png"
+			x: 21.0d
+			y: -4.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "619E8470B803A89D"
 }

@@ -2,7 +2,7 @@
 	id: "1F7BA8628ED8DB42"
 	filename: "natures_aura"
 	group: "55B8BF2D5CA32A40"
-	order_index: 4
+	order_index: 5
 	icon: {
 		id: "naturesaura:gold_leaf"
 		count: 1
@@ -768,6 +768,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "7CE8C3BE103B03A6"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
 				}
 			]
 		}
@@ -1749,6 +1755,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1CDEC67176D58885"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -1889,6 +1901,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "70E2833B12F82329"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
 				}
 			]
 		}
@@ -2138,6 +2156,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "76307813124BF4ED"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
 				}
 			]
 		}
@@ -2540,6 +2564,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "7F602F7B6587FC86"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -2610,6 +2640,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "1A6FFE0DD9EE6DD8"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
 				}
 			]
 		}
@@ -2780,6 +2816,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "044C2261E3E3ACC0"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -2868,6 +2910,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "1049C9A085807564"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -2947,6 +2995,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "758A573B87D91861"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3513161363280621258L
 				}
 			]
 		}
@@ -3066,6 +3120,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "2EE3AF3EC7D23B5F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
 				}
 			]
 		}
@@ -3236,6 +3296,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "4CE4DA84A0964274"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 3282879252039290309L
+				}
 			]
 		}
 		{
@@ -3351,6 +3417,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "37942466AE6C456C"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
 			]
 		}
 		{
@@ -3401,6 +3473,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "381A2CF0668F3055"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -3453,6 +3531,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "5C22E7DDA329AB84"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
 			]
 		}
 		{
@@ -3499,6 +3583,12 @@
 						id: "numismatics:spur"
 						count: 1
 					}
+				}
+				{
+					id: "094B851D57C403A3"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
 				}
 			]
 		}
@@ -3551,6 +3641,12 @@
 						count: 1
 					}
 				}
+				{
+					id: "52BAE1E43F2A6BD5"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
 			]
 		}
 	]
@@ -3572,6 +3668,31 @@
 			y: 0.0d
 		}
 	]
-	images: [ ]
+	images: [
+		{
+			image: "mcwpaintings:textures/painting/magnolia.png"
+			x: 7.75d
+			y: -4.25d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/cherry_tree.png"
+			x: 23.25d
+			y: 5.75d
+			width: 3.5d
+			height: 3.5d
+			rotation: 0.0d
+		}
+		{
+			image: "mcwpaintings:textures/painting/fireflies.png"
+			x: 39.88d
+			y: -6.75d
+			width: 5.25d
+			height: 3.5d
+			rotation: 0.0d
+		}
+	]
 	autofocus_id: "0EC8558665723840"
 }
