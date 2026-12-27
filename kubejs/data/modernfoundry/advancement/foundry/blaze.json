@@ -7,7 +7,25 @@
           {
             "items": [
               "modernfoundry:scorched_fuel_gauge"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4000}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_fuel_gauge_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_fuel_gauge"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4000}}}"
+            }
           }
         ]
       },
@@ -19,7 +37,25 @@
           {
             "items": [
               "modernfoundry:scorched_fuel_tank"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4000}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_fuel_tank_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_fuel_tank"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4000}}}"
+            }
           }
         ]
       },
@@ -31,7 +67,25 @@
           {
             "items": [
               "modernfoundry:scorched_ingot_gauge"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4320}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_ingot_gauge_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_ingot_gauge"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4320}}}"
+            }
           }
         ]
       },
@@ -43,7 +97,25 @@
           {
             "items": [
               "modernfoundry:scorched_ingot_tank"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4320}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_ingot_tank_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_ingot_tank"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4320}}}"
+            }
           }
         ]
       },
@@ -55,7 +127,25 @@
           {
             "items": [
               "modernfoundry:seared_fuel_gauge"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4000}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_fuel_gauge_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_fuel_gauge"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4000}}}"
+            }
           }
         ]
       },
@@ -67,7 +157,25 @@
           {
             "items": [
               "modernfoundry:seared_fuel_tank"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4000}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_fuel_tank_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_fuel_tank"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4000}}}"
+            }
           }
         ]
       },
@@ -79,7 +187,25 @@
           {
             "items": [
               "modernfoundry:seared_ingot_gauge"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4320}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_ingot_gauge_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_ingot_gauge"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4320}}}"
+            }
           }
         ]
       },
@@ -91,7 +217,25 @@
           {
             "items": [
               "modernfoundry:seared_ingot_tank"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:blazing_blood\",Amount:4320}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_ingot_tank_pose": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_ingot_tank"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:blazing_blood\",amount:4320}}}"
+            }
           }
         ]
       },
@@ -115,14 +259,22 @@
   },
   "requirements": [
     [
-      "seared_fuel_tank",
-      "seared_fuel_gauge",
-      "seared_ingot_tank",
-      "seared_ingot_gauge",
-      "scorched_fuel_tank",
       "scorched_fuel_gauge",
+      "scorched_fuel_gauge_pose",
+      "scorched_fuel_tank",
+      "scorched_fuel_tank_pose",
+      "scorched_ingot_gauge",
+      "scorched_ingot_gauge_pose",
       "scorched_ingot_tank",
-      "scorched_ingot_gauge"
+      "scorched_ingot_tank_pose",
+      "seared_fuel_gauge",
+      "seared_fuel_gauge_pose",
+      "seared_fuel_tank",
+      "seared_fuel_tank_pose",
+      "seared_ingot_gauge",
+      "seared_ingot_gauge_pose",
+      "seared_ingot_tank",
+      "seared_ingot_tank_pose"
     ]
   ],
   "sends_telemetry_event": false

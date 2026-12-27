@@ -13,6 +13,8 @@ const MUGSMP_TOME_MAIN = Java.loadClass('net.minecraft.world.InteractionHand').M
 // Les livres montrés par l'écran que la touche a ouvert, ou null. Un tome ouvert
 // d'un clic droit garde le fonctionnement du mod.
 let mugsmpTomeLivres = null
+// Dernière page lue de chaque livre de Tinkers, le temps de la partie.
+const mugsmpTomePages = {}
 
 // Le tome du joueur, ramené à sa forme fermée, ou null. Même recherche que dans
 // server_scripts/mugsmp/tome.js : les deux doivent trouver la même liste.
@@ -77,6 +79,13 @@ NativeEvents.onEvent('net.neoforged.neoforge.client.event.ScreenEvent$MouseButto
     let livre = mugsmpTomeLivres.get(rang).copy()
     mugsmpTomeLivres = null
     Client.setScreen(null)
+    // Un livre de Tinkers refermé note sa page dans l'objet que le joueur tient :
+    // on l'ouvre sans passer par la main, et la page est retenue ici.
+    let nom = String(livre.id)
+    if (nom.startsWith('modernfoundry:')) {
+      livre.getItem().getBook(livre).openGui(livre.getHoverName(), mugsmpTomePages[nom] || '', page => { mugsmpTomePages[nom] = String(page) })
+      return
+    }
     let joueur = Client.player
     // Certains livres s'ouvrent depuis le serveur, d'autres depuis le client.
     joueur.sendData('mugsmp_tome', { rang: rang })

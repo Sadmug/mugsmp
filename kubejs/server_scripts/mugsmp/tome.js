@@ -40,7 +40,8 @@ NetworkEvents.dataReceived('mugsmp_tome', event => {
 
 // Minutes à attendre entre deux tomes.
 const MUGSMP_TOME_DELAI = 30
-// Les livres du tome : mod, objet, livre Patchouli. Garder la même liste que le
+// Les livres du tome : mod, objet, livre Patchouli. Le tome retrouve un livre par
+// son mod : un deuxième livre du même mod prend _1, puis _2. Garder la même liste que le
 // kit de départ (config/serilum/starterkit/kits/Default.txt).
 const MUGSMP_TOME_LIVRES = [
   ['ftbquests', 'ftbquests:book'],
@@ -56,7 +57,13 @@ const MUGSMP_TOME_LIVRES = [
   ['aether', 'aether:book_of_lore'],
   ['tide', 'tide:fishing_journal'],
   ['solonion', 'solonion:food_book'],
-  ['cookingforblockheads', 'cookingforblockheads:recipe_book']
+  ['cookingforblockheads', 'cookingforblockheads:recipe_book'],
+  ['modernfoundry', 'modernfoundry:materials_and_you'],
+  ['modernfoundry_1', 'modernfoundry:puny_smelting'],
+  ['modernfoundry_2', 'modernfoundry:mighty_smelting'],
+  ['modernfoundry_3', 'modernfoundry:tinkers_gadgetry'],
+  ['modernfoundry_4', 'modernfoundry:fantastic_foundry'],
+  ['modernfoundry_5', 'modernfoundry:encyclopedia']
 ]
 
 function mugsmpTomeContenu() {
@@ -65,8 +72,61 @@ function mugsmpTomeContenu() {
     '"akashictome:defined_mod":"' + livre[0] + '"}}').join(',') + ']'
 }
 
+// Ajoute au tome du joueur les livres de la liste qui lui manquent, sans toucher aux
+// autres. Rend le nombre de livres ajoutés, ou -1 s'il n'a pas de tome sur lui.
+function mugsmpTomeCompleter(joueur) {
+  let formes = Java.loadClass('vazkii.akashictome.MorphingHandler')
+  let donnees = Java.loadClass('vazkii.akashictome.Registries')
+  let Contenu = Java.loadClass('vazkii.akashictome.data_components.ToolContentComponent')
+  let Liste = Java.loadClass('java.util.ArrayList')
+  let sac = joueur.inventory
+  for (let rang = 0; rang < 41; rang++) {
+    let pile = sac.getItem(rang)
+    if (!formes.isAkashicTome(pile)) continue
+    let tome = String(pile.id) === 'akashictome:tome' ? pile.copy() : formes.getShiftStackForMod(pile, 'minecraft')
+    let contenu = tome.get(donnees.TOOL_CONTENT.get())
+    if (!contenu) return 0
+    let livres = new Liste(contenu.getItems())
+    let modele = Item.of('akashictome:tome[akashictome:tool_content=' + mugsmpTomeContenu() + ']')
+    let ajoutes = 0
+    let complet = modele.get(donnees.TOOL_CONTENT.get()).getItems()
+    for (let numero = 0; numero < complet.size(); numero++) {
+      let livre = complet.get(numero)
+      if (contenu.hasDefinedMod(livre.get(donnees.DEFINED_MOD.get()))) continue
+      livres.add(livre.copy())
+      ajoutes++
+    }
+    if (ajoutes) {
+      tome.set(donnees.TOOL_CONTENT.get(), new Contenu(livres))
+      sac.setItem(rang, tome)
+    }
+    return ajoutes
+  }
+  return -1
+}
+
+// Quand la liste change, les tomes déjà distribués se complètent à la connexion, une
+// seule fois : un livre retiré exprès ne revient pas.
+PlayerEvents.loggedIn(event => {
+  let joueur = event.player
+  if (joueur.persistentData.getInt('mugsmpTomeListe') === MUGSMP_TOME_LIVRES.length) return
+  try {
+    let ajoutes = mugsmpTomeCompleter(joueur)
+    if (ajoutes < 0) return
+    joueur.persistentData.putInt('mugsmpTomeListe', MUGSMP_TOME_LIVRES.length)
+    if (ajoutes) joueur.tell('§aTon Tome akashique a reçu ' + ajoutes + (ajoutes > 1 ? ' nouveaux livres.' : ' nouveau livre.'))
+  } catch (erreur) {
+    console.error('MugSMP : le tome n’a pas été complété. ' + erreur)
+  }
+})
+
 function mugsmpTomeDemander(joueur) {
-  if (mugsmpTomeLivresDe(joueur)) {
+  let ajoutes = mugsmpTomeCompleter(joueur)
+  if (ajoutes > 0) {
+    joueur.tell('§aTon Tome akashique a reçu ' + ajoutes + (ajoutes > 1 ? ' nouveaux livres.' : ' nouveau livre.') + ' Appuie sur L pour l’ouvrir.')
+    return 1
+  }
+  if (ajoutes === 0) {
     joueur.tell('§eTu as déjà ton Tome akashique sur toi. Appuie sur L pour l’ouvrir.')
     return 0
   }

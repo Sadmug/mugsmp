@@ -21,6 +21,10 @@
 - Tinkers et Create : lunettes, clé, bras télescopique, plongée, réservoir dorsal et broyage automatique se posent sur les outils et armures.
 - Tinkers, planificateur : un bouton dans l'établi permet d'essayer un outil et ses améliorations avant de le fabriquer.
 - Tinkers, fonderie : un minerai fondu rend un lingot, plus son bonus habituel de fonderie. Les villageois ne se fondent plus.
+- Tinkers, livres : les six livres du mod sont dans le Tome akashique. Un tome déjà reçu se complète à la connexion du joueur.
+- Tinkers, quêtes : nouveau chapitre dans le livre de quêtes, du premier modèle jusqu'au palier 4.
+- Tinkers, succès : « Sang de Blaze » et « Éclairage Luxueux » demandent de nouveau un récipient rempli.
+- Lunchbox et Lunchbag : tenues dans la deuxième main, ils ne font plus disparaître les objets ramassés au sol.
 - Taper à travers l'herbe : un coup donné dans les hautes herbes touche le monstre derrière, au lieu de couper l'herbe.
 - Plus de délai entre deux `/home`, `/spawn` ou `/tpa`, et 30 secondes pour `/rtp`. Il faut toujours attendre 5 secondes sans bouger.
 - `/duel pseudo montant` : le gagnant prend les deux mises et personne ne perd ses affaires.

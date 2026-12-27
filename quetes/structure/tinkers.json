@@ -1,0 +1,2693 @@
+{
+ "nom": "tinkers",
+ "repere": "Tinkers' Construct",
+ "icone": "modernfoundry:tinker_station",
+ "groupe": "aventure",
+ "ordre": 31,
+ "quetes": [
+  {
+   "cle": "ti_depart",
+   "repere": "Le livre de départ",
+   "icone": "modernfoundry:materials_and_you",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "le livre est dans le Tome akashique (touche L pour lire les livres du tome). Principe du mod : on fabrique des pièces dans le matériau de son choix, puis on les assemble en outil. Chaque matériau donne ses chiffres et ses traits à la pièce"
+  },
+  {
+   "cle": "ti_motif",
+   "repere": "Les modèles",
+   "icone": "modernfoundry:pattern",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "ti_depart"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:pattern",
+     6
+    ]
+   ],
+   "xp": 10,
+   "note": "2 planches et 2 bâtons en damier donnent 6 modèles. Il en faut un par pièce, et plusieurs pour les tables"
+  },
+  {
+   "cle": "ti_part_builder",
+   "repere": "Le fabricant de pièces",
+   "icone": "modernfoundry:part_builder",
+   "x": 4.5,
+   "y": 0,
+   "apres": [
+    "ti_motif"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:part_builder",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "2 modèles au-dessus de 2 planches. C'est là qu'on taille les pièces dans les matériaux qu'on n'a pas besoin de fondre : bois, pierre, silex, os, cuir, ficelle…"
+  },
+  {
+   "cle": "ti_piece",
+   "repere": "Tailler une première pièce",
+   "icone": "modernfoundry:pick_head",
+   "x": 6.5,
+   "y": 0,
+   "apres": [
+    "ti_part_builder"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/make_part",
+     "Fabriquer une pièce"
+    ]
+   ],
+   "xp": 10,
+   "note": "un modèle, le matériau, et on choisit la pièce dans la liste. Tête de pioche : 2 unités de matériau. Manche : 1. Liaison : 1"
+  },
+  {
+   "cle": "ti_station",
+   "repere": "L'atelier de bricoleur",
+   "icone": "modernfoundry:tinker_station",
+   "x": 8.5,
+   "y": 0,
+   "apres": [
+    "ti_piece"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:tinker_station",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "3 modèles au-dessus de 4 planches. On y assemble les pièces, on y répare et on y améliore les outils"
+  },
+  {
+   "cle": "ti_pioche",
+   "repere": "Une première pioche",
+   "icone": "modernfoundry:pickaxe",
+   "x": 11,
+   "y": 0,
+   "apres": [
+    "ti_station"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:pickaxe",
+     1
+    ]
+   ],
+   "xp": 30,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "tête de pioche + manche + liaison. Dans l'atelier, cliquer sur l'image de l'outil à gauche montre où va chaque pièce"
+  },
+  {
+   "cle": "ti_etabli",
+   "repere": "Le poste d'artisanat",
+   "icone": "modernfoundry:crafting_station",
+   "x": 4.5,
+   "y": 2.25,
+   "apres": [
+    "ti_motif"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:crafting_station",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "un modèle et un établi. Les objets posés dedans y restent, et il voit le coffre collé à côté"
+  },
+  {
+   "cle": "ti_coffre_pieces",
+   "repere": "Le coffre à pièces",
+   "icone": "modernfoundry:part_chest",
+   "x": 6.5,
+   "y": 2.25,
+   "apres": [
+    "ti_part_builder"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:part_chest",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "range les pièces terminées à côté des ateliers"
+  },
+  {
+   "cle": "ti_coffre_outils",
+   "repere": "Le coffre à améliorations",
+   "icone": "modernfoundry:tinkers_chest",
+   "x": 8.5,
+   "y": 2.25,
+   "apres": [
+    "ti_station"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:tinkers_chest",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "un modèle, du lapis, une planche et un coffre. En jeu : « Coffre du Modern Foundry »"
+  },
+  {
+   "cle": "ti_hache",
+   "repere": "La hachette",
+   "icone": "modernfoundry:hand_axe",
+   "x": 11,
+   "y": -2.75,
+   "apres": [
+    "ti_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:hand_axe",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "petite tête de hache + manche + liaison"
+  },
+  {
+   "cle": "ti_mattock",
+   "repere": "La houe-pioche",
+   "icone": "modernfoundry:mattock",
+   "x": 13,
+   "y": -2.75,
+   "apres": [
+    "ti_hache"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:mattock",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "petite tête de hache + manche + tête d'herminette. Hache et pelle à la fois, et le clic droit laboure"
+  },
+  {
+   "cle": "ti_pickadze",
+   "repere": "La pioche herminette",
+   "icone": "modernfoundry:pickadze",
+   "x": 15,
+   "y": -2.75,
+   "apres": [
+    "ti_mattock"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:pickadze",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "tête de pioche + manche + tête d'herminette. Pioche et pelle à la fois, creuse 2 blocs de haut. Trop faible pour les minerais durs comme le diamant"
+  },
+  {
+   "cle": "ti_kama",
+   "repere": "La faucille",
+   "icone": "modernfoundry:kama",
+   "x": 17,
+   "y": -2.75,
+   "apres": [
+    "ti_pickadze"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:kama",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "petite lame + manche + liaison. Coupe les plantes et tond les moutons. Clic droit : récolte et replante"
+  },
+  {
+   "cle": "ti_epee",
+   "repere": "L'épée",
+   "icone": "modernfoundry:sword",
+   "x": 11,
+   "y": -5,
+   "apres": [
+    "ti_hache"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:sword",
+     1
+    ]
+   ],
+   "xp": 10,
+   "note": "petite lame + 2 manches"
+  },
+  {
+   "cle": "ti_dague",
+   "repere": "Les dagues",
+   "icone": "modernfoundry:dagger",
+   "x": 13,
+   "y": -5,
+   "apres": [
+    "ti_epee"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:dagger",
+     2
+    ]
+   ],
+   "xp": 10,
+   "note": "petite lame + manche, donne deux dagues : une dans chaque main"
+  },
+  {
+   "cle": "ti_tool_smith",
+   "repere": "Les sept petits outils",
+   "icone": "modernfoundry:tinker_station",
+   "x": 19,
+   "y": -3.75,
+   "apres": [
+    "ti_kama",
+    "ti_dague"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/tool_smith",
+     "Avoir eu les sept petits outils"
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "pioche, hachette, houe-pioche, pioche herminette, faucille, épée et dague. Le succès se valide outil après outil, pas besoin de les garder"
+  },
+  {
+   "cle": "ti_arbalete",
+   "repere": "L'arbalète",
+   "icone": "modernfoundry:crossbow",
+   "x": 11,
+   "y": -7.25,
+   "apres": [
+    "ti_epee"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:crossbow",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "branche d'arc + poignée d'arc + corde. La corde se taille dans la ficelle : 4 ficelles par unité"
+  },
+  {
+   "cle": "ti_fleches",
+   "repere": "Les flèches sur mesure",
+   "icone": "modernfoundry:arrow",
+   "x": 13,
+   "y": -7.25,
+   "apres": [
+    "ti_arbalete"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:arrow",
+     16
+    ]
+   ],
+   "xp": 15,
+   "note": "pointe + tige + plumes, donne 4 flèches. Pointes : silex, améthyste, verre… Tiges : bois, os, bambou, cactus. Plumes : plume, feuilles, papier"
+  },
+  {
+   "cle": "ti_shuriken",
+   "repere": "Les shurikens",
+   "icone": "modernfoundry:shuriken",
+   "x": 15,
+   "y": -7.25,
+   "apres": [
+    "ti_fleches"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:shuriken",
+     4
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "2 pointes de flèche donnent 4 shurikens"
+  },
+  {
+   "cle": "ti_hache_lancer",
+   "repere": "La hache de lancer",
+   "icone": "modernfoundry:throwing_axe",
+   "x": 17,
+   "y": -7.25,
+   "apres": [
+    "ti_shuriken"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:throwing_axe",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "pointe de flèche + tige"
+  },
+  {
+   "cle": "ti_canne",
+   "repere": "La canne à pêche",
+   "icone": "modernfoundry:fishing_rod",
+   "x": 13,
+   "y": -9.25,
+   "apres": [
+    "ti_arbalete"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:fishing_rod",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "branche d'arc + corde + pointe de flèche"
+  },
+  {
+   "cle": "ti_visee",
+   "repere": "Un tir de très loin",
+   "icone": "modernfoundry:crossbow",
+   "x": 15,
+   "y": -9.25,
+   "apres": [
+    "ti_fleches"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/perfect_aim",
+     "Obtenir une arme à la précision parfaite"
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "note": "une arme à distance à la précision de 1. La précision se lit dans la description de l'arme"
+  },
+  {
+   "cle": "ti_reparer",
+   "repere": "Réparer un outil",
+   "icone": "modernfoundry:repair_kit",
+   "x": 11,
+   "y": 2.75,
+   "apres": [
+    "ti_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:repair_kit",
+     1
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "dans l'atelier avec le matériau de la tête, ou avec un kit de réparation du même matériau (2 unités au fabricant de pièces). Un outil usé à zéro n'est pas détruit : il est cassé et se répare"
+  },
+  {
+   "cle": "ti_changer",
+   "repere": "Changer une pièce",
+   "icone": "modernfoundry:tool_handle",
+   "x": 11,
+   "y": 5,
+   "apres": [
+    "ti_reparer"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "note": "l'outil et la nouvelle pièce dans l'atelier : l'ancienne pièce est perdue, les améliorations restent"
+  },
+  {
+   "cle": "ti_niveaux",
+   "repere": "Les outils gagnent des niveaux",
+   "icone": "minecraft:experience_bottle",
+   "x": 11,
+   "y": 7.25,
+   "apres": [
+    "ti_changer"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 15,
+   "note": "utiliser un outil lui donne de l'expérience. Un niveau = un emplacement d'amélioration de plus, 5 niveaux au maximum. Touche Alt sur l'objet pour voir où il en est"
+  },
+  {
+   "cle": "ti_planificateur",
+   "repere": "Essayer un outil sans le fabriquer",
+   "icone": "modernfoundry:tinker_station",
+   "x": 11,
+   "y": 9.25,
+   "apres": [
+    "ti_niveaux"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "le bouton du planificateur est dans l'atelier : on choisit pièces et améliorations, et il affiche les chiffres finaux"
+  },
+  {
+   "cle": "ti_modifier",
+   "repere": "Une première amélioration",
+   "icone": "minecraft:redstone",
+   "x": 13.5,
+   "y": 3.75,
+   "apres": [
+    "ti_reparer"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/modified",
+     "Améliorer un outil"
+    ]
+   ],
+   "xp": 20,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "petits outils : 3 emplacements d'amélioration et 1 de capacité. L'amélioration se pose dans l'atelier avec l'outil"
+  },
+  {
+   "cle": "ti_hate",
+   "repere": "Hâte : miner plus vite",
+   "icone": "minecraft:redstone_block",
+   "x": 15.5,
+   "y": 3.75,
+   "apres": [
+    "ti_modifier"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:redstone",
+     45
+    ]
+   ],
+   "xp": 15,
+   "note": "45 redstones par niveau, 5 niveaux au plus. On peut en mettre moins à la fois, le compteur avance"
+  },
+  {
+   "cle": "ti_emeraude",
+   "repere": "Émeraude et diamant",
+   "icone": "minecraft:emerald",
+   "x": 17.5,
+   "y": 3.75,
+   "apres": [
+    "ti_hate"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:diamond",
+     1
+    ],
+    [
+     "item",
+     "minecraft:emerald",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "un seul de chaque suffit, chacun prend un emplacement. Plus de durabilité"
+  },
+  {
+   "cle": "ti_chance",
+   "repere": "La chance",
+   "icone": "minecraft:lapis_block",
+   "x": 15.5,
+   "y": 5.75,
+   "apres": [
+    "ti_modifier"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:lapis_block",
+     2
+    ],
+    [
+     "item",
+     "minecraft:copper_ingot",
+     2
+    ],
+    [
+     "item",
+     "minecraft:cornflower",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "niveau 1 : 2 cuivres, 2 blocs de lapis, un bleuet ou une orchidée bleue. Niveau 2 : or et carotte dorée. Niveau 3 : orrose et patte de lapin. Prend l'emplacement de capacité"
+  },
+  {
+   "cle": "ti_magnetique",
+   "repere": "L'aimant",
+   "icone": "minecraft:compass",
+   "x": 17.5,
+   "y": 5.75,
+   "apres": [
+    "ti_chance"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:compass",
+     1
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "une boussole dans l'atelier : les objets minés viennent au joueur"
+  },
+  {
+   "cle": "ti_gratuits",
+   "repere": "Les emplacements en plus",
+   "icone": "minecraft:writable_book",
+   "x": 13.5,
+   "y": 5.75,
+   "apres": [
+    "ti_modifier"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/upgrade_slots",
+     "Débloquer tous les emplacements en plus"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "quatre objets donnent chacun un emplacement sans en coûter : livre et plume, tête de mob, disque de musique, et un minerai de diamant, d'émeraude ou de cobalt. Le blackstone doré échange l'emplacement de capacité contre 2 emplacements d'amélioration. La quête demande les cinq"
+  },
+  {
+   "cle": "ti_soyeux",
+   "repere": "Le toucher de soie",
+   "icone": "modernfoundry:silky_cloth",
+   "x": 38.5,
+   "y": -3,
+   "apres": [
+    "ti_or_rose"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:silky_cloth",
+     5
+    ]
+   ],
+   "xp": 25,
+   "facultative": true,
+   "note": "une toile d'araignée dans la table de coulée, et un lingot d'orrose fondu dessus. Il en faut 5. Prend l'emplacement de capacité, comme la chance"
+  },
+  {
+   "cle": "ti_grout",
+   "repere": "Le coulis",
+   "icone": "modernfoundry:grout",
+   "x": 14,
+   "y": 0,
+   "apres": [
+    "ti_pioche"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:grout",
+     16
+    ]
+   ],
+   "xp": 15,
+   "note": "argile + sable + gravier donnent 2 coulis. Avec un bloc d'argile, 4 sables et 4 graviers : 8 d'un coup"
+  },
+  {
+   "cle": "ti_brique",
+   "repere": "Les briques fondues",
+   "icone": "modernfoundry:seared_brick",
+   "x": 16,
+   "y": 0,
+   "apres": [
+    "ti_grout"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_brick",
+     16
+    ]
+   ],
+   "xp": 15,
+   "note": "le coulis passe au four. 4 briques donnent un bloc"
+  },
+  {
+   "cle": "ti_fondoir",
+   "repere": "Le creuset",
+   "icone": "modernfoundry:seared_melter",
+   "x": 18.5,
+   "y": 0,
+   "apres": [
+    "ti_brique"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/melter",
+     "Fabriquer un creuset"
+    ]
+   ],
+   "xp": 40,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "5 briques fondues et une jauge (8 briques et du verre). Fond 3 objets à la fois et garde un seul métal, 24 lingots au plus. 1 minerai donne 1 lingot. Livre « La fonte pour les nuls », dans le tome"
+  },
+  {
+   "cle": "ti_chauffe",
+   "repere": "Le chauffe-bloc",
+   "icone": "modernfoundry:seared_heater",
+   "x": 18.5,
+   "y": 2.25,
+   "apres": [
+    "ti_fondoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_heater",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "se place sous le creuset et brûle du charbon ou du bois : 800°, assez pour le cuivre, l'or et le fer. Pas pour l'obsidienne ni l'améthyste"
+  },
+  {
+   "cle": "ti_lave",
+   "repere": "Chauffer à la lave",
+   "icone": "modernfoundry:seared_fuel_tank",
+   "x": 20.5,
+   "y": 2.25,
+   "apres": [
+    "ti_chauffe"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_fuel_tank",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "un réservoir de lave sous le creuset à la place du chauffe-bloc : 1000°. Il faut ça pour l'améthyste (950°) et l'obsidienne (1000°)"
+  },
+  {
+   "cle": "ti_table",
+   "repere": "La table et le robinet",
+   "icone": "modernfoundry:seared_table",
+   "x": 21,
+   "y": 0,
+   "apres": [
+    "ti_fondoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_table",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:seared_faucet",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "le robinet se pose sur le côté du creuset, la table juste en dessous. Clic droit sur le robinet pour verser"
+  },
+  {
+   "cle": "ti_bassin",
+   "repere": "Le bassin",
+   "icone": "modernfoundry:seared_basin",
+   "x": 22.5,
+   "y": 2.25,
+   "apres": [
+    "ti_table"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_basin",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "pour couler des blocs entiers : 9 lingots par bloc"
+  },
+  {
+   "cle": "ti_rigole",
+   "repere": "Les canaux",
+   "icone": "modernfoundry:seared_channel",
+   "x": 24.5,
+   "y": 2.25,
+   "apres": [
+    "ti_bassin"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_channel",
+     5
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "amènent le métal plus loin que sous le robinet"
+  },
+  {
+   "cle": "ti_moule_sable",
+   "repere": "Un moule en sable",
+   "icone": "modernfoundry:pick_head_sand_cast",
+   "x": 23,
+   "y": 0,
+   "apres": [
+    "ti_table"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/sand_casting",
+     "Fabriquer un moule en sable"
+    ]
+   ],
+   "xp": 15,
+   "note": "1 sable donne 4 moules vierges. On presse la pièce voulue dessus, dans la table. La pièce n'est pas perdue, mais le moule ne sert qu'une fois"
+  },
+  {
+   "cle": "ti_moule_or",
+   "repere": "Un moule en or",
+   "icone": "modernfoundry:pick_head_cast",
+   "x": 25,
+   "y": 0,
+   "apres": [
+    "ti_moule_sable"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/gold_casting",
+     "Fabriquer un moule en or"
+    ]
+   ],
+   "xp": 25,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "un lingot d'or fondu versé sur une pièce posée dans la table. La pièce est perdue, le moule sert pour toujours"
+  },
+  {
+   "cle": "ti_lingots",
+   "repere": "Le moule à lingots",
+   "icone": "modernfoundry:ingot_cast",
+   "x": 27,
+   "y": 1.75,
+   "apres": [
+    "ti_moule_or"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:ingot_cast",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "même principe avec un lingot posé dans la table"
+  },
+  {
+   "cle": "ti_collection",
+   "repere": "La collection de moules",
+   "icone": "modernfoundry:cast_chest",
+   "x": 29,
+   "y": 1.75,
+   "apres": [
+    "ti_lingots"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/cast_collector",
+     "Avoir eu tous les moules en or"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "le coffre à moules les range tous"
+  },
+  {
+   "cle": "ti_tete_fer",
+   "repere": "Une tête en fer coulée",
+   "icone": "modernfoundry:pick_head",
+   "x": 27,
+   "y": -0.25,
+   "apres": [
+    "ti_moule_or"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "note": "moule de tête de pioche dans la table, 2 lingots de fer fondus dessus. Le fer, le cuivre et les alliages se coulent toujours, ils ne se taillent pas au fabricant de pièces"
+  },
+  {
+   "cle": "ti_livre_fonderie",
+   "repere": "Le livre de la fonderie",
+   "icone": "modernfoundry:mighty_smelting",
+   "x": 29,
+   "y": -0.25,
+   "apres": [
+    "ti_tete_fer"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/mighty_smelting",
+     "Avoir le livre La fonte avancée"
+    ]
+   ],
+   "xp": 10,
+   "note": "il est aussi dans le Tome akashique : le sortir du tome suffit"
+  },
+  {
+   "cle": "ti_controleur",
+   "repere": "Le contrôleur de fonderie",
+   "icone": "modernfoundry:smeltery_controller",
+   "x": 31.5,
+   "y": 0,
+   "apres": [
+    "ti_livre_fonderie"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:smeltery_controller",
+     1
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "un bloc de briques fondues dans le bassin, et 4 lingots de cuivre fondus dessus"
+  },
+  {
+   "cle": "ti_blocs",
+   "repere": "Les murs de la fonderie",
+   "icone": "modernfoundry:seared_bricks",
+   "x": 31.5,
+   "y": 2.25,
+   "apres": [
+    "ti_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_bricks",
+     16
+    ],
+    [
+     "item",
+     "modernfoundry:seared_fuel_tank",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "une boîte rectangulaire creuse : sol en briques fondues pleines, murs en briques, verre fondu ou échelle. Au moins un réservoir de lave dans un mur. Le contrôleur aussi est dans un mur. 16 blocs de côté au plus, murs compris"
+  },
+  {
+   "cle": "ti_drain",
+   "repere": "Le drain",
+   "icone": "modernfoundry:seared_drain",
+   "x": 33.5,
+   "y": 2.25,
+   "apres": [
+    "ti_blocs"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_drain",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "dans un mur, avec un robinet devant : c'est par là que le métal sort"
+  },
+  {
+   "cle": "ti_trappes",
+   "repere": "La goulotte et le conduit",
+   "icone": "modernfoundry:seared_chute",
+   "x": 35.5,
+   "y": 2.25,
+   "apres": [
+    "ti_drain"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:seared_chute",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:seared_duct",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "la goulotte fait entrer les objets par un entonnoir. Le conduit ne laisse passer qu'un seul liquide, choisi à l'avance"
+  },
+  {
+   "cle": "ti_fonderie",
+   "repere": "Allumer la fonderie",
+   "icone": "modernfoundry:smeltery_controller",
+   "x": 34,
+   "y": 0,
+   "apres": [
+    "ti_controleur",
+    "ti_drain"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/structure",
+     "Ouvrir une fonderie qui marche"
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "clic droit sur le contrôleur. S'il refuse, le message dit quel bloc ne va pas. Contrairement au creuset, elle garde plusieurs métaux et les mélange. Les créatures qui tombent dedans fondent aussi"
+  },
+  {
+   "cle": "ti_or_rose",
+   "repere": "L'orrose",
+   "icone": "modernfoundry:rose_gold_ingot",
+   "x": 36.5,
+   "y": -1,
+   "apres": [
+    "ti_fonderie"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:rose_gold_ingot",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "autant de cuivre que d'or dans la fonderie. Le mélange se fait seul dès que les deux sont fondus"
+  },
+  {
+   "cle": "ti_bronze",
+   "repere": "Le bronzéthyste",
+   "icone": "modernfoundry:amethyst_bronze_ingot",
+   "x": 36.5,
+   "y": -3,
+   "apres": [
+    "ti_fonderie"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:amethyst_bronze_ingot",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "1 lingot de cuivre et 1 éclat d'améthyste. L'améthyste fond à 950° : lave obligatoire"
+  },
+  {
+   "cle": "ti_fonte_porc",
+   "repere": "Le ferchon",
+   "icone": "modernfoundry:pig_iron_ingot",
+   "x": 34.5,
+   "y": -3,
+   "apres": [
+    "ti_fonderie"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:pig_iron_ingot",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "fer, miel et soupe de viande fondue"
+  },
+  {
+   "cle": "ti_nahuatl",
+   "repere": "Le nahuatl",
+   "icone": "modernfoundry:nahuatl",
+   "x": 20.5,
+   "y": 4.25,
+   "apres": [
+    "ti_lave"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:nahuatl",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "une planche dans le bassin, et un quart de bloc d'obsidienne fondue dessus. Peut servir de manche"
+  },
+  {
+   "cle": "ti_enclume",
+   "repere": "L'enclume de bricoleur",
+   "icone": "modernfoundry:tinkers_anvil",
+   "x": 39,
+   "y": 0,
+   "apres": [
+    "ti_or_rose"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/tinkers_anvil",
+     "Fabriquer l'enclume"
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "3 blocs d'alliage et 4 blocs de briques fondues. Orrose, bronzéthyste, acierslime et ferchon conviennent. Il faut l'enclume pour les grands outils"
+  },
+  {
+   "cle": "ti_marteau",
+   "repere": "Le marteau lourd",
+   "icone": "modernfoundry:sledge_hammer",
+   "x": 41.5,
+   "y": -2.25,
+   "apres": [
+    "ti_enclume"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:sledge_hammer",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "tête de marteau + manche solide + 2 grandes plaques. Mine 3 blocs sur 3. Une tête de marteau coûte 8 unités de matériau"
+  },
+  {
+   "cle": "ti_excavatrice",
+   "repere": "La pelleteuse",
+   "icone": "modernfoundry:excavator",
+   "x": 43.5,
+   "y": -2.25,
+   "apres": [
+    "ti_marteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:excavator",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "grande plaque + 2 manches solides + collier solide. La même chose pour la terre"
+  },
+  {
+   "cle": "ti_veines",
+   "repere": "Le marteau de veine",
+   "icone": "modernfoundry:vein_hammer",
+   "x": 45.5,
+   "y": -2.25,
+   "apres": [
+    "ti_excavatrice"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:vein_hammer",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "tête de marteau + manche solide + collier solide + grande plaque. Suit le filon au lieu de creuser un carré"
+  },
+  {
+   "cle": "ti_grande_hache",
+   "repere": "La hache large",
+   "icone": "modernfoundry:broad_axe",
+   "x": 41.5,
+   "y": -4.25,
+   "apres": [
+    "ti_marteau"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:broad_axe",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "grande tête de hache + manche solide + tête de pioche + collier solide. Abat l'arbre d'un coup"
+  },
+  {
+   "cle": "ti_faux",
+   "repere": "La faux",
+   "icone": "modernfoundry:scythe",
+   "x": 43.5,
+   "y": -4.25,
+   "apres": [
+    "ti_grande_hache"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:scythe",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "grande lame + 2 manches solides + collier solide. Récolte en zone, et le clic droit replante"
+  },
+  {
+   "cle": "ti_couperet",
+   "repere": "Le fendoir",
+   "icone": "modernfoundry:cleaver",
+   "x": 45.5,
+   "y": -4.25,
+   "apres": [
+    "ti_faux"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:cleaver",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "grande lame + 2 manches solides + grande plaque. Longue portée, gros dégâts, et fait parfois tomber la tête des mobs"
+  },
+  {
+   "cle": "ti_arc_long",
+   "repere": "L'arc long",
+   "icone": "modernfoundry:longbow",
+   "x": 41.5,
+   "y": -6.25,
+   "apres": [
+    "ti_grande_hache"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:longbow",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 branches d'arc + poignée + corde"
+  },
+  {
+   "cle": "ti_javelot",
+   "repere": "Le javelot",
+   "icone": "modernfoundry:javelin",
+   "x": 43.5,
+   "y": -6.25,
+   "apres": [
+    "ti_arc_long"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:javelin",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "petite lame + manche + branche d'arc + poignée d'arc. Se lance et se ramasse"
+  },
+  {
+   "cle": "ti_forge",
+   "repere": "Les huit grands outils",
+   "icone": "modernfoundry:tinkers_anvil",
+   "x": 48,
+   "y": -3.25,
+   "apres": [
+    "ti_veines",
+    "ti_couperet"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:smeltery/tool_forge",
+     "Avoir eu les huit grands outils"
+    ]
+   ],
+   "xp": 120,
+   "forme": "octagon",
+   "taille": 1.5,
+   "facultative": true,
+   "note": "le succès se valide outil après outil"
+  },
+  {
+   "cle": "ti_espadon",
+   "repere": "L'espadon",
+   "icone": "tinkersweaponry:greatsword",
+   "x": 41.5,
+   "y": 2.25,
+   "apres": [
+    "ti_enclume"
+   ],
+   "taches": [
+    [
+     "item",
+     "tinkersweaponry:greatsword",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "lame d'espadon + 2 manches. Lent, touche en zone et soigne un peu à chaque coup"
+  },
+  {
+   "cle": "ti_lance",
+   "repere": "La lance",
+   "icone": "tinkersweaponry:lance",
+   "x": 43.5,
+   "y": 2.25,
+   "apres": [
+    "ti_espadon"
+   ],
+   "taches": [
+    [
+     "item",
+     "tinkersweaponry:lance",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "pointe de lance + 2 manches. Frappe de loin et perce l'armure"
+  },
+  {
+   "cle": "ti_pique",
+   "repere": "La pique",
+   "icone": "tinkersweaponry:pike",
+   "x": 45.5,
+   "y": 2.25,
+   "apres": [
+    "ti_lance"
+   ],
+   "taches": [
+    [
+     "item",
+     "tinkersweaponry:pike",
+     1
+    ]
+   ],
+   "xp": 25,
+   "facultative": true,
+   "note": "pointe de lance + 2 manches solides. Frappe plusieurs cibles de loin, meilleure contre les créatures marines"
+  },
+  {
+   "cle": "ti_morgenstern",
+   "repere": "L'étoile du matin",
+   "icone": "tinkersweaponry:morningstar",
+   "x": 47.5,
+   "y": 2.25,
+   "apres": [
+    "ti_pique"
+   ],
+   "taches": [
+    [
+     "item",
+     "tinkersweaponry:morningstar",
+     1
+    ]
+   ],
+   "xp": 25,
+   "facultative": true,
+   "note": "grande plaque + 2 manches. Chaque coup d'affilée ajoute 8 % de dégâts, 40 % au plus"
+  },
+  {
+   "cle": "ti_gros_coup",
+   "repere": "Un coup énorme",
+   "icone": "modernfoundry:cleaver",
+   "x": 47.5,
+   "y": -5.75,
+   "apres": [
+    "ti_couperet"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/one_shot",
+     "Avoir une arme à 20 de dégâts ou plus"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "le compte se fait sur les dégâts affichés de l'arme, pas sur un coup réel"
+  },
+  {
+   "cle": "ti_etabli_retouche",
+   "repere": "Retirer une amélioration",
+   "icone": "modernfoundry:modifier_worktable",
+   "x": 37,
+   "y": 2.25,
+   "apres": [
+    "ti_fonderie"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:modifier_worktable",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "3 blocs de briques fondues et 4 pierres. En jeu, l'objet s'appelle juste « Établi ». Une éponge mouillée retire l'amélioration choisie : l'emplacement revient, les matériaux sont perdus"
+  },
+  {
+   "cle": "ti_venin",
+   "repere": "Démonter un outil",
+   "icone": "modernfoundry:venom_bottle",
+   "x": 37,
+   "y": 4.25,
+   "apres": [
+    "ti_etabli_retouche"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "l'outil et une fiole de venin dans le fabricant de pièces rendent les pièces de l'outil"
+  },
+  {
+   "cle": "ti_voyageur",
+   "repere": "L'équipement du voyageur",
+   "icone": "modernfoundry:travelers_chestplate",
+   "x": 27,
+   "y": 4.25,
+   "apres": [
+    "ti_lingots"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/travelers_gear",
+     "Avoir l'équipement du voyageur complet"
+    ]
+   ],
+   "xp": 50,
+   "note": "à l'établi, avec un lingot de métal et du cuir. Léger, avec de la place pour les améliorations"
+  },
+  {
+   "cle": "ti_bouclier_voyageur",
+   "repere": "Le bouclier du voyageur",
+   "icone": "modernfoundry:travelers_shield",
+   "x": 25,
+   "y": 4.25,
+   "apres": [
+    "ti_voyageur"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:travelers_shield",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "bois et cuir"
+  },
+  {
+   "cle": "ti_maille",
+   "repere": "Les mailles",
+   "icone": "modernfoundry:maille",
+   "x": 29,
+   "y": 4.25,
+   "apres": [
+    "ti_voyageur"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:maille",
+     4
+    ]
+   ],
+   "xp": 15,
+   "note": "une maille : 2 unités de matériau. Cuir au fabricant de pièces, métal dans la table de coulée"
+  },
+  {
+   "cle": "ti_moule_plaque",
+   "repere": "Le moule d'une pièce d'armure",
+   "icone": "modernfoundry:chestplate_plating_sand_cast",
+   "x": 31,
+   "y": 5.25,
+   "apres": [
+    "ti_maille"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:chestplate_plating_sand_cast",
+     1
+    ]
+   ],
+   "xp": 15,
+   "note": "les moules de plaques se taillent au fabricant de pièces, directement dans du sable : 1 sable en donne 4"
+  },
+  {
+   "cle": "ti_plaques",
+   "repere": "L'armure de plaques",
+   "icone": "modernfoundry:plate_chestplate",
+   "x": 33.5,
+   "y": 5.25,
+   "apres": [
+    "ti_moule_plaque"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:plate_helmet",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:plate_chestplate",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:plate_leggings",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:plate_boots",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "une plaque et des mailles dans l'atelier. Plaque de casque : 3 lingots, de plastron : 6. 2 emplacements d'amélioration et 3 de défense par pièce"
+  },
+  {
+   "cle": "ti_bouclier_plaque",
+   "repere": "Le bouclier de plaques",
+   "icone": "modernfoundry:plate_shield",
+   "x": 35.5,
+   "y": 5.25,
+   "apres": [
+    "ti_plaques"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:plate_shield",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true
+  },
+  {
+   "cle": "ti_renforts",
+   "repere": "Les protections",
+   "icone": "modernfoundry:iron_reinforcement",
+   "x": 33.5,
+   "y": 7.5,
+   "apres": [
+    "ti_plaques"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:iron_reinforcement",
+     5
+    ]
+   ],
+   "xp": 20,
+   "note": "un modèle dans la table de coulée, un lingot de fer fondu dessus. 5 renforts de fer protègent des projectiles, 5 renforts de briques fondues du feu, 5 renforts d'or de la magie. Ils prennent un emplacement de défense"
+  },
+  {
+   "cle": "ti_rapide",
+   "repere": "Courir plus vite",
+   "icone": "minecraft:sugar",
+   "x": 31.5,
+   "y": 7.5,
+   "apres": [
+    "ti_renforts"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "facultative": true,
+   "note": "45 redstones sur des jambières, 3 niveaux au plus"
+  },
+  {
+   "cle": "ti_slime_ciel",
+   "repere": "Les céletslimes",
+   "icone": "modernfoundry:sky_slime_ball",
+   "x": 14,
+   "y": -12,
+   "apres": [
+    "ti_depart"
+   ],
+   "taches": [
+    [
+     "kill",
+     "modernfoundry:sky_slime",
+     3
+    ]
+   ],
+   "xp": 25,
+   "note": "slimes bleu clair. Ils apparaissent en surface, et surtout sur les îles du ciel"
+  },
+  {
+   "cle": "ti_livre_gadgets",
+   "repere": "Le livre des gadgets",
+   "icone": "modernfoundry:tinkers_gadgetry",
+   "x": 16.25,
+   "y": -12,
+   "apres": [
+    "ti_slime_ciel"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/tinkers_gadgetry",
+     "Avoir le livre des gadgets"
+    ]
+   ],
+   "xp": 10,
+   "note": "il est aussi dans le Tome akashique : le sortir du tome suffit"
+  },
+  {
+   "cle": "ti_ile_ciel",
+   "repere": "Une île dans le ciel",
+   "icone": "modernfoundry:sky_slime_sapling",
+   "x": 18.5,
+   "y": -12,
+   "apres": [
+    "ti_livre_gadgets"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/sky_island",
+     "Trouver une île du ciel"
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "îles flottantes au-dessus des océans, plages, rivières, montagnes, badlands, collines, taïgas et forêts. Seulement dans les terrains jamais visités avant l'ajout du mod"
+  },
+  {
+   "cle": "ti_ile_terre",
+   "repere": "Une île de slime en mer",
+   "icone": "modernfoundry:earth_slime_crystal",
+   "x": 20.75,
+   "y": -13,
+   "apres": [
+    "ti_ile_ciel"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/earth_island",
+     "Trouver une île de slime en mer"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "posée sur l'océan, verte ou bleue. Terrains neufs seulement"
+  },
+  {
+   "cle": "ti_ile_argile",
+   "repere": "L'île d'argile",
+   "icone": "minecraft:clay",
+   "x": 22.75,
+   "y": -13,
+   "apres": [
+    "ti_ile_terre"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/clay_island",
+     "Trouver l'île d'argile"
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "une île du ciel sur cinq. Les terracubes y vivent"
+  },
+  {
+   "cle": "ti_geode_terre",
+   "repere": "Les géodes de cristal vert",
+   "icone": "modernfoundry:earth_slime_crystal",
+   "x": 20.75,
+   "y": -10.75,
+   "apres": [
+    "ti_ile_ciel"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:earth_slime_crystal",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "sous terre, dans les terrains neufs. Utilisé avec l'éponge mouillée, le cristal vert récupère une amélioration de défense au lieu de la perdre"
+  },
+  {
+   "cle": "ti_geode_ciel",
+   "repere": "Les géodes de cristal bleu",
+   "icone": "modernfoundry:sky_slime_crystal",
+   "x": 22.75,
+   "y": -10.75,
+   "apres": [
+    "ti_geode_terre"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:sky_slime_crystal",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "plus profondes, jusque vers Y −40, jamais sous les océans, plages et rivières. Le cristal bleu et l'éponge mouillée récupèrent une amélioration classique"
+  },
+  {
+   "cle": "ti_slimesteel",
+   "repere": "L'acierslime",
+   "icone": "modernfoundry:slimesteel_ingot",
+   "x": 25,
+   "y": -12,
+   "apres": [
+    "ti_geode_ciel",
+    "ti_fonderie"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:slimesteel_ingot",
+     4
+    ]
+   ],
+   "xp": 40,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "1 lingot de fer, 1 boule de céletslime et 1 brique fondue donnent 2 lingots. Les trois fondent ensemble dans la fonderie"
+  },
+  {
+   "cle": "ti_surrenfort",
+   "repere": "Le sur-renfort",
+   "icone": "modernfoundry:slimesteel_reinforcement",
+   "x": 27.25,
+   "y": -13,
+   "apres": [
+    "ti_slimesteel"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:slimesteel_reinforcement",
+     4
+    ]
+   ],
+   "xp": 25,
+   "facultative": true,
+   "note": "une vitre d'obsidienne et de l'acierslime fondu dans la table de coulée. 4 par niveau, 5 niveaux au plus. Durabilité"
+  },
+  {
+   "cle": "ti_double_saut",
+   "repere": "Le double saut",
+   "icone": "minecraft:piston",
+   "x": 27.25,
+   "y": -10.75,
+   "apres": [
+    "ti_slimesteel"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "sur des bottes : 2 pistons, un bloc de céletslime et 2 membranes de phantom. 2 niveaux au plus. Prend l'emplacement de capacité"
+  },
+  {
+   "cle": "ti_suit",
+   "repere": "La combinaison de slime",
+   "icone": "modernfoundry:slime_boots",
+   "x": 29.5,
+   "y": -12,
+   "apres": [
+    "ti_slimesteel"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/slimesuit",
+     "Avoir la combinaison de slime complète"
+    ]
+   ],
+   "xp": 80,
+   "note": "du slime fondu versé dans le bassin sur une base taillée au fabricant de pièces : lacets pour les bottes, carapace pour les jambes, cage thoracique pour le torse. Le casque se coule sur un crâne"
+  },
+  {
+   "cle": "ti_crane",
+   "repere": "Les casques à crâne",
+   "icone": "minecraft:skeleton_skull",
+   "x": 31.75,
+   "y": -12,
+   "apres": [
+    "ti_suit"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/slimeskull",
+     "Avoir un casque de slime sur un crâne"
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "le succès demande un casque de chaque sorte de crâne"
+  },
+  {
+   "cle": "ti_sac_cochon",
+   "repere": "Porter un mob sur le dos",
+   "icone": "modernfoundry:piggy_backpack",
+   "x": 29.5,
+   "y": -14.25,
+   "apres": [
+    "ti_suit"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/piggybackpack",
+     "Mettre un cochon sur son dos"
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "une selle dans la table de coulée, avec 4 boules de céletslime fondues. Clic droit sur la créature"
+  },
+  {
+   "cle": "ti_baton_ciel",
+   "repere": "Le bâton du ciel",
+   "icone": "modernfoundry:sky_staff",
+   "x": 31.75,
+   "y": -14.25,
+   "apres": [
+    "ti_suit"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:sky_staff",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "cristaux bleus, orrose et bûches de célébène, les arbres des îles du ciel"
+  },
+  {
+   "cle": "ti_anciens",
+   "repere": "Les outils anciens",
+   "icone": "modernfoundry:war_pick",
+   "x": 34,
+   "y": -12,
+   "apres": [
+    "ti_crane"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/ancient_tools",
+     "Avoir eu tous les outils anciens"
+    ]
+   ],
+   "xp": 150,
+   "facultative": true,
+   "note": "ils ne se fabriquent pas : on les trouve dans des coffres, sur certains mobs, ou chez le marchand ambulant. Leurs matériaux sont tirés au hasard et leurs pièces ne se changent pas. Quatre à trouver"
+  },
+  {
+   "cle": "ti_create_clef",
+   "repere": "La clé de Create dans l'outil",
+   "icone": "create:wrench",
+   "x": 21.5,
+   "y": 7.5,
+   "apres": [
+    "ti_niveaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:wrench",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "dans l'atelier avec l'outil. Prend l'emplacement de capacité"
+  },
+  {
+   "cle": "ti_create_lunettes",
+   "repere": "Les lunettes d'ingénieur sur le casque",
+   "icone": "create:goggles",
+   "x": 23.5,
+   "y": 7.5,
+   "apres": [
+    "ti_create_clef"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:goggles",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "n'importe quel casque Tinkers, et ça ne coûte aucun emplacement"
+  },
+  {
+   "cle": "ti_create_plongee",
+   "repere": "Le masque et les semelles de plongée",
+   "icone": "create:copper_diving_helmet",
+   "x": 25.5,
+   "y": 7.5,
+   "apres": [
+    "ti_create_lunettes"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:copper_diving_helmet",
+     1
+    ]
+   ],
+   "xp": 15,
+   "facultative": true,
+   "note": "casque : casque de plongée en cuivre, plaque de cuivre et algue. Bottes : 2 alliages d'andésite et 2 pépites de fer"
+  },
+  {
+   "cle": "ti_cobalt",
+   "repere": "Le cobalt",
+   "icone": "modernfoundry:raw_cobalt",
+   "x": 52.5,
+   "y": 0,
+   "apres": [
+    "ti_enclume",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:raw_cobalt",
+     8
+    ]
+   ],
+   "xp": 40,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "dans le Nether, surtout entre Y 8 et Y 32. Fond à 950° : lave obligatoire"
+  },
+  {
+   "cle": "ti_cobalt_outil",
+   "repere": "Un outil en cobalt",
+   "icone": "modernfoundry:cobalt_ingot",
+   "x": 52.5,
+   "y": -2.25,
+   "apres": [
+    "ti_cobalt"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:cobalt_ingot",
+     4
+    ]
+   ],
+   "xp": 30,
+   "note": "les pièces en cobalt ne se fabriquent qu'à partir du palier 2"
+  },
+  {
+   "cle": "ti_tranchant",
+   "repere": "Tranchant et feu",
+   "icone": "minecraft:quartz",
+   "x": 50.5,
+   "y": -2.25,
+   "apres": [
+    "ti_cobalt_outil"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:quartz",
+     36
+    ]
+   ],
+   "xp": 20,
+   "note": "36 quartz par niveau de Tranchant. 25 poudres de blaze pour Enflammé"
+  },
+  {
+   "cle": "ti_metaux_p2",
+   "repere": "Les métaux du palier 2",
+   "icone": "irons_spellbooks:mithril_ingot",
+   "x": 54.5,
+   "y": -2.25,
+   "apres": [
+    "ti_cobalt_outil"
+   ],
+   "taches": [
+    [
+     "item",
+     "irons_spellbooks:mithril_ingot",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "mithril, or de blaze, fer cramoisi, iesnium et carminite se taillent directement au fabricant de pièces"
+  },
+  {
+   "cle": "ti_ile_sang",
+   "repere": "L'île de sang",
+   "icone": "modernfoundry:ichor_slime_ball",
+   "x": 50.5,
+   "y": 2.25,
+   "apres": [
+    "ti_cobalt"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/blood_island",
+     "Trouver l'île de sang"
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "posée sur l'océan de lave du Nether. Terrains neufs seulement"
+  },
+  {
+   "cle": "ti_ichor",
+   "repere": "Les géodes d'ichor",
+   "icone": "modernfoundry:ichor_slime_crystal",
+   "x": 52.5,
+   "y": 2.25,
+   "apres": [
+    "ti_cobalt"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:ichor_slime_crystal",
+     4
+    ]
+   ],
+   "xp": 25,
+   "note": "dans le haut du Nether, terrains neufs seulement. Le cristal orange et l'éponge mouillée récupèrent une capacité"
+  },
+  {
+   "cle": "ti_mortier_nether",
+   "repere": "Le coulis du Nether",
+   "icone": "modernfoundry:nether_grout",
+   "x": 55,
+   "y": 0,
+   "apres": [
+    "ti_cobalt"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:nether_grout",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "crème de magma + sable ou terre des âmes + gravier"
+  },
+  {
+   "cle": "ti_brique_nether",
+   "repere": "Les briques calcinées",
+   "icone": "modernfoundry:scorched_brick",
+   "x": 57,
+   "y": 0,
+   "apres": [
+    "ti_mortier_nether"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:scorched_brick",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "le coulis du Nether passe au four"
+  },
+  {
+   "cle": "ti_livre_foundry",
+   "repere": "Le livre de la grande fonderie",
+   "icone": "modernfoundry:fantastic_foundry",
+   "x": 57,
+   "y": -2.25,
+   "apres": [
+    "ti_brique_nether"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:foundry/fantastic_foundry",
+     "Avoir le livre Fonderie fantastique"
+    ]
+   ],
+   "xp": 10,
+   "note": "il est aussi dans le Tome akashique : le sortir du tome suffit"
+  },
+  {
+   "cle": "ti_alliageur",
+   "repere": "L'alliageur",
+   "icone": "modernfoundry:scorched_alloyer",
+   "x": 59.5,
+   "y": 0,
+   "apres": [
+    "ti_brique_nether"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:foundry/alloyer",
+     "Fabriquer un alliageur"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "5 briques calcinées et une jauge calcinée. Mélange les liquides des réservoirs collés autour de lui, sans fonderie"
+  },
+  {
+   "cle": "ti_table_brulee",
+   "repere": "La table et le bassin calcinés",
+   "icone": "modernfoundry:scorched_table",
+   "x": 59.5,
+   "y": 2.25,
+   "apres": [
+    "ti_alliageur"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:scorched_table",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:scorched_basin",
+     1
+    ],
+    [
+     "item",
+     "modernfoundry:scorched_faucet",
+     1
+    ]
+   ],
+   "xp": 25
+  },
+  {
+   "cle": "ti_sang_blaze",
+   "repere": "Le sang flamboyant",
+   "icone": "modernfoundry:blazing_blood_bucket",
+   "x": 59.5,
+   "y": -2.25,
+   "apres": [
+    "ti_alliageur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:foundry/blaze",
+     "Remplir un réservoir de sang flamboyant"
+    ]
+   ],
+   "xp": 50,
+   "note": "un blaze qui tombe dans la fonderie en donne. Le meilleur carburant : 1500°. Remplir un réservoir entier puis le ramasser"
+  },
+  {
+   "cle": "ti_cinderslime",
+   "repere": "Le scorieslime",
+   "icone": "modernfoundry:cinderslime_ingot",
+   "x": 61.5,
+   "y": -2.25,
+   "apres": [
+    "ti_sang_blaze"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:cinderslime_ingot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "note": "or, ichor et brique calcinée fondus ensemble"
+  },
+  {
+   "cle": "ti_encyclopedie",
+   "repere": "L'encyclopédie",
+   "icone": "modernfoundry:encyclopedia",
+   "x": 61.5,
+   "y": 2.25,
+   "apres": [
+    "ti_table_brulee"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:foundry/encyclopedia",
+     "Avoir l'encyclopédie"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "tous les livres en un. Elle est aussi dans le Tome akashique"
+  },
+  {
+   "cle": "ti_extendo",
+   "repere": "Le bras rallongé",
+   "icone": "create:extendo_grip",
+   "x": 55,
+   "y": 7.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:extendo_grip",
+     2
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "2 extensions de bras, une petite et une grande roue dentée sur un plastron. 3 blocs de portée en plus, mais les attaques font moitié moins de dégâts. Prend 2 emplacements"
+  },
+  {
+   "cle": "ti_dorsal",
+   "repere": "Le réservoir d'air sur le plastron",
+   "icone": "create:copper_backtank",
+   "x": 57,
+   "y": 7.5,
+   "apres": [
+    "ti_extendo"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 25,
+   "facultative": true,
+   "note": "plaque de laiton, courroie, plaque de fer et alliage d'andésite. Prend l'emplacement de capacité"
+  },
+  {
+   "cle": "ti_broyage",
+   "repere": "La pioche qui broie",
+   "icone": "create:crushing_wheel",
+   "x": 59,
+   "y": 7.5,
+   "apres": [
+    "ti_dorsal"
+   ],
+   "taches": [
+    [
+     "item",
+     "create:crushing_wheel",
+     2
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "note": "2 roues de broyage, un lingot et 2 roues dentées sur une pioche : les minerais sortent déjà broyés. 25 % moins rapide"
+  },
+  {
+   "cle": "ti_foundry_controleur",
+   "repere": "Le contrôleur de la grande fonderie",
+   "icone": "modernfoundry:foundry_controller",
+   "x": 66.5,
+   "y": 0,
+   "apres": [
+    "ti_alliageur",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:foundry_controller",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "même nom en jeu que l'autre contrôleur, mais en briques calcinées : un bloc de briques calcinées dans le bassin, et un bloc entier d'obsidienne fondue dessus. L'obsidienne se fait aussi dans l'alliageur avec de l'eau et de la lave"
+  },
+  {
+   "cle": "ti_foundry",
+   "repere": "Allumer la grande fonderie",
+   "icone": "modernfoundry:foundry_controller",
+   "x": 69,
+   "y": 0,
+   "apres": [
+    "ti_foundry_controleur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:foundry/structure",
+     "Ouvrir une grande fonderie qui marche"
+    ]
+   ],
+   "xp": 120,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "même forme que la fonderie, tout en briques calcinées. Elle ne fait pas les alliages, mais chaque minerai donne en plus un second liquide : du diamant avec le cobalt, par exemple"
+  },
+  {
+   "cle": "ti_manyullyn",
+   "repere": "La manyulline",
+   "icone": "modernfoundry:manyullyn_ingot",
+   "x": 71.5,
+   "y": -1.25,
+   "apres": [
+    "ti_foundry"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:manyullyn_ingot",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "3 cobalts pour 1 débris antique, fondus dans la fonderie. Le débris fond à 1175° : sang flamboyant obligatoire"
+  },
+  {
+   "cle": "ti_hepatizon",
+   "repere": "L'hépatizon",
+   "icone": "modernfoundry:hepatizon_ingot",
+   "x": 71.5,
+   "y": -3.25,
+   "apres": [
+    "ti_manyullyn"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:hepatizon_ingot",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "2 cuivres, 1 cobalt et 1 quartz"
+  },
+  {
+   "cle": "ti_reine",
+   "repere": "Le reineslime",
+   "icone": "modernfoundry:queens_slime_ingot",
+   "x": 71.5,
+   "y": 1.25,
+   "apres": [
+    "ti_foundry"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:queens_slime_ingot",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "1 cobalt, 1 or et 1 crème de magma"
+  },
+  {
+   "cle": "ti_metaux_p3",
+   "repere": "Les métaux du palier 3",
+   "icone": "betterend:thallasium_ingot",
+   "x": 73.5,
+   "y": -3.25,
+   "apres": [
+    "ti_hepatizon"
+   ],
+   "taches": [
+    [
+     "item",
+     "betterend:thallasium_ingot",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "nethersteel, pyrium, cloggrum, froststeel, utherium, thallasium, terminite, aeternium… se taillent au fabricant de pièces"
+  },
+  {
+   "cle": "ti_maitre",
+   "repere": "Le maître des matériaux",
+   "icone": "modernfoundry:manyullyn_ingot",
+   "x": 75.5,
+   "y": -3.25,
+   "apres": [
+    "ti_metaux_p3"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/material_master",
+     "Avoir eu un outil dans chaque matériau demandé"
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "facultative": true,
+   "note": "le succès montre la liste des matériaux dans l'écran des progrès"
+  },
+  {
+   "cle": "ti_netherite",
+   "repere": "Un outil qui mine tout",
+   "icone": "minecraft:netherite_ingot",
+   "x": 73.5,
+   "y": -1.25,
+   "apres": [
+    "ti_manyullyn"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:tools/netherite_tier",
+     "Avoir un outil du niveau de la netherite"
+    ]
+   ],
+   "xp": 60
+  },
+  {
+   "cle": "ti_lanternes",
+   "repere": "Un stock de lanternes hors de prix",
+   "icone": "modernfoundry:scorched_lantern",
+   "x": 75.5,
+   "y": -1.25,
+   "apres": [
+    "ti_netherite"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:foundry/manyullyn_lanterns",
+     "Avoir 64 lanternes remplies de manyulline"
+    ]
+   ],
+   "xp": 150,
+   "facultative": true,
+   "note": "64 lanternes, chacune remplie de 50 unités de manyulline fondue. Pour le plaisir"
+  },
+  {
+   "cle": "ti_ile_ender",
+   "repere": "L'île d'ender",
+   "icone": "modernfoundry:ender_slime_ball",
+   "x": 69,
+   "y": 3.5,
+   "apres": [
+    "ti_foundry"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/ender_island",
+     "Trouver l'île d'ender"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "dans l'End, sur les îles extérieures. Terrains neufs seulement"
+  },
+  {
+   "cle": "ti_cristal_ender",
+   "repere": "Les géodes d'ender",
+   "icone": "modernfoundry:ender_slime_crystal",
+   "x": 71.5,
+   "y": 3.5,
+   "apres": [
+    "ti_ile_ender"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:ender_slime_crystal",
+     4
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "note": "dans l'End. Le cristal violet et l'éponge mouillée récupèrent n'importe quelle amélioration"
+  },
+  {
+   "cle": "ti_slimes",
+   "repere": "Tous les slimes",
+   "icone": "modernfoundry:ender_slime_ball",
+   "x": 73.5,
+   "y": 3.5,
+   "apres": [
+    "ti_cristal_ender"
+   ],
+   "taches": [
+    [
+     "succes",
+     "modernfoundry:world/slime_collector",
+     "Avoir eu chaque sorte de boule de slime"
+    ]
+   ],
+   "xp": 80,
+   "facultative": true
+  },
+  {
+   "cle": "ti_incassable",
+   "repere": "L'outil incassable",
+   "icone": "minecraft:shulker_shell",
+   "x": 80.5,
+   "y": 0,
+   "apres": [
+    "ti_foundry",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:shulker_shell",
+     2
+    ],
+    [
+     "item",
+     "minecraft:dragon_breath",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_ingot",
+     2
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "2 carapaces de shulker, un souffle de dragon et 2 netherites. L'outil ne s'use plus jamais. Prend l'emplacement de capacité"
+  },
+  {
+   "cle": "ti_ailes",
+   "repere": "Des ailes sur le plastron",
+   "icone": "minecraft:elytra",
+   "x": 82.75,
+   "y": -1.25,
+   "apres": [
+    "ti_incassable"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:elytra",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "une paire d'élytres dans l'atelier avec un plastron Tinkers. Prend 2 emplacements de capacité : il faut en gagner un"
+  },
+  {
+   "cle": "ti_slimelytra",
+   "repere": "Les ailes de slime",
+   "icone": "modernfoundry:slime_wings",
+   "x": 82.75,
+   "y": 1.25,
+   "apres": [
+    "ti_incassable"
+   ],
+   "taches": [
+    [
+     "item",
+     "modernfoundry:slime_wings",
+     1
+    ]
+   ],
+   "xp": 150,
+   "facultative": true,
+   "note": "une paire d'élytres dans le bassin, et du slime fondu versé dessus"
+  },
+  {
+   "cle": "ti_metaux_p4",
+   "repere": "Les matériaux du palier 4",
+   "icone": "aether:zanite_gemstone",
+   "x": 85,
+   "y": 0,
+   "apres": [
+    "ti_ailes"
+   ],
+   "taches": [
+    [
+     "item",
+     "aether:zanite_gemstone",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "zanite, gravitite, acier tyrien, deepsilver, golem steel, aethersent… se taillent au fabricant de pièces"
+  },
+  {
+   "cle": "ti_fin",
+   "repere": "L'outil parfait",
+   "icone": "modernfoundry:encyclopedia",
+   "x": 87.5,
+   "y": 0,
+   "apres": [
+    "ti_metaux_p4"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 300,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "un outil au niveau 5, avec tous ses emplacements remplis"
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 50,
+   "y": 0
+  },
+  {
+   "quete": "p_palier2",
+   "x": 52.5,
+   "y": 7.5
+  },
+  {
+   "quete": "p_palier3",
+   "x": 64,
+   "y": 0
+  },
+  {
+   "quete": "p_palier4",
+   "x": 78,
+   "y": 0
+  }
+ ]
+}

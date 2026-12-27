@@ -1,0 +1,6137 @@
+{
+	id: "1E37C85E43D6BD0F"
+	filename: "tinkers"
+	group: "3573318901C42FF5"
+	order_index: 4
+	icon: {
+		id: "modernfoundry:tinker_station"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "105A8F5FD5EFA23C"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:materials_and_you"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "289A157274EFF99E"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "136471751C024F89"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "05C601A70DD9441B"
+			x: 2.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:pattern"
+				count: 1
+			}
+			dependencies: [
+				"105A8F5FD5EFA23C"
+			]
+			tasks: [
+				{
+					id: "516DBB6C21EFB9F4"
+					type: "item"
+					item: {
+						id: "modernfoundry:pattern"
+						count: 1
+					}
+					count: 6L
+				}
+			]
+			rewards: [
+				{
+					id: "6B5053E5DBBDFBC5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "31BEF12423262CB4"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7EA3541D1F250B5B"
+			x: 4.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:part_builder"
+				count: 1
+			}
+			dependencies: [
+				"05C601A70DD9441B"
+			]
+			tasks: [
+				{
+					id: "4245900CFDBEF240"
+					type: "item"
+					item: {
+						id: "modernfoundry:part_builder"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "48CD63573D077CFA"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "1E5D5FB179C8B13F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "282B24BD08048C9C"
+			x: 6.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:pick_head"
+				count: 1
+			}
+			dependencies: [
+				"7EA3541D1F250B5B"
+			]
+			tasks: [
+				{
+					id: "034029F3DA635DB7"
+					type: "advancement"
+					advancement: "modernfoundry:tools/make_part"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "73FC0CDD3899FDDC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "11CF9361147935F2"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4F96418B53051904"
+			x: 8.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:tinker_station"
+				count: 1
+			}
+			dependencies: [
+				"282B24BD08048C9C"
+			]
+			tasks: [
+				{
+					id: "4CD75D492A1D650C"
+					type: "item"
+					item: {
+						id: "modernfoundry:tinker_station"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E2F2D1497A13AA1"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "07698C318B67FD2E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "66F95786DDA0F55E"
+			x: 11.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:pickaxe"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"4F96418B53051904"
+			]
+			tasks: [
+				{
+					id: "473C67B8E4A65B6A"
+					type: "item"
+					item: {
+						id: "modernfoundry:pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "271E6E6F15CF719F"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "59E05E2016F773F4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2C47AFABC906FA97"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "14CE3EC68693152C"
+			x: 4.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:crafting_station"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"05C601A70DD9441B"
+			]
+			tasks: [
+				{
+					id: "2339193EB992B890"
+					type: "item"
+					item: {
+						id: "modernfoundry:crafting_station"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4771F72EB5FF2EB0"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "63DCC58115F6009F"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "308BBEB2B35BA844"
+			x: 6.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:part_chest"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"7EA3541D1F250B5B"
+			]
+			tasks: [
+				{
+					id: "136388716128ED39"
+					type: "item"
+					item: {
+						id: "modernfoundry:part_chest"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7974897E2F061DBC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "4E1C28014817617E"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "58E6148BE61FC698"
+			x: 8.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:tinkers_chest"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4F96418B53051904"
+			]
+			tasks: [
+				{
+					id: "7AFCF27DD90570AC"
+					type: "item"
+					item: {
+						id: "modernfoundry:tinkers_chest"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1CB3AC39FD73D5AC"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3399E26B9928ECF0"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "691954C3897E008A"
+			x: 11.0d
+			y: -2.75d
+			icon: {
+				id: "modernfoundry:hand_axe"
+				count: 1
+			}
+			dependencies: [
+				"66F95786DDA0F55E"
+			]
+			tasks: [
+				{
+					id: "54F2F271ADE0D66F"
+					type: "item"
+					item: {
+						id: "modernfoundry:hand_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "60F936394B5769B9"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "17C9BE7A91716800"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "189C4F6E263A2290"
+			x: 13.0d
+			y: -2.75d
+			icon: {
+				id: "modernfoundry:mattock"
+				count: 1
+			}
+			dependencies: [
+				"691954C3897E008A"
+			]
+			tasks: [
+				{
+					id: "5E51B3814BDCDFEC"
+					type: "item"
+					item: {
+						id: "modernfoundry:mattock"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5DD457FE7531C1FE"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "6EE6B0AC1E656BB9"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7A9779BA582564A5"
+			x: 15.0d
+			y: -2.75d
+			icon: {
+				id: "modernfoundry:pickadze"
+				count: 1
+			}
+			dependencies: [
+				"189C4F6E263A2290"
+			]
+			tasks: [
+				{
+					id: "04FF329D95CDBA4E"
+					type: "item"
+					item: {
+						id: "modernfoundry:pickadze"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6EEA84BF9A913031"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "62165BD9CD56BB92"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2E16D7A6BDFF5C20"
+			x: 17.0d
+			y: -2.75d
+			icon: {
+				id: "modernfoundry:kama"
+				count: 1
+			}
+			dependencies: [
+				"7A9779BA582564A5"
+			]
+			tasks: [
+				{
+					id: "3C7A6429CA296CB3"
+					type: "item"
+					item: {
+						id: "modernfoundry:kama"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0507E1263437EF08"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3C78A09DA017B2B1"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4D84C0D0C5CA6A9B"
+			x: 11.0d
+			y: -5.0d
+			icon: {
+				id: "modernfoundry:sword"
+				count: 1
+			}
+			dependencies: [
+				"691954C3897E008A"
+			]
+			tasks: [
+				{
+					id: "28142241D76F3A01"
+					type: "item"
+					item: {
+						id: "modernfoundry:sword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "17C6B627FD2D0928"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7A948299E850F4C3"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7EB6208312073D36"
+			x: 13.0d
+			y: -5.0d
+			icon: {
+				id: "modernfoundry:dagger"
+				count: 1
+			}
+			dependencies: [
+				"4D84C0D0C5CA6A9B"
+			]
+			tasks: [
+				{
+					id: "36E3E519B8B59CDA"
+					type: "item"
+					item: {
+						id: "modernfoundry:dagger"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "79EE2400EEC2084C"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "36F5A58B640F7DB2"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "59796C299FEE4B48"
+			x: 19.0d
+			y: -3.75d
+			icon: {
+				id: "modernfoundry:tinker_station"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"2E16D7A6BDFF5C20"
+				"7EB6208312073D36"
+			]
+			dep_line_visibility: {
+				7EB6208312073D36: false
+			}
+			tasks: [
+				{
+					id: "68B61C5C615A82C8"
+					type: "advancement"
+					advancement: "modernfoundry:tools/tool_smith"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "47745FAC27172793"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "503AD486607225B3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5B9A96F251096D89"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "63C4704E42DF4F29"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0188D8919C8382EE"
+			x: 11.0d
+			y: -7.25d
+			icon: {
+				id: "modernfoundry:crossbow"
+				count: 1
+			}
+			dependencies: [
+				"4D84C0D0C5CA6A9B"
+			]
+			tasks: [
+				{
+					id: "395650EFFBC7598F"
+					type: "item"
+					item: {
+						id: "modernfoundry:crossbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D1465EDE117B3FE"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5AA2DE3A7BF4EB64"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4154388A6DFC4893"
+			x: 13.0d
+			y: -7.25d
+			icon: {
+				id: "modernfoundry:arrow"
+				count: 1
+			}
+			dependencies: [
+				"0188D8919C8382EE"
+			]
+			tasks: [
+				{
+					id: "43168DAB279FFAAB"
+					type: "item"
+					item: {
+						id: "modernfoundry:arrow"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "7DE8D55487D82C7F"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "508E2151727CD33F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55C857630C087948"
+			x: 15.0d
+			y: -7.25d
+			icon: {
+				id: "modernfoundry:shuriken"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4154388A6DFC4893"
+			]
+			tasks: [
+				{
+					id: "36F4D7799B02D201"
+					type: "item"
+					item: {
+						id: "modernfoundry:shuriken"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2257E77A79DE07F5"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "16E1C6083B669C98"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2E7DA400A499FD5C"
+			x: 17.0d
+			y: -7.25d
+			icon: {
+				id: "modernfoundry:throwing_axe"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"55C857630C087948"
+			]
+			tasks: [
+				{
+					id: "5D8BE68E901E42B1"
+					type: "item"
+					item: {
+						id: "modernfoundry:throwing_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "51068066F9FC9B23"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3C0C6D590CA8B8F9"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7D847A41D0F90213"
+			x: 13.0d
+			y: -9.25d
+			icon: {
+				id: "modernfoundry:fishing_rod"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0188D8919C8382EE"
+			]
+			tasks: [
+				{
+					id: "61454F2CFB2AC944"
+					type: "item"
+					item: {
+						id: "modernfoundry:fishing_rod"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4CEBAEDE8CA544FD"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "7FE6BA00BB44058D"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "25F2D4DAD00DB4D7"
+			x: 15.0d
+			y: -9.25d
+			icon: {
+				id: "modernfoundry:crossbow"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4154388A6DFC4893"
+			]
+			tasks: [
+				{
+					id: "55DB2A399DA3F2F6"
+					type: "advancement"
+					advancement: "modernfoundry:tools/perfect_aim"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "03271B6F03CFC048"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1B3D9870063089FB"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2EDA21F414D09112"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7848F6F9F55E79BD"
+			x: 11.0d
+			y: 2.75d
+			icon: {
+				id: "modernfoundry:repair_kit"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"66F95786DDA0F55E"
+			]
+			tasks: [
+				{
+					id: "49859C87528A70DA"
+					type: "item"
+					item: {
+						id: "modernfoundry:repair_kit"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "494637A55FB61A63"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "483E739537966507"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "110F1DB4E1F37DA2"
+			x: 11.0d
+			y: 5.0d
+			icon: {
+				id: "modernfoundry:tool_handle"
+				count: 1
+			}
+			dependencies: [
+				"7848F6F9F55E79BD"
+			]
+			tasks: [
+				{
+					id: "68466A7D9A989E82"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "180A4970484E2270"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "297096DCA905DCFB"
+			x: 11.0d
+			y: 7.25d
+			icon: {
+				id: "minecraft:experience_bottle"
+				count: 1
+			}
+			dependencies: [
+				"110F1DB4E1F37DA2"
+			]
+			tasks: [
+				{
+					id: "25658CCBD0164DE1"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "34A35886167A891F"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "06734FD3BFA9E94E"
+			x: 11.0d
+			y: 9.25d
+			icon: {
+				id: "modernfoundry:tinker_station"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"297096DCA905DCFB"
+			]
+			tasks: [
+				{
+					id: "63CBA3E634924A3C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6D49E94D38DC862B"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "54C047FB197A5544"
+			x: 13.5d
+			y: 3.75d
+			icon: {
+				id: "minecraft:redstone"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"7848F6F9F55E79BD"
+			]
+			tasks: [
+				{
+					id: "006225EC50F1A793"
+					type: "advancement"
+					advancement: "modernfoundry:tools/modified"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5ACD5C533DFEB4E0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "24903F22296FD928"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "31DF5ADBF581DE25"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5E47CE769A25D334"
+			x: 15.5d
+			y: 3.75d
+			icon: {
+				id: "minecraft:redstone_block"
+				count: 1
+			}
+			dependencies: [
+				"54C047FB197A5544"
+			]
+			tasks: [
+				{
+					id: "1823EDAA6A791895"
+					type: "item"
+					item: {
+						id: "minecraft:redstone"
+						count: 1
+					}
+					count: 45L
+				}
+			]
+			rewards: [
+				{
+					id: "590F9F8D689288F8"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "5E597270378F01F5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "12671A78DD16AA28"
+			x: 17.5d
+			y: 3.75d
+			icon: {
+				id: "minecraft:emerald"
+				count: 1
+			}
+			dependencies: [
+				"5E47CE769A25D334"
+			]
+			tasks: [
+				{
+					id: "7C883C999342D758"
+					type: "item"
+					item: {
+						id: "minecraft:diamond"
+						count: 1
+					}
+				}
+				{
+					id: "41002794C6BA4B61"
+					type: "item"
+					item: {
+						id: "minecraft:emerald"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75D31ED796BD4A78"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "0058AF24D32CF28E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7A5AAE7A0DAD3E89"
+			x: 15.5d
+			y: 5.75d
+			icon: {
+				id: "minecraft:lapis_block"
+				count: 1
+			}
+			dependencies: [
+				"54C047FB197A5544"
+			]
+			tasks: [
+				{
+					id: "6AAE0FEB25F6CF66"
+					type: "item"
+					item: {
+						id: "minecraft:lapis_block"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "59B3E0952E409F91"
+					type: "item"
+					item: {
+						id: "minecraft:copper_ingot"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "5A99D9B20D434851"
+					type: "item"
+					item: {
+						id: "minecraft:cornflower"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3736E921432D35D8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "67887EAFF77C541E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5736D7BE65B8AF44"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "307B37C4EC616BC9"
+			x: 17.5d
+			y: 5.75d
+			icon: {
+				id: "minecraft:compass"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"7A5AAE7A0DAD3E89"
+			]
+			tasks: [
+				{
+					id: "57700DAA2235145D"
+					type: "item"
+					item: {
+						id: "minecraft:compass"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "011F8465CC895009"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "3D67B9922A24D474"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2741B3532A025345"
+			x: 13.5d
+			y: 5.75d
+			icon: {
+				id: "minecraft:writable_book"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"54C047FB197A5544"
+			]
+			tasks: [
+				{
+					id: "24615A822BBA5BC2"
+					type: "advancement"
+					advancement: "modernfoundry:tools/upgrade_slots"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "24ABDA3EDBA1E4B4"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "157F0D9F1E4D7D17"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5E317BF774D2F756"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "637A614A98B29652"
+			x: 38.5d
+			y: -3.0d
+			icon: {
+				id: "modernfoundry:silky_cloth"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5C1A73414C14F63D"
+			]
+			tasks: [
+				{
+					id: "60C1ED6B7676A73A"
+					type: "item"
+					item: {
+						id: "modernfoundry:silky_cloth"
+						count: 1
+					}
+					count: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "138BB3342F1FDFAC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "3A5C52163262D652"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "355538E72D40315F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6FEB5E123C18EF9E"
+			x: 14.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:grout"
+				count: 1
+			}
+			dependencies: [
+				"66F95786DDA0F55E"
+			]
+			tasks: [
+				{
+					id: "4461F8E2860410B2"
+					type: "item"
+					item: {
+						id: "modernfoundry:grout"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "414BE6DFB10E246E"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "7AC6F2827E2AEAA3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "02AAEC0A164262B1"
+			x: 16.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:seared_brick"
+				count: 1
+			}
+			dependencies: [
+				"6FEB5E123C18EF9E"
+			]
+			tasks: [
+				{
+					id: "5DDE1A694BAEC2AF"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_brick"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "36A9CD3A3C0AB92C"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "0326D84DBBD548D8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2954C34AA3384D13"
+			x: 18.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:seared_melter"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"02AAEC0A164262B1"
+			]
+			tasks: [
+				{
+					id: "36DF148080C08D92"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/melter"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "59D94261948C373A"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "344A5C6E34883FF0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0707808F2F3B8C45"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "596F9A97D770B2DC"
+			x: 18.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_heater"
+				count: 1
+			}
+			dependencies: [
+				"2954C34AA3384D13"
+			]
+			tasks: [
+				{
+					id: "6CABE74A1A5360BC"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_heater"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A8208D015EC97F2"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "2BF42034A55FC3FF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3062B6BED9E707C8"
+			x: 20.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_fuel_tank"
+				count: 1
+			}
+			dependencies: [
+				"596F9A97D770B2DC"
+			]
+			tasks: [
+				{
+					id: "1CAEB5894A8609DA"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_fuel_tank"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6D373E17FFDA7D62"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "535857A80B1DE995"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "768D1A13AD3B7557"
+			x: 21.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:seared_table"
+				count: 1
+			}
+			dependencies: [
+				"2954C34AA3384D13"
+			]
+			tasks: [
+				{
+					id: "3AEEDF95F75A091D"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_table"
+						count: 1
+					}
+				}
+				{
+					id: "429F5AA17CB9481A"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_faucet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "62039E3FB9D1BD62"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6A4AD8B702B935A1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6813962B80214444"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1E82283B5AB1B522"
+			x: 22.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_basin"
+				count: 1
+			}
+			dependencies: [
+				"768D1A13AD3B7557"
+			]
+			tasks: [
+				{
+					id: "61A26B0BFC78E791"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_basin"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "637E1FCEA6ABA24B"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "70A452C8D672AB43"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "46F9C618FE8519D4"
+			x: 24.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_channel"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1E82283B5AB1B522"
+			]
+			tasks: [
+				{
+					id: "3EFF1482C21CB309"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_channel"
+						count: 1
+					}
+					count: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "041237A9B731C04D"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "0467767AEE2414A6"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "60B246D8514BA213"
+			x: 23.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:pick_head_sand_cast"
+				count: 1
+			}
+			dependencies: [
+				"768D1A13AD3B7557"
+			]
+			tasks: [
+				{
+					id: "5AED886DE0550D34"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/sand_casting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5DC8CF7E308CE51C"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "60A4412855399618"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "03E3136C1C5C8F47"
+			x: 25.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:pick_head_cast"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"60B246D8514BA213"
+			]
+			tasks: [
+				{
+					id: "60AF0D58B626570D"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/gold_casting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "756F04912D86D900"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "73E100774CE33CE6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6BA5B0E2227D4CEA"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1ADB548D6029669D"
+			x: 27.0d
+			y: 1.75d
+			icon: {
+				id: "modernfoundry:ingot_cast"
+				count: 1
+			}
+			dependencies: [
+				"03E3136C1C5C8F47"
+			]
+			tasks: [
+				{
+					id: "49CC2A55B985CEA2"
+					type: "item"
+					item: {
+						id: "modernfoundry:ingot_cast"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7141D7C1B7B0B21A"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "18574987BD96CA4D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "554D48520ACD0BBD"
+			x: 29.0d
+			y: 1.75d
+			icon: {
+				id: "modernfoundry:cast_chest"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1ADB548D6029669D"
+			]
+			tasks: [
+				{
+					id: "234744CFCE33980B"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/cast_collector"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "06D09D44B16976CC"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0386BAB74311E5A8"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0F63597B9C3A4382"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "741EA5B3F053CE47"
+			x: 27.0d
+			y: -0.25d
+			icon: {
+				id: "modernfoundry:pick_head"
+				count: 1
+			}
+			dependencies: [
+				"03E3136C1C5C8F47"
+			]
+			tasks: [
+				{
+					id: "50C3C6D6401C683A"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "08147B4D7CB50ADD"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "5C95C95CCB34A17A"
+			x: 29.0d
+			y: -0.25d
+			icon: {
+				id: "modernfoundry:mighty_smelting"
+				count: 1
+			}
+			dependencies: [
+				"741EA5B3F053CE47"
+			]
+			tasks: [
+				{
+					id: "65C809A48370562A"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/mighty_smelting"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4EEBBEBA93B41467"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "2D897604068B4029"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B12B9E2C20C0897"
+			x: 31.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:smeltery_controller"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"5C95C95CCB34A17A"
+			]
+			tasks: [
+				{
+					id: "7A9B666CFF09E588"
+					type: "item"
+					item: {
+						id: "modernfoundry:smeltery_controller"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "05A9E4A21E52562A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0BEB077395538BA7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5FE0FA110F93ECF1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "55E835B953E4EB03"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "455ED12B1973E46E"
+			x: 31.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_bricks"
+				count: 1
+			}
+			dependencies: [
+				"0B12B9E2C20C0897"
+			]
+			tasks: [
+				{
+					id: "17483322879019FE"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_bricks"
+						count: 1
+					}
+					count: 16L
+				}
+				{
+					id: "0EA8A0BB170AD791"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_fuel_tank"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "229D8B5C649A5C11"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "00B2A2A1DDB83DC5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "12D8425BA24C6ABC"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5EBFE7BBA1D4E744"
+			x: 33.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_drain"
+				count: 1
+			}
+			dependencies: [
+				"455ED12B1973E46E"
+			]
+			tasks: [
+				{
+					id: "680C586B79678675"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_drain"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "75DFF4023A5E2C42"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "378406235561BA2C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "042B0D8A2ACC6B64"
+			x: 35.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:seared_chute"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5EBFE7BBA1D4E744"
+			]
+			tasks: [
+				{
+					id: "1549D7542FE289D8"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_chute"
+						count: 1
+					}
+				}
+				{
+					id: "67CDE9D953DF70B9"
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_duct"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1C69CBEBBC6B9047"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4FC530D8DD766870"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5585205ED486A31F"
+			x: 34.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:smeltery_controller"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"0B12B9E2C20C0897"
+				"5EBFE7BBA1D4E744"
+			]
+			tasks: [
+				{
+					id: "03904D737A899EF0"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/structure"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4AF8BCB720CC8D62"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0A1338804E2FD674"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6FE3A6871DAD7028"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5C1A73414C14F63D"
+			x: 36.5d
+			y: -1.0d
+			icon: {
+				id: "modernfoundry:rose_gold_ingot"
+				count: 1
+			}
+			dependencies: [
+				"5585205ED486A31F"
+			]
+			tasks: [
+				{
+					id: "5A7C2E7896EB7C92"
+					type: "item"
+					item: {
+						id: "modernfoundry:rose_gold_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0C41D9FB982224A6"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2C65F25BA0C12CCA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7CB2D5A71E4707B3"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5714158D82891886"
+			x: 36.5d
+			y: -3.0d
+			icon: {
+				id: "modernfoundry:amethyst_bronze_ingot"
+				count: 1
+			}
+			dependencies: [
+				"5585205ED486A31F"
+			]
+			tasks: [
+				{
+					id: "53AE317A21B777F6"
+					type: "item"
+					item: {
+						id: "modernfoundry:amethyst_bronze_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "21B265E137642CF5"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2E90CF65F649CE62"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2A36BFE66C2FFF1C"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0BB76996F2752E95"
+			x: 34.5d
+			y: -3.0d
+			icon: {
+				id: "modernfoundry:pig_iron_ingot"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5585205ED486A31F"
+			]
+			tasks: [
+				{
+					id: "218301FBC884DD1F"
+					type: "item"
+					item: {
+						id: "modernfoundry:pig_iron_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4BCEA87BDBD18F85"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2EB38232389B66F2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1104C2994C66BA74"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0ED683E7DFC946E9"
+			x: 20.5d
+			y: 4.25d
+			icon: {
+				id: "modernfoundry:nahuatl"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"3062B6BED9E707C8"
+			]
+			tasks: [
+				{
+					id: "4152963AAD23297B"
+					type: "item"
+					item: {
+						id: "modernfoundry:nahuatl"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16158BDE220EC970"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "0A622ADEDEF40654"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "38974C09F9F08FD6"
+			x: 39.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:tinkers_anvil"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"5C1A73414C14F63D"
+			]
+			tasks: [
+				{
+					id: "280D5A6CF127884D"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/tinkers_anvil"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "213E79C2E10C0E40"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7CE4102459085681"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2F056ED0DE00E23E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "17B9CA6C23582CA3"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4451E6DA7D30E866"
+			x: 41.5d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:sledge_hammer"
+				count: 1
+			}
+			dependencies: [
+				"38974C09F9F08FD6"
+			]
+			tasks: [
+				{
+					id: "2CABBF6939EAD3C9"
+					type: "item"
+					item: {
+						id: "modernfoundry:sledge_hammer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1ADACA65750E9AC4"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "6AA8FCF64F9C1C5C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5BA2CF09B1115BB0"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1813886DFE02FEFE"
+			x: 43.5d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:excavator"
+				count: 1
+			}
+			dependencies: [
+				"4451E6DA7D30E866"
+			]
+			tasks: [
+				{
+					id: "039723877F1A4FB0"
+					type: "item"
+					item: {
+						id: "modernfoundry:excavator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "09908A4D57E2E0A5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "100A61530150581F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "67B0BAFC50820D2A"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6E1CA3FA663601BC"
+			x: 45.5d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:vein_hammer"
+				count: 1
+			}
+			dependencies: [
+				"1813886DFE02FEFE"
+			]
+			tasks: [
+				{
+					id: "332119F8EF5ED2C4"
+					type: "item"
+					item: {
+						id: "modernfoundry:vein_hammer"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "19D7D4502E539457"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "415949A35410291E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "481B472C949D0C93"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29671894DE4199F1"
+			x: 41.5d
+			y: -4.25d
+			icon: {
+				id: "modernfoundry:broad_axe"
+				count: 1
+			}
+			dependencies: [
+				"4451E6DA7D30E866"
+			]
+			tasks: [
+				{
+					id: "0B597A40FE15CDAF"
+					type: "item"
+					item: {
+						id: "modernfoundry:broad_axe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "431621546004955E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "065EBEE58C2EE493"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3454E718296998DF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2822EC06FF17E52E"
+			x: 43.5d
+			y: -4.25d
+			icon: {
+				id: "modernfoundry:scythe"
+				count: 1
+			}
+			dependencies: [
+				"29671894DE4199F1"
+			]
+			tasks: [
+				{
+					id: "72D089732173AA8F"
+					type: "item"
+					item: {
+						id: "modernfoundry:scythe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5ECF638E13C734DC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6F8E5E3F2981418D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1F201B40BEF71181"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5F9ACE677811F26F"
+			x: 45.5d
+			y: -4.25d
+			icon: {
+				id: "modernfoundry:cleaver"
+				count: 1
+			}
+			dependencies: [
+				"2822EC06FF17E52E"
+			]
+			tasks: [
+				{
+					id: "471C252EFE951728"
+					type: "item"
+					item: {
+						id: "modernfoundry:cleaver"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "36834136AC82AB87"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "038FA2009CB625F9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "368AA2BB3DD3990B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C8EEF903EAF72D9"
+			x: 41.5d
+			y: -6.25d
+			icon: {
+				id: "modernfoundry:longbow"
+				count: 1
+			}
+			dependencies: [
+				"29671894DE4199F1"
+			]
+			tasks: [
+				{
+					id: "75DC7120BDF22CE3"
+					type: "item"
+					item: {
+						id: "modernfoundry:longbow"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6D7CF4CB0591250F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "68DF335573C074A9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6CA45E3FEC9A8151"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "468A10CA379315B7"
+			x: 43.5d
+			y: -6.25d
+			icon: {
+				id: "modernfoundry:javelin"
+				count: 1
+			}
+			dependencies: [
+				"2C8EEF903EAF72D9"
+			]
+			tasks: [
+				{
+					id: "0BE248CC5D16F738"
+					type: "item"
+					item: {
+						id: "modernfoundry:javelin"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E6EB55B50EBA33F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "08A705CB90D8DD76"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "275D925470EA9E04"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "464F25933DF429B2"
+			x: 48.0d
+			y: -3.25d
+			icon: {
+				id: "modernfoundry:tinkers_anvil"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			optional: true
+			dependencies: [
+				"6E1CA3FA663601BC"
+				"5F9ACE677811F26F"
+			]
+			tasks: [
+				{
+					id: "495330FD7B7D2772"
+					type: "advancement"
+					advancement: "modernfoundry:smeltery/tool_forge"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "14B2B2BFE7D832BE"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "71B4D6C1DE7135F8"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "11EB1173929FD46B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "014BC288560CEF4E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4058FE601C00F5B1"
+			x: 41.5d
+			y: 2.25d
+			icon: {
+				id: "tinkersweaponry:greatsword"
+				count: 1
+			}
+			dependencies: [
+				"38974C09F9F08FD6"
+			]
+			tasks: [
+				{
+					id: "0648AD27F35512CD"
+					type: "item"
+					item: {
+						id: "tinkersweaponry:greatsword"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AE0BE38870C2AAE"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "617BDE3969A61016"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "14CDCEFF3EA42C43"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2960D98D27961D25"
+			x: 43.5d
+			y: 2.25d
+			icon: {
+				id: "tinkersweaponry:lance"
+				count: 1
+			}
+			dependencies: [
+				"4058FE601C00F5B1"
+			]
+			tasks: [
+				{
+					id: "784456F1A1773B38"
+					type: "item"
+					item: {
+						id: "tinkersweaponry:lance"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "665000EC64BAFA00"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6C18C23B8E449587"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3A927A7D17C1935F"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "02279FDD28B1E1E7"
+			x: 45.5d
+			y: 2.25d
+			icon: {
+				id: "tinkersweaponry:pike"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2960D98D27961D25"
+			]
+			tasks: [
+				{
+					id: "0FCAE133857D3B68"
+					type: "item"
+					item: {
+						id: "tinkersweaponry:pike"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "68FE3E6137FE5CFC"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "0EA2CD285875C50E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "43A4E1926779DCD5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "19E4B05826CB4460"
+			x: 47.5d
+			y: 2.25d
+			icon: {
+				id: "tinkersweaponry:morningstar"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"02279FDD28B1E1E7"
+			]
+			tasks: [
+				{
+					id: "08D468AFBFC2BBCB"
+					type: "item"
+					item: {
+						id: "tinkersweaponry:morningstar"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "130270436FB37A59"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "5F54BDD259EE8968"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1AC56D5394B78D35"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2C9A95B05183C7B7"
+			x: 47.5d
+			y: -5.75d
+			icon: {
+				id: "modernfoundry:cleaver"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5F9ACE677811F26F"
+			]
+			tasks: [
+				{
+					id: "3FB4A88BAF8CC092"
+					type: "advancement"
+					advancement: "modernfoundry:tools/one_shot"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2F8F08DDC16B463C"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1FA811DC28699EE7"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2ED28669C01E9597"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2B0316D1AD34EA8B"
+			x: 37.0d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:modifier_worktable"
+				count: 1
+			}
+			dependencies: [
+				"5585205ED486A31F"
+			]
+			tasks: [
+				{
+					id: "2175A064F1D8CB98"
+					type: "item"
+					item: {
+						id: "modernfoundry:modifier_worktable"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E21FDEBD3075FFD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1B96E0FB6EB26E2C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7A2CCF71612A37CA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "77CB59A10AF06903"
+			x: 37.0d
+			y: 4.25d
+			icon: {
+				id: "modernfoundry:venom_bottle"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2B0316D1AD34EA8B"
+			]
+			tasks: [
+				{
+					id: "01F60907168B789C"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "49214E942B253D1D"
+					type: "xp"
+					xp: 15
+				}
+			]
+		}
+		{
+			id: "551F2E38FCA66F75"
+			x: 27.0d
+			y: 4.25d
+			icon: {
+				id: "modernfoundry:travelers_chestplate"
+				count: 1
+			}
+			dependencies: [
+				"1ADB548D6029669D"
+			]
+			tasks: [
+				{
+					id: "53E32D5F7B779816"
+					type: "advancement"
+					advancement: "modernfoundry:tools/travelers_gear"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "3D4DDF405310D9EA"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "398FE4745A620A47"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5DB0D19E94D188A9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "00F1FC6B16DCD5F8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2240DCF84DE910DE"
+			x: 25.0d
+			y: 4.25d
+			icon: {
+				id: "modernfoundry:travelers_shield"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"551F2E38FCA66F75"
+			]
+			tasks: [
+				{
+					id: "279573224A90ED01"
+					type: "item"
+					item: {
+						id: "modernfoundry:travelers_shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "319E57679D1AF5BB"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4C4E23DF47F51319"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "62C6FDA73F79565E"
+			x: 29.0d
+			y: 4.25d
+			icon: {
+				id: "modernfoundry:maille"
+				count: 1
+			}
+			dependencies: [
+				"551F2E38FCA66F75"
+			]
+			tasks: [
+				{
+					id: "339FCB904B130D41"
+					type: "item"
+					item: {
+						id: "modernfoundry:maille"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "776B6A54F2E42047"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "67439740C34F7581"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "775F31FD59E38CD8"
+			x: 31.0d
+			y: 5.25d
+			icon: {
+				id: "modernfoundry:chestplate_plating_sand_cast"
+				count: 1
+			}
+			dependencies: [
+				"62C6FDA73F79565E"
+			]
+			tasks: [
+				{
+					id: "0563F7E442C03D14"
+					type: "item"
+					item: {
+						id: "modernfoundry:chestplate_plating_sand_cast"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4ACDADF089EB69E2"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "7F9626C630DE411B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "31C880D6A407848E"
+			x: 33.5d
+			y: 5.25d
+			icon: {
+				id: "modernfoundry:plate_chestplate"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"775F31FD59E38CD8"
+			]
+			tasks: [
+				{
+					id: "2AAFF9B93E84E58B"
+					type: "item"
+					item: {
+						id: "modernfoundry:plate_helmet"
+						count: 1
+					}
+				}
+				{
+					id: "3C8208D80D208A60"
+					type: "item"
+					item: {
+						id: "modernfoundry:plate_chestplate"
+						count: 1
+					}
+				}
+				{
+					id: "7AFB5349DDEFB049"
+					type: "item"
+					item: {
+						id: "modernfoundry:plate_leggings"
+						count: 1
+					}
+				}
+				{
+					id: "2A4B7797B7DF4542"
+					type: "item"
+					item: {
+						id: "modernfoundry:plate_boots"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7D9C6B44F4F59ECE"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3AFCEE1EB94D999D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "065288697B85BF4A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1BFD22DED73A688C"
+			x: 35.5d
+			y: 5.25d
+			icon: {
+				id: "modernfoundry:plate_shield"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"31C880D6A407848E"
+			]
+			tasks: [
+				{
+					id: "6ED1454B32BC4765"
+					type: "item"
+					item: {
+						id: "modernfoundry:plate_shield"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14AB29214DE0F016"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "09BBCAED45611A9B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "736FFAB166519FBA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "068047A63271F7A2"
+			x: 33.5d
+			y: 7.5d
+			icon: {
+				id: "modernfoundry:iron_reinforcement"
+				count: 1
+			}
+			dependencies: [
+				"31C880D6A407848E"
+			]
+			tasks: [
+				{
+					id: "771AAF7C94269B4B"
+					type: "item"
+					item: {
+						id: "modernfoundry:iron_reinforcement"
+						count: 1
+					}
+					count: 5L
+				}
+			]
+			rewards: [
+				{
+					id: "78D20DA3FC7DAA0B"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "1FCD930C444CF667"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1A5AB5DB24DEE3D7"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0FE35F97192B3D1C"
+			x: 31.5d
+			y: 7.5d
+			icon: {
+				id: "minecraft:sugar"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"068047A63271F7A2"
+			]
+			tasks: [
+				{
+					id: "52AFE4DD4B3D4FBE"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "5FC78288129A6B41"
+					type: "xp"
+					xp: 10
+				}
+			]
+		}
+		{
+			id: "3334EA513ED98BD2"
+			x: 14.0d
+			y: -12.0d
+			icon: {
+				id: "modernfoundry:sky_slime_ball"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"105A8F5FD5EFA23C"
+			]
+			dep_line_visibility: {
+				105A8F5FD5EFA23C: false
+			}
+			tasks: [
+				{
+					id: "4414F264497C7457"
+					type: "kill"
+					entity: "modernfoundry:sky_slime"
+					value: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "667F69525E43E73F"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "65182047CEA2A1F8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "098B69C319C2C2A0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "73584414D789E7CC"
+			x: 16.25d
+			y: -12.0d
+			icon: {
+				id: "modernfoundry:tinkers_gadgetry"
+				count: 1
+			}
+			dependencies: [
+				"3334EA513ED98BD2"
+			]
+			tasks: [
+				{
+					id: "593E3909526E3D48"
+					type: "advancement"
+					advancement: "modernfoundry:world/tinkers_gadgetry"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "30B8DA63F9E5CA69"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5B28D6A1E6291D30"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "549CC76EE110AA3E"
+			x: 18.5d
+			y: -12.0d
+			icon: {
+				id: "modernfoundry:sky_slime_sapling"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"73584414D789E7CC"
+			]
+			tasks: [
+				{
+					id: "5ADD52BAC071B328"
+					type: "advancement"
+					advancement: "modernfoundry:world/sky_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "09D5C3E203027600"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7CFCA463E66870AE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7398AD7E24A703D7"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2488DD74917448BD"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "75571E58A3C7DF61"
+			x: 20.75d
+			y: -13.0d
+			icon: {
+				id: "modernfoundry:earth_slime_crystal"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"549CC76EE110AA3E"
+			]
+			tasks: [
+				{
+					id: "11CB66B74254BE2C"
+					type: "advancement"
+					advancement: "modernfoundry:world/earth_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7272AD5E7153E609"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "1B60DA7C23707C62"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "582A3A0A980A4958"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2CBA3C2001D04008"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7691F733484EC9A3"
+			x: 22.75d
+			y: -13.0d
+			icon: {
+				id: "minecraft:clay"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"75571E58A3C7DF61"
+			]
+			tasks: [
+				{
+					id: "26EA56855FC9D1BE"
+					type: "advancement"
+					advancement: "modernfoundry:world/clay_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1334D8DF34EC387F"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "68020C2690393FEA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "577802421F9532F0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "303C2EEE399FDDB2"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1CC8927852C1E914"
+			x: 20.75d
+			y: -10.75d
+			icon: {
+				id: "modernfoundry:earth_slime_crystal"
+				count: 1
+			}
+			dependencies: [
+				"549CC76EE110AA3E"
+			]
+			tasks: [
+				{
+					id: "5CBD78844B365BBE"
+					type: "item"
+					item: {
+						id: "modernfoundry:earth_slime_crystal"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "6A8C18108D3297E0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "2A105525EB406570"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3BD4D9240BD0EE79"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0D8C8D7D1EB7FCDB"
+			x: 22.75d
+			y: -10.75d
+			icon: {
+				id: "modernfoundry:sky_slime_crystal"
+				count: 1
+			}
+			dependencies: [
+				"1CC8927852C1E914"
+			]
+			tasks: [
+				{
+					id: "72469023CAF70142"
+					type: "item"
+					item: {
+						id: "modernfoundry:sky_slime_crystal"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "2B6D2BD2C165A861"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0013230FBD238F3E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1D3C8BC3B781E767"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "25768F79743BF047"
+			x: 25.0d
+			y: -12.0d
+			icon: {
+				id: "modernfoundry:slimesteel_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"0D8C8D7D1EB7FCDB"
+				"5585205ED486A31F"
+			]
+			dep_line_visibility: {
+				5585205ED486A31F: false
+			}
+			tasks: [
+				{
+					id: "6EFB3917FCFBE9B6"
+					type: "item"
+					item: {
+						id: "modernfoundry:slimesteel_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5DFC498C83908C11"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "427175888DAA8901"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6A46425B1022505E"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "44A28607E68B9E05"
+			x: 27.25d
+			y: -13.0d
+			icon: {
+				id: "modernfoundry:slimesteel_reinforcement"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"25768F79743BF047"
+			]
+			tasks: [
+				{
+					id: "507EF1FD1352E9F1"
+					type: "item"
+					item: {
+						id: "modernfoundry:slimesteel_reinforcement"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1E393602FDBE4DDF"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "475FB20509096E24"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0AAFC8C7196E9776"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "453AD0B31FEE7E1C"
+			x: 27.25d
+			y: -10.75d
+			icon: {
+				id: "minecraft:piston"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"25768F79743BF047"
+			]
+			tasks: [
+				{
+					id: "4E579B1F74F1FEB8"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "64979A07AA31A481"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "4BB6F7714A04B588"
+			x: 29.5d
+			y: -12.0d
+			icon: {
+				id: "modernfoundry:slime_boots"
+				count: 1
+			}
+			dependencies: [
+				"25768F79743BF047"
+			]
+			tasks: [
+				{
+					id: "30800DCD010C5327"
+					type: "advancement"
+					advancement: "modernfoundry:world/slimesuit"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "6C42F3CEBBB44E3A"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "0EBD7E90EB59343D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0C8EC29AE46F60E2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5B5F6223D4F4C4FB"
+			x: 31.75d
+			y: -12.0d
+			icon: {
+				id: "minecraft:skeleton_skull"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4BB6F7714A04B588"
+			]
+			tasks: [
+				{
+					id: "677AF8FEF481E31B"
+					type: "advancement"
+					advancement: "modernfoundry:world/slimeskull"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "789FC2E46D971780"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "07921A18F073A9B3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1D3D7D4F90B2E534"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5765498B8295B6B3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "06B96B22876ECC05"
+			x: 29.5d
+			y: -14.25d
+			icon: {
+				id: "modernfoundry:piggy_backpack"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4BB6F7714A04B588"
+			]
+			tasks: [
+				{
+					id: "46468A12259CFE3B"
+					type: "advancement"
+					advancement: "modernfoundry:world/piggybackpack"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "4CEDA2093B6659CD"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "140F51C2BEC6F815"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "71702FBFBA873F0D"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4DEEFDEA61E246AB"
+			x: 31.75d
+			y: -14.25d
+			icon: {
+				id: "modernfoundry:sky_staff"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"4BB6F7714A04B588"
+			]
+			tasks: [
+				{
+					id: "7DDBB563ED21E676"
+					type: "item"
+					item: {
+						id: "modernfoundry:sky_staff"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2AC94D39418608D3"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "40D2F88A96515EC4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6D8352C66BB53E9E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "29A93A1BE9F1E4C0"
+			x: 34.0d
+			y: -12.0d
+			icon: {
+				id: "modernfoundry:war_pick"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5B5F6223D4F4C4FB"
+			]
+			tasks: [
+				{
+					id: "0757E73C6A1D1F53"
+					type: "advancement"
+					advancement: "modernfoundry:world/ancient_tools"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "551B8C6EDD78832B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "5E6353304475BB5B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "1677FDB13B7CFEB4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "075BE5E5AECCC8CE"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "70D1F498D8EFE62E"
+			x: 21.5d
+			y: 7.5d
+			icon: {
+				id: "create:wrench"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"297096DCA905DCFB"
+			]
+			tasks: [
+				{
+					id: "38312E1A5DECEE87"
+					type: "item"
+					item: {
+						id: "create:wrench"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4D6B9EC3DC80F285"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "65C096DE382307CF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "584686D35E51977F"
+			x: 23.5d
+			y: 7.5d
+			icon: {
+				id: "create:goggles"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"70D1F498D8EFE62E"
+			]
+			tasks: [
+				{
+					id: "2F05CCBCE6576FB4"
+					type: "item"
+					item: {
+						id: "create:goggles"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7A177297489A34F8"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "4721BAC4A400C20F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "44D05321B747E706"
+			x: 25.5d
+			y: 7.5d
+			icon: {
+				id: "create:copper_diving_helmet"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"584686D35E51977F"
+			]
+			tasks: [
+				{
+					id: "253824F00118531A"
+					type: "item"
+					item: {
+						id: "create:copper_diving_helmet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "097A6CEB086E0FE9"
+					type: "xp"
+					xp: 15
+				}
+				{
+					id: "365523C3BD3307E5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5E28ED6F19C1B268"
+			x: 52.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:raw_cobalt"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"38974C09F9F08FD6"
+				"27F0BF55EDA5B218"
+			]
+			dep_line_visibility: {
+				38974C09F9F08FD6: false
+				27F0BF55EDA5B218: false
+			}
+			tasks: [
+				{
+					id: "4329E410325DDE04"
+					type: "item"
+					item: {
+						id: "modernfoundry:raw_cobalt"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "4BF06D3AAEBB0475"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "39517BE16D062938"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3AA27550D32F1D46"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "349FB7663350B59F"
+			x: 52.5d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:cobalt_ingot"
+				count: 1
+			}
+			dependencies: [
+				"5E28ED6F19C1B268"
+			]
+			tasks: [
+				{
+					id: "2D57DA9CDE450540"
+					type: "item"
+					item: {
+						id: "modernfoundry:cobalt_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "6675216CA5E9AC4D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "2BFAFD53FE891F64"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3FCD2DDFE53D0DBD"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "68BCEF9DEA9BF6CC"
+			x: 50.5d
+			y: -2.25d
+			icon: {
+				id: "minecraft:quartz"
+				count: 1
+			}
+			dependencies: [
+				"349FB7663350B59F"
+			]
+			tasks: [
+				{
+					id: "46C7BAA27E997D11"
+					type: "item"
+					item: {
+						id: "minecraft:quartz"
+						count: 1
+					}
+					count: 36L
+				}
+			]
+			rewards: [
+				{
+					id: "26E4BAE89222AD82"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0AD7266C5E4A9E58"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "470DFE8EE1830872"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "711EE46777555123"
+			x: 54.5d
+			y: -2.25d
+			icon: {
+				id: "irons_spellbooks:mithril_ingot"
+				count: 1
+			}
+			dependencies: [
+				"349FB7663350B59F"
+			]
+			tasks: [
+				{
+					id: "107D535B4CAADF23"
+					type: "item"
+					item: {
+						id: "irons_spellbooks:mithril_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2509F726A3BE8860"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "526D81E366A87962"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "70756BBB48FD1B92"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3A8924D824693E1E"
+			x: 50.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:ichor_slime_ball"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5E28ED6F19C1B268"
+			]
+			tasks: [
+				{
+					id: "59E8C8C64A581CF6"
+					type: "advancement"
+					advancement: "modernfoundry:world/blood_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1B4481E81A84FC36"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "09C7967CF5771E26"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6CDFDA6F48866248"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4EBD041A85557A77"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "4D9CFD7D74BDC3E0"
+			x: 52.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:ichor_slime_crystal"
+				count: 1
+			}
+			dependencies: [
+				"5E28ED6F19C1B268"
+			]
+			tasks: [
+				{
+					id: "67102A997A4794A4"
+					type: "item"
+					item: {
+						id: "modernfoundry:ichor_slime_crystal"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "204EBD3E685537B5"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "256D443B8B79835C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7450368D80417A24"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7AF1F0A86B218735"
+			x: 55.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:nether_grout"
+				count: 1
+			}
+			dependencies: [
+				"5E28ED6F19C1B268"
+			]
+			tasks: [
+				{
+					id: "7985A47AE2177735"
+					type: "item"
+					item: {
+						id: "modernfoundry:nether_grout"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "2928AED3591B1303"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "64211586EBAD4B3E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4D5754FE6DDF656B"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2418D4ADF10F5215"
+			x: 57.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:scorched_brick"
+				count: 1
+			}
+			dependencies: [
+				"7AF1F0A86B218735"
+			]
+			tasks: [
+				{
+					id: "7F36D64540D96DF2"
+					type: "item"
+					item: {
+						id: "modernfoundry:scorched_brick"
+						count: 1
+					}
+					count: 16L
+				}
+			]
+			rewards: [
+				{
+					id: "203C3B9A464459BD"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "48C9584BC1A633EE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6A41BB66FA56BE22"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0A6E977287BDB08F"
+			x: 57.0d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:fantastic_foundry"
+				count: 1
+			}
+			dependencies: [
+				"2418D4ADF10F5215"
+			]
+			tasks: [
+				{
+					id: "51E17711D0E8ED9F"
+					type: "advancement"
+					advancement: "modernfoundry:foundry/fantastic_foundry"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0EFAD72D84B97C36"
+					type: "xp"
+					xp: 10
+				}
+				{
+					id: "5086CE0BA309C764"
+					type: "item"
+					count: 5
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1906F5DA78E6FC80"
+			x: 59.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:scorched_alloyer"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"2418D4ADF10F5215"
+			]
+			tasks: [
+				{
+					id: "326431028908F953"
+					type: "advancement"
+					advancement: "modernfoundry:foundry/alloyer"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2119DE963C91433A"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "21FA6FE2CBEA9735"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "562342D4FA430340"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "247F3F27DCE131F0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2151739BBE4F81CF"
+			x: 59.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:scorched_table"
+				count: 1
+			}
+			dependencies: [
+				"1906F5DA78E6FC80"
+			]
+			tasks: [
+				{
+					id: "6AD19D12974EC970"
+					type: "item"
+					item: {
+						id: "modernfoundry:scorched_table"
+						count: 1
+					}
+				}
+				{
+					id: "635E2DA91CA934B3"
+					type: "item"
+					item: {
+						id: "modernfoundry:scorched_basin"
+						count: 1
+					}
+				}
+				{
+					id: "3E6BC3A1BA2340FC"
+					type: "item"
+					item: {
+						id: "modernfoundry:scorched_faucet"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0B5E711BC23B4201"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "6F079021693B0A55"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "121B8E87AE50F8EF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6E4C0E594373B6C8"
+			x: 59.5d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:blazing_blood_bucket"
+				count: 1
+			}
+			dependencies: [
+				"1906F5DA78E6FC80"
+			]
+			tasks: [
+				{
+					id: "59E9FD4039EBFC2F"
+					type: "advancement"
+					advancement: "modernfoundry:foundry/blaze"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1C5B7920848F48FC"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "716652DD70D0C9AF"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6DF350973467CE61"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "49B82B56A6E80453"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3361E46F152E2387"
+			x: 61.5d
+			y: -2.25d
+			icon: {
+				id: "modernfoundry:cinderslime_ingot"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6E4C0E594373B6C8"
+			]
+			tasks: [
+				{
+					id: "71DF39A430CB794B"
+					type: "item"
+					item: {
+						id: "modernfoundry:cinderslime_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "627CF260CD2065CA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "2C13F6F2BBDC59F5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0FA2BCD1D82244BF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "2D5045D4E2C56191"
+			x: 61.5d
+			y: 2.25d
+			icon: {
+				id: "modernfoundry:encyclopedia"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"2151739BBE4F81CF"
+			]
+			tasks: [
+				{
+					id: "252B64ECB8ECD859"
+					type: "advancement"
+					advancement: "modernfoundry:foundry/encyclopedia"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "7753E2C2296DD669"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0AAB59A300E590AE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "24B13AB362B5A8FA"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0851DF858E8B9F3F"
+			x: 55.0d
+			y: 7.5d
+			icon: {
+				id: "create:extendo_grip"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"27F0BF55EDA5B218"
+			]
+			tasks: [
+				{
+					id: "6443E4D321014C64"
+					type: "item"
+					item: {
+						id: "create:extendo_grip"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "6BD06E340FCC7F8D"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "216BD018D15830EA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5AC5F016F986A26B"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "246A674559D9FEA3"
+			x: 57.0d
+			y: 7.5d
+			icon: {
+				id: "create:copper_backtank"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"0851DF858E8B9F3F"
+			]
+			tasks: [
+				{
+					id: "6C7E7275EDB67737"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0792FEC79D786D52"
+					type: "xp"
+					xp: 25
+				}
+			]
+		}
+		{
+			id: "3D541071BB7ED670"
+			x: 59.0d
+			y: 7.5d
+			icon: {
+				id: "create:crushing_wheel"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"246A674559D9FEA3"
+			]
+			tasks: [
+				{
+					id: "4423294B60C3F446"
+					type: "item"
+					item: {
+						id: "create:crushing_wheel"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "116619AB686B52EA"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1A6B7AAAB7553C3B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "59DEF506CD8A9AEC"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "64C34C4BE342693A"
+			x: 66.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:foundry_controller"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"1906F5DA78E6FC80"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				1906F5DA78E6FC80: false
+			}
+			tasks: [
+				{
+					id: "241F33532D505647"
+					type: "item"
+					item: {
+						id: "modernfoundry:foundry_controller"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "55BF686A486AF115"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6A2C87C90DD06732"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "73B438F061502F26"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7E12A7D2670A69C5"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3623F477F660D3F9"
+			x: 69.0d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:foundry_controller"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"64C34C4BE342693A"
+			]
+			tasks: [
+				{
+					id: "58C896C9E09974F9"
+					type: "advancement"
+					advancement: "modernfoundry:foundry/structure"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "575556A1928C9829"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5FEDF0C2C33D65B1"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2EB1F14B024F7249"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "654F8EEA8619DF13"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6516266528350589"
+			x: 71.5d
+			y: -1.25d
+			icon: {
+				id: "modernfoundry:manyullyn_ingot"
+				count: 1
+			}
+			dependencies: [
+				"3623F477F660D3F9"
+			]
+			tasks: [
+				{
+					id: "67031233BDD4BE8E"
+					type: "item"
+					item: {
+						id: "modernfoundry:manyullyn_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "0102374CAE08E2C3"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "226B807930429E9D"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "362F6E38207759DC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0CDEF4AE2549784E"
+			x: 71.5d
+			y: -3.25d
+			icon: {
+				id: "modernfoundry:hepatizon_ingot"
+				count: 1
+			}
+			dependencies: [
+				"6516266528350589"
+			]
+			tasks: [
+				{
+					id: "4F2134331DB99F9D"
+					type: "item"
+					item: {
+						id: "modernfoundry:hepatizon_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "5463071B4162F7F9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4249950AB84CC6FE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6D58C7425CBBA84F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1C063F88560A5B67"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "275CA5208134A2D9"
+			x: 71.5d
+			y: 1.25d
+			icon: {
+				id: "modernfoundry:queens_slime_ingot"
+				count: 1
+			}
+			dependencies: [
+				"3623F477F660D3F9"
+			]
+			tasks: [
+				{
+					id: "21354A4B823D7D79"
+					type: "item"
+					item: {
+						id: "modernfoundry:queens_slime_ingot"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "1CEE5A1EB099D80A"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "04CA620F94997F65"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2AA2F7237E1F9910"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1B392F4BB8D8F5CE"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "15B766624A2E960B"
+			x: 73.5d
+			y: -3.25d
+			icon: {
+				id: "betterend:thallasium_ingot"
+				count: 1
+			}
+			dependencies: [
+				"0CDEF4AE2549784E"
+			]
+			tasks: [
+				{
+					id: "26CED9D7E606220C"
+					type: "item"
+					item: {
+						id: "betterend:thallasium_ingot"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7DAE6D558062BE7F"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "533D1A2C7C1EFC14"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "780D639191799DC5"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "615FAC32986F93EE"
+			x: 75.5d
+			y: -3.25d
+			icon: {
+				id: "modernfoundry:manyullyn_ingot"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			optional: true
+			dependencies: [
+				"15B766624A2E960B"
+			]
+			tasks: [
+				{
+					id: "3AB3ECE4D398E599"
+					type: "advancement"
+					advancement: "modernfoundry:tools/material_master"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "1A8236FA076B7911"
+					type: "xp"
+					xp: 200
+				}
+				{
+					id: "2D94075CA3F3C0E4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "7DD18B4C381F6015"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "67D4DED60DE57A43"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "39A422FE417C4271"
+			x: 73.5d
+			y: -1.25d
+			icon: {
+				id: "minecraft:netherite_ingot"
+				count: 1
+			}
+			dependencies: [
+				"6516266528350589"
+			]
+			tasks: [
+				{
+					id: "5E06878A63714F23"
+					type: "advancement"
+					advancement: "modernfoundry:tools/netherite_tier"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0EB33C35C68DA837"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "6EF1AC8A51EC17A1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1233851F956A46F9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "27C8755ADFB170AA"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "43B0EB2BDBAD5D3B"
+			x: 75.5d
+			y: -1.25d
+			icon: {
+				id: "modernfoundry:scorched_lantern"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"39A422FE417C4271"
+			]
+			tasks: [
+				{
+					id: "2CDC63FD1D35459F"
+					type: "advancement"
+					advancement: "modernfoundry:foundry/manyullyn_lanterns"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2CA4B5840FFB027B"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "0560C3DF8354DF92"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "3250BDD0531260E6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4748D8B935891F0A"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1C707B7F9683FDE8"
+			x: 69.0d
+			y: 3.5d
+			icon: {
+				id: "modernfoundry:ender_slime_ball"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"3623F477F660D3F9"
+			]
+			tasks: [
+				{
+					id: "523A284D02FF294D"
+					type: "advancement"
+					advancement: "modernfoundry:world/ender_island"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "2805BEFAFAE54CB8"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "1F7EF046AD495B02"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2C750EB7E7061A09"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1E1190BA4233609D"
+			x: 71.5d
+			y: 3.5d
+			icon: {
+				id: "modernfoundry:ender_slime_crystal"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1C707B7F9683FDE8"
+			]
+			tasks: [
+				{
+					id: "1A285A9533D3D0D2"
+					type: "item"
+					item: {
+						id: "modernfoundry:ender_slime_crystal"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "6FDB7C50CD103A24"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "010B441D0C48B1CC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "30647BFC4026BF30"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "303F5CB42381650B"
+			x: 73.5d
+			y: 3.5d
+			icon: {
+				id: "modernfoundry:ender_slime_ball"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1E1190BA4233609D"
+			]
+			tasks: [
+				{
+					id: "5E4A0F5F16C90153"
+					type: "advancement"
+					advancement: "modernfoundry:world/slime_collector"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "0F4215A07EF91565"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "2EE70AB9C0D1F5CC"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0B11B0D9BE92F00F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "76ED22BCB3DB58AB"
+			x: 80.5d
+			y: 0.0d
+			icon: {
+				id: "minecraft:shulker_shell"
+				count: 1
+			}
+			shape: "octagon"
+			size: 1.5d
+			dependencies: [
+				"3623F477F660D3F9"
+				"1EDE0DFD03C10132"
+			]
+			dep_line_visibility: {
+				3623F477F660D3F9: false
+			}
+			tasks: [
+				{
+					id: "4E2FA6F732E904AC"
+					type: "item"
+					item: {
+						id: "minecraft:shulker_shell"
+						count: 1
+					}
+					count: 2L
+				}
+				{
+					id: "489D9366B99C5451"
+					type: "item"
+					item: {
+						id: "minecraft:dragon_breath"
+						count: 1
+					}
+				}
+				{
+					id: "09F1F51959531785"
+					type: "item"
+					item: {
+						id: "minecraft:netherite_ingot"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "00D1ECD47AF15B44"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "34437E10FB5C6A00"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "305764124B8437E3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4B2109E8576B8DD6"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "79305DA467EACB44"
+			x: 82.75d
+			y: -1.25d
+			icon: {
+				id: "minecraft:elytra"
+				count: 1
+			}
+			dependencies: [
+				"76ED22BCB3DB58AB"
+			]
+			tasks: [
+				{
+					id: "3EEC80FAF96266F8"
+					type: "item"
+					item: {
+						id: "minecraft:elytra"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "47BDED86201691A9"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "63E4CB56570F0C6C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "38858C4659BFB71A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7FE140629EEB61D5"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5A5CC7F06C569F71"
+			x: 82.75d
+			y: 1.25d
+			icon: {
+				id: "modernfoundry:slime_wings"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"76ED22BCB3DB58AB"
+			]
+			tasks: [
+				{
+					id: "6E4480285B199E1C"
+					type: "item"
+					item: {
+						id: "modernfoundry:slime_wings"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "065AB4F11DBD6F2E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "55F1E418AC071CC8"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "087F2483B62BA2C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2C43F59E8C4A7273"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "32E9DA90D531AD14"
+			x: 85.0d
+			y: 0.0d
+			icon: {
+				id: "aether:zanite_gemstone"
+				count: 1
+			}
+			dependencies: [
+				"79305DA467EACB44"
+			]
+			tasks: [
+				{
+					id: "0F17CDF927B3EF9E"
+					type: "item"
+					item: {
+						id: "aether:zanite_gemstone"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "63CB64A1651B6475"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "50A6A8E64434F1AF"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "66993DEA5D8BE617"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6104ADD115B98B0D"
+			x: 87.5d
+			y: 0.0d
+			icon: {
+				id: "modernfoundry:encyclopedia"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			dependencies: [
+				"32E9DA90D531AD14"
+			]
+			tasks: [
+				{
+					id: "79A0EB4F943D5182"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "0BA8E811D9307B6E"
+					type: "xp"
+					xp: 300
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "080B9152A0A352EA"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 50.0d
+			y: 0.0d
+		}
+		{
+			id: "4E055892F84A3703"
+			linked_quest: "27F0BF55EDA5B218"
+			shape: "gear"
+			size: 1.5d
+			x: 52.5d
+			y: 7.5d
+		}
+		{
+			id: "109507301D5DB038"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 64.0d
+			y: 0.0d
+		}
+		{
+			id: "55DD0AF80E9E1621"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 78.0d
+			y: 0.0d
+		}
+	]
+	images: [ ]
+	autofocus_id: "105A8F5FD5EFA23C"
+}

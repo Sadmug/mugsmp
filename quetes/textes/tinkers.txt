@@ -1,0 +1,1133 @@
+# Textes du chapitre « tinkers » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:tinkers]
+titre: Tinkers' Construct
+sous-titre:
+
+
+[ti_depart]
+# tâche : case à cocher
+# note : le livre est dans le Tome akashique (touche L pour lire les livres du tome). Principe du mod : on fabrique des pièces dans le matériau de son choix, puis on les assemble en outil. Chaque matériau donne ses chiffres et ses traits à la pièce
+titre: Le livre de départ
+sous-titre:
+
+
+[ti_motif]
+# tâche : obtenir modernfoundry:pattern x6
+# après : ti_depart
+# note : 2 planches et 2 bâtons en damier donnent 6 modèles. Il en faut un par pièce, et plusieurs pour les tables
+titre: Les modèles
+sous-titre:
+
+
+[ti_part_builder]
+# tâche : obtenir modernfoundry:part_builder x1
+# après : ti_motif
+# note : 2 modèles au-dessus de 2 planches. C'est là qu'on taille les pièces dans les matériaux qu'on n'a pas besoin de fondre : bois, pierre, silex, os, cuir, ficelle…
+titre: Le fabricant de pièces
+sous-titre:
+
+
+[ti_piece]
+# tâche : Fabriquer une pièce (validée par le succès modernfoundry:tools/make_part)
+# après : ti_part_builder
+# note : un modèle, le matériau, et on choisit la pièce dans la liste. Tête de pioche : 2 unités de matériau. Manche : 1. Liaison : 1
+titre: Tailler une première pièce
+sous-titre:
+
+
+[ti_station]
+# tâche : obtenir modernfoundry:tinker_station x1
+# après : ti_piece
+# note : 3 modèles au-dessus de 4 planches. On y assemble les pièces, on y répare et on y améliore les outils
+titre: L'atelier de bricoleur
+sous-titre:
+
+
+[ti_pioche]
+# tâche : obtenir modernfoundry:pickaxe x1
+# après : ti_station
+# note : tête de pioche + manche + liaison. Dans l'atelier, cliquer sur l'image de l'outil à gauche montre où va chaque pièce
+titre: Une première pioche
+sous-titre:
+
+
+[ti_etabli]
+# tâche : obtenir modernfoundry:crafting_station x1
+# après : ti_motif
+# facultative
+# note : un modèle et un établi. Les objets posés dedans y restent, et il voit le coffre collé à côté
+titre: Le poste d'artisanat
+sous-titre:
+
+
+[ti_coffre_pieces]
+# tâche : obtenir modernfoundry:part_chest x1
+# après : ti_part_builder
+# facultative
+# note : range les pièces terminées à côté des ateliers
+titre: Le coffre à pièces
+sous-titre:
+
+
+[ti_coffre_outils]
+# tâche : obtenir modernfoundry:tinkers_chest x1
+# après : ti_station
+# facultative
+# note : un modèle, du lapis, une planche et un coffre. En jeu : « Coffre du Modern Foundry »
+titre: Le coffre à améliorations
+sous-titre:
+
+
+[ti_hache]
+# tâche : obtenir modernfoundry:hand_axe x1
+# après : ti_pioche
+# note : petite tête de hache + manche + liaison
+titre: La hachette
+sous-titre:
+
+
+[ti_mattock]
+# tâche : obtenir modernfoundry:mattock x1
+# après : ti_hache
+# note : petite tête de hache + manche + tête d'herminette. Hache et pelle à la fois, et le clic droit laboure
+titre: La houe-pioche
+sous-titre:
+
+
+[ti_pickadze]
+# tâche : obtenir modernfoundry:pickadze x1
+# après : ti_mattock
+# note : tête de pioche + manche + tête d'herminette. Pioche et pelle à la fois, creuse 2 blocs de haut. Trop faible pour les minerais durs comme le diamant
+titre: La pioche herminette
+sous-titre:
+
+
+[ti_kama]
+# tâche : obtenir modernfoundry:kama x1
+# après : ti_pickadze
+# note : petite lame + manche + liaison. Coupe les plantes et tond les moutons. Clic droit : récolte et replante
+titre: La faucille
+sous-titre:
+
+
+[ti_epee]
+# tâche : obtenir modernfoundry:sword x1
+# après : ti_hache
+# note : petite lame + 2 manches
+titre: L'épée
+sous-titre:
+
+
+[ti_dague]
+# tâche : obtenir modernfoundry:dagger x2
+# après : ti_epee
+# note : petite lame + manche, donne deux dagues : une dans chaque main
+titre: Les dagues
+sous-titre:
+
+
+[ti_tool_smith]
+# tâche : Avoir eu les sept petits outils (validée par le succès modernfoundry:tools/tool_smith)
+# après : ti_kama, ti_dague
+# note : pioche, hachette, houe-pioche, pioche herminette, faucille, épée et dague. Le succès se valide outil après outil, pas besoin de les garder
+titre: Les sept petits outils
+sous-titre:
+
+
+[ti_arbalete]
+# tâche : obtenir modernfoundry:crossbow x1
+# après : ti_epee
+# note : branche d'arc + poignée d'arc + corde. La corde se taille dans la ficelle : 4 ficelles par unité
+titre: L'arbalète
+sous-titre:
+
+
+[ti_fleches]
+# tâche : obtenir modernfoundry:arrow x16
+# après : ti_arbalete
+# note : pointe + tige + plumes, donne 4 flèches. Pointes : silex, améthyste, verre… Tiges : bois, os, bambou, cactus. Plumes : plume, feuilles, papier
+titre: Les flèches sur mesure
+sous-titre:
+
+
+[ti_shuriken]
+# tâche : obtenir modernfoundry:shuriken x4
+# après : ti_fleches
+# facultative
+# note : 2 pointes de flèche donnent 4 shurikens
+titre: Les shurikens
+sous-titre:
+
+
+[ti_hache_lancer]
+# tâche : obtenir modernfoundry:throwing_axe x1
+# après : ti_shuriken
+# facultative
+# note : pointe de flèche + tige
+titre: La hache de lancer
+sous-titre:
+
+
+[ti_canne]
+# tâche : obtenir modernfoundry:fishing_rod x1
+# après : ti_arbalete
+# facultative
+# note : branche d'arc + corde + pointe de flèche
+titre: La canne à pêche
+sous-titre:
+
+
+[ti_visee]
+# tâche : Obtenir une arme à la précision parfaite (validée par le succès modernfoundry:tools/perfect_aim)
+# après : ti_fleches
+# facultative
+# note : une arme à distance à la précision de 1. La précision se lit dans la description de l'arme
+titre: Un tir de très loin
+sous-titre:
+
+
+[ti_reparer]
+# tâche : obtenir modernfoundry:repair_kit x1
+# après : ti_pioche
+# note : dans l'atelier avec le matériau de la tête, ou avec un kit de réparation du même matériau (2 unités au fabricant de pièces). Un outil usé à zéro n'est pas détruit : il est cassé et se répare
+titre: Réparer un outil
+sous-titre:
+
+
+[ti_changer]
+# tâche : case à cocher
+# après : ti_reparer
+# note : l'outil et la nouvelle pièce dans l'atelier : l'ancienne pièce est perdue, les améliorations restent
+titre: Changer une pièce
+sous-titre:
+
+
+[ti_niveaux]
+# tâche : case à cocher
+# après : ti_changer
+# note : utiliser un outil lui donne de l'expérience. Un niveau = un emplacement d'amélioration de plus, 5 niveaux au maximum. Touche Alt sur l'objet pour voir où il en est
+titre: Les outils gagnent des niveaux
+sous-titre:
+
+
+[ti_planificateur]
+# tâche : case à cocher
+# après : ti_niveaux
+# facultative
+# note : le bouton du planificateur est dans l'atelier : on choisit pièces et améliorations, et il affiche les chiffres finaux
+titre: Essayer un outil sans le fabriquer
+sous-titre:
+
+
+[ti_modifier]
+# tâche : Améliorer un outil (validée par le succès modernfoundry:tools/modified)
+# après : ti_reparer
+# note : petits outils : 3 emplacements d'amélioration et 1 de capacité. L'amélioration se pose dans l'atelier avec l'outil
+titre: Une première amélioration
+sous-titre:
+
+
+[ti_hate]
+# tâche : obtenir minecraft:redstone x45
+# après : ti_modifier
+# note : 45 redstones par niveau, 5 niveaux au plus. On peut en mettre moins à la fois, le compteur avance
+titre: Hâte : miner plus vite
+sous-titre:
+
+
+[ti_emeraude]
+# tâche : obtenir minecraft:diamond x1
+# tâche : obtenir minecraft:emerald x1
+# après : ti_hate
+# note : un seul de chaque suffit, chacun prend un emplacement. Plus de durabilité
+titre: Émeraude et diamant
+sous-titre:
+
+
+[ti_chance]
+# tâche : obtenir minecraft:lapis_block x2
+# tâche : obtenir minecraft:copper_ingot x2
+# tâche : obtenir minecraft:cornflower x1
+# après : ti_modifier
+# note : niveau 1 : 2 cuivres, 2 blocs de lapis, un bleuet ou une orchidée bleue. Niveau 2 : or et carotte dorée. Niveau 3 : orrose et patte de lapin. Prend l'emplacement de capacité
+titre: La chance
+sous-titre:
+
+
+[ti_magnetique]
+# tâche : obtenir minecraft:compass x1
+# après : ti_chance
+# facultative
+# note : une boussole dans l'atelier : les objets minés viennent au joueur
+titre: L'aimant
+sous-titre:
+
+
+[ti_gratuits]
+# tâche : Débloquer tous les emplacements en plus (validée par le succès modernfoundry:tools/upgrade_slots)
+# après : ti_modifier
+# facultative
+# note : quatre objets donnent chacun un emplacement sans en coûter : livre et plume, tête de mob, disque de musique, et un minerai de diamant, d'émeraude ou de cobalt. Le blackstone doré échange l'emplacement de capacité contre 2 emplacements d'amélioration. La quête demande les cinq
+titre: Les emplacements en plus
+sous-titre:
+
+
+[ti_soyeux]
+# tâche : obtenir modernfoundry:silky_cloth x5
+# après : ti_or_rose
+# facultative
+# note : une toile d'araignée dans la table de coulée, et un lingot d'orrose fondu dessus. Il en faut 5. Prend l'emplacement de capacité, comme la chance
+titre: Le toucher de soie
+sous-titre:
+
+
+[ti_grout]
+# tâche : obtenir modernfoundry:grout x16
+# après : ti_pioche
+# note : argile + sable + gravier donnent 2 coulis. Avec un bloc d'argile, 4 sables et 4 graviers : 8 d'un coup
+titre: Le coulis
+sous-titre:
+
+
+[ti_brique]
+# tâche : obtenir modernfoundry:seared_brick x16
+# après : ti_grout
+# note : le coulis passe au four. 4 briques donnent un bloc
+titre: Les briques fondues
+sous-titre:
+
+
+[ti_fondoir]
+# tâche : Fabriquer un creuset (validée par le succès modernfoundry:smeltery/melter)
+# après : ti_brique
+# note : 5 briques fondues et une jauge (8 briques et du verre). Fond 3 objets à la fois et garde un seul métal, 24 lingots au plus. 1 minerai donne 1 lingot. Livre « La fonte pour les nuls », dans le tome
+titre: Le creuset
+sous-titre:
+
+
+[ti_chauffe]
+# tâche : obtenir modernfoundry:seared_heater x1
+# après : ti_fondoir
+# note : se place sous le creuset et brûle du charbon ou du bois : 800°, assez pour le cuivre, l'or et le fer. Pas pour l'obsidienne ni l'améthyste
+titre: Le chauffe-bloc
+sous-titre:
+
+
+[ti_lave]
+# tâche : obtenir modernfoundry:seared_fuel_tank x1
+# après : ti_chauffe
+# note : un réservoir de lave sous le creuset à la place du chauffe-bloc : 1000°. Il faut ça pour l'améthyste (950°) et l'obsidienne (1000°)
+titre: Chauffer à la lave
+sous-titre:
+
+
+[ti_table]
+# tâche : obtenir modernfoundry:seared_table x1
+# tâche : obtenir modernfoundry:seared_faucet x1
+# après : ti_fondoir
+# note : le robinet se pose sur le côté du creuset, la table juste en dessous. Clic droit sur le robinet pour verser
+titre: La table et le robinet
+sous-titre:
+
+
+[ti_bassin]
+# tâche : obtenir modernfoundry:seared_basin x1
+# après : ti_table
+# note : pour couler des blocs entiers : 9 lingots par bloc
+titre: Le bassin
+sous-titre:
+
+
+[ti_rigole]
+# tâche : obtenir modernfoundry:seared_channel x5
+# après : ti_bassin
+# facultative
+# note : amènent le métal plus loin que sous le robinet
+titre: Les canaux
+sous-titre:
+
+
+[ti_moule_sable]
+# tâche : Fabriquer un moule en sable (validée par le succès modernfoundry:smeltery/sand_casting)
+# après : ti_table
+# note : 1 sable donne 4 moules vierges. On presse la pièce voulue dessus, dans la table. La pièce n'est pas perdue, mais le moule ne sert qu'une fois
+titre: Un moule en sable
+sous-titre:
+
+
+[ti_moule_or]
+# tâche : Fabriquer un moule en or (validée par le succès modernfoundry:smeltery/gold_casting)
+# après : ti_moule_sable
+# note : un lingot d'or fondu versé sur une pièce posée dans la table. La pièce est perdue, le moule sert pour toujours
+titre: Un moule en or
+sous-titre:
+
+
+[ti_lingots]
+# tâche : obtenir modernfoundry:ingot_cast x1
+# après : ti_moule_or
+# note : même principe avec un lingot posé dans la table
+titre: Le moule à lingots
+sous-titre:
+
+
+[ti_collection]
+# tâche : Avoir eu tous les moules en or (validée par le succès modernfoundry:smeltery/cast_collector)
+# après : ti_lingots
+# facultative
+# note : le coffre à moules les range tous
+titre: La collection de moules
+sous-titre:
+
+
+[ti_tete_fer]
+# tâche : case à cocher
+# après : ti_moule_or
+# note : moule de tête de pioche dans la table, 2 lingots de fer fondus dessus. Le fer, le cuivre et les alliages se coulent toujours, ils ne se taillent pas au fabricant de pièces
+titre: Une tête en fer coulée
+sous-titre:
+
+
+[ti_livre_fonderie]
+# tâche : Avoir le livre La fonte avancée (validée par le succès modernfoundry:smeltery/mighty_smelting)
+# après : ti_tete_fer
+# note : il est aussi dans le Tome akashique : le sortir du tome suffit
+titre: Le livre de la fonderie
+sous-titre:
+
+
+[ti_controleur]
+# tâche : obtenir modernfoundry:smeltery_controller x1
+# après : ti_livre_fonderie
+# note : un bloc de briques fondues dans le bassin, et 4 lingots de cuivre fondus dessus
+titre: Le contrôleur de fonderie
+sous-titre:
+
+
+[ti_blocs]
+# tâche : obtenir modernfoundry:seared_bricks x16
+# tâche : obtenir modernfoundry:seared_fuel_tank x1
+# après : ti_controleur
+# note : une boîte rectangulaire creuse : sol en briques fondues pleines, murs en briques, verre fondu ou échelle. Au moins un réservoir de lave dans un mur. Le contrôleur aussi est dans un mur. 16 blocs de côté au plus, murs compris
+titre: Les murs de la fonderie
+sous-titre:
+
+
+[ti_drain]
+# tâche : obtenir modernfoundry:seared_drain x1
+# après : ti_blocs
+# note : dans un mur, avec un robinet devant : c'est par là que le métal sort
+titre: Le drain
+sous-titre:
+
+
+[ti_trappes]
+# tâche : obtenir modernfoundry:seared_chute x1
+# tâche : obtenir modernfoundry:seared_duct x1
+# après : ti_drain
+# facultative
+# note : la goulotte fait entrer les objets par un entonnoir. Le conduit ne laisse passer qu'un seul liquide, choisi à l'avance
+titre: La goulotte et le conduit
+sous-titre:
+
+
+[ti_fonderie]
+# tâche : Ouvrir une fonderie qui marche (validée par le succès modernfoundry:smeltery/structure)
+# après : ti_controleur, ti_drain
+# note : clic droit sur le contrôleur. S'il refuse, le message dit quel bloc ne va pas. Contrairement au creuset, elle garde plusieurs métaux et les mélange. Les créatures qui tombent dedans fondent aussi
+titre: Allumer la fonderie
+sous-titre:
+
+
+[ti_or_rose]
+# tâche : obtenir modernfoundry:rose_gold_ingot x4
+# après : ti_fonderie
+# note : autant de cuivre que d'or dans la fonderie. Le mélange se fait seul dès que les deux sont fondus
+titre: L'orrose
+sous-titre:
+
+
+[ti_bronze]
+# tâche : obtenir modernfoundry:amethyst_bronze_ingot x4
+# après : ti_fonderie
+# note : 1 lingot de cuivre et 1 éclat d'améthyste. L'améthyste fond à 950° : lave obligatoire
+titre: Le bronzéthyste
+sous-titre:
+
+
+[ti_fonte_porc]
+# tâche : obtenir modernfoundry:pig_iron_ingot x1
+# après : ti_fonderie
+# facultative
+# note : fer, miel et soupe de viande fondue
+titre: Le ferchon
+sous-titre:
+
+
+[ti_nahuatl]
+# tâche : obtenir modernfoundry:nahuatl x1
+# après : ti_lave
+# facultative
+# note : une planche dans le bassin, et un quart de bloc d'obsidienne fondue dessus. Peut servir de manche
+titre: Le nahuatl
+sous-titre:
+
+
+[ti_enclume]
+# tâche : Fabriquer l'enclume (validée par le succès modernfoundry:smeltery/tinkers_anvil)
+# après : ti_or_rose
+# note : 3 blocs d'alliage et 4 blocs de briques fondues. Orrose, bronzéthyste, acierslime et ferchon conviennent. Il faut l'enclume pour les grands outils
+titre: L'enclume de bricoleur
+sous-titre:
+
+
+[ti_marteau]
+# tâche : obtenir modernfoundry:sledge_hammer x1
+# après : ti_enclume
+# note : tête de marteau + manche solide + 2 grandes plaques. Mine 3 blocs sur 3. Une tête de marteau coûte 8 unités de matériau
+titre: Le marteau lourd
+sous-titre:
+
+
+[ti_excavatrice]
+# tâche : obtenir modernfoundry:excavator x1
+# après : ti_marteau
+# note : grande plaque + 2 manches solides + collier solide. La même chose pour la terre
+titre: La pelleteuse
+sous-titre:
+
+
+[ti_veines]
+# tâche : obtenir modernfoundry:vein_hammer x1
+# après : ti_excavatrice
+# note : tête de marteau + manche solide + collier solide + grande plaque. Suit le filon au lieu de creuser un carré
+titre: Le marteau de veine
+sous-titre:
+
+
+[ti_grande_hache]
+# tâche : obtenir modernfoundry:broad_axe x1
+# après : ti_marteau
+# note : grande tête de hache + manche solide + tête de pioche + collier solide. Abat l'arbre d'un coup
+titre: La hache large
+sous-titre:
+
+
+[ti_faux]
+# tâche : obtenir modernfoundry:scythe x1
+# après : ti_grande_hache
+# note : grande lame + 2 manches solides + collier solide. Récolte en zone, et le clic droit replante
+titre: La faux
+sous-titre:
+
+
+[ti_couperet]
+# tâche : obtenir modernfoundry:cleaver x1
+# après : ti_faux
+# note : grande lame + 2 manches solides + grande plaque. Longue portée, gros dégâts, et fait parfois tomber la tête des mobs
+titre: Le fendoir
+sous-titre:
+
+
+[ti_arc_long]
+# tâche : obtenir modernfoundry:longbow x1
+# après : ti_grande_hache
+# note : 2 branches d'arc + poignée + corde
+titre: L'arc long
+sous-titre:
+
+
+[ti_javelot]
+# tâche : obtenir modernfoundry:javelin x1
+# après : ti_arc_long
+# note : petite lame + manche + branche d'arc + poignée d'arc. Se lance et se ramasse
+titre: Le javelot
+sous-titre:
+
+
+[ti_forge]
+# tâche : Avoir eu les huit grands outils (validée par le succès modernfoundry:smeltery/tool_forge)
+# après : ti_veines, ti_couperet
+# facultative
+# note : le succès se valide outil après outil
+titre: Les huit grands outils
+sous-titre:
+
+
+[ti_espadon]
+# tâche : obtenir tinkersweaponry:greatsword x1
+# après : ti_enclume
+# note : lame d'espadon + 2 manches. Lent, touche en zone et soigne un peu à chaque coup
+titre: L'espadon
+sous-titre:
+
+
+[ti_lance]
+# tâche : obtenir tinkersweaponry:lance x1
+# après : ti_espadon
+# note : pointe de lance + 2 manches. Frappe de loin et perce l'armure
+titre: La lance
+sous-titre:
+
+
+[ti_pique]
+# tâche : obtenir tinkersweaponry:pike x1
+# après : ti_lance
+# facultative
+# note : pointe de lance + 2 manches solides. Frappe plusieurs cibles de loin, meilleure contre les créatures marines
+titre: La pique
+sous-titre:
+
+
+[ti_morgenstern]
+# tâche : obtenir tinkersweaponry:morningstar x1
+# après : ti_pique
+# facultative
+# note : grande plaque + 2 manches. Chaque coup d'affilée ajoute 8 % de dégâts, 40 % au plus
+titre: L'étoile du matin
+sous-titre:
+
+
+[ti_gros_coup]
+# tâche : Avoir une arme à 20 de dégâts ou plus (validée par le succès modernfoundry:tools/one_shot)
+# après : ti_couperet
+# facultative
+# note : le compte se fait sur les dégâts affichés de l'arme, pas sur un coup réel
+titre: Un coup énorme
+sous-titre:
+
+
+[ti_etabli_retouche]
+# tâche : obtenir modernfoundry:modifier_worktable x1
+# après : ti_fonderie
+# note : 3 blocs de briques fondues et 4 pierres. En jeu, l'objet s'appelle juste « Établi ». Une éponge mouillée retire l'amélioration choisie : l'emplacement revient, les matériaux sont perdus
+titre: Retirer une amélioration
+sous-titre:
+
+
+[ti_venin]
+# tâche : case à cocher
+# après : ti_etabli_retouche
+# facultative
+# note : l'outil et une fiole de venin dans le fabricant de pièces rendent les pièces de l'outil
+titre: Démonter un outil
+sous-titre:
+
+
+[ti_voyageur]
+# tâche : Avoir l'équipement du voyageur complet (validée par le succès modernfoundry:tools/travelers_gear)
+# après : ti_lingots
+# note : à l'établi, avec un lingot de métal et du cuir. Léger, avec de la place pour les améliorations
+titre: L'équipement du voyageur
+sous-titre:
+
+
+[ti_bouclier_voyageur]
+# tâche : obtenir modernfoundry:travelers_shield x1
+# après : ti_voyageur
+# facultative
+# note : bois et cuir
+titre: Le bouclier du voyageur
+sous-titre:
+
+
+[ti_maille]
+# tâche : obtenir modernfoundry:maille x4
+# après : ti_voyageur
+# note : une maille : 2 unités de matériau. Cuir au fabricant de pièces, métal dans la table de coulée
+titre: Les mailles
+sous-titre:
+
+
+[ti_moule_plaque]
+# tâche : obtenir modernfoundry:chestplate_plating_sand_cast x1
+# après : ti_maille
+# note : les moules de plaques se taillent au fabricant de pièces, directement dans du sable : 1 sable en donne 4
+titre: Le moule d'une pièce d'armure
+sous-titre:
+
+
+[ti_plaques]
+# tâche : obtenir modernfoundry:plate_helmet x1
+# tâche : obtenir modernfoundry:plate_chestplate x1
+# tâche : obtenir modernfoundry:plate_leggings x1
+# tâche : obtenir modernfoundry:plate_boots x1
+# après : ti_moule_plaque
+# note : une plaque et des mailles dans l'atelier. Plaque de casque : 3 lingots, de plastron : 6. 2 emplacements d'amélioration et 3 de défense par pièce
+titre: L'armure de plaques
+sous-titre:
+
+
+[ti_bouclier_plaque]
+# tâche : obtenir modernfoundry:plate_shield x1
+# après : ti_plaques
+# facultative
+titre: Le bouclier de plaques
+sous-titre:
+
+
+[ti_renforts]
+# tâche : obtenir modernfoundry:iron_reinforcement x5
+# après : ti_plaques
+# note : un modèle dans la table de coulée, un lingot de fer fondu dessus. 5 renforts de fer protègent des projectiles, 5 renforts de briques fondues du feu, 5 renforts d'or de la magie. Ils prennent un emplacement de défense
+titre: Les protections
+sous-titre:
+
+
+[ti_rapide]
+# tâche : case à cocher
+# après : ti_renforts
+# facultative
+# note : 45 redstones sur des jambières, 3 niveaux au plus
+titre: Courir plus vite
+sous-titre:
+
+
+[ti_slime_ciel]
+# tâche : vaincre modernfoundry:sky_slime x3
+# après : ti_depart
+# note : slimes bleu clair. Ils apparaissent en surface, et surtout sur les îles du ciel
+titre: Les céletslimes
+sous-titre:
+
+
+[ti_livre_gadgets]
+# tâche : Avoir le livre des gadgets (validée par le succès modernfoundry:world/tinkers_gadgetry)
+# après : ti_slime_ciel
+# note : il est aussi dans le Tome akashique : le sortir du tome suffit
+titre: Le livre des gadgets
+sous-titre:
+
+
+[ti_ile_ciel]
+# tâche : Trouver une île du ciel (validée par le succès modernfoundry:world/sky_island)
+# après : ti_livre_gadgets
+# note : îles flottantes au-dessus des océans, plages, rivières, montagnes, badlands, collines, taïgas et forêts. Seulement dans les terrains jamais visités avant l'ajout du mod
+titre: Une île dans le ciel
+sous-titre:
+
+
+[ti_ile_terre]
+# tâche : Trouver une île de slime en mer (validée par le succès modernfoundry:world/earth_island)
+# après : ti_ile_ciel
+# facultative
+# note : posée sur l'océan, verte ou bleue. Terrains neufs seulement
+titre: Une île de slime en mer
+sous-titre:
+
+
+[ti_ile_argile]
+# tâche : Trouver l'île d'argile (validée par le succès modernfoundry:world/clay_island)
+# après : ti_ile_terre
+# facultative
+# note : une île du ciel sur cinq. Les terracubes y vivent
+titre: L'île d'argile
+sous-titre:
+
+
+[ti_geode_terre]
+# tâche : obtenir modernfoundry:earth_slime_crystal x4
+# après : ti_ile_ciel
+# note : sous terre, dans les terrains neufs. Utilisé avec l'éponge mouillée, le cristal vert récupère une amélioration de défense au lieu de la perdre
+titre: Les géodes de cristal vert
+sous-titre:
+
+
+[ti_geode_ciel]
+# tâche : obtenir modernfoundry:sky_slime_crystal x4
+# après : ti_geode_terre
+# note : plus profondes, jusque vers Y −40, jamais sous les océans, plages et rivières. Le cristal bleu et l'éponge mouillée récupèrent une amélioration classique
+titre: Les géodes de cristal bleu
+sous-titre:
+
+
+[ti_slimesteel]
+# tâche : obtenir modernfoundry:slimesteel_ingot x4
+# après : ti_geode_ciel, ti_fonderie
+# note : 1 lingot de fer, 1 boule de céletslime et 1 brique fondue donnent 2 lingots. Les trois fondent ensemble dans la fonderie
+titre: L'acierslime
+sous-titre:
+
+
+[ti_surrenfort]
+# tâche : obtenir modernfoundry:slimesteel_reinforcement x4
+# après : ti_slimesteel
+# facultative
+# note : une vitre d'obsidienne et de l'acierslime fondu dans la table de coulée. 4 par niveau, 5 niveaux au plus. Durabilité
+titre: Le sur-renfort
+sous-titre:
+
+
+[ti_double_saut]
+# tâche : case à cocher
+# après : ti_slimesteel
+# facultative
+# note : sur des bottes : 2 pistons, un bloc de céletslime et 2 membranes de phantom. 2 niveaux au plus. Prend l'emplacement de capacité
+titre: Le double saut
+sous-titre:
+
+
+[ti_suit]
+# tâche : Avoir la combinaison de slime complète (validée par le succès modernfoundry:world/slimesuit)
+# après : ti_slimesteel
+# note : du slime fondu versé dans le bassin sur une base taillée au fabricant de pièces : lacets pour les bottes, carapace pour les jambes, cage thoracique pour le torse. Le casque se coule sur un crâne
+titre: La combinaison de slime
+sous-titre:
+
+
+[ti_crane]
+# tâche : Avoir un casque de slime sur un crâne (validée par le succès modernfoundry:world/slimeskull)
+# après : ti_suit
+# facultative
+# note : le succès demande un casque de chaque sorte de crâne
+titre: Les casques à crâne
+sous-titre:
+
+
+[ti_sac_cochon]
+# tâche : Mettre un cochon sur son dos (validée par le succès modernfoundry:world/piggybackpack)
+# après : ti_suit
+# facultative
+# note : une selle dans la table de coulée, avec 4 boules de céletslime fondues. Clic droit sur la créature
+titre: Porter un mob sur le dos
+sous-titre:
+
+
+[ti_baton_ciel]
+# tâche : obtenir modernfoundry:sky_staff x1
+# après : ti_suit
+# facultative
+# note : cristaux bleus, orrose et bûches de célébène, les arbres des îles du ciel
+titre: Le bâton du ciel
+sous-titre:
+
+
+[ti_anciens]
+# tâche : Avoir eu tous les outils anciens (validée par le succès modernfoundry:world/ancient_tools)
+# après : ti_crane
+# facultative
+# note : ils ne se fabriquent pas : on les trouve dans des coffres, sur certains mobs, ou chez le marchand ambulant. Leurs matériaux sont tirés au hasard et leurs pièces ne se changent pas. Quatre à trouver
+titre: Les outils anciens
+sous-titre:
+
+
+[ti_create_clef]
+# tâche : obtenir create:wrench x1
+# après : ti_niveaux
+# facultative
+# note : dans l'atelier avec l'outil. Prend l'emplacement de capacité
+titre: La clé de Create dans l'outil
+sous-titre:
+
+
+[ti_create_lunettes]
+# tâche : obtenir create:goggles x1
+# après : ti_create_clef
+# facultative
+# note : n'importe quel casque Tinkers, et ça ne coûte aucun emplacement
+titre: Les lunettes d'ingénieur sur le casque
+sous-titre:
+
+
+[ti_create_plongee]
+# tâche : obtenir create:copper_diving_helmet x1
+# après : ti_create_lunettes
+# facultative
+# note : casque : casque de plongée en cuivre, plaque de cuivre et algue. Bottes : 2 alliages d'andésite et 2 pépites de fer
+titre: Le masque et les semelles de plongée
+sous-titre:
+
+
+[ti_cobalt]
+# tâche : obtenir modernfoundry:raw_cobalt x8
+# après : ti_enclume, p_palier2
+# note : dans le Nether, surtout entre Y 8 et Y 32. Fond à 950° : lave obligatoire
+titre: Le cobalt
+sous-titre:
+
+
+[ti_cobalt_outil]
+# tâche : obtenir modernfoundry:cobalt_ingot x4
+# après : ti_cobalt
+# note : les pièces en cobalt ne se fabriquent qu'à partir du palier 2
+titre: Un outil en cobalt
+sous-titre:
+
+
+[ti_tranchant]
+# tâche : obtenir minecraft:quartz x36
+# après : ti_cobalt_outil
+# note : 36 quartz par niveau de Tranchant. 25 poudres de blaze pour Enflammé
+titre: Tranchant et feu
+sous-titre:
+
+
+[ti_metaux_p2]
+# tâche : obtenir irons_spellbooks:mithril_ingot x1
+# après : ti_cobalt_outil
+# note : mithril, or de blaze, fer cramoisi, iesnium et carminite se taillent directement au fabricant de pièces
+titre: Les métaux du palier 2
+sous-titre:
+
+
+[ti_ile_sang]
+# tâche : Trouver l'île de sang (validée par le succès modernfoundry:world/blood_island)
+# après : ti_cobalt
+# facultative
+# note : posée sur l'océan de lave du Nether. Terrains neufs seulement
+titre: L'île de sang
+sous-titre:
+
+
+[ti_ichor]
+# tâche : obtenir modernfoundry:ichor_slime_crystal x4
+# après : ti_cobalt
+# note : dans le haut du Nether, terrains neufs seulement. Le cristal orange et l'éponge mouillée récupèrent une capacité
+titre: Les géodes d'ichor
+sous-titre:
+
+
+[ti_mortier_nether]
+# tâche : obtenir modernfoundry:nether_grout x16
+# après : ti_cobalt
+# note : crème de magma + sable ou terre des âmes + gravier
+titre: Le coulis du Nether
+sous-titre:
+
+
+[ti_brique_nether]
+# tâche : obtenir modernfoundry:scorched_brick x16
+# après : ti_mortier_nether
+# note : le coulis du Nether passe au four
+titre: Les briques calcinées
+sous-titre:
+
+
+[ti_livre_foundry]
+# tâche : Avoir le livre Fonderie fantastique (validée par le succès modernfoundry:foundry/fantastic_foundry)
+# après : ti_brique_nether
+# note : il est aussi dans le Tome akashique : le sortir du tome suffit
+titre: Le livre de la grande fonderie
+sous-titre:
+
+
+[ti_alliageur]
+# tâche : Fabriquer un alliageur (validée par le succès modernfoundry:foundry/alloyer)
+# après : ti_brique_nether
+# note : 5 briques calcinées et une jauge calcinée. Mélange les liquides des réservoirs collés autour de lui, sans fonderie
+titre: L'alliageur
+sous-titre:
+
+
+[ti_table_brulee]
+# tâche : obtenir modernfoundry:scorched_table x1
+# tâche : obtenir modernfoundry:scorched_basin x1
+# tâche : obtenir modernfoundry:scorched_faucet x1
+# après : ti_alliageur
+titre: La table et le bassin calcinés
+sous-titre:
+
+
+[ti_sang_blaze]
+# tâche : Remplir un réservoir de sang flamboyant (validée par le succès modernfoundry:foundry/blaze)
+# après : ti_alliageur
+# note : un blaze qui tombe dans la fonderie en donne. Le meilleur carburant : 1500°. Remplir un réservoir entier puis le ramasser
+titre: Le sang flamboyant
+sous-titre:
+
+
+[ti_cinderslime]
+# tâche : obtenir modernfoundry:cinderslime_ingot x1
+# après : ti_sang_blaze
+# facultative
+# note : or, ichor et brique calcinée fondus ensemble
+titre: Le scorieslime
+sous-titre:
+
+
+[ti_encyclopedie]
+# tâche : Avoir l'encyclopédie (validée par le succès modernfoundry:foundry/encyclopedia)
+# après : ti_table_brulee
+# facultative
+# note : tous les livres en un. Elle est aussi dans le Tome akashique
+titre: L'encyclopédie
+sous-titre:
+
+
+[ti_extendo]
+# tâche : obtenir create:extendo_grip x2
+# après : p_palier2
+# facultative
+# note : 2 extensions de bras, une petite et une grande roue dentée sur un plastron. 3 blocs de portée en plus, mais les attaques font moitié moins de dégâts. Prend 2 emplacements
+titre: Le bras rallongé
+sous-titre:
+
+
+[ti_dorsal]
+# tâche : case à cocher
+# après : ti_extendo
+# facultative
+# note : plaque de laiton, courroie, plaque de fer et alliage d'andésite. Prend l'emplacement de capacité
+titre: Le réservoir d'air sur le plastron
+sous-titre:
+
+
+[ti_broyage]
+# tâche : obtenir create:crushing_wheel x2
+# après : ti_dorsal
+# facultative
+# note : 2 roues de broyage, un lingot et 2 roues dentées sur une pioche : les minerais sortent déjà broyés. 25 % moins rapide
+titre: La pioche qui broie
+sous-titre:
+
+
+[ti_foundry_controleur]
+# tâche : obtenir modernfoundry:foundry_controller x1
+# après : ti_alliageur, p_palier3
+# note : même nom en jeu que l'autre contrôleur, mais en briques calcinées : un bloc de briques calcinées dans le bassin, et un bloc entier d'obsidienne fondue dessus. L'obsidienne se fait aussi dans l'alliageur avec de l'eau et de la lave
+titre: Le contrôleur de la grande fonderie
+sous-titre:
+
+
+[ti_foundry]
+# tâche : Ouvrir une grande fonderie qui marche (validée par le succès modernfoundry:foundry/structure)
+# après : ti_foundry_controleur
+# note : même forme que la fonderie, tout en briques calcinées. Elle ne fait pas les alliages, mais chaque minerai donne en plus un second liquide : du diamant avec le cobalt, par exemple
+titre: Allumer la grande fonderie
+sous-titre:
+
+
+[ti_manyullyn]
+# tâche : obtenir modernfoundry:manyullyn_ingot x4
+# après : ti_foundry
+# note : 3 cobalts pour 1 débris antique, fondus dans la fonderie. Le débris fond à 1175° : sang flamboyant obligatoire
+titre: La manyulline
+sous-titre:
+
+
+[ti_hepatizon]
+# tâche : obtenir modernfoundry:hepatizon_ingot x4
+# après : ti_manyullyn
+# note : 2 cuivres, 1 cobalt et 1 quartz
+titre: L'hépatizon
+sous-titre:
+
+
+[ti_reine]
+# tâche : obtenir modernfoundry:queens_slime_ingot x4
+# après : ti_foundry
+# note : 1 cobalt, 1 or et 1 crème de magma
+titre: Le reineslime
+sous-titre:
+
+
+[ti_metaux_p3]
+# tâche : obtenir betterend:thallasium_ingot x1
+# après : ti_hepatizon
+# note : nethersteel, pyrium, cloggrum, froststeel, utherium, thallasium, terminite, aeternium… se taillent au fabricant de pièces
+titre: Les métaux du palier 3
+sous-titre:
+
+
+[ti_maitre]
+# tâche : Avoir eu un outil dans chaque matériau demandé (validée par le succès modernfoundry:tools/material_master)
+# après : ti_metaux_p3
+# facultative
+# note : le succès montre la liste des matériaux dans l'écran des progrès
+titre: Le maître des matériaux
+sous-titre:
+
+
+[ti_netherite]
+# tâche : Avoir un outil du niveau de la netherite (validée par le succès modernfoundry:tools/netherite_tier)
+# après : ti_manyullyn
+titre: Un outil qui mine tout
+sous-titre:
+
+
+[ti_lanternes]
+# tâche : Avoir 64 lanternes remplies de manyulline (validée par le succès modernfoundry:foundry/manyullyn_lanterns)
+# après : ti_netherite
+# facultative
+# note : 64 lanternes, chacune remplie de 50 unités de manyulline fondue. Pour le plaisir
+titre: Un stock de lanternes hors de prix
+sous-titre:
+
+
+[ti_ile_ender]
+# tâche : Trouver l'île d'ender (validée par le succès modernfoundry:world/ender_island)
+# après : ti_foundry
+# facultative
+# note : dans l'End, sur les îles extérieures. Terrains neufs seulement
+titre: L'île d'ender
+sous-titre:
+
+
+[ti_cristal_ender]
+# tâche : obtenir modernfoundry:ender_slime_crystal x4
+# après : ti_ile_ender
+# facultative
+# note : dans l'End. Le cristal violet et l'éponge mouillée récupèrent n'importe quelle amélioration
+titre: Les géodes d'ender
+sous-titre:
+
+
+[ti_slimes]
+# tâche : Avoir eu chaque sorte de boule de slime (validée par le succès modernfoundry:world/slime_collector)
+# après : ti_cristal_ender
+# facultative
+titre: Tous les slimes
+sous-titre:
+
+
+[ti_incassable]
+# tâche : obtenir minecraft:shulker_shell x2
+# tâche : obtenir minecraft:dragon_breath x1
+# tâche : obtenir minecraft:netherite_ingot x2
+# après : ti_foundry, p_palier4
+# note : 2 carapaces de shulker, un souffle de dragon et 2 netherites. L'outil ne s'use plus jamais. Prend l'emplacement de capacité
+titre: L'outil incassable
+sous-titre:
+
+
+[ti_ailes]
+# tâche : obtenir minecraft:elytra x1
+# après : ti_incassable
+# note : une paire d'élytres dans l'atelier avec un plastron Tinkers. Prend 2 emplacements de capacité : il faut en gagner un
+titre: Des ailes sur le plastron
+sous-titre:
+
+
+[ti_slimelytra]
+# tâche : obtenir modernfoundry:slime_wings x1
+# après : ti_incassable
+# facultative
+# note : une paire d'élytres dans le bassin, et du slime fondu versé dessus
+titre: Les ailes de slime
+sous-titre:
+
+
+[ti_metaux_p4]
+# tâche : obtenir aether:zanite_gemstone x1
+# après : ti_ailes
+# note : zanite, gravitite, acier tyrien, deepsilver, golem steel, aethersent… se taillent au fabricant de pièces
+titre: Les matériaux du palier 4
+sous-titre:
+
+
+[ti_fin]
+# tâche : case à cocher
+# après : ti_metaux_p4
+# note : un outil au niveau 5, avec tous ses emplacements remplis
+titre: L'outil parfait
+sous-titre:
+

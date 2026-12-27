@@ -10,7 +10,28 @@
             },
             "items": [
               "modernfoundry:scorched_lantern"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:molten_manyullyn\",Amount:50}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_lantern_pose": {
+      "conditions": {
+        "items": [
+          {
+            "count": {
+              "min": 64
+            },
+            "items": [
+              "modernfoundry:scorched_lantern"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:molten_manyullyn\",amount:50}}}"
+            }
           }
         ]
       },
@@ -25,7 +46,28 @@
             },
             "items": [
               "modernfoundry:seared_lantern"
-            ]
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{FluidName:\"modernfoundry:molten_manyullyn\",Amount:50}}"
+            }
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_lantern_pose": {
+      "conditions": {
+        "items": [
+          {
+            "count": {
+              "min": 64
+            },
+            "items": [
+              "modernfoundry:seared_lantern"
+            ],
+            "predicates": {
+              "minecraft:custom_data": "{tank:{Fluid:{id:\"modernfoundry:molten_manyullyn\",amount:50}}}"
+            }
           }
         ]
       },
@@ -49,8 +91,10 @@
   },
   "requirements": [
     [
+      "scorched_lantern",
+      "scorched_lantern_pose",
       "seared_lantern",
-      "scorched_lantern"
+      "seared_lantern_pose"
     ]
   ],
   "sends_telemetry_event": false
