@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="tinkersweaponry"
+version="0.0.6-mugsmp1"
+displayName="Tinkers' Weaponry"
+authors="Mrthomas20121 ; adaptation MugSMP"
+description='''Épée longue, lance, pique et étoile du matin pour Tinkers.'''
+
+[[dependencies.tinkersweaponry]]
+modId="modernfoundry"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

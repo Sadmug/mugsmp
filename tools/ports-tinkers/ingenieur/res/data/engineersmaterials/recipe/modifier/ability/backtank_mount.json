@@ -1,0 +1,27 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/ability/backtank_mount",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:brass_sheet"
+    },
+    {
+      "item": "create:belt_connector"
+    },
+    {
+      "item": "create:iron_sheet"
+    },
+    {
+      "item": "create:andesite_alloy"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:backtank_mount",
+  "slots": {
+    "abilities": 1
+  },
+  "tools": {
+    "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+}

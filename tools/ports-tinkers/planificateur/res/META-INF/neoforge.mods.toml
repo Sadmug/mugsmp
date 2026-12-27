@@ -1,0 +1,17 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="tconplanner"
+version="1.3.0-mugsmp1"
+displayName="Tinkers' Planner"
+authors="Tiffit, Hojosa ; adaptation MugSMP"
+description='''Écran pour préparer ses outils Tinkers avant de les fabriquer.'''
+
+[[dependencies.tconplanner]]
+modId="modernfoundry"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

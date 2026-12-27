@@ -1,24 +1,28 @@
 // MugSMP - équilibrage des armes et des boss suivis par les paliers.
 //
-// Trois réglages, tous modifiables ici :
+// Quatre réglages, tous modifiables ici :
 // 1. Groupe : la vie d'un boss grandit avec le nombre de joueurs présents.
 // 2. Armes : les coups et les tirs des joueurs font plus mal à tout ce qui n'est
 //    pas un joueur. Le PvP ne change pas. Aucun plafond de dégâts sur les boss.
-// 3. Retard : un boss affronté après son palier prévu frappe plus fort.
+// 3. Boss : leurs coups font plus mal aux joueurs.
+// 4. Retard : un boss affronté après son palier prévu frappe encore plus fort.
 
 // Rayon dans lequel un joueur compte comme participant au combat.
 const MUGSMP_COMBAT_RAYON = 64
 // Vie ajoutée par joueur au-delà du premier (0.5 = +50 % de la vie de base).
 const MUGSMP_COMBAT_VIE_PAR_JOUEUR = 0.5
 // Part de la vie gardée pour le premier joueur : un boss affronté seul ou à deux
-// durait trop longtemps (essai de décembre 2026). Presque sans effet à dix.
-const MUGSMP_COMBAT_VIE_SEUL = 0.65
+// durait trop longtemps à 1, et devenait trop facile à 0.65 (essais de décembre 2026).
+// Presque sans effet à dix.
+const MUGSMP_COMBAT_VIE_SEUL = 0.8
 // Nombre de joueurs au-delà duquel la vie ne grandit plus.
 const MUGSMP_COMBAT_JOUEURS_MAX = 12
 // Dégâts des armes des joueurs hors PvP (1.25 = +25 %).
 const MUGSMP_COMBAT_ARMES = 1.25
 // Ce qui compte comme une arme : coup au corps à corps, flèche, trident.
 const MUGSMP_COMBAT_GENRES = ['player', 'arrow', 'trident']
+// Dégâts des boss contre les joueurs (1.3 = +30 %). Le boss du samedi a sa propre force.
+const MUGSMP_COMBAT_DEGATS_BOSS = 1.3
 // Dégâts ajoutés par palier de retard (0.25 = +25 % par palier).
 const MUGSMP_COMBAT_DEGATS_PAR_PALIER = 0.25
 
@@ -186,11 +190,13 @@ EntityEvents.beforeHurt(event => {
     return
   }
 
-  // Coups donnés par un boss à un joueur : plus forts s'il est affronté en retard.
+  // Coups donnés par un boss à un joueur, plus forts encore s'il est affronté en retard.
   if (!auteur) return
-  let prevu = MUGSMP_COMBAT_BOSS[String(auteur.type)]
-  if (prevu === undefined) return
-  let retard = mugsmpCombatPalier() - prevu
-  if (retard <= 0) return
-  event.setDamage(event.damage * (1 + MUGSMP_COMBAT_DEGATS_PAR_PALIER * retard))
+  let agresseur = String(auteur.type)
+  let prevu = MUGSMP_COMBAT_BOSS[agresseur]
+  if (prevu === undefined && MUGSMP_COMBAT_GROUPE_AUSSI.indexOf(agresseur) < 0) return
+  let facteur = mugsmpCombatEstSamedi(auteur) ? 1 : MUGSMP_COMBAT_DEGATS_BOSS
+  let retard = prevu === undefined ? 0 : mugsmpCombatPalier() - prevu
+  if (retard > 0) facteur *= 1 + MUGSMP_COMBAT_DEGATS_PAR_PALIER * retard
+  if (facteur !== 1) event.setDamage(event.damage * facteur)
 })

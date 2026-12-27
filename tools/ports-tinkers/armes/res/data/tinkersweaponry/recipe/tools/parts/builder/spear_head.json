@@ -1,0 +1,17 @@
+{
+  "type": "modernfoundry:part_builder",
+  "id": "tinkersweaponry:tools/parts/builder/spear_head",
+  "cost": 2,
+  "pattern": "tinkersweaponry:spear_head",
+  "pattern_item": [
+    {
+      "tag": "modernfoundry:patterns/default"
+    },
+    {
+      "item": "tinkersweaponry:spear_head_cast"
+    }
+  ],
+  "result": {
+    "item": "tinkersweaponry:spear_head"
+  }
+}

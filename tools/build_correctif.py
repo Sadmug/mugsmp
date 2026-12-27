@@ -21,24 +21,37 @@ PREFIXES = (
     "client-1.21.1-20240808.144430-srg", "sponge-mixin-0.16", "gson-2.10.1",
     "guava-", "bus-8", "slf4j-api", "log4j-api", "brigadier-", "datafixerupper-8",
     "authlib-6.0", "mergetool-2", "joml", "fastutil", "annotations-", "core-3.",
-    "asm-9", "asm-tree-9", "commons-lang3",
+    "asm-9", "asm-tree-9", "commons-lang3", "jsr305-", "logging-1.2.7", "netty-buffer-4.1.97",
+    "netty-common-4.1.97",
 )
 
 
-def compile_jar(temp):
+def bibliotheques(temp):
+    """Mods de l'instance, bibliothèques de Prism et jars embarqués utiles à la compilation."""
     mods = instance("MugSMP-S3-test") / "mods"
     jars = {p for p in mods.glob("*.jar") if not p.name.startswith("mugsmp-correctif-")}
+    # Un mod ajouté au pack mais pas encore copié dans l'instance.
+    presents = {p.name for p in jars}
+    for fiche in (ROOT / "mods").glob("*.pw.toml"):
+        nom = tomllib.loads(fiche.read_text(encoding="utf-8"))["filename"]
+        cache = DIST / "server-cache" / nom
+        if nom not in presents and cache.is_file():
+            jars.add(cache)
     jars.update(p for p in LIBS.rglob("*.jar") if p.name.startswith(PREFIXES))
     for src in sorted(jars):
         with zipfile.ZipFile(src) as z:
             for name in z.namelist():
                 if name.startswith("META-INF/jarjar/") and name.endswith(".jar"):
                     embedded = temp / Path(name).name
-                    if embedded.name.lower().startswith(("accessories-", "mixinextras-", "flywheel-",
+                    if embedded.name.lower().startswith(("accessories-", "hilt-", "mixinextras-", "flywheel-",
                                                         "ponder-", "registrate-", "net.caffeinemc.sodium-")):
                         embedded.write_bytes(z.read(name))
                         jars.add(embedded)
+    return jars
 
+
+def compile_jar(temp):
+    jars = bibliotheques(temp)
     jdk = Path(shutil.which("javap") or "javap").parent
     javac = jdk / ("javac.exe" if os.name == "nt" else "javac")
     classes = temp / "classes"

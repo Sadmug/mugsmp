@@ -17,6 +17,9 @@ ServerEvents.recipes(event => {
   // Charme du vent : il lit le clavier du joueur, ce qu'un serveur ne peut pas faire.
   // Notre correctif l'empêche de planter le serveur, mais il ne sert à rien.
   event.remove({ output: 'charms:wind_charm' })
+
+  // Tinkers' Construct : un villageois soigné en boucle dans la fonderie donnait des émeraudes sans fin
+  event.remove({ id: 'modernfoundry:smeltery/entity_melting/villager' })
 })
 
 ServerEvents.tags('item', event => {

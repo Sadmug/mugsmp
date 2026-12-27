@@ -4,9 +4,24 @@
 
 - Guilde au spawn : un mur d'affiches et une réceptionniste ouvrent un écran avec les boss en 3D (lieu, conseil, prime). On prend la mission, on bat le boss, on revient valider. `/guilde` rappelle la mission en cours.
 - Guilde : les affiches disponibles sont accrochées au mur, éparpillées au hasard sans se toucher, avec le portrait du boss devant un décor qui rappelle son lieu. Plus la prime est haute, plus l'affiche est grande ; un fanion annonce un boss qui ouvre un palier. Un clic droit sur le devant du mur ouvre la guilde. Chacun voit les siennes : une demande validée disparaît, un nouveau palier en ajoute. Prendre une mission ne déplace pas les autres feuilles.
-- Boss moins longs seul ou à deux : 35 % de vie en moins seul, environ 20 % à deux, presque rien à dix.
+- Boss : 20 % de vie en moins seul, environ 13 % à deux, presque rien à dix. Leurs coups font 30 % de dégâts en plus.
 - Après un boss : durée du combat, nombre de joueurs et plus gros frappeur dans le chat. Un conseil s'affiche au premier coup.
 - `/back` ramène à l'endroit de ta mort, une fois par mort. Le jeu le propose en réapparaissant, il suffit de cliquer.
+- Casser ta tombe remet tes accessoires directement en place. S'il n'y a plus de place libre, ils vont dans l'inventaire.
+- Clic droit avec un accessoire en main : il s'équipe. Les objets qui servent déjà au clic droit, comme les sacs à dos, gardent leur usage.
+- Maj sur un objet : une seule comparaison avec celui que tu portes, au lieu de deux affichées l'une sur l'autre.
+- Boss d'Apotheosis : leur contour se voit à travers les murs jusqu'à leur mort, et de plus loin. Avant, il s'éteignait au bout de 3 minutes et disparaissait vers 67 blocs.
+- Yeux de l'End : l'Old Eye, le Lost Eye et le Black Eye ne se trouvent plus dans les donjons, les trésors d'épave ou les sacs à dos des monstres. Ils ne viennent que de leur boss.
+- Dans l'eau, on saute de nouveau comme dans Minecraft de base.
+- Draconic Evolution : le mod de fin de saison, avec ses armes, ses armures et son énergie démesurées. Rien ne s'y fabrique pour l'instant. Son minerai apparaît dans les zones pas encore explorées. Attention : un réacteur mal géré explose et rase toute la zone.
+- Tinkers' Construct, en portage non officiel : outils, armes et armures assemblés pièce par pièce, fonderie, îles de slime et cobalt dans le Nether. Les îles et le cobalt apparaissent dans les zones pas encore explorées. En jeu, le mod s'appelle « Modern Foundry ».
+- Tinkers, matériaux : 35 métaux et gemmes du pack servent à fabriquer des pièces, directement dans l'établi à pièces. Les plus forts attendent les paliers 2, 3 et 4.
+- Tinkers, niveaux : les outils et armures gagnent de l'expérience à l'usage, et un emplacement d'amélioration par niveau, jusqu'au niveau 5.
+- Tinkers, armes : espadon, lance, pique et étoile du matin.
+- Tinkers et Create : lunettes, clé, bras télescopique, plongée, réservoir dorsal et broyage automatique se posent sur les outils et armures.
+- Tinkers, planificateur : un bouton dans l'établi permet d'essayer un outil et ses améliorations avant de le fabriquer.
+- Tinkers, fonderie : un minerai fondu rend un lingot, plus son bonus habituel de fonderie. Les villageois ne se fondent plus.
+- Taper à travers l'herbe : un coup donné dans les hautes herbes touche le monstre derrière, au lieu de couper l'herbe.
 - Plus de délai entre deux `/home`, `/spawn` ou `/tpa`, et 30 secondes pour `/rtp`. Il faut toujours attendre 5 secondes sans bouger.
 - `/duel pseudo montant` : le gagnant prend les deux mises et personne ne perd ses affaires.
 - Serveur : les états sont gardés en mémoire au lieu d'être relus sur le disque plusieurs fois par seconde, et les vérifications des joueurs sont étalées.
@@ -17,7 +32,7 @@
 - Monstres par palier : le palier 1 ressemble au jeu de base, puis des monstres de plus en plus forts apparaissent à chaque palier. Leurs quêtes suivent.
 - Arbres de compétences (O) : mineur, bâtisseur, artisan, aventurier et mage s'affichent enfin.
 - Tome (L) : cliquer dans un autre écran après l'avoir refermé ne fait plus planter le jeu.
-- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.18, qui remplace le 1.2.5).
+- `/give` et recherche du menu créatif : la liste des objets ne fige plus le jeu (correctif 1.2.20, qui remplace le 1.2.5).
 - Coffres de Quark dans les menus : le jeu ne refabrique plus leur dessin à chaque image.
 - Bord de mer : les étoiles de mer, oursins et bouteilles posés au sol ne se dessinent plus au-delà de 24 blocs, et le terrain avec de l'eau se prépare plus vite.
 - Particle Core : les particules hors de la vue ne sont plus dessinées.

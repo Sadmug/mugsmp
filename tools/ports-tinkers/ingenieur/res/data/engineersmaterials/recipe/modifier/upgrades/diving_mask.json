@@ -1,0 +1,24 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/upgrades/diving_mask",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:copper_diving_helmet"
+    },
+    {
+      "item": "create:copper_sheet"
+    },
+    {
+      "item": "minecraft:kelp"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:diving_mask",
+  "slots": {
+    "upgrades": 1
+  },
+  "tools": {
+    "tag": "modernfoundry:modifiable/armor/helmets"
+  }
+}

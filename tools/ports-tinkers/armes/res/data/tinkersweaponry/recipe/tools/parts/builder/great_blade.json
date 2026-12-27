@@ -1,0 +1,17 @@
+{
+  "type": "modernfoundry:part_builder",
+  "id": "tinkersweaponry:tools/parts/builder/great_blade",
+  "cost": 2,
+  "pattern": "tinkersweaponry:great_blade",
+  "pattern_item": [
+    {
+      "tag": "modernfoundry:patterns/default"
+    },
+    {
+      "item": "tinkersweaponry:great_blade_cast"
+    }
+  ],
+  "result": {
+    "item": "tinkersweaponry:great_blade"
+  }
+}

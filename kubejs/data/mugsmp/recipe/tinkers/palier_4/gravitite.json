@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "mugsmp:tinkers/palier_4/gravitite",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "aether:enchanted_gravitite"
+    }
+  ],
+  "ingredient": {
+    "item": "aether:enchanted_gravitite"
+  },
+  "material": "mugsmp:gravitite",
+  "needed": 1,
+  "value": 1
+}

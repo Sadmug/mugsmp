@@ -1,0 +1,19 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.chemiofitor.engineersmaterials.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "DivingBootsModification",
+    "DivingHelmetModification",
+    "BacktankConsumption",
+    "NetheriteSuit",
+    "WrenchSupport"
+  ],
+  "client": [
+    "MountedBacktankLayer"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

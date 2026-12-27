@@ -1,0 +1,27 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="engineersmaterials"
+version="0.3.0-mugsmp1"
+displayName="Engineer's Materials"
+authors="Chemiofitor ; adaptation MugSMP"
+description='''Améliorations Create pour les outils et armures Tinkers (les matériaux, déjà dans le port, sont retirés).'''
+
+[[mixins]]
+config="engineersmaterials.mixins.json"
+
+[[dependencies.engineersmaterials]]
+modId="modernfoundry"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"
+
+[[dependencies.engineersmaterials]]
+modId="create"
+type="required"
+versionRange="[0,)"
+ordering="AFTER"
+side="BOTH"

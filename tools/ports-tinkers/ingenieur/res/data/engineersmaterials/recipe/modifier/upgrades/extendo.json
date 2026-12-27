@@ -1,0 +1,27 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/upgrades/extendo",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:extendo_grip"
+    },
+    {
+      "item": "create:extendo_grip"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:large_cogwheel"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:extendo",
+  "slots": {
+    "upgrades": 2
+  },
+  "tools": {
+    "tag": "modernfoundry:modifiable/armor/chestplate"
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "level_display": "modernfoundry:default",
+  "modules": [
+    {
+      "type": "modernfoundry:inventory",
+      "filter": {
+        "type": "hilt:set",
+        "items": [
+          "create:copper_backtank",
+          "create:netherite_backtank"
+        ]
+      },
+      "limit": {
+        "flat": 1
+      },
+      "slots": {
+        "flat": 1
+      }
+    }
+  ]
+}

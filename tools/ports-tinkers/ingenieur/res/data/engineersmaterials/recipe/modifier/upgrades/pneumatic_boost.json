@@ -1,0 +1,29 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/upgrades/pneumatic_boost",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:precision_mechanism"
+    },
+    {
+      "item": "create:brass_sheet"
+    },
+    {
+      "item": "create:fluid_pipe"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:pneumatic_boost",
+  "slots": {
+    "upgrades": 1
+  },
+  "tools": [
+    {
+      "tag": "modernfoundry:modifiable/interactable/charge"
+    },
+    {
+      "tag": "modernfoundry:modifiable/ranged/launcher"
+    }
+  ]
+}

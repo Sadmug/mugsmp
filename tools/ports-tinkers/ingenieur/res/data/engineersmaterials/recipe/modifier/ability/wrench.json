@@ -1,0 +1,18 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/ability/wrench",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:wrench"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:wrench",
+  "slots": {
+    "abilities": 1
+  },
+  "tools": {
+    "tag": "modernfoundry:modifiable/held"
+  }
+}

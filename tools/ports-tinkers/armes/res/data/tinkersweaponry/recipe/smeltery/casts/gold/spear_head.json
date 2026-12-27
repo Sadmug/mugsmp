@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:casting_table",
+  "id": "tinkersweaponry:smeltery/casts/gold/spear_head",
+  "cast": {
+    "type": "modernfoundry:material",
+    "item": "tinkersweaponry:spear_head"
+  },
+  "cast_consumed": true,
+  "cooling_time": 57,
+  "fluid": {
+    "amount": 90,
+    "tag": "c:molten_gold"
+  },
+  "result": "tinkersweaponry:spear_head_cast",
+  "switch_slots": true
+}

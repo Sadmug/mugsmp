@@ -99,7 +99,13 @@ const MUGSMP_RECETTES = {
     { output: 'apotheosis:gem_cutting_table' },
     // Charms : la résistance et la force, portées en permanence
     { output: 'charms:resistance_charm' },
-    { output: 'charms:strength_charm' }
+    { output: 'charms:strength_charm' },
+    // Tinkers' Construct (identifiant modernfoundry) : le cobalt vient du Nether. Le laiton
+    // de la fonderie se passerait du brûleur à blaze de Create.
+    { id: 'modernfoundry:smeltery/alloys/molten_brass' },
+    { id: 'modernfoundry:compat/create/alloys/brass' },
+    { id: /^modernfoundry:tools\/materials\/(casting\/)?cobalt(\/|$)/ },
+    { id: /^mugsmp:tinkers\/palier_2\// }
   ],
   3: [
     // Table d'enchantement : le palier 2 s'arrête à la puissance 65
@@ -167,7 +173,12 @@ const MUGSMP_RECETTES = {
     // Charms : tous les charmes de niveau 2
     { output: /^charms:.+_2_charm$/ },
     // DeepNull émeraude : stockage presque infini. Son panneau sert à toutes ses recettes.
-    { output: 'deepnullreforged:deep_null_panel_5' }
+    { output: 'deepnullreforged:deep_null_panel_5' },
+    // Tinkers' Construct : grande fonderie et alliages de cobalt
+    { id: 'modernfoundry:smeltery/casting/scorched/foundry_controller' },
+    { id: /^modernfoundry:smeltery\/alloys\/molten_(manyullyn|hepatizon|queens_slime)$/ },
+    { id: /^modernfoundry:tools\/materials\/(casting\/)?(manyullyn|hepatizon|queens_slime)(\/|$)/ },
+    { id: /^mugsmp:tinkers\/palier_3\// }
   ],
   4: [
     // Table d'enchantement : le palier 3 s'arrête à la puissance 80
@@ -197,7 +208,13 @@ const MUGSMP_RECETTES = {
     // Charms : la lévitation fait voler. Le charme de chute lente demande une élytre.
     { output: 'charms:levitation_charm' },
     // DeepNull : cette amélioration partage le contenu à distance, comme le stockage sans fil d'Occultism
-    { output: 'deepnullreforged:ender_upgrade' }
+    { output: 'deepnullreforged:ender_upgrade' },
+    // Tinkers' Construct : tout ce qui fait planer, la copie d'élytre et l'outil incassable
+    { id: 'modernfoundry:tools/armor/slimelytra' },
+    { id: 'modernfoundry:tools/building/elytra_copying' },
+    { id: 'modernfoundry:tools/modifiers/ability/wings' },
+    { id: 'modernfoundry:tools/modifiers/ability/unbreakable' },
+    { id: /^mugsmp:tinkers\/palier_4\// }
   ]
 }
 
@@ -216,6 +233,14 @@ const MUGSMP_BUTIN = {
 // l'End (palier 3) : elles restent des trophées jusque-là.
 const MUGSMP_ELYTRE_PALIER = 4
 
+// Draconic Evolution, le mod de fin de saison, est fermé à part des paliers.
+// Rien ne s'y fabrique tant qu'un administrateur n'a pas lancé
+// /palier draconic ouvrir, possible une fois le dernier palier atteint.
+// Ses minerais et le butin du dragon se ramassent avant, sans servir à rien.
+function mugsmpDraconicOuvert(etat) {
+  return etat.palier >= MUGSMP_PALIER_MAX && etat.draconic
+}
+
 function mugsmpNom(id) {
   return MUGSMP_SUIVIS[id].nom
 }
@@ -226,10 +251,11 @@ function mugsmpEstUnOeil(idObjet) {
 }
 
 function mugsmpEtat() {
-  let etat = { palier: 1, boss: {} }
+  let etat = { palier: 1, boss: {}, draconic: false }
   let lu = mugsmpComOuvrir(MUGSMP_ETAT)
   if (lu) {
     if (lu.palier) etat.palier = Math.max(1, Math.min(MUGSMP_PALIER_MAX, Math.floor(Number(lu.palier))))
+    if (lu.draconic) etat.draconic = true
     if (lu.boss) {
       Object.keys(MUGSMP_SUIVIS).forEach(id => {
         if (lu.boss[id]) etat.boss[id] = true
@@ -240,7 +266,7 @@ function mugsmpEtat() {
 }
 
 function mugsmpEcrire(etat) {
-  mugsmpComGarder(MUGSMP_ETAT, { palier: etat.palier, boss: etat.boss })
+  mugsmpComGarder(MUGSMP_ETAT, { palier: etat.palier, boss: etat.boss, draconic: etat.draconic })
   mugsmpApparitions(etat.palier)
 }
 
@@ -305,13 +331,20 @@ ServerEvents.recipes(event => {
   // KubeJS combine les filtres de la liste par un OU. Un seul parcours
   // évite de relancer une recherche pour chaque objet du palier.
   let filtres = [{ output: /^endrem:.*_eye$/ }]
-  let palier = mugsmpEtat().palier
+  let etat = mugsmpEtat()
+  let palier = etat.palier
+  if (!mugsmpDraconicOuvert(etat)) filtres.push({ mod: 'draconicevolution' })
   Object.keys(MUGSMP_RECETTES).forEach(cle => {
     if (palier < Number(cle)) {
       filtres = filtres.concat(MUGSMP_RECETTES[cle])
     }
   })
   event.remove(filtres)
+})
+
+// L'enchantement Reaper de Draconic reste absent de la table tant que le mod est fermé.
+ServerEvents.tags('enchantment', event => {
+  if (!mugsmpDraconicOuvert(mugsmpEtat())) event.remove('minecraft:non_treasure', 'draconicevolution:reaper')
 })
 
 // Butin : les objets d'un palier fermé sont retirés des coffres.
@@ -545,7 +578,7 @@ function mugsmpMusique(serveur, palier) {
 }
 
 // Commandes : /palier pour tout le monde ; /palier musique <n>, /palier ouvrir, /palier forcer,
-// /palier set <n> et /palier oeil <nom> pour les administrateurs.
+// /palier set <n>, /palier oeil <nom> et /palier draconic ouvrir|fermer pour les administrateurs.
 ServerEvents.commandRegistry(event => {
   const Commands = event.commands
 
@@ -639,6 +672,21 @@ ServerEvents.commandRegistry(event => {
     )
   })
 
+  let draconic = Commands.literal('draconic').requires(source => source.hasPermission(2))
+  let reglerDraconic = (contexte, ouvert) => {
+    let etat = mugsmpEtat()
+    if (ouvert && etat.palier < MUGSMP_PALIER_MAX) {
+      contexte.source.sendSystemMessage(Text.of('Draconic Evolution ne s\'ouvre qu\'au palier ' + MUGSMP_PALIER_MAX + '.'))
+      return 0
+    }
+    etat.draconic = ouvert
+    mugsmpEcrire(etat)
+    contexte.source.sendSystemMessage(Text.of('Draconic Evolution est ' + (ouvert ? 'ouvert' : 'fermé') + '. Les recettes suivront au prochain redémarrage du serveur (pas de /reload).'))
+    return 1
+  }
+  draconic.then(Commands.literal('ouvrir').executes(contexte => reglerDraconic(contexte, true)))
+  draconic.then(Commands.literal('fermer').executes(contexte => reglerDraconic(contexte, false)))
+
   event.register(
     Commands.literal('palier')
       .executes(afficher)
@@ -659,6 +707,7 @@ ServerEvents.commandRegistry(event => {
           .executes(contexte => ouvrir(contexte, true))
       )
       .then(regler)
+      .then(draconic)
       .then(oeil)
       .then(musique)
   )

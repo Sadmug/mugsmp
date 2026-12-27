@@ -1,0 +1,33 @@
+{
+  "level_display": "modernfoundry:default",
+  "modules": [
+    {
+      "type": "modernfoundry:attribute",
+      "attribute": "minecraft:player.block_interaction_range",
+      "each_level": 3.0,
+      "operation": "addition",
+      "slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "modernfoundry:attribute",
+      "attribute": "minecraft:player.entity_interaction_range",
+      "each_level": 3.0,
+      "operation": "addition",
+      "slots": [
+        "chest"
+      ]
+    },
+    {
+      "type": "modernfoundry:attribute",
+      "attribute": "minecraft:generic.attack_speed",
+      "each_level": -0.5,
+      "operation": "multiply_base",
+      "slots": [
+        "chest"
+      ]
+    }
+  ],
+  "show_in_tooltips": "always"
+}

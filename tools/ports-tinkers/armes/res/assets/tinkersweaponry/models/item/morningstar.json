@@ -1,0 +1,29 @@
+{
+  "loader": "modernfoundry:tool",
+  "parent": "neoforge:item/default-tool",
+  "textures": {
+    "head":   "tinkersweaponry:item/tool/morningstar/head",
+    "handle": "tinkersweaponry:item/tool/morningstar/handle",
+    "guard":  "tinkersweaponry:item/tool/morningstar/guard"
+  },
+  "modifier_maps": ["tinkersweaponry:morningstar"],
+  "parts": [
+    { "name": "handle", "index": 1 },
+    { "name": "head",   "index": 0 },
+    { "name": "guard",  "index": 2 }
+  ],
+  "overrides": [
+    {
+      "predicate": { "modernfoundry:charging": 1.75 },
+      "model": "tinkersweaponry:item/tool/morningstar/throwing"
+    },
+    {
+      "predicate": { "modernfoundry:charging": 2 },
+      "model": "tinkersweaponry:item/tool/morningstar/blocking"
+    },
+    {
+      "predicate": { "modernfoundry:broken": 1 },
+      "model": "tinkersweaponry:item/tool/morningstar/broken"
+    }
+  ]
+}

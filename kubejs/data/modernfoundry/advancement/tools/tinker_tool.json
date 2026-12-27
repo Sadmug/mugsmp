@@ -1,0 +1,36 @@
+{
+  "parent": "modernfoundry:tools/tinker_station",
+  "criteria": {
+    "crafted_tool": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#modernfoundry:modifiable/multipart"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.modernfoundry.tools.tinker_tool.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "modernfoundry:pickaxe"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.modernfoundry.tools.tinker_tool.title"
+    }
+  },
+  "requirements": [
+    [
+      "crafted_tool"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

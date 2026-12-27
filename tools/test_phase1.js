@@ -7,6 +7,12 @@ for (const name of fs.readdirSync(root, {recursive: true}).filter(s => s.endsWit
   new vm.Script(fs.readFileSync(root + '/' + name, 'utf8'), {filename: name})
 }
 
+// End Remastered ajoute des yeux à ces deux coffres sans passer par sa configuration.
+for (const coffre of ['simple_dungeon', 'shipwreck_treasure']) {
+  const table = JSON.parse(fs.readFileSync(root + '/data/endrem/loot_table/minecraft/chests/' + coffre + '.json', 'utf8'))
+  assert.deepEqual(table.pools, [], 'aucun œil dans ' + coffre)
+}
+
 let recipes
 let bloques = null
 const noop = () => {}
@@ -32,7 +38,8 @@ for (let tier = 1; tier <= 4; tier++) {
     calls++
     assert(filters[0].output.test('endrem:lost_eye'))
     const expected = Object.keys(rules).filter(k => Number(k) > tier).flatMap(k => rules[k])
-    assert.deepEqual([...filters].slice(1), expected)
+    assert.equal(filters[1].mod, 'draconicevolution', 'Draconic reste fermé, même au palier 4')
+    assert.deepEqual([...filters].slice(2), expected)
     console.log('Palier', tier, filters.length, 'filtres en une passe')
   }})
   assert.equal(calls, 1)
@@ -42,6 +49,13 @@ for (let tier = 1; tier <= 4; tier++) {
   assert(!bloques.some(m => m.startsWith('minecraft:')), 'le jeu de base reste libre')
 }
 assert.deepEqual(bloques, [], 'tout apparaît au palier 4')
+// Draconic Evolution : ouvert seulement au palier 4 et par la commande.
+for (const [palier, draconic, ferme] of [[3, true, true], [4, false, true], [4, true, false]]) {
+  scope.mugsmpEcrire({palier, boss: {}, draconic})
+  assert.equal(scope.mugsmpEtat().draconic, draconic, 'le réglage est gardé')
+  recipes({remove(filters) { assert.equal([...filters].some(f => f.mod === 'draconicevolution'), ferme) }})
+}
+scope.mugsmpEcrire({palier: 4, boss: {}})
 files.delete('kubejs/config/mugsmp-etat.json')
 assert.equal(scope.mugsmpEtat().palier, 4)
 
@@ -329,4 +343,41 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
   jeu.mugsmpComGarder(chemin, {palier: 3, boss: {}})
   assert.equal(commandes.mugsmpComPalier(), 3)
   console.log('Deux copies des scripts : tests OK.')
+}
+
+// Combat : dégâts des boss et vie en solo.
+{
+  let frapper
+  let palier = 1
+  const bac = vm.createContext({
+    console, mugsmpComPalier: () => palier, mugsmpGuildeCoup: () => {},
+    NativeEvents: {onEvent: () => {}}, EntityEvents: {beforeHurt: f => { frapper = f }}
+  })
+  vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/combat.js', 'utf8'), bac)
+  const coup = (type, tags = []) => {
+    const e = {damage: 10, entity: {type: 'minecraft:player', isPlayer: () => true}, setDamage(d) { this.damage = d },
+      source: {getActual: () => ({type, getTags: () => ({contains: t => tags.includes(t)})})}}
+    frapper(e)
+    return Math.round(e.damage * 100) / 100
+  }
+  assert.equal(coup('bosses_of_mass_destruction:void_blossom'), 13)
+  assert.equal(coup('twilightforest:naga'), 13)
+  assert.equal(coup('minecraft:zombie'), 10)
+  assert.equal(coup('minecraft:wither', ['mugsmp_samedi']), 10)
+  palier = 2
+  assert.equal(coup('bosses_of_mass_destruction:void_blossom'), 16.25)
+  assert.equal(coup('twilightforest:naga'), 13)
+
+  const vie = nombre => {
+    let base = 350, pv = 350
+    const donnees = {}
+    const joueur = {isCreative: () => false, isSpectator: () => false, level: {dimension: 'a'}, getX: () => 0, getY: () => 0, getZ: () => 0}
+    bac.boss = {type: 'bosses_of_mass_destruction:void_blossom', level: {dimension: 'a'}, getX: () => 0, getY: () => 0, getZ: () => 0,
+      server: {getPlayerList: () => ({getPlayers: () => Array(nombre).fill(joueur)})}, getTags: () => ({contains: () => false}),
+      persistentData: {getDouble: k => donnees[k] || 0, getInt: k => donnees[k] || 0, putDouble: (k, v) => { donnees[k] = v }, putInt: (k, v) => { donnees[k] = v }},
+      getAttributeBaseValue: () => base, setAttributeBaseValue: (k, v) => { base = v }, getMaxHealth: () => base, getHealth: () => pv, setHealth: v => { pv = v }}
+    return Math.round(vm.runInContext('mugsmpCombatGroupe(boss)', bac))
+  }
+  assert.deepEqual([vie(1), vie(2), vie(10)], [280, 455, 1855])
+  console.log('Combat : dégâts et vie des boss OK.')
 }

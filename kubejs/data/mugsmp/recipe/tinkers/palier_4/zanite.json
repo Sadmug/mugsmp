@@ -1,0 +1,16 @@
+{
+  "type": "modernfoundry:material",
+  "id": "mugsmp:tinkers/palier_4/zanite",
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:item_exists",
+      "item": "aether:zanite_gemstone"
+    }
+  ],
+  "ingredient": {
+    "item": "aether:zanite_gemstone"
+  },
+  "material": "mugsmp:zanite",
+  "needed": 1,
+  "value": 1
+}

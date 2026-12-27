@@ -1,0 +1,129 @@
+{
+  "parent": "modernfoundry:foundry/structure",
+  "criteria": {
+    "scorched_fuel_gauge": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_fuel_gauge"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_fuel_tank": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_fuel_tank"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_ingot_gauge": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_ingot_gauge"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "scorched_ingot_tank": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:scorched_ingot_tank"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_fuel_gauge": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_fuel_gauge"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_fuel_tank": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_fuel_tank"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_ingot_gauge": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_ingot_gauge"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    },
+    "seared_ingot_tank": {
+      "conditions": {
+        "items": [
+          {
+            "items": [
+              "modernfoundry:seared_ingot_tank"
+            ]
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": true,
+    "description": {
+      "translate": "advancements.modernfoundry.foundry.blaze.description"
+    },
+    "frame": "goal",
+    "hidden": false,
+    "icon": {
+      "id": "modernfoundry:scorched_fuel_gauge"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.modernfoundry.foundry.blaze.title"
+    }
+  },
+  "requirements": [
+    [
+      "seared_fuel_tank",
+      "seared_fuel_gauge",
+      "seared_ingot_tank",
+      "seared_ingot_gauge",
+      "scorched_fuel_tank",
+      "scorched_fuel_gauge",
+      "scorched_ingot_tank",
+      "scorched_ingot_gauge"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

@@ -1,0 +1,36 @@
+{
+  "parent": "modernfoundry:tools/part_builder",
+  "criteria": {
+    "crafted_part": {
+      "conditions": {
+        "items": [
+          {
+            "items": "#modernfoundry:parts"
+          }
+        ]
+      },
+      "trigger": "minecraft:inventory_changed"
+    }
+  },
+  "display": {
+    "announce_to_chat": false,
+    "description": {
+      "translate": "advancements.modernfoundry.tools.make_part.description"
+    },
+    "frame": "task",
+    "hidden": false,
+    "icon": {
+      "id": "modernfoundry:pick_head"
+    },
+    "show_toast": true,
+    "title": {
+      "translate": "advancements.modernfoundry.tools.make_part.title"
+    }
+  },
+  "requirements": [
+    [
+      "crafted_part"
+    ]
+  ],
+  "sends_telemetry_event": false
+}

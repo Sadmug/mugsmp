@@ -1,0 +1,45 @@
+{
+  "loader": "modernfoundry:tool",
+  "parent": "neoforge:item/default-tool",
+  "textures": {
+    "head": "tinkersweaponry:item/tool/greatsword/head_broken",
+    "handle": "tinkersweaponry:item/tool/greatsword/handle",
+    "guard": "tinkersweaponry:item/tool/greatsword/guard",
+    "large_head": "tinkersweaponry:item/tool/greatsword/large/head_broken",
+    "large_handle": "tinkersweaponry:item/tool/greatsword/large/handle",
+    "large_guard": "tinkersweaponry:item/tool/greatsword/large/guard"
+  },
+  "modifier_maps": [
+    "tinkersweaponry:greatsword_broken",
+    "tinkersweaponry:greatsword"
+  ],
+  "modifier_roots": {
+    "small": [
+      "tinkersweaponry:item/tool/greatsword/modifiers/broken/",
+      "tinkersweaponry:item/tool/greatsword/modifiers/"
+    ],
+    "large": [
+      "tinkersweaponry:item/tool/greatsword/large/modifiers/broken/",
+      "tinkersweaponry:item/tool/greatsword/large/modifiers/"
+    ]
+  },
+  "large": true,
+  "large_offset": [
+    -2,
+    2
+  ],
+  "parts": [
+    {
+      "name": "handle",
+      "index": 1
+    },
+    {
+      "name": "head",
+      "index": 0
+    },
+    {
+      "name": "guard",
+      "index": 2
+    }
+  ]
+}

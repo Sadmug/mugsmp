@@ -105,6 +105,10 @@ file = "config/almostunified/unification/materials.json"
 hash = "1b383a5844490a63cf806dd1b67e816bfa9d08e73db3f78c3048dfe696518653"
 
 [[files]]
+file = "config/amendments-common.toml"
+hash = "fc6a92e07cdf25345ac60af50bd71be7ba54c82abbf53e29abc61077df4525f6"
+
+[[files]]
 file = "config/appleskin.json5"
 hash = "65edc28ca2bf6bd3e3684ae545fb74bcc0ec935a40d6ac60cb68c00c152e34fb"
 
@@ -123,6 +127,10 @@ hash = "dd21198105022c1129f512c17b1b7c45206d389cff72c7ab80f4b01d049149cd"
 [[files]]
 file = "config/bosses_of_mass_destruction.json5"
 hash = "86c4ab4820fd7693ac95cc3b245e7a2e22b7618bbb829f112d64a7da5cf428ea"
+
+[[files]]
+file = "config/brandon3055/DraconicEvolution.cfg"
+hash = "d22d09fd6c4799eff48729da6c2178182a8c179704274cf901fd5bfb437d5060"
 
 [[files]]
 file = "config/carryon-common.toml"
@@ -294,7 +302,7 @@ hash = "4c66a1d57707adab1dc295fb30766f08782273934cc752a11d24a051a757a831"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/deco.snbt"
-hash = "e3e376fc91965f3b5c0f7d6501e8d4ebf6e9b2a7c531fc0ccbdf011c2096f0f0"
+hash = "5c14f1ddef2517dd654714287c6c2214cd662e0e6a0d7f430d999d79dbf1c02d"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/diesel.snbt"
@@ -390,11 +398,11 @@ hash = "4f62dcb70e2461895cfc1ec71d21c3c2b8a0d3447dd943cfc1a610441bac7861"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tfmg.snbt"
-hash = "a107619f0eb558d781f146101d23c3f55b1dc79d3077b8a296b8985ae0c2db57"
+hash = "d38abaa46c0d1b368c9ecd18e6d2736341325afcaf363471466dc5c2a22bc956"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
-hash = "b63d8175943d947cd6494212b2448b3f970d1bcc2ddbc1d10a36ee0f74bbad88"
+hash = "eae62a27f20eae2192275e70a5c551005a01db67fb0bc633f1fe55a8baa0b609"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/twilight.snbt"
@@ -547,6 +555,10 @@ hash = "1ea4410cacf1baa6ee372daf59d4c5989ad944c0eaf26f043d702f13bad204b1"
 [[files]]
 file = "config/modernfix-mixins.properties"
 hash = "2edc99fb4d821b63397017c72c498af09ec7ac5cf71e559ffc651bab2e5b819d"
+
+[[files]]
+file = "config/modernfoundry-common.toml"
+hash = "e04440313c3534f23b85432c36b98bd1607241e776bca9781934ba89d8a1da02"
 
 [[files]]
 file = "config/mowziesmobs-common.toml"
@@ -801,6 +813,10 @@ file = "kubejs/assets/aether/tips/sterling_aercloud.json"
 hash = "ab3ea1f78d93810836f2a1845c0e87bcc4685e6c3a4104f1c9afbcd46b368d05"
 
 [[files]]
+file = "kubejs/assets/apotheosis/lang/fr_fr.json"
+hash = "2cc9231805d8a4e2c17681cc7f950eb0394ddd493cc03de83a6a52778a95a315"
+
+[[files]]
 file = "kubejs/assets/equipmentcompare/lang/fr_fr.json"
 hash = "f1514594b4326d97168470da24b4091304e740cd71425076fc0509176be81de9"
 
@@ -827,6 +843,10 @@ hash = "aff4ec1528cbe9676ad0b843da210082f2420ef68fe4f242a231bc91552b9178"
 [[files]]
 file = "kubejs/assets/minecraft/lang/fr_fr.json"
 hash = "aff4ec1528cbe9676ad0b843da210082f2420ef68fe4f242a231bc91552b9178"
+
+[[files]]
+file = "kubejs/assets/modernfoundry/tinkering/modifier_models/staff.json"
+hash = "e4abc99c08850da0ee3db2052bdbd9ed53195d20ce9b86cdc2676229c2e55daf"
 
 [[files]]
 file = "kubejs/assets/modulargolems/patchouli_books/golem_guide/en_us/entries/materials/ac_candy.json"
@@ -910,11 +930,11 @@ hash = "acf13052819eb78c953bff1779b2edd30c905ebb844a9b1ba74d3b0e6f9ad5ee"
 
 [[files]]
 file = "kubejs/assets/mugsmp/lang/en_us.json"
-hash = "7e1f6b85df581cbf11e6a91e79c6a9a7b2c1762ce27586fb52cf6c9376b81a6b"
+hash = "e553ce9d68b7eee94bd2a670e210108a0896ec83d582a6c9584d3dfc09f50c6d"
 
 [[files]]
 file = "kubejs/assets/mugsmp/lang/fr_fr.json"
-hash = "7e1f6b85df581cbf11e6a91e79c6a9a7b2c1762ce27586fb52cf6c9376b81a6b"
+hash = "bf968db5c943cfd22c790cf96c7e5155def34559459db9c04276f7b1f7d6dec4"
 
 [[files]]
 file = "kubejs/assets/mugsmp/sounds.json"
@@ -987,6 +1007,146 @@ hash = "77a7a43120f8bde0bd9d14e8f3ca09a30e1e6991961b8975c2c605e92ba28945"
 [[files]]
 file = "kubejs/assets/mugsmp/textures/painting/p_4x4.png"
 hash = "d309757a130cdb6d54a00a4654fa3f3651b0a24f4300d2226bdb019bbf3264ea"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/aeternium.json"
+hash = "d9de0fc54c5f5bae0bba160885df5440a8a5ac9bba0ecfd8997dabb1ab3b0d56"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/aethersent.json"
+hash = "9445e0a0a12df47569a4ae72bddd6645ea6561dcce604ca26e2137c67cd2f9bc"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/amaramber.json"
+hash = "040b081305e6a666004f31bb6b9a4e79be03d3fc234d106585cc8e972523702e"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/azure_electrum.json"
+hash = "e5420872f70a190acdc77280798049bab011fa1e8094fab985d20351066cb1cd"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/azure_silver.json"
+hash = "c292a4f672371fa38c88282ea7852409fe127070e356a9f76d63728ea7cec2b6"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/blaze_gold.json"
+hash = "901a2cba70bb7d1605ef2b12e381b27e9d6bed6e267895da542d0bc1546c4825"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/carminite.json"
+hash = "4f1aebee8d8139013e2b74439763b159fffeba8cfb9761311b6f652641cf44a2"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/cast_iron.json"
+hash = "27d30a784d08c2b5171f6d3377f6dfeb8b76b3dc908b2f8a4eb699e424862fa2"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/cloggrum.json"
+hash = "46c8b2388c67f4843087ded26e2daa0a6ff235b7ab12f491895c3df26ff454a5"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/crimson_iron.json"
+hash = "577e1f1d550d74cf0d39c2f549eb73f61969ef5adb04e9aeb703a268fa4d26be"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/crimson_steel.json"
+hash = "5f5b9b8aa7a35c359e21320272b5d834fc0975b2aebff76f55b0882936742e93"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/deepsilver.json"
+hash = "c38ec92459fd7f4dc8004136b34f92a3cca0b0666dfe28526b9762150cf67d4d"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/ebony_psimetal.json"
+hash = "9e91c00cc6ba1fb89e7bebd4b38eeb117d12aa4a2abc855a2d70bf2ce34a60b3"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/forgotten_metal.json"
+hash = "78c90f643310a6728542397cb8affd3873da9bebfe3403283b0956491475af4f"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/froststeel.json"
+hash = "6317f61cba3be5485f9843c4327c7f3de0fb541e553736477519e4fee8f4a6ab"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/golem_steel.json"
+hash = "ae9e2b4367c2f97c06d4f373e8e006118fd0867857e42481e0d381baf770db9d"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/gravitite.json"
+hash = "4268f764f38a7a19909c90a0f8bdd3a3a4a91a90a52dba32fa73b9a16e841880"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/iesnium.json"
+hash = "db37d265cf47cc6a881e4b7527512e86bd7e9daec4c5b47b67acf9354126037f"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/ivory_psimetal.json"
+hash = "e9d4ceddcfbd4e6fc7f96676a7c75f1187dd699cab799c2ed39e4f2f9c52787f"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/mithril.json"
+hash = "b5219614fa2910e796f324b0b81a645c53b53a6517814425d90bd05be1055ec4"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/nethersteel.json"
+hash = "16de9537c1f096d0ce5d6a3170e37b26b6f444cfbd30fee9f8057be382ac1580"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/psimetal.json"
+hash = "20bf92b3f9408daacda7f8e3fb3d6a643de07a8becc81617c5a4f7ee5756a874"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/pyrium.json"
+hash = "7c7c1a54530f30563522402fcece04b5cf80ac5a3995e19af6352ee2a142d2a8"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/regalium.json"
+hash = "4ace5bc532f398f916de2b37f413789d1e82be8608090c04fd80d1bfea330f68"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/ruby.json"
+hash = "0d56268094e2ff8d2c644002283b103187307e64be589415a4fc998bfd88bcae"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/sapphire.json"
+hash = "33834bd60e59c93f94aa213e71714b1f4b1ee19102b9abd8c38ebe5af079820f"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/starlit_diamond.json"
+hash = "6b5250fbfbd5e27b532fc20e75bf90382bd06f13a3ad089f7322ee915d348d6f"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/terminite.json"
+hash = "5d263b4b60be0c6ea9983997e3516375d1772cd2039aa36609b480a2b08ff64d"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/thallasium.json"
+hash = "b7580de7daa03affd14484fc5c5498c6342a7d3ea1dcc9cb9ec638af14eb0cd9"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/thermal_springstone.json"
+hash = "5d06e2d5c13342fdfc4fca0d771d10e3cb6cfe387aeaa7ef2712c9b4d428cac2"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/topaz.json"
+hash = "7840ded6247585e4f9f45eaed59ba33a473ac2131ec2eeb80590d5f549347946"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/tyrian_steel.json"
+hash = "be5a35ba5f64dc34c5bba78bb736cc99130856b9cbfb14a8fa3b4fdf5a2cdb38"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/unrealium.json"
+hash = "6b7b11f2f23c83b6d6ba779ceec811bcac770b66b26cd933fce15bb7d6f088b9"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/utherium.json"
+hash = "2b5cea638f0daf370bb75f9ac0cfd05de1d294ba7cfd86cbfb8d1b48a8bb0c69"
+
+[[files]]
+file = "kubejs/assets/mugsmp/tinkering/materials/zanite.json"
+hash = "c09499037ae284e7ca339fef1c830fed435f74345f463f0dda28c19ef36acc5b"
 
 [[files]]
 file = "kubejs/assets/mugsmp/tips/boss.json"
@@ -2393,6 +2553,30 @@ file = "kubejs/data/copycats/physics_block_properties/copycat_catwalk.json"
 hash = "fe16203088b321e6e3b7cc68c73928ed7e2ecf84aa61f142600d9903c95b9694"
 
 [[files]]
+file = "kubejs/data/create/tags/block/roots.json"
+hash = "028559693c7fcd3a7e644519b2984dacb622fa3bd6fb788694a09a562641ab64"
+
+[[files]]
+file = "kubejs/data/create/tags/item/tree_attachments.json"
+hash = "a5331df775f5a1734ef53d8eaabe189b210adecb55affadf700d8eebc44b9161"
+
+[[files]]
+file = "kubejs/data/draconicevolution/curios/entities/curio.json"
+hash = "df6d72f376e158c418bf2ccbfce9bf32a821b3870014cccb144a30120b050c6e"
+
+[[files]]
+file = "kubejs/data/draconicevolution/curios/slots/curio.json"
+hash = "ca3d163bab055381827226140568f3bef7eaac187cebd76878e0b63e9e442356"
+
+[[files]]
+file = "kubejs/data/endrem/loot_table/minecraft/chests/shipwreck_treasure.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
+file = "kubejs/data/endrem/loot_table/minecraft/chests/simple_dungeon.json"
+hash = "3e92eaba33a8c7fb36b9b4fecac1bc205c3d761e6f1798a90a3cb30ded3d9e83"
+
+[[files]]
 file = "kubejs/data/mahoutsukai/weapon_attributes/caliburn.json"
 hash = "b86ad53f7f73ab97153cff9ac5474da9271695c194e5314fbe06df029e09bc2e"
 
@@ -2417,8 +2601,672 @@ file = "kubejs/data/mahoutsukai/weapon_attributes/theripper.json"
 hash = "e6a2964d012440505a6901c008b99ec9f89d8ae62324b88d591c96b5f1b4562e"
 
 [[files]]
+file = "kubejs/data/minecraft/tags/block/azalea_root_replaceable.json"
+hash = "20de7fdbc5a1fdba9b68d70fb22675bb5a0d3c22b6c46741705c01b6e890de72"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/beacon_base_blocks.json"
+hash = "9ba46c388475651b933e969e7b0ef67c82f07eccdd8525bbac843402144e0891"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/ceiling_hanging_signs.json"
+hash = "3a1d1cca99abf5f5b7a07b5cabf18b4e03bd8e703022d9633b9b819bf9620d9e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/climbable.json"
+hash = "a62cb5c44c9babb854ac14c1f2c708eab27ad5b64772a42d5f59830da60a3268"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/dragon_immune.json"
+hash = "4d94dd3657c48651d1d7eda86a670076609fef6176da3364ceb40f97738f1d1a"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/enderman_holdable.json"
+hash = "9b87bfc37a4313bd5c7b20643605de5e6f08ab401c13cea63126e7dc83c94661"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/fence_gates.json"
+hash = "115ed50c045edbf284f3d69b013c7a4f1859ef8289c0d488c01aeda0bcd83938"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/fences.json"
+hash = "1117bd9b0af86a7add2b4bf73957b1f2e6281c3662e8f93e41c3e43d19fc5bba"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/flower_pots.json"
+hash = "82bb729b4d37a97222121d4c9efe50ab20853da20c3c17b2e21827b499097448"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/guarded_by_piglins.json"
+hash = "5c772f3451be6888d11e41e9fdf4010eadb71dbf8d1d6de7bc9f36e42acaa630"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/impermeable.json"
+hash = "fa5d9b0c43daa53dd585e4647dccdef1f8918a367ea6b2b7d2ef786c8e3f04b4"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/leaves.json"
+hash = "b4fde1b54f0448f787392be49e5e0ad3a9276335aeff22b5449bfbe70b00e2d6"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/logs.json"
+hash = "324fe8dfd628d7a901e52795176b22951c047b560adc7954cd60595d7131731b"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/piglin_repellents.json"
+hash = "c7ec55a8d9446a19b8b73fa5b7733afd6f63c3c2faae7f7132566f217281357b"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/planks.json"
+hash = "f4a9e1687b51cae8107b424618ff05886fc48041131197849875cf2a26b0928d"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/replaceable.json"
+hash = "20de7fdbc5a1fdba9b68d70fb22675bb5a0d3c22b6c46741705c01b6e890de72"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/replaceable_by_trees.json"
+hash = "20de7fdbc5a1fdba9b68d70fb22675bb5a0d3c22b6c46741705c01b6e890de72"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/saplings.json"
+hash = "72e1434d37312c9a04c44f52bef7e18723090d081b8e493378e34874549a48c6"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/soul_fire_base_blocks.json"
+hash = "fe4b218b9313be14f026287e74da1bfb36a874474abf2737fa97411a7d573538"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/soul_speed_blocks.json"
+hash = "159fa345d2c2cc7ccef10ea5692719d60ede54704bb1559906a12db318796d42"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/standing_signs.json"
+hash = "f67ff4ea967a094374b56a8656a6b7046725773deeb0a95910af28e67be4c96f"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/strider_warm_blocks.json"
+hash = "4cc49a0b8931f85a484b7a666b723f4ef3a189e8cdf2ad5c33cfe2afc363dbbc"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/sword_efficient.json"
+hash = "20de7fdbc5a1fdba9b68d70fb22675bb5a0d3c22b6c46741705c01b6e890de72"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wall_hanging_signs.json"
+hash = "d35874d82657fa9d31b461ca834eee6ab91359db0f72a1786a5fe5a8059c6ae3"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wall_signs.json"
+hash = "39ed6172fdcf6b84ffb2f664afd7f4e1dbf71e27a815e9deb389370a1381b36c"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/walls.json"
+hash = "9e73c943d9a88147ac3c254250e4ed5ca825685ec8e2c73fd6512dda359c10c8"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wart_blocks.json"
+hash = "d73f85002c313408bc80d41e9527f0ce17e8283777b7571c5aa573046541bf1f"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_buttons.json"
+hash = "6afe95e4f00c95e1c1c26c1a957525a9a6ca9864e299893c6552f80a0166736c"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_doors.json"
+hash = "20b1c0bedf6928605db80686a1116ee66b2c153683cc6e2ebb563c42d1a51753"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_fences.json"
+hash = "1884cc69e9eead1da8f440da8aea18761f9366b1c0a9a4ebb4586aef133fdeea"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_pressure_plates.json"
+hash = "917091fd61459c1bb1abd28ac53345791759fbd211ca322666cc0215d906b236"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_slabs.json"
+hash = "de14f1ce680325f8d34b03438840e99df50e8ad29fd817b153cab927961c84eb"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_stairs.json"
+hash = "ba51dd5ae5151bd890790c3cd8d3046cb9d157b7bd30f667aa205beba870b1f5"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/block/wooden_trapdoors.json"
+hash = "6295df4668dcd6e1e0f540354b9b7ce1b988b67a9bd91b03b10a4562ae47c0fd"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/avoids_guardian_thorns.json"
+hash = "ef9e8d4d9a71c6bf5f279bdb47185d01c9fff34bd1006e8210026930d8011467"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/bypasses_armor.json"
+hash = "8cce4509b3d92d1a12a6590953c1f31b294cd0aa47f0e93a65a04ef1ae41f633"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/bypasses_cooldown.json"
+hash = "61fcfb3fe1914ee9df3f8f33840ca98be5a7e6548873bead502a603e26b1759b"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/bypasses_effects.json"
+hash = "75881a0adfba1e4a86c302c1d5c2e02f084fdfb52acf68b15f8d272d4eaa8fc4"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/bypasses_enchantments.json"
+hash = "76b4b57decc23e59e5f7e8a5b805046e1393da166476ea2bd0ac46a821d8b3b0"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/is_explosion.json"
+hash = "b27579c172a28c4b230e205a51509986a0f5dccac493150f86d498b25a27076c"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/is_fire.json"
+hash = "339d1f65686c9b2ae8542b31c5f146053b3ecc3a29a71f9a76789f010c659aeb"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/is_freezing.json"
+hash = "ab6c12de736cf52b4d5dadae26872b736112944fa22d70bd51e52a6f153c4ba3"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/is_projectile.json"
+hash = "f7f727614b922743c04e1bfe1c07096a6f7939c6eea7f1d331708a175109f180"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/damage_type/witch_resistant_to.json"
+hash = "777aac2eef07bc060851b3de2253a51ae867622706c9f446b70d9a0833f37633"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/entity_type/frog_food.json"
+hash = "96b7024066b9eb1d13ae5818e463b1307d641700ab921e4026e1b424de27fab5"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/beacon_payment_items.json"
+hash = "1f34b0a250ee84649113f621746484d2caa1dc82a7dc785855b923db9ee4af86"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/bookshelf_books.json"
+hash = "35e6498e284305e2348402c3f32f8c91094e5c6c41546de044933c80903d4960"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/fence_gates.json"
+hash = "115ed50c045edbf284f3d69b013c7a4f1859ef8289c0d488c01aeda0bcd83938"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/freeze_immune_wearables.json"
+hash = "9154e0b34ca172a078334d3316c2cc16007825102b44c5a100932e84953790a5"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/hanging_signs.json"
+hash = "3a1d1cca99abf5f5b7a07b5cabf18b4e03bd8e703022d9633b9b819bf9620d9e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/leaves.json"
+hash = "b4fde1b54f0448f787392be49e5e0ad3a9276335aeff22b5449bfbe70b00e2d6"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/lectern_books.json"
+hash = "35e6498e284305e2348402c3f32f8c91094e5c6c41546de044933c80903d4960"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/logs.json"
+hash = "324fe8dfd628d7a901e52795176b22951c047b560adc7954cd60595d7131731b"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/non_flammable_wood.json"
+hash = "3dd952d817acd32b900f2151ee36f6d59b42e78eed3d04d5113736b4130e760e"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/piglin_loved.json"
+hash = "7d4cf825a6c5115d2e17526296c28ec4414adc8efa286f1b62b50319f9deaae5"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/piglin_repellents.json"
+hash = "e4a489d862708de804703122fab61437e34d5b70193469f8f91528c6d144e382"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/planks.json"
+hash = "f4a9e1687b51cae8107b424618ff05886fc48041131197849875cf2a26b0928d"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/saplings.json"
+hash = "72e1434d37312c9a04c44f52bef7e18723090d081b8e493378e34874549a48c6"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/signs.json"
+hash = "f67ff4ea967a094374b56a8656a6b7046725773deeb0a95910af28e67be4c96f"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/soul_fire_base_blocks.json"
+hash = "fe4b218b9313be14f026287e74da1bfb36a874474abf2737fa97411a7d573538"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/trim_materials.json"
+hash = "1773a54205d2c378d9e428d35b038691b6b0205a69885607f698713b4a33a744"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_buttons.json"
+hash = "6afe95e4f00c95e1c1c26c1a957525a9a6ca9864e299893c6552f80a0166736c"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_doors.json"
+hash = "20b1c0bedf6928605db80686a1116ee66b2c153683cc6e2ebb563c42d1a51753"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_fences.json"
+hash = "1884cc69e9eead1da8f440da8aea18761f9366b1c0a9a4ebb4586aef133fdeea"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_pressure_plates.json"
+hash = "917091fd61459c1bb1abd28ac53345791759fbd211ca322666cc0215d906b236"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_slabs.json"
+hash = "de14f1ce680325f8d34b03438840e99df50e8ad29fd817b153cab927961c84eb"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_stairs.json"
+hash = "ba51dd5ae5151bd890790c3cd8d3046cb9d157b7bd30f667aa205beba870b1f5"
+
+[[files]]
+file = "kubejs/data/minecraft/tags/item/wooden_trapdoors.json"
+hash = "6295df4668dcd6e1e0f540354b9b7ce1b988b67a9bd91b03b10a4562ae47c0fd"
+
+[[files]]
 file = "kubejs/data/minecraft/tags/painting_variant/placeable.json"
 hash = "cb21808b3d11e668bc03e7d0011198854872a97b2400d35bcdf9599411f4577b"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/alloyer.json"
+hash = "5dfb1b21a7347da7dae31dd57911db43c52d945c369c3d646ff133485b17bb4e"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/blaze.json"
+hash = "aeba5c7d3786eb42a2b704bffe70135b092618c30fe7e425a2d45e98af64fc6e"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/encyclopedia.json"
+hash = "209eefed1a2b97ef3ec7c738d80da835c6b1a71a759de2b0deb48f3bdd357e80"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/fantastic_foundry.json"
+hash = "1c10e264acb7486eda5b015017f2b5cb7b82148d67b7b45a76a587106bc2bc29"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/manyullyn_lanterns.json"
+hash = "c6f0c35e299a5b6e62edd76a66531e09ac9b37a76e439657cf1f47260cb700b3"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/plate_armor.json"
+hash = "6b66af94fbeb54bb8aa40611dad3d5256e3c9212ab3b957ebb72d5080a2d2458"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/foundry/structure.json"
+hash = "51e8e70cf6753d8f606c95f11a293a83864cfcd6931b137287414a8c29d339df"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/diamond_armor.json"
+hash = "210caee4e3ae30e23c4be4bfec23529f0ee4f6da1e6a8a32a3ee9f9833725fcd"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/iron_armor.json"
+hash = "0bee4c6ff953261156c493ea9fc65c9697a50aa8ab0d2993448fddbbca27388c"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/iron_pickaxe.json"
+hash = "15e815b4eb38db1aa01d664679ed6e24aa6145a4dad2d472043a040b216b92e0"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/netherite_armor.json"
+hash = "e8b56aaa2c9646b1e656f18c820e3bfc26a7ebf240b24b061d2ecec22b9c01be"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/netherite_hoe.json"
+hash = "ae9b19e219146c48a1b314f177ea8971838fa016fadb5d0b7b4e1e2f720b14d2"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/stone_pickaxe.json"
+hash = "d0c47b7e35dd7865a0b9dd61ae6e718bb5130fdf9e1ccdfcd69634a520c7206b"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/internal/walk_on_powder_snow.json"
+hash = "b4df310fc983c600d8a88094ab2a16130d6556b7b0c03abc3f360070090516c9"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/abilities.json"
+hash = "a9c9f5e66d6ef49d6e3b6c34cbebb0c8c4cf5d9f0d5af1e022e9575baa02b618"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/cast_collector.json"
+hash = "d2e6a20b17af6aa51d2be3ee976b7037bc86c53e8adefb49d00f9ca95247aafb"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/gold_casting.json"
+hash = "afbde4dc0e4e84d4a2ba7e954097d70f8943b0a0c4d4d76c26bf2081018cbb27"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/melter.json"
+hash = "781cba938a9afaf0f9b60fdf27084356a9a52901e5199bc6efa3e01f277799e9"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/mighty_smelting.json"
+hash = "d09fb5e9ae5eef4f3d6004cc1646bea0d82b68d4fddf6e6a6b7500a3ef978cbd"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/puny_smelting.json"
+hash = "e94f514920089376789b706fc8f58eecab2df17831801b476b5fe937e4dc49fa"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/sand_casting.json"
+hash = "76e4f317d11e3049c8e64e74c2f7ae1869af4fd81e070ee6072750ab4f62c7dc"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/structure.json"
+hash = "7c517c72b2218b833ed1a57a225e9ec8e7f09f5ec4fe95a49eb04df26c68b442"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/tinkers_anvil.json"
+hash = "f164a2b2269c0bad026b770947ce0535ed8d1e83c266e375037acd415ef1eca2"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/smeltery/tool_forge.json"
+hash = "d103db3c9d372d0f79e559f0e7f0706b276517b812c0bda85f702907673b47d8"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/make_part.json"
+hash = "2a96022b7e1d51168cd23a4db8cc845bc01343c5ae1e57d4bc9b51d03f0a5709"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/material_master.json"
+hash = "24b579647d18177879c2625ba97efe93ca0802554eacbb267a7b02eaaa2fdf5c"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/materials_and_you.json"
+hash = "e24c47a3b09480a57c213478d567d300f5fa64dd04d1080517d6107f97ab6ff3"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/modified.json"
+hash = "a198954ddd82c1b0ea3a1b3069a19f9b68b956b15d3d4401a52613013118cd09"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/netherite_tier.json"
+hash = "7d2718001bdf8ab32c02f0d58f5b80f438c4bba8c12b0147cf20c9a3f6b9c093"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/one_shot.json"
+hash = "a2c6071ecb0fb36a671f732bb386a0e8cd09e1afcae4188c1f32906e4cc7a332"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/part_builder.json"
+hash = "865a07808d57c2999af306e530c7e84f137b09a87942f5f7c1c8ba0d1ec746c5"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/perfect_aim.json"
+hash = "5cfcb1591473681db7bdbfd4865c58eb15a3ba3ad349eefa3bd8c45c5f07887b"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/tinker_station.json"
+hash = "d64973ad958be7aae772ea8cf6e1b6c0bb046802b51ea63ac54deb9972a06e7a"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/tinker_tool.json"
+hash = "a3b43eb8acd89b9d5aebfb9563fac3242a88caa6e8e5ace6dfe6b02ac6674c7f"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/tool_smith.json"
+hash = "ec5fc53da5a38890e1ab7456a7c3bf9f0f6f882dd26f8fe389c8a6ff1f0a081d"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/travelers_gear.json"
+hash = "9c13e9fbabc6fa4166fd4a388cfdbd280fa9e997a8ac430d7eb0f879daf4d8e2"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/tools/upgrade_slots.json"
+hash = "87bf3f2e8f16fb6a597c240f5ef7936c51d181c5dbd7f535c1c58ad895cb0729"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/ancient_tools.json"
+hash = "59059160d6f6c08068f02a944b3f5e59b80cc24a5b2866ba220a5dd819819644"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/blood_island.json"
+hash = "4f62752ab38803b3b89eb8970663288a53dc9959609e0a820d83502f5482bf77"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/clay_island.json"
+hash = "e856ec5c61144e0c2ba6d0c7514444e1e93216a86cd461832631243b34d8fe7f"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/earth_island.json"
+hash = "3b71c89ed4c49bae0d5bdac0abafbe9261b1d95d29f630a4eb74fdd422f1be83"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/ender_island.json"
+hash = "d7ab55e93f12bf55a0f1cb95f38559f23e1369b5c79d06ca9e4514e5cc63f8cc"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/piggybackpack.json"
+hash = "dc518f965bac26c4bd7effaa37531ec497f0c267c921e095e9b82e301b5d7492"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/sky_island.json"
+hash = "6f44dbbcfc3a20732e1fb1570ad44135d0f66814c8182f996ff78cf0c7dd7786"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/slime_collector.json"
+hash = "fc732684b79c8d8d45989f247942d0d270bd7274f9ae378fc25b5fd5116a8287"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/slimeskull.json"
+hash = "6e892ff8571710d10ceec64c0504e8dcc7f64018a5ddf5dc7552301c76369099"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/slimesuit.json"
+hash = "dd08da357f6456aea5d2d1c59fc0b9f291f88f2b2c0c94ad0b90796514457442"
+
+[[files]]
+file = "kubejs/data/modernfoundry/advancement/world/tinkers_gadgetry.json"
+hash = "9784d6397491306395eb4c5f8136377bf30c97f51087e3b91842f11f416e400c"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/blood_earth_slime_grass.json"
+hash = "21b21808d9c292a57134f74080af79db61333321bc672ea082b123c7813dc441"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/blood_ender_slime_grass.json"
+hash = "120fbec72a9d9eddb3ee71575afba50e6ebd470a359497fbeac6eb5dd06211c6"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/blood_ichor_slime_grass.json"
+hash = "6b73d49aad72333ede2e8045fb19ce4dd4646e1be24a9e5cc26eb62d22ba9dac"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/blood_sky_slime_grass.json"
+hash = "7a45881c42669ed3cb44167d68795dd6c4b20230a525908266452089cc4a753a"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/blood_vanilla_slime_grass.json"
+hash = "1dbac2357c35cd192a8bc12b109c82660cf00576a6459b73559be8c86a2f2e71"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/cobalt_cluster.json"
+hash = "02a4e11849ec07e5b435b94a95252e9345d7923ea45074037a2310fecc6d60ee"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/cobalt_ore.json"
+hash = "98336c44a2dcfcdb298621f3849fa82ecd3ab828165d775aa9354d0ee3fb21e3"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_congealed_slime.json"
+hash = "dfb709ce8b6a426675f14886ade87d58d6821c6609ebd8c42f0f8948ae5bbb7d"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_earth_slime_grass.json"
+hash = "3d10629fd0d60b4fec9f5662e8eeeb7e26654a7718075bae79bda86168d3beb8"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_ender_slime_grass.json"
+hash = "fc74f3c91251bf229334310fc97a042a167f24afeb4a076407b3cc22019bcc06"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_ichor_slime_grass.json"
+hash = "4450a9f31c804ef4751a6c8705b4ae8d3ecc50d9bbc2917fc62ffd0856935273"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_sky_slime_grass.json"
+hash = "ab615981c656a6edae6558f8d39935e18ab1b03144f7015c2e6609b56296faa3"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_slime_crystal_cluster.json"
+hash = "9b0904dc6fcea110c61f378277254d74531541e030bc2805165bc1b7a4ffd8d5"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/earth_vanilla_slime_grass.json"
+hash = "1dd237dd3593af5900a12153e6ceb0543377e182a8a230c2973421fce96f1288"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_congealed_slime.json"
+hash = "daa402b5b67b715c35571eef4550578e7788f2eaf2fbea8d8a4bd6140961dbfe"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_earth_slime_grass.json"
+hash = "1a17c47424993fa41e99bfb334f76a9cc93cbec854d536b04c84cba5d61cfdbf"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_ender_slime_grass.json"
+hash = "3db64a376007199d56d408e1014683a139b96ec747e5da96adc0e2c2c819a274"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_ichor_slime_grass.json"
+hash = "4bb12a155bfd9d52e82be8b75ee51b3c275a9fbbe6fd8e82e9b5abb1bb34b858"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_sky_slime_grass.json"
+hash = "9c7558ae51692c24f9a1245b0bde68125ccb8ca6c97e746152218be45a4c7948"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_slime_crystal_cluster.json"
+hash = "d1f92dcb6e93583a51438fda46bc28d14af757ced42a257eb18842e91c79fb45"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ender_vanilla_slime_grass.json"
+hash = "21e000810f72915a708e9e1b25fef952bc622ea9d522e6de7b2afe216e324a32"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_congealed_slime.json"
+hash = "54a552af3fbabcdaa0b8ec139ef9613fe4b864be46458c981872ab603ee2f080"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_earth_slime_grass.json"
+hash = "a57a7314d728f35a66cf76a0c56d39459d330618bdebee8112bf1c08a9171dd7"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_ender_slime_grass.json"
+hash = "303d4b860c16c9d144cbac3805fa7271089a4eb74acde63619d61c2030ed3cc0"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_ichor_slime_grass.json"
+hash = "a19a17604148802ae439adf7e501c3f3767f4e204cb498d2e1bd589afed6a8fe"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_sky_slime_grass.json"
+hash = "b3e630bd67369305f7e24fce6a36298bcb93baf2d28e9b6c3ff07ca97664bf89"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_slime_crystal_cluster.json"
+hash = "dd63abf20ad62f7e05b00168e695c2acba4025129400980594b606bcfe26a633"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/ichor_vanilla_slime_grass.json"
+hash = "0606a612a045e6517e70f88d3500cbe26c7adafd385aebe31fc1815fe0449500"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/knightmetal_cluster.json"
+hash = "0033da6d55da57e8cc9979521eb7c3a6c7051d416c8dbcfc8f53724373911f80"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/large_earth_slime_crystal_bud.json"
+hash = "98f3f439c66aaedaf214d58f8e48e2bb9df3124936662cf562620e4865221cff"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/large_ender_slime_crystal_bud.json"
+hash = "4ba4444f4d8fa6f45c6cc60869e756c96f254e80906d83c09f0ffc3f26148585"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/large_ichor_slime_crystal_bud.json"
+hash = "c97618c475007ecce9f6e14d08765f82f188aa0f6449abfe63181a153780b2e9"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/large_sky_slime_crystal_bud.json"
+hash = "639e9afeffc8ed38b43102b6cb1bd94c3521b4944c91f46ca103697fb68dda5f"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/medium_earth_slime_crystal_bud.json"
+hash = "a427b8761cc7d8b4a6cd49a9e32cc89df5717999718fe97796d2f770fa4ff22f"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/medium_ender_slime_crystal_bud.json"
+hash = "531fe814a100babb89391be2e1f854c62f632262eb80e8ba93faf1cf4e5e26e5"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/medium_ichor_slime_crystal_bud.json"
+hash = "020149b9c3d4ecc962a50ab969466ef754c37a87ff870a61c6eddda4900d1809"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/medium_sky_slime_crystal_bud.json"
+hash = "e3f0fb2d3c8d54388ce98e0f03a6ee8185b39c9c754a7fe99ccd0c9e4239d560"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_congealed_slime.json"
+hash = "dc5d4af9b2a4bc1c1b7f32b538c2c7f6aec44bb7416b11f3440d26ee6233fbd0"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_earth_slime_grass.json"
+hash = "fb381e47a2bae3e2d023a909eef0df3eda6b6da312bcc8445da474381272bb4d"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_ender_slime_grass.json"
+hash = "3a5b889fc68fbb2d953e7e4fe9fd7c6d33ef108a2ab65b328d615388c0f1bd73"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_ichor_slime_grass.json"
+hash = "a0f00049deb2b5c8ac98ff0f04c62b16152b77257da968d83a4c44e3315f3d0b"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_sky_slime_grass.json"
+hash = "fafba56833206086fd1d4e754c122a32a142052879e639d26063bd4aa0a2d17e"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_slime_crystal_cluster.json"
+hash = "a690e992009a63b0a06be497b8815f5618cdd16cacafda36518e79fae7bf7fff"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/sky_vanilla_slime_grass.json"
+hash = "e9b21ea8602cc9e42e418942929d9379d12519f55e48f8506ae83123a3b4b2bc"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/small_earth_slime_crystal_bud.json"
+hash = "f54c4e07b9aabd58a5f77fae9c3aee0545e567cf1ed0b8cba0e56dd962f2e555"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/small_ender_slime_crystal_bud.json"
+hash = "214176990292e65b05324ff9ca2f9e66bb1e1ea5ec6b7c60aaa42f8254d7272e"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/small_ichor_slime_crystal_bud.json"
+hash = "bdb35f0260fe3450fa6673765f932acf00938ed74009e3e7b23d94ea936b7c03"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/small_sky_slime_crystal_bud.json"
+hash = "ffbfa17416a1cffc3bdb9fcdb7dd3f2027ac3a8f700ad9b01abda1959e5479da"
+
+[[files]]
+file = "kubejs/data/modernfoundry/loot_table/blocks/steel_cluster.json"
+hash = "bccf3cd9b942b33fe18fa9be360f9787b9f79dfe52f6ec742e203b0da5dbb0fb"
+
+[[files]]
+file = "kubejs/data/modernfoundry/tinkering/tags/materials/exclude_from_loot.json"
+hash = "9e3f98bcbbba2b382c0b2eef5ee1862c8ab2893993923c3a07c9cea39f8341b7"
 
 [[files]]
 file = "kubejs/data/mugsmp/painting_variant/p_1x1.json"
@@ -2475,6 +3323,146 @@ hash = "0ff848a58d017ccf24a8eb1630f856c1d83d326a988a4a868fb568bce95cba5f"
 [[files]]
 file = "kubejs/data/mugsmp/painting_variant/p_4x4.json"
 hash = "a8f765fbc14a6688cc914bc6056ef2722224a9025732191553c1d6c3db71cb52"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_1/cast_iron.json"
+hash = "efca3e2564fdb80f600c8036d34b977a84b4bf54a4a03ed5b904cfafcc0eb541"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_1/psimetal.json"
+hash = "13ae9cf917224c16ee0063a81ba95bbe9f51bc0de4c1cb3483d1421c268a84f8"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_1/ruby.json"
+hash = "6c65d0be61c67ab193c351a4b3f27e645bf15bb0d2aa91b992c56e816ab421d6"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_1/sapphire.json"
+hash = "ea1073d2ed1fd618afa4a0d24c2355351c2ac3d9035cd25902356c6476fe7831"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_1/topaz.json"
+hash = "a75c912a6e6ea2a8e9b89637b20c0077f2db32b9058d9abcba9ed6c8904c037f"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_2/blaze_gold.json"
+hash = "775638366ba51f9b8a3d217683073cfe470f09bb1bb41bd7b9ab82007a10c879"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_2/carminite.json"
+hash = "6a0562c069ed06108788525360e79aa87174d92b6db3c5014ab055feb667e251"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_2/crimson_iron.json"
+hash = "944b314ecf49a7169182d843a4b9ae1cc9b0a377e6eb15157a46837e4eff628c"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_2/iesnium.json"
+hash = "41860777d11bad8e6cc25f5af5428d406791349bccb8335d1bbd824859e14dec"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_2/mithril.json"
+hash = "932bfcf52bd3e24544cd83811ccb132a68698a139a7c560c53a50522a4851d87"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/aeternium.json"
+hash = "17fe8fa2f1a8753c5c40b55dd15f6c029d3acdda9e98b6eb166f24c5bafeaeed"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/azure_electrum.json"
+hash = "e6befceb742bd1ba60d238587f75bd1148930c914374e682e52d9eeb2ed49560"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/azure_silver.json"
+hash = "929fa97e561a52ae7295fa89fbe4292f519f7207139d8372d42e8facc67ee63c"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/cloggrum.json"
+hash = "5521c7814a00a596dba05d4f49a5ffded181a2fc0f5bd51e3a64a653c4cf9b39"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/crimson_steel.json"
+hash = "9d5e8d6160f5151f66d6ccc529ba7fa8611c7d580c8920b0eca9607964acc27a"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/ebony_psimetal.json"
+hash = "c181389056e55fb8b6a3d0386749e27e6b876932e47ce092f7385a5c0f26d68c"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/forgotten_metal.json"
+hash = "55fc0637d1b9f821fd32619ab468e10a665cffaa374520fdfbbd2f7eff3050d5"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/froststeel.json"
+hash = "4c29d12b63dc2d38f061caa879810ddf3c65ff6119f06e3b2b3a0387954edbd6"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/ivory_psimetal.json"
+hash = "3712f358ab4e78ebdf66950930804c5bcec62dc5f6ca5fe43df1c0391dd8c7f3"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/nethersteel.json"
+hash = "19abfd5632043614e54de6bf825b57598178fc7e7a15d15f7b0ff323c0b7a21f"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/pyrium.json"
+hash = "05240f1ffceb0da9d33d964e1314bc50c5b204d5c60b08d70833288b102fa0da"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/regalium.json"
+hash = "bc9ae0f76ec53f3790167fb12c5b8ac0f1098b65bb897d7946e3588cc4cfa729"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/terminite.json"
+hash = "f0756881dda54d0a9527177950fb6c9b56400826e4206452e8e8b9ad3cb669f2"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/thallasium.json"
+hash = "88e4dd55f0262949dfb4a48128cbc5193ca820739fce94e73fcf0db2c5784e3e"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_3/utherium.json"
+hash = "1b3194d1ff21edd512a1673a18b32281c9f338e2a8d75c57055789db0c2140ad"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/aethersent.json"
+hash = "70e8a0302d8ec87099680fe1e391aa8f251a8ff3326be48958321adbbbb09650"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/amaramber.json"
+hash = "73311424f3ac7cd2c7de115e62061230235edcc969f5689ee6d42f40de04c5fb"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/deepsilver.json"
+hash = "c35d95db927c7a90c919bb0d6972aa6aba4719eb2e803c74a1621599f8e8769c"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/golem_steel.json"
+hash = "ae0ca8161caa1bece86a523a2b1556c45b7ea5dc99367cbc3e1291f1ff2b0b19"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/gravitite.json"
+hash = "3a171b0d71dec8a991c88c97fc74aca10b98a0723ad4163eeb9c19b14e2b3c83"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/starlit_diamond.json"
+hash = "b641dd218365daaf5db1fa74dede51bf9035375199c5aa0970ce2331f7f79404"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/thermal_springstone.json"
+hash = "e00ed69000be730ec63c44cf62d00aed096206461b55711a3577e29097e56eac"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/tyrian_steel.json"
+hash = "d581ea4b08adc5f2d161631037372fd846cf795c0d1dba7b2c22d3d6e032b849"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/unrealium.json"
+hash = "02f79d3454683cc8124b18b281db872cf2b5c55545ff9ff8bf08ec0ff7e9afa8"
+
+[[files]]
+file = "kubejs/data/mugsmp/recipe/tinkers/palier_4/zanite.json"
+hash = "c0e4736f2b91c03c1f64d237001d28195bba09f3cb91797bff4fd317b8f01177"
 
 [[files]]
 file = "kubejs/data/mugsmp/tags/worldgen/structure/repaire/bosses_of_mass_destruction_gauntlet.json"
@@ -2553,6 +3541,430 @@ file = "kubejs/data/mugsmp/tags/worldgen/structure/repaire/undergarden_forgotten
 hash = "0729ce993128600016774c3742c8bd50f16ab4bdbf1d0d0f716c26194c1036a6"
 
 [[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/aeternium.json"
+hash = "329e32095ff1d5a0788ade14676eff5b7eb9ee2d03d38226246d6fe1c12f8ce5"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/aethersent.json"
+hash = "92c8f08aebfcf24688f3b60eeac4e93f98cddf7d32ad81d7ba3d0ec2a7cdc01b"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/amaramber.json"
+hash = "ce92309bb9e2ed73cf2a19304b7da2397c1f49daf5334defdf3a8d73e241b4f4"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/azure_electrum.json"
+hash = "3234b5d7f21faa79fe881ab83713f497be114eb13b6eb64ec558738e905dbb60"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/azure_silver.json"
+hash = "4928acaf0a47ad05afbc77ce4b73b8f1a801940334157903d74bf6ef29281cce"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/blaze_gold.json"
+hash = "0ce23dbe0cd1fcb163ef2c572aa723560e235066812a7ef0737ebfecc1383f0e"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/carminite.json"
+hash = "93f2245ec01dbfd3a797eb4b9bb459a3774b6df66e92beaa9b5b8d647b6b6df3"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/cast_iron.json"
+hash = "0130f997beed42e8fc47bcb21ef3a9d787d8f7c8ce4a3bc2a92941a7510eb89b"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/cloggrum.json"
+hash = "cbeca4873c0b6f667f75b9d404866b4e4a12e97be224b4025cfa146fc7e26444"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/crimson_iron.json"
+hash = "ffcd668ab8af674572f733cadc231d6247d4e987ea87c6c7ba7efb5b825e7315"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/crimson_steel.json"
+hash = "7ebca891614ee20ff5f5ffdf7ca320250c5f57c17aac4a708709b36f3665e3cc"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/deepsilver.json"
+hash = "baa27c31586c67be2bcc1de3055ff5350e47fc99af6c9f1a1655122a693040aa"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/ebony_psimetal.json"
+hash = "cfc25b538b7cd39f79565f1cc0da7a213a7e671c549bf12b208cc2049418b401"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/forgotten_metal.json"
+hash = "437445a736ed6b2824d13a68862358fc92ee05ac7396f4dccec12ea418e85979"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/froststeel.json"
+hash = "da144a621f15dc2935b9863e36ef98d029d087b502a687a513db042431646fea"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/golem_steel.json"
+hash = "45a2808f7cec8665b4f322bc7064d8efbaf2c8290580531dfb6b3f6c5bbecc69"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/gravitite.json"
+hash = "9b870683d6c63ca3730b48db2cf6960fd2b5cd0a27decd30e1a4be5421ee0b42"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/iesnium.json"
+hash = "cd5d342cf2ec7f24208294303574a9fba9dfa8ba25ea7c344e46264adb86412a"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/ivory_psimetal.json"
+hash = "fd255dfc5812d4eea372bbee8fcacd9ed850dde6cbdc3e282e829d40d0158fb8"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/mithril.json"
+hash = "0c8f94287d6d38438c86b5654fa7ed80f5a465c6f48fce87b8b745ede9fac373"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/nethersteel.json"
+hash = "59fc6420d89142c4b8b26d9ffdb49db94f06ef84ba9a3a554907c31ccc59fce2"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/psimetal.json"
+hash = "22c68ace49cf49b62fb41705608017a05d3d6212a03e226d48d09969c0eecce1"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/pyrium.json"
+hash = "b13cfbd0bdc56aee346e56a3e903d0872ef386509ffa4927b92bf2e30493a545"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/regalium.json"
+hash = "60c47852dc9081f68ebe05e861529bf17ca61d0690b16130d0b1c611f244e37b"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/ruby.json"
+hash = "e2f9f73c9739283e3e37454dfcba9ef0aa7cd58360f4a07ace28818155c5f6b4"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/sapphire.json"
+hash = "f8d88e34a4ab6cfb2f121e6c11bf6f558da189d8e321c51dbfff36f161200f5e"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/starlit_diamond.json"
+hash = "db03796d9625923bcd926f19d9d98fdb1b431ca12b19387ad0f95d3065fdd482"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/terminite.json"
+hash = "c3c515d91f06b64a0ae92bafe998a2bf20870380469e17a58beb1bd1725629cb"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/thallasium.json"
+hash = "2f0ec9d3d910c3c03c0c106a644c64cead87419cff20b7e820a193843442f194"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/thermal_springstone.json"
+hash = "5de581690924cec146a02989404b6ddeba9b191fe72e5d51c606321deb570484"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/topaz.json"
+hash = "fdc49aa4696f2cf0cff0b27ccbd0cb1781dfeb8a701883181f3e38299e02a403"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/tyrian_steel.json"
+hash = "3233732e1296b2da65396c779830c465e1fa2dbf961ffdfbb8c8cb9aa4507513"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/unrealium.json"
+hash = "f1c1e6e7ff66e53e8d8964c6551ed26e7833bacf769ec8bb830e0cdea185dc03"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/utherium.json"
+hash = "21346c35e5a6396e912b6dcae9b9d4284d6eab870af12b20d649cda7660ff2d5"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/definition/zanite.json"
+hash = "a80e7f94e4d7c910277d08f29756e3abcdf7a2038caab113c3329542e18eba44"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/aeternium.json"
+hash = "59042986b3b12029b2147924ac2ee76f33d65bd0e2d5a42a810491e56e41a534"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/aethersent.json"
+hash = "164dc5ff3eb66036e093267f3e49c790e5b602e47a3ef7413616c7ec974468d0"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/amaramber.json"
+hash = "dd6512b7293faacf20a67fe5913810a8fd508ee21dd49292f3ecdbad9c0985a0"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/azure_electrum.json"
+hash = "28a95a9f5243edacc6f93adf9ad83ed9c6e609ebb36f272c37410cc657112318"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/azure_silver.json"
+hash = "652e3b98961a0e79df3e347ca044c1c94fd2c249ac12a21b7608e0cc4462d0a8"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/blaze_gold.json"
+hash = "480d3981c6000b34a0412534f9db871337291f7a1fc161f82e168f270de2b6f6"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/carminite.json"
+hash = "0a679aa74f91f7bdca87128b2a25c6ab436fae35d49f2d5aa209dd51355109e4"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/cast_iron.json"
+hash = "bd12c6278d5b209c4bbaae6e2a4709b76c76ea1e77050709b31f887407c2a074"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/cloggrum.json"
+hash = "15aeb82b98da3b259c925e05fb138f9affc1237df9493887b77ff18b71bbf36d"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/crimson_iron.json"
+hash = "2585c969263eb4ccac491bba934258a871ad5c26fcdb9c400387b79a2ba40d3a"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/crimson_steel.json"
+hash = "88c7ff5aea33ac0842090513d624e8230b84d44c94d20338c29374ad72fee44c"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/deepsilver.json"
+hash = "b8c0bd6cec9a09cc4bdea7857f1df467f61e7dd2dd23d1e3493f0171e8dcf4ec"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/ebony_psimetal.json"
+hash = "87f75801d51f29415f80d3406f0844e93989c2a917ba589f056393ad57928f40"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/forgotten_metal.json"
+hash = "6fdbf17297660462f0ff462fde6d4f5570a84c80a19014584885a31ff70dd0b6"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/froststeel.json"
+hash = "e8ad5b339ff89dc5a565d27d72034fe6d968ef970a472358fab9776d904dad2b"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/golem_steel.json"
+hash = "145b5f9089644b4a6f148ebc6944467b88540f9cc24cf3fd94a314c67e95a216"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/gravitite.json"
+hash = "fa97e675ee1db1dd598e213cf69ae5fb23b7f9b59232d8d26d8c6cef4bc5e30f"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/iesnium.json"
+hash = "3a0a2549308e66a41683bdef09d9d4bb9a04e662f1ee18e30b434f39c7ba117d"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/ivory_psimetal.json"
+hash = "f0a3f70d2c3e5ccd20ed062f3c194589bc8e4ec1d2b0271827792e303eb7b88b"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/mithril.json"
+hash = "62dde1c5ef6c4a2b392d3ff7b60d94d20619ea368b6dc297689f05bf9c8790d6"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/nethersteel.json"
+hash = "c85727f349a55f61aa225b149f6b6cb693010735c936ace45ca67e6d6e876d24"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/psimetal.json"
+hash = "02eb32ebfd40c5b6b4ab7ec0aa3b23f8c5b5ae64309ba387e58b501675bfc5dd"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/pyrium.json"
+hash = "76004a08f8dd0a993674978755ec2a2bc1cb04bedf208d80e45e1c4492f41e4f"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/regalium.json"
+hash = "a108e689826236126f386df67073980d20f361e9b87484a74c0dd224913b87b9"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/ruby.json"
+hash = "0c5013abf071fe1f79cc5168ed1c8c42ea0cd708cf44804c1417ff9790a08b1c"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/sapphire.json"
+hash = "487a8bef0e8ad82ba47d5468cc8722c976079f8a34053debcb72d08099a0b122"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/starlit_diamond.json"
+hash = "fdd93aacf1733e7b630725f7f5fe8158b102933697a5e84bfc00a54f40edfaa0"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/terminite.json"
+hash = "7c6bb52308b617df7cbf7737d74ba48cb97957ff69614cfc7ef7fcbc9709af45"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/thallasium.json"
+hash = "497240f12ae98faedafda302ef09f6848799c34df2df301643925732700916f5"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/thermal_springstone.json"
+hash = "5bb26f28d2e52f69da530d5053d8cd4f82b00890d77199b8aa051c21135a1942"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/topaz.json"
+hash = "f8ce66c670873c5f20d88e91fadcc4fa23036b18667b42c44b6489d06544d020"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/tyrian_steel.json"
+hash = "e96e739418947b288848bbe2236e9a1d1c411e598d7f2eb260415ab533f1d4d7"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/unrealium.json"
+hash = "2cd87e16655acfbb66e7e2cd9c9a2b8de0d20ed63f9db22da42e0615acaec7ee"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/utherium.json"
+hash = "fd0423b157e91d3411b575a6eadaf765f9933a15e6f2dd4412cf8337f74eb05d"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/stats/zanite.json"
+hash = "7263d0e26282d337df85cf4638f8ec99cd034c6c27cf93fba1bc7cb8257f5ba1"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/aeternium.json"
+hash = "ad59840d1f6e9ec344213e7ed1b4342aa969b8f265d9bba3a29522074462aef0"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/aethersent.json"
+hash = "ce430a618704ebc464d181a270d8cf484f56c8ecade542c388ec7974cc3b02c4"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/amaramber.json"
+hash = "6d826c0757de642a15c0b250d94daced2ecd1e06fb33e0566a271fe6202e4cfd"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/azure_electrum.json"
+hash = "5a0a6a404de8cd0d18b213cab4db616b5726ff80428aa54874c640eec0564fbb"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/azure_silver.json"
+hash = "77df93e83a464f1ff011e1d43de1837bcd2567513a7f3c57eca81e4ddb0b1af0"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/blaze_gold.json"
+hash = "5516d2a3987d87a3d43b3cc3556ffd6e80a71cef37eb80b9f921896463d3f161"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/carminite.json"
+hash = "5d5c613cc7f005d9ddc0bf643671bab79673845217f10c11af0dc3ea50fd6e41"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/cast_iron.json"
+hash = "2ce9f5cc327ee5463a3b9301119d34efaf3fc4502473d4132b7a6c6155ad7b29"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/cloggrum.json"
+hash = "6d3d50885580317f6f06508f2d78ae9f300e7e49d1dbf797e0bdba1d097cc91d"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/crimson_iron.json"
+hash = "df1eb1c115b02d26608b132fc0a50f421a41ba4d1b8804d7303cf83cbd4f2f79"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/crimson_steel.json"
+hash = "050b7c5664689a21688808f8ae23d6d866463ef60b55270f19089d561ca9de8c"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/deepsilver.json"
+hash = "4d2f68469911d1990584d980066e5e566c49ed4e912263777be6c74308ad7162"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/ebony_psimetal.json"
+hash = "38e8ef5eb07c3de813b7427562c480e3cd4e9634c28c3151a4082886471dcf60"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/forgotten_metal.json"
+hash = "69894812a13d722dcc19c17e5d4f52a5330cfb42d13b52a9895db0a7eda6f555"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/froststeel.json"
+hash = "2825aafcc20f8c93cfeb6b9881dbf2b1d8601466c8f769efd65c97b5dcf51a42"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/golem_steel.json"
+hash = "095aacfc4d11e3e5784a72782a37f171f6f5269bfbb49b0da1f022f28840a249"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/gravitite.json"
+hash = "ec8427e3ed67a6dff7e1667d2b8185776c6f7b20ce48b5dfdfca232b80448ad6"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/iesnium.json"
+hash = "da7f0462f54ba408fbb5baafaa054be6a9283e572a4daf81c0b9b6acc4c1270c"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/ivory_psimetal.json"
+hash = "b78d6d4bd9daabb065be366dc6cc36fda2e590a8a0792cc5e7c32a6243619897"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/mithril.json"
+hash = "76f4095e14ac71667f156b1688dbee7c0ed1683cf3c064ac128061abbdeb0fb7"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/nethersteel.json"
+hash = "8cbbbe64ecf6a9439935d74f10d1a85494f684892bea64b19af66d650982a878"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/psimetal.json"
+hash = "640c04a7eb7828790976470d5368766f3213a3968123a7179c2ec868fe16bbda"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/pyrium.json"
+hash = "c502c20ec1897c2e63c5064ef222e9c89925b923b7ea1650299e016f6ce5d7eb"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/regalium.json"
+hash = "fc2214852432df140f5d8947f6b53123a0412207ba4e0d7d3c823a0faa2371f2"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/ruby.json"
+hash = "a091f5d267dbe15a29fb2df47d3cc2ebc1be6adf957f94cd4fecdc4ffa6f48f7"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/sapphire.json"
+hash = "ed0ddded77e5bcafb927ee610328d89e1ba1e7c09aed1a05579b06fab71dd5a1"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/starlit_diamond.json"
+hash = "b3b08aafcf9efcd0a5ddb44df39460a1e0b237e673d6968a0fe510feeb6bc060"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/terminite.json"
+hash = "617c7efbc8c443e74827b666d2554f0f5fb17cc4d816473462712c1e1abdfa3a"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/thallasium.json"
+hash = "d76978de76ecb83726e016f486863888bf5245654c779e872b704e7de821971d"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/thermal_springstone.json"
+hash = "781c3043be1e7d6a3e81beb04fdc43824cea164223ea59ee1899d3559fb54d35"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/topaz.json"
+hash = "b65f5285f5015245ea477f5a21356ef15565cfd1272f361cb7d309da657e03de"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/tyrian_steel.json"
+hash = "93cb720b8a6b7e35057a5451ebfe49e50d027b824c0aad9d7377adf98f34f56d"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/unrealium.json"
+hash = "a879792ec13a7c0e21e2078489bb4436b11679f7ec97dfc563d5183aec9c1428"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/utherium.json"
+hash = "1c91c14cf5014223210dfe00e51ee8c7fbf8fe880e9a01a18957c9371bf4dc6b"
+
+[[files]]
+file = "kubejs/data/mugsmp/tinkering/materials/traits/zanite.json"
+hash = "b274213ef2c733d9ca6068f99e4f73282a326bfce05ce781e1bb0d6e65a36544"
+
+[[files]]
+file = "kubejs/data/neoforge/loot_modifiers/global_loot_modifiers.json"
+hash = "f144c885357b2347e11c5cd28a63e96a41de1ce3f35672647b2170dc31629a37"
+
+[[files]]
 file = "kubejs/data/sable/tags/block/silent_assembly_removal.json"
 hash = "c625a6d92af959585a994d4d4b7b6d5f65fcc48962774a216c99dd7889786416"
 
@@ -2573,6 +3985,14 @@ file = "kubejs/data/species/neoforge/biome_modifier/add_flaminco.json"
 hash = "91690c6e832ee71ffcb1edd570d239a5bbdbdb612730872fc2e5bd22853f42c5"
 
 [[files]]
+file = "kubejs/data/twilightforest/tags/damage_type/breaks_lich_shields.json"
+hash = "cc0ec2fee5b3e8de83de15f0db715be48c4ba3729936fccd06495c967fe4a60e"
+
+[[files]]
+file = "kubejs/data/twilightforest/tags/item/banned_uncraftables.json"
+hash = "aeb56840d27c203d9b83063bbc06743f663718cb3255bc9a56067a2baead5945"
+
+[[files]]
 file = "kubejs/server_scripts/mugsmp/accueil.js"
 hash = "706131ea7232b892f237dd739fa1eb32764a080ddccd61ad9bff695b9ae50ae6"
 
@@ -2590,7 +4010,7 @@ hash = "6a9c4a0be3a91965751dedd1d977d870c407abd20b113438313fe4bff43c5f32"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/combat.js"
-hash = "5bb13b1ccd1058625bc77ebb662159525d0aef24861fe46c777d4f4f20234250"
+hash = "60c202ba47ee7aa82935ca4692b932b6b53ed5463aaa87b6092ba431ee2c00e5"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/commun.js"
@@ -2606,7 +4026,7 @@ hash = "9d80441ec909ae32b207984f7711d6b9112d086790043cb88c08676214cf8e22"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/correctifs_recettes.js"
-hash = "3f8c38a13d9d8b018708442a198ac88ba15bccfbeb27457ea5d0250c3d2ef844"
+hash = "84e599a4bed6083b6e83940dd012ce1dc9a0dfb4738e00bde3cd2e68959a6316"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/creatures.js"
@@ -2654,7 +4074,7 @@ hash = "913ad5e8a6cd75d145bfd43f284f0a7368791ba086d13968deca6589d4caf70b"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/paliers.js"
-hash = "a3aa6c0911cd198356413add9b50eee5f56cbaeec56f077f06d44d8e390e769a"
+hash = "04afcd23213915ab4e4f0edf7d3a88523dad69e32dfb5d23a02724483b8da451"
 
 [[files]]
 file = "kubejs/server_scripts/mugsmp/pistes.js"
@@ -2933,6 +4353,11 @@ hash = "d20e603af6e9156021a1b8db31edd187a089b2b21cd7f70fa7eb7507bf81dbf9"
 metafile = true
 
 [[files]]
+file = "mods/brandons-core.pw.toml"
+hash = "e86ba611faf7caeed1ea1191e17d6f396e9467a055facf94ab106ef87c24b305"
+metafile = true
+
+[[files]]
 file = "mods/brewin-and-chewin.pw.toml"
 hash = "22d9510588b081cf9905f6549d24bc11012aa8d9c7d38a8619ab9db5ccb7b9a8"
 metafile = true
@@ -3009,6 +4434,11 @@ metafile = true
 [[files]]
 file = "mods/clumps.pw.toml"
 hash = "2acaff560bbda5741538528a2967355ec86a8f7564adba0b2316989c66892374"
+metafile = true
+
+[[files]]
+file = "mods/codechicken-lib.pw.toml"
+hash = "7e9d2995c415fd1c7009c6be5b8a3111110c9c862464c47cc36149978211d86b"
 metafile = true
 
 [[files]]
@@ -3337,6 +4767,16 @@ hash = "e5f96210aaf5375b9d780cd1842cc5a7cf00ef331baa8d233bf65d33ce462a7d"
 metafile = true
 
 [[files]]
+file = "mods/draconic-evolution-render-patcher.pw.toml"
+hash = "d5e6f47964e7635d288aaccea0ae37df8b1b0e27330a224e05d35008ae696eb2"
+metafile = true
+
+[[files]]
+file = "mods/draconic-evolution.pw.toml"
+hash = "61dbbdcc41c7bf50540b8d1e83fdf61d9367f392690b45d3cdece8aad55370ac"
+metafile = true
+
+[[files]]
 file = "mods/dragonlib.pw.toml"
 hash = "7c811f8e9168cabfadc3a37cd995a5faf25962032d86f85e49a30b635da76b76"
 metafile = true
@@ -3420,6 +4860,10 @@ metafile = true
 file = "mods/ends-delight.pw.toml"
 hash = "03a2f273597c1d2bef87eaa60af9287d7d54ec68cc0a0d4b5b79e1497b16ad3e"
 metafile = true
+
+[[files]]
+file = "mods/engineersmaterials-0.3.0-mugsmp1.jar"
+hash = "49fcc356cefb4a58cef80b1cb94154f781b3275be87183ce496d85e29cc7a5ba"
 
 [[files]]
 file = "mods/enhanced-celestials-2-core.pw.toml"
@@ -3654,6 +5098,11 @@ metafile = true
 [[files]]
 file = "mods/handcrafted.pw.toml"
 hash = "0004feab868f7b873c12db05aae0d0dac6c87b497490b48bb66480e7c8d0f340"
+metafile = true
+
+[[files]]
+file = "mods/hexa-tinkers-construct-unofficial-port.pw.toml"
+hash = "d0378c8775b9ea1c8670c0ec9f7771bca67d30f6968b6c9f31d101dfce9bf606"
 metafile = true
 
 [[files]]
@@ -4046,8 +5495,8 @@ file = "mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar"
 hash = "6b263047b60c8afb987db734f3f18d24a3171de90f021e8dc8151dbdcb5579d6"
 
 [[files]]
-file = "mods/mugsmp-correctif-1.2.18.jar"
-hash = "2eab8b21779e64fbab9622eff70ea4829c8eeffa8e5481f43fc4c0b24fa14916"
+file = "mods/mugsmp-correctif-1.2.21.jar"
+hash = "fb31a5f21edbbc5ff2b5fc915bf663c7a016d5a8adcaa9ce2614bc1d3b8f360c"
 
 [[files]]
 file = "mods/mugsmp-musique-1.0.0.jar"
@@ -4559,9 +6008,18 @@ hash = "7ad2f79116328f1651d94c8cda9340881430d847f31fd7ca87b601bca34be002"
 metafile = true
 
 [[files]]
+file = "mods/swing-through-grass.pw.toml"
+hash = "388dc1e2e7b6a9ad86519894190d5f1e58a11b4847271f285bb8679aff132b1a"
+metafile = true
+
+[[files]]
 file = "mods/tax-free-levels.pw.toml"
 hash = "d37048f25ea3674136572a1445427b34294345b144ebb7cf90602be2c940661b"
 metafile = true
+
+[[files]]
+file = "mods/tconplanner-1.3.0-mugsmp1.jar"
+hash = "f1b6591c32e07f10256cabde57f711e4ee063041e8615020baae85465092aee9"
 
 [[files]]
 file = "mods/teallib.pw.toml"
@@ -4607,6 +6065,14 @@ metafile = true
 file = "mods/tide.pw.toml"
 hash = "7b4d98d9a07495eb4c8e7181a6fbff38ffed9cec7995104937cd17b764dcd9e0"
 metafile = true
+
+[[files]]
+file = "mods/tinkerslevellingaddon-1.4.1-mugsmp1.jar"
+hash = "f13a0514964dbe2f07b7e846806e87b5e1544ff704fede8d426b43ffd327bee6"
+
+[[files]]
+file = "mods/tinkersweaponry-0.0.6-mugsmp1.jar"
+hash = "df3f3894b577083fd9173efe760350830ab8694ed473d73a9f3c9144fad34ff7"
 
 [[files]]
 file = "mods/tips.pw.toml"

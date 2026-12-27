@@ -1,0 +1,12 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "pyre.tinkerslevellingaddon.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "AmeliorableMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/ability/autocrush",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:crushing_wheel"
+    },
+    {
+      "item": "create:crushing_wheel"
+    },
+    {
+      "tag": "c:ingots"
+    },
+    {
+      "item": "create:cogwheel"
+    },
+    {
+      "item": "create:large_cogwheel"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:autocrush",
+  "slots": {
+    "abilities": 1
+  },
+  "tools": {
+    "item": "modernfoundry:pickaxe"
+  }
+}

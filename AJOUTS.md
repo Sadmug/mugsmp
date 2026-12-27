@@ -44,6 +44,14 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 ## Ajoutés
 
+**Fin de saison**
+- Draconic Evolution, avec Brandon's Core, CodeChicken Lib et Draconic Evolution Render Patcher (joueur : corrige l'affichage avec Sodium), ajouté le 27 décembre 2026. Seul mod surpuissant du pack. Fermé jusqu'à `/palier draconic ouvrir`, possible au palier 4.
+- Tinkers Construct (Unofficial port), ajouté le 27 décembre 2026. Son identifiant est `modernfoundry`. Le Correctif 1.2.21 répare le contenu perdu des tables cassées, les objets perdus dans les poches d'outils, le plantage des flèches et les clics sur les machines de Create avec un plastron. Retirer ces corrections si une nouvelle version du port les contient.
+- Quatre addons Tinkers de la 1.20.1 portés par nous, ajoutés le 27 décembre 2026 : Tinkers' Levelling Addon (niveau 5 au plus, 50 à l'origine), Tinkers' Weaponry (vitesses d'attaque baissées, « Bashing » réécrit), Engineer's Materials (améliorations Create seulement, sans ses matériaux déjà présents dans le port) et Tinkers' Planner (joueur). Sources dans `tools/ports-tinkers/`, compilation avec `python tools/build_ports_tinkers.py`.
+- 35 matériaux Tinkers tirés des mods du pack, générés par `python tools/tinkers_materiaux.py` et verrouillés par palier.
+- Données réparées du port de Tinkers 1.6.1, dans `kubejs/data/` : `neoforge/loot_modifiers/`, les tags `minecraft/tags/{block,item,damage_type,entity_type}/`, `twilightforest/tags/` et `create/tags/`, et `modernfoundry/{loot_table,advancement}/`. Le port avait oublié ces fichiers ou les avait laissés au format 1.20.1. À retirer quand une version du port les contient.
+- Swing Through Grass, ajouté le 27 décembre 2026. Seul le serveur en a besoin. Complète Better Combat, qui ne traverse l'herbe qu'avec les armes qu'il reconnaît.
+
 **Monde**
 - BetterEnd: New Dawn, BetterNether: New Dawn (portages non officiels), Bygone Nether
 - Regions Unexplored

@@ -100,6 +100,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Bookshelf | 21.1.81 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/bookshelf-lib) / [Source](https://github.com/Darkhax-Minecraft/Bookshelf) |
 | Bosses of Mass Destruction Forge | 1.3.3 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/bosses-of-mass-destruction-forge) / [Source](https://github.com/CERBON-MODS/Bosses-of-Mass-Destruction-FORGE) |
 | Bosses'Rise | 2.1.2 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/bossesrise) |
+| Brandon's Core | 3.2.1.309 | LicenseRef-CoFH-Dont-Be-a-Jerk-License | [Modrinth](https://modrinth.com/mod/brandons-core) |
 | Brewin' And Chewin' | 4.5.0+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/brewin-and-chewin) / [Source](https://github.com/Monad-Modding/BrewinAndChewin) |
 | Bundle API | 1.1.0-neoforge | MIT | [Modrinth](https://modrinth.com/mod/bundle-api) / [Source](https://github.com/TheRedBrain/bundle-api) |
 | Bygone Nether | 1.4.0 | MIT | [Modrinth](https://modrinth.com/mod/bygone-nether) / [Source](https://github.com/izofar/bygone-nether) |
@@ -115,6 +116,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Chunky | 1.4.23 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/chunky) / [Source](https://github.com/pop4959/Chunky) |
 | Cloth Config API | 15.0.166+neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/cloth-config) / [Source](https://github.com/shedaniel/ClothConfig/) |
 | Clumps | 19.0.0.1 | MIT | [Modrinth](https://modrinth.com/mod/clumps) / [Source](https://github.com/jaredlll08/Clumps) |
+| CodeChicken Lib | 4.6.1.537 | LGPL-2.1-or-later | [Modrinth](https://modrinth.com/mod/codechicken-lib) |
 | Collective | 1.21.1-9.5-fabric+forge+neo | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/collective) / [Source](https://github.com/Serilum/Collective) |
 | Comforts | 9.0.5+1.21.1 | LGPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/comforts) / [Source](https://github.com/illusivesoulworks/comforts) |
 | Common Network | 1.0.21-1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/common-network) / [Source](https://github.com/mysticdrew/common-networking) |
@@ -179,6 +181,8 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Dimensional Doors | 6.2.2 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/dimensionaldoors) / [Source](https://github.com/DimensionalDevelopment/DimDoors) |
 | Distracting Trims | 21.1.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/distracting-trims) / [Source](https://github.com/Darkhax-Minecraft/Distracting-Trims) |
 | Doggy Talents Next | 1.19.3 | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/doggy-talents-next) / [Source](https://github.com/DashieDev/DoggyTalentsNext) |
+| Draconic Evolution | 3.1.4.633 | LicenseRef-CoFH-Dont-Be-a-Jerk-License | [Modrinth](https://modrinth.com/mod/draconic-evolution) |
+| Draconic Evolution Render Patcher | 2.1.0 | MIT | [Modrinth](https://modrinth.com/mod/draconic-evolution-render-patcher) |
 | DragonLib | 3.0.29+1.21.1-neoforge | GPL-3.0-or-later | [Modrinth](https://modrinth.com/mod/dragonlib) / [Source](https://github.com/MisterJulsen/MC-DragonLib2) |
 | Dungeons and Taverns | v4.4.4+mod | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/dungeons-and-taverns) |
 | Easy NPC | 7.23.0 | MIT | [Modrinth](https://modrinth.com/mod/easy-npc) / [Source](https://github.com/MarkusBordihn/BOs-Easy-NPC) |
@@ -194,6 +198,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | End's Delight | 2.6.1+neoforge.1.21.1 | MIT | [Modrinth](https://modrinth.com/mod/ends-delight) / [Source](https://github.com/FoggyHillside/End-s-Delight) |
 | Ender Dragon Fight Remastered | 5.0.2+mod | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/edf-remastered) / [Source](https://github.com/MrGenie151/Ender-Dragon-Fight-Remastered) |
 | Enderman Overhaul | 2.0.3 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enderman-overhaul) / [Source](https://github.com/bonsaistudi0s/Enderman-Overhaul) |
+| Engineer's Materials | 0.3.0-mugsmp1 | MIT | Bundled in this repository (`mods/engineersmaterials-0.3.0-mugsmp1.jar`, source in `tools/ports-tinkers/ingenieur/`), ported from [Chemiofitor](https://github.com/Chemiofitor4096/EngineersMaterials) |
 | Enhanced Celestials 2: Core | 2.0.3.4 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enhanced-celestials-2-core) / [Source](https://github.com/CorgiTaco-MC/Enhanced-Celestials-2) |
 | Enhanced Celestials 2: Default Lunar Events | 2.0.1.4 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/enhanced-celestials-2-default-lunar-events) / [Source](https://github.com/CorgiTaco-MC/Enhanced-Celestials-2) |
 | Etched | 5.1.0 | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/etched) / [Source](https://github.com/jacksonhardaway/etched) |
@@ -300,7 +305,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.18 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.18.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.21 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.21.jar`, source in `tools/correctif-equipes/`) |
 | MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
@@ -395,6 +400,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | SuperMartijn642's Config Lib | 1.1.8-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/supermartijn642s-config-lib) / [Source](https://github.com/SuperMartijn642/SuperMartijn642sConfigLib) |
 | SuperMartijn642's Core Lib | 1.1.29.1-neoforge-mc1.21 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/supermartijn642s-core-lib) / [Source](https://github.com/SuperMartijn642/SuperMartijn642sCoreLib) |
 | Supplementaries | 1.21.1-4.1.8 | LicenseRef-Supplementaries-Team-License | [Modrinth](https://modrinth.com/mod/supplementaries) / [Source](https://github.com/MehVahdJukaar/Supplementaries) |
+| Swing Through Grass | 1.1.0 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/swing-through-grass) |
 | Tax Free Levels | 1.4.27 | MIT | [Modrinth](https://modrinth.com/mod/tax-free-levels) / [Source](https://github.com/Fourmisain/TaxFreeLevels) |
 | Teal Lib | 1.3.teal | LicenseRef-Teal-License | [Modrinth](https://modrinth.com/mod/teallib) / [Source](https://github.com/N1nn1/TealLib) |
 | Tectonic | 3.0.28-neoforge-21.1 | MIT | [Modrinth](https://modrinth.com/mod/tectonic) / [Source](https://github.com/Apollounknowndev/tectonic) |
@@ -407,6 +413,10 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | The Undergarden | 0.9.7 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/the-undergarden) / [Source](https://github.com/quek04/The-Undergarden) |
 | Tidal Towns | 2.0+mod | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/tidal-towns) |
 | Tide 2 | 2.1.1 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/tide) / [Source](https://github.com/Lightning-64/Tide-2) |
+| Tinkers Construct (Unofficial port) | 1.6.1 | MIT | [Modrinth](https://modrinth.com/mod/hexa-tinkers-construct-unofficial-port) |
+| Tinkers' Levelling Addon | 1.4.1-mugsmp1 | MIT | Bundled in this repository (`mods/tinkerslevellingaddon-1.4.1-mugsmp1.jar`, source in `tools/ports-tinkers/niveaux/`), ported from [Pyre540](https://modrinth.com/mod/tinkers-levelling-addon) |
+| Tinkers' Planner | 1.3.0-mugsmp1 | MIT | Bundled in this repository (`mods/tconplanner-1.3.0-mugsmp1.jar`, source in `tools/ports-tinkers/planificateur/`), ported from [Hojosa](https://github.com/Hojosa/tconplanner), original by Tiffit |
+| Tinkers' Weaponry | 0.0.6-mugsmp1 | MIT | Bundled in this repository (`mods/tinkersweaponry-0.0.6-mugsmp1.jar`, source in `tools/ports-tinkers/armes/`), ported from [Mrthomas20121](https://github.com/Mrthomas20121-Mods/tinkersweaponry) |
 | Tips | 21.1.3 | LGPL-2.1-only | [Modrinth](https://modrinth.com/mod/tips) / [Source](https://github.com/Darkhax-Minecraft/Tips) |
 | TorchMaster | 21.1.13-release | MIT | [Modrinth](https://modrinth.com/mod/torchmaster) / [Source](https://github.com/Xalcon/TorchMaster) |
 | Towns and Towers | 1.13.11 | CC-BY-NC-SA-4.0 | [Modrinth](https://modrinth.com/mod/towns-and-towers) |

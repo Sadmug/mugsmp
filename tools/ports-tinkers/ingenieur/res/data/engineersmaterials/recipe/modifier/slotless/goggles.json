@@ -1,0 +1,15 @@
+{
+  "type": "modernfoundry:modifier",
+  "id": "engineersmaterials:modifier/slotless/goggles",
+  "allow_crystal": false,
+  "inputs": [
+    {
+      "item": "create:goggles"
+    }
+  ],
+  "level": 1,
+  "result": "engineersmaterials:goggles",
+  "tools": {
+    "tag": "modernfoundry:modifiable/armor/helmets"
+  }
+}
