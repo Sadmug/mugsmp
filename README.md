@@ -45,7 +45,7 @@ packwiz update <mod-slug>         # update one mod (avoid --all: some versions a
 packwiz refresh                   # after editing configs by hand
 ```
 
-To release, run `python tools/publier.py`: it runs the tests, checks that no mod breaks another one (`tools/verifier_mods.py`), builds the archives, warns the players, updates the server (DatHost, or exaroton with `--exaroton`), then pushes to GitHub only if the server update worked. `--verifier` stops before anything is sent. `tools/Gestion du serveur.bat` opens a window that does all this and manages the DatHost server (console, players, settings, logs, world copy).
+To release, run `python tools/publier.py`: it runs the tests, checks that no mod breaks another one (`tools/verifier_mods.py`), builds the archives, warns the players, updates the server (DatHost, or exaroton with `--exaroton`), then pushes to GitHub only if the server update worked. `--verifier` stops before anything is sent. `tools/Gestion du serveur.bat` opens a window that does all this and manages the DatHost server (console, players, settings, logs, world copy, player reset before the opening).
 
 Sodium is pinned to the version that Iris requires; update the two together.
 

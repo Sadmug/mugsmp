@@ -12,6 +12,7 @@ from tkinter import messagebox, simpledialog, ttk
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 import envoyer_serveur as srv
 import publier as pub
+import remise_a_zero
 
 ROOT = pub.ROOT
 DIST = ROOT / "dist"
@@ -408,6 +409,9 @@ class App(tk.Tk):
             l.pack(fill="x")
             for nom, commande, question in groupe:
                 self.bouton(l, nom, lambda c=commande, q=question: self.ordre_joueur(c, q))
+        l = self.carte(p, "Avant l'ouverture", "Tous les joueurs repartent comme à leur première connexion. La carte, les droits d'admin et les mots de passe restent. "
+                       "Une copie est gardée sur ce PC.")
+        self.bouton(l, "Remettre tous les joueurs à zéro", self.remise_a_zero)
         l = self.carte(p, "Message à tout le monde")
         annonce = ttk.Entry(l, width=70)
         annonce.pack(side="left", ipady=3, padx=(0, 8))
@@ -692,11 +696,26 @@ class App(tk.Tk):
             print("reçu :", chemin)
         return str(dossier)
 
+    def monde(self):
+        props = lire_reglages((self.h.lire("server.properties") or b"").decode("utf-8", "replace"))
+        return props.get("level-name", "").strip() or "world"
+
+    def remise_a_zero(self):
+        m = self.minutes()
+
+        def action():
+            allume = self.couper(m, "Éteindre le serveur {} pour remettre les joueurs à zéro ?\n\nRien n'est effacé avant ta dernière confirmation.",
+                                 "Remise à zéro avant l'ouverture", "à tout de suite")
+            remise_a_zero.remettre(self.h, self.monde(), DIST / "sauvegardes" / f"joueurs-{time.strftime('%Y-%m-%d-%Hh%M%S')}")
+            if allume:
+                self.h.allumer()
+                pub.attendre(self.h, "allume", 15)
+        self.lancer("Remise à zéro des joueurs", action)
+
     def copier_monde(self):
         if self.h.etat()[0] != "eteint":
             sys.exit("Éteins d'abord le serveur, sinon la copie peut être abîmée.")
-        props = lire_reglages((self.h.lire("server.properties") or b"").decode("utf-8", "replace"))
-        monde = props.get("level-name", "").strip() or "world"
+        monde = self.monde()
         dossier = DIST / "sauvegardes"
         dossier.mkdir(parents=True, exist_ok=True)
         sortie = dossier / f"monde-{time.strftime('%Y-%m-%d-%Hh%M')}.zip"

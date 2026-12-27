@@ -6,6 +6,8 @@
 - Guilde : les affiches disponibles sont accrochées au mur, éparpillées au hasard sans se toucher, avec le portrait du boss devant un décor qui rappelle son lieu. Plus la prime est haute, plus l'affiche est grande ; un fanion annonce un boss qui ouvre un palier. Un clic droit sur le devant du mur ouvre la guilde. Chacun voit les siennes : une demande validée disparaît, un nouveau palier en ajoute. Prendre une mission ne déplace pas les autres feuilles.
 - Boss moins longs seul ou à deux : 35 % de vie en moins seul, environ 20 % à deux, presque rien à dix.
 - Après un boss : durée du combat, nombre de joueurs et plus gros frappeur dans le chat. Un conseil s'affiche au premier coup.
+- `/back` ramène à l'endroit de ta mort, une fois par mort. Le jeu le propose en réapparaissant, il suffit de cliquer.
+- Plus de délai entre deux `/home`, `/spawn` ou `/tpa`, et 30 secondes pour `/rtp`. Il faut toujours attendre 5 secondes sans bouger.
 - `/duel pseudo montant` : le gagnant prend les deux mises et personne ne perd ses affaires.
 - Serveur : les états sont gardés en mémoire au lieu d'être relus sur le disque plusieurs fois par seconde, et les vérifications des joueurs sont étalées.
 - Jeu : la roulade ne calcule plus rien quand personne ne roule, les barres de vie sont suivies à 32 blocs, et Dynamic FPS ralentit moins le jeu en arrière-plan.

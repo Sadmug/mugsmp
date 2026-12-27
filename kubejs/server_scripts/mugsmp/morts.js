@@ -39,6 +39,9 @@ const MUGSMP_MORTS_CAUSES = {
   magic: 'magie', indirectMagic: 'magie', wither: 'magie', dragonBreath: 'magie'
 }
 
+// Ceux qui viennent de mourir, pour leur proposer /back à la réapparition.
+let mugsmpMortsRetour = {}
+
 ServerEvents.loaded(event => {
   event.server.runCommandSilent('gamerule showDeathMessages false')
   // La nuit passe dès qu'un tiers des joueurs dort.
@@ -48,6 +51,7 @@ ServerEvents.loaded(event => {
 EntityEvents.death(event => {
   if (!event.entity.isPlayer()) return
   let nom = String(event.entity.username)
+  mugsmpMortsRetour[nom] = true
   let cause = event.source ? String(event.source.getType()) : ''
   let auteur = event.source ? event.source.getActual() : null
   if (auteur && auteur.isPlayer() && String(auteur.username) === nom) auteur = null
@@ -60,4 +64,12 @@ EntityEvents.death(event => {
   event.server.tell('§7' + phrase)
   mugsmpJournalAjouter('morts', nom, 1)
   if (!auteur) mugsmpJournalNoter('betises', phrase)
+})
+
+// /back est réglé dans config/ftbessentials.snbt : une fois par mort.
+PlayerEvents.respawned(event => {
+  let nom = String(event.player.username)
+  if (!mugsmpMortsRetour[nom]) return
+  delete mugsmpMortsRetour[nom]
+  event.player.tell(Text.of('§eClique ici§r ou tape §e/back§r pour retourner où tu es mort. Ta tombe garde tes affaires.').clickRunCommand('/back'))
 })

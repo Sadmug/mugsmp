@@ -1,7 +1,8 @@
 # MugSMP overrides for FTB Essentials. Anything not listed keeps its default.
-# Rules: /tpa allowed, one /home per player with a 30 minute cooldown,
-# /spawn and /rtp (at most 5000 blocks away) with a 1 minute cooldown,
-# no /back or /playerspawn, and no remote crafting stations.
+# Rules: one /home per player, no cooldown on /home, /spawn and /tpa,
+# /rtp (at most 5000 blocks away) with a 30 second cooldown,
+# /back only returns to the last death points, once per death,
+# no /playerspawn, and no remote crafting stations.
 # This file must stay in config/: the mod only copies defaultconfigs/ once.
 
 {
@@ -24,10 +25,14 @@
 	}
 	teleportation: {
 		back: {
-			enabled: false
+			cooldown: 60
+			enabled: true
+			max: 3
+			only_on_death: true
+			warmup: 5
 		}
 		home: {
-			cooldown: 1800
+			cooldown: 0
 			max: 1
 			warmup: 5
 		}
@@ -35,7 +40,7 @@
 			enabled: false
 		}
 		rtp: {
-			cooldown: 60
+			cooldown: 30
 			dimension_whitelist: ["minecraft:overworld"]
 			enabled: true
 			max_distance: 5000
@@ -43,11 +48,11 @@
 			warmup: 5
 		}
 		spawn: {
-			cooldown: 60
+			cooldown: 0
 			warmup: 5
 		}
 		tpa: {
-			cooldown: 60
+			cooldown: 0
 			warmup: 5
 		}
 	}
