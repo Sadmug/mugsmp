@@ -137,7 +137,19 @@ def recuperer(instance="MugSMP-S3-test"):
     print("Recupere. Tes changements sont toujours la, et rien n'est commit.")
 
 
+def normaliser_fins_de_ligne():
+    """Git publie ces fichiers en LF : l'index doit être calculé sur les mêmes octets, sinon l'installateur les refuse."""
+    for ligne in git("-c", "core.quotepath=off", "ls-files", "--eol", "-co", "--exclude-standard").splitlines():
+        infos, _, nom = ligne.partition("\t")
+        fichier = ROOT / nom
+        if ("w/crlf" in infos or "w/mixed" in infos) and "eol=lf" in infos \
+                and fichier.suffix != ".bat" and fichier.is_file():
+            fichier.write_bytes(fichier.read_bytes().replace(b"\r\n", b"\n"))
+            print(f"  fins de ligne corrigées : {nom}")
+
+
 def refaire_index():
+    normaliser_fins_de_ligne()
     packwiz = shutil.which("packwiz") or Path.home() / "packwiz" / "packwiz.exe"
     if not Path(packwiz).is_file():
         sys.exit("packwiz introuvable : https://packwiz.infra.link/installation/")

@@ -316,7 +316,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.26 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.26.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.27 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.27.jar`, source in `tools/correctif-equipes/`) |
 | MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
@@ -439,6 +439,9 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Village Taverns (RPG Series) | 1.3.0+1.21.1-neoforge | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/village-taverns) / [Source](https://github.com/ZsoltMolnarrr/Taverns) |
 | VillagersTradingPlus | 1.1.1+mc1.21.1-neoforge | GPL-3.0-only | [Modrinth](https://modrinth.com/mod/villagerstradingplus) / [Source](https://github.com/finallion/VillagersTradingPlus) |
 | Visual Workbench | 21.1.2 | MPL-2.0 | [Modrinth](https://modrinth.com/mod/visual-workbench) / [Source](https://github.com/Fuzss/visualworkbench) |
+| WATERFrAMES: Multimedia Displays | 3.0.0-alpha.2 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/waterframes) / [Source](https://github.com/SrRapero720/waterframes) |
+| WATERMeDIA: Multimedia API | 3.0.4 | LicenseRef-Defensive-Public-Source-Non-Commercial-License-v1.0.1 | [Modrinth](https://modrinth.com/mod/watermedia) / [Source](https://github.com/WaterMediaTeam/watermedia) |
+| WATERMEDIA: Binaries | 3.0.4 | LicenseRef-Defensive-Public-Source-Non-Commercial-License-v1.0.1 | [Modrinth](https://modrinth.com/mod/watermedia-binaries) |
 | Waystones | 21.1.48+neoforge-1.21.1 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/waystones) / [Source](https://github.com/TwelveIterations/Waystones) |
 | Waystones pets addon | 0.1.1 | Apache-2.0 | [Modrinth](https://modrinth.com/mod/waystones-pets-addon) / [Source](https://github.com/ImagineForgee/Waystones-pets-addon) |
 | When Dungeons Arise | 2.1.68 | LicenseRef-All-Rights-Reserved | [Modrinth](https://modrinth.com/mod/when-dungeons-arise) |

@@ -137,6 +137,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Macaw's : Fences and Walls, Stairs, Paths and Pavings, Trapdoors, Lights and Lamps, Paintings, Holidays
 - Twigs
 - Etched
+- WaterFrames 3 (alpha) avec WaterMedia : télés, cadres et projecteurs qui lisent images et vidéos par lien. WaterMedia Binaries (152 Mo) n'est utile que chez les joueurs. Les trois se mettent à jour ensemble. Cache vidéo limité à 2 Go par joueur.
 
 **Vanité**
 - Cosmetic Armor Reworked (CurseForge) : emplacements d'armure cosmétiques, apparence sans statistiques
@@ -201,4 +202,5 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 - Occultism et Malum : ouverts, extensions de la voie magie (plus secrets).
 - Iris, Entity Model Features, Entity Texture Features, Connected Glass : conservés.
 - Le Correctif 1.2.26 place les effets de potion des menus à côté des panneaux que les mods déclarent à JEI, au lieu de les coller au menu.
+- Le Correctif 1.2.27 cache les boutons de tri de Sophisticated Inventory Interactions quand ceux de Sophisticated Sorter sont déjà là, ou quand ils couvriraient une case. Ses touches marchent toujours, et le clic molette suit l'ordre de tri choisi.
 - Icône du bouton des accessoires (`kubejs/assets/accessories/`) : fichiers `button_small` repris tels quels de Curios API (LGPL-3.0-or-later).

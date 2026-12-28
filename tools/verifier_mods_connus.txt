@@ -202,6 +202,9 @@ appel absent | net/spell_engine/mixin/client/ItemRendererMixin -> net/minecraft/
 appel absent | net/zlt/create_vibrant_vaults/data/CreateVibrantVaultsDatagen -> com/simibubi/create/foundation/data/CreateRegistrate.setDataProvider(Lcom/tterrag/registrate/providers/RegistrateDataProvider;)Lcom/tterrag/registrate/providers/RegistrateDataProvider;
 appel absent | net/zlt/create_vibrant_vaults/data/CreateVibrantVaultsRecipeProvider$CreateProcessingRecipeProvider -> com/simibubi/create/content/processing/recipe/ProcessingRecipeBuilder.<init>(Lcom/simibubi/create/content/processing/recipe/ProcessingRecipeBuilder$ProcessingRecipeFactory;Lnet/minecraft/resources/ResourceLocation;)V
 appel absent | org/anarres/cpp/Main -> joptsimple/OptionParser.acceptsAll(Ljava/util/Collection;Ljava/lang/String;)Ljoptsimple/OptionSpecBuilder;
+appel absent | org/bytedeco/javacpp/Pointer$DeallocatorThread -> org/bytedeco/javacpp/Pointer$DeallocatorThread.setContextClassLoader(Ljava/lang/ClassLoader;)V
+appel absent | org/bytedeco/javacpp/tools/DeclarationList -> org/bytedeco/javacpp/tools/DeclarationList.listIterator()Ljava/util/ListIterator;
+appel absent | org/bytedeco/javacpp/tools/UserClassLoader -> org/bytedeco/javacpp/tools/UserClassLoader.addURL(Ljava/net/URL;)V
 appel absent | org/eclipse/jetty/util/BlockingArrayQueue -> org/eclipse/jetty/util/BlockingArrayQueue.listIterator()Ljava/util/ListIterator;
 appel absent | org/embeddedt/modernfix/neoforge/util/ModUtil$ModernFixForkJoinWorkerThread -> org/embeddedt/modernfix/neoforge/util/ModUtil$ModernFixForkJoinWorkerThread.setContextClassLoader(Ljava/lang/ClassLoader;)V
 appel absent | org/squiddev/cobalt/compiler/BytecodeLoader -> org/squiddev/cobalt/compiler/BytecodeLoader.loadChildren()[Lorg/squiddev/cobalt/Prototype;
@@ -315,6 +318,7 @@ appel absent | org/squiddev/cobalt/lib/TableLib$Sort -> org/squiddev/cobalt/lib/
 appel absent | org/squiddev/cobalt/lib/TableLib$Sort -> org/squiddev/cobalt/lib/TableLib$Sort.siftDown(Lorg/squiddev/cobalt/LuaState;Lorg/squiddev/cobalt/LuaValue;IILorg/squiddev/cobalt/function/LuaFunction;)V
 appel absent | org/squiddev/cobalt/lib/system/SystemBaseLib -> org/squiddev/cobalt/lib/system/SystemBaseLib.lambda$dofile$0(Lorg/squiddev/cobalt/LuaState;Lorg/squiddev/cobalt/Varargs;)Lorg/squiddev/cobalt/Varargs;
 appel absent | org/squiddev/cobalt/lib/system/SystemBaseLib -> org/squiddev/cobalt/lib/system/SystemBaseLib.lambda$print$1(Lorg/squiddev/cobalt/LuaState;Lorg/squiddev/cobalt/Varargs;)Lorg/squiddev/cobalt/Varargs;
+appel absent | org/watermedia/bootstrap/AppBootstrap$BootstrapWindow -> org/watermedia/bootstrap/AppBootstrap$BootstrapWindow.addWindowListener(Ljava/awt/event/WindowListener;)V
 appel absent | pl/kosma/sqlite_jdbc/ForgeSetup113 -> net/minecraftforge/fml/ModLoadingContext.registerExtensionPoint(Lnet/minecraftforge/fml/ExtensionPoint;Ljava/util/function/Supplier;)V
 appel absent | plus/dragons/createenchantmentindustry/integration/apotheosis/client/ponder/CEIAXPonderScenes -> dev/shadowsoffire/apotheosis/Apoth$Items.MYTHIC_MATERIALLnet/minecraft/core/Holder;
 appel absent | plus/dragons/createenchantmentindustry/integration/apotheosis/client/ponder/CEIAXPonderScenes -> dev/shadowsoffire/apotheosis/Apoth$Items.RARE_MATERIALLnet/minecraft/core/Holder;

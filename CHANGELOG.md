@@ -84,10 +84,12 @@
 - Lancement : réduire la fenêtre pendant le chargement ne ferme plus le jeu.
 - Livre de recettes : une infobulle en erreur ne ferme plus le jeu pendant une recherche.
 - Sophisticated Sorter : le bouton des réglages d'un inventaire ou d'un coffre ne déconnecte plus.
+- Inventaire et coffres : les boutons de tri ne sont plus en double, et ne couvrent plus les bottes de l'armure cosmétique. Le clic molette suit l'ordre de tri choisi.
 - Quark : nouveaux blocs, animaux, biomes et petites améliorations. Son tri, sa table d'enchantement et son totem de mort sont coupés, nos mods s'en chargent déjà.
 - DeepNull Reforged (la suite de /dank/null) : un objet qui range des piles énormes et pose les blocs directement. Une fois plein, il détruit le surplus ramassé. Le niveau émeraude s'ouvre au palier 3, le partage à distance au palier 4.
 - Publication : l'outil vérifie qu'aucun mod n'en casse un autre avant d'envoyer la mise à jour.
 - Disques (Etched) : les liens SoundCloud marchent de nouveau, et la table de gravure accepte les liens YouTube et YouTube Music. Le son vient de SoundCloud : si le morceau n'y est pas en entier, la table le dit (MugSMP Musique 1.0.0).
+- Télés, cadres et projecteurs (WaterFrames) : ils affichent une image ou une vidéo depuis un lien, YouTube et Twitch compris. Le mod est encore en alpha, le son peut sauter sur certaines vidéos.
 - Table d'enchantement : les bibliothèques les plus fortes s'ouvrent aux paliers 2, 3 et 4.
 - Exploration : six boss se font dans l'ordre que l'on veut.
 - Carry On 2.2.8 : les créatures portées ne sont plus doublées. Les blocs des engins volants ne se portent plus.
