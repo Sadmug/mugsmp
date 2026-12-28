@@ -85,6 +85,10 @@ file = "config/aether-common.toml"
 hash = "751dc89ced88cbeab5cf2869362673d1b7e3325833fb8c6105455e7e37360c43"
 
 [[files]]
+file = "config/alexscaves-general.toml"
+hash = "ac9c7c389b6634ad3ab084670336d4a8b880aabe09732cde5d9ed753627e1b80"
+
+[[files]]
 file = "config/alexscaves_biome_generation/abyssal_chasm.json"
 hash = "4ed4ad14ddf18f1e7ca4f2e8ac57706b2c16771f738c07482644728e9929cd67"
 
@@ -454,7 +458,7 @@ hash = "9e646e0b480e93fd177f280ac21e726753fea22bd43eb3cf978a2b565b9fcb5e"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/tinkers.snbt"
-hash = "051c048ac840ea9106a426df4c5f562e9936e0cd87801a9cb4e1f044f46f8ea1"
+hash = "91031c85c2857b86f01128482308f8c84b177d5234ea1ae9d95c9d00184343f2"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/trains.snbt"
@@ -482,7 +486,7 @@ hash = "8f295743a77f88f0bb2fc0a856caa9f4c841cec1b013cf56e65818285575ff47"
 
 [[files]]
 file = "config/ftbquests/quests/lang/en_us.snbt"
-hash = "82de514e0e1b9c91bef7eab39149c150d4ec3492c7f1375dd7be714ec12cba60"
+hash = "130cd9b74847f51c63ebe1a7f85d3d94b5d722b2cd60c8b102f45f7bd472f06b"
 
 [[files]]
 file = "config/ftbquests/quests/reward_tables/00F97215239CC34A.snbt"
@@ -953,6 +957,10 @@ file = "config/structurify.json"
 hash = "cc735da1ac56049e15b792252acf70ff647ff76ff9df613d87ec88f4538d6e67"
 
 [[files]]
+file = "config/stylisheffects-client.toml"
+hash = "008673e67a0859f942c9c31c0feb170fdadec0c24c06211db23fa83d530b0a80"
+
+[[files]]
 file = "config/tide/tide_server.json"
 hash = "a252e14f324d11c51d9463bcf823026c47708f995d9bc6ee72f9a055fa14b223"
 
@@ -995,6 +1003,14 @@ hash = "6d8d06e7fce456a93d0dd0c34848569a37033deee78c38c755c9ab3bb11852e3"
 [[files]]
 file = "config/xaero/minimap/default_radar_categories_server.json"
 hash = "260f30d3164ea009cae34c560aa50bcdb6592ee9d97b9eed1944fa744e305e63"
+
+[[files]]
+file = "kubejs/assets/accessories/textures/gui/accessories_open_icon.png"
+hash = "a13a153e9512a6c84d0880a7a417315e7d18360a517dbe47e7517c3b2e92a171"
+
+[[files]]
+file = "kubejs/assets/accessories/textures/gui/accessories_open_icon_hovered.png"
+hash = "27d3e4b9c0851051a19db4f24a2051c2f355e743f2a84815ab1c852e551fa964"
 
 [[files]]
 file = "kubejs/assets/aether/tips/deep_aether_tips.json"
@@ -3210,7 +3226,7 @@ hash = "e94f514920089376789b706fc8f58eecab2df17831801b476b5fe937e4dc49fa"
 
 [[files]]
 file = "kubejs/data/modernfoundry/advancement/smeltery/sand_casting.json"
-hash = "76e4f317d11e3049c8e64e74c2f7ae1869af4fd81e070ee6072750ab4f62c7dc"
+hash = "36921b36061d31a7e5f683b3d697c5cb81cfd0d6cdc2a91f758a42d4bee38c07"
 
 [[files]]
 file = "kubejs/data/modernfoundry/advancement/smeltery/structure.json"
@@ -5805,8 +5821,8 @@ file = "mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar"
 hash = "6b263047b60c8afb987db734f3f18d24a3171de90f021e8dc8151dbdcb5579d6"
 
 [[files]]
-file = "mods/mugsmp-correctif-1.2.25.jar"
-hash = "e95dba8828bf96b7a65a91dc10fb84c00061385783636825cc96ccb774332f9a"
+file = "mods/mugsmp-correctif-1.2.26.jar"
+hash = "9f44ea1723d75fd081a70fb24d6a03e7a9c9ccb4b138e79b25d62e408c48aa1b"
 
 [[files]]
 file = "mods/mugsmp-musique-1.0.0.jar"
@@ -6613,6 +6629,30 @@ hash = "11dfd4fafccdff4dd25b442ccf28e9adb46a5f015feb3e91c8ef503653a1569f"
 [[files]]
 file = "resourcepacks/Mugsmp_title/assets/minecraft/texts/splashes.txt"
 hash = "5a68b1732a078f25b8ef0d2b175b66839d5203c07d9afc28695e500caf6f25fe"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/background/panorama_0.png"
+hash = "5a1e036f70d259b14acd19f6dc4c14cf48a9487243a7d3ff58cb1acc3855612c"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/background/panorama_1.png"
+hash = "665a85d67e84da2e34efa710fedf06b0fc174d010f260e410bfedd4aee84fd04"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/background/panorama_2.png"
+hash = "387d5c46085b75a6def5ca22445a43fb897ca769dcc8599dff3b228fa6a53501"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/background/panorama_3.png"
+hash = "f9da52050ab1cd8ce433760e21796c2e701afd461dfdba59473ade8ef766c93b"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/background/panorama_4.png"
+hash = "d391ee08ff2af4e43e28cc3252c0b2766644a7a01487437b637a9ddd5b4a1e1d"
+
+[[files]]
+file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/background/panorama_5.png"
+hash = "f7a4cdc35f125f82bb9aad0de650375638bb282553d085b3dac73eed690fb322"
 
 [[files]]
 file = "resourcepacks/Mugsmp_title/assets/minecraft/textures/gui/title/edition.png"

@@ -1433,9 +1433,11 @@
 			tasks: [
 				{
 					id: "36DF148080C08D92"
-					type: "advancement"
-					advancement: "modernfoundry:smeltery/melter"
-					criterion: ""
+					type: "item"
+					item: {
+						id: "modernfoundry:seared_melter"
+						count: 1
+					}
 				}
 			]
 			rewards: [
@@ -4823,9 +4825,11 @@
 			tasks: [
 				{
 					id: "326431028908F953"
-					type: "advancement"
-					advancement: "modernfoundry:foundry/alloyer"
-					criterion: ""
+					type: "item"
+					item: {
+						id: "modernfoundry:scorched_alloyer"
+						count: 1
+					}
 				}
 			]
 			rewards: [

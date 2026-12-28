@@ -28,6 +28,11 @@
 - Lanternes qui tombent : elles ne mettent plus le feu.
 - Coffres des épreuves : un coffre déjà ouvert se rouvre avec une nouvelle clé.
 - Mannequin d'entraînement : il affiche les dégâts de tes coups. Il ne donne pas d'expérience de mage.
+- Menu principal : le fond montre maintenant notre spawn.
+- Effets de potion : ils s'affichent à gauche de l'écran.
+- Inventaire : les effets de potion se rangent à côté des panneaux ouverts (accessoires, attributs, sacs) au lieu de les couvrir.
+- Accessoires : le petit bouton de l'inventaire reprend l'icône de Curios.
+- Le message rouge d'Alex's Caves à la connexion ne s'affiche plus.
 - Touches : plusieurs actions peuvent partager une touche, avec une roue pour choisir.
 - Fours plus légers pour le serveur, fuites de mémoire corrigées, et les machines de Create s'affichent bien avec des shaders.
 - Clic droit avec un accessoire en main : il s'équipe. Les objets qui servent déjà au clic droit, comme les sacs à dos, gardent leur usage.
@@ -46,6 +51,8 @@
 - Tinkers, fonderie : un minerai fondu rend un lingot, plus son bonus habituel de fonderie. Les villageois ne se fondent plus.
 - Tinkers, livres : les six livres du mod sont dans le Tome akashique. Un tome déjà reçu se complète à la connexion du joueur.
 - Tinkers, quêtes : nouveau chapitre dans le livre de quêtes, du premier modèle jusqu'au palier 4.
+- Tinkers, quêtes « Le creuset » et « L'alliageur » : elles se valident dès que tu as le bloc. Elles demandaient aussi de poser une table, un bassin et un robinet, sans le dire.
+- Tinkers, quête « Un moule en sable » : n'importe quel moule en sable la valide, pas seulement le moule vierge.
 - Tinkers, succès : « Sang de Blaze » et « Éclairage Luxueux » demandent de nouveau un récipient rempli.
 - Lunchbox et Lunchbag : tenues dans la deuxième main, ils ne font plus disparaître les objets ramassés au sol.
 - Taper à travers l'herbe : un coup donné dans les hautes herbes touche le monstre derrière, au lieu de couper l'herbe.

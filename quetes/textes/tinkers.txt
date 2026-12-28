@@ -361,7 +361,7 @@ passe le coulis au four, 4 briques font un bloc, fais-en des stacks tu vas pas l
 
 
 [ti_fondoir]
-# tâche : Fabriquer un creuset (validée par le succès modernfoundry:smeltery/melter)
+# tâche : obtenir modernfoundry:seared_melter x1
 # après : ti_brique
 # note : 5 briques fondues et une jauge (8 briques et du verre). Fond 3 objets à la fois et garde un seul métal, 24 lingots au plus. 1 minerai donne 1 lingot. Livre « La fonte pour les nuls », dans le tome
 titre: Le creuset
@@ -935,7 +935,7 @@ pour le casque tu verses sur un crâne
 
 
 [ti_crane]
-# tâche : Avoir un casque de slime sur un crâne (validée par le succès modernfoundry:world/slimeskull)
+# tâche : Avoir eu un casque de slime sur chaque sorte de crâne (validée par le succès modernfoundry:world/slimeskull)
 # après : ti_suit
 # facultative
 # note : le succès demande un casque de chaque sorte de crâne
@@ -1091,7 +1091,7 @@ sors « Fonderie fantastique » du tome akashique, t'as même pas besoin de le l
 
 
 [ti_alliageur]
-# tâche : Fabriquer un alliageur (validée par le succès modernfoundry:foundry/alloyer)
+# tâche : obtenir modernfoundry:scorched_alloyer x1
 # après : ti_brique_nether
 # note : 5 briques calcinées et une jauge calcinée. Mélange les liquides des réservoirs collés autour de lui, sans fonderie
 titre: L'alliageur

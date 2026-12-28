@@ -110,6 +110,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
   - `config/amc.json` : ver du vide à 400 points de vie, imicrème qui ne répare plus les objets (elle les doublait), transmutation limitée au butin des créatures et des coffres, et le champimeuh accepté pour créer le Mosco biscornu.
   - `config/alexscaves_biome_generation/` : réglages d'apparition des six grottes. Avec les réglages d'origine, elles n'apparaissaient pas dans notre terrain. Elles ne sont que dans les zones pas encore explorées.
   - Le Correctif 1.2.25 fait apparaître les grottes malgré Lithostitched, garde la progression du carnet des grottes après une mort, et rend le sous-mineur sensible aux potions lancées (sa pioche était impossible à obtenir).
+  - `config/alexscaves-general.toml` : l'avertissement de génération (Twigs) est coupé, nos grottes apparaissent bien.
   - Alex's Caves n'a pas de traduction française : ses objets ont leur nom anglais en jeu.
 - Écartés : Masterful Botany (marteau qui casse les blocs des terrains protégés, runes supprimées, dépend d'une bibliothèque en version alpha), Create: Botanic Filters (sa licence interdit de le redistribuer dans le dépôt), Extra Botany Revived (trop puissant), AIOT Botania (compilé pour le Botania officiel).
 
@@ -199,3 +200,5 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
 
 - Occultism et Malum : ouverts, extensions de la voie magie (plus secrets).
 - Iris, Entity Model Features, Entity Texture Features, Connected Glass : conservés.
+- Le Correctif 1.2.26 place les effets de potion des menus à côté des panneaux que les mods déclarent à JEI, au lieu de les coller au menu.
+- Icône du bouton des accessoires (`kubejs/assets/accessories/`) : fichiers `button_small` repris tels quels de Curios API (LGPL-3.0-or-later).
