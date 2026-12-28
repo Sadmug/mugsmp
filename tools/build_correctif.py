@@ -41,9 +41,9 @@ def bibliotheques(temp):
     for src in sorted(jars):
         with zipfile.ZipFile(src) as z:
             for name in z.namelist():
-                if name.startswith("META-INF/jarjar/") and name.endswith(".jar"):
+                if name.startswith(("META-INF/jarjar/", "META-INF/jars/")) and name.endswith(".jar"):
                     embedded = temp / Path(name).name
-                    if embedded.name.lower().startswith(("accessories-", "hilt-", "mixinextras-", "flywheel-",
+                    if embedded.name.lower().startswith(("accessories-", "hilt-", "tiny-config-", "mixinextras-", "flywheel-",
                                                         "ponder-", "registrate-", "net.caffeinemc.sodium-")):
                         embedded.write_bytes(z.read(name))
                         jars.add(embedded)

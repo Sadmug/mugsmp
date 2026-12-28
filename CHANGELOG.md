@@ -23,6 +23,8 @@
 - Alex's Mobs, en portage non officiel : des dizaines d'animaux et de monstres à apprivoiser, monter ou éviter, et le ver du vide dans l'End. Le dictionnaire animal est dans le Tome akashique.
 - Alex's Caves, en portage non officiel : six grottes géantes sous l'Overworld, magnétiques, primordiales, abyssales, toxiques, oubliées et sucrées. Elles n'apparaissent que dans les zones pas encore explorées, et se trouvent avec une carte de grotte. Les objets les plus forts attendent les paliers 2, 3 et 4.
 - Carnet des grottes : ce que tu y as débloqué reste après une mort.
+- Combat : les armes de Tinkers, de Draconic Evolution, de Cataclysm et d'autres mods ont maintenant les mouvements de Better Combat.
+- Interface : la barre des sorts est alignée juste au-dessus de celle des classes.
 - Livre de quêtes : un chapitre pour Alex's Mobs (68 quêtes) et un pour Alex's Caves (113 quêtes).
 - Armure Excelsius : elle ne se fabrique plus.
 - Lanternes qui tombent : elles ne mettent plus le feu.
