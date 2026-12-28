@@ -112,6 +112,7 @@ Toute la liste ci-dessous a été appliquée au pack le 20 décembre 2026, sauf 
   - Le Correctif 1.2.25 fait apparaître les grottes malgré Lithostitched, garde la progression du carnet des grottes après une mort, et rend le sous-mineur sensible aux potions lancées (sa pioche était impossible à obtenir).
   - `config/alexscaves-general.toml` : l'avertissement de génération (Twigs) est coupé, nos grottes apparaissent bien.
   - Alex's Caves n'a pas de traduction française : ses objets ont leur nom anglais en jeu.
+  - `kubejs/data/alexscaves/worldgen/placed_feature/primordial_caves_lake.json` : les lacs des grottes primordiales ne partent plus du dernier bloc d'un chunk (0 à 14 au lieu de 0 à 15). Avec Aquamirae, un lac collé au bord lisait un chunk pas encore prêt et faisait planter le serveur (28 décembre 2026).
 - Écartés : Masterful Botany (marteau qui casse les blocs des terrains protégés, runes supprimées, dépend d'une bibliothèque en version alpha), Create: Botanic Filters (sa licence interdit de le redistribuer dans le dépôt), Extra Botany Revived (trop puissant), AIOT Botania (compilé pour le Botania officiel).
 
 **Agriculture et élevage**
