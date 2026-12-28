@@ -316,7 +316,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | More Delight (for Farmer's Delight) | 26.05.20a-1.21-neoforge | MIT | [Modrinth](https://modrinth.com/mod/more-delight) / [Source](https://github.com/axperty/moredelight) |
 | Mowzie's Mobs | 1.8.2 | LicenseRef-Mowzies-Mobs-License | [Modrinth](https://modrinth.com/mod/mowzies-mobs) / [Source](https://github.com/BobMowzie/MowziesMobs) |
 | MugCL Skin + | 0.1.0 | GPL-3.0-only | Bundled in this repository (`mods/mugclskin_plus-0.1.0+1.21.1-neoforge.jar`) |
-| MugSMP Correctif | 1.2.28 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.28.jar`, source in `tools/correctif-equipes/`) |
+| MugSMP Correctif | 1.2.29 | MIT | Bundled in this repository (`mods/mugsmp-correctif-1.2.29.jar`, source in `tools/correctif-equipes/`) |
 | MugSMP Musique | 1.0.0 | MIT | Bundled in this repository (`mods/mugsmp-musique-1.0.0.jar`, source in `tools/musique/`, built by `python tools/build_musique.py`). Includes the AAC decoder of [lavaplayer](https://github.com/lavalink-devs/lavaplayer) 2.2.7 (Apache-2.0) |
 | Mutant Monsters | v21.1.1-1.21.1-NeoForge | AGPL-3.0-only | [Modrinth](https://modrinth.com/mod/mutant-monsters) / [Source](https://github.com/Fuzss/mutantmonsters) |
 | MVS - Moog's Voyager Structures | 5.2.1 | MIT | [Modrinth](https://modrinth.com/mod/moogs-voyager-structures) / [Source](https://github.com/Moog-s-Mods/MoogsVoyagerStructures) |
@@ -501,6 +501,7 @@ Sodium is pinned to the version that Iris requires; update the two together.
 | Iris Shaders | 1.8.14-beta.1+1.21.1-neoforge | LGPL-3.0-only | [Modrinth](https://modrinth.com/mod/iris) / [Source](https://github.com/IrisShaders/Iris) |
 | Just Enough Breeding (JEBr) | 3.3.1 | MIT | [Modrinth](https://modrinth.com/mod/justenoughbreeding) / [Source](https://github.com/Christofmeg/JustEnoughBreeding) |
 | Mouse Tweaks | 1.21-2.26.1-neoforge | BSD-3-Clause | [Modrinth](https://modrinth.com/mod/mouse-tweaks) / [Source](https://github.com/YaLTeR/MouseTweaks) |
+| My HUD Not Yours | 1.4.1 | CC-BY-NC-SA-4.0 with modpack permission | [CurseForge](https://www.curseforge.com/minecraft/mc-mods/my-hud-not-yours-mhny) / [Source](https://github.com/CappleApple/my-hud-not-yours) |
 | Searchables | 1.0.2 | MIT | [Modrinth](https://modrinth.com/mod/searchables) / [Source](https://github.com/jaredlll08/searchables) |
 | Simple Discord Rich Presence | 88.0.1 | All Rights Reserved | [Modrinth](https://modrinth.com/mod/srdp) / [Source](https://github.com/nanite/Simple-Discord-Rich-Presence) |
 | Sodium | mc1.21.1-0.8.15-neoforge | LicenseRef-Polyform-Shield-1.0.0 | [Modrinth](https://modrinth.com/mod/sodium) / [Source](https://github.com/CaffeineMC/sodium) |

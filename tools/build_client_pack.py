@@ -71,7 +71,8 @@ def build(game):
                 raise ValueError(f"Fichier absent ou incorrect dans Prism et le cache : {path}")
             url = download_url(meta)
             if not url:
-                if meta["side"] != "both":
+                # Cette archive ne sert qu'aux joueurs : le serveur a la sienne, qui trie par côté.
+                if meta["side"] == "server":
                     raise ValueError(f"Vérifier le côté de cette dépendance intégrée : {path}")
                 z.write(src, "overrides/" + path.as_posix())
                 continue

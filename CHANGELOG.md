@@ -25,6 +25,8 @@
 - Carnet des grottes : ce que tu y as débloqué reste après une mort.
 - Combat : les armes de Tinkers, de Draconic Evolution, de Cataclysm et d'autres mods ont maintenant les mouvements de Better Combat.
 - Interface : la barre des sorts est alignée juste au-dessus de celle des classes.
+- Interface : F9 ouvre un éditeur pour déplacer, agrandir ou cacher les éléments de l'écran à la souris. Il faut d'abord déverrouiller l'élément dans la liste de gauche. Chacun garde sa disposition.
+- Interface : les effets de potion ne s'affichent plus à l'écran en jeu, seulement dans l'inventaire et l'écran des accessoires.
 - Livre de quêtes : un chapitre pour Alex's Mobs (68 quêtes) et un pour Alex's Caves (113 quêtes).
 - Armure Excelsius : elle ne se fabrique plus.
 - Lanternes qui tombent : elles ne mettent plus le feu.
@@ -104,7 +106,7 @@
 - Charms : des charmes à porter comme accessoires (vitesse, saut, vision de nuit...). La base se trouve dans les coffres de mineshaft, de donjon et de manoir. Force et résistance au palier 2, charmes de niveau 2 au palier 3, lévitation au palier 4. Le bouclier d'absorption revient une fois par minute. Le charme du vent ne se fabrique pas : il ne marche pas sur un serveur.
 - JEED : chaque effet de potion est expliqué dans JEI, avec les objets qui le donnent.
 - Equipment Compare : maintiens Maj sur un objet pour le comparer à celui que tu portes.
-- Stylish Effects : les effets de potion sont plus compacts et visibles dans tous les menus.
+- Stylish Effects : les effets de potion sont plus compacts.
 - Plantages évités : les canons ajoutés à Create Big Cannons (tir, impact et obus explosifs), l'Infuser de Create: Enchantment Industry, sa démonstration de recyclage, et le sort des vents du désert.
 - Sophisticated JEI Index 1.2.5 : ne plante plus avec la version actuelle des sacs à dos.
 - Modular Golems 3.2.4 : les golems améliorés avec Cataclysm ralentissent moins le serveur.

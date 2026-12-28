@@ -46,7 +46,7 @@ def verify(z):
             else:
                 name = "overrides/" + path.as_posix()
                 expected.add(name)
-                if meta["side"] != "both" or hashlib.new(dl["hash-format"], z.read(name)).hexdigest() != dl["hash"]:
+                if meta["side"] == "server" or hashlib.new(dl["hash-format"], z.read(name)).hexdigest() != dl["hash"]:
                     raise ValueError(f"Dépendance intégrée obsolète : {path}")
             if meta["side"] != "server":
                 wanted[path] = (dl["hash-format"], dl["hash"], url)
