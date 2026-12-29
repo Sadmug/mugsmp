@@ -38,6 +38,7 @@
 - Accessoires : le petit bouton de l'inventaire reprend l'icône de Curios.
 - Le message rouge d'Alex's Caves à la connexion ne s'affiche plus.
 - Grottes primordiales : la création d'un lac ne fait plus planter le serveur.
+- Connexion d'un joueur : elle ne fige plus le serveur pendant plusieurs secondes.
 - Touches : plusieurs actions peuvent partager une touche, avec une roue pour choisir.
 - Fours plus légers pour le serveur, fuites de mémoire corrigées, et les machines de Create s'affichent bien avec des shaders.
 - Clic droit avec un accessoire en main : il s'équipe. Les objets qui servent déjà au clic droit, comme les sacs à dos, gardent leur usage.
