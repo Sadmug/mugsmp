@@ -4,6 +4,11 @@
 	# Deja fait par Sophisticated Sorter
 	"Chest Searching" = false
 
+[automation.pistons_move_tile_entities]
+	# La liste de Quark, plus tout ce qui ne se déplace pas chez nous : un piston dupliquait le
+	# contenu d'un ordinateur de fabrication d'AE2.
+	"Movement Blacklist" = ["minecraft:spawner", "minecraft:trial_spawner", "minecraft:vault", "integrateddynamics:cable", "randomthings:blockbreaker", "minecraft:ender_chest", "minecraft:enchanting_table", "#minecraft:ceiling_hanging_signs", "#c:chests/trapped", "endergetic:bolloom_bud", "#c:relocation_not_supported"]
+
 [management]
 	# Deja fait par Sophisticated Sorter
 	"Inventory Sorting" = false

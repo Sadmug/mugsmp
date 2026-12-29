@@ -1,0 +1,561 @@
+# Textes du chapitre « mekanism » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:mekanism]
+titre: Mekanism
+sous-titre:
+
+
+[mek_osmium]
+# tâche : obtenir mekanism:raw_osmium x16
+# note : Minerai d'osmium : Overworld, de Y -64 à Y 64, et surtout au-dessus de Y 72 en montagne (65 filons par chunk). Généré seulement dans les nouveaux chunks.
+titre: L'osmium brut
+sous-titre:
+le métal bleu pâle à la base de tout mekanism, y'en a partout dans les montagnes au-dessus de y 72
+il n'existe que dans les zones générées depuis la mise à jour, alors va explorer un coin où personne n'est encore passé
+
+
+[mek_etain]
+# tâche : obtenir mekanism:raw_tin x16
+# après : mek_osmium
+# note : Minerai d'étain : Overworld, entre Y -32 et Y 94.
+titre: L'étain
+sous-titre:
+entre y -32 et 94, il te servira pour le bronze et les réservoirs, mets-en de côté dès que t'en croises
+
+
+[mek_fluorite]
+# tâche : obtenir mekanism:fluorite_gem x8
+# après : mek_osmium
+# facultative
+# note : Minerai de fluorite : Overworld, entre Y -64 et Y 23. Sert à l'uranium enrichi, bien plus tard.
+titre: La fluorite
+sous-titre:
+un cristal bleu clair bien profond, sous y 23, ça sert tout à la fin pour le réacteur donc garde ça au chaud
+
+
+[mek_lingot]
+# tâche : obtenir mekanism:ingot_osmium x16
+# après : mek_osmium
+# note : Osmium brut cuit au four ordinaire, ou broyé puis lavé avec Create.
+titre: Lingots d'osmium
+sous-titre:
+un simple four suffit, ou passe-le au broyage de create pour en avoir plus
+
+
+[mek_carter]
+# tâche : obtenir mekanism:steel_casing x4
+# après : mek_lingot, p_palier2, tf_acier, cl_plaque_laiton
+# note : Recette du pack : 4 lingots d'acier, 4 plaques de laiton, 1 boîtier en acier de TFMG au centre. Il entre dans presque toutes les machines.
+titre: Le boîtier en acier
+sous-titre:
+le corps de presque toutes les machines de mekanism, il t'en faudra des dizaines
+1. fais de l'acier avec le haut fourneau de tfmg
+2. presse du laiton pour avoir des plaques
+3. mets un boîtier en acier de tfmg au milieu, l'acier dans les coins et le laiton sur les côtés
+
+
+[mek_chaleur]
+# tâche : obtenir mekanismgenerators:heat_generator x1
+# après : mek_carter
+# note : Recette du pack : 3 fers, 2 réservoirs à fluide de Create, 1 osmium, 2 cuivres, 1 four. Brûle du combustible solide ou de la lave versée dedans, et produit un peu si de la lave touche ses côtés.
+titre: Le générateur thermique
+sous-titre:
+ton premier courant, il tourne au charbon ou à la lave
+1. pose-le puis colle ta machine ou un câble contre sa face avant, le courant ne sort que par là
+2. ouvre-le et mets du charbon dans la case, ou un seau de lave dans la même case
+3. si de la lave touche ses côtés il produit même sans combustible
+
+
+[mek_infuseur]
+# tâche : obtenir mekanism:metallurgic_infuser x1
+# après : mek_carter
+# note : Recette du pack : 4 plaques lourdes de TFMG, 2 fours, 2 tubes à électrons, 1 boîtier en acier. Il marche à l'électricité.
+titre: L'infuseur métallurgique
+sous-titre:
+la première vraie machine, elle mélange une poudre à un métal pour en faire un alliage
+elle a besoin de courant, donc colle-la à la face avant de ton générateur ou relie-la avec un câble
+
+
+[mek_alliage]
+# tâche : obtenir mekanism:alloy_infused x8
+# après : mek_infuseur
+# note : Infuseur : 1 lingot de laiton et 10 unités de redstone (1 poudre).
+titre: L'alliage infusé
+sous-titre:
+1. mets de la redstone dans la case de gauche de l'infuseur, la jauge monte
+2. mets des lingots de laiton au milieu
+3. récupère l'alliage à droite, une poudre de redstone par lingot
+
+
+[mek_circuit]
+# tâche : obtenir mekanism:basic_control_circuit x4
+# après : mek_alliage
+# note : Infuseur : 1 lingot d'osmium et 20 unités de redstone (2 poudres).
+titre: Le circuit de base
+sous-titre:
+le cerveau de toutes les machines, toujours à l'infuseur mais cette fois avec un lingot d'osmium et deux poudres de redstone
+fais-en un bon paquet, tout en demande
+
+
+[mek_cable]
+# tâche : obtenir mekanism:basic_universal_cable x8
+# après : mek_chaleur
+# note : Établi : 2 lingots d'acier et 1 redstone donnent 8 câbles. Transporte l'énergie, compatible avec les machines de Crafts & Additions et AE2.
+titre: Les câbles universels
+sous-titre:
+ils portent le courant d'une machine à l'autre, et ils se branchent aussi sur les machines électriques de create et tous les autres mods
+
+
+[mek_tablette]
+# tâche : obtenir mekanism:energy_tablet x2
+# après : mek_circuit
+# note : Établi : redstone, or, alliage infusé. C'est une pile rechargeable.
+titre: La tablette d'énergie
+sous-titre:
+une petite pile rechargeable, elle entre dans les générateurs et les cubes d'énergie
+
+
+[mek_cube]
+# tâche : obtenir mekanism:basic_energy_cube x1
+# après : mek_tablette
+# note : Batterie posable. Garde sa charge quand on la casse. Les côtés se règlent avec le configurateur ou l'onglet de gauche de l'interface.
+titre: Le cube énergétique
+sous-titre:
+une batterie à poser entre tes générateurs et tes machines, elle garde sa charge même si tu la casses
+le côté avec le gros point sort le courant, les autres le reçoivent, et ça se règle dans son menu
+
+
+[mek_eolienne]
+# tâche : obtenir mekanismgenerators:wind_generator x1
+# après : mek_tablette
+# note : Recette du pack : 3 voiles de Create, 1 palier mécanique, 2 tablettes d'énergie, 1 circuit de base. Produit plus en altitude, besoin de ciel libre.
+titre: L'éolienne
+sous-titre:
+du courant gratuit sans rien brûler, plus elle est haute plus elle produit
+pose-la en haut d'une colline ou d'une tour, avec le ciel libre au-dessus
+
+
+[mek_solaire]
+# tâche : obtenir mekanismgenerators:solar_generator x1
+# après : mek_tablette
+# note : 3 cellules solaires (verre, redstone, alliage, osmium), 2 alliages, 1 tablette, fer, osmium. Ne produit que le jour, ciel libre.
+titre: Le panneau solaire
+sous-titre:
+produit tout seul en plein jour, rien la nuit, et le courant sort par le dessous, donc mets une batterie en dessous pour tenir jusqu'au matin
+
+
+[mek_configurateur]
+# tâche : obtenir mekanism:configurator x1
+# après : mek_circuit
+# note : Établi : 2 fers, 1 osmium, 1 acier. Accroupi + molette pour changer de mode ; accroupi + clic droit sur un tuyau pour changer son sens.
+titre: Le configurateur
+sous-titre:
+l'outil à toujours garder sur toi
+1. accroupis-toi et tourne la molette pour changer de mode
+2. accroupi, clic droit sur le bout d'un tuyau pour choisir s'il pousse, tire ou ne fait rien
+3. en mode clé il récupère une machine d'un coup
+
+
+[mek_transporteur]
+# tâche : obtenir mekanism:basic_logistical_transporter x8
+# après : mek_configurateur
+# note : 2 aciers et 1 circuit de base donnent 8. Tire les objets d'un coffre quand le côté est réglé sur « tirer » avec le configurateur.
+titre: Le transporteur logistique
+sous-titre:
+des tuyaux à objets, règle le côté du coffre sur tirer avec le configurateur et ils amènent tout seuls les objets à la machine
+et pour les sorties, ouvre l'onglet de configuration de la machine et active l'éjection automatique
+
+
+[mek_trieur]
+# tâche : obtenir mekanism:logistical_sorter x1
+# après : mek_transporteur
+# facultative
+# note : Fer, 1 piston, 1 circuit de base. Envoie chaque objet vers une couleur de transporteur selon des filtres.
+titre: Le trieur logistique
+sous-titre:
+colle-le à un coffre et donne-lui des filtres, chaque objet part vers la bonne machine selon la couleur que tu choisis
+
+
+[mek_tuyau]
+# tâche : obtenir mekanism:basic_mechanical_pipe x8
+# après : mek_transporteur
+# note : 2 aciers et 1 seau donnent 8 tuyaux mécaniques.
+titre: Les tuyaux à fluide
+sous-titre:
+la même chose pour l'eau, la lave et tous les liquides
+
+
+[mek_reservoir]
+# tâche : obtenir mekanism:basic_fluid_tank x1
+# après : mek_tuyau
+# note : Garde son contenu quand on le casse. Peut servir de seau géant.
+titre: Le réservoir de fluide
+sous-titre:
+un réservoir que tu peux casser et reposer sans rien perdre, il marche aussi en main comme un gros seau
+
+
+[mek_pompe]
+# tâche : obtenir mekanism:electric_pump x1
+# après : mek_reservoir
+# note : Aspire les liquides sous elle. L'eau est infinie, la lave se vide.
+titre: La pompe électrique
+sous-titre:
+pose-la au-dessus de l'eau et elle remplit tes réservoirs, tu en auras besoin pour la chimie au palier 3
+
+
+[mek_coffre]
+# tâche : obtenir mekanism:personal_chest x1
+# après : mek_circuit
+# note : 54 cases, garde son contenu quand on le casse. La sécurité se règle dans l'onglet cadenas : privé, de confiance ou public.
+titre: Le coffre personnel
+sous-titre:
+un coffre qui garde tout son contenu quand tu le casses, et que toi seul peux ouvrir si tu le mets en privé
+
+
+[mek_conteneur]
+# tâche : obtenir mekanism:basic_bin x1
+# après : mek_circuit
+# facultative
+# note : Un seul type d'objet, 4096 unités pour le basique.
+titre: Le conteneur
+sous-titre:
+un seul type d'objet mais 4096 dedans, parfait pour la pierre et les minerais
+
+
+[mek_enrichissement]
+# tâche : obtenir mekanism:enrichment_chamber x1
+# après : mek_circuit, p_palier3
+# note : 4 redstones, 2 circuits de base, 2 fers, 1 boîtier en acier. 1 minerai donne 2 poussières ; 3 minerais bruts donnent 4 poussières.
+titre: La chambre d'enrichissement
+sous-titre:
+ta première machine à doubler les minerais
+donne-lui du courant, mets un minerai dedans et il en sort deux poussières
+
+
+[mek_x2]
+# tâche : obtenir mekanism:dust_osmium x2
+# après : mek_enrichissement
+# note : Les blocs de minerai (toucher de soie) rapportent plus que les minerais bruts, sauf le cuivre.
+titre: Minerais doublés
+sous-titre:
+récolte tes minerais au toucher de soie, un bloc entier donne deux poussières alors que le minerai brut rapporte moins, sauf le cuivre qui en lâche plein, casse-le normalement
+ensuite cuis les poussières dans n'importe quel four
+
+
+[mek_redstone]
+# tâche : obtenir mekanism:enriched_redstone x8
+# après : mek_enrichissement
+# note : Chambre d'enrichissement : 1 redstone donne 1 redstone enrichie, qui vaut 80 unités dans l'infuseur au lieu de 10.
+titre: La redstone enrichie
+sous-titre:
+passe ta redstone dans la chambre avant l'infuseur, elle vaut huit fois plus, tes alliages coûtent presque plus rien
+
+
+[mek_fonderie]
+# tâche : obtenir mekanism:energized_smelter x1
+# après : mek_enrichissement
+# note : Four électrique : pas de combustible.
+titre: La fonderie électrique
+sous-titre:
+un four qui marche au courant, plus jamais besoin de charbon
+
+
+[mek_broyeur]
+# tâche : obtenir mekanism:crusher x1
+# après : mek_enrichissement
+# note : Lingot en poussière, pierre en gravier puis en sable, plantes en biocarburant.
+titre: Le broyeur
+sous-titre:
+il réduit tout en miettes, les lingots en poussière, la pierre en gravier puis en sable, et les plantes en biocarburant
+
+
+[mek_scierie]
+# tâche : obtenir mekanism:precision_sawmill x1
+# après : mek_broyeur
+# note : 1 bûche donne 6 planches, avec une chance d'avoir de la sciure.
+titre: La scierie de précision
+sous-titre:
+six planches par bûche au lieu de quatre, et de la sciure en bonus
+
+
+[mek_carton]
+# tâche : obtenir mekanism:cardboard_box x1
+# après : mek_scierie
+# note : 4 sciures. Clic droit sans s'accroupir emballe un bloc avec son contenu ; posée ailleurs, accroupi et clic droit main vide l'ouvre et rend la boîte.
+titre: La boîte en carton
+sous-titre:
+le meilleur objet du mod pour déménager
+1. clique droit sur un coffre ou une machine, sans t'accroupir
+2. prends la boîte, pose-la ailleurs, puis accroupis-toi et clique droit main vide pour l'ouvrir
+
+
+[mek_bio]
+# tâche : obtenir mekanism:bio_fuel x32
+# après : mek_broyeur
+# note : Broyeur sur des plantes, graines, cultures ou nourriture.
+titre: Le biocarburant
+sous-titre:
+balance tes graines, tes cultures et tes pousses en trop dans le broyeur, ça fait du biocarburant
+
+
+[mek_biogen]
+# tâche : obtenir mekanismgenerators:bio_generator x1
+# après : mek_bio
+# note : Brûle le biocarburant.
+titre: Le bio-générateur
+sous-titre:
+relie-le à une ferme automatique avec un broyeur entre les deux et ta base s'éclaire avec des carottes
+
+
+[mek_installateur]
+# tâche : obtenir mekanism:basic_tier_installer x1
+# après : mek_broyeur
+# note : Recette du pack : 4 redstones, 2 circuits de base, 2 fers, 1 carter en andésite.
+titre: L'installateur de niveau
+sous-titre:
+c'est lui qui transforme une machine simple en usine, clic droit accroupi directement sur la machine posée
+
+
+[mek_usine]
+# tâche : Obtenir une usine (validée par le succès mekanism:factory)
+# après : mek_installateur
+# note : Usine de base : 3 opérations en même temps ; avancée 5, élite 7, ultime 9.
+titre: La première usine
+sous-titre:
+une usine c'est la même machine qui fait trois objets à la fois, puis cinq, sept et neuf en montant de niveau
+améliore d'abord ton enrichissement et ta fonderie, c'est eux qui bossent le plus
+
+
+[mek_vitesse]
+# tâche : obtenir mekanism:upgrade_speed x1
+# après : mek_usine
+# note : Jusqu'à 8 par machine. Chaque amélioration de vitesse augmente la consommation.
+titre: L'amélioration de vitesse
+sous-titre:
+jusqu'à huit par machine, à glisser dans l'onglet du haut à droite, mais attention elle mange beaucoup plus de courant
+
+
+[mek_economie]
+# tâche : obtenir mekanism:upgrade_energy x1
+# après : mek_vitesse
+# note : Jusqu'à 8 par machine : moins de consommation et plus de réserve.
+titre: L'amélioration d'énergie
+sous-titre:
+mets-en autant que de vitesse et ta machine va vite sans vider tes batteries
+
+
+[mek_circuit_av]
+# tâche : obtenir mekanism:advanced_control_circuit x2
+# après : mek_redstone
+# note : Recette du pack : 2 alliages infusés, 1 circuit de base, 2 tubes à électrons.
+titre: Le circuit avancé
+sous-titre:
+un circuit de base entouré de deux alliages infusés et de deux tubes à électrons de create
+
+
+[mek_renforce]
+# tâche : obtenir mekanism:alloy_reinforced x4
+# après : mek_circuit_av
+# note : Infuseur : alliage infusé et 20 unités de diamant (poudre 10, diamant enrichi 80).
+titre: L'alliage renforcé
+sous-titre:
+l'alliage infusé repasse à l'infuseur avec du diamant, enrichis le diamant avant sinon ça coûte une fortune
+
+
+[mek_circuit_el]
+# tâche : obtenir mekanism:elite_control_circuit x2
+# après : mek_renforce, cl_mecanisme
+# note : Recette du pack : 2 alliages renforcés, 1 circuit avancé, 2 mécanismes de précision de Create.
+titre: Le circuit d'élite
+sous-titre:
+deux alliages renforcés, un circuit avancé et deux mécanismes de précision de create
+
+
+[mek_dynamique]
+# tâche : obtenir mekanism:dynamic_tank x26
+# tâche : obtenir mekanism:dynamic_valve x2
+# après : mek_circuit_el
+# facultative
+# note : Multibloc creux de 3x3x3 à 18x18x18. Les vannes servent d'entrée et de sortie, le verre structurel peut remplacer les faces.
+titre: Le réservoir dynamique
+sous-titre:
+un réservoir géant que tu construis toi-même en boîte creuse, à partir de 3 blocs de côté et jusqu'à 18, avec des vannes pour les tuyaux
+
+
+[mek_induction]
+# tâche : obtenir mekanism:induction_casing x24
+# tâche : obtenir mekanism:induction_port x2
+# tâche : obtenir mekanism:basic_induction_cell x1
+# tâche : obtenir mekanism:basic_induction_provider x1
+# après : mek_dynamique
+# facultative
+# note : Multibloc de 3x3x3 à 18x18x18 : structure et ports autour, cellules (capacité) et fournisseurs (débit) à l'intérieur. Demande de la poussière de lithium.
+titre: La matrice à induction
+sous-titre:
+la plus grosse batterie du mod
+1. construis une boîte creuse en structure à induction avec au moins deux ports
+2. mets à l'intérieur des cellules pour la réserve et des fournisseurs pour le débit
+3. un port entre le courant, l'autre le sort, ça se règle avec le configurateur
+
+
+[mek_noyau]
+# tâche : obtenir mekanism:electrolytic_core x1
+# après : mek_usine
+# note : Établi : alliages infusés, poussières de fer, d'or et d'osmium.
+titre: Le noyau électrolytique
+sous-titre:
+des poussières de fer, d'or et d'osmium avec cinq alliages infusés, c'est la pièce qui sépare l'eau en deux gaz
+
+
+[mek_separateur]
+# tâche : obtenir mekanism:electrolytic_separator x1
+# après : mek_noyau, mek_pompe
+# note : Eau vers hydrogène (gauche) et oxygène (droite). S'arrête si une des deux sorties est pleine ; un bouton permet de vider un gaz.
+titre: Le séparateur électrolytique
+sous-titre:
+donne-lui de l'eau et du courant, il sort de l'hydrogène d'un côté et de l'oxygène de l'autre
+s'il s'arrête c'est qu'un des deux gaz est plein, clique sur le petit bouton sous la jauge pour jeter le trop-plein
+
+
+[mek_tube]
+# tâche : obtenir mekanism:basic_pressurized_tube x8
+# tâche : obtenir mekanism:basic_chemical_tank x1
+# après : mek_separateur
+# note : Les gaz ne passent pas dans les tuyaux à fluide : il faut des tubes pressurisés.
+titre: Les tubes et le réservoir à gaz
+sous-titre:
+les gaz passent pas dans les tuyaux à eau, il leur faut des tubes pressurisés et des réservoirs chimiques
+
+
+[mek_purification]
+# tâche : obtenir mekanism:purification_chamber x1
+# après : mek_separateur, mek_circuit_av
+# note : Minerai et oxygène donnent 3 amas. Amas, puis broyeur (poussière sale), puis enrichissement (poussière).
+titre: La chambre de purification
+sous-titre:
+avec de l'oxygène elle sort trois amas par minerai, on triple
+
+
+[mek_x3]
+# tâche : Obtenir la chambre de purification (validée par le succès mekanism:purification_chamber)
+# tâche : case à cocher
+# après : mek_purification
+# note : Chaîne x3 : purification, broyeur, enrichissement, four.
+titre: Minerais triplés
+sous-titre:
+monte la chaîne complète, chaque machine pousse dans la suivante
+1. purification avec de l'oxygène, un minerai donne trois amas
+2. broyeur, l'amas devient de la poussière sale
+3. enrichissement, la poussière sale devient propre
+4. fonderie, et tu as trois lingots pour un minerai
+coche quand ta chaîne tourne toute seule
+
+
+[mek_reaction]
+# tâche : obtenir mekanism:pressurized_reaction_chamber x1
+# après : mek_tube
+# note : Prend un solide, un fluide et un gaz.
+titre: La chambre de réaction
+sous-titre:
+elle mélange un objet, un liquide et un gaz sous pression, c'est le début de la chimie et du plastique
+
+
+[mek_substrat]
+# tâche : obtenir mekanism:substrate x8
+# après : mek_reaction, mek_bio
+# note : Chambre de réaction : 2 biocarburants, 10 mB d'eau, 100 mB d'hydrogène. Donne aussi de l'éthylène.
+titre: Le substrat
+sous-titre:
+du biocarburant, de l'eau et de l'hydrogène dans la chambre de réaction, tu récupères du substrat et de l'éthylène, un gaz qui brûle bien mieux que l'hydrogène
+
+
+[mek_gaz]
+# tâche : obtenir mekanismgenerators:gas_burning_generator x1
+# après : mek_substrat
+# note : Recette du pack : plaques lourdes de TFMG, 2 alliages renforcés, 2 boîtiers, 1 noyau électrolytique. Brûle l'hydrogène ou l'éthylène.
+titre: Le générateur à gaz
+sous-titre:
+remplis-le d'hydrogène, ou mieux d'éthylène
+
+
+[mek_pehd]
+# tâche : obtenir mekanism:hdpe_sheet x4
+# après : mek_substrat
+# note : Substrat, éthylène et oxygène en chambre de réaction donnent des pellets ; 3 pellets, puis enrichissement, donnent une feuille.
+titre: Le plastique PE-HD
+sous-titre:
+passe ton éthylène dans un condensateur rotatif pour le rendre liquide
+remets ensuite du substrat dans la chambre de réaction avec cet éthylène liquide et de l'oxygène
+trois billes donnent une feuille dans la chambre d'enrichissement, il en faudra plein pour l'armure de la fin
+
+
+[mek_evaporation]
+# tâche : obtenir mekanism:thermal_evaporation_controller x1
+# tâche : obtenir mekanism:thermal_evaporation_valve x2
+# tâche : obtenir mekanism:thermal_evaporation_block x40
+# après : mek_tube
+# note : Base 4x4 pleine, murs creux, jusqu'à 18 blocs de haut, dessus ouvert. Chauffée par un biome chaud, par des panneaux solaires avancés sur les coins du haut ou par un chauffeur contre une vanne. Eau en saumure, saumure en lithium.
+titre: La tour d'évaporation
+sous-titre:
+une tour creuse de 4 sur 4 ouverte en haut, elle concentre les liquides mais seulement si elle a chaud
+l'eau devient de la saumure, et la saumure devient du lithium dans une deuxième tour
+construis-la dans un désert, ou pose un panneau solaire avancé sur ses quatre coins du haut, ou colle un chauffeur électrique contre une vanne
+dans une plaine ou une forêt, sans ça, elle ne fait rien du tout
+
+
+[mek_compresseur]
+# tâche : obtenir mekanism:osmium_compressor x1
+# après : mek_circuit_av
+# note : Poussière d'obsidienne raffinée et osmium donnent un lingot d'obsidienne raffinée ; poudre de glowstone et osmium, un lingot de glowstone raffinée.
+titre: Le compresseur d'osmium
+sous-titre:
+il écrase une poussière avec de l'osmium pour en faire un lingot super dur
+
+
+[mek_obsidienne]
+# tâche : obtenir mekanism:ingot_refined_obsidian x4
+# après : mek_compresseur
+# note : Broyeur ou enrichissement pour la poussière d'obsidienne, infuseur avec 10 unités de diamant, puis compresseur d'osmium.
+titre: L'obsidienne raffinée
+sous-titre:
+1. réduis de l'obsidienne en poussière
+2. passe-la à l'infuseur avec du diamant
+3. finis au compresseur avec de l'osmium
+
+
+[mek_atomique]
+# tâche : obtenir mekanism:alloy_atomic x2
+# après : mek_obsidienne, mek_renforce
+# note : Infuseur : alliage renforcé et 40 unités d'obsidienne raffinée.
+titre: L'alliage atomique
+sous-titre:
+l'alliage renforcé une dernière fois à l'infuseur avec de l'obsidienne raffinée, le meilleur des alliages
+
+
+[mek_desassembleur]
+# tâche : obtenir mekanism:atomic_disassembler x1
+# après : mek_atomique
+# note : Outil électrique qui casse tout, plusieurs vitesses ; mode filon. Se recharge dans un cube d'énergie.
+titre: Le désassembleur atomique
+sous-titre:
+pioche, hache et pelle en un seul outil électrique
+recharge-le dans la case d'un cube d'énergie, et accroupi avec la molette tu changes sa vitesse
+
+
+[mek_solaire_av]
+# tâche : obtenir mekanismgenerators:advanced_solar_generator x1
+# après : mek_solaire, p_palier3
+# facultative
+# note : 4 panneaux solaires, 2 alliages, 3 fers. Occupe 3x3 en hauteur.
+titre: Le panneau solaire avancé
+sous-titre:
+quatre panneaux en un qui suit le soleil, il prend de la place donc laisse trois blocs sur trois au-dessus
+

@@ -2,6 +2,7 @@ package fr.mugsmp.correctif;
 
 import fr.mugsmp.correctif.client.CalquesDeplaces;
 import fr.mugsmp.correctif.client.EcranAccessoires;
+import fr.mugsmp.correctif.client.MessagesChinois;
 import net.neoforged.bus.api.EventPriority;
 import net.neoforged.bus.api.IEventBus;
 import net.neoforged.fml.common.Mod;
@@ -16,6 +17,8 @@ public class MugsmpCorrectif {
         if (FMLEnvironment.dist.isClient()) {
             bus.addListener(EcranAccessoires::enregistrer);
             bus.addListener(CalquesDeplaces::enregistrer);
+            NeoForge.EVENT_BUS.addListener(MessagesChinois::message);
+            NeoForge.EVENT_BUS.addListener(MessagesChinois::infobulle);
         }
         NeoForge.EVENT_BUS.addListener(Apparitions::tirage);
         NeoForge.EVENT_BUS.addListener(Apparitions::arrivee);

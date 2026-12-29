@@ -246,36 +246,6 @@ sous-titre:
 oui tu peux mettre une armure en fer sur une libellule, pose pas de questions
 
 
-[co_compendium]
-# tâche : obtenir familiarslib:familiar_compendium x1
-# après : co_depart
-# facultative
-# note : FamiliarsLib / Alshanex's Familiars. Sans forme : 1 livre + 1 patte de lapin. Infobulle : contient les informations sur tous les familiers (où ils vivent, comment les obtenir).
-titre: Compendium des familiers
-sous-titre:
-le pokédex des familiers magiques pour savoir où les trouver et comment les choper
-
-
-[co_essence]
-# tâche : obtenir irons_spellbooks:arcane_essence x4
-# après : co_compendium
-# facultative
-# note : Guide du mod : clic droit sur un familier sauvage avec de l'essence arcanique (Iron's Spells) ; chaque essai en consomme une et réussit 4 fois sur 10 (cœurs = réussi, fumée = raté). 10 familiers au plus sur soi.
-titre: Apprivoiser un familier
-sous-titre:
-balance de l'essence arcanique sur un familier sauvage, quarante pour cent de chance que ça passe
-
-
-[co_lit_familier]
-# tâche : obtenir familiarslib:pet_bed x1
-# après : co_essence
-# facultative
-# note : 2 laines, 2 planches, 1 tissu magique (Iron's Spells). Un œuf de familier se pose sur ce lit pour éclore. La maison de familiers (stockage) demande un coffre de l'Ender, donc le palier 2.
-titre: Lit de familier
-sous-titre:
-pose un œuf de familier sur ce lit douillet pour le faire éclore trkl
-
-
 [co_filet]
 # tâche : obtenir naturalist:capture_net x1
 # après : co_depart
@@ -307,10 +277,10 @@ donne du miel à un ours ou de la pastèque à un capybara pour les apprivoiser
 
 
 [co_mangeoire]
-# tâche : obtenir animal_feeding_trough:feeding_trough x1
+# tâche : obtenir quark:feeding_trough x1
 # après : co_depart
 # facultative
-# note : Animal Feeding Trough. 5 dalles en bois. Usage attendu : les animaux s'y nourrissent seuls ; le détail n'est pas décrit dans les fichiers.
+# note : Mangeoire de Quark. 5 planches et 1 blé. Les animaux y mangent ce qu'on y dépose et se reproduisent ; ils s'arrêtent quand il y en a trop autour, et ne donnent pas d'XP.
 titre: Mangeoire
 sous-titre:
 pose ça dans ton enclos et les bêtes se nourrissent toutes seules comme des grandes

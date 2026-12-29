@@ -1,0 +1,37 @@
+# Réglages MugSMP. Ce qui n'est pas écrit ici garde la valeur du mod.
+
+# Le chargement permanent de zones passe seulement par FTB Chunks (9 par équipe, voir REGLES.md).
+allowChunkloading = false
+
+# Un clic droit avec un alliage améliorait un câble déjà posé, sans passer par les paliers.
+transmitterAlloyUpgrade = false
+
+[security]
+	# Un opérateur peut ouvrir et réparer la machine verrouillée d'un joueur.
+	opsBypassRestrictions = true
+
+[radiation]
+	# Un réacteur qui explose garde son explosion, mais la zone mortelle tient dans une trentaine
+	# de blocs et disparaît en une vingtaine de minutes, au lieu de 160 blocs pendant neuf heures.
+	chunkCheckRadius = 2
+	sourceDecayRate = 0.99
+	targetDecayRate = 0.99
+	# Un baril de déchets plein se vide en moins de deux heures.
+	wasteBarrelCapacity = 64000
+	wasteBarrelDecayAmount = 10
+
+[laser]
+	# Un amplificateur chargé tuait n'importe quel boss en un tick.
+	energyPerDamage = 1000000
+	range = 16
+
+[digital_miner]
+	maxRadius = 16
+
+[pump]
+	# Le remplisseur de fluide posait jusqu'à 4000 blocs, lave comprise.
+	maxPlenisherNodes = 500
+
+[cardboard_box]
+	# Les autels de boss ne se déménagent pas.
+	modBlacklist = ["cataclysm", "bosses_of_mass_destruction", "mowziesmobs"]

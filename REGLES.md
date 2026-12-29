@@ -11,6 +11,7 @@ Règles mises de côté pendant qu'on travaille sur le contenu du pack. Rien ici
 - **Minicarte** (validé) : le radar de Xaero ne montre pas les autres joueurs, sauf les alliés de la même équipe.
 - **Créatures et boss** (validé) : vie et dégâts recalés par palier, pour que les boss des mods « vanilla » ne fondent pas face à l'équipement avancé. Appliqué aux 17 boss suivis, voir « Équilibrage des boss » plus bas. Les créatures ordinaires suivent aussi les paliers, voir « Créatures ordinaires ».
 - **Occultism** (validé) : les esprits mineurs (minerai infini) et le stockage sans fil sont verrouillés au palier 4. Le reste du mod est ouvert.
+- **Tom's Simple Storage** (29 décembre 2026, pas encore testé en jeu) : ouvert, mais ses consoles demandent du quartz et de la glowstone, donc le Nether (palier 2). C'est l'étape avant le réseau d'Applied Energistics 2 (palier 3). La console à distance simple (16 blocs) est libre. La console à distance avancée et la liaison de deux bases par balise attendent le palier 4, comme les autres stockages à distance (`MUGSMP_RECETTES` et `mugsmpLiaisons` dans `paliers.js`). Avant ce palier, l'infobulle du connecteur de câble parle quand même des balises. Touche : Alt+T ouvre la console avancée.
 - **DeepNull Reforged** : ouvert, sauf le niveau émeraude (stockage presque infini), au palier 3, et l'amélioration Ender (contenu partagé à distance), au palier 4 comme le stockage sans fil d'Occultism.
 - **Événements de monde** (validé, écrit le 21 décembre 2026, pas encore testé en jeu) : les lunes spéciales d'Enhanced Celestials 2 ne commencent qu'au palier 2. Le mod ne permet pas de savoir depuis un script quelle lune est en cours, donc le report touche toutes les lunes spéciales, pas seulement la lune de sang : tant que le palier 2 est fermé, le script des paliers remet une lune normale toutes les secondes pendant la nuit, avec la commande du mod `/enhancedcelestials2core setLunarEvent`. À surveiller au premier test : un message de lune dans le chat malgré le report.
 - **Chargement permanent de zones** (validé) : uniquement par FTB Chunks, avec une petite limite par équipe (9 chunks par équipe, 200 chunks revendiqués au plus ; `config/ftbchunks-world.snbt`).
@@ -31,6 +32,51 @@ Règles mises de côté pendant qu'on travaille sur le contenu du pack. Rien ici
 - **Ressources infinies** : Create Ore Excavation s'ouvre au palier 3 (grille des paliers). Les générateurs de pierre ne sont pas limités.
 - **Apotheosis** : butin puissant calé sur les paliers, pas disponible dès le début. Appliqué par le plafond des niveaux de monde, voir « Apotheosis et élytre » plus bas.
 - **Bordure du monde** : abandonnée (22 décembre 2026).
+
+## Mekanism et Applied Energistics 2 (écrit le 29 décembre 2026, logique testée hors jeu, pas encore en jeu)
+
+**Ce que chaque palier ouvre**
+
+| Mod | Palier 2 | Palier 3 | Palier 4 |
+|---|---|---|---|
+| Mekanism | Infuseur métallurgique, câbles et tuyaux de base, chauffage, éolienne, petit panneau solaire | Broyeur, enrichissement, purification, usines, améliorations, désintégrateur, cubes d'énergie et réservoirs avancés | Minerais ×4 et ×5, téléporteur, stockage quantique (QIO), mineur numérique, jetpack, MekaSuit, Meka-Tool, fission, turbine, fusion, antimatière |
+| Applied Energistics 2 | Quartz certus, presses, processeurs, chargeur, câbles | Le réseau : contrôleur, disques, terminaux, fabrication automatique, flux et ponts vers Create | Sans fil, anneaux quantiques, stockage spatial, ExtendedAE, AdvancedAE, MEGA Cells et cellules de 256k et plus |
+
+**Ce qui est bridé**
+- **Chargement de zones** : l'ancre spatiale d'AE2, l'ancre et le stabilisateur dimensionnel de Mekanism ne se fabriquent pas, pour garder la limite de 9 chunks par équipe de FTB Chunks.
+- **Boss** : une mort au laser de Mekanism ne compte pas pour le butin unique ni pour l'œil. Il faut combattre.
+- **Duels** : refusés avec une MekaSuit, une armure quantique ou une armure de Draconic Evolution, et déclarés nuls si on l'enfile en route.
+- **Vol** : jetpacks, MekaSuit et plastron quantique se retirent tout seuls avant le palier 4, comme l'élytre.
+- **Mineur numérique** : il ne prend ni les coffres et barils, ni les boutiques Numismatics, ni les machines d'AE2, ni les générateurs de monstres. **Plan d'annihilation** : ni les boutiques Numismatics, ni les coffres personnels de Mekanism. **Carton** : ni les boutiques, ni les générateurs de monstres, ni les citernes et coffres à plusieurs blocs (leur contenu se dupliquait).
+- **Machines d'AE2** : ni piston, ni boîte en carton, ni véhicule. Celles de Mekanism voyagent sur un véhicule d'Aeronautics, sauf le mineur numérique et quelques grandes machines.
+- **Énergie** : éolienne à 60 FE par tick au plus, générateur biologique à 40, éthylène trente-cinq fois moins riche, convertisseur de TFMG trente-cinq fois moins généreux (il donnait du courant infini avec un moteur électrique), énergie cinétique vers AE2 au même prix qu'un moteur électrique.
+- **Accélérateur de croissance d'AE2** : seulement les cristaux, plus les cultures.
+
+**Commandes utiles aux opérateurs**
+- `/mek radiation removeAll` : enlève toute la radiation après un accident de réacteur. `/mek radiation heal <joueurs>` soigne les joueurs.
+- Un opérateur voit et ouvre les machines privées de Mekanism des autres joueurs.
+
+**Minerais** : l'osmium, l'étain, le fluor et les météorites n'apparaissent que dans les chunks créés après la mise à jour. Mekanism sait en ajouter aux anciens, mais il remplace aussi la pierre, le granite et l'ardoise des constructions déjà posées : c'est coupé. Pour l'activer, il faut le décider **avant** le premier démarrage avec Mekanism (`config/Mekanism/world.toml` : `enableRegeneration = true` et `userWorldGenVersion = 1`, après une sauvegarde) ; plus tard, les nouvelles zones auraient leurs minerais en double.
+
+## EvilCraft et Chance Cubes (écrit le 29 décembre 2026, pas encore testé en jeu)
+
+**Ce qui attend un palier**
+- Palier 3, EvilCraft : la troisième promesse (elle ouvre les infusions les plus fortes, dont le garmonbozia et les têtes de wither), la potentia chargée, les deux masses, le bâton du nécromancien, le four spirituel et le réanimateur d'esprits.
+- Palier 4, EvilCraft : l'assemblage du balai volant. Un balai trouvé dans un coffre fait descendre son pilote tant que le palier est fermé.
+
+**Ce qui est bridé**
+- **Boss** : l'esprit d'un boss ne s'enferme pas dans une boîte d'EvilCraft (`config/evilcraft-common.toml`), sinon le four spirituel donnerait son butin sans fin.
+- **Statistiques** : EvilCraft et Chance Cubes n'envoient rien à leurs auteurs.
+
+**Chance Cubes**
+- Coupées (`config/chancecubes/global_rewards.json`) : étoile du Nether, balise, équipement divin, bedrock, inventaire vidé ou piégé, cube géant offert, et les cubes géants qui effacent ou transforment toute une zone (retournement de chunk, infection, village, manoir, biodôme, arène de balises).
+- Gardées : mini-jeux, énigmes, pluies d'objets, pièges, TNT, bombe, vrai Wither (une fois sur dix). **Un cube peut casser des blocs** : on l'ouvre loin des bases.
+- Objets et liquides au hasard : seulement ceux du jeu de base, de Farmer's Delight, de Handcrafted et de Supplementaries, sans les objets avancés (`kubejs/server_scripts/mugsmp/cubes.js`).
+- Cubes naturels : un chunk sur 200 en surface (100 dans le mod) et un filon tous les 4 chunks (16 par chunk dans le mod).
+
+**À savoir**
+- Minerai sombre, temples sombres et cubes naturels n'apparaissent que dans les chunks jamais générés.
+- Un temple sombre utilisé abîme peu à peu le biome autour de lui.
 
 ## Mods secrets (appliqué le 21 décembre 2026, pas encore vérifié en jeu)
 
@@ -76,7 +122,7 @@ Leurs objets d'entrée ne se fabriquent plus et n'apparaissent pas dans JEI. On 
   - client seul connecté au serveur dédié (28 minutes) : 3,6 Go, un seul gel d'une seconde.
   Conclusion : 5 Go suffisent en multijoueur ; le solo reste trop juste à 5 Go.
 - Yuushya Townscape 2.2.3 ajouté le 22 décembre 2026 à la demande des responsables : environ 5 800 blocs et 19 000 modèles, donc à mesurer sur un PC de 8 Go avant l'ouverture.
-- Retirés pour la mémoire : Every Compat, Woodworks. Gardés malgré leur coût : tous les Macaw's, Chipped, Rechiseled. Diagonal Fences/Walls/Windows et Forgematica retirés le 21 décembre 2026 après mesure (voir AJOUTS.md).
+- Retirés pour la mémoire : Every Compat, Woodworks. Gardés malgré leur coût : tous les Macaw's, Chipped. Rechiseled retiré le 29 décembre 2026. Diagonal Fences/Walls/Windows et Forgematica retirés le 21 décembre 2026 après mesure (voir AJOUTS.md).
 - Premier test à 5 Go (20 décembre 2026) : le jeu atteint le menu, mais la création d'un monde sature la mémoire. WorldEdit retiré pour cette raison. Si ça ne suffit pas, le suivant sur la liste est Diagonal Walls : il crée une copie à 1024 états de chaque mur de chaque mod.
 
 ## Appliqué dans les configs (21 décembre 2026, pas encore vérifié en jeu)
@@ -94,7 +140,7 @@ Leurs objets d'entrée ne se fabriquent plus et n'apparaissent pas dans JEI. On 
   - Create Nuclear : le contrôleur du réacteur.
   - Occultism : le puits de mine dimensionnel (minerai infini) et le contrôleur de stockage sans fil.
   - Create Aeronautics (écrit le 21 décembre 2026, pas encore testé en jeu) : les recettes de ce qui fait décoller n'existent pas avant le palier 4, soit les deux roulements d'hélice, les trois hélices, le brûleur réglable, l'évent à vapeur et le mélange de lévitite. L'assembleur physique et les véhicules terrestres restent libres dès le début.
-- **Espacement des structures** (`config/sparsestructures.json5`) : toutes les structures sont trois fois plus rares (deux fois jugé insuffisant au test du 21 décembre 2026), sauf celles qui abritent un boss porteur d'œil, qui gardent leur espacement d'origine. Twilight Forest (Hydra), l'Undergarden (Forgotten Guardian) et les boss vanilla ne sont pas concernés par ce réglage.
+- **Espacement des structures** (`config/sparsestructures.json5`) : toutes les structures sont 2,5 fois plus espacées que prévu par leur mod, et les villages 1,8 fois (trois et deux jusqu'au 29 décembre 2026, soit environ 40 % de structures et 20 % de villages en plus), sauf celles qui abritent un boss porteur d'œil, qui gardent leur espacement d'origine. Twilight Forest (Hydra), l'Undergarden (Forgotten Guardian) et les boss vanilla ne sont pas concernés par ce réglage.
 - **Chevauchement des structures** (`config/structurify.json`, écrit le 22 décembre 2026, pas encore testé en jeu) : deux structures ne se touchent plus, avec un chunk de marge, et aucune n'apparaît à moins de 400 blocs du centre du monde (0, 0), pour laisser la place au spawn. Les autres dimensions gardent leur centre rempli. La crypte et le sanctuaire du vent de Goety, faits de plusieurs structures collées, sont exclus de la règle. Ne vaut que pour les chunks nouveaux.
 - **Carte de FTB Chunks** : rien à faire, elle se désactive seule quand Xaero est présent.
 
@@ -137,7 +183,7 @@ Pour chaque mod, c'est la machine d'entrée qui est verrouillée : sa recette n'
 
 | Voie | Palier 2 | Palier 3 |
 |---|---|---|
-| Tech | The Factory Must Grow (four à coke, haut fourneau), Crafts & Additions (alternateur, moteur électrique, bobine Tesla, accumulateur) | Diesel Generators (moteurs, distillation, chevalet de pompage), Create: New Age (bobines, énergiseurs, moteurs, réacteur), Big Cannons (affûts, atelier, foreuse, sable de moulage), Ore Excavation (foreuse, extracteur) |
+| Tech | The Factory Must Grow (four à coke, haut fourneau), Crafts & Additions (alternateur, moteur électrique, bobine Tesla, accumulateur) | Big Cannons (affûts, atelier, foreuse, sable de moulage), Ore Excavation (foreuse, extracteur) |
 | Magie | Iron's Spells (enclume arcanique), Malum (établi runique), Occultism (craies dorée et violette) | Psi (CAD d'ébène et d'ivoire), Occultism (craies rouge, arc-en-ciel et du vide), Malum (plomb malin et étain malin) |
 | Équipement | Apotheosis (table de reforge, table de taille des gemmes) | Apotheosis (table d'augmentation, sceau d'amélioration), Modular Golems (grand golem de métal) |
 
@@ -258,16 +304,18 @@ Les arbres « classes » et « armes » viennent du mod Skill Tree. Cinq arbres 
 ## Accueil (écrit le 22 décembre 2026, pas encore vu en jeu)
 
 - Message de bienvenue à la première connexion : `accueil.js`.
-- Kit de départ : un seul objet, un Tome akashique avec 14 livres (livre de quêtes, matériaux de Silent Gear et 12 guides). Ni nourriture, ni épée, ni bouclier, ni bottes. Les livres que les mods donnaient à part (Silent Gear, Tide, familiers, Aether) ne sont plus donnés en double. Le colis de plans de Silent Gear reste, une quête s'en sert. Réglage : `config/serilum/starterkit/kits/Default.txt`. Donné à la première connexion ; pour un joueur déjà venu : `/sk give <joueur>`. Create n'a pas de livre : ses explications sont dans le jeu (Ponder). Pas dans le tome : le guide de Silent Gear (vide) et celui de Yuushya (en chinois, et il ne charge pas). Le guide des golems ne chargeait pas non plus : les pages sur des mods absents sont masquées dans `kubejs/assets/modulargolems/`.
+- Kit de départ : un seul objet, un Tome akashique avec 21 livres (livre de quêtes, matériaux de Silent Gear et 19 guides). Ni nourriture, ni épée, ni bouclier, ni bottes. Les livres que les mods donnaient à part (Silent Gear, Tide, Aether) ne sont plus donnés en double. Le colis de plans de Silent Gear reste, une quête s'en sert. Réglage : `config/serilum/starterkit/kits/Default.txt`. Donné à la première connexion ; pour un joueur déjà venu : `/sk give <joueur>`. Create n'a pas de livre : ses explications sont dans le jeu (Ponder). Pas dans le tome : le guide de Silent Gear (vide) et celui de Yuushya (en chinois, et il ne charge pas). Le guide des golems ne chargeait pas non plus : les pages sur des mods absents sont masquées dans `kubejs/assets/modulargolems/`.
 - La touche L ouvre le Tome akashique au lieu des succès, tant qu'il est dans l'inventaire. Cliquer un livre l'ouvre sans rien changer en main (`client_scripts/mugsmp/tome.js` et `server_scripts/mugsmp/tome.js`). Les succès restent dans le menu Échap.
 - `/tome` redonne un tome perdu, une fois toutes les 30 minutes, et seulement si le joueur n'en a pas sur lui. La liste des livres est dans `server_scripts/mugsmp/tome.js` : la garder identique à celle du kit de départ.
 - Boutons en haut à gauche de l'inventaire : le mode de jeu, le jour, la nuit, la pluie et les deux réglages ne s'affichent que pour les opérateurs. Les joueurs gardent équipe, quêtes, carte, claims et poubelle.
 - Astuces de chargement en français : `kubejs/assets/mugsmp/tips/`.
 - **Brouillard** (`config/bclib/client.json`) : le brouillard de BCLib est coupé. Il s'appliquait par erreur à l'Overworld, dès 25 % de la distance de vue, et bloquait le réglage de Sodium Extra. Chaque joueur règle donc le sien dans les options vidéo.
-- **Accessoires** : un seul menu et un seul bouton, en haut à gauche du personnage (touche I pour les nouvelles installations). Accessories fait tourner le menu parce que l'Aether l'exige, et Accessories Compatibility Layer y branche tous les mods faits pour Curios. Curios reste installé, six mods ne démarrent pas sans lui, mais son menu n'est plus utilisé. Charms (25 décembre 2026) y ajoute ses charmes sans emplacement de plus : il y en a toujours deux. Ses effets forts sont verrouillés par palier (`paliers.js`), son absorption est limitée à un bouclier par minute et son charme du vent, qui plantait un serveur dédié, est neutralisé par notre correctif.
+- **Accessoires** : un seul menu et un seul bouton, en haut à gauche du personnage (touche I pour les nouvelles installations). Accessories fait tourner le menu parce que l'Aether l'exige, et Accessories Compatibility Layer y branche tous les mods faits pour Curios. Curios reste installé, six mods ne démarrent pas sans lui, mais son menu n'est plus utilisé. Il y a deux emplacements de ceinture et trois d'anneau (`kubejs/data/mugsmp/accessories/slot/`), et Relics en ajoute un deuxième pour les pieds. Charms (25 décembre 2026) y ajoute ses charmes sans emplacement de plus : il y en a toujours deux. Ses effets forts sont verrouillés par palier (`paliers.js`), son absorption est limitée à un bouclier par minute et son charme du vent, qui plantait un serveur dédié, est neutralisé par notre correctif.
+- **Reliques** (29 décembre 2026) : Reliquified Artifacts fait passer les objets d'Artifacts dans le système de Relics, avec étude, niveaux et pouvoirs. Un coffre de structure sur vingt en contient une (le mod en mettait dans un sur cinq), et un campement souterrain sur dix cache un mimic (trois sur dix avant). Réglages : `MUGSMP_RELIQUES_CHANCE` et `MUGSMP_RELIQUES_MIMICS` dans `paliers.js`. Toutes les reliques des deux mods restent trouvables, même celles qui se ressemblent. Le flamant en hélium, qui fait voler un court moment, se trouve dès le palier 1 : seule exception à la règle du vol.
+- **Mouettes d'Alex's Mobs** (Correctif 1.2.35) : elles ne prennent que de la vraie nourriture. Les lunchbox, tout ce qui contient des objets et les deux viandes éternelles leur sont interdits, dans la barre comme au sol. Liste : `kubejs/data/mugsmp/tags/item/interdit_aux_mouettes.json`.
 - **Boutons de l'inventaire** : retirés, les onglets au-dessus de l'inventaire, le bouton de Curios, celui de l'Aether, le bouton SOL (la liste des plats goûtés est dans le tome) et le petit bouton en double de l'armure cosmétique. Restent les attributs, les accessoires, l'armure cosmétique et le tri.
 - **Montée automatique** (`config/accessible-step.json`) : on monte les blocs d'un cran sans sauter, sauf accroupi. Chaque joueur peut la couper dans les options d'accessibilité.
-- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, O les compétences, P le marqueur (ping), H le menu de construction, C la roulade, F6 les emotes, F7 le vocal, F8 coupe le micro, G pour parler si le micro est en appui continu. Les guides n'ont plus de touche : tout passe par le tome (L). Les réglages de mods et les outils de debug n'en ont plus non plus. Les capacités rares (armures de boss, jetpack, sac d'Occultism, carquois, radio) sont sur Alt + une lettre, pour ne plus se déclencher en même temps que le reste. Un joueur qui a déjà lancé le pack garde ses anciennes touches : Options, Contrôles, Touches, puis « Réinitialiser » lui met celles du pack.
+- Touches par défaut : `config/defaultoptions/keybindings.txt`. J ouvre les quêtes, O les compétences, P le marqueur (ping), H le menu de construction, C la roulade, X la ceinture à outils, K les pouvoirs des reliques, F6 les emotes, F7 le vocal, F8 coupe le micro, G pour parler si le micro est en appui continu. Les guides n'ont plus de touche : tout passe par le tome (L). Les réglages de mods et les outils de debug n'en ont plus non plus. Les capacités rares (armures de boss, jetpack, sac d'Occultism, carquois, radio) sont sur Alt + une lettre, pour ne plus se déclencher en même temps que le reste. Un joueur qui a déjà lancé le pack garde ses anciennes touches : Options, Contrôles, Touches, puis « Réinitialiser » lui met celles du pack.
 - **Roulade** (touche C) : pendant la roulade, la caméra suit la souris et les touches de déplacement la font tourner, le mod bloquait les deux. Distance, invincibilité et recharge sont celles du mod. Réglage du virage : `MUGSMP_ROULADE_VIRAGE` dans `client_scripts/mugsmp/roulade.js`.
 - **LuckPerms** (serveur seulement) : garder la version 5.4.150 (prévue pour la 1.21.4) : la 5.4.140, prévue pour la 1.21.1, empêche tout le monde d'entrer (« Invalid player data »). rien ne change tant qu'aucun droit n'est donné, les opérateurs gardent les leurs. Depuis la console du serveur : `lp creategroup modo`, `lp group modo permission set command.<commande> true`, puis `lp user <joueur> parent add modo`. FTB Ranks reste maître des délais de `/spawn` et `/rtp`.
 

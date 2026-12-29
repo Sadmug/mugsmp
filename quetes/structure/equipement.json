@@ -961,7 +961,7 @@
     ]
    ],
    "xp": 10,
-   "note": "Curios ajoute des emplacements d'accessoires à l'inventaire. Emplacements vus dans les fichiers : tête, collier, mains, ceinture, pieds (Artifacts), anneau et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)"
+   "note": "Emplacements vus dans les fichiers : tête, collier, mains, ceinture (deux depuis le 29 décembre 2026), pieds (Artifacts), anneau (trois) et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)"
   },
   {
    "cle": "eq_artefact",
@@ -1022,14 +1022,35 @@
       "artifacts:villager_hat",
       "artifacts:warp_drive",
       "artifacts:whoopee_cushion",
-      "artifacts:withered_bracelet"
+      "artifacts:withered_bracelet",
+      "relics:astral_satchel",
+      "relics:chef_hat",
+      "relics:chorus_staff",
+      "relics:clot_of_time",
+      "relics:cut_glass_boot",
+      "relics:experience_disperser",
+      "relics:ghostly_mantle",
+      "relics:glitchy_mantle",
+      "relics:hunting_belt",
+      "relics:jellyfish_necklace",
+      "relics:kinetic_belt",
+      "relics:leafy_mantle",
+      "relics:midnight_mantle",
+      "relics:piglin_mask",
+      "relics:reflective_necklace",
+      "relics:rider_flute",
+      "relics:ring_of_the_seven_deadly_sins",
+      "relics:roller_skate",
+      "relics:shield_of_retaliation",
+      "relics:sphere_of_self_sacrifice",
+      "relics:springy_boot"
      ],
      1,
      "Un artefact, n'importe lequel"
     ]
    ],
    "xp": 30,
-   "note": "Artifacts : aucun artefact ne se fabrique (seule recette du mod : cuire le Everlasting Beef en Eternal Steak). On les trouve dans les coffres de structures (mine abandonnée, donjon, pyramide, temple de jungle, épave, trésor enfoui, avant-poste, manoir, forteresse, cité antique, coffres de village...), par archéologie, et sur les mimics"
+   "note": "Artifacts et Relics partagent le même système. Aucun de ces objets ne se fabrique. Ils sortent d'un coffre de structure sur vingt environ, et des mimics à coup sûr"
   },
   {
    "cle": "eq_mimic",
@@ -1049,7 +1070,63 @@
    ],
    "xp": 60,
    "facultative": true,
-   "note": "Artifacts génère des campements souterrains (worldgen underground_campsite). Table de butin du mimic : un artefact à chaque fois"
+   "note": "campements souterrains d'Artifacts : environ un sur dix cache un mimic. Il lâche une relique à chaque fois"
+  },
+  {
+   "cle": "eq_rel_etude",
+   "repere": "Étudier une relique",
+   "icone": "relics:hunting_belt",
+   "x": -4,
+   "y": -2,
+   "apres": [
+    "eq_artefact"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "dans l'inventaire, souris sur la relique et touche Maj gauche maintenue. Chaque pouvoir s'étudie avec un petit jeu avant de servir"
+  },
+  {
+   "cle": "eq_rel_niveau",
+   "repere": "Faire monter une relique",
+   "icone": "relics:experience_disperser",
+   "x": -6,
+   "y": -2,
+   "apres": [
+    "eq_rel_etude"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "une relique gagne de l'expérience quand on se sert de ses pouvoirs. Briser une relique du même type donne des points de rang à celle qu'on garde. Les pouvoirs à déclencher sont dans le menu de la touche K"
+  },
+  {
+   "cle": "eq_rel_poudre",
+   "repere": "Poudre de mimic",
+   "icone": "reliquified_artifacts:mimi_dust",
+   "x": -8,
+   "y": 0,
+   "apres": [
+    "eq_mimic"
+   ],
+   "taches": [
+    [
+     "item",
+     "reliquified_artifacts:mimi_dust",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "2 poudres de glowstone + 2 poudres de redstone + 1 éclat d'écho (cités antiques). Utilisée sur un coffre qui contient des reliques, elle le change en mimic : il rend autant de reliques, tirées au hasard"
   },
   {
    "cle": "eq_relique",
@@ -1159,6 +1236,46 @@
    "xp": 20,
    "facultative": true,
    "note": "collier d'émeraude : 1 ficelle, 1 lingot d'or, 1 émeraude en colonne. Même forme avec un diamant"
+  },
+  {
+   "cle": "eq_tb_ceinture",
+   "repere": "La ceinture à outils",
+   "icone": "toolbelt:belt",
+   "x": -4,
+   "y": 4,
+   "apres": [
+    "eq_curios"
+   ],
+   "taches": [
+    [
+     "item",
+     "toolbelt:belt",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "2 ficelles + 5 cuirs + 1 lingot de fer. Se porte dans un emplacement de ceinture. Deux places au départ, touche X pour l'ouvrir ; un outil, une arme, tout ce qui ne s'empile pas"
+  },
+  {
+   "cle": "eq_tb_poche",
+   "repere": "Agrandir la ceinture",
+   "icone": "toolbelt:pouch",
+   "x": -6,
+   "y": 4,
+   "apres": [
+    "eq_tb_ceinture"
+   ],
+   "taches": [
+    [
+     "item",
+     "toolbelt:pouch",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "poche : 4 ficelles + 3 cuirs + 1 lingot d'or, puis ceinture et poche à l'enclume. Une place de plus à chaque fois, neuf au maximum ; coût : 3, 5, 8, 12, 15, 20 puis 30 niveaux"
   },
   {
    "cle": "eq_debris",

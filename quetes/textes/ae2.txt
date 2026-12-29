@@ -1,0 +1,608 @@
+# Textes du chapitre « ae2 » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:ae2]
+titre: Applied Energistics 2
+sous-titre:
+
+
+[aeq_meteorite]
+# tâche : Entrer dans une météorite (validée en y entrant)
+# note : Structure de l'Overworld, une par zone d'environ 32 chunks, souvent enterrée ou au fond d'un cratère. Seulement dans les nouveaux chunks.
+titre: La météorite
+sous-titre:
+un gros caillou noir tombé du ciel, parfois en plein cratère, parfois enterré sous la terre
+c'est le départ obligé de tout le mod, et il n'y en a que dans les zones explorées depuis la mise à jour
+creuse jusqu'à son centre, tout ce que tu cherches est là
+
+
+[aeq_certus]
+# tâche : obtenir ae2:certus_quartz_crystal x16
+# après : aeq_meteorite
+# note : Pousse sur les blocs bourgeonnants au centre de la météorite. Un amas mûr donne 4 cristaux, plus avec Fortune ; un bourgeon pas fini n'en donne qu'une poussière.
+titre: Le quartz certus
+sous-titre:
+les cristaux bleu clair au cœur de la météorite, casse seulement les gros amas bien formés, ils donnent quatre cristaux et la fortune marche dessus
+laisse les blocs qui les portent en place, d'autres vont repousser
+
+
+[aeq_presses]
+# tâche : obtenir ae2:silicon_press x1
+# tâche : obtenir ae2:logic_processor_press x1
+# tâche : obtenir ae2:calculation_processor_press x1
+# tâche : obtenir ae2:engineering_processor_press x1
+# après : aeq_meteorite
+# note : Le Cube Mystérieux, au centre de la météorite, donne les quatre d'un coup s'il est cassé sans toucher de soie. Elles se copient dans la presse avec un bloc de fer.
+titre: Les quatre matrices
+sous-titre:
+casse le cube mystérieux tout au centre, sans toucher de soie, et tu récupères les quatre d'un coup
+elles ne s'usent jamais, et plus tard tu pourras les copier avec un bloc de fer dans la presse pour tes potes
+
+
+[aeq_pierre]
+# tâche : obtenir ae2:sky_stone_block x32
+# après : aeq_meteorite
+# note : Pioche en diamant conseillée. Cuite, elle devient lisse. Sert au contrôleur.
+titre: La pierre de ciel
+sous-titre:
+le caillou noir lui-même, ramènes-en deux ou trois stacks tant que t'es là, il en faut pour le cœur du réseau
+
+
+[aeq_bourgeon]
+# tâche : obtenir x1 (Un quartz certus à bourgeons)
+# après : aeq_certus
+# note : Pris à la pioche, il perd un niveau ; au toucher de soie, il le garde. L'impeccable (flawless) ne se déplace pas : même au toucher de soie il devient défectueux.
+titre: Un bloc bourgeonnant
+sous-titre:
+prends un bloc à bourgeons au toucher de soie pour faire ta propre ferme à la maison
+touche surtout pas à celui qui s'appelle impeccable, il pousse à l'infini mais il s'abîme dès qu'on le casse
+
+
+[aeq_chargeur]
+# tâche : obtenir ae2:charger x1
+# après : aeq_certus, p_palier2
+# note : Fer et cuivre. Accepte l'énergie des autres mods par le dessus ou le dessous, ou une manivelle.
+titre: Le chargeur
+sous-titre:
+il charge les cristaux de certus, branche un câble en dessus ou en dessous, ou colle-lui une manivelle si t'as pas encore de courant
+
+
+[aeq_manivelle]
+# tâche : obtenir ae2:crank x1
+# après : aeq_chargeur
+# facultative
+# note : Se pose sur le dessus ou le dessous du chargeur, de la presse ou de l'accélérateur.
+titre: La manivelle
+sous-titre:
+pose-la sur le chargeur et mouline au clic droit, ça dépanne en attendant ton premier générateur
+
+
+[aeq_boussole]
+# tâche : obtenir ae2:meteorite_compass x1
+# après : aeq_chargeur
+# note : Une boussole passée au chargeur. Pointe vers le cube mystérieux le plus proche.
+titre: La boussole à météorites
+sous-titre:
+mets une boussole normale dans le chargeur, elle pointera vers la météorite la plus proche
+elle ne connaît que les terrains déjà visités par quelqu'un depuis la mise à jour, donc pars dans une zone neuve et regarde-la là-bas
+quand elle tourne tout doucement t'es pile au-dessus, creuse. si elle tourne à toute vitesse c'est qu'elle n'a rien trouvé, va plus loin
+
+
+[aeq_guide]
+# tâche : obtenir ae2:guide x1
+# après : aeq_boussole
+# facultative
+# note : Un livre passé au chargeur. Guide complet en jeu, avec des schémas 3D. Maintenir G sur un objet du mod ouvre sa page.
+titre: Le guide du mod
+sous-titre:
+un livre normal dans le chargeur et t'as tout le manuel du mod avec des schémas en 3d, garde-le sous la main
+
+
+[aeq_charge]
+# tâche : obtenir ae2:charged_certus_quartz_crystal x8
+# après : aeq_chargeur
+# note : Chargeur, ou bobine Tesla de Crafts & Additions.
+titre: Le certus chargé
+sous-titre:
+un cristal dans le chargeur et il se met à briller, la bobine tesla de create le fait aussi, et à la chaîne
+
+
+[aeq_fluix]
+# tâche : obtenir ae2:fluix_crystal x8
+# après : aeq_charge
+# note : Jeter dans l'eau : 1 certus chargé, 1 redstone, 1 quartz du Nether.
+titre: Le cristal de fluix
+sous-titre:
+la matière de base de tout le réseau, et ça se fabrique dans une flaque
+1. mets-toi devant une source d'eau
+2. jette dedans un certus chargé, une redstone et un quartz du nether
+3. attends une seconde et ramasse ton fluix
+
+
+[aeq_reparer]
+# tâche : case à cocher
+# après : aeq_charge, aeq_bourgeon
+# note : Un bloc à bourgeons (ou un bloc de quartz certus) jeté dans l'eau avec du certus chargé remonte d'un niveau.
+titre: Réparer un bourgeon
+sous-titre:
+quand ton bloc à bourgeons s'use, jette-le dans l'eau avec un certus chargé et il regagne un niveau, un simple bloc de certus marche aussi pour en créer un
+
+
+[aeq_presse]
+# tâche : obtenir ae2:inscriber x1
+# après : aeq_charge, aeq_presses
+# note : Recette du pack : fer, 2 pistons, 1 cuivre, 1 presse mécanique de Create. La matrice va en haut, l'ingrédient au milieu.
+titre: La presse
+sous-titre:
+c'est elle qui grave les processeurs, sa recette demande une presse mécanique de create
+la matrice va dans la case du haut, l'objet à graver au milieu, et elle a besoin de courant
+
+
+[aeq_silicium]
+# tâche : obtenir ae2:printed_silicon x8
+# après : aeq_presse
+# note : Quartz du Nether ou certus réduit en poussière à la presse, puis cuit : silicium. Le lingot de silicium de TFMG marche aussi.
+titre: Le silicium imprimé
+sous-titre:
+1. passe du certus à la presse sans matrice pour avoir de la poussière
+2. cuis la poussière au four, ça donne du silicium
+3. repasse le silicium à la presse avec la matrice de silicium
+le silicium de tfmg marche aussi
+
+
+[aeq_logique]
+# tâche : obtenir ae2:logic_processor x4
+# après : aeq_presse, aeq_silicium
+# note : Circuit gravé dans un lingot d'or, puis presse : circuit en haut, redstone au milieu, silicium imprimé en bas.
+titre: Le processeur logique
+sous-titre:
+1. grave un lingot d'or avec la matrice logique
+2. mets le circuit en haut, une redstone au milieu et du silicium imprimé en bas
+les trois processeurs se font pareil, y'a que la matière à graver qui change
+
+
+[aeq_calcul]
+# tâche : obtenir ae2:calculation_processor x4
+# après : aeq_logique
+# note : Circuit gravé dans un cristal de quartz certus.
+titre: Le processeur de calcul
+sous-titre:
+pareil, mais tu graves un cristal de certus avec la matrice de calcul
+
+
+[aeq_ingenierie]
+# tâche : obtenir ae2:engineering_processor x4
+# après : aeq_logique
+# note : Circuit gravé dans un diamant.
+titre: Le processeur d'ingénierie
+sous-titre:
+celui-là se grave dans un diamant, garde-le pour les grosses machines
+
+
+[aeq_verre]
+# tâche : obtenir ae2:quartz_glass x8
+# après : aeq_fluix
+# note : Poussière de quartz (certus ou Nether) et verre.
+titre: Le verre de quartz
+sous-titre:
+de la poussière de quartz et du verre, t'en auras besoin partout
+
+
+[aeq_cable]
+# tâche : obtenir ae2:fluix_glass_cable x16
+# après : aeq_verre
+# note : 1 fibre de quartz et 2 fluix donnent 4 câbles. Porte le courant et 8 canaux.
+titre: Le câble de fluix
+sous-titre:
+une fibre de quartz et deux fluix donnent quatre câbles, ils portent à la fois le courant et les données
+
+
+[aeq_croissance]
+# tâche : obtenir ae2:growth_accelerator x2
+# après : aeq_cable, aeq_bourgeon
+# note : Collé à un bloc à bourgeons, il accélère énormément la pousse ; l'effet s'ajoute. Alimentation par le dessus ou le dessous.
+titre: L'accélérateur de croissance
+sous-titre:
+colle-en plusieurs autour de ton bloc à bourgeons et le certus pousse à vue d'œil
+branche le courant par le dessus ou le dessous, et récolte seulement les amas mûrs
+
+
+[aeq_accepteur]
+# tâche : obtenir ae2:energy_acceptor x1
+# après : aeq_cable, p_palier3
+# note : Recette du pack : fer, verre de quartz, 1 condensateur de Crafts & Additions. 2 FE donnent 1 AE.
+titre: L'acceptateur énergétique
+sous-titre:
+la prise du réseau, amène-lui le courant de n'importe quel mod et tout ce qui touche ses câbles est alimenté
+
+
+[aeq_disque]
+# tâche : obtenir ae2:drive x1
+# après : aeq_accepteur, aeq_ingenierie
+# note : Recette du pack : fer, 2 processeurs d'ingénierie, 2 câbles, 1 coffre-fort à objets de Create. Contient 10 cellules.
+titre: Le range-disque
+sous-titre:
+le meuble qui reçoit tes disques, dix par bloc, sa recette part d'un coffre-fort à objets de create
+
+
+[aeq_cellule]
+# tâche : obtenir ae2:item_storage_cell_1k x1
+# après : aeq_disque
+# note : 1k : jusqu'à 63 types d'objets et environ 8 000 objets d'un seul type.
+titre: Le premier disque
+sous-titre:
+un disque retient jusqu'à soixante-trois objets différents, et celui-ci environ huit mille objets en tout
+un type d'objet prend de la place même s'il n'y en a qu'un seul, donc évite d'y mettre tes épées et armures
+
+
+[aeq_terminal]
+# tâche : obtenir ae2:terminal x1
+# après : aeq_noyaux
+# note : Se pose sur un câble. Barre de recherche, tri, molette.
+titre: Le terminal
+sous-titre:
+ton écran pour voir et chercher tout ce que contient le réseau, il se pose sur le côté d'un câble
+
+
+[aeq_reseau]
+# tâche : case à cocher
+# après : aeq_terminal, aeq_cellule
+# note : Acceptateur, range-disque avec un disque, câble, terminal. Aucun contrôleur jusqu'à 8 appareils.
+titre: Ton premier réseau
+sous-titre:
+fini les cinquante coffres
+1. pose le range-disque et glisse ton disque dedans
+2. colle l'acceptateur à côté et amène-lui du courant
+3. pose un câble sur le range-disque et le terminal sur ce câble
+4. ouvre le terminal et balance tes affaires dedans
+coche quand tu peux ranger et ressortir un objet
+
+
+[aeq_fabterm]
+# tâche : obtenir ae2:crafting_terminal x1
+# après : aeq_reseau
+# note : Terminal, établi et processeur de calcul. Le + de JEI remplit la grille depuis le réseau.
+titre: Le terminal de fabrication
+sous-titre:
+le même avec un établi, et le petit plus de jei remplit la grille directement avec ce que contient ton réseau
+
+
+[aeq_4k]
+# tâche : obtenir ae2:item_storage_cell_4k x1
+# après : aeq_cellule
+# note : Environ 32 000 objets d'un seul type, toujours 63 types.
+titre: Le disque 4k
+sous-titre:
+quatre fois plus de place mais toujours soixante-trois types, donc mieux vaut plusieurs petits disques qu'un seul gros
+
+
+[aeq_16k]
+# tâche : obtenir ae2:item_storage_cell_16k x1
+# après : aeq_4k
+# note : Environ 130 000 objets d'un seul type. On améliore un disque plein en le combinant avec un composant plus gros.
+titre: Le disque 16k
+sous-titre:
+tu peux améliorer un disque déjà rempli en le mettant à l'établi avec un composant plus gros, rien n'est perdu
+
+
+[aeq_64k]
+# tâche : obtenir ae2:item_storage_cell_64k x1
+# après : aeq_16k
+# note : Environ 520 000 objets d'un seul type.
+titre: Le disque 64k
+sous-titre:
+un demi-million de pierres dans un seul disque, idéal pour la ferme ou la mine
+
+
+[aeq_etabli]
+# tâche : obtenir ae2:cell_workbench x1
+# après : aeq_cellule
+# facultative
+# note : Réserve un disque à certains objets et installe les cartes dans les disques.
+titre: L'établi de cellules
+sous-titre:
+réserve un disque à certains objets, comme ça tes minerais vont toujours au même endroit
+
+
+[aeq_reserve]
+# tâche : obtenir ae2:energy_cell x1
+# après : aeq_accepteur
+# note : Réserve d'énergie du réseau, 200 000 AE.
+titre: La cellule énergétique
+sous-titre:
+la batterie du réseau, une seule suffit pour qu'il reste allumé si ton générateur s'arrête
+
+
+[aeq_import]
+# tâche : obtenir ae2:import_bus x1
+# après : aeq_reseau
+# note : Vide l'inventaire en face dans le réseau. Un filtre choisit quoi.
+titre: Le bus d'import
+sous-titre:
+colle-le à la sortie d'une machine ou d'une ferme et tout part direct dans ton stockage
+
+
+[aeq_export]
+# tâche : obtenir ae2:export_bus x1
+# après : aeq_import
+# note : Sort du réseau les objets de son filtre.
+titre: Le bus d'export
+sous-titre:
+l'inverse, il sort l'objet que tu mets dans son filtre et le pousse dans la machine, comme du charbon dans un four
+
+
+[aeq_stockage]
+# tâche : obtenir ae2:storage_bus x1
+# après : aeq_interface
+# note : L'inventaire en face devient une partie du réseau : coffres, tiroirs, contrôleur de Sophisticated Storage, coffre-fort de Create.
+titre: Le bus de stockage
+sous-titre:
+pose-le contre un coffre, une armoire à tiroirs ou un coffre-fort de create et son contenu apparaît dans ton terminal, sans rien déplacer
+
+
+[aeq_controleur]
+# tâche : obtenir ae2:controller x1
+# après : aeq_reseau, aeq_pierre, cl_mecanisme
+# note : Recette du pack : pierre de ciel lisse, fluix, 1 processeur d'ingénierie, 2 mécanismes de précision de Create. Chaque face donne 32 canaux. Un seul groupe de contrôleurs par réseau.
+titre: Le contrôleur
+sous-titre:
+sans lui un réseau s'arrête à huit appareils, avec lui chaque face en accepte trente-deux
+il en faut un seul par réseau, tu peux coller plusieurs blocs ensemble pour l'agrandir mais jamais en poser deux séparés
+
+
+[aeq_canaux]
+# tâche : obtenir ae2:fluix_smart_cable x8
+# tâche : case à cocher
+# après : aeq_controleur
+# note : Câble normal : 8 canaux ; câble dense : 32. Terminal, bus, interface, range-disque : 1 canal chacun. Le câble intelligent affiche les canaux utilisés.
+titre: Comprendre les canaux
+sous-titre:
+imagine une multiprise, chaque appareil prend une place
+1. un câble normal porte huit appareils, un câble dense trente-deux
+2. le câble intelligent affiche combien de places sont prises
+3. si un appareil reste éteint, c'est qu'il n'y a plus de place sur son câble
+repars du contrôleur avec un nouveau câble et c'est réglé
+
+
+[aeq_dense]
+# tâche : obtenir ae2:fluix_smart_dense_cable x8
+# après : aeq_canaux
+# note : 32 canaux. Les appareils ne se posent pas dessus : on y branche des câbles normaux.
+titre: Le câble dense
+sous-titre:
+la grosse artère qui part du contrôleur, tu y branches ensuite des petits câbles de huit
+
+
+[aeq_p2p]
+# tâche : obtenir ae2:me_p2p_tunnel x2
+# après : aeq_dense
+# facultative
+# note : Fait passer 32 canaux (ou objets, fluides, énergie) d'un point à l'autre. Se relie avec la carte mémoire.
+titre: Le tunnel P2P
+sous-titre:
+un tunnel qui fait passer trente-deux canaux dans un seul câble, relie les deux bouts avec la carte mémoire
+
+
+[aeq_cartes]
+# tâche : obtenir ae2:basic_card x1
+# tâche : obtenir ae2:advanced_card x1
+# après : aeq_stockage, aeq_calcul
+# note : Base des cartes : capacité (plus de filtres), redstone, vitesse, tri approximatif, inverseur.
+titre: Les cartes d'amélioration
+sous-titre:
+la base de toutes les cartes à glisser dans les bus, plus de filtres, plus de vitesse, contrôle à la redstone
+
+
+[aeq_vitesse]
+# tâche : obtenir ae2:speed_card x4
+# après : aeq_cartes
+# note : Bus, presse, assembleur moléculaire : plusieurs par machine.
+titre: La carte d'accélération
+sous-titre:
+elle accélère les bus, la presse et les assembleurs, mets-en autant que la machine en accepte
+
+
+[aeq_emetteur]
+# tâche : obtenir ae2:level_emitter x1
+# après : aeq_cartes
+# facultative
+# note : Signal de redstone selon la quantité d'un objet dans le réseau. Ne prend pas de canal.
+titre: L'émetteur de niveau
+sous-titre:
+il envoie de la redstone quand il te reste trop ou pas assez d'un objet, parfait pour couper une ferme quand t'as assez de blé
+
+
+[aeq_interface]
+# tâche : obtenir ae2:interface x1
+# après : aeq_reseau
+# note : Garde un stock d'objets choisis et avale ce qu'on y met.
+titre: L'interface
+sous-titre:
+elle garde en réserve ce que tu lui demandes et avale tout ce qu'une autre machine lui donne, c'est la porte entre ton réseau et le reste
+
+
+[aeq_pont]
+# tâche : obtenir createstockbridge:ae_bridge x1
+# après : aeq_interface, aeq_ingenierie
+# note : Create Stock Bridge : relie le réseau AE2 au réseau de colis de Create (lien de stock).
+titre: Le pont vers Create
+sous-titre:
+il relie ton réseau à la logistique de create, tes colis et tes grenouilles se servent directement dans tes disques
+un seul par réseau, et vide-le avant de le casser
+
+
+[aeq_noyaux]
+# tâche : obtenir ae2:formation_core x2
+# tâche : obtenir ae2:annihilation_core x2
+# après : aeq_disque
+# note : Formation : certus. Annihilation : quartz du Nether.
+titre: Les deux noyaux
+sous-titre:
+un noyau pour faire apparaître les objets, un autre pour les faire disparaître, ils entrent dans toutes les machines de fabrication
+
+
+[aeq_modele]
+# tâche : obtenir ae2:blank_pattern x8
+# après : aeq_controleur
+# note : Une recette par modèle. Réutilisable : accroupi + clic droit pour l'effacer.
+titre: Le modèle vide
+sous-titre:
+une feuille vierge sur laquelle tu écris une recette, une par feuille, accroupi clic droit pour l'effacer
+
+
+[aeq_encodeur]
+# tâche : obtenir ae2:pattern_encoding_terminal x1
+# après : aeq_modele, aeq_fabterm
+# note : Écrit une recette sur un modèle. Mode fabrication (établi) ou traitement (machine). Le + de JEI remplit tout.
+titre: Le terminal d'encodage
+sous-titre:
+c'est là que tu écris les recettes
+1. trouve la recette dans jei et clique sur le petit plus
+2. mets un modèle vide et clique sur la flèche
+3. le mode fabrication sert pour l'établi, le mode traitement pour les machines
+
+
+[aeq_fournisseur]
+# tâche : obtenir ae2:pattern_provider x1
+# après : aeq_modele, cl_emballeur
+# note : Recette du pack : fer, 2 établis, 2 noyaux, 1 emballeur de Create. Contient 9 modèles et pousse les ingrédients dans la machine collée à lui.
+titre: Le fournisseur de modèles
+sous-titre:
+il garde neuf recettes écrites et pousse les ingrédients dans la machine collée à lui
+
+
+[aeq_assembleur]
+# tâche : obtenir ae2:molecular_assembler x1
+# après : aeq_fournisseur, cl_fabricateur
+# note : Recette du pack : fer, verre de quartz, 2 noyaux, 1 fabricateur mécanique de Create. Doit toucher un fournisseur.
+titre: L'assembleur moléculaire
+sous-titre:
+l'établi automatique, colle-le à un fournisseur et il fabrique tout seul les recettes d'établi
+
+
+[aeq_processeur]
+# tâche : obtenir ae2:1k_crafting_storage x1
+# après : aeq_fournisseur
+# note : Bloc rectangulaire plein. Il suffit d'un bloc de stockage de fabrication. Un processeur traite une commande à la fois.
+titre: Le processeur de fabrication
+sous-titre:
+c'est lui qui gère les commandes, un seul bloc suffit pour commencer, et un processeur s'occupe d'une commande à la fois
+
+
+[aeq_commande]
+# tâche : case à cocher
+# après : aeq_assembleur, aeq_processeur, aeq_encodeur
+# note : Clic molette sur un objet dans le terminal pour commander.
+titre: Ta première commande
+sous-titre:
+le moment où le mod devient magique
+1. écris une recette d'établi sur un modèle et mets-la dans le fournisseur
+2. ouvre le terminal, l'objet apparaît avec la mention fabriquer
+3. clique dessus, ou clic molette si t'en as déjà, choisis la quantité et lance
+coche quand ta commande est arrivée toute seule
+
+
+[aeq_traitement]
+# tâche : case à cocher
+# après : aeq_commande
+# note : Modèle de traitement, fournisseur collé à la machine, sortie renvoyée au fournisseur, à un bus d'import ou à une interface.
+titre: Commander à une machine
+sous-titre:
+les machines marchent aussi, même celles de create et de mekanism
+1. écris la recette en mode traitement, entrée et sortie
+2. colle le fournisseur à la machine
+3. ramène le résultat au réseau avec un bus d'import, ou en le repoussant dans le fournisseur
+
+
+[aeq_cotraitement]
+# tâche : obtenir ae2:crafting_accelerator x1
+# après : aeq_processeur
+# note : Collé au processeur, il envoie plus d'ingrédients à la fois.
+titre: Le co-traitement
+sous-titre:
+colle-le au processeur et il lance plusieurs étapes en même temps
+
+
+[aeq_acces]
+# tâche : obtenir ae2:pattern_access_terminal x1
+# après : aeq_encodeur
+# facultative
+# note : Montre et range les modèles de tous les fournisseurs à distance.
+titre: L'accès aux modèles
+sous-titre:
+tu vois et tu ranges les recettes de tous tes fournisseurs sans te lever
+
+
+[aeq_demandeur]
+# tâche : obtenir merequester:requester x1
+# après : aeq_commande
+# note : ME Requester : garde un stock minimum en relançant les fabrications.
+titre: Le demandeur
+sous-titre:
+dis-lui combien tu veux garder de chaque objet et il relance les commandes tout seul, t'auras plus jamais zéro torche
+
+
+[aeq_cuivre]
+# tâche : obtenir appliedcreate:brass_pattern_provider x1
+# après : aeq_traitement
+# facultative
+# note : Applied Create : fournisseur prévu pour les machines de Create.
+titre: Le fournisseur en laiton
+sous-titre:
+un fournisseur fait pour les machines de create, pour commander tes plaques et tes mécanismes depuis le terminal
+
+
+[aeq_fluide]
+# tâche : obtenir ae2:fluid_storage_cell_1k x1
+# après : aeq_controleur
+# note : Disque pour les liquides, dans le même range-disque.
+titre: Stocker les fluides
+sous-titre:
+l'eau, la lave et tous les liquides vont dans le même réseau, avec leurs propres disques
+
+
+[aeq_chimie]
+# tâche : obtenir appmek:chemical_storage_cell_1k x1
+# après : aeq_fluide, mek_tube
+# note : Applied Mekanistics : disques pour les produits chimiques de Mekanism.
+titre: Stocker les gaz
+sous-titre:
+pareil pour l'hydrogène, l'oxygène et tous les gaz de mekanism
+
+
+[aeq_fe]
+# tâche : obtenir appflux:fe_1k_cell x1
+# après : aeq_fluide
+# facultative
+# note : Applied Flux : disque d'énergie ; l'accesseur de flux distribue le courant.
+titre: Stocker le courant
+sous-titre:
+même l'électricité se range sur un disque, et ton réseau la distribue
+
+
+[aeq_canon]
+# tâche : obtenir appliedcreate:me_blueprint_cannon x1
+# après : aeq_interface, aeq_controleur
+# facultative
+# note : Applied Create : schémacanon branché sur le réseau, il prend les blocs dans les disques.
+titre: Le canon à plans
+sous-titre:
+le canon à schémas de create branché sur ton stockage, il construit avec tout ce que contiennent tes disques
+
+
+[aeq_cuisine]
+# tâche : obtenir appliedcooking:kitchen_station x1
+# après : aeq_controleur
+# facultative
+# note : Applied Cooking : relie la cuisine de Cooking for Blockheads au réseau.
+titre: La station de cuisine
+sous-titre:
+ta cuisine se sert directement dans le réseau, le livre de recettes voit toute ta bouffe
+

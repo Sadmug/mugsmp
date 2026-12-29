@@ -1,0 +1,27 @@
+{
+  "type": "mekanism:mek_data",
+  "category": "misc",
+  "key": {
+    "S": {
+      "item": "create:white_sail"
+    },
+    "B": {
+      "item": "create:mechanical_bearing"
+    },
+    "E": {
+      "item": "mekanism:energy_tablet"
+    },
+    "C": {
+      "tag": "c:circuits/basic"
+    }
+  },
+  "pattern": [
+    " S ",
+    "SBS",
+    "ECE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:wind_generator"
+  }
+}

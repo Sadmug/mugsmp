@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "I": {
+      "tag": "c:ingots/iron"
+    },
+    "T": {
+      "item": "create:fluid_tank"
+    },
+    "O": {
+      "tag": "c:ingots/osmium"
+    },
+    "C": {
+      "tag": "c:ingots/copper"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    }
+  },
+  "pattern": [
+    "III",
+    "TOT",
+    "CFC"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:heat_generator"
+  }
+}

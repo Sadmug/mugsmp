@@ -29,6 +29,7 @@ const MUGSMP_CREA_MODS = {
   bygonenether: 2,
   cataclysm: 2,
   cataclysm_spellbooks: 2,
+  evilcraft: 2,
   goety: 2,
   graveyard: 2,
   illagerinvasion: 2,
@@ -38,7 +39,6 @@ const MUGSMP_CREA_MODS = {
   mowziesmobs: 2,
   mutantmonsters: 2,
   occultism: 2,
-  raided: 2,
   the_bumblezone: 2,
   twilightforest: 2,
   // Undergarden, Otherside, End
@@ -58,7 +58,7 @@ const MUGSMP_CREA_VIE_HORS_BOSS = 0.45
 // Vie normale : le Slider ne craint que la pioche, l'enderman sert aux fermes a chute.
 const MUGSMP_CREA_VIE_NORMALE = ['aether:slider', 'aether:sun_spirit', 'minecraft:enderman']
 // Allies invoques ou apprivoises que leur mod range parmi les monstres.
-const MUGSMP_CREA_ALLIES = /_servant$|_pet$|:summoned_/
+const MUGSMP_CREA_ALLIES = /_servant$|_pet$|:summoned_|^evilcraft:controlled_zombie$/
 
 let mugsmpCreaPalier = 0
 

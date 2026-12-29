@@ -1,0 +1,399 @@
+# Textes du chapitre « evilcraft » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:evilcraft]
+titre: EvilCraft
+sous-titre:
+
+
+[ec_debut]
+# tâche : obtenir evilcraft:dark_gem x4
+# note : minerai sombre, à la pioche en fer ou mieux, aux mêmes hauteurs que la redstone et parfois plus haut ; seulement dans les zones jamais explorées avant l'ajout du mod
+titre: Gemme sombre
+sous-titre:
+
+
+[ec_livre]
+# tâche : obtenir evilcraft:origins_of_darkness x1
+# après : ec_debut
+# facultative
+# note : guide du mod, dans environ un coffre de donjon ou de village sur cinq
+titre: Origines des ténèbres
+sous-titre:
+
+
+[ec_poudre]
+# tâche : obtenir evilcraft:dark_gem_crushed x4
+# après : ec_debut
+# note : tombe du minerai sombre seulement avec une pioche enchantée Fortune ; plus le niveau est haut, plus il y en a
+titre: Gemme sombre broyée
+sous-titre:
+
+
+[ec_pointe]
+# tâche : obtenir evilcraft:dark_spike x3
+# après : ec_debut
+# note : 1 gemme sombre + 1 lingot de fer
+titre: Pointes sombres
+sous-titre:
+
+
+[ec_extracteur]
+# tâche : obtenir evilcraft:blood_extractor x1
+# après : ec_pointe
+# note : 3 pointes + 1 verre + 1 gemme sombre ; dans l'inventaire, il se remplit quand on tue des créatures ; clic droit : pose 1 seau de sang ; clic droit sur une tache de sang : la ramasse
+titre: Extracteur de sang
+sous-titre:
+
+
+[ec_reservoir]
+# tâche : obtenir evilcraft:dark_tank x1
+# après : ec_extracteur
+# note : 2 gemmes sombres + 2 lingots de fer + 1 verre ; plusieurs se combinent à l'établi pour plus de place
+titre: Réservoir sombre
+sous-titre:
+
+
+[ec_eclat]
+# tâche : obtenir evilcraft:hardened_blood_shard x8
+# après : ec_extracteur
+# note : le sang posé sèche avec le temps ; casser le sang durci au briquet, ou le cuire au four
+titre: Éclats de sang durci
+sous-titre:
+
+
+[ec_puissance]
+# tâche : obtenir evilcraft:dark_power_gem x1
+# après : ec_extracteur
+# note : jeter une gemme sombre dans une mare d'au moins 5 sources de sang ; plus simple ensuite à l'infuseur (250 mB)
+titre: Gemme de puissance sombre
+sous-titre:
+
+
+[ec_noyau]
+# tâche : obtenir evilcraft:blood_infusion_core x1
+# après : ec_puissance, ec_eclat
+# note : 8 éclats de sang durci + 1 gemme de puissance
+titre: Noyau d'infusion sanguine
+sous-titre:
+
+
+[ec_infuseur]
+# tâche : obtenir evilcraft:blood_infuser x1
+# après : ec_noyau
+# note : 1 noyau + 8 pierres ; machine centrale du mod : transforme des objets avec du sang et remplit ceux qui en contiennent
+titre: Infuseur de sang
+sous-titre:
+
+
+[ec_coffre]
+# tâche : obtenir evilcraft:blood_chest x1
+# après : ec_noyau
+# note : 8 planches + 1 noyau ; répare lentement les outils rangés dedans contre du sang, avec un risque de malédiction
+titre: Coffre de sang
+sous-titre:
+
+
+[ec_purif]
+# tâche : obtenir evilcraft:purifier x1
+# après : ec_coffre
+# note : retire les malédictions des outils ; plein de sang et avec un livre infusé, il déplace un enchantement de l'objet vers le livre
+titre: Purificateur
+sous-titre:
+
+
+[ec_livre2]
+# tâche : obtenir evilcraft:blook x1
+# après : ec_purif, ec_infuseur
+# facultative
+# note : livre + 500 mB de sang à l'infuseur
+titre: Livre infusé
+sous-titre:
+
+
+[ec_piedestal]
+# tâche : obtenir evilcraft:sanguinary_pedestal_0 x1
+# tâche : obtenir evilcraft:spiked_plate x1
+# après : ec_infuseur
+# note : aspire les taches de sang autour et les envoie dans les réservoirs voisins ; une plaque à pointes posée dessus tue et récolte
+titre: Piédestal sanguinaire
+sous-titre:
+
+
+[ec_piedestal2]
+# tâche : obtenir evilcraft:sanguinary_pedestal_1 x1
+# après : ec_piedestal
+# facultative
+# note : 5 gemmes de puissance + 1 bloc de gemmes de puissance + le premier piédestal ; meilleur rendement
+titre: Piédestal amélioré
+sous-titre:
+
+
+[ec_arbre]
+# tâche : obtenir evilcraft:undead_planks x8
+# après : ec_infuseur
+# note : buisson mort + 800 mB de sang à l'infuseur : une pousse, à planter
+titre: Bois mort-vivant
+sous-titre:
+
+
+[ec_baton]
+# tâche : obtenir evilcraft:dark_stick x3
+# après : ec_arbre
+# note : 2 planches de bois mort-vivant + 1 gemme sombre ; jeté au sol, un bâton indique une direction
+titre: Bâtons sombres
+sous-titre:
+
+
+[ec_bol]
+# tâche : obtenir evilcraft:bowl_of_promises_dusted x1
+# après : ec_infuseur, ec_poudre
+# note : bol vide (3 gemmes de puissance) + 2 gemmes broyées ; à remplir de sang à l'infuseur
+titre: Bol de promesses
+sous-titre:
+
+
+[ec_accepteur]
+# tâche : obtenir evilcraft:promise_acceptor_iron x1
+# après : ec_infuseur
+# note : bloc de fer + 10 000 mB de sang à l'infuseur
+titre: Accepteur de promesse en fer
+sous-titre:
+
+
+[ec_promesse1]
+# tâche : obtenir evilcraft:promise_tier_1 x1
+# après : ec_bol, ec_accepteur
+# note : bol de promesses + accepteur en fer + œil d'araignée ; à glisser dans l'infuseur pour ouvrir les recettes de rang 1
+titre: Promesse de ténacité I
+sous-titre:
+
+
+[ec_vitesse]
+# tâche : obtenir evilcraft:promise_speed_0 x1
+# tâche : obtenir evilcraft:promise_efficiency_0 x1
+# après : ec_promesse1
+# facultative
+# note : bol de rang 1 + accepteur en fer + bloc de redstone ou de lapis
+titre: Promesses de vitesse et d'efficacité
+sous-titre:
+
+
+[ec_promesse2]
+# tâche : obtenir evilcraft:promise_tier_2 x1
+# après : ec_promesse1
+# note : bol de rang 1 + accepteur en or (bloc d'or + 40 000 mB) + perle de l'Ender
+titre: Promesse de ténacité II
+sous-titre:
+
+
+[ec_brique]
+# tâche : obtenir evilcraft:dark_blood_brick x8
+# après : ec_promesse2
+# note : brique sombre + 1 000 mB de sang, infuseur de rang 2 ; murs du four spirituel
+titre: Briques de sang sombre
+sous-titre:
+
+
+[ec_promesse3]
+# tâche : obtenir evilcraft:promise_tier_3 x1
+# après : ec_promesse2, p_palier3
+# note : verrouillée jusqu'au palier 3 ; bol de rang 2 + accepteur en diamant (bloc de diamant + 160 000 mB) + œil de l'Ender
+titre: Promesse de ténacité III
+sous-titre:
+
+
+[ec_larme]
+# tâche : obtenir evilcraft:corrupted_tear x1
+# après : ec_promesse3
+# note : larme de ghast + 10 000 mB de sang, infuseur de rang 3
+titre: Larme corrompue
+sous-titre:
+
+
+[ec_calice]
+# tâche : obtenir evilcraft:entangled_chalice x2
+# après : ec_larme
+# note : larme corrompue + 6 lingots d'or + 2 gemmes sombres : deux calices qui partagent leur contenu à distance
+titre: Calice enchevêtré
+sous-titre:
+
+
+[ec_anneau]
+# tâche : obtenir evilcraft:vengeance_ring x1
+# après : ec_poudre
+# note : 4 lingots de fer + 4 gemmes broyées ; montre les esprits des créatures tuées, qui voient aussi le porteur
+titre: Anneau de vengeance
+sous-titre:
+
+
+[ec_focus]
+# tâche : obtenir evilcraft:vengeance_focus x1
+# après : ec_anneau
+# note : anneau + 4 lingots de fer + 4 gemmes broyées ; fige un esprit pour l'enfermer
+titre: Focus de vengeance
+sous-titre:
+
+
+[ec_boite]
+# tâche : Enfermer un esprit dans une boîte (validée par le succès evilcraft:closure)
+# après : ec_focus
+# note : 6 gemmes broyées + 2 potions + 1 coffre de l'Ender, ou dans des coffres de donjon ; les esprits de boss ne peuvent pas être enfermés
+titre: Boîte de fermeture éternelle
+sous-titre:
+
+
+[ec_four]
+# tâche : obtenir evilcraft:spirit_furnace x1
+# après : ec_boite, ec_brique, p_palier3
+# note : verrouillé jusqu'au palier 3 ; 4 briques de sang + 1 noyau, au milieu d'un cube creux de briques de sang ; donne le butin de l'esprit enfermé contre du sang
+titre: Four spirituel
+sous-titre:
+
+
+[ec_reanim]
+# tâche : obtenir evilcraft:spirit_reanimator x1
+# après : ec_four
+# note : verrouillé jusqu'au palier 3 ; esprit enfermé + œuf + sang : œuf d'apparition, l'esprit est consommé
+titre: Réanimateur d'esprits
+sous-titre:
+
+
+[ec_percer]
+# tâche : obtenir evilcraft:piercing_vengeance_focus x1
+# après : ec_four
+# note : focus + 2 orbes de sang pleins + 4 cristaux de l'End + 2 chorus éclatés ; tue les esprits
+titre: Focus perçant
+sous-titre:
+
+
+[ec_essence]
+# tâche : obtenir evilcraft:vengeance_essence x1
+# après : ec_percer
+# note : lâchée par un esprit de vengeance tué
+titre: Essence de vengeance
+sous-titre:
+
+
+[ec_garmon]
+# tâche : obtenir evilcraft:garmonbozia x1
+# après : ec_essence, ec_promesse3
+# note : essence de vengeance + 8 gemmes broyées, puis 50 000 mB de sang, infuseur de rang 3
+titre: Garmonbozia
+sous-titre:
+
+
+[ec_lunettes]
+# tâche : obtenir evilcraft:spectral_glasses x1
+# après : ec_garmon
+# facultative
+# note : 2 anneaux + 1 garmonbozia ; voir les esprits sans être vu d'eux
+titre: Lunettes spectrales
+sous-titre:
+
+
+[ec_temple]
+# tâche : Trouver un temple sombre (validée en y entrant)
+# après : ec_poudre
+# note : petit temple de l'Overworld avec un accumulateur en son centre ; il abîme le biome autour ; seulement dans les zones jamais explorées avant l'ajout du mod
+titre: Temple sombre
+sous-titre:
+
+
+[ec_meteo]
+# tâche : obtenir evilcraft:weather_container x1
+# après : ec_temple
+# note : 1 gemme sombre + 1 fiole + 1 sucre ; lancé dans l'accumulateur d'un temple, il enferme la météo du moment
+titre: Récipient à météo
+sous-titre:
+
+
+[ec_sphere]
+# tâche : obtenir evilcraft:inverted_potentia x1
+# après : ec_meteo
+# note : sphère de potentia (redstone, glowstone, slime, lapis) + 4 gemmes sombres
+titre: Potentia inversée
+sous-titre:
+
+
+[ec_table]
+# tâche : obtenir x1 (Établi exalté (en bois ou de l'Ender))
+# après : ec_meteo
+# facultative
+# note : établi portatif avec son propre coffre : 4 lingots d'or + 1 établi + 2 gemmes broyées + 1 coffre + 1 lingot de fer
+titre: Établi exalté
+sous-titre:
+
+
+[ec_perle]
+# tâche : obtenir evilcraft:blood_pearl_of_teleportation x1
+# après : ec_puissance
+# facultative
+# note : 5 perles de l'Ender + 4 gemmes de puissance ; une perle réutilisable contre du sang
+titre: Perle de sang
+sous-titre:
+
+
+[ec_orbe]
+# tâche : obtenir evilcraft:inverted_potentia_empowered x1
+# après : ec_sphere, p_palier3
+# note : verrouillée jusqu'au palier 3 ; potentia inversée dans l'accumulateur d'un temple pendant un orage
+titre: Potentia chargée
+sous-titre:
+
+
+[ec_masse]
+# tâche : obtenir evilcraft:mace_of_distortion x1
+# après : ec_orbe, ec_baton
+# note : potentia chargée + 2 gemmes de puissance + 2 bâtons sombres ; repousse les créatures contre du sang
+titre: Masse de distorsion
+sous-titre:
+
+
+[ec_necro]
+# tâche : obtenir evilcraft:necromancer_staff x1
+# après : ec_orbe, ec_baton
+# note : potentia chargée + 2 gemmes de puissance + 2 pointes + 1 crâne + 1 bâton sombre ; appelle des zombies à son service
+titre: Bâton du nécromancien
+sous-titre:
+
+
+[ec_masse2]
+# tâche : obtenir evilcraft:mace_of_destruction x1
+# après : ec_masse, ec_garmon
+# note : potentia chargée + 2 garmonbozia + 2 bâtons sombres ; fait exploser ce qui est devant, contre du sang
+titre: Masse de destruction
+sous-titre:
+
+
+[ec_accum]
+# tâche : obtenir evilcraft:sanguinary_environmental_accumulator x1
+# après : ec_garmon, ec_calice
+# note : cœur d'accumulateur (en cassant celui d'un temple) + garmonbozia + noyau + 2 blocs de fer + 4 pierres ; un temple chez soi, avec 8 réservoirs de sang autour
+titre: Accumulateur sanguinaire
+sous-titre:
+
+
+[ec_pioche]
+# tâche : obtenir evilcraft:vengeance_pickaxe x1
+# après : ec_baton
+# facultative
+# note : 3 diamants + 2 éclats de sang durci + 2 bâtons sombres ; très forte Fortune mais fragile, et appelle des esprits
+titre: Pioche de vengeance
+sous-titre:
+
+
+[ec_balai]
+# tâche : obtenir evilcraft:broom x1
+# après : ec_baton, p_palier4
+# note : l'assemblage est verrouillé jusqu'au palier 4 et un balai trouvé dans un coffre ne vole pas avant ; manche + brosse + embout, au choix ; vole contre du sang
+titre: Balai volant
+sous-titre:
+

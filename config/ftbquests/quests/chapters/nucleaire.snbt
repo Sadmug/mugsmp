@@ -2,7 +2,7 @@
 	id: "0B77259D82BFC978"
 	filename: "nucleaire"
 	group: "0343793742C2E3CC"
-	order_index: 9
+	order_index: 8
 	icon: {
 		id: "createnuclear:reactor_core"
 		count: 1
@@ -15,7 +15,7 @@
 			x: 0.0d
 			y: 0.0d
 			icon: {
-				id: "createnuclear:raw_uranium"
+				id: "mekanism:raw_uranium"
 				count: 1
 			}
 			shape: "octagon"
@@ -25,7 +25,7 @@
 					id: "6A5AD47D174CD190"
 					type: "item"
 					item: {
-						id: "createnuclear:raw_uranium"
+						id: "mekanism:raw_uranium"
 						count: 1
 					}
 					count: 8L
@@ -460,6 +460,7 @@
 			}
 			dependencies: [
 				"10F326B5A22121D9"
+				"27F0BF55EDA5B218"
 			]
 			tasks: [
 				{

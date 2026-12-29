@@ -4,7 +4,7 @@ license="MIT"
 
 [[mods]]
 modId="mugsmp_correctif"
-version="1.2.30"
+version = "1.2.35"
 displayName="MugSMP Correctif"
 description='''Correctifs MugSMP pour les équipes, la banque, les recettes Create, JEI et le chargement des ressources.'''
 
@@ -13,6 +13,9 @@ config="mugsmp_correctif.mixins.json"
 
 [[mixins]]
 config="mugsmp_fluidite.mixins.json"
+
+[[mixins]]
+config="mugsmp_ae2.mixins.json"
 
 [[dependencies.mugsmp_correctif]]
 modId="ftbteams"

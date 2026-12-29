@@ -52,8 +52,17 @@ function mugsmpDuelsProches(un, deux, distance) {
 }
 
 // Ce qui empêche ce joueur de se battre, ou une chaîne vide.
+// Ces armures arrêtent presque tous les coups : le duel finirait toujours en match nul.
+const MUGSMP_DUELS_ARMURES = /^(mekanism:mekasuit_|advanced_ae:quantum_|draconicevolution:)/
+
+function mugsmpDuelsArmure(joueur) {
+  return [joueur.getHeadArmorItem(), joueur.getChestArmorItem(), joueur.getLegsArmorItem(), joueur.getFeetArmorItem()]
+    .some(objet => objet && MUGSMP_DUELS_ARMURES.test(String(objet.id)))
+}
+
 function mugsmpDuelsRefus(joueur) {
   if (joueur.isCreative() || joueur.isSpectator() || !joueur.isAlive()) return 'n\'est pas en état de se battre'
+  if (mugsmpDuelsArmure(joueur)) return 'porte une armure interdite en duel (MekaSuit, quantique ou Draconic)'
   return mugsmpDuelsDe(String(joueur.username)) ? 'est déjà en duel' : ''
 }
 
@@ -63,6 +72,7 @@ function mugsmpDuelsProposer(joueur, cible, mise) {
   let dire = texte => { joueur.tell('§c[Duel]§r ' + texte); return 0 }
   if (nom === autre) return dire('Tu ne peux pas te battre contre toi-même.')
   if (!Number.isSafeInteger(mise) || mise < 0) return dire('Cette mise n\'est pas valable.')
+  if (mugsmpDuelsArmure(joueur)) return dire('Enlève d\'abord ton armure : MekaSuit, armure quantique et Draconic sont interdites en duel.')
   if (mugsmpDuelsRefus(joueur)) return dire('Tu ne peux pas proposer de duel maintenant.')
   if (mugsmpDuelsRefus(cible)) return dire(autre + ' ' + mugsmpDuelsRefus(cible) + '.')
   if (!mugsmpDuelsProches(joueur, cible, MUGSMP_DUELS_DEPART)) return dire('Rapproche-toi de ' + autre + ' : ' + MUGSMP_DUELS_DEPART + ' blocs au plus.')
@@ -192,6 +202,7 @@ ServerEvents.tick(event => {
       ;[a, b].forEach(joueur => joueur.tell('§c[Duel]§r §lC\'est parti !'))
     }
     if (!mugsmpDuelsProches(a, b, MUGSMP_DUELS_FUITE)) return mugsmpDuelsNul(serveur, duel, 'trop loin l\'un de l\'autre, match nul.')
+    if (mugsmpDuelsArmure(a) || mugsmpDuelsArmure(b)) return mugsmpDuelsNul(serveur, duel, 'armure interdite, match nul.')
     if (serveur.tickCount >= duel.fin) mugsmpDuelsNul(serveur, duel, 'temps écoulé, match nul.')
   })
 })

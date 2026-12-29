@@ -124,20 +124,10 @@ nettoie cinq pillards et ramasse leurs morceaux de platine au passage
 [ex_raid]
 # tâche : obtenir minecraft:totem_of_undying x1
 # après : ex_avant_poste
-# note : Illager Invasion, Raided et It Takes a Pillage ajoutent des illageois (basher, marauder, provoker, archer, legioner, skirmisher, electromancer, incinerator…)
+# note : Illager Invasion ajoute des illageois (basher, marauder, provoker, archer…)
 titre: Survivre à un raid
 sous-titre:
 survis à un raid et prends ton totem, les nouveaux illageois blaguent pas
-
-
-[ex_bastille]
-# tâche : Entrer dans la Bastille (validée en y entrant)
-# après : ex_raid
-# facultative
-# note : It Takes a Pillage : structures takesapillage:bastille et pillager_camp ; le ravageur lâche takesapillage:ravager_horn
-titre: La Bastille
-sous-titre:
-la forteresse des pillards, le ravageur lâche même sa corne si t'assures
 
 
 [ex_donjon]

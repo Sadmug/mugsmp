@@ -466,27 +466,6 @@ sous-titre:
 une cuve vitrée qui monte aussi en cuivre, fer ou diamant pour stocker tes fluides
 
 
-[st_sd_tiroir]
-# tâche : obtenir storagedelight:{bois}_drawer x1 (Tiroir (bois au choix))
-# après : st_coffre
-# facultative
-# note : Storage Delight : meubles de rangement décoratifs. Commode en chêne : 6 dalles de chêne + 3 trappes de chêne. Chaque meuble existe dans tous les bois.
-titre: Commode
-sous-titre:
-un meuble à tiroirs joli pour pas avoir une base qui ressemble à un entrepôt
-
-
-[st_sd_armoire]
-# tâche : obtenir storagedelight:{bois}_single_door_cabinet x1 (Armoire (bois au choix))
-# tâche : obtenir storagedelight:glass_{bois}_cabinet x1 (Armoire vitrée (bois au choix))
-# après : st_sd_tiroir
-# facultative
-# note : Armoire à une porte : 6 dalles de chêne + 1 trappe de chêne. Vitrine : 6 dalles de chêne, 2 trappes de chêne, 1 vitre. Existent aussi : bibliothèque à porte (7 dalles, 1 trappe, 1 bibliothèque), petits tiroirs (8 dalles, 1 trappe), plans de travail en pierre.
-titre: Armoires et vitrines
-sous-titre:
-des armoires et vitrines en vrai bois pour décorer ta cuisine avec classe
-
-
 [st_base_coffre]
 # tâche : obtenir sophisticatedstorage:upgrade_base x1
 # après : st_coffre
@@ -618,4 +597,125 @@ le port d'entrée et de sortie pour brancher tes tuyaux sur tout le réseau
 titre: Boîte de shulker améliorée
 sous-titre:
 une shulker box dopée aux upgrades, le stockage portable ultime une fois dans l'end
+
+
+[to_connecteur]
+# tâche : obtenir toms_storage:inventory_connector x1
+# après : st_coffre, p_palier2
+# note : 1 diamant, 2 coffres, 1 comparateur, 1 perle de l'Ender, 4 planches. Posé contre un coffre, il réunit tous les coffres, tonneaux et coffres améliorés qui se touchent, jusqu'à 16 blocs
+titre: Un seul grand coffre
+sous-titre:
+
+
+[to_terminal]
+# tâche : obtenir toms_storage:storage_terminal x1
+# après : to_connecteur
+# note : 1 poudre de glowstone, 1 verre, 2 comparateurs, 1 coffre, 4 planches. À poser contre le connecteur : montre tous les objets dans une seule fenêtre, avec une barre de recherche
+titre: Console de stockage
+sous-titre:
+
+
+[to_fabrication]
+# tâche : obtenir toms_storage:crafting_terminal x1
+# après : to_terminal
+# note : 1 console de stockage, 4 diamants, 4 établis. La même fenêtre avec un établi : le bouton + de JEI y place les ingrédients pris dans les coffres
+titre: Console de fabrication
+sous-titre:
+
+
+[to_distance]
+# tâche : obtenir toms_storage:wireless_terminal x1
+# après : to_terminal
+# note : 1 longue-vue, 1 verre, 1 comparateur, 1 poudre de glowstone, 1 perle de l'Ender, 4 planches. En main, clic droit en visant une console posée : l'ouvre jusqu'à 16 blocs
+titre: Console à distance
+sous-titre:
+
+
+[to_distance_av]
+# tâche : obtenir toms_storage:adv_wireless_terminal x1
+# après : to_distance, p_palier4
+# note : table de forge : console à distance + lingot de netherite + modèle d'amélioration en netherite. Accroupi + clic droit sur une console pour la lier ; Alt+T l'ouvre jusqu'à 64 blocs. Avec une balise à moins de 8 blocs de la console : partout dans la dimension (pyramide de niveau 1), ou partout (niveau 4). La zone de la console doit être chargée
+titre: Console à distance avancée
+sous-titre:
+
+
+[to_jointure]
+# tâche : obtenir toms_storage:trim x4
+# après : to_connecteur
+# note : par 2 : 4 planches, 4 bâtons, 1 coffre. Bloc de déco qui relie des coffres qui ne se touchent pas
+titre: Jointures d'inventaire
+sous-titre:
+
+
+[to_configurateur]
+# tâche : obtenir toms_storage:inventory_configurator x1
+# après : to_jointure
+# note : 1 jointure + 1 bâton. Clic sur un coffre : choisir ce qu'il accepte, sa priorité, ou le laisser hors du réseau
+titre: Régler un coffre
+sous-titre:
+
+
+[to_meuble]
+# tâche : obtenir toms_storage:filing_cabinet x1
+# après : to_connecteur
+# note : 4 pierres lisses, 3 coffres, 2 lingots de fer. Range plusieurs variantes d'un même objet, comme des outils ou des livres enchantés
+titre: Meuble de tri
+sous-titre:
+
+
+[to_cable]
+# tâche : obtenir toms_storage:inventory_cable x6
+# après : to_connecteur
+# note : par 6 : 4 bâtons, 2 planches, 2 trappes, 1 coffre. Relie des coffres éloignés à un seul connecteur
+titre: Câbles d'inventaire
+sous-titre:
+
+
+[to_cable_connecteur]
+# tâche : obtenir toms_storage:inventory_cable_connector x1
+# après : to_cable
+# note : 1 câble, 1 coffre, 1 diamant, 1 quartz, 1 perle de l'Ender, 2 planches. Au bout du câble, contre le coffre à relier. Il faut toujours un connecteur d'inventaire sur le réseau
+titre: Connecteur de câble
+sous-titre:
+
+
+[to_entonnoir]
+# tâche : obtenir toms_storage:basic_inventory_hopper x1
+# après : to_cable
+# note : 1 câble, 1 entonnoir, 2 planches. Fait entrer ou sortir des objets du réseau ; clic droit avec un objet pour le filtrer, accroupi à main vide pour enlever le filtre
+titre: Entonnoir d'inventaire
+sous-titre:
+
+
+[to_emetteur]
+# tâche : obtenir toms_storage:level_emitter x1
+# après : to_cable
+# note : 1 câble, 1 comparateur, 1 torche de redstone, 2 planches. Donne un signal de redstone quand un objet dépasse, ou n'atteint plus, une quantité : pratique pour arrêter une machine de Create
+titre: Émetteur de signal
+sous-titre:
+
+
+[to_filtre]
+# tâche : obtenir toms_storage:item_filter x1
+# après : to_entonnoir
+# note : 4 redstones, 4 bâtons, 1 laine. Filtre plusieurs objets à la fois
+titre: Filtre à objets
+sous-titre:
+
+
+[to_filtre_av]
+# tâche : obtenir x1 (Avoir un filtre polymorphique ou un filtre par tags)
+# après : to_filtre
+# facultative
+# note : filtre à objets + comparateur + 1 diamant (polymorphique : n'accepte que ce que le coffre contient déjà) ou + 1 étiquette (par tags : une famille d'objets)
+titre: Filtres avancés
+sous-titre:
+
+
+[to_balise]
+# tâche : obtenir minecraft:beacon x1
+# après : to_cable_connecteur, p_palier4
+# note : un connecteur de câble contre une balise dans chaque base, puis le même canal dans leur menu. Portée 4096 blocs avec une balise seule, toute la dimension avec une pyramide de niveau 1, d'une dimension à l'autre avec le niveau 2. Coupé avant le palier 4. Les deux zones doivent être chargées
+titre: Relier deux bases
+sous-titre:
 

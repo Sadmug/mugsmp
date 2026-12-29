@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "H": {
+      "item": "tfmg:heavy_plate"
+    },
+    "F": {
+      "item": "minecraft:furnace"
+    },
+    "T": {
+      "item": "create:electron_tube"
+    },
+    "O": {
+      "item": "mekanism:steel_casing"
+    }
+  },
+  "pattern": [
+    "HFH",
+    "TOT",
+    "HFH"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:metallurgic_infuser"
+  }
+}

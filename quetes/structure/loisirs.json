@@ -1058,6 +1058,167 @@
    ],
    "xp": 50,
    "note": "XP Tome : un livre entouré de 4 perles de l'Ender ; stocke les niveaux d'expérience (fonctionnement non vérifié)"
+  },
+  {
+   "cle": "cc_debut",
+   "repere": "Un cube de chance",
+   "icone": "chancecubes:chance_cube",
+   "x": -14,
+   "y": 10,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "chancecubes:chance_cube",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 bloc de lapis + 8 lapis ; aussi posé dans la nature et dans le sol, dans les zones jamais explorées avant l'ajout du mod",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "cc_ouvrir",
+   "repere": "Ouvrir son premier cube",
+   "icone": "chancecubes:chance_cube",
+   "x": -11,
+   "y": 10,
+   "apres": [
+    "cc_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "chancecubes:opened_chance_cube",
+     1,
+     "Ouvrir un cube de chance"
+    ]
+   ],
+   "xp": 25,
+   "note": "poser le cube puis le casser ; surprise bonne ou mauvaise au hasard, explosions comprises : à ouvrir loin des bases"
+  },
+  {
+   "cle": "cc_dix",
+   "repere": "Dix cubes ouverts",
+   "icone": "chancecubes:chance_cube",
+   "x": -8.5,
+   "y": 10,
+   "apres": [
+    "cc_ouvrir"
+   ],
+   "taches": [
+    [
+     "stat",
+     "chancecubes:opened_chance_cube",
+     10,
+     "Ouvrir 10 cubes de chance"
+    ]
+   ],
+   "xp": 60,
+   "note": ""
+  },
+  {
+   "cle": "cc_scanner",
+   "repere": "Scanner de cubes",
+   "icone": "chancecubes:scanner",
+   "x": -8.5,
+   "y": 12,
+   "apres": [
+    "cc_pendentif"
+   ],
+   "taches": [
+    [
+     "item",
+     "chancecubes:scanner",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 lingots de fer + 4 verres + 1 pendentif de rang 1 ; montre la chance d'un cube avant de l'ouvrir",
+   "facultative": true
+  },
+  {
+   "cle": "cc_pendentif",
+   "repere": "Pendentif de chance",
+   "icone": "chancecubes:chance_pendant_tier1",
+   "x": -11,
+   "y": 12,
+   "apres": [
+    "cc_ouvrir"
+   ],
+   "taches": [
+    [
+     "item",
+     "chancecubes:chance_pendant_tier1",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 bloc de diamant + 4 blocs d'or + 4 blocs de lapis ; augmente la chance des cubes ouverts",
+   "facultative": true
+  },
+  {
+   "cle": "cc_soie",
+   "repere": "Pendentif de soie",
+   "icone": "chancecubes:silk_touch_pendant",
+   "x": -6,
+   "y": 12,
+   "apres": [
+    "cc_pendentif"
+   ],
+   "taches": [
+    [
+     "item",
+     "chancecubes:silk_touch_pendant",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 pendentif de rang 1 + 2 blocs de lapis + 6 ficelles ; ramasse un cube posé sans l'ouvrir",
+   "facultative": true
+  },
+  {
+   "cle": "cc_d20",
+   "repere": "Dé à vingt faces",
+   "icone": "chancecubes:chance_icosahedron",
+   "x": -6,
+   "y": 10,
+   "apres": [
+    "cc_ouvrir"
+   ],
+   "taches": [
+    [
+     "stat",
+     "chancecubes:opened_d20",
+     1,
+     "Ouvrir un dé à vingt faces"
+    ]
+   ],
+   "xp": 80,
+   "note": "plus rare que le cube, sans recette ; sa chance va d'un extrême à l'autre"
+  },
+  {
+   "cle": "cc_geant",
+   "repere": "Cube géant",
+   "icone": "chancecubes:giant_chance_cube",
+   "x": -3.5,
+   "y": 10,
+   "apres": [
+    "cc_dix"
+   ],
+   "taches": [
+    [
+     "stat",
+     "chancecubes:opened_giant_chance_cube",
+     1,
+     "Ouvrir un cube géant"
+    ]
+   ],
+   "xp": 100,
+   "note": "cube de 3 sur 3 sur 3 fait de cubes de chance ; ses surprises touchent une grande zone, à ouvrir très loin de tout",
+   "forme": "hexagon",
+   "taille": 1.5
   }
  ],
  "rappels": [

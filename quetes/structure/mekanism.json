@@ -1,0 +1,1140 @@
+{
+ "nom": "mekanism",
+ "repere": "Mekanism",
+ "icone": "mekanism:steel_casing",
+ "groupe": "tech",
+ "ordre": 43,
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 5.25,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 18.25,
+   "y": 0
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "mek_osmium",
+   "repere": "L'osmium brut",
+   "icone": "mekanism:raw_osmium",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "mekanism:raw_osmium",
+     16
+    ]
+   ],
+   "xp": 40,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Minerai d'osmium : Overworld, de Y -64 à Y 64, et surtout au-dessus de Y 72 en montagne (65 filons par chunk). Généré seulement dans les nouveaux chunks."
+  },
+  {
+   "cle": "mek_etain",
+   "repere": "L'étain",
+   "icone": "mekanism:raw_tin",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "mek_osmium"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:raw_tin",
+     16
+    ]
+   ],
+   "xp": 20,
+   "note": "Minerai d'étain : Overworld, entre Y -32 et Y 94."
+  },
+  {
+   "cle": "mek_fluorite",
+   "repere": "La fluorite",
+   "icone": "mekanism:fluorite_gem",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "mek_osmium"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:fluorite_gem",
+     8
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "Minerai de fluorite : Overworld, entre Y -64 et Y 23. Sert à l'uranium enrichi, bien plus tard."
+  },
+  {
+   "cle": "mek_lingot",
+   "repere": "Lingots d'osmium",
+   "icone": "mekanism:ingot_osmium",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "mek_osmium"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:ingot_osmium",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "Osmium brut cuit au four ordinaire, ou broyé puis lavé avec Create."
+  },
+  {
+   "cle": "mek_carter",
+   "repere": "Le boîtier en acier",
+   "icone": "mekanism:steel_casing",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "mek_lingot",
+    "p_palier2",
+    "tf_acier",
+    "cl_plaque_laiton"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:steel_casing",
+     4
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : 4 lingots d'acier, 4 plaques de laiton, 1 boîtier en acier de TFMG au centre. Il entre dans presque toutes les machines."
+  },
+  {
+   "cle": "mek_chaleur",
+   "repere": "Le générateur thermique",
+   "icone": "mekanismgenerators:heat_generator",
+   "x": 10.5,
+   "y": -2.5,
+   "apres": [
+    "mek_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanismgenerators:heat_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Recette du pack : 3 fers, 2 réservoirs à fluide de Create, 1 osmium, 2 cuivres, 1 four. Brûle du combustible solide ou de la lave versée dedans, et produit un peu si de la lave touche ses côtés."
+  },
+  {
+   "cle": "mek_infuseur",
+   "repere": "L'infuseur métallurgique",
+   "icone": "mekanism:metallurgic_infuser",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "mek_carter"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:metallurgic_infuser",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : 4 plaques lourdes de TFMG, 2 fours, 2 tubes à électrons, 1 boîtier en acier. Il marche à l'électricité."
+  },
+  {
+   "cle": "mek_alliage",
+   "repere": "L'alliage infusé",
+   "icone": "mekanism:alloy_infused",
+   "x": 12.75,
+   "y": 0,
+   "apres": [
+    "mek_infuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:alloy_infused",
+     8
+    ]
+   ],
+   "xp": 50,
+   "note": "Infuseur : 1 lingot de laiton et 10 unités de redstone (1 poudre)."
+  },
+  {
+   "cle": "mek_circuit",
+   "repere": "Le circuit de base",
+   "icone": "mekanism:basic_control_circuit",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "mek_alliage"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_control_circuit",
+     4
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Infuseur : 1 lingot d'osmium et 20 unités de redstone (2 poudres)."
+  },
+  {
+   "cle": "mek_cable",
+   "repere": "Les câbles universels",
+   "icone": "mekanism:basic_universal_cable",
+   "x": 12.5,
+   "y": -2.5,
+   "apres": [
+    "mek_chaleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_universal_cable",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 2 lingots d'acier et 1 redstone donnent 8 câbles. Transporte l'énergie, compatible avec les machines de Crafts & Additions et AE2."
+  },
+  {
+   "cle": "mek_tablette",
+   "repere": "La tablette d'énergie",
+   "icone": "mekanism:energy_tablet",
+   "x": 15,
+   "y": -2.5,
+   "apres": [
+    "mek_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:energy_tablet",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : redstone, or, alliage infusé. C'est une pile rechargeable."
+  },
+  {
+   "cle": "mek_cube",
+   "repere": "Le cube énergétique",
+   "icone": "mekanism:basic_energy_cube",
+   "x": 17,
+   "y": -2.5,
+   "apres": [
+    "mek_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_energy_cube",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Batterie posable. Garde sa charge quand on la casse. Les côtés se règlent avec le configurateur ou l'onglet de gauche de l'interface."
+  },
+  {
+   "cle": "mek_eolienne",
+   "repere": "L'éolienne",
+   "icone": "mekanismgenerators:wind_generator",
+   "x": 15,
+   "y": -4.5,
+   "apres": [
+    "mek_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanismgenerators:wind_generator",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Recette du pack : 3 voiles de Create, 1 palier mécanique, 2 tablettes d'énergie, 1 circuit de base. Produit plus en altitude, besoin de ciel libre."
+  },
+  {
+   "cle": "mek_solaire",
+   "repere": "Le panneau solaire",
+   "icone": "mekanismgenerators:solar_generator",
+   "x": 17,
+   "y": -4.5,
+   "apres": [
+    "mek_tablette"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanismgenerators:solar_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "3 cellules solaires (verre, redstone, alliage, osmium), 2 alliages, 1 tablette, fer, osmium. Ne produit que le jour, ciel libre."
+  },
+  {
+   "cle": "mek_configurateur",
+   "repere": "Le configurateur",
+   "icone": "mekanism:configurator",
+   "x": 15,
+   "y": 2.5,
+   "apres": [
+    "mek_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:configurator",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Établi : 2 fers, 1 osmium, 1 acier. Accroupi + molette pour changer de mode ; accroupi + clic droit sur un tuyau pour changer son sens."
+  },
+  {
+   "cle": "mek_transporteur",
+   "repere": "Le transporteur logistique",
+   "icone": "mekanism:basic_logistical_transporter",
+   "x": 17,
+   "y": 2.5,
+   "apres": [
+    "mek_configurateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_logistical_transporter",
+     8
+    ]
+   ],
+   "xp": 50,
+   "note": "2 aciers et 1 circuit de base donnent 8. Tire les objets d'un coffre quand le côté est réglé sur « tirer » avec le configurateur."
+  },
+  {
+   "cle": "mek_trieur",
+   "repere": "Le trieur logistique",
+   "icone": "mekanism:logistical_sorter",
+   "x": 19,
+   "y": 2.5,
+   "apres": [
+    "mek_transporteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:logistical_sorter",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "Fer, 1 piston, 1 circuit de base. Envoie chaque objet vers une couleur de transporteur selon des filtres."
+  },
+  {
+   "cle": "mek_tuyau",
+   "repere": "Les tuyaux à fluide",
+   "icone": "mekanism:basic_mechanical_pipe",
+   "x": 17,
+   "y": 4.5,
+   "apres": [
+    "mek_transporteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_mechanical_pipe",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "2 aciers et 1 seau donnent 8 tuyaux mécaniques."
+  },
+  {
+   "cle": "mek_reservoir",
+   "repere": "Le réservoir de fluide",
+   "icone": "mekanism:basic_fluid_tank",
+   "x": 19,
+   "y": 4.5,
+   "apres": [
+    "mek_tuyau"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_fluid_tank",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Garde son contenu quand on le casse. Peut servir de seau géant."
+  },
+  {
+   "cle": "mek_pompe",
+   "repere": "La pompe électrique",
+   "icone": "mekanism:electric_pump",
+   "x": 21,
+   "y": 4.5,
+   "apres": [
+    "mek_reservoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:electric_pump",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Aspire les liquides sous elle. L'eau est infinie, la lave se vide."
+  },
+  {
+   "cle": "mek_coffre",
+   "repere": "Le coffre personnel",
+   "icone": "mekanism:personal_chest",
+   "x": 13,
+   "y": 2.5,
+   "apres": [
+    "mek_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:personal_chest",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "54 cases, garde son contenu quand on le casse. La sécurité se règle dans l'onglet cadenas : privé, de confiance ou public."
+  },
+  {
+   "cle": "mek_conteneur",
+   "repere": "Le conteneur",
+   "icone": "mekanism:basic_bin",
+   "x": 11,
+   "y": 2.5,
+   "apres": [
+    "mek_circuit"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_bin",
+     1
+    ]
+   ],
+   "xp": 30,
+   "facultative": true,
+   "note": "Un seul type d'objet, 4096 unités pour le basique."
+  },
+  {
+   "cle": "mek_enrichissement",
+   "repere": "La chambre d'enrichissement",
+   "icone": "mekanism:enrichment_chamber",
+   "x": 21.5,
+   "y": 0,
+   "apres": [
+    "mek_circuit",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:enrichment_chamber",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "4 redstones, 2 circuits de base, 2 fers, 1 boîtier en acier. 1 minerai donne 2 poussières ; 3 minerais bruts donnent 4 poussières."
+  },
+  {
+   "cle": "mek_x2",
+   "repere": "Minerais doublés",
+   "icone": "mekanism:dust_osmium",
+   "x": 21.5,
+   "y": -2.5,
+   "apres": [
+    "mek_enrichissement"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:dust_osmium",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "Les blocs de minerai (toucher de soie) rapportent plus que les minerais bruts, sauf le cuivre."
+  },
+  {
+   "cle": "mek_redstone",
+   "repere": "La redstone enrichie",
+   "icone": "mekanism:enriched_redstone",
+   "x": 23.5,
+   "y": -2.5,
+   "apres": [
+    "mek_enrichissement"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:enriched_redstone",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "Chambre d'enrichissement : 1 redstone donne 1 redstone enrichie, qui vaut 80 unités dans l'infuseur au lieu de 10."
+  },
+  {
+   "cle": "mek_fonderie",
+   "repere": "La fonderie électrique",
+   "icone": "mekanism:energized_smelter",
+   "x": 21.5,
+   "y": 2.5,
+   "apres": [
+    "mek_enrichissement"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:energized_smelter",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Four électrique : pas de combustible."
+  },
+  {
+   "cle": "mek_broyeur",
+   "repere": "Le broyeur",
+   "icone": "mekanism:crusher",
+   "x": 24,
+   "y": 0,
+   "apres": [
+    "mek_enrichissement"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:crusher",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Lingot en poussière, pierre en gravier puis en sable, plantes en biocarburant."
+  },
+  {
+   "cle": "mek_scierie",
+   "repere": "La scierie de précision",
+   "icone": "mekanism:precision_sawmill",
+   "x": 24,
+   "y": 2.5,
+   "apres": [
+    "mek_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:precision_sawmill",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 bûche donne 6 planches, avec une chance d'avoir de la sciure."
+  },
+  {
+   "cle": "mek_carton",
+   "repere": "La boîte en carton",
+   "icone": "mekanism:cardboard_box",
+   "x": 24,
+   "y": 4.5,
+   "apres": [
+    "mek_scierie"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:cardboard_box",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "4 sciures. Clic droit sans s'accroupir emballe un bloc avec son contenu ; posée ailleurs, accroupi et clic droit main vide l'ouvre et rend la boîte."
+  },
+  {
+   "cle": "mek_bio",
+   "repere": "Le biocarburant",
+   "icone": "mekanism:bio_fuel",
+   "x": 26,
+   "y": 2.5,
+   "apres": [
+    "mek_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:bio_fuel",
+     32
+    ]
+   ],
+   "xp": 40,
+   "note": "Broyeur sur des plantes, graines, cultures ou nourriture."
+  },
+  {
+   "cle": "mek_biogen",
+   "repere": "Le bio-générateur",
+   "icone": "mekanismgenerators:bio_generator",
+   "x": 26,
+   "y": 4.5,
+   "apres": [
+    "mek_bio"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanismgenerators:bio_generator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Brûle le biocarburant."
+  },
+  {
+   "cle": "mek_installateur",
+   "repere": "L'installateur de niveau",
+   "icone": "mekanism:basic_tier_installer",
+   "x": 26.5,
+   "y": 0,
+   "apres": [
+    "mek_broyeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_tier_installer",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Recette du pack : 4 redstones, 2 circuits de base, 2 fers, 1 carter en andésite."
+  },
+  {
+   "cle": "mek_usine",
+   "repere": "La première usine",
+   "icone": "mekanism:basic_smelting_factory",
+   "x": 28.75,
+   "y": 0,
+   "apres": [
+    "mek_installateur"
+   ],
+   "taches": [
+    [
+     "succes",
+     "mekanism:factory",
+     "Obtenir une usine"
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Usine de base : 3 opérations en même temps ; avancée 5, élite 7, ultime 9."
+  },
+  {
+   "cle": "mek_vitesse",
+   "repere": "L'amélioration de vitesse",
+   "icone": "mekanism:upgrade_speed",
+   "x": 28.75,
+   "y": 2.5,
+   "apres": [
+    "mek_usine"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:upgrade_speed",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Jusqu'à 8 par machine. Chaque amélioration de vitesse augmente la consommation."
+  },
+  {
+   "cle": "mek_economie",
+   "repere": "L'amélioration d'énergie",
+   "icone": "mekanism:upgrade_energy",
+   "x": 30.75,
+   "y": 2.5,
+   "apres": [
+    "mek_vitesse"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:upgrade_energy",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Jusqu'à 8 par machine : moins de consommation et plus de réserve."
+  },
+  {
+   "cle": "mek_circuit_av",
+   "repere": "Le circuit avancé",
+   "icone": "mekanism:advanced_control_circuit",
+   "x": 25.5,
+   "y": -2.5,
+   "apres": [
+    "mek_redstone"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:advanced_control_circuit",
+     2
+    ]
+   ],
+   "xp": 60,
+   "note": "Recette du pack : 2 alliages infusés, 1 circuit de base, 2 tubes à électrons."
+  },
+  {
+   "cle": "mek_renforce",
+   "repere": "L'alliage renforcé",
+   "icone": "mekanism:alloy_reinforced",
+   "x": 27.5,
+   "y": -2.5,
+   "apres": [
+    "mek_circuit_av"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:alloy_reinforced",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Infuseur : alliage infusé et 20 unités de diamant (poudre 10, diamant enrichi 80)."
+  },
+  {
+   "cle": "mek_circuit_el",
+   "repere": "Le circuit d'élite",
+   "icone": "mekanism:elite_control_circuit",
+   "x": 29.5,
+   "y": -2.5,
+   "apres": [
+    "mek_renforce",
+    "cl_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:elite_control_circuit",
+     2
+    ]
+   ],
+   "xp": 80,
+   "note": "Recette du pack : 2 alliages renforcés, 1 circuit avancé, 2 mécanismes de précision de Create."
+  },
+  {
+   "cle": "mek_dynamique",
+   "repere": "Le réservoir dynamique",
+   "icone": "mekanism:dynamic_tank",
+   "x": 31.5,
+   "y": -2.5,
+   "apres": [
+    "mek_circuit_el"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:dynamic_tank",
+     26
+    ],
+    [
+     "item",
+     "mekanism:dynamic_valve",
+     2
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "Multibloc creux de 3x3x3 à 18x18x18. Les vannes servent d'entrée et de sortie, le verre structurel peut remplacer les faces."
+  },
+  {
+   "cle": "mek_induction",
+   "repere": "La matrice à induction",
+   "icone": "mekanism:induction_casing",
+   "x": 33.5,
+   "y": -2.5,
+   "apres": [
+    "mek_dynamique"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:induction_casing",
+     24
+    ],
+    [
+     "item",
+     "mekanism:induction_port",
+     2
+    ],
+    [
+     "item",
+     "mekanism:basic_induction_cell",
+     1
+    ],
+    [
+     "item",
+     "mekanism:basic_induction_provider",
+     1
+    ]
+   ],
+   "xp": 120,
+   "facultative": true,
+   "note": "Multibloc de 3x3x3 à 18x18x18 : structure et ports autour, cellules (capacité) et fournisseurs (débit) à l'intérieur. Demande de la poussière de lithium."
+  },
+  {
+   "cle": "mek_noyau",
+   "repere": "Le noyau électrolytique",
+   "icone": "mekanism:electrolytic_core",
+   "x": 31,
+   "y": 0,
+   "apres": [
+    "mek_usine"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:electrolytic_core",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Établi : alliages infusés, poussières de fer, d'or et d'osmium."
+  },
+  {
+   "cle": "mek_separateur",
+   "repere": "Le séparateur électrolytique",
+   "icone": "mekanism:electrolytic_separator",
+   "x": 33,
+   "y": 0,
+   "apres": [
+    "mek_noyau",
+    "mek_pompe"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:electrolytic_separator",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Eau vers hydrogène (gauche) et oxygène (droite). S'arrête si une des deux sorties est pleine ; un bouton permet de vider un gaz."
+  },
+  {
+   "cle": "mek_tube",
+   "repere": "Les tubes et le réservoir à gaz",
+   "icone": "mekanism:basic_pressurized_tube",
+   "x": 33,
+   "y": 2.5,
+   "apres": [
+    "mek_separateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:basic_pressurized_tube",
+     8
+    ],
+    [
+     "item",
+     "mekanism:basic_chemical_tank",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Les gaz ne passent pas dans les tuyaux à fluide : il faut des tubes pressurisés."
+  },
+  {
+   "cle": "mek_purification",
+   "repere": "La chambre de purification",
+   "icone": "mekanism:purification_chamber",
+   "x": 35.5,
+   "y": 0,
+   "apres": [
+    "mek_separateur",
+    "mek_circuit_av"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:purification_chamber",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Minerai et oxygène donnent 3 amas. Amas, puis broyeur (poussière sale), puis enrichissement (poussière)."
+  },
+  {
+   "cle": "mek_x3",
+   "repere": "Minerais triplés",
+   "icone": "mekanism:clump_iron",
+   "x": 37.75,
+   "y": 0,
+   "apres": [
+    "mek_purification"
+   ],
+   "taches": [
+    [
+     "succes",
+     "mekanism:purification_chamber",
+     "Obtenir la chambre de purification"
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "Chaîne x3 : purification, broyeur, enrichissement, four."
+  },
+  {
+   "cle": "mek_reaction",
+   "repere": "La chambre de réaction",
+   "icone": "mekanism:pressurized_reaction_chamber",
+   "x": 35.25,
+   "y": 2.5,
+   "apres": [
+    "mek_tube"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:pressurized_reaction_chamber",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Prend un solide, un fluide et un gaz."
+  },
+  {
+   "cle": "mek_substrat",
+   "repere": "Le substrat",
+   "icone": "mekanism:substrate",
+   "x": 37.25,
+   "y": 2.5,
+   "apres": [
+    "mek_reaction",
+    "mek_bio"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:substrate",
+     8
+    ]
+   ],
+   "xp": 60,
+   "note": "Chambre de réaction : 2 biocarburants, 10 mB d'eau, 100 mB d'hydrogène. Donne aussi de l'éthylène."
+  },
+  {
+   "cle": "mek_gaz",
+   "repere": "Le générateur à gaz",
+   "icone": "mekanismgenerators:gas_burning_generator",
+   "x": 39.25,
+   "y": 2.5,
+   "apres": [
+    "mek_substrat"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanismgenerators:gas_burning_generator",
+     1
+    ]
+   ],
+   "xp": 120,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : plaques lourdes de TFMG, 2 alliages renforcés, 2 boîtiers, 1 noyau électrolytique. Brûle l'hydrogène ou l'éthylène."
+  },
+  {
+   "cle": "mek_pehd",
+   "repere": "Le plastique PE-HD",
+   "icone": "mekanism:hdpe_sheet",
+   "x": 37.25,
+   "y": 4.5,
+   "apres": [
+    "mek_substrat"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:hdpe_sheet",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Substrat, éthylène et oxygène en chambre de réaction donnent des pellets ; 3 pellets, puis enrichissement, donnent une feuille."
+  },
+  {
+   "cle": "mek_evaporation",
+   "repere": "La tour d'évaporation",
+   "icone": "mekanism:thermal_evaporation_controller",
+   "x": 33,
+   "y": 4.5,
+   "apres": [
+    "mek_tube"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:thermal_evaporation_controller",
+     1
+    ],
+    [
+     "item",
+     "mekanism:thermal_evaporation_valve",
+     2
+    ],
+    [
+     "item",
+     "mekanism:thermal_evaporation_block",
+     40
+    ]
+   ],
+   "xp": 80,
+   "note": "Base 4x4 pleine, murs creux, jusqu'à 18 blocs de haut, dessus ouvert. Chauffée par un biome chaud, par des panneaux solaires avancés sur les coins du haut ou par un chauffeur contre une vanne. Eau en saumure, saumure en lithium."
+  },
+  {
+   "cle": "mek_compresseur",
+   "repere": "Le compresseur d'osmium",
+   "icone": "mekanism:osmium_compressor",
+   "x": 27.5,
+   "y": -4.5,
+   "apres": [
+    "mek_circuit_av"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:osmium_compressor",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Poussière d'obsidienne raffinée et osmium donnent un lingot d'obsidienne raffinée ; poudre de glowstone et osmium, un lingot de glowstone raffinée."
+  },
+  {
+   "cle": "mek_obsidienne",
+   "repere": "L'obsidienne raffinée",
+   "icone": "mekanism:ingot_refined_obsidian",
+   "x": 29.5,
+   "y": -4.5,
+   "apres": [
+    "mek_compresseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:ingot_refined_obsidian",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "Broyeur ou enrichissement pour la poussière d'obsidienne, infuseur avec 10 unités de diamant, puis compresseur d'osmium."
+  },
+  {
+   "cle": "mek_atomique",
+   "repere": "L'alliage atomique",
+   "icone": "mekanism:alloy_atomic",
+   "x": 31.5,
+   "y": -4.5,
+   "apres": [
+    "mek_obsidienne",
+    "mek_renforce"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:alloy_atomic",
+     2
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Infuseur : alliage renforcé et 40 unités d'obsidienne raffinée."
+  },
+  {
+   "cle": "mek_desassembleur",
+   "repere": "Le désassembleur atomique",
+   "icone": "mekanism:atomic_disassembler",
+   "x": 33.5,
+   "y": -4.5,
+   "apres": [
+    "mek_atomique"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanism:atomic_disassembler",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Outil électrique qui casse tout, plusieurs vitesses ; mode filon. Se recharge dans un cube d'énergie."
+  },
+  {
+   "cle": "mek_solaire_av",
+   "repere": "Le panneau solaire avancé",
+   "icone": "mekanismgenerators:advanced_solar_generator",
+   "x": 19,
+   "y": -4.5,
+   "apres": [
+    "mek_solaire",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "mekanismgenerators:advanced_solar_generator",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "4 panneaux solaires, 2 alliages, 3 fers. Occupe 3x3 en hauteur."
+  }
+ ]
+}

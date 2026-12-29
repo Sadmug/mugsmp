@@ -1,0 +1,30 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "pcp",
+    "fif",
+    " m "
+  ],
+  "key": {
+    "p": {
+      "item": "ae2:engineering_processor"
+    },
+    "c": {
+      "item": "create:schematicannon"
+    },
+    "f": {
+      "item": "ae2:fluix_smart_cable"
+    },
+    "i": {
+      "item": "ae2:interface"
+    },
+    "m": {
+      "item": "create:precision_mechanism"
+    }
+  },
+  "result": {
+    "id": "appliedcreate:me_blueprint_cannon",
+    "count": 1
+  }
+}

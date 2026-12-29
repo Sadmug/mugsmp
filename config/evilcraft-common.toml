@@ -1,0 +1,8 @@
+[core]
+	# MugSMP : rien n'est envoye aux auteurs du mod.
+	"general.analytics" = false
+	"general.versionChecker" = false
+
+[mob]
+	# MugSMP : l'esprit d'un boss enferme dans une boite donnerait son butin a l'infini.
+	"vengeance_spirit.entityBlacklist" = ["evilcraft:vengeance_spirit", "evilcraft:controlled_zombie", "evilcraft:werewolf", "minecraft:ender_dragon", "farmingforblockheads:merchant", "aether:slider", "aether:sun_spirit", "aether:valkyrie_queen", "alexscaves:forsaken", "alexscaves:hullbreaker", "alexscaves:luxtructosaurus", "bosses_of_mass_destruction:gauntlet", "bosses_of_mass_destruction:lich", "bosses_of_mass_destruction:obsidilith", "bosses_of_mass_destruction:void_blossom", "cataclysm:ancient_remnant", "cataclysm:ender_guardian", "cataclysm:ignis", "cataclysm:maledictus", "cataclysm:netherite_monstrosity", "cataclysm:scylla", "cataclysm:the_harbinger", "cataclysm:the_leviathan", "draconicevolution:.*", "eternal_starlight:lunar_monstrosity", "eternal_starlight:permafrost", "eternal_starlight:solar_creeper", "eternal_starlight:starlight_golem", "eternal_starlight:the_gatekeeper", "illagerinvasion:invoker", "irons_spellbooks:dead_king", "legendary_monsters:ancient_guardian", "legendary_monsters:annihilation_pursuer", "legendary_monsters:cloud_golem", "legendary_monsters:overgrown_colossus", "legendary_monsters:posessed_paladin", "minecraft:elder_guardian", "minecraft:wither", "mowziesmobs:ferrous_wroughtnaut", "mowziesmobs:frostmaw", "mowziesmobs:umvuthi", "mugsmp.*", "twilightforest:alpha_yeti", "twilightforest:hydra", "twilightforest:knight_phantom", "twilightforest:lich", "twilightforest:minoshroom", "twilightforest:naga", "twilightforest:snow_queen", "twilightforest:ur_ghast", "undergarden:forgotten_guardian"]

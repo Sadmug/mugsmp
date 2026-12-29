@@ -41,11 +41,13 @@ Dix à douze joueurs, dont la majorité n'a **jamais joué à Minecraft moddé**
   - `["parmi", ["mod:objet1", "mod:objet2"], quantité, "Libellé"]` : n'importe quel objet de la liste ;
   - `["structure", "mod:structure" ou "#liste", "Libellé"]` et `["biome", "mod:biome" ou "#liste", "Libellé"]` : entrer dans un lieu ; les listes sont dans `_lieux.json` ;
   - `["stat", "minecraft:aviate_one_cm", valeur, "Libellé"]` : une statistique du jeu atteint une valeur ;
+  - `["don", "mod:objet", quantité, "Libellé"]` : les objets sont **pris** au joueur, en plusieurs fois et à plusieurs dans l'équipe ; une usine peut les livrer dans un écran de tâche de FTB Quests (`ftbquests:screen_1`) ;
   - `["script", "Libellé"]` : validée par un script KubeJS (voir `quetes_modeles.js`) ;
   - `["check"]` : case à cocher, pour ce qui ne se mesure pas (une explication, un geste) ;
   - `["palier"]` : réservé aux trois quêtes de palier.
 - `xp` : récompense en points d'expérience (10 à 30 pour une petite étape, 50 à 150 pour une machine importante, 200 à 500 pour un boss ou une fin de chapitre). Les pièces sont ajoutées toutes seules, d'après `xp`.
 - Récompense au choix : ajoutée toute seule à partir de 100 `xp`, ou pour un boss à partir de 150. Les objets proposés viennent de `_recompenses.json`, selon la voie du chapitre et le palier de la quête. `"recompense"` force le résultat : `"boss"`, `"grande"` ou `"aucune"`.
+- `"cadeaux"` : objets donnés en plus, `[["mod:objet", nombre], …]`. `"minimum"` : nombre de quêtes de `apres` à finir pour ouvrir celle-ci (toutes par défaut).
 - Facultatifs : `"facultative": true` (ne bloque rien, s'affiche en cœur), `"forme"` (`circle`, `square`, `rsquare`, `diamond`, `pentagon`, `hexagon`, `octagon`, `heart`, `gear`), `"taille"` (1 par défaut, 1,5 ou 2 pour une étape clé).
 - `"composants"` : composants de l'icône, pour montrer un objet précis. `"lignes": false` cache les lignes de la quête ; elles réapparaissent au survol.
 - `images` (sur le chapitre) : `[{"image": "mod:textures/….png", "x": 0, "y": -6, "h": 4}]`, `h` en cases. **Seulement des textures déjà présentes dans le jeu ou les mods, aucune image fabriquée.** Rien des mods secrets. La taille en pixels de chaque image est dans `quetes/outils/ids.json`, clé `images`. Une image ne doit toucher aucune quête.

@@ -1108,148 +1108,6 @@
 			]
 		}
 		{
-			id: "68CD15B6323E7907"
-			x: -4.0d
-			y: -4.5d
-			icon: {
-				id: "familiarslib:familiar_compendium"
-				count: 1
-			}
-			shape: "heart"
-			optional: true
-			dependencies: [
-				"4D984A1A0301EB16"
-			]
-			dep_line_visibility: {
-				4D984A1A0301EB16: false
-			}
-			tasks: [
-				{
-					id: "2063120CEEDBD5D9"
-					type: "item"
-					item: {
-						id: "familiarslib:familiar_compendium"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "42BBBCAE342DE3BC"
-					type: "xp"
-					xp: 15
-				}
-				{
-					id: "2973E3062D502355"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-			]
-		}
-		{
-			id: "1F70545B394F16CE"
-			x: -6.0d
-			y: -4.5d
-			icon: {
-				id: "irons_spellbooks:arcane_essence"
-				count: 1
-			}
-			shape: "heart"
-			optional: true
-			dependencies: [
-				"68CD15B6323E7907"
-			]
-			tasks: [
-				{
-					id: "11F5E8E7B86D2437"
-					type: "item"
-					item: {
-						id: "irons_spellbooks:arcane_essence"
-						count: 1
-					}
-					count: 4L
-				}
-			]
-			rewards: [
-				{
-					id: "18343E57BA559E2A"
-					type: "xp"
-					xp: 40
-				}
-				{
-					id: "317954D0FE8886B4"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:sprocket"
-						count: 1
-					}
-				}
-				{
-					id: "24EAE55DEF1A8684"
-					type: "item"
-					count: 4
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
-			id: "157262438D866DD0"
-			x: -8.0d
-			y: -4.5d
-			icon: {
-				id: "familiarslib:pet_bed"
-				count: 1
-			}
-			shape: "heart"
-			optional: true
-			dependencies: [
-				"1F70545B394F16CE"
-			]
-			tasks: [
-				{
-					id: "399D7DCAF6F89093"
-					type: "item"
-					item: {
-						id: "familiarslib:pet_bed"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "2FF39377B51D01CA"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "3DC4D242989F0A89"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "5BADFD0C822FD0DF"
-					type: "item"
-					count: 7
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
 			id: "2CB70CF52CC1E688"
 			x: -3.0d
 			y: 0.0d
@@ -1370,7 +1228,7 @@
 			x: 0.0d
 			y: 2.5d
 			icon: {
-				id: "animal_feeding_trough:feeding_trough"
+				id: "quark:feeding_trough"
 				count: 1
 			}
 			shape: "heart"
@@ -1383,7 +1241,7 @@
 					id: "30C3E4D1C6812277"
 					type: "item"
 					item: {
-						id: "animal_feeding_trough:feeding_trough"
+						id: "quark:feeding_trough"
 						count: 1
 					}
 				}

@@ -40,6 +40,7 @@ EntityEvents.death(event => {
   let id = String(event.entity.type)
   let geant = MUGSMP_GEANTS[id]
   if (!geant) return
+  if (event.source && String(event.source.getType()) === 'mekanism.laser') return
   let etat = mugsmpGeantsLire()
   if (etat.vaincus[id]) return
   let chasseurs = mugsmpBossPresents(event.entity, event.server).map(joueur => String(joueur.username))

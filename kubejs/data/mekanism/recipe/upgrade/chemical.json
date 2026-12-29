@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    " G ",
+    "A#A",
+    " G "
+  ],
+  "key": {
+    "#": {
+      "tag": "c:dusts/iron"
+    },
+    "A": {
+      "tag": "mekanism:alloys/infused"
+    },
+    "G": {
+      "tag": "c:glass_blocks/cheap"
+    }
+  },
+  "result": {
+    "id": "mekanism:upgrade_chemical",
+    "count": 1
+  }
+}

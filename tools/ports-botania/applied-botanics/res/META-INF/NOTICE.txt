@@ -1,0 +1,27 @@
+Applied Botanics 1.6.0-alpha.3+mugsmp.1
+Version modifiée le 29 décembre 2026 par MugSMP.
+
+Original : Applied Botanics 1.6.0-alpha.3, de ramidzkh
+https://github.com/ramidzkh/Applied-Botanics (étiquette 1.6.0-alpha.3, commit 10201733d07f1e2a20ef69b816a67f633d9d6ffc)
+
+Code : GNU LGPL version 3 ou ultérieure (META-INF/LICENSE.txt), qui complète la GNU GPL version 3
+(META-INF/LICENSE-GPL-3.0.txt).
+Modèles, textures et autres assets : CC BY-NC-SA 3.0, repris sans changement
+(https://creativecommons.org/licenses/by-nc-sa/3.0/).
+
+Sources de cette version : https://github.com/Sadmug/mugsmp, dossier tools/ports-botania/applied-botanics,
+compilées par tools/build_port_botania.py.
+
+Changements :
+- adaptation à Botania Revived (paquets velrondevs.botania) à la place du Botania officiel (vazkii.botania) ;
+- transferts de mana mesurés ; quand le réseau en déplace moins qu'annoncé, le bassin de fluix garde la différence et la
+  règle avant toute autre opération ;
+- cellule de mana portable relue à chaque opération, car un objet de Botania peut la vider pendant que l'écran est ouvert ;
+- recette du bassin de fluix : botania:fabulous_pool, nom de ce bloc dans Botania Revived ;
+- interface ME toujours lue comme un réseau par la corporea (inscription après celles de Botania) ;
+- corporea : un comptage ne crée plus qu'une pile par objet, une demande rend au plus 65 536 objets et en annonce au plus
+  un milliard, ce que le réseau refuse de rendre n'est plus compté comme servi ;
+- tunnel P2P et répartiteur : la place annoncée est celle d'une seule sortie, car plusieurs peuvent mener au même stock ;
+- contenance exacte de l'autel runique, de l'alambic, de l'avatar, de l'injecteur de vie et du champ de mana-flux ;
+- un bus de stockage posé sur un bassin de fluix de son propre réseau n'y ajoute plus son mana une seconde fois ;
+- générateurs de données et module EMI retirés, vérification de mise à jour retirée.

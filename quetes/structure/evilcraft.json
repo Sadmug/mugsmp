@@ -1,0 +1,972 @@
+{
+ "nom": "evilcraft",
+ "repere": "EvilCraft",
+ "icone": "evilcraft:dark_gem",
+ "groupe": "magie",
+ "ordre": 47,
+ "rappels": [
+  {
+   "quete": "p_palier3",
+   "x": 22.5,
+   "y": 2.5
+  },
+  {
+   "quete": "p_palier4",
+   "x": 32.5,
+   "y": 8.5
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "ec_debut",
+   "repere": "Gemme sombre",
+   "icone": "evilcraft:dark_gem",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_gem",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "minerai sombre, à la pioche en fer ou mieux, aux mêmes hauteurs que la redstone et parfois plus haut ; seulement dans les zones jamais explorées avant l'ajout du mod",
+   "forme": "octagon",
+   "taille": 2
+  },
+  {
+   "cle": "ec_livre",
+   "repere": "Origines des ténèbres",
+   "icone": "evilcraft:origins_of_darkness",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "ec_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:origins_of_darkness",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "guide du mod, dans environ un coffre de donjon ou de village sur cinq",
+   "facultative": true
+  },
+  {
+   "cle": "ec_poudre",
+   "repere": "Gemme sombre broyée",
+   "icone": "evilcraft:dark_gem_crushed",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "ec_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_gem_crushed",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "tombe du minerai sombre seulement avec une pioche enchantée Fortune ; plus le niveau est haut, plus il y en a"
+  },
+  {
+   "cle": "ec_pointe",
+   "repere": "Pointes sombres",
+   "icone": "evilcraft:dark_spike",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "ec_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_spike",
+     3
+    ]
+   ],
+   "xp": 20,
+   "note": "1 gemme sombre + 1 lingot de fer"
+  },
+  {
+   "cle": "ec_extracteur",
+   "repere": "Extracteur de sang",
+   "icone": "evilcraft:blood_extractor",
+   "x": 5,
+   "y": 0,
+   "apres": [
+    "ec_pointe"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:blood_extractor",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "3 pointes + 1 verre + 1 gemme sombre ; dans l'inventaire, il se remplit quand on tue des créatures ; clic droit : pose 1 seau de sang ; clic droit sur une tache de sang : la ramasse",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_reservoir",
+   "repere": "Réservoir sombre",
+   "icone": "evilcraft:dark_tank",
+   "x": 5,
+   "y": 2.5,
+   "apres": [
+    "ec_extracteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_tank",
+     1
+    ]
+   ],
+   "xp": 25,
+   "note": "2 gemmes sombres + 2 lingots de fer + 1 verre ; plusieurs se combinent à l'établi pour plus de place"
+  },
+  {
+   "cle": "ec_eclat",
+   "repere": "Éclats de sang durci",
+   "icone": "evilcraft:hardened_blood_shard",
+   "x": 7.5,
+   "y": 2.5,
+   "apres": [
+    "ec_extracteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:hardened_blood_shard",
+     8
+    ]
+   ],
+   "xp": 35,
+   "note": "le sang posé sèche avec le temps ; casser le sang durci au briquet, ou le cuire au four"
+  },
+  {
+   "cle": "ec_puissance",
+   "repere": "Gemme de puissance sombre",
+   "icone": "evilcraft:dark_power_gem",
+   "x": 7.5,
+   "y": 0,
+   "apres": [
+    "ec_extracteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_power_gem",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "jeter une gemme sombre dans une mare d'au moins 5 sources de sang ; plus simple ensuite à l'infuseur (250 mB)"
+  },
+  {
+   "cle": "ec_noyau",
+   "repere": "Noyau d'infusion sanguine",
+   "icone": "evilcraft:blood_infusion_core",
+   "x": 10,
+   "y": 0,
+   "apres": [
+    "ec_puissance",
+    "ec_eclat"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:blood_infusion_core",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 éclats de sang durci + 1 gemme de puissance"
+  },
+  {
+   "cle": "ec_infuseur",
+   "repere": "Infuseur de sang",
+   "icone": "evilcraft:blood_infuser",
+   "x": 12.5,
+   "y": 0,
+   "apres": [
+    "ec_noyau"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:blood_infuser",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "1 noyau + 8 pierres ; machine centrale du mod : transforme des objets avec du sang et remplit ceux qui en contiennent",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_coffre",
+   "repere": "Coffre de sang",
+   "icone": "evilcraft:blood_chest",
+   "x": 10,
+   "y": 2.5,
+   "apres": [
+    "ec_noyau"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:blood_chest",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "8 planches + 1 noyau ; répare lentement les outils rangés dedans contre du sang, avec un risque de malédiction"
+  },
+  {
+   "cle": "ec_purif",
+   "repere": "Purificateur",
+   "icone": "evilcraft:purifier",
+   "x": 10,
+   "y": 4.5,
+   "apres": [
+    "ec_coffre"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:purifier",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "retire les malédictions des outils ; plein de sang et avec un livre infusé, il déplace un enchantement de l'objet vers le livre"
+  },
+  {
+   "cle": "ec_livre2",
+   "repere": "Livre infusé",
+   "icone": "evilcraft:blook",
+   "x": 12.5,
+   "y": 4.5,
+   "apres": [
+    "ec_purif",
+    "ec_infuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:blook",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "livre + 500 mB de sang à l'infuseur",
+   "facultative": true
+  },
+  {
+   "cle": "ec_piedestal",
+   "repere": "Piédestal sanguinaire",
+   "icone": "evilcraft:sanguinary_pedestal_0",
+   "x": 12.5,
+   "y": 2.5,
+   "apres": [
+    "ec_infuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:sanguinary_pedestal_0",
+     1
+    ],
+    [
+     "item",
+     "evilcraft:spiked_plate",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "aspire les taches de sang autour et les envoie dans les réservoirs voisins ; une plaque à pointes posée dessus tue et récolte"
+  },
+  {
+   "cle": "ec_piedestal2",
+   "repere": "Piédestal amélioré",
+   "icone": "evilcraft:sanguinary_pedestal_1",
+   "x": 15,
+   "y": 2.5,
+   "apres": [
+    "ec_piedestal"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:sanguinary_pedestal_1",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "5 gemmes de puissance + 1 bloc de gemmes de puissance + le premier piédestal ; meilleur rendement",
+   "facultative": true
+  },
+  {
+   "cle": "ec_arbre",
+   "repere": "Bois mort-vivant",
+   "icone": "evilcraft:undead_planks",
+   "x": 15,
+   "y": 4.5,
+   "apres": [
+    "ec_infuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:undead_planks",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "buisson mort + 800 mB de sang à l'infuseur : une pousse, à planter"
+  },
+  {
+   "cle": "ec_baton",
+   "repere": "Bâtons sombres",
+   "icone": "evilcraft:dark_stick",
+   "x": 17.5,
+   "y": 4.5,
+   "apres": [
+    "ec_arbre"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_stick",
+     3
+    ]
+   ],
+   "xp": 25,
+   "note": "2 planches de bois mort-vivant + 1 gemme sombre ; jeté au sol, un bâton indique une direction"
+  },
+  {
+   "cle": "ec_bol",
+   "repere": "Bol de promesses",
+   "icone": "evilcraft:bowl_of_promises_empty",
+   "x": 15,
+   "y": 0,
+   "apres": [
+    "ec_infuseur",
+    "ec_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:bowl_of_promises_dusted",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bol vide (3 gemmes de puissance) + 2 gemmes broyées ; à remplir de sang à l'infuseur"
+  },
+  {
+   "cle": "ec_accepteur",
+   "repere": "Accepteur de promesse en fer",
+   "icone": "evilcraft:promise_acceptor_iron",
+   "x": 15,
+   "y": -2.5,
+   "apres": [
+    "ec_infuseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:promise_acceptor_iron",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "bloc de fer + 10 000 mB de sang à l'infuseur"
+  },
+  {
+   "cle": "ec_promesse1",
+   "repere": "Promesse de ténacité I",
+   "icone": "evilcraft:promise_tier_1",
+   "x": 17.5,
+   "y": 0,
+   "apres": [
+    "ec_bol",
+    "ec_accepteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:promise_tier_1",
+     1
+    ]
+   ],
+   "xp": 70,
+   "note": "bol de promesses + accepteur en fer + œil d'araignée ; à glisser dans l'infuseur pour ouvrir les recettes de rang 1",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_vitesse",
+   "repere": "Promesses de vitesse et d'efficacité",
+   "icone": "evilcraft:promise_speed_0",
+   "x": 20,
+   "y": -2.5,
+   "apres": [
+    "ec_promesse1"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:promise_speed_0",
+     1
+    ],
+    [
+     "item",
+     "evilcraft:promise_efficiency_0",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "bol de rang 1 + accepteur en fer + bloc de redstone ou de lapis",
+   "facultative": true
+  },
+  {
+   "cle": "ec_promesse2",
+   "repere": "Promesse de ténacité II",
+   "icone": "evilcraft:promise_tier_2",
+   "x": 20,
+   "y": 0,
+   "apres": [
+    "ec_promesse1"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:promise_tier_2",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "bol de rang 1 + accepteur en or (bloc d'or + 40 000 mB) + perle de l'Ender",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_brique",
+   "repere": "Briques de sang sombre",
+   "icone": "evilcraft:dark_blood_brick",
+   "x": 20,
+   "y": 2.5,
+   "apres": [
+    "ec_promesse2"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:dark_blood_brick",
+     8
+    ]
+   ],
+   "xp": 40,
+   "note": "brique sombre + 1 000 mB de sang, infuseur de rang 2 ; murs du four spirituel"
+  },
+  {
+   "cle": "ec_promesse3",
+   "repere": "Promesse de ténacité III",
+   "icone": "evilcraft:promise_tier_3",
+   "x": 25,
+   "y": 0,
+   "apres": [
+    "ec_promesse2",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:promise_tier_3",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "verrouillée jusqu'au palier 3 ; bol de rang 2 + accepteur en diamant (bloc de diamant + 160 000 mB) + œil de l'Ender",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_larme",
+   "repere": "Larme corrompue",
+   "icone": "evilcraft:corrupted_tear",
+   "x": 27.5,
+   "y": 0,
+   "apres": [
+    "ec_promesse3"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:corrupted_tear",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "larme de ghast + 10 000 mB de sang, infuseur de rang 3"
+  },
+  {
+   "cle": "ec_calice",
+   "repere": "Calice enchevêtré",
+   "icone": "evilcraft:entangled_chalice",
+   "x": 30,
+   "y": 0,
+   "apres": [
+    "ec_larme"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:entangled_chalice",
+     2
+    ]
+   ],
+   "xp": 80,
+   "note": "larme corrompue + 6 lingots d'or + 2 gemmes sombres : deux calices qui partagent leur contenu à distance"
+  },
+  {
+   "cle": "ec_anneau",
+   "repere": "Anneau de vengeance",
+   "icone": "evilcraft:vengeance_ring",
+   "x": 2.5,
+   "y": -5,
+   "apres": [
+    "ec_poudre"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:vengeance_ring",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 lingots de fer + 4 gemmes broyées ; montre les esprits des créatures tuées, qui voient aussi le porteur"
+  },
+  {
+   "cle": "ec_focus",
+   "repere": "Focus de vengeance",
+   "icone": "evilcraft:vengeance_focus",
+   "x": 5,
+   "y": -5,
+   "apres": [
+    "ec_anneau"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:vengeance_focus",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "anneau + 4 lingots de fer + 4 gemmes broyées ; fige un esprit pour l'enfermer"
+  },
+  {
+   "cle": "ec_boite",
+   "repere": "Boîte de fermeture éternelle",
+   "icone": "evilcraft:box_of_eternal_closure",
+   "x": 7.5,
+   "y": -5,
+   "apres": [
+    "ec_focus"
+   ],
+   "taches": [
+    [
+     "succes",
+     "evilcraft:closure",
+     "Enfermer un esprit dans une boîte"
+    ]
+   ],
+   "xp": 70,
+   "note": "6 gemmes broyées + 2 potions + 1 coffre de l'Ender, ou dans des coffres de donjon ; les esprits de boss ne peuvent pas être enfermés",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_four",
+   "repere": "Four spirituel",
+   "icone": "evilcraft:spirit_furnace",
+   "x": 25,
+   "y": -2.5,
+   "apres": [
+    "ec_boite",
+    "ec_brique",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:spirit_furnace",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "verrouillé jusqu'au palier 3 ; 4 briques de sang + 1 noyau, au milieu d'un cube creux de briques de sang ; donne le butin de l'esprit enfermé contre du sang",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_reanim",
+   "repere": "Réanimateur d'esprits",
+   "icone": "evilcraft:spirit_reanimator",
+   "x": 27.5,
+   "y": -2.5,
+   "apres": [
+    "ec_four"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:spirit_reanimator",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "verrouillé jusqu'au palier 3 ; esprit enfermé + œuf + sang : œuf d'apparition, l'esprit est consommé"
+  },
+  {
+   "cle": "ec_percer",
+   "repere": "Focus perçant",
+   "icone": "evilcraft:piercing_vengeance_focus",
+   "x": 27.5,
+   "y": -5,
+   "apres": [
+    "ec_four"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:piercing_vengeance_focus",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "focus + 2 orbes de sang pleins + 4 cristaux de l'End + 2 chorus éclatés ; tue les esprits"
+  },
+  {
+   "cle": "ec_essence",
+   "repere": "Essence de vengeance",
+   "icone": "evilcraft:vengeance_essence",
+   "x": 30,
+   "y": -5,
+   "apres": [
+    "ec_percer"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:vengeance_essence",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "lâchée par un esprit de vengeance tué"
+  },
+  {
+   "cle": "ec_garmon",
+   "repere": "Garmonbozia",
+   "icone": "evilcraft:garmonbozia",
+   "x": 32.5,
+   "y": -2.5,
+   "apres": [
+    "ec_essence",
+    "ec_promesse3"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:garmonbozia",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "essence de vengeance + 8 gemmes broyées, puis 50 000 mB de sang, infuseur de rang 3",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_lunettes",
+   "repere": "Lunettes spectrales",
+   "icone": "evilcraft:spectral_glasses",
+   "x": 35,
+   "y": -2.5,
+   "apres": [
+    "ec_garmon"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:spectral_glasses",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "2 anneaux + 1 garmonbozia ; voir les esprits sans être vu d'eux",
+   "facultative": true
+  },
+  {
+   "cle": "ec_temple",
+   "repere": "Temple sombre",
+   "icone": "evilcraft:environmental_accumulation_core",
+   "x": 2.5,
+   "y": 6.5,
+   "apres": [
+    "ec_poudre"
+   ],
+   "taches": [
+    [
+     "structure",
+     "evilcraft:dark_temple",
+     "Trouver un temple sombre"
+    ]
+   ],
+   "xp": 50,
+   "note": "petit temple de l'Overworld avec un accumulateur en son centre ; il abîme le biome autour ; seulement dans les zones jamais explorées avant l'ajout du mod"
+  },
+  {
+   "cle": "ec_meteo",
+   "repere": "Récipient à météo",
+   "icone": "evilcraft:weather_container",
+   "x": 5,
+   "y": 6.5,
+   "apres": [
+    "ec_temple"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:weather_container",
+     1
+    ]
+   ],
+   "xp": 30,
+   "note": "1 gemme sombre + 1 fiole + 1 sucre ; lancé dans l'accumulateur d'un temple, il enferme la météo du moment"
+  },
+  {
+   "cle": "ec_sphere",
+   "repere": "Potentia inversée",
+   "icone": "evilcraft:inverted_potentia",
+   "x": 7.5,
+   "y": 6.5,
+   "apres": [
+    "ec_meteo"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:inverted_potentia",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "sphère de potentia (redstone, glowstone, slime, lapis) + 4 gemmes sombres"
+  },
+  {
+   "cle": "ec_table",
+   "repere": "Établi exalté",
+   "icone": "evilcraft:exalted_crafter_wooden",
+   "x": 7.5,
+   "y": 8.5,
+   "apres": [
+    "ec_meteo"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "evilcraft:exalted_crafter_wooden",
+      "evilcraft:exalted_crafter"
+     ],
+     1,
+     "Établi exalté (en bois ou de l'Ender)"
+    ]
+   ],
+   "xp": 50,
+   "note": "établi portatif avec son propre coffre : 4 lingots d'or + 1 établi + 2 gemmes broyées + 1 coffre + 1 lingot de fer",
+   "facultative": true
+  },
+  {
+   "cle": "ec_perle",
+   "repere": "Perle de sang",
+   "icone": "evilcraft:blood_pearl_of_teleportation",
+   "x": 10,
+   "y": 8.5,
+   "apres": [
+    "ec_puissance"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:blood_pearl_of_teleportation",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "5 perles de l'Ender + 4 gemmes de puissance ; une perle réutilisable contre du sang",
+   "facultative": true
+  },
+  {
+   "cle": "ec_orbe",
+   "repere": "Potentia chargée",
+   "icone": "evilcraft:inverted_potentia_empowered",
+   "x": 25,
+   "y": 6.5,
+   "apres": [
+    "ec_sphere",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:inverted_potentia_empowered",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "verrouillée jusqu'au palier 3 ; potentia inversée dans l'accumulateur d'un temple pendant un orage"
+  },
+  {
+   "cle": "ec_masse",
+   "repere": "Masse de distorsion",
+   "icone": "evilcraft:mace_of_distortion",
+   "x": 27.5,
+   "y": 5.25,
+   "apres": [
+    "ec_orbe",
+    "ec_baton"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:mace_of_distortion",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "potentia chargée + 2 gemmes de puissance + 2 bâtons sombres ; repousse les créatures contre du sang"
+  },
+  {
+   "cle": "ec_necro",
+   "repere": "Bâton du nécromancien",
+   "icone": "evilcraft:necromancer_staff",
+   "x": 27.5,
+   "y": 7.75,
+   "apres": [
+    "ec_orbe",
+    "ec_baton"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:necromancer_staff",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "potentia chargée + 2 gemmes de puissance + 2 pointes + 1 crâne + 1 bâton sombre ; appelle des zombies à son service"
+  },
+  {
+   "cle": "ec_masse2",
+   "repere": "Masse de destruction",
+   "icone": "evilcraft:mace_of_destruction",
+   "x": 32.5,
+   "y": 5.25,
+   "apres": [
+    "ec_masse",
+    "ec_garmon"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:mace_of_destruction",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "potentia chargée + 2 garmonbozia + 2 bâtons sombres ; fait exploser ce qui est devant, contre du sang",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_accum",
+   "repere": "Accumulateur sanguinaire",
+   "icone": "evilcraft:sanguinary_environmental_accumulator",
+   "x": 35,
+   "y": 2.5,
+   "apres": [
+    "ec_garmon",
+    "ec_calice"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:sanguinary_environmental_accumulator",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "cœur d'accumulateur (en cassant celui d'un temple) + garmonbozia + noyau + 2 blocs de fer + 4 pierres ; un temple chez soi, avec 8 réservoirs de sang autour",
+   "forme": "hexagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "ec_pioche",
+   "repere": "Pioche de vengeance",
+   "icone": "evilcraft:vengeance_pickaxe",
+   "x": 20,
+   "y": 4.5,
+   "apres": [
+    "ec_baton"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:vengeance_pickaxe",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "3 diamants + 2 éclats de sang durci + 2 bâtons sombres ; très forte Fortune mais fragile, et appelle des esprits",
+   "facultative": true
+  },
+  {
+   "cle": "ec_balai",
+   "repere": "Balai volant",
+   "icone": "evilcraft:broom",
+   "x": 35,
+   "y": 8.5,
+   "apres": [
+    "ec_baton",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "evilcraft:broom",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "l'assemblage est verrouillé jusqu'au palier 4 et un balai trouvé dans un coffre ne vole pas avant ; manche + brosse + embout, au choix ; vole contre du sang",
+   "forme": "hexagon",
+   "taille": 1.5
+  }
+ ]
+}

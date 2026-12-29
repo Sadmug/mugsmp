@@ -451,7 +451,7 @@ coeur de la mer et prismarine, parfait pour squatter sous l'eau
 [eq_curios]
 # tâche : case à cocher
 # après : eq_depart
-# note : Curios ajoute des emplacements d'accessoires à l'inventaire. Emplacements vus dans les fichiers : tête, collier, mains, ceinture, pieds (Artifacts), anneau et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)
+# note : Emplacements vus dans les fichiers : tête, collier, mains, ceinture (deux depuis le 29 décembre 2026), pieds (Artifacts), anneau (trois) et collier (Jewelry), anneau, bracelet, collier et dos (Silent Gear), charme (Apotheosis)
 titre: Les emplacements d'accessoires
 sous-titre:
 ouvre les slots d'accessoires à côté de ton perso pour tout équiper
@@ -460,7 +460,7 @@ ouvre les slots d'accessoires à côté de ton perso pour tout équiper
 [eq_artefact]
 # tâche : obtenir x1 (Un artefact, n'importe lequel)
 # après : eq_curios
-# note : Artifacts : aucun artefact ne se fabrique (seule recette du mod : cuire le Everlasting Beef en Eternal Steak). On les trouve dans les coffres de structures (mine abandonnée, donjon, pyramide, temple de jungle, épave, trésor enfoui, avant-poste, manoir, forteresse, cité antique, coffres de village...), par archéologie, et sur les mimics
+# note : Artifacts et Relics partagent le même système. Aucun de ces objets ne se fabrique. Ils sortent d'un coffre de structure sur vingt environ, et des mimics à coup sûr
 titre: Un premier artefact
 sous-titre:
 cherche les artefacts dans les coffres et les fouilles, ça se crafte pas
@@ -470,10 +470,37 @@ cherche les artefacts dans les coffres et les fouilles, ça se crafte pas
 # tâche : vaincre artifacts:mimic x1
 # après : eq_artefact
 # facultative
-# note : Artifacts génère des campements souterrains (worldgen underground_campsite). Table de butin du mimic : un artefact à chaque fois
+# note : campements souterrains d'Artifacts : environ un sur dix cache un mimic. Il lâche une relique à chaque fois
 titre: Le mimic
 sous-titre:
 ce coffre au campement souterrain a des dents, tue-le pour un artefact
+
+
+[eq_rel_etude]
+# tâche : case à cocher
+# après : eq_artefact
+# facultative
+# note : dans l'inventaire, souris sur la relique et touche Maj gauche maintenue. Chaque pouvoir s'étudie avec un petit jeu avant de servir
+titre: Étudier une relique
+sous-titre:
+
+
+[eq_rel_niveau]
+# tâche : case à cocher
+# après : eq_rel_etude
+# facultative
+# note : une relique gagne de l'expérience quand on se sert de ses pouvoirs. Briser une relique du même type donne des points de rang à celle qu'on garde. Les pouvoirs à déclencher sont dans le menu de la touche K
+titre: Faire monter une relique
+sous-titre:
+
+
+[eq_rel_poudre]
+# tâche : obtenir reliquified_artifacts:mimi_dust x1
+# après : eq_mimic
+# facultative
+# note : 2 poudres de glowstone + 2 poudres de redstone + 1 éclat d'écho (cités antiques). Utilisée sur un coffre qui contient des reliques, elle le change en mimic : il rend autant de reliques, tirées au hasard
+titre: Poudre de mimic
+sous-titre:
 
 
 [eq_relique]
@@ -503,6 +530,24 @@ quatre lingots d'or pour ton anneau dans le slot curios
 titre: Un collier
 sous-titre:
 émeraude ou diamant autour du cou, faut bien montrer la richesse
+
+
+[eq_tb_ceinture]
+# tâche : obtenir toolbelt:belt x1
+# après : eq_curios
+# facultative
+# note : 2 ficelles + 5 cuirs + 1 lingot de fer. Se porte dans un emplacement de ceinture. Deux places au départ, touche X pour l'ouvrir ; un outil, une arme, tout ce qui ne s'empile pas
+titre: La ceinture à outils
+sous-titre:
+
+
+[eq_tb_poche]
+# tâche : obtenir toolbelt:pouch x1
+# après : eq_tb_ceinture
+# facultative
+# note : poche : 4 ficelles + 3 cuirs + 1 lingot d'or, puis ceinture et poche à l'enclume. Une place de plus à chaque fois, neuf au maximum ; coût : 3, 5, 8, 12, 15, 20 puis 30 niveaux
+titre: Agrandir la ceinture
+sous-titre:
 
 
 [eq_debris]

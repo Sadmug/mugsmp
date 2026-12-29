@@ -138,9 +138,9 @@ vérifie ce que chaque bête mange avant de gaspiller ton stock devant l'enclos
 
 
 [fe_mangeoire]
-# tâche : obtenir animal_feeding_trough:feeding_trough x1
+# tâche : obtenir quark:feeding_trough x1
 # après : fe_reproduction
-# note : Animal Feeding Trough : 5 dalles en bois
+# note : Mangeoire de Quark. 5 planches et 1 blé. Les animaux y mangent ce qu'on y dépose et se reproduisent ; ils s'arrêtent quand il y en a trop autour, et ne donnent pas d'XP.
 titre: Mangeoire
 sous-titre:
 pose une mangeoire simple pour que tes animaux viennent bouffer au calme
@@ -261,71 +261,6 @@ la moissonneuse aspirante ramasse tout à distance avec son ventilateur intégr�
 titre: Filet de pêche à lave
 sous-titre:
 un filet de pêche en chaînes et blaze pour aller pêcher direct dans la lave
-
-
-[fe_noix_cendre]
-# tâche : obtenir garnished:cinder_peanut x1
-# après : p_palier2, fe_noix_garnie
-# note : déployeur : cacahuète garnie + farine de cendre
-titre: Noix à la cendre
-sous-titre:
-passe une cacahuète garnie à la farine de cendre au déployeur pour la version nether
-
-
-[fe_noix]
-# tâche : obtenir garnished:ungarnished_peanut x4
-# après : fe_debut
-# note : Create Garnished : les feuilles des arbres à noix lâchent des noix brutes
-titre: Arbres à noix
-sous-titre:
-secoue ou casse les feuilles d'arbres à noix pour ramasser tes premières cacahuètes
-
-
-[fe_noix_cassee]
-# tâche : obtenir garnished:cracked_peanut x4
-# après : fe_noix
-# note : meule ou roues de broyage
-titre: Casser les noix
-sous-titre:
-passe les noix brutes à la meule ou aux roues de broyage pour les ouvrir
-
-
-[fe_noix_garnie]
-# tâche : obtenir garnished:peanut x4
-# après : fe_noix_cassee
-# note : bec verseur avec du garnish liquide, ou déployeur avec du composé de garnish
-titre: Garnir les noix
-sous-titre:
-arrose tes noix cassées au bec verseur ou au déployeur pour les garnir
-
-
-[fe_noix_sucree]
-# tâche : obtenir garnished:sweetened_peanut x1
-# tâche : obtenir garnished:nut_mix x1
-# après : fe_noix_garnie
-# note : noix garnie + sucre ; 2 noix garnies + des baies
-titre: Noix sucrées et mélange
-sous-titre:
-ajoute du sucre ou des baies sur tes noix garnies pour un snack de chantier
-
-
-[fe_noix_farine]
-# tâche : obtenir garnished:nut_flour x1
-# après : fe_noix_cassee
-# note : 3 noix cassées
-titre: Farine de noix
-sous-titre:
-assemble trois noix cassées pour sortir une farine de noix prête à cuisiner
-
-
-[fe_noix_miel]
-# tâche : obtenir garnished:honeyed_peanut x1
-# tâche : obtenir garnished:chocolate_glazed_peanut x1
-# après : fe_noix_garnie
-# note : bec verseur : noix garnie + miel ou chocolat
-titre: Noix au miel et au chocolat
-sous-titre:
-passe tes noix au bec verseur avec du miel ou du chocolat, zéro régime ici
 
 
 [fe_faune]

@@ -1,0 +1,384 @@
+# Textes du chapitre « mekanism_avance » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:mekanism_avance]
+titre: Mekanism avancé
+sous-titre:
+
+
+[mka_circuit]
+# tâche : obtenir mekanism:ultimate_control_circuit x4
+# après : p_palier4, mek_atomique, mek_circuit_el, tf_circuit
+# note : Recette du pack : 2 alliages atomiques, 1 circuit d'élite, 2 circuits imprimés de TFMG.
+titre: Le circuit ultime
+sous-titre:
+deux alliages atomiques, un circuit d'élite et deux circuits imprimés de tfmg
+tout ce chapitre en demande, alors automatise-le dès que tu peux
+
+
+[mka_injection]
+# tâche : obtenir mekanism:chemical_injection_chamber x1
+# après : mka_circuit, mek_x3
+# note : Minerai et chlorure d'hydrogène donnent 4 éclats. Éclats, purification, broyeur, enrichissement.
+titre: La chambre d'injection
+sous-titre:
+quatre éclats par minerai grâce au chlorure d'hydrogène
+1. la saumure passe au séparateur et donne du chlore
+2. mélange chlore et hydrogène dans un infuseur chimique
+3. envoie ce gaz dans la chambre d'injection, puis enchaîne avec ta ligne à trois
+
+
+[mka_acide]
+# tâche : obtenir mekanism:chemical_infuser x2
+# tâche : obtenir mekanism:chemical_oxidizer x1
+# après : mka_injection
+# note : Oxydateur : soufre en dioxyde de soufre. Infuseur chimique : dioxyde et oxygène en trioxyde, puis trioxyde et vapeur d'eau en acide sulfurique.
+titre: L'infuseur chimique
+sous-titre:
+pour l'acide sulfurique il faut trois étapes
+1. l'oxydateur transforme la poussière de soufre en gaz
+2. un premier infuseur l'associe à de l'oxygène
+3. un deuxième l'associe à de la vapeur d'eau
+
+
+[mka_dissolution]
+# tâche : obtenir mekanism:chemical_dissolution_chamber x1
+# après : mka_acide
+# note : Minerai et acide sulfurique donnent une boue sale.
+titre: La chambre de dissolution
+sous-titre:
+ton minerai fond dans l'acide sulfurique et devient une boue
+
+
+[mka_cristal]
+# tâche : obtenir mekanism:chemical_washer x1
+# tâche : obtenir mekanism:chemical_crystallizer x1
+# après : mka_dissolution
+# note : Laveuse : boue sale et eau en boue propre. Cristalliseur : boue propre en cristaux.
+titre: Laver et cristalliser
+sous-titre:
+la laveuse nettoie la boue avec beaucoup d'eau, et le cristalliseur en fait des cristaux
+
+
+[mka_x5]
+# tâche : case à cocher
+# après : mka_cristal
+# note : Chaîne x5 : dissolution, laveuse, cristalliseur, injection, purification, broyeur, enrichissement, four.
+titre: Minerais multipliés par cinq
+sous-titre:
+cinq lingots pour un seul minerai, le maximum du mod
+dissolution, laveuse, cristalliseur, injection, purification, broyeur, enrichissement, fonderie
+coche quand toute la chaîne tourne sans toi
+
+
+[mka_coeur]
+# tâche : obtenir mekanism:teleportation_core x1
+# après : mka_circuit, cl_mecanisme
+# note : Recette du pack : 4 yeux de l'Ender, 2 alliages atomiques, 2 mécanismes de précision, 1 carapace de shulker.
+titre: Le cœur de téléportation
+sous-titre:
+quatre yeux de l'ender, deux alliages atomiques, deux mécanismes de précision et une carapace de shulker au centre
+
+
+[mka_teleporteur]
+# tâche : obtenir mekanism:teleporter x2
+# tâche : obtenir mekanism:teleporter_frame x18
+# après : mka_coeur
+# note : Cadre de 3 sur 4 coins compris, téléporteur en bas au milieu. Les deux portails partagent une fréquence. Marche entre dimensions.
+titre: Le téléporteur
+sous-titre:
+1. construis un cadre de 3 blocs de large sur 4 de haut, coins compris, avec le téléporteur au milieu de la rangée du bas
+2. fais pareil à l'arrivée
+3. au-dessus de la liste des fréquences, clique sur le cadenas fermé pour créer la tienne en privé, sinon tout le serveur peut s'en servir. le cadenas sur le côté ne protège que la machine
+4. donne la même fréquence aux deux et branche du courant
+ça marche même d'une dimension à l'autre
+
+
+[mka_tp_poche]
+# tâche : obtenir mekanism:portable_teleporter x1
+# après : mka_teleporteur
+# note : Téléporte vers un téléporteur posé de même fréquence. Consomme selon la distance.
+titre: Le téléporteur portable
+sous-titre:
+le même en poche, il te ramène à ton téléporteur d'où que tu sois tant qu'il est chargé, le départ prend cinq secondes et tu peux bouger en attendant
+
+
+[mka_robit]
+# tâche : obtenir mekanism:robit x1
+# après : mka_coeur
+# note : Se pose sur une plaque de rechargement. Porte un inventaire, un établi, un four, une enclume.
+titre: Le Robit
+sous-titre:
+un petit robot qui te suit partout avec un coffre, un établi, un four et une enclume sur lui, il dort sur sa plaque de rechargement
+
+
+[mka_mineur]
+# tâche : obtenir mekanism:digital_miner x1
+# après : mka_robit
+# note : Rayon et filtres réglables. Mine à travers la pierre sans rien casser d'autre.
+titre: Le mineur digital
+sous-titre:
+il extrait les minerais autour de lui sans creuser un seul trou
+1. pose-le et donne-lui du courant
+2. ajoute un filtre, par exemple le mot clé des minerais que tu veux
+3. règle le rayon et la hauteur, puis lance
+active l'éjection automatique dans son menu et il sort tout par derrière, donc mets-lui un gros coffre
+
+
+[mka_qio_serveur]
+# tâche : obtenir mekanism:qio_drive_array x1
+# après : mka_coeur
+# note : QIO en anglais. Stocke jusqu'à 12 disques. Partage son contenu par fréquence.
+titre: Le serveur OQO
+sous-titre:
+le stockage sans fil de mekanism, ce meuble reçoit jusqu'à douze disques et tout ce qui a la même fréquence y accède à distance
+avant de créer ta fréquence, clique sur le cadenas pour la mettre en privé, ou en confiance pour ton équipe. en public n'importe qui vide ton stockage
+
+
+[mka_qio_disque]
+# tâche : obtenir mekanism:qio_drive_base x1
+# après : mka_qio_serveur
+# note : Premier disque : 16 000 objets et 128 types.
+titre: Le disque OQO
+sous-titre:
+seize mille objets et cent vingt-huit types différents sur un seul disque, sans lui ton serveur est vide
+
+
+[mka_qio_tableau]
+# tâche : obtenir mekanism:qio_dashboard x1
+# après : mka_qio_disque
+# note : Interface de recherche avec grilles de fabrication intégrées.
+titre: Le tableau de bord
+sous-titre:
+ton écran pour chercher dans le stockage, avec des établis intégrés, donne-lui la même fréquence que le serveur
+
+
+[mka_qio_poche]
+# tâche : obtenir mekanism:portable_qio_dashboard x1
+# après : mka_qio_tableau, mka_polonium
+# note : Accès au stockage OQO depuis n'importe où, dimensions comprises.
+titre: Le tableau portable
+sous-titre:
+tout ton stockage dans la poche, depuis n'importe où et même depuis une autre dimension
+
+
+[mka_qio_auto]
+# tâche : obtenir mekanism:qio_importer x1
+# tâche : obtenir mekanism:qio_exporter x1
+# après : mka_qio_tableau
+# note : L'importeur vide un inventaire dans la fréquence, l'exporteur fait l'inverse selon un filtre.
+titre: Importeur et exporteur
+sous-titre:
+l'importeur avale un coffre dans le réseau, l'exporteur ressort ce que tu lui demandes, à poser au bout du mineur digital par exemple
+
+
+[mka_jetpack]
+# tâche : obtenir mekanism:jetpack x1
+# après : p_palier4
+# note : Vole à l'hydrogène. Se remplit dans un réservoir chimique ou au séparateur.
+titre: Le jetpack
+sous-titre:
+il vole à l'hydrogène, remplis-le dans la case d'un réservoir chimique et change de mode avec alt + y
+
+
+[mka_jetpack_b]
+# tâche : obtenir mekanism:jetpack_armored x1
+# après : mka_jetpack
+# facultative
+# note : Jetpack, bronze et diamants : protège comme un plastron.
+titre: Le jetpack blindé
+sous-titre:
+le même avec du blindage, pour voler sans finir en passoire
+
+
+[mka_yellowcake]
+# tâche : obtenir mekanism:yellow_cake_uranium x8
+# après : p_palier4, nu_uranium
+# note : Chambre d'enrichissement sur de l'uranium.
+titre: Le yellow cake
+sous-titre:
+le combustible commence avec de l'uranium passé à l'enrichissement
+c'est une autre recette que celle de create nuclear, les deux réacteurs existent et se complètent
+
+
+[mka_isotope]
+# tâche : obtenir mekanism:isotopic_centrifuge x1
+# après : mka_yellowcake, mek_fluorite, mka_dissolution
+# note : Oxydateur : yellow cake en oxyde d'uranium. Infuseur chimique : oxyde et acide fluorhydrique (fluorite et acide sulfurique) en hexafluorure. Centrifugeuse : combustible fissile.
+titre: La centrifugeuse
+sous-titre:
+1. l'oxydateur change le yellow cake en gaz
+2. fais fondre de la fluorite dans la chambre de dissolution avec de l'acide sulfurique, puis mélange les deux gaz dans un infuseur chimique
+3. la centrifugeuse en sort enfin le combustible fissile
+
+
+[mka_protection]
+# tâche : obtenir mekanism:geiger_counter x1
+# tâche : obtenir mekanism:hazmat_mask x1
+# tâche : obtenir mekanism:hazmat_gown x1
+# tâche : obtenir mekanism:hazmat_pants x1
+# tâche : obtenir mekanism:hazmat_boots x1
+# après : mka_yellowcake
+# note : La tenue complète bloque les radiations. Le compteur Geiger mesure la zone, le dosimètre mesure le joueur.
+titre: Se protéger des radiations
+sous-titre:
+la tenue complète avant de toucher au moindre déchet, et le compteur geiger pour savoir si une zone est dangereuse
+
+
+[mka_fission]
+# tâche : obtenir mekanismgenerators:fission_reactor_casing x32
+# tâche : obtenir mekanismgenerators:fission_reactor_port x4
+# tâche : obtenir mekanismgenerators:fission_fuel_assembly x1
+# tâche : obtenir mekanismgenerators:control_rod_assembly x1
+# après : mka_isotope, mka_protection, mka_circuit
+# note : Taille minimale 3x4x3, maximale 18x18x18. Ports : combustible, eau ou sodium, vapeur, déchets. Un assemblage de contrôle au-dessus de chaque colonne.
+titre: Le réacteur à fission
+sous-titre:
+le plus dangereux du mod, lis tout avant de l'allumer
+1. boîte creuse d'au moins 3 sur 3 et 4 de haut, avec une colonne de carburant et sa tige de contrôle au-dessus
+2. un port pour le combustible, un pour l'eau, un pour la vapeur, un pour les déchets
+3. amène beaucoup d'eau en continu avant d'allumer
+4. garde une vitesse de combustion toute petite au début
+s'il manque d'eau il surchauffe et explose, et si les déchets débordent toute la zone devient radioactive
+
+
+[mka_dechets]
+# tâche : obtenir mekanism:radioactive_waste_barrel x2
+# après : mka_fission
+# note : Les déchets s'y dégradent très lentement. Le casser disperse les radiations.
+titre: Le baril de déchets
+sous-titre:
+les déchets y disparaissent tout doucement, ne le casse surtout pas quand il est plein
+
+
+[mka_turbine]
+# tâche : obtenir mekanismgenerators:turbine_casing x32
+# tâche : obtenir mekanismgenerators:turbine_rotor x3
+# tâche : obtenir mekanismgenerators:turbine_blade x6
+# tâche : obtenir mekanismgenerators:rotational_complex x1
+# tâche : obtenir mekanismgenerators:electromagnetic_coil x2
+# après : mka_fission
+# note : Base de 5x5 à 17x17. Rotor au centre, 2 pales par rotor, complexe de rotation au bout, disperseurs, bobines, ventilations en haut.
+titre: La turbine industrielle
+sous-titre:
+elle change la vapeur du réacteur en une quantité folle de courant
+rotors au centre avec deux pales chacun, le complexe de rotation au bout, des disperseurs de pression autour, les bobines au-dessus et des ventilations tout en haut
+le guide des multiblocs dans jei te montre la construction
+
+
+[mka_polonium]
+# tâche : obtenir mekanism:solar_neutron_activator x1
+# tâche : obtenir mekanism:pellet_polonium x1
+# après : mka_fission
+# note : Activateur à neutrons solaires : déchets en polonium gazeux, en plein soleil. Chambre de réaction avec eau et fluorite pour le pellet.
+titre: Le polonium
+sous-titre:
+les déchets passent dans l'activateur à neutrons en plein soleil, puis dans la chambre de réaction, et tu obtiens la matière de l'armure ultime
+
+
+[mka_plutonium]
+# tâche : obtenir mekanism:pellet_plutonium x1
+# après : mka_polonium
+# note : Centrifugeuse : déchets en plutonium. Chambre de réaction avec eau et fluorite pour le pellet.
+titre: Le plutonium
+sous-titre:
+cette fois les déchets vont à la centrifugeuse, le reste est pareil
+
+
+[mka_station]
+# tâche : obtenir mekanism:modification_station x1
+# tâche : obtenir mekanism:module_base x1
+# après : mka_polonium, mek_pehd
+# note : Installe les modules sur la MekaSuit et le Meka-Tool.
+titre: La station de modification
+sous-titre:
+c'est ici que tu installes les modules sur l'armure et l'outil, chaque module part d'un module de base
+
+
+[mka_outil]
+# tâche : obtenir mekanism:meka_tool x1
+# après : mka_station, mek_desassembleur
+# note : Désassembleur atomique, configurateur, polonium, PE-HD, circuits ultimes, cellule à induction.
+titre: Le Meka-Tool
+sous-titre:
+l'outil qui remplace tous les autres, il mine, coupe, laboure et se bat selon les modules que tu lui mets, alt + ù ouvre leurs réglages
+
+
+[mka_casque]
+# tâche : obtenir mekanism:mekasuit_helmet x1
+# après : mka_station
+# note : Pièce de netherite, polonium, PE-HD, circuits ultimes, cellule à induction.
+titre: Le casque MekaSuit
+sous-titre:
+chaque pièce part d'une armure en netherite, et sans courant dedans elle protège beaucoup moins, garde-la chargée
+
+
+[mka_plastron]
+# tâche : obtenir mekanism:mekasuit_bodyarmor x1
+# après : mka_station
+# note : Accepte le module de vol (unité de modulation gravitationnelle), qui demande de l'antimatière.
+titre: Le plastron MekaSuit
+sous-titre:
+avec le bon module il vole comme en créatif, mais ce module demande de l'antimatière
+
+
+[mka_jambieres]
+# tâche : obtenir mekanism:mekasuit_pants x1
+# après : mka_station
+# note : Modules de course et de protection.
+titre: Les jambières MekaSuit
+sous-titre:
+elles prennent les modules de course, tu cours plus vite qu'un cheval
+
+
+[mka_bottes]
+# tâche : obtenir mekanism:mekasuit_boots x1
+# après : mka_station
+# note : Annulent les dégâts de chute en consommant de l'énergie.
+titre: Les bottes MekaSuit
+sous-titre:
+plus aucun dégât de chute tant qu'il reste du courant
+
+
+[mka_cpc]
+# tâche : obtenir mekanism:sps_casing x24
+# tâche : obtenir mekanism:sps_port x3
+# tâche : obtenir mekanism:supercharged_coil x1
+# après : mka_plutonium, mka_turbine
+# note : CPC (SPS en anglais) : multibloc de 7x7x7 aux coins coupés. Polonium et beaucoup d'énergie donnent de l'antimatière.
+titre: Le changeur de phase
+sous-titre:
+une cage de 7 sur 7 sur 7 aux coins coupés, elle transforme le polonium en antimatière
+elle avale une quantité énorme de courant, prévois au moins une turbine rien que pour elle
+
+
+[mka_antimatiere]
+# tâche : obtenir mekanism:pellet_antimatter x1
+# après : mka_cpc
+# note : Cristalliseur chimique : 1000 mB d'antimatière donnent un pellet.
+titre: L'antimatière
+sous-titre:
+la matière la plus chère du mod, elle ouvre le vol permanent de l'armure et les derniers disques
+
+
+[mka_fusion]
+# tâche : obtenir mekanismgenerators:fusion_reactor_controller x1
+# tâche : obtenir mekanismgenerators:fusion_reactor_frame x12
+# tâche : obtenir mekanismgenerators:laser_focus_matrix x1
+# tâche : obtenir mekanismgenerators:hohlraum x1
+# après : mka_turbine, mka_polonium
+# note : Multibloc de 5x5x5. S'allume au laser sur la matrice de focalisation, avec un hohlraum rempli de carburant D-T. Aucun risque d'explosion.
+titre: Le réacteur à fusion
+sous-titre:
+un petit soleil de 5 sur 5 sur 5, sans déchet et sans explosion
+1. remplis un hohlraum de carburant deutérium et tritium et pose-le dans le contrôleur
+2. charge des amplificateurs laser et tire sur la matrice de focalisation
+3. une fois allumé, garde-le nourri en deutérium et tritium
+

@@ -279,7 +279,7 @@
   {
    "cle": "fe_mangeoire",
    "repere": "Mangeoire",
-   "icone": "animal_feeding_trough:feeding_trough",
+   "icone": "quark:feeding_trough",
    "x": 0,
    "y": 4,
    "apres": [
@@ -288,12 +288,12 @@
    "taches": [
     [
      "item",
-     "animal_feeding_trough:feeding_trough",
+     "quark:feeding_trough",
      1
     ]
    ],
    "xp": 30,
-   "note": "Animal Feeding Trough : 5 dalles en bois"
+   "note": "Mangeoire de Quark. 5 planches et 1 blé. Les animaux y mangent ce qu'on y dépose et se reproduisent ; ils s'arrêtent quand il y en a trop autour, et ne donnent pas d'XP."
   },
   {
    "cle": "fe_auge",
@@ -553,150 +553,6 @@
    ],
    "xp": 100,
    "note": "6 chaînes + 2 bâtons de blaze + 1 alliage d'andésite"
-  },
-  {
-   "cle": "fe_noix_cendre",
-   "repere": "Noix à la cendre",
-   "icone": "garnished:cinder_peanut",
-   "x": -11,
-   "y": 2,
-   "apres": [
-    "p_palier2",
-    "fe_noix_garnie"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:cinder_peanut",
-     1
-    ]
-   ],
-   "xp": 60,
-   "note": "déployeur : cacahuète garnie + farine de cendre"
-  },
-  {
-   "cle": "fe_noix",
-   "repere": "Arbres à noix",
-   "icone": "garnished:ungarnished_peanut",
-   "x": -2,
-   "y": -4,
-   "apres": [
-    "fe_debut"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:ungarnished_peanut",
-     4
-    ]
-   ],
-   "xp": 20,
-   "note": "Create Garnished : les feuilles des arbres à noix lâchent des noix brutes"
-  },
-  {
-   "cle": "fe_noix_cassee",
-   "repere": "Casser les noix",
-   "icone": "garnished:cracked_peanut",
-   "x": -4,
-   "y": -4,
-   "apres": [
-    "fe_noix"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:cracked_peanut",
-     4
-    ]
-   ],
-   "xp": 30,
-   "note": "meule ou roues de broyage"
-  },
-  {
-   "cle": "fe_noix_garnie",
-   "repere": "Garnir les noix",
-   "icone": "garnished:peanut",
-   "x": -6,
-   "y": -4,
-   "apres": [
-    "fe_noix_cassee"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:peanut",
-     4
-    ]
-   ],
-   "xp": 40,
-   "note": "bec verseur avec du garnish liquide, ou déployeur avec du composé de garnish"
-  },
-  {
-   "cle": "fe_noix_sucree",
-   "repere": "Noix sucrées et mélange",
-   "icone": "garnished:sweetened_peanut",
-   "x": -8,
-   "y": -4,
-   "apres": [
-    "fe_noix_garnie"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:sweetened_peanut",
-     1
-    ],
-    [
-     "item",
-     "garnished:nut_mix",
-     1
-    ]
-   ],
-   "xp": 30,
-   "note": "noix garnie + sucre ; 2 noix garnies + des baies"
-  },
-  {
-   "cle": "fe_noix_farine",
-   "repere": "Farine de noix",
-   "icone": "garnished:nut_flour",
-   "x": -4,
-   "y": -6,
-   "apres": [
-    "fe_noix_cassee"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:nut_flour",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "3 noix cassées"
-  },
-  {
-   "cle": "fe_noix_miel",
-   "repere": "Noix au miel et au chocolat",
-   "icone": "garnished:honeyed_peanut",
-   "x": -6,
-   "y": -6,
-   "apres": [
-    "fe_noix_garnie"
-   ],
-   "taches": [
-    [
-     "item",
-     "garnished:honeyed_peanut",
-     1
-    ],
-    [
-     "item",
-     "garnished:chocolate_glazed_peanut",
-     1
-    ]
-   ],
-   "xp": 50,
-   "note": "bec verseur : noix garnie + miel ou chocolat"
   },
   {
    "cle": "fe_faune",

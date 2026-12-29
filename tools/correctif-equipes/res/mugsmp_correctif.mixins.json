@@ -5,6 +5,7 @@
 	"compatibilityLevel": "JAVA_21",
 	"mixins": [
 		"RecettesCreateMixin",
+		"CubesSurprisesMixin",
 		"SmallShipsConfigMixin",
 		"DistributeurSansArgentMixin",
 		"BanqueSacPleinMixin",
@@ -39,15 +40,18 @@
 		"GrottesSourceMixin",
 		"GrottesEtapeMixin",
 		"SousMineurMagieMixin",
+		"MouetteVolMixin",
+		"MouetteRamassageMixin",
 		"TinkersZoneMixin",
 		"DraconicZoneMixin",
 		"SuccesRecettesMixin",
-		"SuccesLectureMixin"
+		"SuccesLectureMixin",
+		"ConversionBlocsMixin",
+		"ConversionObjetsMixin"
 	],
 	"client": [
 		"GeckoLectureMixin",
 		"PaladinRessourcesMixin",
-		"GarnishedJeiMixin",
 		"UndergardenJeiMixin",
 		"YuushyaGuideMixin",
 		"EquipesHorsLigneMixin",
@@ -65,8 +69,6 @@
 		"NomDeToucheMixin",
 		"BateauBlindeMixin",
 		"PlaceEffetsMixin",
-		"TriEnDoubleMixin",
-		"TriMoletteMixin",
 		"BarreSortsMixin",
 		"CalquesEnPremierMixin"
 	],

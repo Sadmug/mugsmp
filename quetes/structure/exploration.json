@@ -254,27 +254,7 @@
     ]
    ],
    "xp": 100,
-   "note": "Illager Invasion, Raided et It Takes a Pillage ajoutent des illageois (basher, marauder, provoker, archer, legioner, skirmisher, electromancer, incinerator…)"
-  },
-  {
-   "cle": "ex_bastille",
-   "repere": "La Bastille",
-   "icone": "takesapillage:ravager_horn",
-   "x": 12.5,
-   "y": 3.5,
-   "apres": [
-    "ex_raid"
-   ],
-   "taches": [
-    [
-     "structure",
-     "takesapillage:bastille",
-     "Entrer dans la Bastille"
-    ]
-   ],
-   "xp": 50,
-   "facultative": true,
-   "note": "It Takes a Pillage : structures takesapillage:bastille et pillager_camp ; le ravageur lâche takesapillage:ravager_horn"
+   "note": "Illager Invasion ajoute des illageois (basher, marauder, provoker, archer…)"
   },
   {
    "cle": "ex_donjon",
@@ -1551,7 +1531,7 @@
    "h": 3.5
   },
   {
-   "image": "spawn:textures/painting/the_reptile.png",
+   "image": "mcwpaintings:textures/painting/lily_pad_frog.png",
    "x": 12.0,
    "y": -7.0,
    "h": 3

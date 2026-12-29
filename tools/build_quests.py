@@ -122,6 +122,13 @@ def tache(cle, numero, t, connus, erreurs):
             # Objet précis, par exemple un modèle de données de zombie : ces composants sont exigés.
             base["item"]["components"] = t[3]
             base["match_components"] = "fuzzy"
+    elif genre == "don":
+        # Les objets sont pris au joueur, en autant de fois qu'il veut.
+        if not objet_connu(connus, "items", t[1]):
+            erreurs.append("%s : objet inconnu %s" % (cle, t[1]))
+        if len(t) < 4 or not t[3]:
+            erreurs.append("%s : la tâche « don » %s n'a pas de libellé" % (cle, t[1]))
+        base.update({"type": "item", "item": {"id": t[1], "count": 1}, "count": (int(t[2]), "L"), "consume_items": True})
     elif genre == "script":
         # Validée par un script KubeJS avec /ftbquests change_progress.
         if len(t) < 2 or not t[1]:
@@ -218,7 +225,9 @@ def palier_de(cle, quetes, vus=None):
     if cle not in vus:
         vus[cle] = 1
         propre = next((p for p, c in PALIERS.items() if c == cle), 1)
-        vus[cle] = max([propre] + [palier_de(d, quetes, vus) for d in quetes.get(cle, {}).get("apres", [])])
+        quete = quetes.get(cle, {})
+        avant = sorted(palier_de(d, quetes, vus) for d in quete.get("apres", []))
+        vus[cle] = max([propre] + avant[:quete.get("minimum") or None])
     return vus[cle]
 
 
@@ -272,6 +281,8 @@ def decrire(t):
         return "obtenir %s x%d (%s)" % (t[1], t[2], t[3])
     if t[0] == "item":
         return "obtenir %s x%d" % (t[1], t[2] if len(t) > 2 else 1)
+    if t[0] == "don":
+        return "donner %s x%d (objets repris)" % (t[1], t[2])
     if t[0] == "kill":
         return "vaincre %s x%d" % (t[1], t[2] if len(t) > 2 else 1)
     if t[0] == "dim":
@@ -413,6 +424,11 @@ def verifier(chapitres, groupes, connus):
                 erreurs.append("%s : aucune tâche" % cle)
             for i, t in enumerate(quete.get("taches", [])):
                 tache(cle, i, t, connus, erreurs)
+            for objet, _ in quete.get("cadeaux", []):
+                if not objet_connu(connus, "items", objet):
+                    erreurs.append("%s : cadeau inconnu %s" % (cle, objet))
+            if quete.get("minimum", 0) > len(quete.get("apres", [])):
+                erreurs.append("%s : minimum plus grand que le nombre de quêtes demandées" % cle)
             if quete.get("icone") and not objet_connu(connus, "items", quete["icone"]):
                 erreurs.append("%s : icône inconnue %s" % (cle, quete["icone"]))
             if quete.get("forme") and quete["forme"] not in FORMES:
@@ -584,6 +600,8 @@ def main():
                 entree["optional"] = True
             if quete.get("apres"):
                 entree["dependencies"] = [ident(d) for d in quete["apres"]]
+            if quete.get("minimum"):
+                entree["min_required_dependencies"] = int(quete["minimum"])
             if cle in masquees:
                 entree["dep_line_visibility"] = {ident(d): False for d in masquees[cle]}
             entree["tasks"] = [tache(cle, i, t, connus, jetees) for i, t in enumerate(quete["taches"])]
@@ -596,11 +614,13 @@ def main():
                     langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = t[1]
                 elif t[0] == "item" and len(t) > 4:
                     langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = t[4]
-                elif t[0] == "stat":
+                elif t[0] in ("stat", "don"):
                     langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = t[3]
                 elif t[0] in ("choix", "parmi"):
                     langue["task.%s.title" % ident("%s/tache%d" % (cle, i))] = ("%d x " % t[2] if t[2] > 1 else "") + t[3]
             entree["rewards"] = [{"id": ident(cle + "/xp"), "type": "xp", "xp": int(quete["xp"])}] + pieces(cle, quete)
+            entree["rewards"] += [{"id": ident("%s/cadeau/%s" % (cle, objet)), "type": "item", "count": nombre,
+                                   "item": {"id": objet, "count": 1}} for objet, nombre in quete.get("cadeaux", [])]
             table = table_de(chapitre, quete, palier_de(cle, toutes, vus))
             if table:
                 entree["rewards"].append({"id": ident(cle + "/choix"), "type": "choice", "exclude_from_claim_all": True,

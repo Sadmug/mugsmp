@@ -1423,69 +1423,6 @@
 			]
 		}
 		{
-			id: "58B92A8FEEB4CE4C"
-			x: 6.0d
-			y: -6.0d
-			icon: {
-				id: "cratedelight:apple_crate"
-				count: 1
-			}
-			dependencies: [
-				"181A1E1076416638"
-			]
-			tasks: [
-				{
-					id: "096F0FF3D86E48B6"
-					type: "item"
-					item: {
-						id: "cratedelight:apple_crate"
-						count: 1
-					}
-				}
-				{
-					id: "6FBE6A9744214B8F"
-					type: "item"
-					item: {
-						id: "cratedelight:egg_crate"
-						count: 1
-					}
-				}
-				{
-					id: "4BC0421C3E37846F"
-					type: "item"
-					item: {
-						id: "cratedelight:sugar_bag"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "538E6C4839B74A75"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "6730D4A8C0257475"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "4ADD8D878B423DEE"
-					type: "item"
-					count: 2
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
 			id: "63DC01813730651D"
 			x: 6.0d
 			y: 2.0d
@@ -6674,7 +6611,7 @@
 			rotation: 0.0d
 		}
 		{
-			image: "garnished:textures/painting/absolute_nutz.png"
+			image: "hybrid_aquatic:textures/painting/riverfish.png"
 			x: 15.25d
 			y: -6.75d
 			width: 3.5d

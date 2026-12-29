@@ -1,0 +1,15 @@
+# Réglages MugSMP. Ce qui n'est pas écrit ici garde la valeur du mod.
+
+[bio_generator]
+	# 40 FE par tick et par générateur. À 140, dix générateurs et une petite ferme d'algues
+	# remplaçaient tous les moteurs diesel.
+	bioGeneration = 100
+
+[wind_generator]
+	# 60 FE par tick tout en haut du monde. À 192, deux éoliennes gratuites dépassaient le plus
+	# gros alternateur de Create.
+	generationMax = 150
+
+[fission_reactor.meltdowns]
+	# L'explosion reste telle quelle, seule la radiation laissée derrière baisse.
+	radiationMultiplier = 5.0

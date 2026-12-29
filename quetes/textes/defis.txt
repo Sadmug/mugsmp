@@ -1,0 +1,446 @@
+# Textes du chapitre « defis » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:defis]
+titre: Défis
+sous-titre:
+
+
+[d_debut]
+# tâche : case à cocher
+# note : Aucun défi n'est utile, aucun ne débloque quoi que ce soit. Carré : objets donnés. Rond : compteur du jeu, déjà rempli en partie par ce que le joueur a fait avant. Hexagone : créatures à tuer. Pentagone : collection. Un écran de tâche de FTB Quests (8 roches, donc de la pierre cuite au four, et 1 livre) reçoit les objets par un tuyau ou un entonnoir. En équipe, les dons et les créatures tuées s'additionnent ; pour un compteur du jeu, c'est le meilleur joueur de l'équipe qui compte.
+titre: Les défis idiots
+sous-titre:
+
+
+[d_terre1]
+# tâche : donner minecraft:dirt x10000 (objets repris)
+# après : d_debut
+# note : 156 piles et des poussières
+titre: 10 000 terres
+sous-titre:
+
+
+[d_terre2]
+# tâche : donner minecraft:dirt x100000 (objets repris)
+# après : d_terre1
+# note : Le compteur repart de zéro après les 10 000.
+titre: 100 000 terres
+sous-titre:
+
+
+[d_terre3]
+# tâche : donner minecraft:dirt x1000000 (objets repris)
+# après : d_terre2
+# note : 15 625 piles, soit 434 inventaires pleins. Clin d'œil à MC Eternal.
+titre: 1 million de terres
+sous-titre:
+
+
+[d_diamant]
+# tâche : donner minecraft:diamond x1000 (objets repris)
+# après : d_debut
+# note : Un diamant se vend 800 dinars au premier prix.
+titre: 1 000 diamants pour rien
+sous-titre:
+
+
+[d_argent]
+# tâche : donner numismatics:crown x100 (objets repris)
+# après : d_debut
+# note : Une couronne vaut 512 dinars.
+titre: Brûler 51 200 dinars
+sous-titre:
+
+
+[d_chair]
+# tâche : donner minecraft:rotten_flesh x5000 (objets repris)
+# après : d_debut
+titre: 5 000 chairs putréfiées
+sous-titre:
+
+
+[d_patate]
+# tâche : donner minecraft:poisonous_potato x100 (objets repris)
+# après : d_debut
+# note : 2 % de chance par plant de patates mûr, donc environ 5 000 plants.
+titre: 100 patates empoisonnées
+sous-titre:
+
+
+[d_tnt]
+# tâche : donner minecraft:tnt x1000 (objets repris)
+# après : d_debut
+# note : 5 000 poudres à canon et 4 000 sables.
+titre: 1 000 TNT
+sous-titre:
+
+
+[d_burger]
+# tâche : donner farmersdelight:hamburger x5000 (objets repris)
+# après : d_debut
+# note : Le défi de l'usine à Jaffa Cakes de MC Eternal, version locale. Livrable par tuyau dans un écran de tâche.
+titre: L'usine à burgers
+sous-titre:
+
+
+[d_roule]
+# tâche : donner create:sweet_roll x5000 (objets repris)
+# après : d_debut
+# note : Pain rempli de lait au bec verseur de Create.
+titre: 5 000 roulés sucrés
+sous-titre:
+
+
+[d_pizza]
+# tâche : donner brewinandchewin:pizza x1000 (objets repris)
+# après : d_debut
+# note : Fromage, garniture, sauce tomate et blé.
+titre: 1 000 pizzas
+sous-titre:
+
+
+[d_gateau]
+# tâche : donner minecraft:cake x500 (objets repris)
+# après : d_debut
+# note : Un gâteau ne s'empile pas : 14 inventaires pleins, ou un tuyau.
+titre: 500 gâteaux
+sous-titre:
+
+
+[d_rouage]
+# tâche : donner create:cogwheel x10000 (objets repris)
+# après : d_debut
+titre: 10 000 rouages
+sous-titre:
+
+
+[d_meca]
+# tâche : donner create:precision_mechanism x500 (objets repris)
+# après : p_palier2
+# note : Un mécanisme se vend 900 dinars au premier prix.
+titre: 500 mécanismes de précision
+sous-titre:
+
+
+[d_saut]
+# tâche : Sauter 50 000 fois (validée toute seule)
+# après : d_debut
+titre: 50 000 sauts
+sous-titre:
+
+
+[d_marathon]
+# tâche : Courir 42,195 km (validée toute seule)
+# après : d_debut
+# note : Environ deux heures de sprint. Le compteur garde ce qui a déjà été couru.
+titre: Le marathon
+sous-titre:
+
+
+[d_cochon]
+# tâche : Faire 1 km à dos de cochon (validée toute seule)
+# après : d_debut
+# note : Une selle et une carotte sur un bâton.
+titre: 1 km à dos de cochon
+sous-titre:
+
+
+[d_bateau]
+# tâche : Faire 100 km en bateau (validée toute seule)
+# après : d_debut
+# note : Sur la glace compactée, c'est beaucoup plus rapide.
+titre: 100 km en bateau
+sous-titre:
+
+
+[d_chute]
+# tâche : Tomber de 10 km en tout (validée toute seule)
+# après : d_debut
+# note : Toutes les chutes de deux blocs ou plus s'additionnent.
+titre: 10 km de chute
+sous-titre:
+
+
+[d_mort]
+# tâche : Mourir 100 fois (validée toute seule)
+# après : d_debut
+# note : Les morts d'avant comptent.
+titre: Mourir 100 fois
+sous-titre:
+
+
+[d_accroupi]
+# tâche : Rester accroupi une heure en tout (validée toute seule)
+# après : d_debut
+titre: Une heure accroupi
+sous-titre:
+
+
+[d_cloche]
+# tâche : Sonner une cloche 1 000 fois (validée toute seule)
+# après : d_debut
+# note : Il y en a dans les villages.
+titre: 1 000 coups de cloche
+sous-titre:
+
+
+[d_part]
+# tâche : Manger 500 parts de gâteau posé (validée toute seule)
+# après : d_debut
+# note : Un gâteau posé fait 7 parts, donc 72 gâteaux. Il faut avoir faim.
+titre: 500 parts de gâteau
+sous-titre:
+
+
+[d_poisson]
+# tâche : Pêcher 1 000 fois (validée toute seule)
+# après : d_debut
+titre: 1 000 poissons
+sous-titre:
+
+
+[d_arpenteur]
+# tâche : Faire 1 km à dos d'arpenteur (validée toute seule)
+# après : p_palier2
+# note : Sur la lave du Nether, avec une selle et un bâton à champignon biscornu.
+titre: 1 km à dos d'arpenteur
+sous-titre:
+
+
+[d_temps]
+# tâche : Jouer 200 heures (validée toute seule)
+# après : d_debut
+# note : Le temps déjà joué compte.
+titre: 200 heures de jeu
+sous-titre:
+
+
+[d_poulet]
+# tâche : vaincre minecraft:chicken x1000
+# après : d_debut
+# note : Ils ont rien fait.
+titre: 1 000 poulets
+sous-titre:
+
+
+[d_massacre]
+# tâche : Tuer 10 000 créatures (validée toute seule)
+# après : d_debut
+# note : Compteur du jeu : tout ce que le joueur a déjà tué compte.
+titre: 10 000 créatures
+sous-titre:
+
+
+[d_joueurs]
+# tâche : Tuer 25 joueurs (validée toute seule)
+# après : d_debut
+# note : PvP libre seulement : en duel personne ne meurt vraiment, donc ça ne compte pas. Les morts d'avant comptent.
+titre: 25 joueurs
+sous-titre:
+
+
+[d_raid]
+# tâche : Gagner 10 raids (validée toute seule)
+# après : d_debut
+# note : Boire une ominous bottle, puis entrer dans un village.
+titre: 10 raids gagnés
+sous-titre:
+
+
+[d_warden]
+# tâche : vaincre minecraft:warden x5
+# après : d_debut
+# note : Le jeu compte pour l'équipe de celui qui donne le dernier coup.
+titre: 5 wardens
+sous-titre:
+
+
+[d_wither]
+# tâche : vaincre minecraft:wither x10
+# après : p_palier2
+# note : Le jeu compte pour l'équipe de celui qui donne le dernier coup.
+titre: 10 withers
+sous-titre:
+
+
+[d_dragon]
+# tâche : vaincre minecraft:ender_dragon x5
+# après : p_palier3
+# note : Quatre cristaux de l'End autour de la fontaine le font revenir. Le jeu compte pour l'équipe de celui qui donne le dernier coup.
+titre: 5 dragons
+sous-titre:
+
+
+[d_boss1]
+# tâche : case à cocher
+# après : p_wroughtnaut, p_frostmaw, y_guardian, y_invoker, y_lich, y_blossom, y_king, y_leviathan, y_remnant, y_harbinger
+# note : Ferrous Wroughtnaut, Frostmaw, Elder Guardian, Invoker, Night Lich, Void Blossom, The Dead King, The Leviathan, Ancient Remnant et The Harbinger. S'ouvre tout seul quand leurs quêtes sont finies : une victoire d'avant compte, et tous les joueurs présents à la mort du boss l'ont.
+titre: Dix boss du début
+sous-titre:
+
+
+[d_boss2]
+# tâche : case à cocher
+# après : p_ignis, p_monstrosity, y_wither, y_gauntlet, y_hydra
+# note : Ignis, Netherite Monstrosity, Wither, Nether Gauntlet et Hydra. S'ouvre tout seul quand leurs quêtes sont finies : une victoire d'avant compte, et tous les joueurs présents à la mort du boss l'ont.
+titre: Cinq boss du milieu
+sous-titre:
+
+
+[d_boss3]
+# tâche : case à cocher
+# après : p_wroughtnaut, p_frostmaw, p_ignis, p_monstrosity, p_dragon, y_guardian, y_invoker, y_lich, y_blossom, y_king, y_leviathan, y_remnant, y_harbinger, y_wither, y_gauntlet, y_hydra, y_forgotten, ex_liche, ex_lm_mousse, ex_lm_givre, ex_lm_pyramide, ex_lm_nuage, ex_lm_royaume, ex_lm_bastion, ex_umvuthi, ex_mere, ex_cornelia, is_tyros, pr_warden, pr_traqueur, ex_maledictus, me_scylla, en_gardien, en_obsidilith, en_obliterateur, ex_ashlord, ex_sirok, ex_skor, me_kraken, ne_helvar, tw_naga, tw_liche, tw_minoshroom, tw_urghast, tw_alpha, tw_reine, en_mimic, en_endersent, en_station, ae_slider, ae_reine, ae_soleil, ae_laiton, es_golem, es_monstre
+# note : Les 55 boss suivis par le livre, du premier au dernier palier. S'ouvre tout seul quand leurs quêtes sont finies : une victoire d'avant compte, et tous les joueurs présents à la mort du boss l'ont.
+titre: Les deux derniers
+sous-titre:
+
+
+[d_arche]
+# tâche : obtenir plushie_buddies:plushie_allay x1
+# tâche : obtenir plushie_buddies:plushie_armadillo x1
+# tâche : obtenir plushie_buddies:plushie_axolotl x1
+# tâche : obtenir plushie_buddies:plushie_bat x1
+# tâche : obtenir plushie_buddies:plushie_bee x1
+# tâche : obtenir plushie_buddies:plushie_camel x1
+# tâche : obtenir plushie_buddies:plushie_cat x1
+# tâche : obtenir plushie_buddies:plushie_chicken x1
+# tâche : obtenir plushie_buddies:plushie_cow x1
+# tâche : obtenir plushie_buddies:plushie_dolphin x1
+# tâche : obtenir plushie_buddies:plushie_donkey x1
+# tâche : obtenir plushie_buddies:plushie_fox x1
+# tâche : obtenir plushie_buddies:plushie_frog x1
+# tâche : obtenir plushie_buddies:plushie_goat x1
+# tâche : obtenir plushie_buddies:plushie_horse x1
+# tâche : obtenir plushie_buddies:plushie_llama x1
+# tâche : obtenir plushie_buddies:plushie_panda x1
+# tâche : obtenir plushie_buddies:plushie_parrot x1
+# tâche : obtenir plushie_buddies:plushie_pig x1
+# tâche : obtenir plushie_buddies:plushie_rabbit x1
+# tâche : obtenir plushie_buddies:plushie_sheep x1
+# tâche : obtenir plushie_buddies:plushie_sniffer x1
+# tâche : obtenir plushie_buddies:plushie_turtle x1
+# tâche : obtenir plushie_buddies:plushie_wolf x1
+# après : d_debut
+# note : 24 peluches d'animaux, à coudre à l'atelier de peluches (fil, tissu, rembourrage, aiguille).
+titre: L'arche de Noé
+sous-titre:
+
+
+[d_cauchemar]
+# tâche : obtenir plushie_buddies:plushie_blaze x1
+# tâche : obtenir plushie_buddies:plushie_breeze x1
+# tâche : obtenir plushie_buddies:plushie_creeper x1
+# tâche : obtenir plushie_buddies:plushie_drowned x1
+# tâche : obtenir plushie_buddies:plushie_elder_guardian x1
+# tâche : obtenir plushie_buddies:plushie_enderdragon x1
+# tâche : obtenir plushie_buddies:plushie_enderman x1
+# tâche : obtenir plushie_buddies:plushie_evoker x1
+# tâche : obtenir plushie_buddies:plushie_ghast x1
+# tâche : obtenir plushie_buddies:plushie_guardian x1
+# tâche : obtenir plushie_buddies:plushie_hoglin x1
+# tâche : obtenir plushie_buddies:plushie_husk x1
+# tâche : obtenir plushie_buddies:plushie_magma_cube x1
+# tâche : obtenir plushie_buddies:plushie_phantom x1
+# tâche : obtenir plushie_buddies:plushie_pillager x1
+# tâche : obtenir plushie_buddies:plushie_shulker x1
+# tâche : obtenir plushie_buddies:plushie_skeleton x1
+# tâche : obtenir plushie_buddies:plushie_slime x1
+# tâche : obtenir plushie_buddies:plushie_spider x1
+# tâche : obtenir plushie_buddies:plushie_vex x1
+# tâche : obtenir plushie_buddies:plushie_warden x1
+# tâche : obtenir plushie_buddies:plushie_witch x1
+# tâche : obtenir plushie_buddies:plushie_wither x1
+# tâche : obtenir plushie_buddies:plushie_zombie x1
+# après : d_debut
+# note : 24 peluches de monstres, même atelier.
+titre: Les peluches qui font peur
+sous-titre:
+
+
+[d_tournee]
+# tâche : obtenir farmersdelight:hamburger x1
+# tâche : obtenir moredelight:simple_hamburger x1
+# tâche : obtenir moredelight:hamburger_with_cheese x1
+# tâche : obtenir moredelight:hamburger_with_egg x1
+# tâche : obtenir moredelight:loaded_hamburger x1
+# tâche : obtenir minersdelight:vegan_hamburger x1
+# tâche : obtenir minersdelight:cave_hamburger x1
+# tâche : obtenir culturaldelights:eggplant_burger x1
+# tâche : obtenir alexsmobs:kangaroo_burger x1
+# tâche : obtenir mynethersdelight:nether_burger x1
+# après : p_palier2
+# note : Dix burgers venus de six mods. Le dernier demande des champignons du Nether.
+titre: La tournée des burgers
+sous-titre:
+
+
+[d_vitrine]
+# tâche : obtenir minecraft:coal_block x1
+# tâche : obtenir minecraft:copper_block x1
+# tâche : obtenir minecraft:iron_block x1
+# tâche : obtenir minecraft:gold_block x1
+# tâche : obtenir minecraft:redstone_block x1
+# tâche : obtenir minecraft:lapis_block x1
+# tâche : obtenir minecraft:diamond_block x1
+# tâche : obtenir minecraft:emerald_block x1
+# tâche : obtenir minecraft:netherite_block x1
+# après : p_palier2
+# note : Un bloc de chaque. Celui de netherite demande 9 lingots.
+titre: La vitrine du bijoutier
+sous-titre:
+
+
+[d_bouquet]
+# tâche : obtenir botania:white_mystical_flower x1
+# tâche : obtenir botania:orange_mystical_flower x1
+# tâche : obtenir botania:magenta_mystical_flower x1
+# tâche : obtenir botania:light_blue_mystical_flower x1
+# tâche : obtenir botania:yellow_mystical_flower x1
+# tâche : obtenir botania:lime_mystical_flower x1
+# tâche : obtenir botania:pink_mystical_flower x1
+# tâche : obtenir botania:gray_mystical_flower x1
+# tâche : obtenir botania:light_gray_mystical_flower x1
+# tâche : obtenir botania:cyan_mystical_flower x1
+# tâche : obtenir botania:purple_mystical_flower x1
+# tâche : obtenir botania:blue_mystical_flower x1
+# tâche : obtenir botania:brown_mystical_flower x1
+# tâche : obtenir botania:green_mystical_flower x1
+# tâche : obtenir botania:red_mystical_flower x1
+# tâche : obtenir botania:black_mystical_flower x1
+# après : d_debut
+# note : Les fleurs mystiques de Botania, une de chaque couleur.
+titre: Le bouquet de seize fleurs
+sous-titre:
+
+
+[d_houe]
+# tâche : obtenir minecraft:netherite_hoe x1
+# après : p_palier2
+# note : Le pire usage possible d'un lingot de netherite.
+titre: La houe en netherite
+sous-titre:
+
+
+[d_vingt]
+# tâche : case à cocher
+# après : d_terre1, d_terre2, d_terre3, d_diamant, d_argent, d_chair, d_patate, d_tnt, d_burger, d_roule, d_pizza, d_gateau, d_rouage, d_meca, d_saut, d_marathon, d_cochon, d_bateau, d_chute, d_mort, d_accroupi, d_cloche, d_part, d_poisson, d_arpenteur, d_temps, d_poulet, d_massacre, d_joueurs, d_raid, d_warden, d_wither, d_dragon, d_boss1, d_boss2, d_boss3, d_arche, d_cauchemar, d_tournee, d_vitrine, d_bouquet, d_houe
+# note : S'ouvre dès que vingt défis sont finis, n'importe lesquels.
+titre: Vingt défis finis
+sous-titre:
+
+
+[d_tout]
+# tâche : case à cocher
+# après : d_terre1, d_terre2, d_terre3, d_diamant, d_argent, d_chair, d_patate, d_tnt, d_burger, d_roule, d_pizza, d_gateau, d_rouage, d_meca, d_saut, d_marathon, d_cochon, d_bateau, d_chute, d_mort, d_accroupi, d_cloche, d_part, d_poisson, d_arpenteur, d_temps, d_poulet, d_massacre, d_joueurs, d_raid, d_warden, d_wither, d_dragon, d_boss1, d_boss2, d_boss3, d_arche, d_cauchemar, d_tournee, d_vitrine, d_bouquet, d_houe
+# note : S'ouvre quand les 42 défis sont finis.
+titre: Tous les défis
+sous-titre:
+

@@ -1,0 +1,1991 @@
+{
+ "nom": "defis",
+ "repere": "Défis",
+ "icone": "simplehats:jesterhat",
+ "groupe": "serveur",
+ "ordre": 30,
+ "quetes": [
+  {
+   "cle": "d_debut",
+   "repere": "Les défis idiots",
+   "icone": "simplehats:jesterhat",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 10,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Aucun défi n'est utile, aucun ne débloque quoi que ce soit. Carré : objets donnés. Rond : compteur du jeu, déjà rempli en partie par ce que le joueur a fait avant. Hexagone : créatures à tuer. Pentagone : collection. Un écran de tâche de FTB Quests (8 roches, donc de la pierre cuite au four, et 1 livre) reçoit les objets par un tuyau ou un entonnoir. En équipe, les dons et les créatures tuées s'additionnent ; pour un compteur du jeu, c'est le meilleur joueur de l'équipe qui compte."
+  },
+  {
+   "cle": "d_terre1",
+   "repere": "10 000 terres",
+   "icone": "minecraft:dirt",
+   "x": -10,
+   "y": -5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:dirt",
+     10000,
+     "Donner 10 000 terres (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 150,
+   "cadeaux": [
+    [
+     "simplehats:dumhat",
+     1
+    ]
+   ],
+   "forme": "rsquare",
+   "lignes": false,
+   "note": "156 piles et des poussières"
+  },
+  {
+   "cle": "d_terre2",
+   "repere": "100 000 terres",
+   "icone": "minecraft:coarse_dirt",
+   "x": -8,
+   "y": -5,
+   "apres": [
+    "d_terre1"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:dirt",
+     100000,
+     "Donner 100 000 terres (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:digger",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "rsquare",
+   "note": "Le compteur repart de zéro après les 10 000."
+  },
+  {
+   "cle": "d_terre3",
+   "repere": "1 million de terres",
+   "icone": "minecraft:grass_block",
+   "x": -6,
+   "y": -5,
+   "apres": [
+    "d_terre2"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:dirt",
+     1000000,
+     "Donner 1 000 000 de terres (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 2000,
+   "cadeaux": [
+    [
+     "simplehats:bigcrown",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     5
+    ]
+   ],
+   "forme": "rsquare",
+   "taille": 1.5,
+   "note": "15 625 piles, soit 434 inventaires pleins. Clin d'œil à MC Eternal."
+  },
+  {
+   "cle": "d_diamant",
+   "repere": "1 000 diamants pour rien",
+   "icone": "minecraft:diamond",
+   "x": -3.75,
+   "y": -5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:diamond",
+     1000,
+     "Donner 1 000 diamants (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 2000,
+   "cadeaux": [
+    [
+     "simplehats:fulldiamondhelm",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     3
+    ]
+   ],
+   "forme": "rsquare",
+   "lignes": false,
+   "note": "Un diamant se vend 800 dinars au premier prix."
+  },
+  {
+   "cle": "d_argent",
+   "repere": "Brûler 51 200 dinars",
+   "icone": "numismatics:crown",
+   "x": -10,
+   "y": -3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "numismatics:crown",
+     100,
+     "Donner 100 couronnes (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 1500,
+   "cadeaux": [
+    [
+     "simplehats:monocle",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "rsquare",
+   "lignes": false,
+   "note": "Une couronne vaut 512 dinars."
+  },
+  {
+   "cle": "d_chair",
+   "repere": "5 000 chairs putréfiées",
+   "icone": "minecraft:rotten_flesh",
+   "x": -8,
+   "y": -3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:rotten_flesh",
+     5000,
+     "Donner 5 000 chairs putréfiées (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 300,
+   "cadeaux": [
+    [
+     "simplehats:greenstache",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "rsquare",
+   "lignes": false
+  },
+  {
+   "cle": "d_patate",
+   "repere": "100 patates empoisonnées",
+   "icone": "minecraft:poisonous_potato",
+   "x": -6,
+   "y": -3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:poisonous_potato",
+     100,
+     "Donner 100 patates empoisonnées (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 200,
+   "cadeaux": [
+    [
+     "simplehats:potionhead",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "rsquare",
+   "lignes": false,
+   "note": "2 % de chance par plant de patates mûr, donc environ 5 000 plants."
+  },
+  {
+   "cle": "d_tnt",
+   "repere": "1 000 TNT",
+   "icone": "minecraft:tnt",
+   "x": -4,
+   "y": -3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:tnt",
+     1000,
+     "Donner 1 000 TNT (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 400,
+   "cadeaux": [
+    [
+     "simplehats:fireworks",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     1
+    ]
+   ],
+   "forme": "rsquare",
+   "lignes": false,
+   "note": "5 000 poudres à canon et 4 000 sables."
+  },
+  {
+   "cle": "d_burger",
+   "repere": "L'usine à burgers",
+   "icone": "farmersdelight:hamburger",
+   "x": 4,
+   "y": -5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "farmersdelight:hamburger",
+     5000,
+     "Donner 5 000 hamburgers (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 1500,
+   "cadeaux": [
+    [
+     "simplehats:burgerhat",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     3
+    ]
+   ],
+   "forme": "octagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Le défi de l'usine à Jaffa Cakes de MC Eternal, version locale. Livrable par tuyau dans un écran de tâche."
+  },
+  {
+   "cle": "d_roule",
+   "repere": "5 000 roulés sucrés",
+   "icone": "create:sweet_roll",
+   "x": 6.25,
+   "y": -5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "create:sweet_roll",
+     5000,
+     "Donner 5 000 roulés sucrés (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 1000,
+   "cadeaux": [
+    [
+     "simplehats:candycane",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     3
+    ]
+   ],
+   "forme": "octagon",
+   "lignes": false,
+   "note": "Pain rempli de lait au bec verseur de Create."
+  },
+  {
+   "cle": "d_pizza",
+   "repere": "1 000 pizzas",
+   "icone": "brewinandchewin:pizza",
+   "x": 8.25,
+   "y": -5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "brewinandchewin:pizza",
+     1000,
+     "Donner 1 000 pizzas (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 600,
+   "cadeaux": [
+    [
+     "simplehats:cheeseslice",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "octagon",
+   "lignes": false,
+   "note": "Fromage, garniture, sauce tomate et blé."
+  },
+  {
+   "cle": "d_gateau",
+   "repere": "500 gâteaux",
+   "icone": "minecraft:cake",
+   "x": 4,
+   "y": -3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "minecraft:cake",
+     500,
+     "Donner 500 gâteaux (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:christmascakehat",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "octagon",
+   "lignes": false,
+   "note": "Un gâteau ne s'empile pas : 14 inventaires pleins, ou un tuyau."
+  },
+  {
+   "cle": "d_rouage",
+   "repere": "10 000 rouages",
+   "icone": "create:cogwheel",
+   "x": 6.25,
+   "y": -3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "don",
+     "create:cogwheel",
+     10000,
+     "Donner 10 000 petits rouages (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 800,
+   "cadeaux": [
+    [
+     "simplehats:goggles",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     3
+    ]
+   ],
+   "forme": "octagon",
+   "lignes": false
+  },
+  {
+   "cle": "d_meca",
+   "repere": "500 mécanismes de précision",
+   "icone": "create:precision_mechanism",
+   "x": 8.25,
+   "y": -3,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "don",
+     "create:precision_mechanism",
+     500,
+     "Donner 500 mécanismes de précision (tu ne les récupères pas)"
+    ]
+   ],
+   "xp": 1500,
+   "cadeaux": [
+    [
+     "simplehats:clockface",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "octagon",
+   "lignes": false,
+   "note": "Un mécanisme se vend 900 dinars au premier prix."
+  },
+  {
+   "cle": "d_saut",
+   "repere": "50 000 sauts",
+   "icone": "minecraft:rabbit_foot",
+   "x": -10,
+   "y": 3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:jump",
+     50000,
+     "Sauter 50 000 fois"
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:springer",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false
+  },
+  {
+   "cle": "d_marathon",
+   "repere": "Le marathon",
+   "icone": "minecraft:golden_boots",
+   "x": -8,
+   "y": 3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:sprint_one_cm",
+     4219500,
+     "Courir 42,195 km"
+    ]
+   ],
+   "xp": 400,
+   "cadeaux": [
+    [
+     "simplehats:sport_sunglasses",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Environ deux heures de sprint. Le compteur garde ce qui a déjà été couru."
+  },
+  {
+   "cle": "d_cochon",
+   "repere": "1 km à dos de cochon",
+   "icone": "minecraft:carrot_on_a_stick",
+   "x": -6,
+   "y": 3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:pig_one_cm",
+     100000,
+     "Faire 1 km à dos de cochon"
+    ]
+   ],
+   "xp": 300,
+   "cadeaux": [
+    [
+     "simplehats:pighead",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Une selle et une carotte sur un bâton."
+  },
+  {
+   "cle": "d_bateau",
+   "repere": "100 km en bateau",
+   "icone": "minecraft:oak_boat",
+   "x": -4,
+   "y": 3,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:boat_one_cm",
+     10000000,
+     "Faire 100 km en bateau"
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:tricorne",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Sur la glace compactée, c'est beaucoup plus rapide."
+  },
+  {
+   "cle": "d_chute",
+   "repere": "10 km de chute",
+   "icone": "minecraft:feather",
+   "x": -10,
+   "y": 5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:fall_one_cm",
+     1000000,
+     "Tomber de 10 km en tout"
+    ]
+   ],
+   "xp": 300,
+   "cadeaux": [
+    [
+     "simplehats:winghat",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Toutes les chutes de deux blocs ou plus s'additionnent."
+  },
+  {
+   "cle": "d_mort",
+   "repere": "Mourir 100 fois",
+   "icone": "minecraft:skeleton_skull",
+   "x": -8,
+   "y": 5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:deaths",
+     100,
+     "Mourir 100 fois"
+    ]
+   ],
+   "xp": 300,
+   "cadeaux": [
+    [
+     "simplehats:ghostmask",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Les morts d'avant comptent."
+  },
+  {
+   "cle": "d_accroupi",
+   "repere": "Une heure accroupi",
+   "icone": "minecraft:leather_leggings",
+   "x": -6,
+   "y": 5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:sneak_time",
+     72000,
+     "Rester accroupi une heure en tout"
+    ]
+   ],
+   "xp": 200,
+   "cadeaux": [
+    [
+     "simplehats:disguise",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false
+  },
+  {
+   "cle": "d_cloche",
+   "repere": "1 000 coups de cloche",
+   "icone": "minecraft:bell",
+   "x": -4,
+   "y": 5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:bell_ring",
+     1000,
+     "Sonner une cloche 1 000 fois"
+    ]
+   ],
+   "xp": 200,
+   "cadeaux": [
+    [
+     "simplehats:holyhead",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Il y en a dans les villages."
+  },
+  {
+   "cle": "d_part",
+   "repere": "500 parts de gâteau",
+   "icone": "minecraft:cake",
+   "x": -10,
+   "y": 7,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:eat_cake_slice",
+     500,
+     "Manger 500 parts de gâteau posé"
+    ]
+   ],
+   "xp": 400,
+   "cadeaux": [
+    [
+     "simplehats:cartoonegg",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Un gâteau posé fait 7 parts, donc 72 gâteaux. Il faut avoir faim."
+  },
+  {
+   "cle": "d_poisson",
+   "repere": "1 000 poissons",
+   "icone": "minecraft:fishing_rod",
+   "x": -8,
+   "y": 7,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:fish_caught",
+     1000,
+     "Pêcher 1 000 fois"
+    ]
+   ],
+   "xp": 600,
+   "cadeaux": [
+    [
+     "simplehats:fishonhead",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false
+  },
+  {
+   "cle": "d_arpenteur",
+   "repere": "1 km à dos d'arpenteur",
+   "icone": "minecraft:warped_fungus_on_a_stick",
+   "x": -6,
+   "y": 7,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:strider_one_cm",
+     100000,
+     "Faire 1 km à dos d'arpenteur"
+    ]
+   ],
+   "xp": 400,
+   "cadeaux": [
+    [
+     "simplehats:fakefire",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Sur la lave du Nether, avec une selle et un bâton à champignon biscornu."
+  },
+  {
+   "cle": "d_temps",
+   "repere": "200 heures de jeu",
+   "icone": "minecraft:clock",
+   "x": -4,
+   "y": 7,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:play_time",
+     14400000,
+     "Jouer 200 heures"
+    ]
+   ],
+   "xp": 1000,
+   "cadeaux": [
+    [
+     "simplehats:sleepeyemask",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "circle",
+   "lignes": false,
+   "note": "Le temps déjà joué compte."
+  },
+  {
+   "cle": "d_poulet",
+   "repere": "1 000 poulets",
+   "icone": "minecraft:chicken_spawn_egg",
+   "x": 4.0,
+   "y": 3.0,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:chicken",
+     1000
+    ]
+   ],
+   "xp": 300,
+   "cadeaux": [
+    [
+     "simplehats:chickenonhead",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Ils ont rien fait."
+  },
+  {
+   "cle": "d_massacre",
+   "repere": "10 000 créatures",
+   "icone": "minecraft:diamond_sword",
+   "x": 6.25,
+   "y": 3.0,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:mob_kills",
+     10000,
+     "Tuer 10 000 créatures"
+    ]
+   ],
+   "xp": 800,
+   "cadeaux": [
+    [
+     "simplehats:demonhorns",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Compteur du jeu : tout ce que le joueur a déjà tué compte."
+  },
+  {
+   "cle": "d_joueurs",
+   "repere": "25 joueurs",
+   "icone": "minecraft:player_head",
+   "x": 8.5,
+   "y": 3.0,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:player_kills",
+     25,
+     "Tuer 25 joueurs"
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:hockeymask",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "PvP libre seulement : en duel personne ne meurt vraiment, donc ça ne compte pas. Les morts d'avant comptent."
+  },
+  {
+   "cle": "d_raid",
+   "repere": "10 raids gagnés",
+   "icone": "minecraft:ominous_bottle",
+   "x": 10.75,
+   "y": 3.0,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "stat",
+     "minecraft:raid_win",
+     10,
+     "Gagner 10 raids"
+    ]
+   ],
+   "xp": 600,
+   "cadeaux": [
+    [
+     "simplehats:villagernose",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Boire une ominous bottle, puis entrer dans un village."
+  },
+  {
+   "cle": "d_warden",
+   "repere": "5 wardens",
+   "icone": "minecraft:warden_spawn_egg",
+   "x": 4.0,
+   "y": 5.25,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:warden",
+     5
+    ]
+   ],
+   "xp": 800,
+   "cadeaux": [
+    [
+     "simplehats:horsemask",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Le jeu compte pour l'équipe de celui qui donne le dernier coup."
+  },
+  {
+   "cle": "d_wither",
+   "repere": "10 withers",
+   "icone": "minecraft:wither_skeleton_skull",
+   "x": 6.25,
+   "y": 5.25,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:wither",
+     10
+    ]
+   ],
+   "xp": 1000,
+   "cadeaux": [
+    [
+     "simplehats:halo",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Le jeu compte pour l'équipe de celui qui donne le dernier coup."
+  },
+  {
+   "cle": "d_dragon",
+   "repere": "5 dragons",
+   "icone": "minecraft:dragon_egg",
+   "x": 8.5,
+   "y": 5.25,
+   "apres": [
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "kill",
+     "minecraft:ender_dragon",
+     5
+    ]
+   ],
+   "xp": 1000,
+   "cadeaux": [
+    [
+     "simplehats:dragonskullender",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Quatre cristaux de l'End autour de la fontaine le font revenir. Le jeu compte pour l'équipe de celui qui donne le dernier coup."
+  },
+  {
+   "cle": "d_boss1",
+   "repere": "Dix boss du début",
+   "icone": "minecraft:iron_sword",
+   "x": 10.75,
+   "y": 5.25,
+   "apres": [
+    "p_wroughtnaut",
+    "p_frostmaw",
+    "y_guardian",
+    "y_invoker",
+    "y_lich",
+    "y_blossom",
+    "y_king",
+    "y_leviathan",
+    "y_remnant",
+    "y_harbinger"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 1500,
+   "cadeaux": [
+    [
+     "simplehats:vikinghatbeard",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Ferrous Wroughtnaut, Frostmaw, Elder Guardian, Invoker, Night Lich, Void Blossom, The Dead King, The Leviathan, Ancient Remnant et The Harbinger. S'ouvre tout seul quand leurs quêtes sont finies : une victoire d'avant compte, et tous les joueurs présents à la mort du boss l'ont.",
+   "recompense": "boss"
+  },
+  {
+   "cle": "d_boss2",
+   "repere": "Cinq boss du milieu",
+   "icone": "minecraft:netherite_sword",
+   "x": 4.0,
+   "y": 7.5,
+   "apres": [
+    "p_ignis",
+    "p_monstrosity",
+    "y_wither",
+    "y_gauntlet",
+    "y_hydra"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 1500,
+   "cadeaux": [
+    [
+     "simplehats:lightning_eyes",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Ignis, Netherite Monstrosity, Wither, Nether Gauntlet et Hydra. S'ouvre tout seul quand leurs quêtes sont finies : une victoire d'avant compte, et tous les joueurs présents à la mort du boss l'ont.",
+   "recompense": "boss"
+  },
+  {
+   "cle": "d_boss3",
+   "repere": "Tous les boss du livre",
+   "icone": "minecraft:nether_star",
+   "x": 6.25,
+   "y": 7.5,
+   "apres": [
+    "p_wroughtnaut",
+    "p_frostmaw",
+    "p_ignis",
+    "p_monstrosity",
+    "p_dragon",
+    "y_guardian",
+    "y_invoker",
+    "y_lich",
+    "y_blossom",
+    "y_king",
+    "y_leviathan",
+    "y_remnant",
+    "y_harbinger",
+    "y_wither",
+    "y_gauntlet",
+    "y_hydra",
+    "y_forgotten",
+    "ex_liche",
+    "ex_lm_mousse",
+    "ex_lm_givre",
+    "ex_lm_pyramide",
+    "ex_lm_nuage",
+    "ex_lm_royaume",
+    "ex_lm_bastion",
+    "ex_umvuthi",
+    "ex_mere",
+    "ex_cornelia",
+    "is_tyros",
+    "pr_warden",
+    "pr_traqueur",
+    "ex_maledictus",
+    "me_scylla",
+    "en_gardien",
+    "en_obsidilith",
+    "en_obliterateur",
+    "ex_ashlord",
+    "ex_sirok",
+    "ex_skor",
+    "me_kraken",
+    "ne_helvar",
+    "tw_naga",
+    "tw_liche",
+    "tw_minoshroom",
+    "tw_urghast",
+    "tw_alpha",
+    "tw_reine",
+    "en_mimic",
+    "en_endersent",
+    "en_station",
+    "ae_slider",
+    "ae_reine",
+    "ae_soleil",
+    "ae_laiton",
+    "es_golem",
+    "es_monstre"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 3000,
+   "cadeaux": [
+    [
+     "simplehats:demoneyes",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     2
+    ]
+   ],
+   "forme": "hexagon",
+   "taille": 1.5,
+   "lignes": false,
+   "note": "Les 55 boss suivis par le livre, du premier au dernier palier. S'ouvre tout seul quand leurs quêtes sont finies : une victoire d'avant compte, et tous les joueurs présents à la mort du boss l'ont.",
+   "recompense": "boss"
+  },
+  {
+   "cle": "d_arche",
+   "repere": "L'arche de Noé",
+   "icone": "plushie_buddies:plushie_sheep",
+   "x": -1,
+   "y": -7.5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "plushie_buddies:plushie_allay",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_armadillo",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_axolotl",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_bat",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_bee",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_camel",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_cat",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_chicken",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_cow",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_dolphin",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_donkey",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_fox",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_frog",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_goat",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_horse",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_llama",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_panda",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_parrot",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_pig",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_rabbit",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_sheep",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_sniffer",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_turtle",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_wolf",
+     1
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:teddy_bear_panda",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "pentagon",
+   "lignes": false,
+   "note": "24 peluches d'animaux, à coudre à l'atelier de peluches (fil, tissu, rembourrage, aiguille)."
+  },
+  {
+   "cle": "d_cauchemar",
+   "repere": "Les peluches qui font peur",
+   "icone": "plushie_buddies:plushie_warden",
+   "x": 1,
+   "y": -7.5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "plushie_buddies:plushie_blaze",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_breeze",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_creeper",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_drowned",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_elder_guardian",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_enderdragon",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_enderman",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_evoker",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_ghast",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_guardian",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_hoglin",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_husk",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_magma_cube",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_phantom",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_pillager",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_shulker",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_skeleton",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_slime",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_spider",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_vex",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_warden",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_witch",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_wither",
+     1
+    ],
+    [
+     "item",
+     "plushie_buddies:plushie_zombie",
+     1
+    ]
+   ],
+   "xp": 500,
+   "cadeaux": [
+    [
+     "simplehats:teddy_bear_scary",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "pentagon",
+   "lignes": false,
+   "note": "24 peluches de monstres, même atelier."
+  },
+  {
+   "cle": "d_tournee",
+   "repere": "La tournée des burgers",
+   "icone": "moredelight:loaded_hamburger",
+   "x": -1,
+   "y": -5.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "farmersdelight:hamburger",
+     1
+    ],
+    [
+     "item",
+     "moredelight:simple_hamburger",
+     1
+    ],
+    [
+     "item",
+     "moredelight:hamburger_with_cheese",
+     1
+    ],
+    [
+     "item",
+     "moredelight:hamburger_with_egg",
+     1
+    ],
+    [
+     "item",
+     "moredelight:loaded_hamburger",
+     1
+    ],
+    [
+     "item",
+     "minersdelight:vegan_hamburger",
+     1
+    ],
+    [
+     "item",
+     "minersdelight:cave_hamburger",
+     1
+    ],
+    [
+     "item",
+     "culturaldelights:eggplant_burger",
+     1
+    ],
+    [
+     "item",
+     "alexsmobs:kangaroo_burger",
+     1
+    ],
+    [
+     "item",
+     "mynethersdelight:nether_burger",
+     1
+    ]
+   ],
+   "xp": 600,
+   "cadeaux": [
+    [
+     "simplehats:chefshat",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     2
+    ]
+   ],
+   "forme": "pentagon",
+   "lignes": false,
+   "note": "Dix burgers venus de six mods. Le dernier demande des champignons du Nether."
+  },
+  {
+   "cle": "d_vitrine",
+   "repere": "La vitrine du bijoutier",
+   "icone": "minecraft:emerald_block",
+   "x": 1,
+   "y": -5.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:coal_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:copper_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:iron_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:gold_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:redstone_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:lapis_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:diamond_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:emerald_block",
+     1
+    ],
+    [
+     "item",
+     "minecraft:netherite_block",
+     1
+    ]
+   ],
+   "xp": 800,
+   "cadeaux": [
+    [
+     "simplehats:fullgoldhelm",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     1
+    ]
+   ],
+   "forme": "pentagon",
+   "lignes": false,
+   "note": "Un bloc de chaque. Celui de netherite demande 9 lingots."
+  },
+  {
+   "cle": "d_bouquet",
+   "repere": "Le bouquet de seize fleurs",
+   "icone": "botania:pink_mystical_flower",
+   "x": -1,
+   "y": -3.5,
+   "apres": [
+    "d_debut"
+   ],
+   "taches": [
+    [
+     "item",
+     "botania:white_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:orange_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:magenta_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:light_blue_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:yellow_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:lime_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:pink_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:gray_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:light_gray_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:cyan_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:purple_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:blue_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:brown_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:green_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:red_mystical_flower",
+     1
+    ],
+    [
+     "item",
+     "botania:black_mystical_flower",
+     1
+    ]
+   ],
+   "xp": 200,
+   "cadeaux": [
+    [
+     "simplehats:flowercrown",
+     1
+    ],
+    [
+     "simplehats:hatbag_uncommon",
+     2
+    ]
+   ],
+   "forme": "pentagon",
+   "lignes": false,
+   "note": "Les fleurs mystiques de Botania, une de chaque couleur."
+  },
+  {
+   "cle": "d_houe",
+   "repere": "La houe en netherite",
+   "icone": "minecraft:netherite_hoe",
+   "x": 1,
+   "y": -3.5,
+   "apres": [
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:netherite_hoe",
+     1
+    ]
+   ],
+   "xp": 400,
+   "cadeaux": [
+    [
+     "simplehats:farmerbrim",
+     1
+    ],
+    [
+     "simplehats:hatbag_rare",
+     1
+    ]
+   ],
+   "forme": "pentagon",
+   "lignes": false,
+   "note": "Le pire usage possible d'un lingot de netherite."
+  },
+  {
+   "cle": "d_vingt",
+   "repere": "Vingt défis finis",
+   "icone": "simplehats:hat_of_discipline",
+   "x": 0,
+   "y": 4,
+   "apres": [
+    "d_terre1",
+    "d_terre2",
+    "d_terre3",
+    "d_diamant",
+    "d_argent",
+    "d_chair",
+    "d_patate",
+    "d_tnt",
+    "d_burger",
+    "d_roule",
+    "d_pizza",
+    "d_gateau",
+    "d_rouage",
+    "d_meca",
+    "d_saut",
+    "d_marathon",
+    "d_cochon",
+    "d_bateau",
+    "d_chute",
+    "d_mort",
+    "d_accroupi",
+    "d_cloche",
+    "d_part",
+    "d_poisson",
+    "d_arpenteur",
+    "d_temps",
+    "d_poulet",
+    "d_massacre",
+    "d_joueurs",
+    "d_raid",
+    "d_warden",
+    "d_wither",
+    "d_dragon",
+    "d_boss1",
+    "d_boss2",
+    "d_boss3",
+    "d_arche",
+    "d_cauchemar",
+    "d_tournee",
+    "d_vitrine",
+    "d_bouquet",
+    "d_houe"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 2000,
+   "cadeaux": [
+    [
+     "simplehats:hat_of_discipline",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     5
+    ]
+   ],
+   "forme": "octagon",
+   "taille": 2,
+   "lignes": false,
+   "note": "S'ouvre dès que vingt défis sont finis, n'importe lesquels.",
+   "minimum": 20
+  },
+  {
+   "cle": "d_tout",
+   "repere": "Tous les défis",
+   "icone": "simplehats:crown",
+   "x": 0,
+   "y": 7.25,
+   "apres": [
+    "d_terre1",
+    "d_terre2",
+    "d_terre3",
+    "d_diamant",
+    "d_argent",
+    "d_chair",
+    "d_patate",
+    "d_tnt",
+    "d_burger",
+    "d_roule",
+    "d_pizza",
+    "d_gateau",
+    "d_rouage",
+    "d_meca",
+    "d_saut",
+    "d_marathon",
+    "d_cochon",
+    "d_bateau",
+    "d_chute",
+    "d_mort",
+    "d_accroupi",
+    "d_cloche",
+    "d_part",
+    "d_poisson",
+    "d_arpenteur",
+    "d_temps",
+    "d_poulet",
+    "d_massacre",
+    "d_joueurs",
+    "d_raid",
+    "d_warden",
+    "d_wither",
+    "d_dragon",
+    "d_boss1",
+    "d_boss2",
+    "d_boss3",
+    "d_arche",
+    "d_cauchemar",
+    "d_tournee",
+    "d_vitrine",
+    "d_bouquet",
+    "d_houe"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 5000,
+   "cadeaux": [
+    [
+     "simplehats:crown",
+     1
+    ],
+    [
+     "minecraft:nether_star",
+     1
+    ],
+    [
+     "simplehats:hatbag_epic",
+     10
+    ]
+   ],
+   "forme": "octagon",
+   "taille": 2.5,
+   "lignes": false,
+   "note": "S'ouvre quand les 42 défis sont finis."
+  }
+ ],
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": -2.5,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 2.5,
+   "y": 0
+  }
+ ],
+ "images": [
+  {
+   "image": "handcrafted:textures/painting/cookies_on_a_plate.png",
+   "x": -7,
+   "y": -8.25,
+   "h": 3
+  },
+  {
+   "image": "handcrafted:textures/painting/my_man_diorite.png",
+   "x": 6.25,
+   "y": -8.25,
+   "h": 3
+  },
+  {
+   "image": "mcwpaintings:textures/painting/capybara_spa.png",
+   "x": 0,
+   "y": 10.75,
+   "h": 3
+  }
+ ]
+}

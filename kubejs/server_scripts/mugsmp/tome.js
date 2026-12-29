@@ -53,7 +53,6 @@ const MUGSMP_TOME_LIVRES = [
   ['malum', 'malum:encyclopedia_arcana'],
   ['occultism', 'occultism:dictionary_of_spirits'],
   ['modulargolems', 'patchouli:guide_book', 'modulargolems:golem_guide'],
-  ['alshanex_familiars', 'alshanex_familiars:familiar_guide'],
   ['aether', 'aether:book_of_lore'],
   ['tide', 'tide:fishing_journal'],
   ['solonion', 'solonion:food_book'],

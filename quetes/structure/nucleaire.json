@@ -8,21 +8,21 @@
   {
    "cle": "nu_uranium",
    "repere": "Uranium brut",
-   "icone": "createnuclear:raw_uranium",
+   "icone": "mekanism:raw_uranium",
    "x": 0,
    "y": 0,
    "apres": [],
    "taches": [
     [
      "item",
-     "createnuclear:raw_uranium",
+     "mekanism:raw_uranium",
      8
     ]
    ],
    "xp": 50,
    "forme": "octagon",
    "taille": 2,
-   "note": "Minerai d'uranium : Overworld, entre Y -63 et Y 16, le plus souvent en profondeur. Il lâche de l'uranium brut. Prérequis Create (autres chapitres) : roues de broyage, mélangeur, presse et bassin, ventilateur, déployeur, fabricateurs mécaniques, mécanisme de précision, laiton. Seul le contrôleur du réacteur est verrouillé au palier 4 : tout le reste se prépare avant."
+   "note": "Minerai d'uranium de Mekanism, le seul du pack : Overworld, entre Y -64 et Y 8, de plus en plus fréquent en descendant. Sert à Create Nuclear et à Mekanism. Il lâche de l'uranium brut. Prérequis Create (autres chapitres) : roues de broyage, mélangeur, presse et bassin, ventilateur, déployeur, fabricateurs mécaniques, mécanisme de précision, laiton. Seul le contrôleur du réacteur est verrouillé au palier 4 : tout le reste se prépare avant."
   },
   {
    "cle": "nu_poudre",
@@ -168,7 +168,8 @@
    "x": 0,
    "y": -2.5,
    "apres": [
-    "nu_uranium"
+    "nu_uranium",
+    "p_palier2"
    ],
    "taches": [
     [
@@ -178,7 +179,7 @@
     ]
    ],
    "xp": 30,
-   "note": "Minerai de thorium de Create Nuclear : Overworld, entre Y -16 et Y 55. Différent du thorium de Create: New Age (chapitre Électricité). Aucune dépendance avec l'uranium."
+   "note": "Roues de broyage (palier 2) sur de l'uranium brut : 35 % de chance de donner en plus 1 thorium brut (recette de minerais.js). Il n'y a plus de minerai de thorium."
   },
   {
    "cle": "nu_th_poudre",

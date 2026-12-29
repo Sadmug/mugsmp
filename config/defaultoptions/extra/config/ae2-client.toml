@@ -1,0 +1,6 @@
+# Réglages de départ MugSMP. Chacun garde ensuite les siens.
+[recipeViewers]
+	# Les 17 000 façades sont déjà cachées de JEI par une étiquette
+	# (kubejs/data/c/tags/creative_mode_tab). À false, AE2 les fait indexer puis retirer une
+	# par une, et chaque connexion attend deux ou trois secondes de plus.
+	enableFacadesInRecipeViewer = true

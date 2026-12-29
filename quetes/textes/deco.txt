@@ -157,42 +157,6 @@ plan de meubles au tailleur de pierre, et t'as des tables, des tableaux, des vas
 fais défiler la liste, elle est longue
 
 
-[de_ciseau]
-# tâche : obtenir rechiseled:chisel x1
-# après : de_debut
-# note : Rechiseled : un lingot de fer au-dessus d'un bâton
-titre: Le ciseau
-sous-titre:
-un fer sur un baton et tu deviens tailleur de blocs pro
-
-
-[de_ciseler]
-# tâche : case à cocher
-# après : de_ciseau
-# note : clic droit avec le ciseau ouvre une interface : on y pose un bloc et on choisit une variante (pierre, bois, briques…) ; geste non vérifié dans les fichiers
-titre: Ciseler un bloc
-sous-titre:
-clic droit avec le ciseau pour pimper n'importe quel bloc basique
-
-
-[de_connecte]
-# tâche : case à cocher
-# après : de_ciseler
-# note : chaque variante existe en version « _connecting » dont les textures se raccordent entre blocs voisins
-titre: Textures connectées
-sous-titre:
-prends les versions _connecting pour virer les bordures moches entre les blocs
-
-
-[de_ciseau_meca]
-# tâche : obtenir rechiseledcreate:mechanical_chisel x1
-# après : de_connecte
-# note : Rechiseled Create : sans forme, carter d'andésite + ciseau ; cisèle automatiquement (fonctionnement non vérifié)
-titre: Ciseau mécanique
-sous-titre:
-le ciseau en mode automatique avec create, zéro effort pour les fainéants
-
-
 [de_macon]
 # tâche : obtenir chipped:mason_table x1
 # après : de_debut
@@ -334,41 +298,20 @@ scie a cadres motorisée, la meme mais avec de la redstone dedans
 [de_zinc]
 # tâche : obtenir create:zinc_ingot x4
 # après : de_debut
-# note : Copycats+ : toutes les formes se taillent dans un lingot de zinc au tailleur de pierre
+# note : Le panneau et la marche de Create se taillent dans un lingot de zinc au tailleur de pierre
 titre: Lingot de zinc
 sous-titre:
 passe le zinc au tailleur de pierre pour débloquer toutes les formes copycats
 
 
-[de_copy_poutre]
-# tâche : obtenir copycats:copycat_beam x1
-# tâche : obtenir copycats:copycat_slab x1
-# après : de_zinc
-# note : poutre au tailleur de pierre ; 2 poutres font une dalle ; clic droit avec un bloc pour copier son apparence
-titre: Poutre et dalle copieuses
-sous-titre:
-poutre et dalle copieuses, clic droit avec un bloc pour voler son skin
-
-
-[de_copy_bloc]
-# tâche : obtenir copycats:copycat_block x1
-# tâche : obtenir copycats:copycat_fence x1
-# tâche : obtenir copycats:copycat_wall x1
-# après : de_copy_poutre
-# note : bloc : 2 dalles ; clôture, mur, porte, échelle au tailleur de pierre
-titre: Bloc, clôture et mur copieurs
-sous-titre:
-bloc, cloture et mur copycats pour cacher tes cables et murs bizarres
-
-
 [de_copy_panneau]
 # tâche : obtenir create:copycat_panel x1
 # tâche : obtenir create:copycat_step x1
-# après : de_copy_bloc
-# note : les deux formes d'origine de Create, convertibles depuis les formes de Copycats+
+# après : de_zinc
+# note : les deux formes de Create ; clic droit avec un bloc pour copier son apparence
 titre: Panneau et marche de Create
 sous-titre:
-panneau et marche de create, classiques et convertibles depuis copycats+
+panneau et marche de create
 
 
 [de_alliage]
@@ -445,16 +388,6 @@ phare et lampe d'andésite, éclaire ton atelier comme un stade de foot
 titre: Applique et bougeoir
 sous-titre:
 applique murale et bougeoir, fini les torches plantées n'importe ou wallah
-
-
-[de_lanterne_papier]
-# tâche : obtenir twigs:paper_lantern x1
-# tâche : obtenir twigs:lamp x1
-# après : de_debut
-# note : Twigs : torche entourée de 8 papiers ; lampe : 7 lingots de fer, torche, charbon
-titre: Lanterne en papier et lampe
-sous-titre:
-lanterne en papier et lampe twigs, lumière douce sans cramer ta déco
 
 
 [de_lampadaire]
@@ -638,57 +571,6 @@ assiette, tasse et pot en terre cuite pour dresser la table proprement
 titre: Trophée et moulures
 sous-titre:
 trophée d'ours et moulures en pierre, déco de chasseur du dimanche
-
-
-[de_marteau_meuble]
-# tâche : obtenir another_furniture:furniture_hammer x1
-# après : de_debut
-# note : Another Furniture : 2 planches, dalle de bois, 2 bâtons ; rôle non vérifié
-titre: Marteau à meubles
-sous-titre:
-le marteau d'another furniture pour ajuster tes meubles maison
-
-
-[de_af_chaise]
-# tâche : obtenir another_furniture:{bois}_chair x1 (Chaise (bois au choix))
-# tâche : obtenir another_furniture:{bois}_table x1 (Table (bois au choix))
-# tâche : obtenir another_furniture:{bois}_shelf x1 (Étagère (bois au choix))
-# après : de_debut
-# note : chaise : 3 planches, 2 bâtons ; table : 3 planches, 2 bâtons ; étagère : 3 planches, 1 bâton
-titre: Chaise, table et étagère
-sous-titre:
-chaise, table et étagère en plus pour varier un peu le mobilier
-
-
-[de_af_sofa]
-# tâche : obtenir another_furniture:{couleur}_sofa x1 (Canapé (couleur au choix))
-# tâche : obtenir another_furniture:{couleur}_stool x1 (Tabouret (couleur au choix))
-# tâche : obtenir another_furniture:{couleur}_tall_stool x1 (Tabouret haut (couleur au choix))
-# après : de_debut
-# note : sofa : 2 planches, 3 laines, 2 bâtons ; tabouret : 2 planches, laine, 2 bâtons
-titre: Sofa et tabourets
-sous-titre:
-sofa et tabourets de bar, manque plus que le comptoir a jus de pomme
-
-
-[de_af_rideau]
-# tâche : obtenir another_furniture:{couleur}_curtain x1 (Rideau (couleur au choix))
-# tâche : obtenir another_furniture:{bois}_shutter x1 (Volet (bois au choix))
-# après : de_debut
-# note : rideau : 2 bâtons sur 4 laines ; volet : 6 dalles de chêne
-titre: Rideaux et volets
-sous-titre:
-rideaux et volets pour fermer la baraque quand les voisins matent trop
-
-
-[de_af_lampe]
-# tâche : obtenir another_furniture:{couleur}_lamp x1 (Lampe (couleur au choix))
-# tâche : obtenir another_furniture:service_bell x1
-# après : de_debut
-# note : lampe : 3 laines, torche, bâton ; sonnette de comptoir : pépite sur 3 lingots de fer
-titre: Lampe et sonnette
-sous-titre:
-lampe de chevet et sonnette de comptoir, ding ding le client est roi
 
 
 [de_mf_porte]
@@ -1144,15 +1026,4 @@ lumière de jardin et ventilateur-plafonnier, classe dehors comme dedans
 titre: Cube à cadre lumineux
 sous-titre:
 cube a cadre lumineux, un bloc habillé qui éclaire tout seul sans torche
-
-
-[de_pierres_twigs]
-# tâche : obtenir twigs:rhyolite x1
-# tâche : obtenir twigs:schist x1
-# tâche : obtenir twigs:bloodstone x1
-# après : p_palier2
-# note : Twigs : 2 quartz du Nether + 2 sables rouges (rhyolite), 2 boules d'argile (schiste) ou 2 pépites de fer (pierre de sang)
-titre: Rhyolite, schiste et pierre de sang
-sous-titre:
-rhyolite, schiste et pierre de sang, trois nouveaux cailloux stylés au quartz
 

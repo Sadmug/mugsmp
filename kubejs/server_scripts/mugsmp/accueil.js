@@ -37,32 +37,3 @@ PlayerEvents.loggedIn(event => {
     tache.clear()
   })
 })
-
-// Le mod des familiers redonne son guide à la connexion, alors qu'il est déjà
-// dans le tome. On retire seulement les exemplaires arrivés depuis la dernière
-// déconnexion.
-const MUGSMP_ACCUEIL_GUIDE = 'alshanex_familiars:familiar_guide'
-
-function mugsmpAccueilGuides(joueur) {
-  let sac = joueur.inventory
-  let total = 0
-  for (let i = 0; i < sac.getContainerSize(); i++) {
-    let pile = sac.getItem(i)
-    if (String(pile.id) === MUGSMP_ACCUEIL_GUIDE) total += pile.getCount()
-  }
-  return total
-}
-
-PlayerEvents.loggedOut(event => {
-  event.player.persistentData.putInt('mugsmpGuides', mugsmpAccueilGuides(event.player))
-})
-
-PlayerEvents.loggedIn(event => {
-  let joueur = event.player
-  let serveur = event.server
-  let avant = joueur.persistentData.getInt('mugsmpGuides')
-  serveur.scheduleInTicks(20, () => {
-    let surplus = mugsmpAccueilGuides(joueur) - avant
-    if (surplus > 0) serveur.runCommandSilent('clear ' + joueur.username + ' ' + MUGSMP_ACCUEIL_GUIDE + ' ' + surplus)
-  })
-})

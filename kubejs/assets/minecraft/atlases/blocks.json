@@ -3,6 +3,270 @@
     {
       "type": "minecraft:filter",
       "pattern": {
+        "path": "^(entity|armor)/"
+      }
+    },
+    {
+      "type": "minecraft:filter",
+      "pattern": {
+        "namespace": "^(?!createnuclear$)",
+        "path": "^models/armor/"
+      }
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/conduit",
+      "prefix": "entity/conduit/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/bed",
+      "prefix": "entity/bed/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/chicken",
+      "prefix": "entity/chicken/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/hammock",
+      "prefix": "entity/hammock/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/sleeping_bag",
+      "prefix": "entity/sleeping_bag/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/shield",
+      "prefix": "entity/shield/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/shields",
+      "prefix": "entity/shields/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/snail",
+      "prefix": "entity/snail/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/banner/flags",
+      "prefix": "entity/banner/flags/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/gloomslate_pot",
+      "prefix": "entity/gloomslate_pot/"
+    },
+    {
+      "type": "minecraft:directory",
+      "source": "entity/block/plushie",
+      "prefix": "entity/block/plushie/"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "apothic_enchanting:entity/apothic_book"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "apothic_enchanting:entity/raven_book"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "artifacts:entity/mimic"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "block_factorys_bosses:entity/crate"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "computercraft:entity/pocket_computer_advanced"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "computercraft:entity/pocket_computer_colour"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "computercraft:entity/pocket_computer_frame"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "computercraft:entity/pocket_computer_light"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "computercraft:entity/pocket_computer_normal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "computercraft:entity/printout"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create:entity/blueprint_large"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create:entity/blueprint_medium"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create:entity/blueprint_small"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create:entity/coupling"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create:entity/logistics_hat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create:entity/train_hat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "createaddition:entity/liquid_hat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "createaddition:entity/soda_can"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "endermanoverhaul:entity/badlands/badlands_enderman"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "goety:entity/haunted_broom"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "grapplemod:entity/hook"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "grapplemod:entity/rope"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/blank"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_armor_body"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_armor_exoskeleton"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_armor_helmet"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_armor_modules"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_elytra"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_gravitational_modulator"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekasuit_player"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mekanism:entity/armor/mekatool"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/bell/bell_body"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/chest/normal"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/decorated_pot/decorated_pot_side"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enchanting_table_book"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/enderdragon/dragon_fireball"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/lead_knot"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/player/wide/steve"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "mowziesmobs:entity/grottol"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "numismatics:entity/tophat"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "securitycraft:entity/frame/noise_background"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "simulated:entity/diagram_large"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "simulated:entity/diagram_medium"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "simulated:entity/diagram_small"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "spell_engine:entity/spell_binding_book"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "twilightforest:entity/knightmetal_shield"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/elytra"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/shield_base"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "minecraft:entity/shield_base_nopattern"
+    },
+    {
+      "type": "minecraft:filter",
+      "pattern": {
         "namespace": "^yuushya$",
         "path": "^0extra_building_material/(preview/glowworm_high/.*|glowworm_high/(glowworm51_2_hilight|glowworm51_3_hilight|glowworm51_hilight|glowworm52_2_hilight|glowworm52_3|glowworm52_3_hilight|glowworm52_hilight))$"
       }

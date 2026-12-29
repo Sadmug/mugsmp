@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "P": {
+      "item": "tfmg:heavy_plate"
+    },
+    "A": {
+      "tag": "mekanism:alloys/reinforced"
+    },
+    "C": {
+      "item": "mekanism:electrolytic_core"
+    },
+    "X": {
+      "item": "mekanism:steel_casing"
+    }
+  },
+  "pattern": [
+    "PAP",
+    "XCX",
+    "PAP"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanismgenerators:gas_burning_generator"
+  }
+}

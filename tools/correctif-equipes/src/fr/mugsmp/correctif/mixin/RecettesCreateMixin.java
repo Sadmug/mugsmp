@@ -15,8 +15,8 @@ public abstract class RecettesCreateMixin {
     @Inject(method = "parseOriginalRecipe", at = @At("HEAD"), require = 0)
     private void mugsmp$avantLecture(JsonObject recette, ResourceLocation id, CallbackInfo ci) {
         switch (id.getNamespace()) {
-            case "modulargolems", "garnished", "fruitsdelight", "createframed", "create_sa",
-                 "create_vibrant_vaults", "createdieselgenerators" -> RecettesCreate.convertir(recette);
+            case "modulargolems", "fruitsdelight", "createframed", "create_sa",
+                 "create_vibrant_vaults" -> RecettesCreate.convertir(recette);
         }
     }
 }

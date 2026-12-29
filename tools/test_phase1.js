@@ -16,12 +16,22 @@ for (const coffre of ['simple_dungeon', 'shipwreck_treasure']) {
 let recipes
 let bloques = null
 const noop = () => {}
+// Réglages de Tom's Simple Storage, tels que le script les trouve en jeu.
+const toms = {invLinkBeaconLvl: 0}
+const reglagesToms = {get: () => toms, SERVER: {invLinkBeaconLvl: {get: () => 0}}}
+// Relics et Artifacts, réduits à ce que mugsmpReliques touche.
+const reliques = {chance: 0.2, mimics: 0.3}
+const classesReliques = {
+  'it.hurts.sskirillss.relics.init.RelicsConfigs': {LOOT_CONFIG: {setRelicGenChance: v => { reliques.chance = v }}},
+  'artifacts.Artifacts': {CONFIG: {general: {campsite: {mimicChance: {set: v => { reliques.mimics = v }}}}}}
+}
+const classe = bloquer => nom => nom === 'com.tom.storagemod.Config' ? reglagesToms : classesReliques[nom] || {bloquer}
 const hooks = new Proxy({}, {get: () => noop})
 const files = new Map()
 const scope = vm.createContext({
   global: Object.freeze({}), console, PlayerEvents: hooks, EntityEvents: hooks, LootJS: hooks,
   ServerEvents: {recipes: f => { recipes = f }, commandRegistry: noop, tick: noop, tags: noop, loaded: noop},
-  Java: {loadClass: () => ({bloquer: liste => { bloques = liste.split(' ').filter(Boolean) }})},
+  Java: {loadClass: classe(liste => { bloques = liste.split(' ').filter(Boolean) })},
   JsonIO: {
     read: k => structuredClone(files.get(k)),
     write: (k, v) => files.set(k, structuredClone(v))
@@ -29,6 +39,60 @@ const scope = vm.createContext({
 })
 for (const name of ['commun', 'ventes', 'paliers', 'pistes']) {
   vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + name + '.js', 'utf8'), scope)
+}
+
+// Reliques : rares.
+scope.mugsmpReliques()
+assert.deepEqual(reliques, {chance: 0.05, mimics: 0.1})
+
+// Un boss tué par un laser de Mekanism ne compte pas, un boss combattu compte.
+{
+  let mort = null
+  const disque = new Map()
+  const monde = vm.createContext({
+    global: Object.freeze({}), console, PlayerEvents: hooks, LootJS: hooks, ServerEvents: hooks,
+    EntityEvents: {death: f => { mort = f }, spawned: noop},
+    Item: {of: x => x}, Java: {loadClass: classe(noop)},
+    JsonIO: {read: k => structuredClone(disque.get(k)), write: (k, v) => disque.set(k, structuredClone(v))}
+  })
+  for (const name of ['commun', 'paliers']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + name + '.js', 'utf8'), monde)
+  const id = vm.runInContext('Object.keys(MUGSMP_SUIVIS)[0]', monde)
+  const vaincu = () => vm.runInContext('mugsmpEtat()', monde).boss[id] === true
+  const tuer = source => mort({
+    entity: {type: id, x: 0, y: 0, z: 0}, source: {getType: () => source}, server: {tell: noop},
+    level: {createEntity: () => ({setPosition: noop, mergeNbt: noop, spawn: noop})}
+  })
+  tuer('mekanism.laser')
+  assert.equal(vaincu(), false, 'laser compté')
+  tuer('player')
+  assert.equal(vaincu(), true, 'combat non compté')
+}
+// Vol avant le palier 4 : le balai d'EvilCraft fait descendre.
+{
+  const disque = new Map()
+  const monde = vm.createContext({
+    global: Object.freeze({}), console, PlayerEvents: hooks, LootJS: hooks, ServerEvents: hooks, EntityEvents: hooks,
+    Java: {loadClass: classe(noop)},
+    JsonIO: {read: k => structuredClone(disque.get(k)), write: (k, v) => disque.set(k, structuredClone(v))}
+  })
+  for (const name of ['commun', 'paliers']) vm.runInContext(fs.readFileSync(root + '/server_scripts/mugsmp/' + name + '.js', 'utf8'), monde)
+  const descend = type => {
+    let descendu = false
+    monde.pilote = {
+      isFallFlying: () => false, getVehicle: () => ({type}), isCreative: () => false, isSpectator: () => false,
+      level: {dimension: 'minecraft:overworld'}, stopRiding: () => { descendu = true }, stopFallFlying: noop,
+      potionEffects: {add: noop}, tell: noop
+    }
+    vm.runInContext('mugsmpGardeVol(pilote)', monde)
+    return descendu
+  }
+  for (const palier of [2, 3]) {
+    monde.mugsmpEcrire({palier, boss: {}})
+    assert.equal(descend('evilcraft:broom'), true, 'balai libre au palier ' + palier)
+    assert.equal(descend('minecraft:horse'), false, 'cheval bloqué')
+  }
+  monde.mugsmpEcrire({palier: 4, boss: {}})
+  assert.equal(descend('evilcraft:broom'), false, 'balai bloqué au palier 4')
 }
 const rules = vm.runInContext('MUGSMP_RECETTES', scope)
 for (let tier = 1; tier <= 4; tier++) {
@@ -47,6 +111,7 @@ for (let tier = 1; tier <= 4; tier++) {
   const monstres = vm.runInContext('MUGSMP_APPARITIONS', scope)
   assert.deepEqual(bloques, Object.keys(monstres).filter(k => Number(k) > tier).flatMap(k => [...monstres[k]]))
   assert(!bloques.some(m => m.startsWith('minecraft:')), 'le jeu de base reste libre')
+  assert.equal(toms.invLinkBeaconLvl, tier < 4 ? -1 : 0, 'liaisons à distance au palier ' + tier)
 }
 assert.deepEqual(bloques, [], 'tout apparaît au palier 4')
 // Draconic Evolution : ouvert seulement au palier 4 et par la commande.
@@ -116,9 +181,10 @@ const livre = {}
 const chapitres = root + '/../config/ftbquests/quests/chapters/'
 for (const nom of fs.readdirSync(chapitres)) {
   for (const [, tache] of fs.readFileSync(chapitres + nom, 'utf8').matchAll(/\{([^{}]*type: "kill"[^{}]*)\}/g)) {
+    // La commande du script finit la tâche d'un coup : une tâche à plusieurs victoires reste comptée par FTB Quests.
+    if (!/value: 1L/.test(tache)) continue
     const entite = tache.match(/entity: "([^"]+)"/)[1]
     ;(livre[entite] ||= []).push(tache.match(/id: "(\w+)"/)[1])
-    if (table[entite]) assert.match(tache, /value: 1L/)
   }
 }
 for (const boss of Object.keys(table)) assert.deepEqual([...table[boss]].sort(), (livre[boss] || []).sort(), boss)
@@ -314,11 +380,18 @@ console.log('Quêtes de boss :', Object.keys(table).length, 'boss,', pistes.leng
   const serveur = {tickCount: 0, players: [], tell: noop, runCommandSilent: noop}
   const creer = nom => ({
     username: nom, x: 0, y: 0, z: 0, vie: 6, level: {dimension: 'sol'}, server: serveur, tell: noop, isPlayer: () => true, isCreative: () => false, isSpectator: () => false,
-    isAlive: () => true, getHealth() { return this.vie }, setHealth(v) { this.vie = v }, getMaxHealth: () => 20, getAbsorptionAmount: () => 0, clearFire: noop, getKillCredit: () => null
+    isAlive: () => true, getHealth() { return this.vie }, setHealth(v) { this.vie = v }, getMaxHealth: () => 20, getAbsorptionAmount: () => 0, clearFire: noop, getKillCredit: () => null,
+    torse: null, getHeadArmorItem: () => null, getChestArmorItem() { return this.torse }, getLegsArmorItem: () => null, getFeetArmorItem: () => null
   })
   const [ana, bob] = [creer('ana'), creer('bob')]
   serveur.players = [ana, bob]
   const frapper = n => { const coup = {n, getEntity: () => bob, getSource: () => ({getType: () => 'player', getActual: () => ana}), getNewDamage: () => coup.n, setNewDamage: v => { coup.n = v }}; degats(coup); return coup.n }
+  // Une MekaSuit arrête tous les coups : pas de duel, que ce soit l'un ou l'autre qui la porte.
+  for (const porteur of [ana, bob]) {
+    porteur.torse = {id: 'mekanism:mekasuit_bodyarmor'}
+    assert.equal(monde.mugsmpDuelsProposer(ana, bob, 60), 0)
+    porteur.torse = {id: 'minecraft:netherite_chestplate'}
+  }
   assert.equal(monde.mugsmpDuelsProposer(ana, bob, 60), 1)
   assert.equal(monde.mugsmpDuelsRepondre(bob, true), 1)
   assert.equal(frapper(3), 0)

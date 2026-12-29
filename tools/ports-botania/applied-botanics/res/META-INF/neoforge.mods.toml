@@ -1,0 +1,43 @@
+modLoader="javafml"
+loaderVersion="[1,)"
+license="LGPL-3.0-or-later (code), CC BY-NC-SA 3.0 (assets)"
+
+[[mods]]
+modId="appbot"
+version="1.6.0-alpha.3+mugsmp.1"
+displayName="Applied Botanics"
+displayURL="https://github.com/ramidzkh/Applied-Botanics#readme"
+logoFile="logo.png"
+authors="ramidzkh"
+credits="Portage vers Botania Revived : MugSMP"
+description='''mana through ae2, what could go wrong
+
+Version modifiée par MugSMP pour Botania Revived (paquets velrondevs.botania), à partir de la 1.6.0-alpha.3 de ramidzkh. Ce n'est pas la version officielle : ne lui signalez pas ses bugs.
+Sources : https://github.com/Sadmug/mugsmp (tools/ports-botania/applied-botanics)
+Original : https://github.com/ramidzkh/Applied-Botanics'''
+
+[[mixins]]
+config="appbot.mixins.json"
+
+[[dependencies.appbot]]
+modId="neoforge"
+type="required"
+versionRange="[21.1.234,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.appbot]]
+modId="ae2"
+type="required"
+versionRange="[19.2.17,)"
+ordering="AFTER"
+side="BOTH"
+
+# Botania Revived se numérote 3.x ; la borne haute écarte aussi le Botania officiel (454...), dont les classes sont
+# dans d'autres paquets.
+[[dependencies.appbot]]
+modId="botania"
+type="required"
+versionRange="[3.0.10,4)"
+ordering="AFTER"
+side="BOTH"

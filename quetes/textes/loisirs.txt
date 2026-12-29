@@ -492,3 +492,68 @@ titre: Tome d'expérience
 sous-titre:
 stocke ton xp dans ce tome au cas ou tu passes l'arme a gauche
 
+
+[cc_debut]
+# tâche : obtenir chancecubes:chance_cube x1
+# note : 1 bloc de lapis + 8 lapis ; aussi posé dans la nature et dans le sol, dans les zones jamais explorées avant l'ajout du mod
+titre: Un cube de chance
+sous-titre:
+
+
+[cc_ouvrir]
+# tâche : Ouvrir un cube de chance (validée toute seule)
+# après : cc_debut
+# note : poser le cube puis le casser ; surprise bonne ou mauvaise au hasard, explosions comprises : à ouvrir loin des bases
+titre: Ouvrir son premier cube
+sous-titre:
+
+
+[cc_dix]
+# tâche : Ouvrir 10 cubes de chance (validée toute seule)
+# après : cc_ouvrir
+titre: Dix cubes ouverts
+sous-titre:
+
+
+[cc_scanner]
+# tâche : obtenir chancecubes:scanner x1
+# après : cc_pendentif
+# facultative
+# note : 4 lingots de fer + 4 verres + 1 pendentif de rang 1 ; montre la chance d'un cube avant de l'ouvrir
+titre: Scanner de cubes
+sous-titre:
+
+
+[cc_pendentif]
+# tâche : obtenir chancecubes:chance_pendant_tier1 x1
+# après : cc_ouvrir
+# facultative
+# note : 1 bloc de diamant + 4 blocs d'or + 4 blocs de lapis ; augmente la chance des cubes ouverts
+titre: Pendentif de chance
+sous-titre:
+
+
+[cc_soie]
+# tâche : obtenir chancecubes:silk_touch_pendant x1
+# après : cc_pendentif
+# facultative
+# note : 1 pendentif de rang 1 + 2 blocs de lapis + 6 ficelles ; ramasse un cube posé sans l'ouvrir
+titre: Pendentif de soie
+sous-titre:
+
+
+[cc_d20]
+# tâche : Ouvrir un dé à vingt faces (validée toute seule)
+# après : cc_ouvrir
+# note : plus rare que le cube, sans recette ; sa chance va d'un extrême à l'autre
+titre: Dé à vingt faces
+sous-titre:
+
+
+[cc_geant]
+# tâche : Ouvrir un cube géant (validée toute seule)
+# après : cc_dix
+# note : cube de 3 sur 3 sur 3 fait de cubes de chance ; ses surprises touchent une grande zone, à ouvrir très loin de tout
+titre: Cube géant
+sous-titre:
+

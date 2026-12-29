@@ -1,0 +1,300 @@
+# Textes du chapitre « ae2_avance » du livre de quêtes de MugSMP.
+#
+# Ce fichier est à vous. Après une modification :  python tools/build_quests.py
+#
+# Une section par quête : [clé], puis « titre: », « sous-titre: », puis le texte.
+# - sous-titre : la phrase courte affichée sous le titre (peut rester vide).
+# - une ligne vide sépare deux paragraphes ; une ligne qui commence par # est ignorée.
+# Les lignes « # tâche », « # après », « # facultative » et « # note » sont
+# réécrites par l'outil ; tout le reste est gardé tel quel.
+
+[chapitre:ae2_avance]
+titre: AE2 avancé
+sous-titre:
+
+
+[aea_acces]
+# tâche : obtenir ae2:wireless_access_point x1
+# après : p_palier4, aeq_commande
+# note : Relié au réseau par un câble. Portée de 16 blocs, plus avec des boosteurs sans fil. Prend 1 canal.
+titre: Le point d'accès sans fil
+sous-titre:
+branche-le sur ton réseau, il envoie tout ton stockage autour de lui
+ajoute des boosteurs dans sa case pour l'entendre de plus loin
+cache-le bien, le casser ou le déplacer coupe tous les terminaux qui y sont reliés
+
+
+[aea_booster]
+# tâche : obtenir ae2:wireless_booster x8
+# après : aea_acces
+# note : Jusqu'à 64 par point d'accès. Chacun augmente la portée et la consommation.
+titre: Les boosteurs sans fil
+sous-titre:
+jusqu'à soixante-quatre dans le même point d'accès, plus t'en mets plus ça porte loin et plus ça consomme
+
+
+[aea_terminal]
+# tâche : obtenir ae2:wireless_crafting_terminal x1
+# après : aea_acces
+# note : Se lie en le posant dans la case du point d'accès. Se recharge au chargeur.
+titre: Le terminal sans fil
+sous-titre:
+ton stockage et un établi dans la poche
+1. ouvre le point d'accès et pose le terminal dans la case de liaison
+2. récupère-le, il est lié à ton réseau
+3. recharge-le de temps en temps dans un chargeur
+
+
+[aea_universel]
+# tâche : obtenir ae2wtlib:wireless_universal_terminal x1
+# après : aea_terminal
+# note : ae2wtlib : fusionne à l'établi les terminaux sans fil de fabrication, d'encodage et d'accès aux modèles.
+titre: Le terminal universel
+sous-titre:
+mets tes différents terminaux sans fil ensemble à l'établi et ils n'en font plus qu'un
+
+
+[aea_aimant]
+# tâche : obtenir ae2wtlib:magnet_card x1
+# après : aea_terminal
+# facultative
+# note : À installer dans un terminal sans fil : attire les objets au sol, et peut les envoyer dans le réseau.
+titre: La carte magnétique
+sous-titre:
+dans ton terminal elle attire tout ce qui traîne par terre et peut l'envoyer direct dans le réseau
+
+
+[aea_carte_pont]
+# tâche : obtenir ae2wtlib:quantum_bridge_card x1
+# après : aea_universel, aea_quantique
+# facultative
+# note : ae2wtlib : le terminal reste connecté par une singularité quantique, sans limite de portée, même entre dimensions.
+titre: La carte pont quantique
+sous-titre:
+avec elle et une singularité ton terminal marche partout, même depuis une autre dimension
+
+
+[aea_infini]
+# tâche : obtenir aeinfinitybooster:infinity_card x1
+# après : aea_booster
+# note : Dans le point d'accès : portée infinie dans la dimension. Yeux de l'Ender, boosteurs, étoile du Nether, netherite.
+titre: Le boosteur de portée infinie
+sous-titre:
+un seul dans le point d'accès et toute la dimension est couverte, il demande une étoile du nether
+
+
+[aea_dimension]
+# tâche : obtenir aeinfinitybooster:dimension_card x1
+# après : aea_infini
+# facultative
+# note : 4 boosteurs infinis, 4 étoiles du Nether, 1 œil de l'Ender. Portée dans toutes les dimensions.
+titre: La carte dimensionnelle
+sous-titre:
+ton réseau accessible depuis le nether, l'end et le reste, prépare quelques withers
+
+
+[aea_singularite]
+# tâche : obtenir ae2:condenser x1
+# tâche : obtenir ae2:singularity x1
+# après : aea_acces
+# note : Condensateur de matière avec un composant de stockage dedans, réglé sur singularité : il faut lui donner 256 000 objets.
+titre: La singularité
+sous-titre:
+le condensateur écrase tout ce que tu lui donnes, mets un composant de stockage 64k dedans et règle-le sur singularité
+il lui faut 256 000 objets, alors branche-le sur ta génération de pierre
+
+
+[aea_quantique]
+# tâche : obtenir ae2:quantum_ring x8
+# tâche : obtenir ae2:quantum_link x1
+# après : aea_singularite
+# note : Anneau 3x3 : 8 anneaux et la chambre de lien au centre, un de chaque côté, avec une paire de singularités intriquées. Les deux côtés doivent être chargés.
+titre: Le pont quantique
+sous-titre:
+il relie deux bases, même dans deux dimensions
+1. construis un carré de huit anneaux avec la chambre au centre, à chaque bout
+2. pose par terre une singularité et une perle de l'ender réduite en poussière, puis fais-les exploser avec la petite tnt d'ae2, elle ne casse aucun bloc. ça te donne deux singularités jumelles
+3. mets-en une dans chaque chambre et alimente les deux côtés
+les deux bouts doivent rester chargés, donc réclame leurs chunks
+
+
+[aea_spatial]
+# tâche : obtenir ae2:spatial_io_port x1
+# tâche : obtenir ae2:spatial_pylon x8
+# tâche : obtenir ae2:spatial_storage_cell_2 x1
+# après : aea_quantique
+# facultative
+# note : Les pylônes dessinent un cube ; le port échange son contenu avec celui de la cellule. Consomme énormément d'énergie d'un coup.
+titre: Le stockage spatial
+sous-titre:
+les piliers dessinent un cube et le port range tout ce qu'il y a dedans dans un disque, bâtiment compris, prévois une grosse réserve d'énergie
+les blocs d'ae2 restent sur place
+
+
+[aea_256k]
+# tâche : obtenir ae2:item_storage_cell_256k x1
+# après : aea_acces, aeq_64k
+# note : Environ 2 millions d'objets d'un seul type, toujours 63 types.
+titre: Le disque 256k
+sous-titre:
+deux millions d'objets, le plus gros disque du mod de base et la porte d'entrée des disques géants
+
+
+[aea_mega_proc]
+# tâche : obtenir megacells:accumulation_processor x4
+# après : aea_256k, aea_singularite
+# note : MEGA Cells : matrice d'accumulation, lingot d'acier céleste et presse.
+titre: Le processeur d'accumulation
+sous-titre:
+mega cells ajoute son propre processeur, sa matrice se fabrique et l'acier céleste aussi, tout est dans jei
+
+
+[aea_mega_cell]
+# tâche : obtenir megacells:item_storage_cell_1m x1
+# après : aea_mega_proc
+# note : 1M, soit environ 8 millions d'objets d'un seul type.
+titre: Le premier disque MEGA
+sous-titre:
+un million d'octets, et ça continue jusqu'à 256 millions si tu t'ennuies
+
+
+[aea_mega_cpu]
+# tâche : obtenir megacells:mega_crafting_unit x1
+# tâche : obtenir megacells:1m_crafting_storage x1
+# après : aea_mega_proc
+# note : Blocs de processeur de fabrication de MEGA Cells. Le co-traitement MEGA vaut 4 unités.
+titre: Un processeur géant
+sous-titre:
+pour les commandes de plusieurs milliers d'objets, un seul bloc remplace tout un mur de stockage de fabrication
+
+
+[aea_mega_vrac]
+# tâche : obtenir megacells:bulk_item_cell x1
+# après : aea_mega_cell
+# facultative
+# note : Un seul type d'objet, quantité illimitée. Le filtre se règle à l'établi de cellules.
+titre: La cellule de vrac
+sous-titre:
+un seul type d'objet mais sans aucune limite, pour ta pierre ou ton fer
+
+
+[aea_ex_proc]
+# tâche : obtenir extendedae:concurrent_processor x4
+# après : aea_acces
+# note : ExtendedAE : circuit gravé avec sa propre matrice.
+titre: Le processeur concurrent
+sous-titre:
+extendedae a aussi son processeur, il débloque toutes les versions élargies des blocs que tu connais
+
+
+[aea_ex_fournisseur]
+# tâche : obtenir extendedae:ex_pattern_provider x1
+# après : aea_ex_proc
+# note : 36 modèles au lieu de 9.
+titre: Le fournisseur étendu
+sous-titre:
+trente-six recettes au lieu de neuf dans un seul bloc
+
+
+[aea_ex_assembleur]
+# tâche : obtenir extendedae:ex_molecular_assembler x1
+# après : aea_ex_fournisseur
+# note : 8 fabrications en même temps.
+titre: L'assembleur étendu
+sous-titre:
+il fait huit fabrications en même temps là où l'autre en faisait une
+
+
+[aea_matrice]
+# tâche : obtenir extendedae:assembler_matrix_frame x24
+# tâche : obtenir extendedae:assembler_matrix_pattern x1
+# tâche : obtenir extendedae:assembler_matrix_crafter x1
+# après : aea_ex_assembleur
+# note : Multibloc de 3x3x4 à 7x7x7 : châssis sur les arêtes, parois ou verre sur les faces, cœurs de modèles, de fabrication et de vitesse à l'intérieur.
+titre: La matrice d'assemblage
+sous-titre:
+une usine entière dans un cube
+1. fais une boîte d'au moins 3 sur 3 sur 4, les arêtes en châssis et les faces en paroi ou en verre
+2. remplis tout l'intérieur sans laisser de trou, avec au moins un cœur de modèles et un cœur de fabrication
+3. branche un câble sur une paroi, toutes tes recettes d'établi peuvent aller dedans
+
+
+[aea_ex_sansfil]
+# tâche : obtenir extendedae:wireless_connect x2
+# tâche : obtenir extendedae:wireless_tool x1
+# après : aea_ex_proc, aea_singularite
+# note : ExtendedAE : relie deux points du réseau sans câble, dans la même dimension.
+titre: Le connecteur sans fil
+sous-titre:
+deux boîtes liées avec l'outil et le réseau saute d'un bâtiment à l'autre sans câble
+
+
+[aea_plus]
+# tâche : obtenir extendedae_plus:4x_crafting_accelerator x1
+# après : aea_mega_cpu, aea_ex_proc
+# note : ExtendedAE Plus : co-traitement x4, puis x16, x64, x256 et x1024.
+titre: Le co-traitement multiplié
+sous-titre:
+chaque bloc vaut plusieurs unités de co-traitement, et chaque niveau se fabrique avec le précédent
+
+
+[aea_plus_radio]
+# tâche : obtenir extendedae_plus:wireless_transceiver x2
+# après : aea_quantique
+# facultative
+# note : ExtendedAE Plus : 8 anneaux quantiques et une chambre de lien. Relie plusieurs points par fréquence.
+titre: L'émetteur sans fil
+sous-titre:
+un maître et autant de récepteurs que tu veux sur la même fréquence, chacun demande huit anneaux quantiques
+un émetteur neuf n'est sur aucune fréquence. accroupi clic droit pour monter d'un cran, accroupi clic gauche pour redescendre, et prends-en une différente pour chaque réseau
+un clic droit normal le passe de maître à récepteur
+
+
+[aea_reaction]
+# tâche : obtenir advanced_ae:reaction_chamber x1
+# après : aea_quantique
+# note : Advanced AE : fabrique fluix, certus et alliage quantique en grande quantité, avec de l'eau et de l'énergie.
+titre: La chambre de réaction
+sous-titre:
+elle fait ton fluix et ton certus chargé par paquets, puis toute la suite d'advanced ae
+
+
+[aea_quantum_proc]
+# tâche : obtenir advanced_ae:quantum_processor x4
+# après : aea_reaction
+# note : Advanced AE : circuit gravé avec sa matrice, dans de la matière quantique.
+titre: Le processeur quantique
+sous-titre:
+la dernière famille de processeurs, il en faut pour l'ordinateur et l'armure
+
+
+[aea_ordinateur]
+# tâche : obtenir advanced_ae:quantum_core x1
+# tâche : obtenir advanced_ae:quantum_structure x8
+# après : aea_quantum_proc
+# note : Advanced AE : processeur de fabrication qui gère plusieurs commandes en même temps. Multibloc de 5x5x5 à 7x7x7, ou le cœur seul.
+titre: L'ordinateur quantique
+sous-titre:
+un seul processeur pour toutes tes commandes en même temps, garde-le dans des chunks réclamés pour ne pas perdre une commande en cours
+
+
+[aea_armure]
+# tâche : obtenir advanced_ae:quantum_chestplate x1
+# après : aea_quantum_proc
+# facultative
+# note : Advanced AE : armure à cartes (vol, vitesse, régénération), à recharger.
+titre: Le plastron quantique
+sous-titre:
+une armure à modules branchée sur ton réseau, avec une carte de vol si tu vises haut
+
+
+[aea_mana]
+# tâche : obtenir appbot:fluix_mana_pool x1
+# tâche : obtenir appbot:mana_cell_1k x1
+# après : aea_singularite
+# facultative
+# note : Applied Botanics, adapté à la Botania du pack : bassin relié au réseau et disques de mana.
+titre: Le mana dans le réseau
+sous-titre:
+un bassin branché sur ton réseau range le mana dans des disques, tes fleurs de botania alimentent toute la base
+

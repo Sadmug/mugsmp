@@ -1,5 +1,41 @@
 # MugSMP Saison 3
 
+## 29 décembre 2026 — Reliques, ceinture à outils, EvilCraft et cubes de chance
+
+- Relics : tes artefacts deviennent des reliques. Étudie-les avec Maj gauche dans l'inventaire, fais-les monter de niveau, et déclenche leurs pouvoirs avec la touche K. Une vingtaine de nouvelles reliques s'ajoutent.
+- Les reliques sont rares : environ un coffre de structure sur vingt, et moins de mimics.
+- Tool Belt : une ceinture qui range tes outils et tes armes, touche X. Elle s'agrandit à l'enclume avec des poches.
+- Accessoires : un emplacement de ceinture et un d'anneau en plus.
+- Structures : environ 40 % de plus, et 20 % de villages en plus, dans les zones pas encore explorées.
+- Les mouettes ne volent plus les lunchbox, ni rien qui contienne des objets.
+- Mods retirés : Create: New Age, Create: Diesel Generators, Create: Copycats+ et Observable, avec 83 quêtes. Leurs blocs posés, leurs objets et le contenu de leurs machines disparaissent : vide-les et remplace-les avant la mise à jour.
+- EvilCraft : du sang pour faire tourner tes machines, des esprits à enfermer, et un balai volant. La troisième promesse, le four spirituel, les masses et le bâton du nécromancien arrivent au palier 3.
+- Vol : le balai attend le palier 4, comme le reste.
+- Chance Cubes : casse un cube, récolte une surprise, bonne ou mauvaise. Ouvre-les loin des bases, certains explosent.
+- Tom's Simple Storage : tous tes coffres dans une seule fenêtre, avec une recherche et un établi. Il te faut du quartz et de la glowstone du Nether. La console avancée, qui s'ouvre de loin avec Alt+T, et la liaison entre deux bases arrivent au palier 4.
+- Livre de quêtes : un nouveau chapitre (EvilCraft), huit quêtes de cubes de chance et quinze quêtes de rangement.
+- Mods retirés : Spawn, Create: Garnished, Elytra Trims, It Takes a Pillage, Raided, Another Furniture et Rechiseled (avec son ciseau mécanique pour Create), avec leurs 17 quêtes. Pour varier les blocs, il reste les tables de Chipped. Leurs blocs posés, leurs objets, leurs animaux et le contenu de leurs meubles disparaissent : vide-les avant la mise à jour.
+- Le minerai sombre et les temples d'EvilCraft n'apparaissent que dans les zones pas encore explorées.
+
+## 29 décembre 2026 — Mekanism et Applied Energistics 2
+
+- Mekanism et Mekanism Generators : une usine moderne, reliée à Create par ses recettes. Le palier 2 donne l'infuseur, les premiers câbles, l'éolienne et le panneau solaire. Le palier 3 ouvre les machines qui doublent et triplent les minerais, et les usines. Le palier 4 ouvre la fission, la fusion, la téléportation, le mineur numérique, la MekaSuit et le Meka-Tool.
+- Applied Energistics 2 : tout ton stockage dans un seul réseau, qui fabrique à ta place. Le palier 2 donne le quartz, les presses et les processeurs. Le palier 3 ouvre le réseau et la fabrication automatique. Le palier 4 ouvre l'accès sans fil, les anneaux quantiques et les plus gros addons.
+- Applied Botanics : le mana de Botania se range dans le réseau AE2, au palier 4.
+- Livre de quêtes : quatre nouveaux chapitres, 178 quêtes, du premier lingot d'osmium jusqu'à l'antimatière et du premier cristal de certus jusqu'au stockage sans fil.
+- Mods retirés : Alshanex's Familiars, Fish of Thieves, Twigs, Storage Delight et Crate Delight, avec leurs 12 quêtes. Leurs blocs posés, leurs objets et le contenu de leurs meubles disparaissent : vide-les avant la mise à jour. Tes familiers partent aussi.
+- Doublons retirés : la récolte au clic droit, l'aperçu des boîtes de Shulker et la mangeoire viennent maintenant de Quark. Les anciennes mangeoires posées ou rangées disparaissent, avec ce qu'elles contiennent : vide-les avant. La nouvelle se fait avec 5 planches et 1 blé.
+- Coffres : les boutons de tri, le clic molette et les touches de transfert marchent comme avant. Dans un sac à dos ou un coffre Sophisticated ouvert, le clic molette ne trie plus tes propres poches : ouvre ton inventaire pour ça.
+- Livre de quêtes, nouveau chapitre « Défis » : 42 défis idiots et facultatifs, comme donner un million de blocs de terre, livrer 5 000 hamburgers ou courir un marathon. Chacun donne un chapeau.
+- L'osmium, le fluor et les météorites d'AE2 n'apparaissent que dans les zones pas encore explorées.
+- Plomb et uranium : un seul de chaque dans tout le pack. Ceux que tu as déjà posés ou rangés se convertissent tout seuls.
+- Touches : alt + y change le mode du jetpack ou de la MekaSuit, alt + ù ouvre les réglages des modules.
+- Mekanism et AE2 ne peuvent pas garder une zone chargée. Le chargement permanent passe toujours par la carte de FTB Chunks.
+- Mineur numérique, laser et carton de Mekanism : ils ne prennent ni les coffres d'une boutique, ni les générateurs de monstres. Un boss tué au laser ne laisse pas son butin unique.
+- Duels : pas de MekaSuit ni d'armure quantique, le duel est refusé ou annulé.
+- Convertisseur de TFMG : il donne trente-cinq fois moins de courant aux autres mods. Avant, un générateur et un moteur électrique suffisaient pour en avoir à l'infini.
+- Recettes qui créaient de la matière : fers à béton refondus, chaînes de fer, plastron et jambière de l'esprit du vent, bâtons de blaze pressés et bloc de redstone brute ne rendent plus davantage que ce qu'ils coûtent. Même chose pour les bâtons pressés, les perles de l'End recristallisées, le bois vivant et le bois rêvé recollés, et les dalles retaillées en blocs entiers.
+
 ## 25 décembre 2026 — Duels et fluidité
 
 - Guilde au spawn : un mur d'affiches et une réceptionniste ouvrent un écran avec les boss en 3D (lieu, conseil, prime). On prend la mission, on bat le boss, on revient valider. `/guilde` rappelle la mission en cours.

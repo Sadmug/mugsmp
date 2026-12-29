@@ -1,7 +1,7 @@
 {
  "nom": "deco",
  "repere": "Construire et décorer",
- "icone": "rechiseled:chisel",
+ "icone": "chipped:mason_table",
  "groupe": "artisan",
  "ordre": 40,
  "quetes": [
@@ -257,80 +257,6 @@
    ],
    "xp": 20,
    "note": "tailleur de pierre"
-  },
-  {
-   "cle": "de_ciseau",
-   "repere": "Le ciseau",
-   "icone": "rechiseled:chisel",
-   "x": 3,
-   "y": -9,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "item",
-     "rechiseled:chisel",
-     1
-    ]
-   ],
-   "xp": 20,
-   "forme": "octagon",
-   "taille": 1.5,
-   "note": "Rechiseled : un lingot de fer au-dessus d'un bâton"
-  },
-  {
-   "cle": "de_ciseler",
-   "repere": "Ciseler un bloc",
-   "icone": "minecraft:chiseled_stone_bricks",
-   "x": 5.5,
-   "y": -9,
-   "apres": [
-    "de_ciseau"
-   ],
-   "taches": [
-    [
-     "check"
-    ]
-   ],
-   "xp": 10,
-   "note": "clic droit avec le ciseau ouvre une interface : on y pose un bloc et on choisit une variante (pierre, bois, briques…) ; geste non vérifié dans les fichiers"
-  },
-  {
-   "cle": "de_connecte",
-   "repere": "Textures connectées",
-   "icone": "minecraft:polished_andesite",
-   "x": 7.5,
-   "y": -9,
-   "apres": [
-    "de_ciseler"
-   ],
-   "taches": [
-    [
-     "check"
-    ]
-   ],
-   "xp": 10,
-   "note": "chaque variante existe en version « _connecting » dont les textures se raccordent entre blocs voisins"
-  },
-  {
-   "cle": "de_ciseau_meca",
-   "repere": "Ciseau mécanique",
-   "icone": "rechiseledcreate:mechanical_chisel",
-   "x": 9.5,
-   "y": -9,
-   "apres": [
-    "de_connecte"
-   ],
-   "taches": [
-    [
-     "item",
-     "rechiseledcreate:mechanical_chisel",
-     1
-    ]
-   ],
-   "xp": 50,
-   "note": "Rechiseled Create : sans forme, carter d'andésite + ciseau ; cisèle automatiquement (fonctionnement non vérifié)"
   },
   {
    "cle": "de_macon",
@@ -655,69 +581,16 @@
     ]
    ],
    "xp": 20,
-   "note": "Copycats+ : toutes les formes se taillent dans un lingot de zinc au tailleur de pierre"
-  },
-  {
-   "cle": "de_copy_poutre",
-   "repere": "Poutre et dalle copieuses",
-   "icone": "copycats:copycat_beam",
-   "x": 5,
-   "y": -1,
-   "apres": [
-    "de_zinc"
-   ],
-   "taches": [
-    [
-     "item",
-     "copycats:copycat_beam",
-     1
-    ],
-    [
-     "item",
-     "copycats:copycat_slab",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "poutre au tailleur de pierre ; 2 poutres font une dalle ; clic droit avec un bloc pour copier son apparence"
-  },
-  {
-   "cle": "de_copy_bloc",
-   "repere": "Bloc, clôture et mur copieurs",
-   "icone": "copycats:copycat_block",
-   "x": 7,
-   "y": -1,
-   "apres": [
-    "de_copy_poutre"
-   ],
-   "taches": [
-    [
-     "item",
-     "copycats:copycat_block",
-     1
-    ],
-    [
-     "item",
-     "copycats:copycat_fence",
-     1
-    ],
-    [
-     "item",
-     "copycats:copycat_wall",
-     1
-    ]
-   ],
-   "xp": 30,
-   "note": "bloc : 2 dalles ; clôture, mur, porte, échelle au tailleur de pierre"
+   "note": "Le panneau et la marche de Create se taillent dans un lingot de zinc au tailleur de pierre"
   },
   {
    "cle": "de_copy_panneau",
    "repere": "Panneau et marche de Create",
    "icone": "create:copycat_panel",
-   "x": 9,
+   "x": 5,
    "y": -1,
    "apres": [
-    "de_copy_bloc"
+    "de_zinc"
    ],
    "taches": [
     [
@@ -732,7 +605,7 @@
     ]
    ],
    "xp": 20,
-   "note": "les deux formes d'origine de Create, convertibles depuis les formes de Copycats+"
+   "note": "les deux formes de Create ; clic droit avec un bloc pour copier son apparence"
   },
   {
    "cle": "de_alliage",
@@ -906,30 +779,6 @@
    ],
    "xp": 20,
    "note": "Supplementaries : applique = torche + 3 pépites de fer ; bougeoir = bougie sur lingot de fer"
-  },
-  {
-   "cle": "de_lanterne_papier",
-   "repere": "Lanterne en papier et lampe",
-   "icone": "twigs:paper_lantern",
-   "x": 5,
-   "y": 5,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "item",
-     "twigs:paper_lantern",
-     1
-    ],
-    [
-     "item",
-     "twigs:lamp",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "Twigs : torche entourée de 8 papiers ; lampe : 7 lingots de fer, torche, charbon"
   },
   {
    "cle": "de_lampadaire",
@@ -1364,140 +1213,6 @@
    ],
    "xp": 30,
    "note": "trophée d'ours : une morue crue entourée de 8 planches ; moulure d'angle : 5 pierres ; d'autres trophées demandent une tête de créature"
-  },
-  {
-   "cle": "de_marteau_meuble",
-   "repere": "Marteau à meubles",
-   "icone": "another_furniture:furniture_hammer",
-   "x": -3,
-   "y": -7,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "item",
-     "another_furniture:furniture_hammer",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "Another Furniture : 2 planches, dalle de bois, 2 bâtons ; rôle non vérifié"
-  },
-  {
-   "cle": "de_af_chaise",
-   "repere": "Chaise, table et étagère",
-   "icone": "another_furniture:oak_chair",
-   "x": -5,
-   "y": -7,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "choix",
-     "another_furniture:{bois}_chair",
-     1,
-     "Chaise (bois au choix)"
-    ],
-    [
-     "choix",
-     "another_furniture:{bois}_table",
-     1,
-     "Table (bois au choix)"
-    ],
-    [
-     "choix",
-     "another_furniture:{bois}_shelf",
-     1,
-     "Étagère (bois au choix)"
-    ]
-   ],
-   "xp": 20,
-   "note": "chaise : 3 planches, 2 bâtons ; table : 3 planches, 2 bâtons ; étagère : 3 planches, 1 bâton"
-  },
-  {
-   "cle": "de_af_sofa",
-   "repere": "Sofa et tabourets",
-   "icone": "another_furniture:white_sofa",
-   "x": -7,
-   "y": -7,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "choix",
-     "another_furniture:{couleur}_sofa",
-     1,
-     "Canapé (couleur au choix)"
-    ],
-    [
-     "choix",
-     "another_furniture:{couleur}_stool",
-     1,
-     "Tabouret (couleur au choix)"
-    ],
-    [
-     "choix",
-     "another_furniture:{couleur}_tall_stool",
-     1,
-     "Tabouret haut (couleur au choix)"
-    ]
-   ],
-   "xp": 30,
-   "note": "sofa : 2 planches, 3 laines, 2 bâtons ; tabouret : 2 planches, laine, 2 bâtons"
-  },
-  {
-   "cle": "de_af_rideau",
-   "repere": "Rideaux et volets",
-   "icone": "another_furniture:white_curtain",
-   "x": -9,
-   "y": -7,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "choix",
-     "another_furniture:{couleur}_curtain",
-     1,
-     "Rideau (couleur au choix)"
-    ],
-    [
-     "choix",
-     "another_furniture:{bois}_shutter",
-     1,
-     "Volet (bois au choix)"
-    ]
-   ],
-   "xp": 20,
-   "note": "rideau : 2 bâtons sur 4 laines ; volet : 6 dalles de chêne"
-  },
-  {
-   "cle": "de_af_lampe",
-   "repere": "Lampe et sonnette",
-   "icone": "another_furniture:white_lamp",
-   "x": -11,
-   "y": -7,
-   "apres": [
-    "de_debut"
-   ],
-   "taches": [
-    [
-     "choix",
-     "another_furniture:{couleur}_lamp",
-     1,
-     "Lampe (couleur au choix)"
-    ],
-    [
-     "item",
-     "another_furniture:service_bell",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "lampe : 3 laines, torche, bâton ; sonnette de comptoir : pépite sur 3 lingots de fer"
   },
   {
    "cle": "de_mf_porte",
@@ -2541,35 +2256,6 @@
    ],
    "xp": 40,
    "note": "FramedBlocks : cube à cadre entouré de 4 poudres de glowstone"
-  },
-  {
-   "cle": "de_pierres_twigs",
-   "repere": "Rhyolite, schiste et pierre de sang",
-   "icone": "twigs:rhyolite",
-   "x": 6,
-   "y": 13,
-   "apres": [
-    "p_palier2"
-   ],
-   "taches": [
-    [
-     "item",
-     "twigs:rhyolite",
-     1
-    ],
-    [
-     "item",
-     "twigs:schist",
-     1
-    ],
-    [
-     "item",
-     "twigs:bloodstone",
-     1
-    ]
-   ],
-   "xp": 40,
-   "note": "Twigs : 2 quartz du Nether + 2 sables rouges (rhyolite), 2 boules d'argile (schiste) ou 2 pépites de fer (pierre de sang)"
   }
  ],
  "rappels": [

@@ -14,11 +14,11 @@ sous-titre:
 
 
 [nu_uranium]
-# tâche : obtenir createnuclear:raw_uranium x8
-# note : Minerai d'uranium : Overworld, entre Y -63 et Y 16, le plus souvent en profondeur. Il lâche de l'uranium brut. Prérequis Create (autres chapitres) : roues de broyage, mélangeur, presse et bassin, ventilateur, déployeur, fabricateurs mécaniques, mécanisme de précision, laiton. Seul le contrôleur du réacteur est verrouillé au palier 4 : tout le reste se prépare avant.
+# tâche : obtenir mekanism:raw_uranium x8
+# note : Minerai d'uranium de Mekanism, le seul du pack : Overworld, entre Y -64 et Y 8, de plus en plus fréquent en descendant. Sert à Create Nuclear et à Mekanism. Il lâche de l'uranium brut. Prérequis Create (autres chapitres) : roues de broyage, mélangeur, presse et bassin, ventilateur, déployeur, fabricateurs mécaniques, mécanisme de précision, laiton. Seul le contrôleur du réacteur est verrouillé au palier 4 : tout le reste se prépare avant.
 titre: Uranium brut
 sous-titre:
-mine en profondeur entre y -63 et 16, tout le réacteur se prépare sauf le contrôleur palier 4
+mine en profondeur entre y -64 et 8, tout le réacteur se prépare sauf le contrôleur palier 4
 
 
 [nu_poudre]
@@ -86,11 +86,11 @@ quarante poudres d'uranium au mélangeur pour un seau destiné au coeur du réac
 
 [nu_th_brut]
 # tâche : obtenir createnuclear:raw_thorium x8
-# après : nu_uranium
-# note : Minerai de thorium de Create Nuclear : Overworld, entre Y -16 et Y 55. Différent du thorium de Create: New Age (chapitre Électricité). Aucune dépendance avec l'uranium.
+# après : nu_uranium, p_palier2
+# note : Roues de broyage (palier 2) sur de l'uranium brut : 35 % de chance de donner en plus 1 thorium brut (recette de minerais.js). Il n'y a plus de minerai de thorium.
 titre: Thorium brut
 sous-titre:
-le thorium de create nuclear entre y -16 et 55, à ne pas confondre avec new age
+plus besoin de le miner, passe ton uranium brut aux roues de broyage, une fois sur trois il lâche du thorium en plus
 
 
 [nu_th_poudre]

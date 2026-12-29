@@ -2530,6 +2530,405 @@
 				}
 			]
 		}
+		{
+			id: "5091C7A3AA6BCDF7"
+			x: -14.0d
+			y: 10.0d
+			icon: {
+				id: "chancecubes:chance_cube"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "05BB47F6E3CAE639"
+					type: "item"
+					item: {
+						id: "chancecubes:chance_cube"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "78B64D991D27CE09"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "00594B5A27D1A5B9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7BE60959D8069A51"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "55EB3B2D5D2ACDA0"
+			x: -11.0d
+			y: 10.0d
+			icon: {
+				id: "chancecubes:chance_cube"
+				count: 1
+			}
+			dependencies: [
+				"5091C7A3AA6BCDF7"
+			]
+			tasks: [
+				{
+					id: "0898767B08F92079"
+					type: "stat"
+					stat: "chancecubes:opened_chance_cube"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "672ABF3BF585BD7B"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "42F5A2310C5485B1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0CEC912957B8543B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3D57A753DED7A9E2"
+			x: -8.5d
+			y: 10.0d
+			icon: {
+				id: "chancecubes:chance_cube"
+				count: 1
+			}
+			dependencies: [
+				"55EB3B2D5D2ACDA0"
+			]
+			tasks: [
+				{
+					id: "1E6D8E38519C6739"
+					type: "stat"
+					stat: "chancecubes:opened_chance_cube"
+					value: 10
+				}
+			]
+			rewards: [
+				{
+					id: "7192B6CEBCC12BD1"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "2A3B1CC8C3A5EA85"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "560CF7488CB4B2FC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3EDC8EE07ABF8284"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "02AF73EAEA7A7B95"
+			x: -8.5d
+			y: 12.0d
+			icon: {
+				id: "chancecubes:scanner"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5FD0AC8D63FB91EB"
+			]
+			tasks: [
+				{
+					id: "00E13EB8E72DB9FC"
+					type: "item"
+					item: {
+						id: "chancecubes:scanner"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1B6C798E50ACF7CC"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "68C30458BE9C2A73"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "303188A2E1652E1B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5FD0AC8D63FB91EB"
+			x: -11.0d
+			y: 12.0d
+			icon: {
+				id: "chancecubes:chance_pendant_tier1"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"55EB3B2D5D2ACDA0"
+			]
+			tasks: [
+				{
+					id: "50166022C1A2B812"
+					type: "item"
+					item: {
+						id: "chancecubes:chance_pendant_tier1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3C58F55E6A561F4C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "24C7F573649A6232"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4354CA89138EA7C2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "75FDC679A8DC4AE2"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7014F1ED99883421"
+			x: -6.0d
+			y: 12.0d
+			icon: {
+				id: "chancecubes:silk_touch_pendant"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"5FD0AC8D63FB91EB"
+			]
+			tasks: [
+				{
+					id: "01E18D1FD10C45CC"
+					type: "item"
+					item: {
+						id: "chancecubes:silk_touch_pendant"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2EECE8F10C9469AB"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "6DAEA48BA2E883E2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "7FBD8FE127C7B2D0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "196E2C0197E8B386"
+			x: -6.0d
+			y: 10.0d
+			icon: {
+				id: "chancecubes:chance_icosahedron"
+				count: 1
+			}
+			dependencies: [
+				"55EB3B2D5D2ACDA0"
+			]
+			tasks: [
+				{
+					id: "6B4E99CCE0B538DD"
+					type: "stat"
+					stat: "chancecubes:opened_d20"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "7B3DE2788957F842"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "6A68DE2803A440B6"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0FEB6343B3FD6B22"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "133F57DD2169FEAF"
+			x: -3.5d
+			y: 10.0d
+			icon: {
+				id: "chancecubes:giant_chance_cube"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"3D57A753DED7A9E2"
+			]
+			tasks: [
+				{
+					id: "3422038C5E792AE1"
+					type: "stat"
+					stat: "chancecubes:opened_giant_chance_cube"
+					value: 1
+				}
+			]
+			rewards: [
+				{
+					id: "279091A7567FB8F3"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "6C2D521C9F34D6FC"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "79BF5772C0A0BD42"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "5C303CA64B3C360A"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 7152474896994359354L
+				}
+			]
+		}
 	]
 	quest_links: [
 		{

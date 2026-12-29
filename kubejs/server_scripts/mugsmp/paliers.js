@@ -75,6 +75,9 @@ const MUGSMP_RECETTES = {
     { output: 'tfmg:coke_oven' },
     { output: 'tfmg:blast_furnace_output' },
     { output: 'tfmg:blast_stove' },
+    // Create Nuclear et Big Cannons : le même acier, sans four
+    { id: 'createnuclear:mixing/steel' },
+    { id: 'createbigcannons:mixing/alloy_steel' },
     // Create : le brûleur vide capture aussi un blaze sur un générateur de surface
     { output: 'create:empty_blaze_burner' },
     // Crafts & Additions : électricité
@@ -114,7 +117,11 @@ const MUGSMP_RECETTES = {
     // Hostile Neural Networks : la simulation. Entraîner un modèle à la main reste libre.
     { output: 'hostilenetworks:sim_chamber' },
     // Alex's Caves : la foreuse magnétique mine toute seule, comme celles de Create
-    { output: 'alexscaves:quarry' }
+    { output: 'alexscaves:quarry' },
+    // Mekanism et Applied Energistics 2 : les premières machines
+    { output: /^mekanism:(steel_casing|metallurgic_infuser)$/ },
+    { output: /^mekanismgenerators:(heat|wind|solar)_generator$/ },
+    { output: /^ae2:(charger|inscriber|growth_accelerator)$/ }
   ],
   3: [
     // Table d'enchantement : le palier 2 s'arrête à la puissance 65
@@ -123,22 +130,6 @@ const MUGSMP_RECETTES = {
     { id: 'apothic_enchanting:soul_touched_deepshelf' },
     { id: 'apothic_enchanting:echoing_sculkshelf' },
     { id: 'apothic_enchanting:soul_touched_sculkshelf' },
-    // Diesel Generators
-    { output: 'createdieselgenerators:diesel_engine' },
-    { output: 'createdieselgenerators:large_diesel_engine' },
-    { output: 'createdieselgenerators:huge_diesel_engine' },
-    { output: 'createdieselgenerators:distillation_controller' },
-    { output: 'createdieselgenerators:pumpjack_crank' },
-    // Create: New Age
-    { output: 'create_new_age:generator_coil' },
-    { output: 'create_new_age:basic_energiser' },
-    { output: 'create_new_age:advanced_energiser' },
-    { output: 'create_new_age:reinforced_energiser' },
-    { output: 'create_new_age:basic_motor' },
-    { output: 'create_new_age:advanced_motor' },
-    { output: 'create_new_age:reinforced_motor' },
-    { output: 'create_new_age:reactor_casing' },
-    { output: 'create_new_age:stirling_engine' },
     // Big Cannons
     { output: 'createbigcannons:cannon_mount' },
     { output: 'createbigcannons:fixed_cannon_mount' },
@@ -200,7 +191,40 @@ const MUGSMP_RECETTES = {
     { output: 'alexscaves:extinction_spear' },
     { output: 'alexscaves:dreadbow' },
     { output: 'alexscaves:ominous_catalyst' },
-    { output: 'alexscaves:nuclear_furnace_component' }
+    { output: 'alexscaves:nuclear_furnace_component' },
+    // Mekanism : les machines qui multiplient les minerais. Le palier 2 garde l'infuseur,
+    // les câbles et tuyaux de base, le chauffage, l'éolienne et le petit panneau solaire.
+    { output: /^mekanism:(crusher|enrichment_chamber|energized_smelter|precision_sawmill|osmium_compressor|combiner|purification_chamber|electrolytic_separator|rotary_condensentrator|pressurized_reaction_chamber|formulaic_assemblicator|nutritional_liquifier|painting_machine|pigment_(extractor|mixer)|thermal_evaporation_.+|resistive_heater|fuelwood_heater|fluidic_plenisher)$/ },
+    { output: /^mekanism:(basic|advanced|elite)_(tier_installer|.+_factory|induction_(cell|provider))$/ },
+    { output: /^mekanism:(induction_(casing|port)|dynamic_(tank|valve))$/ },
+    { output: /^mekanism:(advanced|elite)_(control_circuit|universal_cable|mechanical_pipe|pressurized_tube|logistical_transporter|thermodynamic_conductor|energy_cube|fluid_tank|chemical_tank|bin)$/ },
+    { output: /^mekanism:(alloy_(reinforced|atomic)|upgrade_.+)$/ },
+    { output: /^mekanism:(cardboard_box|atomic_disassembler|electric_bow|scuba_(mask|tank)|free_runners(_armored)?)$/ },
+    { output: /^mekanismgenerators:(advanced_solar_generator|bio_generator|gas_burning_generator)$/ },
+    // Obsidienne et pierre lumineuse raffinées : la fonderie de Tinkers les coulait sans machine
+    { output: /^mekanism:ingot_refined_(obsidian|glowstone)$/ },
+    { id: /^modernfoundry:(compat\/refined_(obsidian|glowstone)_ingot|smeltery\/alloys\/molten_refined_(obsidian|glowstone))$/ },
+    // Applied Energistics 2 : le réseau. Le palier 2 garde le quartz, les presses, les
+    // processeurs, le chargeur et les câbles.
+    { output: /^ae2:(chest|drive|controller|(cable_)?energy_acceptor|(dense_)?energy_cell|vibration_chamber|crystal_resonance_generator|(cable_)?interface|(cable_)?pattern_provider|molecular_assembler|crafting_(unit|accelerator|monitor|terminal)|(1|4|16|64)k_crafting_storage|io_port|cell_workbench|flawless_budding_quartz|(formation|annihilation)_(core|plane)|(import|export|storage)_bus|.*level_emitter|.*toggle_bus|(pattern_(access|encoding)_)?terminal|(storage|conversion)_monitor|.+_p2p_tunnel|(portable_)?(item|fluid)_(storage_)?cell_(1|4|16|64)k|cell_component_(1|4|16|64)k|(item|fluid)_cell_housing|view_cell|blank_pattern|.+_card|network_tool)$/ },
+    // Ses addons : flux, produits chimiques, énergie cinétique, demandes, cuisine et tunnels
+    { mod: 'appflux' },
+    { mod: 'appmek' },
+    { mod: 'appliedcreate' },
+    { mod: 'merequester' },
+    { mod: 'ae2importexportcard' },
+    { mod: 'appliedcooking' },
+    { mod: 'betterp2p' },
+    { mod: 'createstockbridge' },
+    { output: /^createappliedkinetics:(me_proxy|energy_provider)$/ },
+    // EvilCraft : la troisième promesse ouvre les infusions les plus fortes (garmonbozia, têtes de
+    // wither). L'orbe chargé par la foudre sert aux deux masses et au bâton de nécromancien.
+    { id: 'evilcraft:crafting/promise_tier_3' },
+    { id: 'evilcraft:environmental_accumulator/inverted_potentia_empowered' },
+    { output: /^evilcraft:(mace_of_distortion|mace_of_destruction|necromancer_staff)$/ },
+    // Le four spirituel donne le butin d'une créature sans combat, le réanimateur son œuf
+    { output: 'evilcraft:spirit_furnace' },
+    { output: 'evilcraft:spirit_reanimator' }
   ],
   4: [
     // Table d'enchantement : le palier 3 s'arrête à la puissance 80
@@ -231,6 +255,8 @@ const MUGSMP_RECETTES = {
     { output: 'charms:levitation_charm' },
     // DeepNull : cette amélioration partage le contenu à distance, comme le stockage sans fil d'Occultism
     { output: 'deepnullreforged:ender_upgrade' },
+    // Tom's Simple Storage : la console ouverte de loin. La console simple (16 blocs) reste libre.
+    { output: 'toms_storage:adv_wireless_terminal' },
     // Tinkers' Construct : tout ce qui fait planer, la copie d'élytre et l'outil incassable
     { id: 'modernfoundry:tools/armor/slimelytra' },
     { id: 'modernfoundry:tools/building/elytra_copying' },
@@ -248,7 +274,32 @@ const MUGSMP_RECETTES = {
     { output: 'alexscaves:nuclear_bomb' },
     { output: 'alexscaves:tremorzilla_egg' },
     // Alex's Mobs : la table échange un objet contre un autre
-    { output: 'alexsmobs:transmutation_table' }
+    { output: 'alexsmobs:transmutation_table' },
+    // Mekanism : téléportation, stockage à distance et mineur numérique. Le noyau est
+    // verrouillé lui-même : l'End ouvre au palier 3 et donne déjà des carapaces de shulker.
+    { output: /^mekanism:ultimate_.+$/ },
+    { output: /^mekanism:(teleportation_core|teleporter|teleporter_frame|portable_teleporter|quantum_entangloporter|(portable_)?qio_.+|digital_miner|robit|chargepad)$/ },
+    // MekaSuit, Meka-Tool et tout ce qui vole ou tue de loin
+    { output: /^mekanism:(jetpack(_armored)?|hdpe_elytra|flamethrower|meka_tool|mekasuit_.+|module_.+|modification_station|laser|laser_amplifier|laser_tractor_beam|seismic_vibrator)$/ },
+    // Minerais multipliés par quatre et par cinq, chimie lourde et antimatière
+    { output: /^mekanism:(chemical_(infuser|oxidizer|injection_chamber|dissolution_chamber|washer|crystallizer)|.+_injecting_factory|isotopic_centrifuge|solar_neutron_activator|antiprotonic_nucleosynthesizer|sps_.+|supercharged_coil|boiler_.+|superheating_element|pressure_disperser)$/ },
+    // Mekanism Generators : fission, turbine et fusion
+    { output: /^mekanismgenerators:(fission_.+|control_rod_assembly|fusion_.+|reactor_glass|hohlraum|laser_focus_matrix|turbine_.+|rotational_complex|electromagnetic_coil|saturating_condenser|module_.+)$/ },
+    // Applied Energistics 2 : accès à distance, anneaux quantiques, stockage spatial et canon
+    { output: /^ae2:(condenser|matter_cannon|wireless_.+|quantum_(ring|link)|spatial_.+|256k_crafting_storage|.+_256k)$/ },
+    // Ses addons les plus forts, et les très grandes cellules des autres
+    { mod: 'ae2wtlib' },
+    { mod: 'extendedae' },
+    { mod: 'extendedae_plus' },
+    { mod: 'appbot' },
+    { mod: 'megacells' },
+    { mod: 'advanced_ae' },
+    { mod: 'aeinfinitybooster' },
+    { mod: 'applieddelight' },
+    { output: /^megacells:.+$/ },
+    { output: /^(appmek|appflux|appliedcreate|merequester):(.*(256k|1m|4m|16m|64m|256m)(_.+)?|wireless_.+)$/ },
+    // EvilCraft : le balai volant. Ses pièces se fabriquent avant, l'assemblage attend ce palier.
+    { id: 'evilcraft:special/combine_broom_part' }
   ]
 }
 
@@ -302,6 +353,7 @@ function mugsmpEtat() {
 function mugsmpEcrire(etat) {
   mugsmpComGarder(MUGSMP_ETAT, { palier: etat.palier, boss: etat.boss, draconic: etat.draconic })
   mugsmpApparitions(etat.palier)
+  mugsmpLiaisons(etat.palier)
 }
 
 // Liste des boss qu'il reste à vaincre pour ouvrir le palier.
@@ -401,6 +453,8 @@ EntityEvents.death(event => {
   let id = String(event.entity.type)
   let suivi = MUGSMP_SUIVIS[id]
   if (!suivi) return
+  // Un laser de Mekanism tue un boss tout seul : il faut le combattre.
+  if (event.source && String(event.source.getType()) === 'mekanism.laser') return
   let etat = mugsmpEtat()
   if (etat.boss[id]) return
   etat.boss[id] = true
@@ -507,8 +561,37 @@ function mugsmpApparitions(palier) {
   }
 }
 
+// Tom's Simple Storage : deux connecteurs de câble posés contre une balise relient des coffres
+// à distance, même entre dimensions. Coupé avant le palier 4, puis rendu au réglage du mod.
+const MUGSMP_LIAISONS_PALIER = 4
+
+function mugsmpLiaisons(palier) {
+  try {
+    let reglages = Java.loadClass('com.tom.storagemod.Config')
+    reglages.get().invLinkBeaconLvl = palier >= MUGSMP_LIAISONS_PALIER ? reglages.SERVER.invLinkBeaconLvl.get() : -1
+  } catch (erreur) {
+    console.error('MugSMP : liaisons à distance de Tom\'s Simple Storage non réglées. ' + erreur)
+  }
+}
+
+// Reliques de Relics et d'Artifacts. Elles ne sortent que des coffres de structure et des mimics.
+// Relics en mettait dans un coffre sur cinq, et Artifacts un mimic dans trois campements sur dix.
+const MUGSMP_RELIQUES_CHANCE = 0.05
+const MUGSMP_RELIQUES_MIMICS = 0.1
+
+function mugsmpReliques() {
+  try {
+    Java.loadClass('it.hurts.sskirillss.relics.init.RelicsConfigs').LOOT_CONFIG.setRelicGenChance(MUGSMP_RELIQUES_CHANCE)
+    Java.loadClass('artifacts.Artifacts').CONFIG.general.campsite.mimicChance.set(MUGSMP_RELIQUES_MIMICS)
+  } catch (erreur) {
+    console.error('MugSMP : rareté des reliques non réglée. ' + erreur)
+  }
+}
+
 ServerEvents.loaded(event => {
   mugsmpApparitions(mugsmpEtat().palier)
+  mugsmpLiaisons(mugsmpEtat().palier)
+  mugsmpReliques()
 })
 
 EntityEvents.spawned(event => {
@@ -531,17 +614,23 @@ ServerEvents.tick(event => {
   serveur.runCommandSilent('execute in minecraft:overworld run enhancedcelestials2core setLunarEvent enhancedcelestials2core:default')
 })
 
-// Élytre : retirée du torse et rendue dans l'inventaire tant que le palier
-// n'est pas ouvert.
+// Élytre, jetpack et armures volantes : retirés du torse et rendus dans l'inventaire
+// tant que le palier n'est pas ouvert.
+const MUGSMP_TORSES_VOLANTS = [
+  'mekanism:jetpack', 'mekanism:jetpack_armored', 'mekanism:mekasuit_bodyarmor', 'advanced_ae:quantum_chestplate'
+]
+
 function mugsmpElytre(joueur) {
   if (joueur.isCreative() || joueur.isSpectator()) return
   let torse = joueur.getChestArmorItem()
-  if (!torse || String(torse.id).indexOf('elytra') < 0) return
+  if (!torse) return
+  let id = String(torse.id)
+  if (id.indexOf('elytra') < 0 && MUGSMP_TORSES_VOLANTS.indexOf(id) < 0) return
   if (mugsmpEtat().palier >= MUGSMP_ELYTRE_PALIER) return
   let copie = torse.copy()
   joueur.setChestArmorItem('minecraft:air')
   joueur.give(copie)
-  joueur.tell('[MugSMP] L\'élytre ne se porte qu\'à partir du palier ' + MUGSMP_ELYTRE_PALIER + '.')
+  joueur.tell('[MugSMP] ' + (id.indexOf('elytra') < 0 ? 'Cet équipement' : 'L\'élytre') + ' ne se porte qu\'à partir du palier ' + MUGSMP_ELYTRE_PALIER + '.')
 }
 
 // Potion de vol (Apothic Attributes) : elle se brasse dès l'End. Son effet est
@@ -559,9 +648,10 @@ ServerEvents.tags('item', event => {
 })
 
 // Tout le reste de ce qui vole avant ce palier : plastron « Ailé » d'Apotheosis,
-// sort des ailes d'ange, pégase, subterranodon, endergrade, et grande abeille hors de la Bumblezone.
+// sort des ailes d'ange, pégase, subterranodon, endergrade, balai d'EvilCraft, et grande abeille hors de la Bumblezone.
 const MUGSMP_MONTURES_VOLANTES = [
-  'mobs_of_mythology:pegasus', 'the_bumblezone:beehemoth', 'alexscaves:subterranodon', 'alexsmobs:endergrade'
+  'mobs_of_mythology:pegasus', 'the_bumblezone:beehemoth', 'alexscaves:subterranodon', 'alexsmobs:endergrade',
+  'evilcraft:broom'
 ]
 
 function mugsmpGardeVol(joueur) {

@@ -21,6 +21,7 @@ appel absent | com/dsvv/cbcat/cannon/twin_autocannon/TwinAutocannonBreechBlockEn
 appel absent | com/dsvv/cbcat/cannon/twin_autocannon/TwinAutocannonBreechBlockEntity -> net/minecraft/world/item/ItemStack.of(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/world/item/ItemStack;
 appel absent | com/dsvv/cbcat/cannon/twin_autocannon/TwinAutocannonBreechBlockEntity -> net/minecraft/world/item/ItemStack.save(Lnet/minecraft/nbt/CompoundTag;)Lnet/minecraft/nbt/CompoundTag;
 appel absent | com/dsvv/cbcat/cannon/twin_autocannon/contraption/MountedTwinAutocannonContraption -> rbasamoyai/createbigcannons/cannon_control/ControlPitchContraption.onRecoil(Lnet/minecraft/world/phys/Vec3;Lcom/simibubi/create/content/contraptions/AbstractContraptionEntity;)V
+appel absent | com/extendedae_plus/datagen/CrafterRecipe -> net/pedroksl/advanced_ae/common/definitions/AAEFluids.QUANTUM_INFUSIONLnet/pedroksl/advanced_ae/common/definitions/FluidDefinition;
 appel absent | com/formdev/flatlaf/ui/FlatArrowButton -> com/formdev/flatlaf/ui/FlatArrowButton.addMouseListener(Ljava/awt/event/MouseListener;)V
 appel absent | com/formdev/flatlaf/ui/FlatComboBoxUI -> com/formdev/flatlaf/ui/FlatComboBoxUI.listBoxLjavax/swing/JList;
 appel absent | com/formdev/flatlaf/ui/FlatComboBoxUI$FlatComboPopup -> com/formdev/flatlaf/ui/FlatComboBoxUI$FlatComboPopup.listLjavax/swing/JList;
@@ -40,6 +41,7 @@ appel absent | com/formdev/flatlaf/ui/FlatTreeUI -> com/formdev/flatlaf/ui/FlatT
 appel absent | com/formdev/flatlaf/ui/FlatWindowResizer$DragBorderComponent -> com/formdev/flatlaf/ui/FlatWindowResizer$DragBorderComponent.addMouseListener(Ljava/awt/event/MouseListener;)V
 appel absent | com/formdev/flatlaf/ui/FlatWindowResizer$DragBorderComponent -> com/formdev/flatlaf/ui/FlatWindowResizer$DragBorderComponent.addMouseMotionListener(Ljava/awt/event/MouseMotionListener;)V
 appel absent | com/hypherionmc/craterlib/libs/kyori/adventure/util/UTF8ResourceBundleControl -> com/hypherionmc/craterlib/libs/kyori/adventure/util/UTF8ResourceBundleControl.toBundleName(Ljava/lang/String;Ljava/util/Locale;)Ljava/lang/String;
+appel absent | com/loliball/appliedcreate/cannon/MEBlueprintCannonBlockEntity -> com/simibubi/create/foundation/utility/BlockHelper.prepareBlockEntityData(Lnet/minecraft/world/level/block/state/BlockState;Lnet/minecraft/world/level/block/entity/BlockEntity;)Lnet/minecraft/nbt/CompoundTag;
 appel absent | com/natamus/collective/fabric/services/FabricTeleportHelper -> net/minecraft/server/MinecraftServer.method_3847(Lnet/minecraft/class_5321;)Lnet/minecraft/class_3218;
 appel absent | com/natamus/collective/forge/services/ForgeToolFunctionsHelper -> net/minecraft/world/item/ItemStack.canPerformAction(Lnet/minecraftforge/common/ToolAction;)Z
 appel absent | com/natamus/collective_common_fabric/cmds/CommandCollectiveConfig -> net/minecraft/server/MinecraftServer.method_30611()Lnet/minecraft/class_5455$class_6890;
@@ -77,6 +79,7 @@ appel absent | com/simibubi/create/compat/jei/category/SequencedAssemblyCategory
 appel absent | com/simibubi/create/content/kinetics/deployer/ManualApplicationRecipe -> net/minecraft/core/NonNullList.subList(II)Ljava/util/List;
 appel absent | com/supermartijn642/connectedglass/data/CGModelGenerator -> com/supermartijn642/core/generator/ModelGenerator$ElementBuilder.shape(FFIFFF)Lcom/supermartijn642/core/generator/ModelGenerator$ElementBuilder;
 appel absent | com/talhanation/smallships/world/inventory/ContainerUtility -> com/talhanation/smallships/world/inventory/neoforge/ContainerUtilityImpl.openCannonMenu(Lnet/minecraft/world/entity/player/Player;Lcom/talhanation/smallships/world/entity/cannon/GroundCannonEntity;)V
+appel absent | com/tom/storagemod/emi/EmiTransferHandler -> net/minecraft/core/NonNullList.subList(II)Ljava/util/List;
 appel absent | com/twelvemonkeys/imageio/ImageReaderBase$ImageLabel -> com/twelvemonkeys/imageio/ImageReaderBase$ImageLabel.addMouseListener(Ljava/awt/event/MouseListener;)V
 appel absent | dev/kostromdan/mods/crash_assistant/app/gui/ControlPanel -> dev/kostromdan/mods/crash_assistant/app/gui/ControlPanel$UploadAllButton.addActionListener(Ljava/awt/event/ActionListener;)V
 appel absent | dev/kostromdan/mods/crash_assistant/app/gui/FilesRemover -> dev/kostromdan/mods/crash_assistant/app/gui/FilesRemover$Model.addTableModelListener(Ljavax/swing/event/TableModelListener;)V
@@ -104,6 +107,12 @@ appel absent | dev/xkmc/fruitsdelight/compat/create/CreateRecipeGen -> com/simib
 appel absent | dev/xkmc/fruitsdelight/compat/create/CreateRecipeGen -> com/simibubi/create/content/processing/recipe/ProcessingRecipeBuilder.withFluidIngredients([Lcom/simibubi/create/foundation/fluid/FluidIngredient;)Lcom/simibubi/create/content/processing/recipe/ProcessingRecipeBuilder;
 appel absent | dev/xkmc/l2tabs/compat/jei/GuiProperties -> mezz/jei/common/platform/IPlatformScreenHelper.getBookArea(Lnet/minecraft/client/gui/screens/recipebook/RecipeUpdateListener;)Lmezz/jei/common/util/ImmutableRect2i;
 appel absent | fabric/nl/requios/effortlessbuilding/AllIcons -> com/mojang/blaze3d/systems/RenderSystem.setShaderTexture(ILnet/minecraft/class_2960;)V
+appel absent | fabric/nl/requios/effortlessbuilding/compat/ae2/AE2Integration$Internal -> appeng/api/stacks/AEItemKey.of(Lnet/minecraft/class_1799;)Lappeng/api/stacks/AEItemKey;
+appel absent | fabric/nl/requios/effortlessbuilding/compat/ae2/AE2Integration$Internal -> appeng/api/stacks/AEItemKey.of(Lnet/minecraft/class_1935;)Lappeng/api/stacks/AEItemKey;
+appel absent | fabric/nl/requios/effortlessbuilding/compat/ae2/AE2Integration$Internal -> appeng/api/stacks/AEItemKey.toStack(I)Lnet/minecraft/class_1799;
+appel absent | fabric/nl/requios/effortlessbuilding/compat/ae2/AE2Integration$Internal -> appeng/items/tools/powered/WirelessTerminalItem.getLinkedGrid(Lnet/minecraft/class_1799;Lnet/minecraft/class_1937;Ljava/util/function/Consumer;)Lappeng/api/networking/IGrid;
+appel absent | fabric/nl/requios/effortlessbuilding/compat/ae2/AE2Integration$Internal -> appeng/items/tools/powered/WirelessTerminalItem.getLinkedPosition(Lnet/minecraft/class_1799;)Lnet/minecraft/class_4208;
+appel absent | fabric/nl/requios/effortlessbuilding/compat/ae2/AE2Integration$Internal -> appeng/me/helpers/PlayerSource.<init>(Lnet/minecraft/class_1657;)V
 appel absent | fabric/nl/requios/effortlessbuilding/config/BuildModeHintStorage -> net/minecraft/server/MinecraftServer.method_27050(Lnet/minecraft/class_5218;)Ljava/nio/file/Path;
 appel absent | fabric/nl/requios/effortlessbuilding/config/ServerConfigStorage -> net/minecraft/server/MinecraftServer.method_27050(Lnet/minecraft/class_5218;)Ljava/nio/file/Path;
 appel absent | fabric/nl/requios/effortlessbuilding/config/WelcomeMessageStorage -> net/minecraft/server/MinecraftServer.method_27050(Lnet/minecraft/class_5218;)Ljava/nio/file/Path;
@@ -205,6 +214,8 @@ appel absent | org/anarres/cpp/Main -> joptsimple/OptionParser.acceptsAll(Ljava/
 appel absent | org/bytedeco/javacpp/Pointer$DeallocatorThread -> org/bytedeco/javacpp/Pointer$DeallocatorThread.setContextClassLoader(Ljava/lang/ClassLoader;)V
 appel absent | org/bytedeco/javacpp/tools/DeclarationList -> org/bytedeco/javacpp/tools/DeclarationList.listIterator()Ljava/util/ListIterator;
 appel absent | org/bytedeco/javacpp/tools/UserClassLoader -> org/bytedeco/javacpp/tools/UserClassLoader.addURL(Ljava/net/URL;)V
+appel absent | org/cyclops/cyclopscore/client/gui/container/ContainerScreenScrolling -> net/minecraft/core/NonNullList.subList(II)Ljava/util/List;
+appel absent | org/cyclops/cyclopscore/client/gui/container/ContainerScreenScrollingCommon -> net/minecraft/core/NonNullList.subList(II)Ljava/util/List;
 appel absent | org/eclipse/jetty/util/BlockingArrayQueue -> org/eclipse/jetty/util/BlockingArrayQueue.listIterator()Ljava/util/ListIterator;
 appel absent | org/embeddedt/modernfix/neoforge/util/ModUtil$ModernFixForkJoinWorkerThread -> org/embeddedt/modernfix/neoforge/util/ModUtil$ModernFixForkJoinWorkerThread.setContextClassLoader(Ljava/lang/ClassLoader;)V
 appel absent | org/squiddev/cobalt/compiler/BytecodeLoader -> org/squiddev/cobalt/compiler/BytecodeLoader.loadChildren()[Lorg/squiddev/cobalt/Prototype;
@@ -337,6 +348,7 @@ classe absente | com/anthonyhilyard/iceberg/mixin/azurelib/AzArmorModelMixin -> 
 classe absente | com/anthonyhilyard/iceberg/mixin/azurelib/AzArmorModelMixin -> mod/azure/azurelib/rewrite/render/armor/AzArmorRendererPipeline
 classe absente | com/anthonyhilyard/iceberg/mixin/azurelib/AzArmorModelMixin -> mod/azure/azurelib/rewrite/render/armor/AzArmorRendererPipelineContext
 classe absente | com/anthonyhilyard/iceberg/mixin/azurelib/GeoArmorRendererMixin -> mod/azure/azurelib/common/api/client/renderer/GeoArmorRenderer
+classe absente | com/extendedae_plus/datagen/CrafterRecipe -> net/pedroksl/advanced_ae/common/definitions/FluidDefinition
 classe absente | com/hypherionmc/sdlink/shaded/dv8tion/jda/api/audio/AudioNatives -> com/hypherionmc/sdlink/shaded/club/minnced/opus/util/OpusLibrary
 classe absente | com/hypherionmc/sdlink/shaded/okio/-GzipSinkExtensions -> com/hypherionmc/sdlink/shaded/okio/GzipSink
 classe absente | com/hypherionmc/sdlink/shaded/okio/internal/-Buffer -> com/hypherionmc/sdlink/shaded/okio/internal/_Utf8Kt
@@ -377,7 +389,6 @@ classe absente | com/serilum/starterkit/ModFabric -> net/fabricmc/fabric/api/eve
 classe absente | com/serilum/starterkit/ModFabric -> net/fabricmc/fabric/api/event/lifecycle/v1/ServerLifecycleEvents
 classe absente | com/serilum/starterkit/ModFabricClient -> net/fabricmc/fabric/api/client/event/lifecycle/v1/ClientTickEvents
 classe absente | com/serilum/starterkit/ModForge -> net/minecraftforge/common/MinecraftForge
-classe absente | com/starfish_studios/another_furniture/registry/AFFurnaceFuelRegistry -> com/starfish_studios/another_furniture/registry/neoforge/AFFurnaceFuelRegistryImpl
 classe absente | com/supermartijn642/connectedglass/data/CGFusionModelGenerator -> com/supermartijn642/fusion/api/model/data/ConnectingModelData
 classe absente | com/supermartijn642/connectedglass/data/CGFusionModelGenerator -> com/supermartijn642/fusion/api/model/data/ConnectingModelDataBuilder
 classe absente | com/supermartijn642/connectedglass/data/CGFusionModelGenerator -> com/supermartijn642/fusion/api/predicate/ConnectionDirection
@@ -421,6 +432,7 @@ classe absente | fabric/nl/requios/effortlessbuilding/EffortlessBuildingClient -
 classe absente | fabric/nl/requios/effortlessbuilding/EffortlessBuildingClient -> net/fabricmc/fabric/api/event/player/AttackBlockCallback
 classe absente | fabric/nl/requios/effortlessbuilding/platform/FabricNetworkHelper -> net/fabricmc/fabric/api/client/networking/v1/ClientPlayNetworking
 classe absente | fabric/nl/requios/effortlessbuilding/platform/FabricNetworkHelper -> net/fabricmc/fabric/api/networking/v1/ServerPlayNetworking
+classe absente | guideme/internal/shaded/lucene/queryparser/xml/builders/FuzzyLikeThisQueryBuilder -> guideme/internal/shaded/lucene/sandbox/queries/FuzzyLikeThisQuery
 classe absente | io/github/kosmx/emotes/arch/mixin/emf/EMFAnimationEntityContextMixin -> traben/entity_model_features/models/animation/EMFAnimationEntityContext
 classe absente | io/wispforest/accessories_compat/mixin/DataLoaderBaseMixin -> net/fabricmc/fabric/api/resource/ResourceManagerHelper
 classe absente | io/wispforest/accessories_compat/mixin/DataLoaderBaseMixin$1 -> net/fabricmc/fabric/api/resource/IdentifiableResourceReloadListener
@@ -465,3 +477,4 @@ classe absente | thedarkcolour/kotlinforforge/forge/ForgeKt -> net/minecraftforg
 modification sans cible | com/naocraftlab/skins/compat/cpm/mixin/CpmProjectTemplateMixin.nclskins$projectTemplate -> com/tom/cpm/shared/editor/template/EditorTemplate : fonction load(Lcom/tom/cpm/shared/editor/Editor;Lcom/tom/cpm/shared/editor/project/JsonMap;)Lcom/tom/cpm/shared/editor/template/EditorTemplate;
 modification sans cible | dev/djefrey/colorwheel/mixin/flw/v10000/MeshEmitterMixin.bufferBuilder -> dev/engine_room/flywheel/lib/model/baked/MeshEmitter.bufferBuilderLcom/mojang/blaze3d/vertex/BufferBuilder;
 modification sans cible | dev/uncandango/alltheleaks/mixin/core/main/LootrMixin.COMMAND_LOOTR -> noobanidus/mods/lootr/neoforge/Lootr.COMMAND_LOOTRLnoobanidus/mods/lootr/common/command/CommandLootr;
+modification sans cible | fr/mugsmp/correctif/mixin/ae2/CarteExportMixin.mugsmp$unCalculParReseau -> appeng/items/tools/powered/WirelessTerminalItem : fonction ae2ImportExportCard$requestCraftingIfPossible

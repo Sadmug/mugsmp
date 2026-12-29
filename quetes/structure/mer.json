@@ -156,35 +156,6 @@
    "note": "chanceux : 8 appâts autour d'une patte de lapin, +2 chance ; magnétique : 2 appâts, lapis, redstone, 2 pépites de fer, cristal de prismarine"
   },
   {
-   "cle": "me_vers",
-   "repere": "Vers, larves et sangsues",
-   "icone": "fishofthieves:earthworms",
-   "x": 9.5,
-   "y": -1,
-   "apres": [
-    "me_appat_special"
-   ],
-   "taches": [
-    [
-     "item",
-     "fishofthieves:earthworms",
-     1
-    ],
-    [
-     "item",
-     "fishofthieves:grubs",
-     1
-    ],
-    [
-     "item",
-     "fishofthieves:leeches",
-     1
-    ]
-   ],
-   "xp": 30,
-   "note": "Fish of Thieves : tables de butin de blocs earthworms_drops, grubs_drops, leeches_drops (obtenus en creusant) ; Tide les accepte comme appâts (+1 vitesse pour les vers de terre)"
-  },
-  {
    "cle": "me_bouchon",
    "repere": "Bouchon",
    "icone": "tide:red_bobber",
@@ -854,64 +825,6 @@
    "xp": 100,
    "facultative": true,
    "note": "40 % de chance sur l'Elder Guardian (modificateur de butin Tide)"
-  },
-  {
-   "cle": "me_splashtail",
-   "repere": "Splashtail",
-   "icone": "fishofthieves:splashtail",
-   "x": -3,
-   "y": 2,
-   "apres": [
-    "me_debut"
-   ],
-   "taches": [
-    [
-     "item",
-     "fishofthieves:splashtail",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "Fish of Thieves : apparaît dans tous les océans (tag is_ocean) ; se pêche ou s'attrape au seau"
-  },
-  {
-   "cle": "me_pondie",
-   "repere": "Pondie",
-   "icone": "fishofthieves:pondie",
-   "x": -5,
-   "y": 2,
-   "apres": [
-    "me_splashtail"
-   ],
-   "taches": [
-    [
-     "item",
-     "fishofthieves:pondie",
-     1
-    ]
-   ],
-   "xp": 20,
-   "note": "rivières et forêts (tags is_river et is_forest)"
-  },
-  {
-   "cle": "me_plaque",
-   "repere": "Plaque à poisson",
-   "icone": "fishofthieves:oak_fish_plaque",
-   "x": -7,
-   "y": 2,
-   "apres": [
-    "me_pondie"
-   ],
-   "taches": [
-    [
-     "choix",
-     "fishofthieves:{bois}_fish_plaque",
-     1,
-     "Plaque à poisson (bois au choix)"
-    ]
-   ],
-   "xp": 20,
-   "note": "un cadre entouré de 8 planches de chêne ; version à bord de fer avec 8 pépites de fer ; sert à exposer un poisson"
   },
   {
    "cle": "me_radeau",

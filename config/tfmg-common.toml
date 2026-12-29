@@ -1,0 +1,6 @@
+# Réglages MugSMP. Ce qui n'est pas écrit ici garde la valeur du mod.
+
+[machines]
+	# Un générateur de TFMG et un convertisseur rendaient jusqu'à 32 fois le courant qu'il faut
+	# à un moteur électrique pour les faire tourner. À 35, on récupère au mieux 90 %.
+	FEtoWattTickConversionRate = 35.0

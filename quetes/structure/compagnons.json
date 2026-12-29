@@ -487,66 +487,6 @@
    "facultative": true
   },
   {
-   "cle": "co_compendium",
-   "repere": "Compendium des familiers",
-   "icone": "familiarslib:familiar_compendium",
-   "x": -4,
-   "y": -4.5,
-   "apres": [
-    "co_depart"
-   ],
-   "taches": [
-    [
-     "item",
-     "familiarslib:familiar_compendium",
-     1
-    ]
-   ],
-   "xp": 15,
-   "note": "FamiliarsLib / Alshanex's Familiars. Sans forme : 1 livre + 1 patte de lapin. Infobulle : contient les informations sur tous les familiers (où ils vivent, comment les obtenir).",
-   "facultative": true
-  },
-  {
-   "cle": "co_essence",
-   "repere": "Apprivoiser un familier",
-   "icone": "irons_spellbooks:arcane_essence",
-   "x": -6,
-   "y": -4.5,
-   "apres": [
-    "co_compendium"
-   ],
-   "taches": [
-    [
-     "item",
-     "irons_spellbooks:arcane_essence",
-     4
-    ]
-   ],
-   "xp": 40,
-   "note": "Guide du mod : clic droit sur un familier sauvage avec de l'essence arcanique (Iron's Spells) ; chaque essai en consomme une et réussit 4 fois sur 10 (cœurs = réussi, fumée = raté). 10 familiers au plus sur soi.",
-   "facultative": true
-  },
-  {
-   "cle": "co_lit_familier",
-   "repere": "Lit de familier",
-   "icone": "familiarslib:pet_bed",
-   "x": -8,
-   "y": -4.5,
-   "apres": [
-    "co_essence"
-   ],
-   "taches": [
-    [
-     "item",
-     "familiarslib:pet_bed",
-     1
-    ]
-   ],
-   "xp": 30,
-   "note": "2 laines, 2 planches, 1 tissu magique (Iron's Spells). Un œuf de familier se pose sur ce lit pour éclore. La maison de familiers (stockage) demande un coffre de l'Ender, donc le palier 2.",
-   "facultative": true
-  },
-  {
    "cle": "co_filet",
    "repere": "Filet de capture",
    "icone": "naturalist:capture_net",
@@ -607,7 +547,7 @@
   {
    "cle": "co_mangeoire",
    "repere": "Mangeoire",
-   "icone": "animal_feeding_trough:feeding_trough",
+   "icone": "quark:feeding_trough",
    "x": 0,
    "y": 2.5,
    "apres": [
@@ -616,12 +556,12 @@
    "taches": [
     [
      "item",
-     "animal_feeding_trough:feeding_trough",
+     "quark:feeding_trough",
      1
     ]
    ],
    "xp": 15,
-   "note": "Animal Feeding Trough. 5 dalles en bois. Usage attendu : les animaux s'y nourrissent seuls ; le détail n'est pas décrit dans les fichiers.",
+   "note": "Mangeoire de Quark. 5 planches et 1 blé. Les animaux y mangent ce qu'on y dépose et se reproduisent ; ils s'arrêtent quand il y en a trop autour, et ne donnent pas d'XP.",
    "facultative": true
   },
   {

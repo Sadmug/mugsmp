@@ -579,61 +579,6 @@
 			]
 		}
 		{
-			id: "1976730289AB3113"
-			x: 12.5d
-			y: 3.5d
-			icon: {
-				id: "takesapillage:ravager_horn"
-				count: 1
-			}
-			shape: "heart"
-			optional: true
-			dependencies: [
-				"4A1059A710126A8E"
-			]
-			tasks: [
-				{
-					id: "64DF3D84C8CEC975"
-					type: "structure"
-					structure: "takesapillage:bastille"
-				}
-			]
-			rewards: [
-				{
-					id: "7ECD20B2872D0BF2"
-					type: "xp"
-					xp: 50
-				}
-				{
-					id: "0EC3A8EC93D32EDB"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:sprocket"
-						count: 1
-					}
-				}
-				{
-					id: "7DA0BF69F138E369"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "73E75AE106F6F22E"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
 			id: "343727C0841F19B1"
 			x: 8.5d
 			y: 5.5d
@@ -4002,7 +3947,7 @@
 			rotation: 0.0d
 		}
 		{
-			image: "spawn:textures/painting/the_reptile.png"
+			image: "mcwpaintings:textures/painting/lily_pad_frog.png"
 			x: 12.0d
 			y: -7.0d
 			width: 3.0d

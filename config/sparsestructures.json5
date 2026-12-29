@@ -1,10 +1,11 @@
 // ### THE MOD REQUIRES A RESTART OF THE GAME TO APPLY CHANGES ###
 {
-  // Every structure is three times as rare as its mod intended, so the many structure mods do not carpet the world.
-  "spreadFactor": 3,
+  // Every structure is spread 2.5 times wider than its mod intended, so the many structure mods do not carpet the world.
+  // Was 3 until 2026-12-29: about 40 % more structures in chunks nobody has explored yet.
+  "spreadFactor": 2.5,
   "idBasedSalt": true,
 
-  // MugSMP: boss/progression structures keep original spacing (factor 1), villages use factor 2.
+  // MugSMP: boss/progression structures keep original spacing (factor 1), villages use factor 1.8.
   "customSpreadFactors": [
     { "structure": "minecraft:mansion", "factor": 1 },
     { "structure": "betterstrongholds:stronghold", "factor": 1 },
@@ -30,11 +31,13 @@
     { "structure": "legendary_monsters:collapsed_kingdom", "factor": 1 },
     { "structure": "legendary_monsters:ancient_stronghold", "factor": 1 },
     { "structure": "graveyard:lich_prison", "factor": 1 },
-    { "structure": "minecraft:villages", "factor": 2 },
-    { "structure": "towns_and_towers:towns", "factor": 2 },
-    { "structure": "terralith:rare_village", "factor": 2 },
-    { "structure": "nova_structures:villages_birch", "factor": 2 },
-    { "structure": "nova_structures:villages_jungle", "factor": 2 },
-    { "structure": "nova_structures:villages_swamp", "factor": 2 }
+    { "structure": "ae2:meteorite", "factor": 1 },
+    { "structure": "evilcraft:dark_temples", "factor": 1 },
+    { "structure": "minecraft:villages", "factor": 1.8 },
+    { "structure": "towns_and_towers:towns", "factor": 1.8 },
+    { "structure": "terralith:rare_village", "factor": 1.8 },
+    { "structure": "nova_structures:villages_birch", "factor": 1.8 },
+    { "structure": "nova_structures:villages_jungle", "factor": 1.8 },
+    { "structure": "nova_structures:villages_swamp", "factor": 1.8 }
   ]
 }

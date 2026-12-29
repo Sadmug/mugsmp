@@ -1,0 +1,1237 @@
+{
+ "nom": "ae2",
+ "repere": "Applied Energistics 2",
+ "icone": "ae2:controller",
+ "groupe": "tech",
+ "ordre": 45,
+ "rappels": [
+  {
+   "quete": "p_palier2",
+   "x": 5.25,
+   "y": 0
+  },
+  {
+   "quete": "p_palier3",
+   "x": 20.75,
+   "y": 0
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "aeq_meteorite",
+   "repere": "La météorite",
+   "icone": "ae2:sky_stone_block",
+   "x": 0,
+   "y": 0,
+   "apres": [],
+   "taches": [
+    [
+     "structure",
+     "ae2:meteorite",
+     "Entrer dans une météorite"
+    ]
+   ],
+   "xp": 50,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Structure de l'Overworld, une par zone d'environ 32 chunks, souvent enterrée ou au fond d'un cratère. Seulement dans les nouveaux chunks."
+  },
+  {
+   "cle": "aeq_certus",
+   "repere": "Le quartz certus",
+   "icone": "ae2:certus_quartz_crystal",
+   "x": 2.5,
+   "y": 0,
+   "apres": [
+    "aeq_meteorite"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:certus_quartz_crystal",
+     16
+    ]
+   ],
+   "xp": 30,
+   "note": "Pousse sur les blocs bourgeonnants au centre de la météorite. Un amas mûr donne 4 cristaux, plus avec Fortune ; un bourgeon pas fini n'en donne qu'une poussière."
+  },
+  {
+   "cle": "aeq_presses",
+   "repere": "Les quatre matrices",
+   "icone": "ae2:logic_processor_press",
+   "x": 0,
+   "y": 2.5,
+   "apres": [
+    "aeq_meteorite"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:silicon_press",
+     1
+    ],
+    [
+     "item",
+     "ae2:logic_processor_press",
+     1
+    ],
+    [
+     "item",
+     "ae2:calculation_processor_press",
+     1
+    ],
+    [
+     "item",
+     "ae2:engineering_processor_press",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Le Cube Mystérieux, au centre de la météorite, donne les quatre d'un coup s'il est cassé sans toucher de soie. Elles se copient dans la presse avec un bloc de fer."
+  },
+  {
+   "cle": "aeq_pierre",
+   "repere": "La pierre de ciel",
+   "icone": "ae2:sky_stone_block",
+   "x": 0,
+   "y": -2.5,
+   "apres": [
+    "aeq_meteorite"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:sky_stone_block",
+     32
+    ]
+   ],
+   "xp": 30,
+   "note": "Pioche en diamant conseillée. Cuite, elle devient lisse. Sert au contrôleur."
+  },
+  {
+   "cle": "aeq_bourgeon",
+   "repere": "Un bloc bourgeonnant",
+   "icone": "ae2:flawed_budding_quartz",
+   "x": 2.5,
+   "y": 2.5,
+   "apres": [
+    "aeq_certus"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "ae2:flawed_budding_quartz",
+      "ae2:chipped_budding_quartz",
+      "ae2:damaged_budding_quartz"
+     ],
+     1,
+     "Un quartz certus à bourgeons"
+    ]
+   ],
+   "xp": 40,
+   "note": "Pris à la pioche, il perd un niveau ; au toucher de soie, il le garde. L'impeccable (flawless) ne se déplace pas : même au toucher de soie il devient défectueux."
+  },
+  {
+   "cle": "aeq_chargeur",
+   "repere": "Le chargeur",
+   "icone": "ae2:charger",
+   "x": 8,
+   "y": 0,
+   "apres": [
+    "aeq_certus",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:charger",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Fer et cuivre. Accepte l'énergie des autres mods par le dessus ou le dessous, ou une manivelle."
+  },
+  {
+   "cle": "aeq_manivelle",
+   "repere": "La manivelle",
+   "icone": "ae2:crank",
+   "x": 8,
+   "y": 2.5,
+   "apres": [
+    "aeq_chargeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:crank",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "Se pose sur le dessus ou le dessous du chargeur, de la presse ou de l'accélérateur."
+  },
+  {
+   "cle": "aeq_boussole",
+   "repere": "La boussole à météorites",
+   "icone": "ae2:meteorite_compass",
+   "x": 8,
+   "y": -2.5,
+   "apres": [
+    "aeq_chargeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:meteorite_compass",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Une boussole passée au chargeur. Pointe vers le cube mystérieux le plus proche."
+  },
+  {
+   "cle": "aeq_guide",
+   "repere": "Le guide du mod",
+   "icone": "ae2:guide",
+   "x": 6,
+   "y": -4.25,
+   "apres": [
+    "aeq_boussole"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:guide",
+     1
+    ]
+   ],
+   "xp": 20,
+   "facultative": true,
+   "note": "Un livre passé au chargeur. Guide complet en jeu, avec des schémas 3D. Maintenir G sur un objet du mod ouvre sa page."
+  },
+  {
+   "cle": "aeq_charge",
+   "repere": "Le certus chargé",
+   "icone": "ae2:charged_certus_quartz_crystal",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "aeq_chargeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:charged_certus_quartz_crystal",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Chargeur, ou bobine Tesla de Crafts & Additions."
+  },
+  {
+   "cle": "aeq_fluix",
+   "repere": "Le cristal de fluix",
+   "icone": "ae2:fluix_crystal",
+   "x": 12.75,
+   "y": 0,
+   "apres": [
+    "aeq_charge"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:fluix_crystal",
+     8
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Jeter dans l'eau : 1 certus chargé, 1 redstone, 1 quartz du Nether."
+  },
+  {
+   "cle": "aeq_reparer",
+   "repere": "Réparer un bourgeon",
+   "icone": "ae2:chipped_budding_quartz",
+   "x": 10.5,
+   "y": 2.5,
+   "apres": [
+    "aeq_charge",
+    "aeq_bourgeon"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 40,
+   "note": "Un bloc à bourgeons (ou un bloc de quartz certus) jeté dans l'eau avec du certus chargé remonte d'un niveau."
+  },
+  {
+   "cle": "aeq_presse",
+   "repere": "La presse",
+   "icone": "ae2:inscriber",
+   "x": 12.75,
+   "y": -2.5,
+   "apres": [
+    "aeq_charge",
+    "aeq_presses"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:inscriber",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : fer, 2 pistons, 1 cuivre, 1 presse mécanique de Create. La matrice va en haut, l'ingrédient au milieu."
+  },
+  {
+   "cle": "aeq_silicium",
+   "repere": "Le silicium imprimé",
+   "icone": "ae2:printed_silicon",
+   "x": 14.75,
+   "y": -4.5,
+   "apres": [
+    "aeq_presse"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:printed_silicon",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Quartz du Nether ou certus réduit en poussière à la presse, puis cuit : silicium. Le lingot de silicium de TFMG marche aussi."
+  },
+  {
+   "cle": "aeq_logique",
+   "repere": "Le processeur logique",
+   "icone": "ae2:logic_processor",
+   "x": 14.75,
+   "y": -2.5,
+   "apres": [
+    "aeq_presse",
+    "aeq_silicium"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:logic_processor",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "Circuit gravé dans un lingot d'or, puis presse : circuit en haut, redstone au milieu, silicium imprimé en bas."
+  },
+  {
+   "cle": "aeq_calcul",
+   "repere": "Le processeur de calcul",
+   "icone": "ae2:calculation_processor",
+   "x": 16.75,
+   "y": -2.5,
+   "apres": [
+    "aeq_logique"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:calculation_processor",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "Circuit gravé dans un cristal de quartz certus."
+  },
+  {
+   "cle": "aeq_ingenierie",
+   "repere": "Le processeur d'ingénierie",
+   "icone": "ae2:engineering_processor",
+   "x": 16.75,
+   "y": -4.5,
+   "apres": [
+    "aeq_logique"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:engineering_processor",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "Circuit gravé dans un diamant."
+  },
+  {
+   "cle": "aeq_verre",
+   "repere": "Le verre de quartz",
+   "icone": "ae2:quartz_glass",
+   "x": 12.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_fluix"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:quartz_glass",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Poussière de quartz (certus ou Nether) et verre."
+  },
+  {
+   "cle": "aeq_cable",
+   "repere": "Le câble de fluix",
+   "icone": "ae2:fluix_glass_cable",
+   "x": 14.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_verre"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:fluix_glass_cable",
+     16
+    ]
+   ],
+   "xp": 40,
+   "note": "1 fibre de quartz et 2 fluix donnent 4 câbles. Porte le courant et 8 canaux."
+  },
+  {
+   "cle": "aeq_croissance",
+   "repere": "L'accélérateur de croissance",
+   "icone": "ae2:growth_accelerator",
+   "x": 16.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_cable",
+    "aeq_bourgeon"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:growth_accelerator",
+     2
+    ]
+   ],
+   "xp": 80,
+   "note": "Collé à un bloc à bourgeons, il accélère énormément la pousse ; l'effet s'ajoute. Alimentation par le dessus ou le dessous."
+  },
+  {
+   "cle": "aeq_accepteur",
+   "repere": "L'acceptateur énergétique",
+   "icone": "ae2:energy_acceptor",
+   "x": 23.5,
+   "y": 0,
+   "apres": [
+    "aeq_cable",
+    "p_palier3"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:energy_acceptor",
+     1
+    ]
+   ],
+   "xp": 60,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : fer, verre de quartz, 1 condensateur de Crafts & Additions. 2 FE donnent 1 AE."
+  },
+  {
+   "cle": "aeq_disque",
+   "repere": "Le range-disque",
+   "icone": "ae2:drive",
+   "x": 25.75,
+   "y": 0,
+   "apres": [
+    "aeq_accepteur",
+    "aeq_ingenierie"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:drive",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : fer, 2 processeurs d'ingénierie, 2 câbles, 1 coffre-fort à objets de Create. Contient 10 cellules."
+  },
+  {
+   "cle": "aeq_cellule",
+   "repere": "Le premier disque",
+   "icone": "ae2:item_storage_cell_1k",
+   "x": 25.75,
+   "y": -2.5,
+   "apres": [
+    "aeq_disque"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:item_storage_cell_1k",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1k : jusqu'à 63 types d'objets et environ 8 000 objets d'un seul type."
+  },
+  {
+   "cle": "aeq_terminal",
+   "repere": "Le terminal",
+   "icone": "ae2:terminal",
+   "x": 30.25,
+   "y": 0,
+   "apres": [
+    "aeq_noyaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:terminal",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Se pose sur un câble. Barre de recherche, tri, molette."
+  },
+  {
+   "cle": "aeq_reseau",
+   "repere": "Ton premier réseau",
+   "icone": "ae2:fluix_glass_cable",
+   "x": 32.5,
+   "y": 0,
+   "apres": [
+    "aeq_terminal",
+    "aeq_cellule"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 150,
+   "forme": "hexagon",
+   "taille": 1.5,
+   "note": "Acceptateur, range-disque avec un disque, câble, terminal. Aucun contrôleur jusqu'à 8 appareils."
+  },
+  {
+   "cle": "aeq_fabterm",
+   "repere": "Le terminal de fabrication",
+   "icone": "ae2:crafting_terminal",
+   "x": 32.5,
+   "y": -2.5,
+   "apres": [
+    "aeq_reseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:crafting_terminal",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Terminal, établi et processeur de calcul. Le + de JEI remplit la grille depuis le réseau."
+  },
+  {
+   "cle": "aeq_4k",
+   "repere": "Le disque 4k",
+   "icone": "ae2:item_storage_cell_4k",
+   "x": 27.75,
+   "y": -2.5,
+   "apres": [
+    "aeq_cellule"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:item_storage_cell_4k",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Environ 32 000 objets d'un seul type, toujours 63 types."
+  },
+  {
+   "cle": "aeq_16k",
+   "repere": "Le disque 16k",
+   "icone": "ae2:item_storage_cell_16k",
+   "x": 27.75,
+   "y": -4.5,
+   "apres": [
+    "aeq_4k"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:item_storage_cell_16k",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Environ 130 000 objets d'un seul type. On améliore un disque plein en le combinant avec un composant plus gros."
+  },
+  {
+   "cle": "aeq_64k",
+   "repere": "Le disque 64k",
+   "icone": "ae2:item_storage_cell_64k",
+   "x": 29.75,
+   "y": -4.5,
+   "apres": [
+    "aeq_16k"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:item_storage_cell_64k",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Environ 520 000 objets d'un seul type."
+  },
+  {
+   "cle": "aeq_etabli",
+   "repere": "L'établi de cellules",
+   "icone": "ae2:cell_workbench",
+   "x": 25.75,
+   "y": -4.5,
+   "apres": [
+    "aeq_cellule"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:cell_workbench",
+     1
+    ]
+   ],
+   "xp": 40,
+   "facultative": true,
+   "note": "Réserve un disque à certains objets et installe les cartes dans les disques."
+  },
+  {
+   "cle": "aeq_reserve",
+   "repere": "La cellule énergétique",
+   "icone": "ae2:energy_cell",
+   "x": 23.5,
+   "y": 2.5,
+   "apres": [
+    "aeq_accepteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:energy_cell",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Réserve d'énergie du réseau, 200 000 AE."
+  },
+  {
+   "cle": "aeq_import",
+   "repere": "Le bus d'import",
+   "icone": "ae2:import_bus",
+   "x": 25.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_reseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:import_bus",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Vide l'inventaire en face dans le réseau. Un filtre choisit quoi."
+  },
+  {
+   "cle": "aeq_export",
+   "repere": "Le bus d'export",
+   "icone": "ae2:export_bus",
+   "x": 25.75,
+   "y": 4.5,
+   "apres": [
+    "aeq_import"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:export_bus",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "Sort du réseau les objets de son filtre."
+  },
+  {
+   "cle": "aeq_stockage",
+   "repere": "Le bus de stockage",
+   "icone": "ae2:storage_bus",
+   "x": 27.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_interface"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:storage_bus",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "L'inventaire en face devient une partie du réseau : coffres, tiroirs, contrôleur de Sophisticated Storage, coffre-fort de Create."
+  },
+  {
+   "cle": "aeq_controleur",
+   "repere": "Le contrôleur",
+   "icone": "ae2:controller",
+   "x": 35,
+   "y": 0,
+   "apres": [
+    "aeq_reseau",
+    "aeq_pierre",
+    "cl_mecanisme"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:controller",
+     1
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Recette du pack : pierre de ciel lisse, fluix, 1 processeur d'ingénierie, 2 mécanismes de précision de Create. Chaque face donne 32 canaux. Un seul groupe de contrôleurs par réseau."
+  },
+  {
+   "cle": "aeq_canaux",
+   "repere": "Comprendre les canaux",
+   "icone": "ae2:fluix_smart_cable",
+   "x": 35,
+   "y": -3,
+   "apres": [
+    "aeq_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:fluix_smart_cable",
+     8
+    ],
+    [
+     "check"
+    ]
+   ],
+   "xp": 60,
+   "note": "Câble normal : 8 canaux ; câble dense : 32. Terminal, bus, interface, range-disque : 1 canal chacun. Le câble intelligent affiche les canaux utilisés."
+  },
+  {
+   "cle": "aeq_dense",
+   "repere": "Le câble dense",
+   "icone": "ae2:fluix_smart_dense_cable",
+   "x": 35,
+   "y": -5,
+   "apres": [
+    "aeq_canaux"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:fluix_smart_dense_cable",
+     8
+    ]
+   ],
+   "xp": 50,
+   "note": "32 canaux. Les appareils ne se posent pas dessus : on y branche des câbles normaux."
+  },
+  {
+   "cle": "aeq_p2p",
+   "repere": "Le tunnel P2P",
+   "icone": "ae2:me_p2p_tunnel",
+   "x": 37,
+   "y": -5,
+   "apres": [
+    "aeq_dense"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:me_p2p_tunnel",
+     2
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "Fait passer 32 canaux (ou objets, fluides, énergie) d'un point à l'autre. Se relie avec la carte mémoire."
+  },
+  {
+   "cle": "aeq_cartes",
+   "repere": "Les cartes d'amélioration",
+   "icone": "ae2:basic_card",
+   "x": 27.75,
+   "y": 4.5,
+   "apres": [
+    "aeq_stockage",
+    "aeq_calcul"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:basic_card",
+     1
+    ],
+    [
+     "item",
+     "ae2:advanced_card",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Base des cartes : capacité (plus de filtres), redstone, vitesse, tri approximatif, inverseur."
+  },
+  {
+   "cle": "aeq_vitesse",
+   "repere": "La carte d'accélération",
+   "icone": "ae2:speed_card",
+   "x": 29.75,
+   "y": 4.5,
+   "apres": [
+    "aeq_cartes"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:speed_card",
+     4
+    ]
+   ],
+   "xp": 50,
+   "note": "Bus, presse, assembleur moléculaire : plusieurs par machine."
+  },
+  {
+   "cle": "aeq_emetteur",
+   "repere": "L'émetteur de niveau",
+   "icone": "ae2:level_emitter",
+   "x": 31.75,
+   "y": 4.5,
+   "apres": [
+    "aeq_cartes"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:level_emitter",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "Signal de redstone selon la quantité d'un objet dans le réseau. Ne prend pas de canal."
+  },
+  {
+   "cle": "aeq_interface",
+   "repere": "L'interface",
+   "icone": "ae2:interface",
+   "x": 29.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_reseau"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:interface",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Garde un stock d'objets choisis et avale ce qu'on y met."
+  },
+  {
+   "cle": "aeq_pont",
+   "repere": "Le pont vers Create",
+   "icone": "createstockbridge:ae_bridge",
+   "x": 31.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_interface",
+    "aeq_ingenierie"
+   ],
+   "taches": [
+    [
+     "item",
+     "createstockbridge:ae_bridge",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Create Stock Bridge : relie le réseau AE2 au réseau de colis de Create (lien de stock)."
+  },
+  {
+   "cle": "aeq_noyaux",
+   "repere": "Les deux noyaux",
+   "icone": "ae2:formation_core",
+   "x": 28,
+   "y": 0,
+   "apres": [
+    "aeq_disque"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:formation_core",
+     2
+    ],
+    [
+     "item",
+     "ae2:annihilation_core",
+     2
+    ]
+   ],
+   "xp": 40,
+   "note": "Formation : certus. Annihilation : quartz du Nether."
+  },
+  {
+   "cle": "aeq_modele",
+   "repere": "Le modèle vide",
+   "icone": "ae2:blank_pattern",
+   "x": 37.25,
+   "y": 0,
+   "apres": [
+    "aeq_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:blank_pattern",
+     8
+    ]
+   ],
+   "xp": 30,
+   "note": "Une recette par modèle. Réutilisable : accroupi + clic droit pour l'effacer."
+  },
+  {
+   "cle": "aeq_encodeur",
+   "repere": "Le terminal d'encodage",
+   "icone": "ae2:pattern_encoding_terminal",
+   "x": 37.25,
+   "y": -2.5,
+   "apres": [
+    "aeq_modele",
+    "aeq_fabterm"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:pattern_encoding_terminal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Écrit une recette sur un modèle. Mode fabrication (établi) ou traitement (machine). Le + de JEI remplit tout."
+  },
+  {
+   "cle": "aeq_fournisseur",
+   "repere": "Le fournisseur de modèles",
+   "icone": "ae2:pattern_provider",
+   "x": 39.5,
+   "y": 0,
+   "apres": [
+    "aeq_modele",
+    "cl_emballeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:pattern_provider",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : fer, 2 établis, 2 noyaux, 1 emballeur de Create. Contient 9 modèles et pousse les ingrédients dans la machine collée à lui."
+  },
+  {
+   "cle": "aeq_assembleur",
+   "repere": "L'assembleur moléculaire",
+   "icone": "ae2:molecular_assembler",
+   "x": 41.75,
+   "y": 0,
+   "apres": [
+    "aeq_fournisseur",
+    "cl_fabricateur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:molecular_assembler",
+     1
+    ]
+   ],
+   "xp": 80,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Recette du pack : fer, verre de quartz, 2 noyaux, 1 fabricateur mécanique de Create. Doit toucher un fournisseur."
+  },
+  {
+   "cle": "aeq_processeur",
+   "repere": "Le processeur de fabrication",
+   "icone": "ae2:1k_crafting_storage",
+   "x": 39.5,
+   "y": 2.5,
+   "apres": [
+    "aeq_fournisseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:1k_crafting_storage",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "Bloc rectangulaire plein. Il suffit d'un bloc de stockage de fabrication. Un processeur traite une commande à la fois."
+  },
+  {
+   "cle": "aeq_commande",
+   "repere": "Ta première commande",
+   "icone": "ae2:crafting_monitor",
+   "x": 44,
+   "y": 0,
+   "apres": [
+    "aeq_assembleur",
+    "aeq_processeur",
+    "aeq_encodeur"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 200,
+   "forme": "hexagon",
+   "taille": 1.5,
+   "note": "Clic molette sur un objet dans le terminal pour commander."
+  },
+  {
+   "cle": "aeq_traitement",
+   "repere": "Commander à une machine",
+   "icone": "ae2:processing_pattern",
+   "x": 44,
+   "y": 2.5,
+   "apres": [
+    "aeq_commande"
+   ],
+   "taches": [
+    [
+     "check"
+    ]
+   ],
+   "xp": 100,
+   "note": "Modèle de traitement, fournisseur collé à la machine, sortie renvoyée au fournisseur, à un bus d'import ou à une interface."
+  },
+  {
+   "cle": "aeq_cotraitement",
+   "repere": "Le co-traitement",
+   "icone": "ae2:crafting_accelerator",
+   "x": 41.5,
+   "y": 2.5,
+   "apres": [
+    "aeq_processeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:crafting_accelerator",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Collé au processeur, il envoie plus d'ingrédients à la fois."
+  },
+  {
+   "cle": "aeq_acces",
+   "repere": "L'accès aux modèles",
+   "icone": "ae2:pattern_access_terminal",
+   "x": 39.5,
+   "y": -2.5,
+   "apres": [
+    "aeq_encodeur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:pattern_access_terminal",
+     1
+    ]
+   ],
+   "xp": 50,
+   "facultative": true,
+   "note": "Montre et range les modèles de tous les fournisseurs à distance."
+  },
+  {
+   "cle": "aeq_demandeur",
+   "repere": "Le demandeur",
+   "icone": "merequester:requester",
+   "x": 46,
+   "y": 0,
+   "apres": [
+    "aeq_commande"
+   ],
+   "taches": [
+    [
+     "item",
+     "merequester:requester",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "ME Requester : garde un stock minimum en relançant les fabrications."
+  },
+  {
+   "cle": "aeq_cuivre",
+   "repere": "Le fournisseur en laiton",
+   "icone": "appliedcreate:brass_pattern_provider",
+   "x": 46,
+   "y": 2.5,
+   "apres": [
+    "aeq_traitement"
+   ],
+   "taches": [
+    [
+     "item",
+     "appliedcreate:brass_pattern_provider",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "Applied Create : fournisseur prévu pour les machines de Create."
+  },
+  {
+   "cle": "aeq_fluide",
+   "repere": "Stocker les fluides",
+   "icone": "ae2:fluid_storage_cell_1k",
+   "x": 37.25,
+   "y": 4.5,
+   "apres": [
+    "aeq_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:fluid_storage_cell_1k",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "Disque pour les liquides, dans le même range-disque."
+  },
+  {
+   "cle": "aeq_chimie",
+   "repere": "Stocker les gaz",
+   "icone": "appmek:chemical_storage_cell_1k",
+   "x": 39.25,
+   "y": 4.5,
+   "apres": [
+    "aeq_fluide",
+    "mek_tube"
+   ],
+   "taches": [
+    [
+     "item",
+     "appmek:chemical_storage_cell_1k",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "Applied Mekanistics : disques pour les produits chimiques de Mekanism."
+  },
+  {
+   "cle": "aeq_fe",
+   "repere": "Stocker le courant",
+   "icone": "appflux:fe_1k_cell",
+   "x": 41.25,
+   "y": 4.5,
+   "apres": [
+    "aeq_fluide"
+   ],
+   "taches": [
+    [
+     "item",
+     "appflux:fe_1k_cell",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "Applied Flux : disque d'énergie ; l'accesseur de flux distribue le courant."
+  },
+  {
+   "cle": "aeq_canon",
+   "repere": "Le canon à plans",
+   "icone": "appliedcreate:me_blueprint_cannon",
+   "x": 34.75,
+   "y": 2.5,
+   "apres": [
+    "aeq_interface",
+    "aeq_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "appliedcreate:me_blueprint_cannon",
+     1
+    ]
+   ],
+   "xp": 80,
+   "facultative": true,
+   "note": "Applied Create : schémacanon branché sur le réseau, il prend les blocs dans les disques."
+  },
+  {
+   "cle": "aeq_cuisine",
+   "repere": "La station de cuisine",
+   "icone": "appliedcooking:kitchen_station",
+   "x": 34.75,
+   "y": 4.5,
+   "apres": [
+    "aeq_controleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "appliedcooking:kitchen_station",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "Applied Cooking : relie la cuisine de Cooking for Blockheads au réseau."
+  }
+ ]
+}

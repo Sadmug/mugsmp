@@ -1,0 +1,2599 @@
+{
+	id: "6566524953DE3B61"
+	filename: "evilcraft"
+	group: "55B8BF2D5CA32A40"
+	order_index: 5
+	icon: {
+		id: "evilcraft:dark_gem"
+		count: 1
+	}
+	default_quest_shape: ""
+	default_hide_dependency_lines: false
+	quests: [
+		{
+			id: "76FD42DF389B9DC5"
+			x: 0.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:dark_gem"
+				count: 1
+			}
+			shape: "octagon"
+			size: 2.0d
+			tasks: [
+				{
+					id: "76BA98AFE872EB43"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_gem"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "24552C8FD1E235AB"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6A7EB9F8F634E07E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "37EBAF47D5BFC505"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0148481048C785B8"
+			x: 0.0d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:origins_of_darkness"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"76FD42DF389B9DC5"
+			]
+			tasks: [
+				{
+					id: "2189B70ECA55F9FD"
+					type: "item"
+					item: {
+						id: "evilcraft:origins_of_darkness"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2E72ABE663E89CE1"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6E9BA51BB72BDEE1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "689346A14129E7CD"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1BF22264A9C5E049"
+			x: 0.0d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:dark_gem_crushed"
+				count: 1
+			}
+			dependencies: [
+				"76FD42DF389B9DC5"
+			]
+			tasks: [
+				{
+					id: "422BB9BC73D6AD0D"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_gem_crushed"
+						count: 1
+					}
+					count: 4L
+				}
+			]
+			rewards: [
+				{
+					id: "3D27E6203184F7D4"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6F02D20E40934098"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6DEEF2B35E1404A2"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1FEE114B8DFFA3CA"
+			x: 2.5d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:dark_spike"
+				count: 1
+			}
+			dependencies: [
+				"76FD42DF389B9DC5"
+			]
+			tasks: [
+				{
+					id: "48DEA90BFA2597D1"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_spike"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "0E959912AAABC4C0"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "6874BCA9464C941F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2D2A307DDE3C9ADF"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "234F2848011FE2DA"
+			x: 5.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:blood_extractor"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"1FEE114B8DFFA3CA"
+			]
+			tasks: [
+				{
+					id: "69A0B67F4A5FA2BA"
+					type: "item"
+					item: {
+						id: "evilcraft:blood_extractor"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0F5A7336184C07FE"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "55DA63EB34E32EC3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6C7F738BB41D0C1B"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "70C3E19C9CF47DE8"
+			x: 5.0d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:dark_tank"
+				count: 1
+			}
+			dependencies: [
+				"234F2848011FE2DA"
+			]
+			tasks: [
+				{
+					id: "4035FCF6DEA6CEE0"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_tank"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3DED5686A513846E"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "4EB9BBA830329BA1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5B5177097D7B367C"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "02681134CD19B20F"
+			x: 7.5d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:hardened_blood_shard"
+				count: 1
+			}
+			dependencies: [
+				"234F2848011FE2DA"
+			]
+			tasks: [
+				{
+					id: "49B4A0788BBF04E3"
+					type: "item"
+					item: {
+						id: "evilcraft:hardened_blood_shard"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "152BBAE10E154E50"
+					type: "xp"
+					xp: 35
+				}
+				{
+					id: "6899EE900FDB6616"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "524F4894FF80A771"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "49C75A9FC22B5EE0"
+			x: 7.5d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:dark_power_gem"
+				count: 1
+			}
+			dependencies: [
+				"234F2848011FE2DA"
+			]
+			tasks: [
+				{
+					id: "02D5B2E2A45E42FF"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_power_gem"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7C35AD986BBF973C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "10EF9976A047971B"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4F8161EEE13163AC"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "047B0CEECE5D5797"
+			x: 10.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:blood_infusion_core"
+				count: 1
+			}
+			dependencies: [
+				"49C75A9FC22B5EE0"
+				"02681134CD19B20F"
+			]
+			tasks: [
+				{
+					id: "09BEC8E069F8EB93"
+					type: "item"
+					item: {
+						id: "evilcraft:blood_infusion_core"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0F49B54DC83E465E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "0450D3AF43BD1115"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "62F757666C297D89"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "6334966DCF29C19C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "04B5E2913BAD6BC3"
+			x: 12.5d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:blood_infuser"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"047B0CEECE5D5797"
+			]
+			tasks: [
+				{
+					id: "4E341BE1A18A25D6"
+					type: "item"
+					item: {
+						id: "evilcraft:blood_infuser"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6AC75DA26073F800"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "3E9559E32C6A9B45"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "546DDAA637527B6A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "73771708546B35DB"
+			x: 10.0d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:blood_chest"
+				count: 1
+			}
+			dependencies: [
+				"047B0CEECE5D5797"
+			]
+			tasks: [
+				{
+					id: "1B5C3F19A823FE3C"
+					type: "item"
+					item: {
+						id: "evilcraft:blood_chest"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4E0691EF734B205B"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "445A6F80855A33C2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1A1F5BC721313CEE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0DEFE319E121A211"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3EA2B1BD34024A38"
+			x: 10.0d
+			y: 4.5d
+			icon: {
+				id: "evilcraft:purifier"
+				count: 1
+			}
+			dependencies: [
+				"73771708546B35DB"
+			]
+			tasks: [
+				{
+					id: "5BCA91B03BA4C381"
+					type: "item"
+					item: {
+						id: "evilcraft:purifier"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "54486979F050FF1C"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "23F475726390A129"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2085F18CBF6D92C4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "385874B410DC6D9A"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1D74403334E75F06"
+			x: 12.5d
+			y: 4.5d
+			icon: {
+				id: "evilcraft:blook"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"3EA2B1BD34024A38"
+				"04B5E2913BAD6BC3"
+			]
+			tasks: [
+				{
+					id: "1F53F417C57B86F2"
+					type: "item"
+					item: {
+						id: "evilcraft:blook"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3A2CE4BC7DCF99B8"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "7693F4B2A130FFEE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "1C0968DE411310D1"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "69F9B8702894A46E"
+			x: 12.5d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:sanguinary_pedestal_0"
+				count: 1
+			}
+			dependencies: [
+				"04B5E2913BAD6BC3"
+			]
+			tasks: [
+				{
+					id: "3852DC9483CC59BF"
+					type: "item"
+					item: {
+						id: "evilcraft:sanguinary_pedestal_0"
+						count: 1
+					}
+				}
+				{
+					id: "335D785CF8CA9A7D"
+					type: "item"
+					item: {
+						id: "evilcraft:spiked_plate"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0EE8E7ADAEBCDEF9"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "313B7CDC049E51A9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "3BA17D14966973CE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "3933F2E261EF66EA"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "04E747E409602218"
+			x: 15.0d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:sanguinary_pedestal_1"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"69F9B8702894A46E"
+			]
+			tasks: [
+				{
+					id: "597C2037BE8E4478"
+					type: "item"
+					item: {
+						id: "evilcraft:sanguinary_pedestal_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2EB24BB877B51B71"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "364C06BCE38ABA6A"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "56F9E0FC5011C644"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "117758031C2D8E49"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "05BDCE668F3CF22D"
+			x: 15.0d
+			y: 4.5d
+			icon: {
+				id: "evilcraft:undead_planks"
+				count: 1
+			}
+			dependencies: [
+				"04B5E2913BAD6BC3"
+			]
+			tasks: [
+				{
+					id: "53F635FA831093CB"
+					type: "item"
+					item: {
+						id: "evilcraft:undead_planks"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "5F236B38A058E9DB"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "79D6ADE8AB6D4EA4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "277A041FE4BEED6E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "03EDB0FB5DC519B5"
+			x: 17.5d
+			y: 4.5d
+			icon: {
+				id: "evilcraft:dark_stick"
+				count: 1
+			}
+			dependencies: [
+				"05BDCE668F3CF22D"
+			]
+			tasks: [
+				{
+					id: "42CF870C264ED388"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_stick"
+						count: 1
+					}
+					count: 3L
+				}
+			]
+			rewards: [
+				{
+					id: "54E7B04BEE1C51DA"
+					type: "xp"
+					xp: 25
+				}
+				{
+					id: "311161444126B3E4"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "14C394F4FDE29AE9"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "541787A309B55520"
+			x: 15.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:bowl_of_promises_empty"
+				count: 1
+			}
+			dependencies: [
+				"04B5E2913BAD6BC3"
+				"1BF22264A9C5E049"
+			]
+			dep_line_visibility: {
+				1BF22264A9C5E049: false
+			}
+			tasks: [
+				{
+					id: "7ACDBC0F6E083FD1"
+					type: "item"
+					item: {
+						id: "evilcraft:bowl_of_promises_dusted"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0E0617ED87234044"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "1F8DCBF28E092F7E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "26E7D6C3CCA3E454"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5B6B81C69CDB8268"
+			x: 15.0d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:promise_acceptor_iron"
+				count: 1
+			}
+			dependencies: [
+				"04B5E2913BAD6BC3"
+			]
+			tasks: [
+				{
+					id: "06979DEE4BFF71BB"
+					type: "item"
+					item: {
+						id: "evilcraft:promise_acceptor_iron"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "253CAEF2CEA39078"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4BBEA3A042186644"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6B7B0CFA1B7E80E0"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "661B759B1BC3FF71"
+			x: 17.5d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:promise_tier_1"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"541787A309B55520"
+				"5B6B81C69CDB8268"
+			]
+			tasks: [
+				{
+					id: "6BB88541AF9694CF"
+					type: "item"
+					item: {
+						id: "evilcraft:promise_tier_1"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "14883A27D22ABF9B"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "42727B0ABA572C62"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "288FC3F180BFDF08"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "573A5D1974475AC0"
+			x: 20.0d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:promise_speed_0"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"661B759B1BC3FF71"
+			]
+			tasks: [
+				{
+					id: "2DB37D560EE21BF0"
+					type: "item"
+					item: {
+						id: "evilcraft:promise_speed_0"
+						count: 1
+					}
+				}
+				{
+					id: "5FB2F03264E8D419"
+					type: "item"
+					item: {
+						id: "evilcraft:promise_efficiency_0"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5470C767B498760E"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "704E80ECE72BEFA9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0601032DADC1ED15"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "5C0DAA1329EFEB03"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0166E4D269C1D70E"
+			x: 20.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:promise_tier_2"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"661B759B1BC3FF71"
+			]
+			tasks: [
+				{
+					id: "4C026BBF6B8F0E5E"
+					type: "item"
+					item: {
+						id: "evilcraft:promise_tier_2"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "5EFE414A21DA4CF0"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "3C0F8BF35A857776"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6844A18B809053A4"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "10CD6E85623E326E"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 213972644385897736L
+				}
+			]
+		}
+		{
+			id: "209B86C11EAC3C86"
+			x: 20.0d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:dark_blood_brick"
+				count: 1
+			}
+			dependencies: [
+				"0166E4D269C1D70E"
+			]
+			tasks: [
+				{
+					id: "56DBC6EC89236BE5"
+					type: "item"
+					item: {
+						id: "evilcraft:dark_blood_brick"
+						count: 1
+					}
+					count: 8L
+				}
+			]
+			rewards: [
+				{
+					id: "2086CD5D466FDCA8"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4EBE8D6A6643FD41"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2DA1DEB84FD4D0BF"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6B0B3D45FBA8C75D"
+			x: 25.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:promise_tier_3"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"0166E4D269C1D70E"
+				"45C594487A04A220"
+			]
+			tasks: [
+				{
+					id: "37368A0F4B3D2F12"
+					type: "item"
+					item: {
+						id: "evilcraft:promise_tier_3"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "193A7E90E9E45394"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "6F54627302E172E0"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "1B9EA604BF414594"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4168F20B9AA41C3E"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "06E377E0DE680D40"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "035C7B25C5D5AD8C"
+			x: 27.5d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:corrupted_tear"
+				count: 1
+			}
+			dependencies: [
+				"6B0B3D45FBA8C75D"
+			]
+			tasks: [
+				{
+					id: "296A966C865DED9C"
+					type: "item"
+					item: {
+						id: "evilcraft:corrupted_tear"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1D51B88EA98A3962"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "7705E220ED217678"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "2059D98004885CEE"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4E722CFCBD89A84F"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1E3C6C4C4E6601CD"
+			x: 30.0d
+			y: 0.0d
+			icon: {
+				id: "evilcraft:entangled_chalice"
+				count: 1
+			}
+			dependencies: [
+				"035C7B25C5D5AD8C"
+			]
+			tasks: [
+				{
+					id: "7E41B65D52B331BF"
+					type: "item"
+					item: {
+						id: "evilcraft:entangled_chalice"
+						count: 1
+					}
+					count: 2L
+				}
+			]
+			rewards: [
+				{
+					id: "77A4C4BEF29C14AF"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "671055921169D202"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "57AF210A3E39666E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5CDCC27E4452C4D1"
+			x: 2.5d
+			y: -5.0d
+			icon: {
+				id: "evilcraft:vengeance_ring"
+				count: 1
+			}
+			dependencies: [
+				"1BF22264A9C5E049"
+			]
+			dep_line_visibility: {
+				1BF22264A9C5E049: false
+			}
+			tasks: [
+				{
+					id: "0D2D3CFBE4CD6507"
+					type: "item"
+					item: {
+						id: "evilcraft:vengeance_ring"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "6BF44D60FDFE101C"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "4ABDCDF057E8A49F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "680CF39C8DA99E45"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "73C32EE26236C2A7"
+			x: 5.0d
+			y: -5.0d
+			icon: {
+				id: "evilcraft:vengeance_focus"
+				count: 1
+			}
+			dependencies: [
+				"5CDCC27E4452C4D1"
+			]
+			tasks: [
+				{
+					id: "0B89A56A594B8DE1"
+					type: "item"
+					item: {
+						id: "evilcraft:vengeance_focus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "7FD4F188B5ED6B41"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "558D219EB3432B4C"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "32E55AA268D322D6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "575E0456E3CAF378"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6247CE386ABC57B1"
+			x: 7.5d
+			y: -5.0d
+			icon: {
+				id: "evilcraft:box_of_eternal_closure"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"73C32EE26236C2A7"
+			]
+			tasks: [
+				{
+					id: "6955C61D475B1C7C"
+					type: "advancement"
+					advancement: "evilcraft:closure"
+					criterion: ""
+				}
+			]
+			rewards: [
+				{
+					id: "5DDE4241509B7E56"
+					type: "xp"
+					xp: 70
+				}
+				{
+					id: "0E09DA3DB24A6B4C"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "30E166675D490403"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5493670F9934549B"
+			x: 25.0d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:spirit_furnace"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"6247CE386ABC57B1"
+				"209B86C11EAC3C86"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				6247CE386ABC57B1: false
+				209B86C11EAC3C86: false
+			}
+			tasks: [
+				{
+					id: "293B431C798D0BB9"
+					type: "item"
+					item: {
+						id: "evilcraft:spirit_furnace"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "10B26C4DAB65396B"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "0EEAAB8383A4809C"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4D2930BDD7F1148D"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "337667B191BD0B26"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "4333994C0680FCBB"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "341536F2CD74FD20"
+			x: 27.5d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:spirit_reanimator"
+				count: 1
+			}
+			dependencies: [
+				"5493670F9934549B"
+			]
+			tasks: [
+				{
+					id: "0197F997BD6F877A"
+					type: "item"
+					item: {
+						id: "evilcraft:spirit_reanimator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "39C82214C50CF74E"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5DEE352CD1074068"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5CBB5DFD74E9E9FA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7DF5B10ADE8B9027"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "3103EC3C7FD9BC18"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "77589B149D1F78F3"
+			x: 27.5d
+			y: -5.0d
+			icon: {
+				id: "evilcraft:piercing_vengeance_focus"
+				count: 1
+			}
+			dependencies: [
+				"5493670F9934549B"
+			]
+			tasks: [
+				{
+					id: "4BABA81A94E1D1A6"
+					type: "item"
+					item: {
+						id: "evilcraft:piercing_vengeance_focus"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "49B61E24A9461D31"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "4449FAAFD6083B89"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "0035B6E0A67C1738"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "543F6E001A0A7F15"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "3E3A66E5BD1EB340"
+			x: 30.0d
+			y: -5.0d
+			icon: {
+				id: "evilcraft:vengeance_essence"
+				count: 1
+			}
+			dependencies: [
+				"77589B149D1F78F3"
+			]
+			tasks: [
+				{
+					id: "6CAF971DADABAD78"
+					type: "item"
+					item: {
+						id: "evilcraft:vengeance_essence"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4E47EC44D5778649"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "36C6E77CEC385928"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "268CCEC685C0F848"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "79FA21ADEBAB50F2"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "014BC56A0E6E940B"
+			x: 32.5d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:garmonbozia"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"3E3A66E5BD1EB340"
+				"6B0B3D45FBA8C75D"
+			]
+			dep_line_visibility: {
+				6B0B3D45FBA8C75D: false
+			}
+			tasks: [
+				{
+					id: "7BD8491BDD6BCF35"
+					type: "item"
+					item: {
+						id: "evilcraft:garmonbozia"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "0FFCFC4E5D96E9A4"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "58C364284B660299"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6FB682F2F6E6B7B9"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "7FCB119039E7F563"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "63F27CE77C040330"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "07377494A0522390"
+			x: 35.0d
+			y: -2.5d
+			icon: {
+				id: "evilcraft:spectral_glasses"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"014BC56A0E6E940B"
+			]
+			tasks: [
+				{
+					id: "49301EB111E2346E"
+					type: "item"
+					item: {
+						id: "evilcraft:spectral_glasses"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "00C0D2FBC434EA74"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "5A817719CF4A655F"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "4C2401AAE1CA2627"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "144542B7D19B178E"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "6550A85F38AB6E2C"
+			x: 2.5d
+			y: 6.5d
+			icon: {
+				id: "evilcraft:environmental_accumulation_core"
+				count: 1
+			}
+			dependencies: [
+				"1BF22264A9C5E049"
+			]
+			tasks: [
+				{
+					id: "09A34D4803A1F10A"
+					type: "structure"
+					structure: "evilcraft:dark_temple"
+				}
+			]
+			rewards: [
+				{
+					id: "0807C3128B50DDF9"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "22A7E48D6F20E139"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "69F2B25CC2144EB5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "591CB5F1A1FED4E5"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "1DBAC5A60136CCA4"
+			x: 5.0d
+			y: 6.5d
+			icon: {
+				id: "evilcraft:weather_container"
+				count: 1
+			}
+			dependencies: [
+				"6550A85F38AB6E2C"
+			]
+			tasks: [
+				{
+					id: "0FA8E55B84A3A0FE"
+					type: "item"
+					item: {
+						id: "evilcraft:weather_container"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4079FBE59A8AB820"
+					type: "xp"
+					xp: 30
+				}
+				{
+					id: "587C2D3C0932BB81"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2D359EFCCDF95B7E"
+					type: "item"
+					count: 7
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "7D88EB144ECF3F6D"
+			x: 7.5d
+			y: 6.5d
+			icon: {
+				id: "evilcraft:inverted_potentia"
+				count: 1
+			}
+			dependencies: [
+				"1DBAC5A60136CCA4"
+			]
+			tasks: [
+				{
+					id: "2A562E530BDA41C3"
+					type: "item"
+					item: {
+						id: "evilcraft:inverted_potentia"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "24A1D7A5DBC6AD91"
+					type: "xp"
+					xp: 40
+				}
+				{
+					id: "597D7FBA271D93A6"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "250E3A66109694AC"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "43B43AC041EC48D4"
+			x: 7.5d
+			y: 8.5d
+			icon: {
+				id: "evilcraft:exalted_crafter_wooden"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1DBAC5A60136CCA4"
+			]
+			tasks: [
+				{
+					id: "1A8EDEF52A15BA1F"
+					type: "item"
+					item: {
+						id: "ftbfiltersystem:smart_filter"
+						count: 1
+						components: {
+							"ftbfiltersystem:filter": "item(/^(evilcraft:exalted_crafter_wooden|evilcraft:exalted_crafter)$/)"
+						}
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "375E7F5751A06199"
+					type: "xp"
+					xp: 50
+				}
+				{
+					id: "37EEDFC2B8D23754"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1925DA892E904F24"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "2443E3804BB64F34"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "5BD7B11399A3BF84"
+			x: 10.0d
+			y: 8.5d
+			icon: {
+				id: "evilcraft:blood_pearl_of_teleportation"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"49C75A9FC22B5EE0"
+			]
+			tasks: [
+				{
+					id: "5930C271A1E8A89D"
+					type: "item"
+					item: {
+						id: "evilcraft:blood_pearl_of_teleportation"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "49A73F57D311269E"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "4E0EF82A2EAD41FC"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "25D0F13AF82933BD"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "529E9CEFC99BDF0A"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3241095D01CA5372"
+			x: 25.0d
+			y: 6.5d
+			icon: {
+				id: "evilcraft:inverted_potentia_empowered"
+				count: 1
+			}
+			dependencies: [
+				"7D88EB144ECF3F6D"
+				"45C594487A04A220"
+			]
+			dep_line_visibility: {
+				7D88EB144ECF3F6D: false
+			}
+			tasks: [
+				{
+					id: "56C7AD309C8DFE48"
+					type: "item"
+					item: {
+						id: "evilcraft:inverted_potentia_empowered"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3F08A8F94E2B8FB9"
+					type: "xp"
+					xp: 80
+				}
+				{
+					id: "47B191A1B323C57E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "77F94BFE59C52822"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "3D541AD00432D871"
+			x: 27.5d
+			y: 5.25d
+			icon: {
+				id: "evilcraft:mace_of_distortion"
+				count: 1
+			}
+			dependencies: [
+				"3241095D01CA5372"
+				"03EDB0FB5DC519B5"
+			]
+			dep_line_visibility: {
+				03EDB0FB5DC519B5: false
+			}
+			tasks: [
+				{
+					id: "30BA22DA2E5680A7"
+					type: "item"
+					item: {
+						id: "evilcraft:mace_of_distortion"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "4358D95079398E8D"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "7E5E3BC2D4F52F73"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "68E611D03FB98CE5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "0CF8BDF66A38EA6F"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "061B1609B36AF975"
+			x: 27.5d
+			y: 7.75d
+			icon: {
+				id: "evilcraft:necromancer_staff"
+				count: 1
+			}
+			dependencies: [
+				"3241095D01CA5372"
+				"03EDB0FB5DC519B5"
+			]
+			dep_line_visibility: {
+				03EDB0FB5DC519B5: false
+			}
+			tasks: [
+				{
+					id: "0E0BA9943E9CA34F"
+					type: "item"
+					item: {
+						id: "evilcraft:necromancer_staff"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "2B64FF27C818BA30"
+					type: "xp"
+					xp: 100
+				}
+				{
+					id: "39F421C50F69B21F"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5F9AB7A21C505BD5"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "165B819D1EBEB0E7"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "4AC7055FB03F7E66"
+			x: 32.5d
+			y: 5.25d
+			icon: {
+				id: "evilcraft:mace_of_destruction"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"3D541AD00432D871"
+				"014BC56A0E6E940B"
+			]
+			dep_line_visibility: {
+				014BC56A0E6E940B: false
+			}
+			tasks: [
+				{
+					id: "37C11EF360D66385"
+					type: "item"
+					item: {
+						id: "evilcraft:mace_of_destruction"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "3BAF3CDFBCD4415E"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "3A43DDD6488A20E1"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "4A982AA538C09132"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "531F285D643BB54D"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1AF61A5D2D85286D"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "631A86C252F69A2E"
+			x: 35.0d
+			y: 2.5d
+			icon: {
+				id: "evilcraft:sanguinary_environmental_accumulator"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"014BC56A0E6E940B"
+				"1E3C6C4C4E6601CD"
+			]
+			tasks: [
+				{
+					id: "2D383A79633EA17E"
+					type: "item"
+					item: {
+						id: "evilcraft:sanguinary_environmental_accumulator"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "26BAB93F3722004C"
+					type: "xp"
+					xp: 150
+				}
+				{
+					id: "315FE2DE782749FA"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:cog"
+						count: 1
+					}
+				}
+				{
+					id: "0B37A9851D1D088E"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "0ADBF58104B752F8"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "1B1D168DE4630251"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6411393079434577521L
+				}
+			]
+		}
+		{
+			id: "77E5F74F8EE01EC1"
+			x: 20.0d
+			y: 4.5d
+			icon: {
+				id: "evilcraft:vengeance_pickaxe"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"03EDB0FB5DC519B5"
+			]
+			tasks: [
+				{
+					id: "4EF906F7FCCCB5B2"
+					type: "item"
+					item: {
+						id: "evilcraft:vengeance_pickaxe"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "592B658F65BF5184"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "1D26809EFA8D62ED"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "5A6150A9A9AEB841"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "252269317C252DEB"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "0B9189D63CE102F3"
+			x: 35.0d
+			y: 8.5d
+			icon: {
+				id: "evilcraft:broom"
+				count: 1
+			}
+			shape: "hexagon"
+			size: 1.5d
+			dependencies: [
+				"03EDB0FB5DC519B5"
+				"1EDE0DFD03C10132"
+			]
+			dep_line_visibility: {
+				03EDB0FB5DC519B5: false
+			}
+			tasks: [
+				{
+					id: "3E32F3C492402ED7"
+					type: "item"
+					item: {
+						id: "evilcraft:broom"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "028343DF9689D1A7"
+					type: "xp"
+					xp: 120
+				}
+				{
+					id: "5EC9822090A7B65B"
+					type: "item"
+					count: 3
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "6797D5845366C9B3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "67E191BC5A4A5952"
+					type: "item"
+					count: 4
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+				{
+					id: "32F7D92509C4F2BD"
+					type: "choice"
+					exclude_from_claim_all: true
+					table_id: 6604372139009044906L
+				}
+			]
+		}
+	]
+	quest_links: [
+		{
+			id: "5E63C01B05B40B2D"
+			linked_quest: "45C594487A04A220"
+			shape: "gear"
+			size: 1.5d
+			x: 22.5d
+			y: 2.5d
+		}
+		{
+			id: "1A95CCFE520E7D74"
+			linked_quest: "1EDE0DFD03C10132"
+			shape: "gear"
+			size: 1.5d
+			x: 32.5d
+			y: 8.5d
+		}
+	]
+	images: [ ]
+	autofocus_id: "76FD42DF389B9DC5"
+}

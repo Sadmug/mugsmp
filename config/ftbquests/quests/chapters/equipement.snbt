@@ -2096,7 +2096,7 @@
 						id: "ftbfiltersystem:smart_filter"
 						count: 1
 						components: {
-							"ftbfiltersystem:filter": "item(/^(artifacts:anglers_hat|artifacts:antidote_vessel|artifacts:aqua_dashers|artifacts:bunny_hoppers|artifacts:charm_of_shrinking|artifacts:charm_of_sinking|artifacts:chorus_totem|artifacts:cloud_in_a_bottle|artifacts:cowboy_hat|artifacts:cross_necklace|artifacts:crystal_heart|artifacts:digging_claws|artifacts:everlasting_beef|artifacts:feral_claws|artifacts:fire_gauntlet|artifacts:flame_pendant|artifacts:flippers|artifacts:golden_hook|artifacts:helium_flamingo|artifacts:kitty_slippers|artifacts:lucky_scarf|artifacts:night_vision_goggles|artifacts:novelty_drinking_hat|artifacts:obsidian_skull|artifacts:onion_ring|artifacts:panic_necklace|artifacts:pickaxe_heater|artifacts:plastic_drinking_hat|artifacts:pocket_piston|artifacts:power_glove|artifacts:rooted_boots|artifacts:running_shoes|artifacts:scarf_of_invisibility|artifacts:shock_pendant|artifacts:snorkel|artifacts:snowshoes|artifacts:steadfast_spikes|artifacts:strider_shoes|artifacts:superstitious_hat|artifacts:thorn_pendant|artifacts:umbrella|artifacts:universal_attractor|artifacts:vampiric_glove|artifacts:villager_hat|artifacts:warp_drive|artifacts:whoopee_cushion|artifacts:withered_bracelet)$/)"
+							"ftbfiltersystem:filter": "item(/^(artifacts:anglers_hat|artifacts:antidote_vessel|artifacts:aqua_dashers|artifacts:bunny_hoppers|artifacts:charm_of_shrinking|artifacts:charm_of_sinking|artifacts:chorus_totem|artifacts:cloud_in_a_bottle|artifacts:cowboy_hat|artifacts:cross_necklace|artifacts:crystal_heart|artifacts:digging_claws|artifacts:everlasting_beef|artifacts:feral_claws|artifacts:fire_gauntlet|artifacts:flame_pendant|artifacts:flippers|artifacts:golden_hook|artifacts:helium_flamingo|artifacts:kitty_slippers|artifacts:lucky_scarf|artifacts:night_vision_goggles|artifacts:novelty_drinking_hat|artifacts:obsidian_skull|artifacts:onion_ring|artifacts:panic_necklace|artifacts:pickaxe_heater|artifacts:plastic_drinking_hat|artifacts:pocket_piston|artifacts:power_glove|artifacts:rooted_boots|artifacts:running_shoes|artifacts:scarf_of_invisibility|artifacts:shock_pendant|artifacts:snorkel|artifacts:snowshoes|artifacts:steadfast_spikes|artifacts:strider_shoes|artifacts:superstitious_hat|artifacts:thorn_pendant|artifacts:umbrella|artifacts:universal_attractor|artifacts:vampiric_glove|artifacts:villager_hat|artifacts:warp_drive|artifacts:whoopee_cushion|artifacts:withered_bracelet|relics:astral_satchel|relics:chef_hat|relics:chorus_staff|relics:clot_of_time|relics:cut_glass_boot|relics:experience_disperser|relics:ghostly_mantle|relics:glitchy_mantle|relics:hunting_belt|relics:jellyfish_necklace|relics:kinetic_belt|relics:leafy_mantle|relics:midnight_mantle|relics:piglin_mask|relics:reflective_necklace|relics:rider_flute|relics:ring_of_the_seven_deadly_sins|relics:roller_skate|relics:shield_of_retaliation|relics:sphere_of_self_sacrifice|relics:springy_boot)$/)"
 						}
 					}
 				}
@@ -2175,6 +2175,118 @@
 				}
 				{
 					id: "4C79CFC96D7801F0"
+					type: "item"
+					count: 6
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "14D6BEA95D84B6C6"
+			x: -4.0d
+			y: -2.0d
+			icon: {
+				id: "relics:hunting_belt"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"6BC369E66AF7B69B"
+			]
+			tasks: [
+				{
+					id: "49D32B18410C9CE0"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "25D9090445CE2921"
+					type: "xp"
+					xp: 20
+				}
+			]
+		}
+		{
+			id: "40C9B87A10DAE203"
+			x: -6.0d
+			y: -2.0d
+			icon: {
+				id: "relics:experience_disperser"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"14D6BEA95D84B6C6"
+			]
+			tasks: [
+				{
+					id: "1EF868607F78DC32"
+					type: "checkmark"
+				}
+			]
+			rewards: [
+				{
+					id: "6F5E967482266BA9"
+					type: "xp"
+					xp: 30
+				}
+			]
+		}
+		{
+			id: "17E4230662F8726C"
+			x: -8.0d
+			y: 0.0d
+			icon: {
+				id: "reliquified_artifacts:mimi_dust"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"1CFDD33AB8809A18"
+			]
+			tasks: [
+				{
+					id: "35A4BD8E5EA81D37"
+					type: "item"
+					item: {
+						id: "reliquified_artifacts:mimi_dust"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "1E1300170E035C4D"
+					type: "xp"
+					xp: 60
+				}
+				{
+					id: "515130439BFFC747"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:sprocket"
+						count: 1
+					}
+				}
+				{
+					id: "1FECCB50F14E7E88"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "4D376BE15F4B1D13"
 					type: "item"
 					count: 6
 					item: {
@@ -2314,6 +2426,104 @@
 				}
 				{
 					id: "7F500BCBFC5C5398"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "01BA917C9F68ABC6"
+			x: -4.0d
+			y: 4.0d
+			icon: {
+				id: "toolbelt:belt"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"39B17B1F60AA529E"
+			]
+			tasks: [
+				{
+					id: "2094909CDF6B5A8B"
+					type: "item"
+					item: {
+						id: "toolbelt:belt"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "415199A03A1ED3FE"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "0D4B79B729819C79"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "59083B96D63C602E"
+					type: "item"
+					count: 2
+					item: {
+						id: "numismatics:spur"
+						count: 1
+					}
+				}
+			]
+		}
+		{
+			id: "13A00C9E8DFE9C63"
+			x: -6.0d
+			y: 4.0d
+			icon: {
+				id: "toolbelt:pouch"
+				count: 1
+			}
+			shape: "heart"
+			optional: true
+			dependencies: [
+				"01BA917C9F68ABC6"
+			]
+			tasks: [
+				{
+					id: "0D8A3C936ECCED24"
+					type: "item"
+					item: {
+						id: "toolbelt:pouch"
+						count: 1
+					}
+				}
+			]
+			rewards: [
+				{
+					id: "16ADB6596A07D267"
+					type: "xp"
+					xp: 20
+				}
+				{
+					id: "4FE707C3EE1E96D3"
+					type: "item"
+					count: 1
+					item: {
+						id: "numismatics:bevel"
+						count: 1
+					}
+				}
+				{
+					id: "10C95E008EDCFE3F"
 					type: "item"
 					count: 2
 					item: {

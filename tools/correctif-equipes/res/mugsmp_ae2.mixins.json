@@ -1,0 +1,49 @@
+{
+	"required": true,
+	"minVersion": "0.8",
+	"package": "fr.mugsmp.correctif.mixin.ae2",
+	"compatibilityLevel": "JAVA_21",
+	"mixins": [
+		"MatriceTacheAccessor",
+		"MatriceLotAccessor",
+		"MatriceFilAccessor",
+		"MatriceMixin",
+		"MatriceBlocMixin",
+		"MatriceConstructeurMixin",
+		"FournisseurLotMixin",
+		"LienInterfaceMixin",
+		"LienFournisseurMixin",
+		"LienBusMixin",
+		"ModeleClavierMixin",
+		"SuiviTerminalMixin",
+		"InterfaceEtiquetteMixin",
+		"OutilMiroirMixin",
+		"CommandeForceeMixin",
+		"StockSurveilleMixin",
+		"CarteExportMixin",
+		"PasserelleReseauMixin",
+		"PasserelleCommandeMixin",
+		"PasserelleContenuMixin",
+		"AccepteurCinetiqueMixin",
+		"FournisseurEnergieMixin",
+		"CanonPlansMixin",
+		"MatriceMenuMixin",
+		"OuvertureMixin",
+		"LienMortMixin",
+		"LienBusSpecialMixin",
+		"ModeleEnAttenteMixin",
+		"FrequenceMixin",
+		"SautMoniteurMixin",
+		"MatriceEtatMixin",
+		"RecyclageMixin",
+		"FabricationsAccessor",
+		"BoussoleMixin",
+		"MarmiteMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"client": [
+		"PageModelesMixin"
+	]
+}

@@ -1,0 +1,624 @@
+{
+ "nom": "ae2_avance",
+ "repere": "AE2 avancé",
+ "icone": "ae2:quantum_ring",
+ "groupe": "tech",
+ "ordre": 46,
+ "rappels": [
+  {
+   "quete": "p_palier4",
+   "x": 0,
+   "y": 0
+  }
+ ],
+ "quetes": [
+  {
+   "cle": "aea_acces",
+   "repere": "Le point d'accès sans fil",
+   "icone": "ae2:wireless_access_point",
+   "x": 3.25,
+   "y": 0,
+   "apres": [
+    "p_palier4",
+    "aeq_commande"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:wireless_access_point",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 2,
+   "note": "Relié au réseau par un câble. Portée de 16 blocs, plus avec des boosteurs sans fil. Prend 1 canal."
+  },
+  {
+   "cle": "aea_booster",
+   "repere": "Les boosteurs sans fil",
+   "icone": "ae2:wireless_booster",
+   "x": 3.25,
+   "y": 2.5,
+   "apres": [
+    "aea_acces"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:wireless_booster",
+     8
+    ]
+   ],
+   "xp": 60,
+   "note": "Jusqu'à 64 par point d'accès. Chacun augmente la portée et la consommation."
+  },
+  {
+   "cle": "aea_terminal",
+   "repere": "Le terminal sans fil",
+   "icone": "ae2:wireless_crafting_terminal",
+   "x": 5.75,
+   "y": 0,
+   "apres": [
+    "aea_acces"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:wireless_crafting_terminal",
+     1
+    ]
+   ],
+   "xp": 100,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Se lie en le posant dans la case du point d'accès. Se recharge au chargeur."
+  },
+  {
+   "cle": "aea_universel",
+   "repere": "Le terminal universel",
+   "icone": "ae2wtlib:wireless_universal_terminal",
+   "x": 5.75,
+   "y": 2.5,
+   "apres": [
+    "aea_terminal"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2wtlib:wireless_universal_terminal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "ae2wtlib : fusionne à l'établi les terminaux sans fil de fabrication, d'encodage et d'accès aux modèles."
+  },
+  {
+   "cle": "aea_aimant",
+   "repere": "La carte magnétique",
+   "icone": "ae2wtlib:magnet_card",
+   "x": 7.75,
+   "y": 2.5,
+   "apres": [
+    "aea_terminal"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2wtlib:magnet_card",
+     1
+    ]
+   ],
+   "xp": 60,
+   "facultative": true,
+   "note": "À installer dans un terminal sans fil : attire les objets au sol, et peut les envoyer dans le réseau."
+  },
+  {
+   "cle": "aea_carte_pont",
+   "repere": "La carte pont quantique",
+   "icone": "ae2wtlib:quantum_bridge_card",
+   "x": 5.75,
+   "y": 4.5,
+   "apres": [
+    "aea_universel",
+    "aea_quantique"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2wtlib:quantum_bridge_card",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "ae2wtlib : le terminal reste connecté par une singularité quantique, sans limite de portée, même entre dimensions."
+  },
+  {
+   "cle": "aea_infini",
+   "repere": "Le boosteur de portée infinie",
+   "icone": "aeinfinitybooster:infinity_card",
+   "x": 3.25,
+   "y": 4.5,
+   "apres": [
+    "aea_booster"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeinfinitybooster:infinity_card",
+     1
+    ]
+   ],
+   "xp": 150,
+   "note": "Dans le point d'accès : portée infinie dans la dimension. Yeux de l'Ender, boosteurs, étoile du Nether, netherite."
+  },
+  {
+   "cle": "aea_dimension",
+   "repere": "La carte dimensionnelle",
+   "icone": "aeinfinitybooster:dimension_card",
+   "x": 3.25,
+   "y": 6.5,
+   "apres": [
+    "aea_infini"
+   ],
+   "taches": [
+    [
+     "item",
+     "aeinfinitybooster:dimension_card",
+     1
+    ]
+   ],
+   "xp": 200,
+   "facultative": true,
+   "note": "4 boosteurs infinis, 4 étoiles du Nether, 1 œil de l'Ender. Portée dans toutes les dimensions."
+  },
+  {
+   "cle": "aea_singularite",
+   "repere": "La singularité",
+   "icone": "ae2:singularity",
+   "x": 8.25,
+   "y": 0,
+   "apres": [
+    "aea_acces"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:condenser",
+     1
+    ],
+    [
+     "item",
+     "ae2:singularity",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Condensateur de matière avec un composant de stockage dedans, réglé sur singularité : il faut lui donner 256 000 objets."
+  },
+  {
+   "cle": "aea_quantique",
+   "repere": "Le pont quantique",
+   "icone": "ae2:quantum_ring",
+   "x": 10.5,
+   "y": 0,
+   "apres": [
+    "aea_singularite"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:quantum_ring",
+     8
+    ],
+    [
+     "item",
+     "ae2:quantum_link",
+     1
+    ]
+   ],
+   "xp": 200,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "Anneau 3x3 : 8 anneaux et la chambre de lien au centre, un de chaque côté, avec une paire de singularités intriquées. Les deux côtés doivent être chargés."
+  },
+  {
+   "cle": "aea_spatial",
+   "repere": "Le stockage spatial",
+   "icone": "ae2:spatial_io_port",
+   "x": 10.5,
+   "y": 2.5,
+   "apres": [
+    "aea_quantique"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:spatial_io_port",
+     1
+    ],
+    [
+     "item",
+     "ae2:spatial_pylon",
+     8
+    ],
+    [
+     "item",
+     "ae2:spatial_storage_cell_2",
+     1
+    ]
+   ],
+   "xp": 120,
+   "facultative": true,
+   "note": "Les pylônes dessinent un cube ; le port échange son contenu avec celui de la cellule. Consomme énormément d'énergie d'un coup."
+  },
+  {
+   "cle": "aea_256k",
+   "repere": "Le disque 256k",
+   "icone": "ae2:item_storage_cell_256k",
+   "x": 8.25,
+   "y": -2.5,
+   "apres": [
+    "aea_acces",
+    "aeq_64k"
+   ],
+   "taches": [
+    [
+     "item",
+     "ae2:item_storage_cell_256k",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Environ 2 millions d'objets d'un seul type, toujours 63 types."
+  },
+  {
+   "cle": "aea_mega_proc",
+   "repere": "Le processeur d'accumulation",
+   "icone": "megacells:accumulation_processor",
+   "x": 10.5,
+   "y": -2.5,
+   "apres": [
+    "aea_256k",
+    "aea_singularite"
+   ],
+   "taches": [
+    [
+     "item",
+     "megacells:accumulation_processor",
+     4
+    ]
+   ],
+   "xp": 80,
+   "note": "MEGA Cells : matrice d'accumulation, lingot d'acier céleste et presse."
+  },
+  {
+   "cle": "aea_mega_cell",
+   "repere": "Le premier disque MEGA",
+   "icone": "megacells:item_storage_cell_1m",
+   "x": 12.75,
+   "y": -2.5,
+   "apres": [
+    "aea_mega_proc"
+   ],
+   "taches": [
+    [
+     "item",
+     "megacells:item_storage_cell_1m",
+     1
+    ]
+   ],
+   "xp": 150,
+   "forme": "octagon",
+   "taille": 1.5,
+   "note": "1M, soit environ 8 millions d'objets d'un seul type."
+  },
+  {
+   "cle": "aea_mega_cpu",
+   "repere": "Un processeur géant",
+   "icone": "megacells:mega_crafting_unit",
+   "x": 12.75,
+   "y": -4.5,
+   "apres": [
+    "aea_mega_proc"
+   ],
+   "taches": [
+    [
+     "item",
+     "megacells:mega_crafting_unit",
+     1
+    ],
+    [
+     "item",
+     "megacells:1m_crafting_storage",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "Blocs de processeur de fabrication de MEGA Cells. Le co-traitement MEGA vaut 4 unités."
+  },
+  {
+   "cle": "aea_mega_vrac",
+   "repere": "La cellule de vrac",
+   "icone": "megacells:bulk_item_cell",
+   "x": 14.75,
+   "y": -2.5,
+   "apres": [
+    "aea_mega_cell"
+   ],
+   "taches": [
+    [
+     "item",
+     "megacells:bulk_item_cell",
+     1
+    ]
+   ],
+   "xp": 120,
+   "facultative": true,
+   "note": "Un seul type d'objet, quantité illimitée. Le filtre se règle à l'établi de cellules."
+  },
+  {
+   "cle": "aea_ex_proc",
+   "repere": "Le processeur concurrent",
+   "icone": "extendedae:concurrent_processor",
+   "x": 5.75,
+   "y": -5,
+   "apres": [
+    "aea_acces"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae:concurrent_processor",
+     4
+    ]
+   ],
+   "xp": 60,
+   "note": "ExtendedAE : circuit gravé avec sa propre matrice."
+  },
+  {
+   "cle": "aea_ex_fournisseur",
+   "repere": "Le fournisseur étendu",
+   "icone": "extendedae:ex_pattern_provider",
+   "x": 8.25,
+   "y": -5,
+   "apres": [
+    "aea_ex_proc"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae:ex_pattern_provider",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "36 modèles au lieu de 9."
+  },
+  {
+   "cle": "aea_ex_assembleur",
+   "repere": "L'assembleur étendu",
+   "icone": "extendedae:ex_molecular_assembler",
+   "x": 10.25,
+   "y": -5,
+   "apres": [
+    "aea_ex_fournisseur"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae:ex_molecular_assembler",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "8 fabrications en même temps."
+  },
+  {
+   "cle": "aea_matrice",
+   "repere": "La matrice d'assemblage",
+   "icone": "extendedae:assembler_matrix_frame",
+   "x": 12.75,
+   "y": -7,
+   "apres": [
+    "aea_ex_assembleur"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae:assembler_matrix_frame",
+     24
+    ],
+    [
+     "item",
+     "extendedae:assembler_matrix_pattern",
+     1
+    ],
+    [
+     "item",
+     "extendedae:assembler_matrix_crafter",
+     1
+    ]
+   ],
+   "xp": 200,
+   "forme": "hexagon",
+   "taille": 1.5,
+   "note": "Multibloc de 3x3x4 à 7x7x7 : châssis sur les arêtes, parois ou verre sur les faces, cœurs de modèles, de fabrication et de vitesse à l'intérieur."
+  },
+  {
+   "cle": "aea_ex_sansfil",
+   "repere": "Le connecteur sans fil",
+   "icone": "extendedae:wireless_connect",
+   "x": 8.25,
+   "y": -7,
+   "apres": [
+    "aea_ex_proc",
+    "aea_singularite"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae:wireless_connect",
+     2
+    ],
+    [
+     "item",
+     "extendedae:wireless_tool",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "ExtendedAE : relie deux points du réseau sans câble, dans la même dimension."
+  },
+  {
+   "cle": "aea_plus",
+   "repere": "Le co-traitement multiplié",
+   "icone": "extendedae_plus:4x_crafting_accelerator",
+   "x": 14.75,
+   "y": -4.5,
+   "apres": [
+    "aea_mega_cpu",
+    "aea_ex_proc"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae_plus:4x_crafting_accelerator",
+     1
+    ]
+   ],
+   "xp": 120,
+   "note": "ExtendedAE Plus : co-traitement x4, puis x16, x64, x256 et x1024."
+  },
+  {
+   "cle": "aea_plus_radio",
+   "repere": "L'émetteur sans fil",
+   "icone": "extendedae_plus:wireless_transceiver",
+   "x": 12.75,
+   "y": 0,
+   "apres": [
+    "aea_quantique"
+   ],
+   "taches": [
+    [
+     "item",
+     "extendedae_plus:wireless_transceiver",
+     2
+    ]
+   ],
+   "xp": 120,
+   "facultative": true,
+   "note": "ExtendedAE Plus : 8 anneaux quantiques et une chambre de lien. Relie plusieurs points par fréquence."
+  },
+  {
+   "cle": "aea_reaction",
+   "repere": "La chambre de réaction",
+   "icone": "advanced_ae:reaction_chamber",
+   "x": 14.75,
+   "y": 2.5,
+   "apres": [
+    "aea_quantique"
+   ],
+   "taches": [
+    [
+     "item",
+     "advanced_ae:reaction_chamber",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "Advanced AE : fabrique fluix, certus et alliage quantique en grande quantité, avec de l'eau et de l'énergie."
+  },
+  {
+   "cle": "aea_quantum_proc",
+   "repere": "Le processeur quantique",
+   "icone": "advanced_ae:quantum_processor",
+   "x": 16.75,
+   "y": 2.5,
+   "apres": [
+    "aea_reaction"
+   ],
+   "taches": [
+    [
+     "item",
+     "advanced_ae:quantum_processor",
+     4
+    ]
+   ],
+   "xp": 120,
+   "note": "Advanced AE : circuit gravé avec sa matrice, dans de la matière quantique."
+  },
+  {
+   "cle": "aea_ordinateur",
+   "repere": "L'ordinateur quantique",
+   "icone": "advanced_ae:quantum_core",
+   "x": 18.75,
+   "y": 2.5,
+   "apres": [
+    "aea_quantum_proc"
+   ],
+   "taches": [
+    [
+     "item",
+     "advanced_ae:quantum_core",
+     1
+    ],
+    [
+     "item",
+     "advanced_ae:quantum_structure",
+     8
+    ]
+   ],
+   "xp": 300,
+   "forme": "hexagon",
+   "taille": 1.5,
+   "note": "Advanced AE : processeur de fabrication qui gère plusieurs commandes en même temps. Multibloc de 5x5x5 à 7x7x7, ou le cœur seul."
+  },
+  {
+   "cle": "aea_armure",
+   "repere": "Le plastron quantique",
+   "icone": "advanced_ae:quantum_chestplate",
+   "x": 16.75,
+   "y": 4.5,
+   "apres": [
+    "aea_quantum_proc"
+   ],
+   "taches": [
+    [
+     "item",
+     "advanced_ae:quantum_chestplate",
+     1
+    ]
+   ],
+   "xp": 250,
+   "facultative": true,
+   "note": "Advanced AE : armure à cartes (vol, vitesse, régénération), à recharger."
+  },
+  {
+   "cle": "aea_mana",
+   "repere": "Le mana dans le réseau",
+   "icone": "appbot:mana_cell_1k",
+   "x": 8.25,
+   "y": 4.5,
+   "apres": [
+    "aea_singularite"
+   ],
+   "taches": [
+    [
+     "item",
+     "appbot:fluix_mana_pool",
+     1
+    ],
+    [
+     "item",
+     "appbot:mana_cell_1k",
+     1
+    ]
+   ],
+   "xp": 100,
+   "facultative": true,
+   "note": "Applied Botanics, adapté à la Botania du pack : bassin relié au réseau et disques de mana."
+  }
+ ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aba",
+    "cvc",
+    "ded"
+  ],
+  "key": {
+    "a": {
+      "tag": "c:glass_blocks/cheap"
+    },
+    "b": {
+      "item": "ae2:terminal"
+    },
+    "c": {
+      "item": "ae2:fluix_glass_cable"
+    },
+    "v": {
+      "item": "create:item_vault"
+    },
+    "d": {
+      "tag": "c:ingots/iron"
+    },
+    "e": {
+      "tag": "c:ingots/copper"
+    }
+  },
+  "result": {
+    "id": "ae2:chest",
+    "count": 1
+  }
+}

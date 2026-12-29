@@ -1,0 +1,7 @@
+# Réglages MugSMP. Ce qui n'est pas écrit ici garde la valeur du mod.
+[ae]
+	# Valeur d'AE2. Avec celle du mod (100000), une grosse fabrication figeait le serveur
+	# jusqu'à un quart de seconde ; elle s'étale maintenant sur quelques secondes.
+	craftingPauseThreshold = 100
+	# Au-delà, un fournisseur garde pour lui des milliers d'objets par envoi.
+	smartScalingMaxMultiplier = 64

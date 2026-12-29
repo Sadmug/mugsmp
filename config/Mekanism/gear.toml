@@ -1,0 +1,24 @@
+# Réglages MugSMP. Ce qui n'est pas écrit ici garde la valeur du mod.
+
+[atomic_disassembler]
+	miningCount = 16
+
+[flamethrower]
+	destroyItems = false
+
+[portable_teleporter]
+	# Cinq secondes sans bouger avant de partir, comme les autres téléportations.
+	delay = 100
+
+[mekatool]
+	# Pas plus de blocs d'un coup qu'avec Ultimine.
+	extendedMining = false
+	maxTeleportReach = 32
+
+[mekasuit.energy_usage]
+	# La MekaSuit complète arrêtait tous les coups. Elle reste la plus solide, mais elle se vide.
+	damage = 1000000
+
+[mekasuit.damage_absorption]
+	unspecifiedDamageReductionRatio = 0.5
+	magicDamageReductionRatio = 0.5

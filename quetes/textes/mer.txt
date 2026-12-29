@@ -78,17 +78,6 @@ sous-titre:
 appats chanceux et magnétique pour viser les gros poissons et les trésors
 
 
-[me_vers]
-# tâche : obtenir fishofthieves:earthworms x1
-# tâche : obtenir fishofthieves:grubs x1
-# tâche : obtenir fishofthieves:leeches x1
-# après : me_appat_special
-# note : Fish of Thieves : tables de butin de blocs earthworms_drops, grubs_drops, leeches_drops (obtenus en creusant) ; Tide les accepte comme appâts (+1 vitesse pour les vers de terre)
-titre: Vers, larves et sangsues
-sous-titre:
-creuse la terre pour trouver vers, larves et sangsues, tide les prend en appat
-
-
 [me_bouchon]
 # tâche : obtenir tide:{couleur}_bobber x1 (Bouchon (couleur au choix))
 # après : me_table
@@ -396,33 +385,6 @@ trouve un monument refait et peche dans son enceinte pour du loot spécial
 titre: Canne de prismarine
 sous-titre:
 tombe a 40 pourcent sur l'elder guardian, faut d'abord le buter
-
-
-[me_splashtail]
-# tâche : obtenir fishofthieves:splashtail x1
-# après : me_debut
-# note : Fish of Thieves : apparaît dans tous les océans (tag is_ocean) ; se pêche ou s'attrape au seau
-titre: Splashtail
-sous-titre:
-un splashtail peché dans l'océan, direct sorti de sea of thieves
-
-
-[me_pondie]
-# tâche : obtenir fishofthieves:pondie x1
-# après : me_splashtail
-# note : rivières et forêts (tags is_river et is_forest)
-titre: Pondie
-sous-titre:
-celui-la traine en rivière ou en foret, facile a attraper a la ligne ou au seau
-
-
-[me_plaque]
-# tâche : obtenir fishofthieves:{bois}_fish_plaque x1 (Plaque à poisson (bois au choix))
-# après : me_pondie
-# note : un cadre entouré de 8 planches de chêne ; version à bord de fer avec 8 pépites de fer ; sert à exposer un poisson
-titre: Plaque à poisson
-sous-titre:
-plaque en bois pour accrocher ton plus gros poisson au mur en trophée
 
 
 [me_radeau]

@@ -1,0 +1,20 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "appbot.mixins",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "ManaPoolBlockEntityAccessor",
+    "Pool",
+    "TAPBE",
+    "ClampedAboveInsertOnly",
+    "FullPassthroughInsertOnly",
+    "Splitter"
+  ],
+  "client": [
+    "ManaPoolBlockEntityRendererMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

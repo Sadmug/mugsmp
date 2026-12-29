@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "E": {
+      "item": "minecraft:ender_eye"
+    },
+    "A": {
+      "tag": "mekanism:alloys/atomic"
+    },
+    "M": {
+      "item": "create:precision_mechanism"
+    },
+    "S": {
+      "item": "minecraft:shulker_shell"
+    }
+  },
+  "pattern": [
+    "EAE",
+    "MSM",
+    "EAE"
+  ],
+  "result": {
+    "count": 1,
+    "id": "mekanism:teleportation_core"
+  }
+}

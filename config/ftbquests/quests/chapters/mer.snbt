@@ -384,69 +384,6 @@
 			]
 		}
 		{
-			id: "767E57FE39183BB8"
-			x: 9.5d
-			y: -1.0d
-			icon: {
-				id: "fishofthieves:earthworms"
-				count: 1
-			}
-			dependencies: [
-				"2F2BE1EC4A0E93B5"
-			]
-			tasks: [
-				{
-					id: "188FF6D7A521C63F"
-					type: "item"
-					item: {
-						id: "fishofthieves:earthworms"
-						count: 1
-					}
-				}
-				{
-					id: "65E45E1B376C1F2F"
-					type: "item"
-					item: {
-						id: "fishofthieves:grubs"
-						count: 1
-					}
-				}
-				{
-					id: "64C50148EE0276BC"
-					type: "item"
-					item: {
-						id: "fishofthieves:leeches"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "3462B50D50BDD49B"
-					type: "xp"
-					xp: 30
-				}
-				{
-					id: "7BC72C19BD4492C8"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "5B9949EAC9555E8C"
-					type: "item"
-					count: 7
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
 			id: "632D8EF078129EE4"
 			x: 5.5d
 			y: 1.0d
@@ -2164,150 +2101,6 @@
 			]
 		}
 		{
-			id: "2340F2E82999B8C3"
-			x: -3.0d
-			y: 2.0d
-			icon: {
-				id: "fishofthieves:splashtail"
-				count: 1
-			}
-			dependencies: [
-				"1ACF27B4CF83D4D3"
-			]
-			tasks: [
-				{
-					id: "32F2B16991BF52A5"
-					type: "item"
-					item: {
-						id: "fishofthieves:splashtail"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "2B1939497E7A0642"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "099BA689FE8E0181"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "1C551931923E01C9"
-					type: "item"
-					count: 2
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
-			id: "3CF5449A8BCCB507"
-			x: -5.0d
-			y: 2.0d
-			icon: {
-				id: "fishofthieves:pondie"
-				count: 1
-			}
-			dependencies: [
-				"2340F2E82999B8C3"
-			]
-			tasks: [
-				{
-					id: "06116B14655F2550"
-					type: "item"
-					item: {
-						id: "fishofthieves:pondie"
-						count: 1
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "3B7B81A53EBCCFA0"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "4D32914F1B88A85D"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "5C2E50C58C994711"
-					type: "item"
-					count: 2
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
-			id: "2B8E3B75EB0017CF"
-			x: -7.0d
-			y: 2.0d
-			icon: {
-				id: "fishofthieves:oak_fish_plaque"
-				count: 1
-			}
-			dependencies: [
-				"3CF5449A8BCCB507"
-			]
-			tasks: [
-				{
-					id: "5F51CB403D491FAF"
-					type: "item"
-					item: {
-						id: "ftbfiltersystem:smart_filter"
-						count: 1
-						components: {
-							"ftbfiltersystem:filter": "item(/^(fishofthieves:acacia_fish_plaque|fishofthieves:bamboo_fish_plaque|fishofthieves:birch_fish_plaque|fishofthieves:cherry_fish_plaque|fishofthieves:coconut_fish_plaque|fishofthieves:crimson_fish_plaque|fishofthieves:dark_oak_fish_plaque|fishofthieves:jungle_fish_plaque|fishofthieves:mangrove_fish_plaque|fishofthieves:oak_fish_plaque|fishofthieves:spruce_fish_plaque|fishofthieves:warped_fish_plaque)$/)"
-						}
-					}
-				}
-			]
-			rewards: [
-				{
-					id: "59580CA14AEFB065"
-					type: "xp"
-					xp: 20
-				}
-				{
-					id: "56A9EBF709EBE194"
-					type: "item"
-					count: 1
-					item: {
-						id: "numismatics:bevel"
-						count: 1
-					}
-				}
-				{
-					id: "64EA18F6DEE8288E"
-					type: "item"
-					count: 2
-					item: {
-						id: "numismatics:spur"
-						count: 1
-					}
-				}
-			]
-		}
-		{
 			id: "723311BDA9021570"
 			x: -3.0d
 			y: 4.0d
@@ -2368,9 +2161,6 @@
 			dependencies: [
 				"1ACF27B4CF83D4D3"
 			]
-			dep_line_visibility: {
-				1ACF27B4CF83D4D3: false
-			}
 			tasks: [
 				{
 					id: "3DA2B3551044BB49"
@@ -2426,9 +2216,6 @@
 			dependencies: [
 				"1ACF27B4CF83D4D3"
 			]
-			dep_line_visibility: {
-				1ACF27B4CF83D4D3: false
-			}
 			tasks: [
 				{
 					id: "6024EFD48BF1DB5B"
@@ -2484,9 +2271,6 @@
 			dependencies: [
 				"1ACF27B4CF83D4D3"
 			]
-			dep_line_visibility: {
-				1ACF27B4CF83D4D3: false
-			}
 			tasks: [
 				{
 					id: "7E739CF7940560AA"
@@ -2534,9 +2318,6 @@
 			dependencies: [
 				"1ACF27B4CF83D4D3"
 			]
-			dep_line_visibility: {
-				1ACF27B4CF83D4D3: false
-			}
 			tasks: [
 				{
 					id: "09415F80E470B363"

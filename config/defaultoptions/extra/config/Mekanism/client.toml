@@ -1,0 +1,7 @@
+# Réglages de départ MugSMP. Chacun garde ensuite les siens.
+[rendering]
+	# Contenu des tuyaux et des citernes dessiné jusqu'à 96 blocs au lieu de 256.
+	berRange = 96
+
+	[rendering.particle]
+		radiationParticleCount = 50

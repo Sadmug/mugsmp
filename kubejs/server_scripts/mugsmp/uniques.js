@@ -101,6 +101,8 @@ LootJS.modifiers(event => {
 EntityEvents.death(event => {
   let boss = MUGSMP_UNIQUES_BOSS[String(event.entity.type)]
   if (!boss) return
+  // Un laser de Mekanism tue un boss tout seul : pas d'arme unique à la chaîne
+  if (event.source && String(event.source.getType()) === 'mekanism.laser') return
   if (Math.random() >= MUGSMP_UNIQUES_CHANCE) return
   let sorties = mugsmpUniquesSorties()
   let restantes = MUGSMP_UNIQUES.filter(id => !sorties[id])

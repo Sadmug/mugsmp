@@ -951,54 +951,6 @@
    "facultative": true
   },
   {
-   "cle": "st_sd_tiroir",
-   "repere": "Commode",
-   "icone": "storagedelight:oak_drawer",
-   "x": -6,
-   "y": 5.5,
-   "apres": [
-    "st_coffre"
-   ],
-   "taches": [
-    [
-     "choix",
-     "storagedelight:{bois}_drawer",
-     1,
-     "Tiroir (bois au choix)"
-    ]
-   ],
-   "xp": 15,
-   "note": "Storage Delight : meubles de rangement décoratifs. Commode en chêne : 6 dalles de chêne + 3 trappes de chêne. Chaque meuble existe dans tous les bois.",
-   "facultative": true
-  },
-  {
-   "cle": "st_sd_armoire",
-   "repere": "Armoires et vitrines",
-   "icone": "storagedelight:glass_oak_cabinet",
-   "x": -8,
-   "y": 5.5,
-   "apres": [
-    "st_sd_tiroir"
-   ],
-   "taches": [
-    [
-     "choix",
-     "storagedelight:{bois}_single_door_cabinet",
-     1,
-     "Armoire (bois au choix)"
-    ],
-    [
-     "choix",
-     "storagedelight:glass_{bois}_cabinet",
-     1,
-     "Armoire vitrée (bois au choix)"
-    ]
-   ],
-   "xp": 20,
-   "note": "Armoire à une porte : 6 dalles de chêne + 1 trappe de chêne. Vitrine : 6 dalles de chêne, 2 trappes de chêne, 1 vitre. Existent aussi : bibliothèque à porte (7 dalles, 1 trappe, 1 bibliothèque), petits tiroirs (8 dalles, 1 trappe), plans de travail en pierre.",
-   "facultative": true
-  },
-  {
    "cle": "st_base_coffre",
    "repere": "Base d'amélioration de coffre",
    "icone": "sophisticatedstorage:upgrade_base",
@@ -1258,6 +1210,307 @@
    "note": "Coffre amélioré + 2 carapaces de shulker (End), ou une boîte de shulker normale + 1 levier. Accepte les améliorations. Monte de niveau comme les coffres.",
    "forme": "octagon",
    "taille": 1.5
+  },
+  {
+   "cle": "to_connecteur",
+   "repere": "Un seul grand coffre",
+   "icone": "toms_storage:inventory_connector",
+   "x": 13,
+   "y": 7,
+   "apres": [
+    "st_coffre",
+    "p_palier2"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:inventory_connector",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "1 diamant, 2 coffres, 1 comparateur, 1 perle de l'Ender, 4 planches. Posé contre un coffre, il réunit tous les coffres, tonneaux et coffres améliorés qui se touchent, jusqu'à 16 blocs",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "to_terminal",
+   "repere": "Console de stockage",
+   "icone": "toms_storage:storage_terminal",
+   "x": 15.5,
+   "y": 7,
+   "apres": [
+    "to_connecteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:storage_terminal",
+     1
+    ]
+   ],
+   "xp": 80,
+   "note": "1 poudre de glowstone, 1 verre, 2 comparateurs, 1 coffre, 4 planches. À poser contre le connecteur : montre tous les objets dans une seule fenêtre, avec une barre de recherche",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "to_fabrication",
+   "repere": "Console de fabrication",
+   "icone": "toms_storage:crafting_terminal",
+   "x": 18,
+   "y": 7,
+   "apres": [
+    "to_terminal"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:crafting_terminal",
+     1
+    ]
+   ],
+   "xp": 100,
+   "note": "1 console de stockage, 4 diamants, 4 établis. La même fenêtre avec un établi : le bouton + de JEI y place les ingrédients pris dans les coffres"
+  },
+  {
+   "cle": "to_distance",
+   "repere": "Console à distance",
+   "icone": "toms_storage:wireless_terminal",
+   "x": 20.5,
+   "y": 7,
+   "apres": [
+    "to_terminal"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:wireless_terminal",
+     1
+    ]
+   ],
+   "xp": 60,
+   "note": "1 longue-vue, 1 verre, 1 comparateur, 1 poudre de glowstone, 1 perle de l'Ender, 4 planches. En main, clic droit en visant une console posée : l'ouvre jusqu'à 16 blocs"
+  },
+  {
+   "cle": "to_distance_av",
+   "repere": "Console à distance avancée",
+   "icone": "toms_storage:adv_wireless_terminal",
+   "x": 23,
+   "y": 7,
+   "apres": [
+    "to_distance",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:adv_wireless_terminal",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "table de forge : console à distance + lingot de netherite + modèle d'amélioration en netherite. Accroupi + clic droit sur une console pour la lier ; Alt+T l'ouvre jusqu'à 64 blocs. Avec une balise à moins de 8 blocs de la console : partout dans la dimension (pyramide de niveau 1), ou partout (niveau 4). La zone de la console doit être chargée",
+   "forme": "octagon",
+   "taille": 1.5
+  },
+  {
+   "cle": "to_jointure",
+   "repere": "Jointures d'inventaire",
+   "icone": "toms_storage:trim",
+   "x": 13,
+   "y": 9,
+   "apres": [
+    "to_connecteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:trim",
+     4
+    ]
+   ],
+   "xp": 20,
+   "note": "par 2 : 4 planches, 4 bâtons, 1 coffre. Bloc de déco qui relie des coffres qui ne se touchent pas"
+  },
+  {
+   "cle": "to_configurateur",
+   "repere": "Régler un coffre",
+   "icone": "toms_storage:inventory_configurator",
+   "x": 13,
+   "y": 11,
+   "apres": [
+    "to_jointure"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:inventory_configurator",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "1 jointure + 1 bâton. Clic sur un coffre : choisir ce qu'il accepte, sa priorité, ou le laisser hors du réseau"
+  },
+  {
+   "cle": "to_meuble",
+   "repere": "Meuble de tri",
+   "icone": "toms_storage:filing_cabinet",
+   "x": 10.5,
+   "y": 9,
+   "apres": [
+    "to_connecteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:filing_cabinet",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "4 pierres lisses, 3 coffres, 2 lingots de fer. Range plusieurs variantes d'un même objet, comme des outils ou des livres enchantés"
+  },
+  {
+   "cle": "to_cable",
+   "repere": "Câbles d'inventaire",
+   "icone": "toms_storage:inventory_cable",
+   "x": 15.5,
+   "y": 9,
+   "apres": [
+    "to_connecteur"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:inventory_cable",
+     6
+    ]
+   ],
+   "xp": 30,
+   "note": "par 6 : 4 bâtons, 2 planches, 2 trappes, 1 coffre. Relie des coffres éloignés à un seul connecteur"
+  },
+  {
+   "cle": "to_cable_connecteur",
+   "repere": "Connecteur de câble",
+   "icone": "toms_storage:inventory_cable_connector",
+   "x": 15.5,
+   "y": 11,
+   "apres": [
+    "to_cable"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:inventory_cable_connector",
+     1
+    ]
+   ],
+   "xp": 50,
+   "note": "1 câble, 1 coffre, 1 diamant, 1 quartz, 1 perle de l'Ender, 2 planches. Au bout du câble, contre le coffre à relier. Il faut toujours un connecteur d'inventaire sur le réseau"
+  },
+  {
+   "cle": "to_entonnoir",
+   "repere": "Entonnoir d'inventaire",
+   "icone": "toms_storage:basic_inventory_hopper",
+   "x": 18,
+   "y": 9,
+   "apres": [
+    "to_cable"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:basic_inventory_hopper",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 câble, 1 entonnoir, 2 planches. Fait entrer ou sortir des objets du réseau ; clic droit avec un objet pour le filtrer, accroupi à main vide pour enlever le filtre"
+  },
+  {
+   "cle": "to_emetteur",
+   "repere": "Émetteur de signal",
+   "icone": "toms_storage:level_emitter",
+   "x": 18,
+   "y": 11,
+   "apres": [
+    "to_cable"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:level_emitter",
+     1
+    ]
+   ],
+   "xp": 40,
+   "note": "1 câble, 1 comparateur, 1 torche de redstone, 2 planches. Donne un signal de redstone quand un objet dépasse, ou n'atteint plus, une quantité : pratique pour arrêter une machine de Create"
+  },
+  {
+   "cle": "to_filtre",
+   "repere": "Filtre à objets",
+   "icone": "toms_storage:item_filter",
+   "x": 20.5,
+   "y": 9,
+   "apres": [
+    "to_entonnoir"
+   ],
+   "taches": [
+    [
+     "item",
+     "toms_storage:item_filter",
+     1
+    ]
+   ],
+   "xp": 20,
+   "note": "4 redstones, 4 bâtons, 1 laine. Filtre plusieurs objets à la fois"
+  },
+  {
+   "cle": "to_filtre_av",
+   "repere": "Filtres avancés",
+   "icone": "toms_storage:tag_item_filter",
+   "x": 20.5,
+   "y": 11,
+   "apres": [
+    "to_filtre"
+   ],
+   "taches": [
+    [
+     "parmi",
+     [
+      "toms_storage:polymorphic_item_filter",
+      "toms_storage:tag_item_filter"
+     ],
+     1,
+     "Avoir un filtre polymorphique ou un filtre par tags"
+    ]
+   ],
+   "xp": 40,
+   "note": "filtre à objets + comparateur + 1 diamant (polymorphique : n'accepte que ce que le coffre contient déjà) ou + 1 étiquette (par tags : une famille d'objets)",
+   "facultative": true
+  },
+  {
+   "cle": "to_balise",
+   "repere": "Relier deux bases",
+   "icone": "minecraft:beacon",
+   "x": 23,
+   "y": 10,
+   "apres": [
+    "to_cable_connecteur",
+    "p_palier4"
+   ],
+   "taches": [
+    [
+     "item",
+     "minecraft:beacon",
+     1
+    ]
+   ],
+   "xp": 200,
+   "note": "un connecteur de câble contre une balise dans chaque base, puis le même canal dans leur menu. Portée 4096 blocs avec une balise seule, toute la dimension avec une pyramide de niveau 1, d'une dimension à l'autre avec le niveau 2. Coupé avant le palier 4. Les deux zones doivent être chargées",
+   "forme": "octagon",
+   "taille": 1.5
   }
  ],
  "rappels": [
@@ -1270,6 +1523,11 @@
    "quete": "p_palier3",
    "x": 14.5,
    "y": 3
+  },
+  {
+   "quete": "p_palier4",
+   "x": 23,
+   "y": 4.5
   }
  ],
  "images": [
